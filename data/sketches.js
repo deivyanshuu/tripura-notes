@@ -1,0 +1,65 @@
+/* Simple line drawings for each failure. viewBox 0 0 240 140. Ink = currentColor; .r = vermilion (the cause). */
+(()=>{
+const g=(y=118)=>`<line x1="0" x2="240" y1="${y}" y2="${y}" class="k"/><path d="M0 ${y}h240v${140-y}H0z" class="hatch"/>`;
+const r=(x,y,w,h,c="k")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" class="${c}"/>`;
+const p=(d,c="k")=>`<path d="${d}" class="${c}"/>`;
+const t=(x,y,s,c="lbl")=>`<text x="${x}" y="${y}" class="${c}">${s}</text>`;
+const c=(x,y,R,cl="k")=>`<circle cx="${x}" cy="${y}" r="${R}" class="${cl}"/>`;
+const S={
+ghat:p("M0 60h240","k")+p("M0 70h120v10h-120M0 80h140v10h-140M0 90h160v10h-160M0 100h180v18h-180","k")+p("M180 118q30-8 60 0V140H0","k")+p("M0 124q60-6 120 0t120 0","k dash")+c(60,52,6,"r")+p("M60 58v8M54 66h12","r")+p("M150 20v30M140 30h20","r faint")+t(100,40,"tapasya on the ghat","lbl r")+t(190,112,"river"),
+siltline:g()+r(20,40,90,78)+r(130,30,90,88)+p("M20 82h200","r thick")+t(150,78,"silt line","lbl r")+r(40,70,18,48)+r(160,60,16,58)+p("M120 118v-40","k"),
+bicycle:g()+p("M180 118v-70M180 60c-20-10-35-30-30-45M180 55c15-12 30-20 40-15M180 70c-12 0-22 8-26 14","k")+c(160,96,14)+c(200,96,14)+p("M160 96l20-18 20 18M180 78l-6-10","r")+p("M20 118v-14h60v14M30 104v-10h20","k")+t(20,98,"the old house")+t(150,128,"bent round the neem","lbl r"),
+pole:g()+p("M120 118L148 22","k thick")+p("M146 30L40 118","k")+p("M146 30L215 118","k")+p("M146 30L236 70","r dash")+t(30,110,"wire A")+t(186,110,"wire B")+t(150,52,"third wire: never fitted","lbl r"),
+ladder:g()+r(160,10,60,108)+p("M60 116L158 40M74 118L166 46","k")+p("M64 113l12 4M80 100l12 4M96 88l12 4M112 76l12 4M128 64l12 4","k")+p("M30 118h40","r thick")+t(14,132,"slid on wet clay","lbl r"),
+truss:p("M20 100L120 30L220 100Z","k")+p("M20 100h200M70 100L70 65M120 100V30M170 100V65M70 65L120 100M170 65L120 100","k")+p("M70 100Q84 76 120 30","r thick")+t(40,122,"one diagonal bowed (compression)","lbl r")+c(20,100,3,"k")+c(220,100,3,"k"),
+tanksway:g()+r(80,20,80,34)+p("M88 54L84 118M152 54L156 118M86 86h68","k")+p("M70 30q-10 10 0 20M170 30q10 10 0 20","r")+t(150,82,"~1 sway/s","lbl r"),
+boundary:g()+p("M20 70h200","k dash")+t(24,64,"road edge on old map")+r(20,78,200,8,"r")+t(24,100,"wall, 1.2 m inside the road","lbl r")+p("M170 20v40","k")+c(170,18,6,"k")+t(180,24,"transformer"),
+drainback:p("M10 60L230 100","k")+p("M10 80L230 110","k")+p("M10 70L230 105","k dash")+p("M60 82l-20-4M44 75l-4 3l4 3","r thick")+t(70,50,"flows the wrong way","lbl r")+t(100,128,"no benchmark carried"),
+cut:p("M0 118L80 118L120 50L240 50","k")+p("M120 50L240 10M130 60L240 22M140 72L240 36","k")+p("M80 118Q100 100 112 68","r thick")+p("M60 118c10-10 20-12 30-6","r")+t(96,100,"layers dip toward the road","lbl r"),
+map:r(20,20,90,100)+p("M30 90q30-40 70-30","k")+t(26,36,"old map")+r(130,20,90,100)+p("M140 70q30-20 70 10","r thick")+t(136,36,"river now")+t(150,130,"moved 80 m","lbl r"),
+school:g()+`<g transform="rotate(3 60 118)">${r(40,40,150,78)}${r(60,60,20,26)}${r(110,60,20,26)}${r(160,60,20,26)}${p("M80 60l10-16M130 60l10-16M180 60l8-14","r")}</g>`+p("M150 118h90v22h-90z","r faint")+t(170,134,"filled pond (soft clay)","lbl r"),
+sandboil:g()+p("M0 118L70 50h40l60 68","k")+t(76,46,"embankment")+p("M180 118l10-6 10 6M210 118l8-5 8 5","r thick")+p("M120 130q40-6 80-10","r dash")+t(170,104,"sand boils","lbl r"),
+heave:g(110)+r(20,40,200,70)+p("M40 110q80-30 160 0","r thick")+p("M100 92l8 6M136 92l-6 6","r")+t(70,130,"swelling clay below","lbl r"),
+dip:g()+r(100,96,40,22)+p("M0 96h100M140 96h100","k")+p("M60 96q20 10 40 0M140 96q20 10 40 0","r thick")+t(60,80,"loose backfill sank","lbl r"),
+efflor:g()+`${[0,1,2,3,4,5].map(i=>[0,1,2,3].map(j=>r(30+j*46+(i%2)*23,30+i*14,44,12)).join("")).join("")}`+p("M40 104q20-6 40 0q20-6 40 0q20-6 40 0","r thick")+t(60,130,"salt drawn out by damp","lbl r"),
+honeycomb:g()+r(100,10,40,108)+[...Array(10)].map((_,i)=>c(108+(i%3)*12,84+Math.floor(i/3)*10,3,"r")).join("")+p("M106 20v98M134 20v98","r dash")+t(8,30,"voids, bars exposed","lbl r"),
+lime:g()+r(40,40,160,78)+p("M40 40l80-24 80 24","k")+r(70,70,24,48)+r(140,64,30,24)+t(46,132,"lime-plastered, still standing")+p("M30 82h180","k dash")+t(150,78,"silt line","lbl"),
+termite:r(90,10,60,110)+r(100,20,40,100)+p("M95 30v80M145 30v80","r dash")+p("M95 50q-3 6 0 12M145 70q3 6 0 12","r")+t(10,70,"hollow inside","lbl r"),
+balcony:g()+r(150,10,30,108)+p("M150 60L40 66","k thick")+p("M40 66v-18","k")+p("M150 58l-14 0","r thick")+p("M146 54l4 6","r")+t(40,90,"tension was on top","lbl r")+p("M150 66L40 80","r dash"),
+railing:g()+r(20,60,16,58)+r(204,60,16,58)+p("M36 74Q120 50 204 74M36 96Q120 72 204 96","r thick")+t(80,44,"bowed: no gap","lbl r"),
+lintelcrack:r(20,50,200,30)+p("M120 80v-18","r thick")+p("M40 80l12-18M200 80l-12-18","r thick")+r(10,80,20,40)+r(210,80,20,40)+t(96,100,"bending")+t(30,44,"shear")+t(180,44,"shear"),
+shaft:p("M40 70h160","k")+p("M40 62h160M40 78h160","k")+p("M40 62c20 0 20 16 40 16s20-16 40-16 20 16 40 16 20-16 40-16","r thick")+t(70,110,"painted line, now a spiral","lbl r"),
+column:g()+r(30,20,180,10)+p("M60 30q20 44 0 88M180 30v88","k thick")+p("M60 30q20 44 0 88","r thick")+t(84,80,"buckled","lbl r"),
+pipeburst:r(20,50,200,40)+p("M60 70h120","r thick")+p("M60 66l10 4-10 4M180 66l-10 4 10 4","r")+t(70,110,"split along its length","lbl r"),
+footbridge:p("M0 100h60M180 100h60","k")+p("M60 100L120 120L180 100","r thick")+p("M60 100L90 80L120 120L150 80L180 100","k")+c(120,120,4,"r")+t(130,132,"one pin rusted","lbl r")+p("M0 130h240","k dash"),
+contbeam:r(10,60,220,20)+p("M20 80l-8 14h16zM120 80l-8 14h16zM220 80l-8 14h16z","k")+p("M120 60v14","r thick")+t(90,48,"crack on top","lbl r"),
+arch:p("M10 120q50-90 100 0","k thick")+p("M10 30h100M10 30v90M110 30v90","k")+p("M130 60h100","k")+p("M180 60l-6 40","r thick")+r(126,60,8,60)+r(226,60,8,60)+t(122,50,"new slab, span lost","lbl r")+t(20,22,"old arch"),
+lorry:r(20,70,200,16)+p("M20 86l-6 30M220 86l6 30","k")+p("M90 70l6 16M150 70l6 16","r thick")+r(70,40,100,24)+c(95,66,6)+c(155,66,6)+t(60,110,"crushed under the wheels","lbl r"),
+retwall:g()+`<g transform="rotate(-8 60 118)">${p("M50 118V30h20l10 88","k thick")}</g>`+p("M80 40q80 10 160 0","k")+p("M90 60h140M95 80h140M100 100h140","r dash")+t(70,52,"water behind, no weep holes","lbl r"),
+tilttank:g()+`<g transform="rotate(4 120 118)">${r(80,14,80,40)+p("M90 54v56M150 54v56","k")+r(70,110,100,8)}</g>`+p("M150 120h60","r thick")+t(150,134,"raft sank here","lbl r"),
+scour:p("M0 70h240","k")+p("M60 40h120v8H60z","k")+p("M80 48v82M120 48v82M160 48v82","k")+p("M0 110q120-40 240 0","r")+t(170,104,"scour line","lbl r")+t(10,66,"water"),
+slip:p("M0 40h70l100 78h70","k")+p("M90 52q50 10 70 66","r thick")+t(150,60,"curved slip","lbl r"),
+softstorey:g()+r(30,30,180,50)+p("M40 80l-6 38M200 80l6 38M120 80l-8 38","r thick")+p("M30 104h180","k dash")+t(40,96,"open ground floor","lbl r")+r(50,40,20,20)+r(110,40,20,20)+r(170,40,20,20),
+slab:g()+r(30,50,180,8)+p("M40 58v60M200 58v60M120 58v60","k")+p("M30 52h180","r dash")+t(20,44,"first floor slab, ready to cast","lbl r"),
+tankleak:g()+r(70,20,100,60)+p("M100 80v38M140 80v38","k")+p("M90 30q2 20-2 40M150 40q-2 18 2 34","r")+t(176,50,"weeping","lbl r"),
+roof:g()+p("M30 118V60l70-30 70 30v58","k")+p("M160 30l60-20","r thick")+p("M150 30l10-6","r")+t(150,46,"sheets lifted","lbl r"),
+crane:r(10,30,220,10)+p("M10 40v80M230 40v80","k")+p("M20 34q100 20 200 0","r thick")+r(180,40,30,20)+t(60,70,"twisted girder","lbl r"),
+hilltaps:p("M0 120L120 40L240 40","k")+r(150,20,30,20)+r(200,20,30,20)+p("M0 120L240 120","k")+p("M40 110q2 8 0 12M80 116q2 6 0 10","k")+t(150,60,"dry taps","lbl r")+t(10,108,"leaks below"),
+hammer:p("M10 70h220","k thick")+r(150,58,16,24)+p("M150 62l-30-10M140 80l-20 14","r thick")+t(40,110,"valve slammed: pressure surge","lbl r"),
+impeller:c(120,70,46)+c(120,70,10)+[0,1,2,3,4,5].map(i=>{const a=i*Math.PI/3;return p(`M${120+10*Math.cos(a)} ${70+10*Math.sin(a)}Q${120+30*Math.cos(a+.4)} ${70+30*Math.sin(a+.4)} ${120+44*Math.cos(a+.6)} ${70+44*Math.sin(a+.6)}`)}).join("")+[...Array(8)].map((_,i)=>c(140+i%3*5,44+i*4,2,"r")).join("")+t(174,40,"pitting","lbl r"),
+jump:p("M0 60h80V40h6v80","k")+p("M86 100q30-30 60-20q30 10 94 8","k")+p("M100 120q30 18 60 0","r thick")+t(120,136,"scour hole","lbl r")+t(20,54,"gate"),
+flood:p("M0 120L60 50L110 80L160 30L240 70","k")+p("M60 50l10 20M160 30l-6 20","r")+p("M0 130h240","k dash")+t(80,40,"bare slopes","lbl r")+t(100,112,"new road, no culverts","lbl r"),
+salt:g()+[...Array(14)].map((_,i)=>c(20+i*15,112-(i%2)*3,3,"r")).join("")+p("M0 90h240","k dash")+t(20,84,"water table near surface","lbl r"),
+weir:p("M0 70h100v50h40V90h100","k")+p("M30 130q80 10 160-30","r dash")+p("M180 100l6-10 6 10","r")+t(30,40,"water piped under the floor","lbl r"),
+wtp:g()+r(20,60,60,58)+r(90,70,60,48)+r(160,80,60,38)+p("M30 80h40M100 90h40","r")+t(24,54,"flocculator")+t(94,64,"filters")+t(164,74,"chlorine")+p("M170 100h40","r dash"),
+septic:g()+r(40,90,50,28)+p("M160 118v-40h30v40","k")+p("M90 104q40 10 70 4","r thick")+t(40,84,"septic tank")+t(150,70,"well")+t(80,134,"2 m apart","lbl r"),
+dump:g()+p("M30 118q90-80 180 0","k")+p("M100 60q6-12 0-22M130 50q6-12 0-22","r")+p("M200 118q20 6 40 0","r thick")+t(160,134,"leachate","lbl r"),
+pothole:p("M0 80h240M0 120h240","k")+p("M30 96q20 10 40 0M120 104q24 8 48 0M60 112l60 0","r thick")+t(40,72,"ruts and potholes","lbl r"),
+bend:p("M10 120q100-140 220 0","k thick")+p("M30 120q90-110 180 0","k")+c(160,60,12,"k")+p("M200 120l20 14","r thick")+r(206,118,24,12,"r")+t(70,30,"no banking, view blocked","lbl r"),
+rail:p("M10 60h60q30 0 40 20t40 20h80","r thick")+p("M10 76h60q30 0 40 20t40 20h80","r")+[...Array(12)].map((_,i)=>p(`M${14+i*19} 52v40`,"k")).join("")+t(140,40,"sun kink","lbl r"),
+hospital:g()+r(40,30,160,88)+p("M40 60h160M40 90h160M80 30v88M120 30v88M160 30v88","k")+p("M60 30v-12M100 30v-14M140 30v-10M180 30v-14","r thick")+t(60,14,"stopped at the roof","lbl r"),
+scaffold:g()+p("M60 118V30M110 118V30M60 50h50M60 80h50","k")+p("M110 80L170 118","r thick")+t(130,70,"no guard rail","lbl r"),
+register:r(40,20,160,100)+p("M60 46h120M60 64h120M60 82h120","k")+p("M140 50q10-10 20 0t20 0M140 68q10-10 20 0t20 0M140 86q10-10 20 0t20 0","r thick")+t(44,112,"one signature, three approvals","lbl r")
+};
+window.SKETCH=k=>S[k]?`<svg viewBox="0 0 240 140" role="img" aria-hidden="true">${S[k]}</svg>`:"";
+})();
