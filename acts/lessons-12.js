@@ -9,7 +9,7 @@ NAGAR.lesson(12,1,[
 ["v",`There are three simple ways. First: the same number of people is added in every ten years.`],
 ["b",`average increase (12 000 + 10 000)/2 = 11 000 → 62 000 + 3 × 11 000 = 95 000`],
 ["v",`Second: the same percentage is added.`],
-["b",`√(1.30 × 1.192) = 1.245 → 62 000 × 1.245³ = 119 700`],
+["b",`√(1.30 × 1.192) = 1.245 → 62 000 × 1.245³ = 119 640`],
 ["v",`Third: the increase itself is changing. It went from 12 000 to 10 000, so it loses 2000 each time.`],
 ["b",`62 000 + 3 × 11 000 − 6 × 2000 = 83 000`],
 ["g",FIG.popul,`Three forecasts from the same three counts.`],
@@ -89,7 +89,7 @@ talk:[
 ["v",`No. But there's a clever way around that. You look for something else.`]
 ],
 feeling:`<p>Clear water isn't necessarily safe. We look for coliform bacteria, because they show that sewage has got in, and with it any disease can come. A well must be far from every pit, at least 15 m, and closed around the top. Hardness, fluoride, arsenic and nitrate come from the ground or the fields. Only a test can show them.</p>`,
-voice:{who:`The market well speaks`,text:`<p>I'm cool, I'm clear, I taste so sweet,<br>you trusted what your eyes could see.<br>But from that pit, just fourteen feet<br>away, the rain brought death to me.</p><p>I did not know. I have no nose,<br>I give you what the ground lets through.<br>So test me, and where water flows,<br>keep every pit away from you.</p>`},
+voice:{who:`The market well speaks`,text:`<p>I'm cool, I'm clear, I taste so sweet,<br>you trusted what your eyes could see.<br>But from that pit, just thirteen feet<br>away, the rain brought death to me.</p><p>I did not know. I have no nose,<br>I give you what the ground lets through.<br>So test me, and where water flows,<br>keep every pit away from you.</p>`},
 why:[`They live in the gut of people and animals, so they can only come from sewage.`,`Everything is turned into chalk, so that calcium and magnesium can be added.`,`In a baby's body it turns into nitrite and stops the blood from carrying oxygen.`,`Carbonate would also colour the indicator. If there's no colour, only bicarbonate is left.`,`Several amounts of water are tested in tubes, and from the tubes with gas you estimate the number.`,`It's defined as the part that goes with the alkalinity, so it can't be more than that.`]
 });
 NAGAR.lesson(12,3,[
@@ -218,6 +218,7 @@ NAGAR.lesson(12,5,[
 ["v",`You can explain it yourself. But at a quarter full, the speed is only 70 %. That's why sand settles at night.`],
 ["h",`What are manholes for?`],
 ["d",`Every 30 m or so there's a lid in the street. Couldn't there be fewer?`],
+["p",`g-manhole`,`A manhole being built over a sewer.`],
 ["v",`A person or a rod must be able to reach every bit of the pipe. So there's one at each bend, at each change of slope or size, and where pipes join. And never send anyone down without testing the air first. Every year people die in there, because a gas without smell has taken the place of the oxygen.`],
 ["d",`Couldn't a machine do that work?`],
 ["v",`It can, and it must. The law forbids sending people in to clean.`],
@@ -237,7 +238,7 @@ talk:[
 ["v",`Sand. The pipe was laid almost flat. At night the water hardly moves in it, and everything that's heavy stays behind.`]
 ],
 feeling:`<p>About 80 % of the water that's supplied comes back as sewage, with two to three times the average in the busiest hour. A sewer must be steep enough to wash itself clean once a day, but not so steep that it wears out. Half full, the water is as fast as when the pipe is full. Every bend needs a manhole, and nobody may be sent down to clean it.</p>`,
-voice:{who:`The sewer speaks`,text:`<p>I carry what you'd rather not<br>be told of, every day and night.<br>You laid me flat, and you forgot<br>that I must run to keep me right.</p><p>By night I'm slow, I drop the sand,<br>by seven I have half my throat.<br>Give me a slope, and understand:<br>I'll carry all. You'll never know it.</p>`},
+voice:{who:`The sewer speaks`,text:`<p>I carry what you'd rather not<br>be told of, every day and night.<br>You laid me flat, and you forgot<br>that I must run to keep me right.</p><p>By night I'm slow, I drop the sand,<br>by seven I have half my throat.<br>Give me a slope, and understand:<br>I'll carry all, and none will note.</p>`},
 why:[`The rest is drunk, evaporates, or goes into gardens.`,`Half the area and half the contact give the same hydraulic radius.`,`Above that, the extra wall at the top holds the water back more than the extra area helps.`,`Otherwise the sewage would splash down and damage the manhole.`,`Heavier and larger grains need faster water to be moved.`,`If the water in the trap is gone, the gases come up into the house.`]
 });
 NAGAR.lesson(12,6,[
@@ -307,6 +308,7 @@ NAGAR.lesson(12,7,[
 ["h",`How does such a plant work?`],
 ["d",`I'd guess that we let the bacteria eat the sewage before it reaches the river.`],
 ["v",`You've just invented the activated sludge process. Blow air into a tank, so that they never run out of it. Keep a great many bacteria there. Then everything that takes days in the river takes hours.`],
+["p",`g-aeration`,`An aeration tank at work.`],
 ["g",FIG.asp,`The activated sludge process.`],
 ["d",`But if the water flows through the tank, it takes the bacteria with it.`],
 ["v",`So behind it there's a quiet tank, where they sink to the bottom. Most of them are pumped back. That's the trick.`],
@@ -403,6 +405,7 @@ NAGAR.lesson(12,9,[
 ["d",`We can't do that. We'd need a mountain for every generation.`],
 ["h",`What can be done with the wet half?`],
 ["v",`Pile it up in long rows and turn it every few days, so that it gets air. After two months it's earth. This is composting. The bacteria need about 25 to 30 parts of carbon for one part of nitrogen. Kitchen waste has too much nitrogen, so mix in dry leaves.`],
+["p",`g-compost`,`Compost in a long row, near Bengaluru.`],
 ["d",`And without air, I'd get gas, as in the hill. But in a closed tank I could catch it and cook with it.`],
 ["v",`Both are good. The farmers get the compost. And the fields get back what came from them.`],
 ["h",`And the dry half?`],

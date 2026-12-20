@@ -34,7 +34,7 @@ function find(k,text){
  }
  return{hits:hits.sort((x,y)=>x[0]-y[0]),miss};
 }
-function where(list){return list.length?`<dl class="where">${list.map(s=>`<div><dt>${pretty(s.k)}</dt><dd>${esc(s.m)}</dd></div>`).join("")}</dl>`:""}
+function where(list){const by=new Map();list.forEach(s=>by.has(s.m)?by.get(s.m).push(s.k):by.set(s.m,[s.k]));return list.length?`<dl class="where">${[...by].map(([m,ks])=>({m,ks})).map(s=>`<div><dt>${s.ks.map(pretty).join(", ")}</dt><dd>${esc(s.m)}</dd></div>`).join("")}</dl>`:""}
 function symbols(note,k){
  const block=(els,wrap)=>{const seen=new Set();els.forEach(el=>{
   const text=wrap?el.textContent:el.innerText,{hits}=find(k,text),fresh=[];

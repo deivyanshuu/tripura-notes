@@ -17,6 +17,8 @@ M10 | M15 | M20 | M25 | M30 | M50 = grade of concrete; the number is its cube st
 Fe250 | Fe415 | Fe500 | Fe550 = grade of steel bar; the number is its yield stress in N/mm²
 Rs = rupees
 ## 1.1
+atan2 = a calculator function that gives an angle from its sideways and upward parts
+x = the horizontal direction
 P | Q = the two forces, N
 R = resultant: the single force that does the same job as all of them together
 θ = angle between the two forces
@@ -88,6 +90,7 @@ F_U1U2 | F_L1L2 | F_U1L2 = force in the top chord, the bottom chord and the diag
 C = compression
 T = tension
 ## 1.7
+x = distance measured sideways
 A = area
 A_i = area of each piece
 y_i | x_i = distance of each piece's own centroid from the reference line
@@ -348,6 +351,7 @@ FM_c = fineness modulus of the coarse aggregate
 FM_f = fineness modulus of the fine aggregate
 FM_t = fineness modulus wanted for the mix
 ## 4.4
+OPC = ordinary Portland cement
 f_c = strength of the concrete
 A | B = constants found by testing
 w/c = water–cement ratio by weight
@@ -394,6 +398,13 @@ K = bulk modulus: stiffness against being squeezed from all sides
 ΔV = change in volume
 V = original volume
 ## 5.2
+d₂ = diameter at the other end of the tapering bar, mm
+d₁ = diameter at one end of the tapering bar, mm
+A₂E₂ = area of the brass times its stiffness E
+A₁E₁ = area of the steel times its stiffness E
+P₂ = the part of the force that the brass takes
+P₁ = the part of the force that the steel takes
+P = the force that pulls or presses, N
 α = how much the material grows per unit length for each °C
 L = length of the bar, mm
 ΔT = rise in temperature, °C
@@ -404,6 +415,12 @@ E = Young's modulus, N/mm²
 P_s | P_b = load carried by the steel and by the brass
 E_s | E_b = Young's modulus of steel and of brass
 ## 5.3
+d = a very small change of what follows: dV/dx is how much V changes for each metre
+MC = bending moment at the point C, kN·m
+RC = upward push of the support at C, kN
+RB = upward push of the support at B, kN
+RA = upward push of the support at A, kN
+B | C = names of points along the beam
 V = shear force, kN
 M = bending moment, kN·m
 M_max = largest bending moment
@@ -414,6 +431,8 @@ L = span, m
 a = length of each overhang
 s = distance between the supports
 ## 5.4
+d = depth of the beam, mm
+b = width of the beam, mm
 M = bending moment
 I = second moment of area of the section, mm⁴
 σ = bending stress, N/mm²
@@ -439,6 +458,11 @@ e = distance of the shear centre from the web
 t = thickness of the metal
 NA = neutral axis
 ## 5.6
+μ = Poisson's ratio: how much a thing gets thinner, compared with how much it gets longer
+ε₂ = the smallest strain
+ε₁ = the largest strain
+E = modulus of elasticity: how stiff the material is, N/mm²
+γ = shear strain: how much a right angle gets out of square
 σ_x | σ_y = direct stresses on the x and y faces
 τ = shear stress on those faces
 τ_xy = shear stress on those faces
@@ -451,6 +475,8 @@ C = centre of Mohr's circle: the average stress
 R = radius of Mohr's circle
 θ_p = angle to the principal plane
 ## 5.7
+τ = shear stress, N/mm²
+σ = direct stress, N/mm²
 σ₁ | σ₂ | σ₃ = principal stresses, largest to smallest
 τ_y = shear stress at which the material yields
 d = bolt diameter
@@ -472,6 +498,7 @@ n = number of coils
 W = load on the spring
 δ = how far the spring stretches
 ## 5.9
+d = diameter of the shaft, mm
 σ = stress at the edge
 P = the load
 A = area of the section
@@ -483,6 +510,7 @@ T = twisting moment
 M_e = the pure bending moment that would do the same damage
 T_e = the pure twisting moment that would do the same damage
 ## 5.10
+d = a very small change of what follows
 EI = flexural rigidity: Young's modulus times second moment of area
 E = Young's modulus
 I = second moment of area
@@ -496,6 +524,9 @@ W = point load
 w = load per metre
 L = span
 ## 5.11
+D = width of the column in the direction of e, mm
+e = how far off the middle the load may be, mm
+P = the load at which the column fails, when crushing and buckling are both counted, kN
 P_E = Euler load: the load at which a perfect column buckles
 E = Young's modulus
 I = second moment of area, always the smaller one
@@ -512,6 +543,9 @@ P_c = crushing load
 α = Rankine's constant for the material
 A = area of the section
 ## 5.12
+E = modulus of elasticity: how stiff the material is, N/mm²
+μ = Poisson's ratio: how much a thing gets thinner, compared with how much it gets longer
+εl = strain along the length of the tank
 p = pressure inside, N/mm²
 d = inside diameter
 L = length of pipe considered
@@ -531,6 +565,7 @@ r = number of support reactions
 j = number of joints
 r_r = number of releases, such as internal hinges
 ## 6.2
+B | C = names of joints
 V = vertical reaction
 H = horizontal thrust at the base
 w = load per metre, kN/m
@@ -574,6 +609,12 @@ I = second moment of area
 Δ = settlement: how far the support sinks
 UDL = uniformly distributed load
 ## 6.5
+FEM = fixed end moment: the moment at the end of a beam whose ends can't turn at all
+I = moment of inertia: how well the shape of the section resists bending
+E = modulus of elasticity: how stiff the material is
+A | C = names of supports
+BC = the part of the beam from B to C
+AB = the part of the beam from A to B
 k_BA | k_BC = stiffness of each member at joint B
 EI = flexural rigidity
 DF = distribution factor: each member's share of the moment
@@ -587,6 +628,7 @@ FEM_AB | FEM_BA = fixed-end moment: the moment there if both ends were clamped
 ψ = that movement divided by the length
 L = length of the member
 ## 6.6
+B | C = names of joints
 EI = flexural rigidity
 L = length of the member
 A = area of the bar
@@ -600,6 +642,8 @@ F = list of loads at the joints
 M_A | M_B | M_C = moments at A, B and C
 v₁ | v₂ | θ₁ | θ₂ = movement and rotation of each end
 ## 6.7
+RA = upward push of the support at A, kN
+C = the point of the beam that you're looking at
 M = bending moment at C
 V = shear force at C
 a = distance of C from the left support
@@ -621,6 +665,7 @@ d = sag of the cable
 V = vertical reaction at the support
 T_max = largest tension in the cable, at the support
 ## 6.9
+f = natural frequency: how often it swings by itself in a second, Hz
 r = forcing frequency divided by natural frequency
 DMF = dynamic magnification factor: how many times bigger the movement is than under a steady load
 ζ = damping ratio
@@ -647,6 +692,7 @@ P_a = total push on each metre of wall, kN
 γ = unit weight of the soil, kN/m³
 H = height of the wall, m
 ## 7.2
+φ = friction angle of the soil
 q_d = ultimate bearing capacity: pressure at which the soil fails, kPa
 c = cohesion
 N_c | N_q | N_γ = bearing capacity factors, read from a table for the friction angle
@@ -670,6 +716,10 @@ s = spacing between piles
 θ = the angle whose tangent is d/s, in degrees
 η = group efficiency: how much of the single-pile capacity each pile keeps
 ## 7.4
+H = height of the slope, m
+γ = weight of one cubic metre of the soil, kN/m³
+Sn = stability number, read from a chart
+x = sideways distance from the centre of the slip circle to the weight, m
 F = factor of safety against sliding
 c_u = undrained strength of the clay, kPa
 L_a = length of the slip arc, m
@@ -736,6 +786,8 @@ w_x = share of the load carried by the short span
 l_x | l_y = short span and long span
 M_x | M_y = moments in the short and long directions
 ## 8.5
+α = a power between 1 and 2 that depends on how much load the column carries
+e = how far off the middle the load may be, mm
 φ = diameter of the main bars
 l_ex = effective length of the column
 D = depth of the column
@@ -749,6 +801,7 @@ M_ux1 | M_uy1 = the most the column could take in each direction alone
 α_n = exponent that depends on how heavily the column is loaded
 P_uz = strength in pure compression
 ## 8.6
+τ = shear stress, N/mm²
 q_u = factored upward pressure of the soil
 M_u = factored moment at the column face
 d = effective depth
@@ -794,6 +847,7 @@ M = bending moment from the loads
 w = upward load the curved cable gives
 L = span
 ## 8.11
+T = the time that the building takes for one swing, s
 A_h = share of the building's weight that acts sideways
 Z = zone factor: how strong earthquakes are there
 I = importance factor
@@ -891,6 +945,8 @@ d = economical depth of the girder
 M = bending moment
 k = depth of the web divided by its thickness
 ## 9.7
+k1 | k2 | k3 | k4 = factors for the importance of the building, the height and surroundings, the hills, and cyclones
+Vb = basic wind speed for the region, m/s
 V_z = design wind speed at that height, m/s
 V_b = basic wind speed for the place, from the map
 k₁ = factor for the life of the building
@@ -901,6 +957,8 @@ p_z = wind pressure, N/m²
 p_d = design wind pressure
 K_d | K_a | K_c = factors for wind direction, area and combined effects
 ## 9.8
+w = load on every metre at which the beam collapses, kN/m
+W = one load in the middle at which the beam collapses, kN
 λ = load factor: how many times the working load causes collapse
 θ = small rotation given to the mechanism
 M_p = plastic moment: the most the section can take
@@ -932,6 +990,8 @@ I = second moment of the waterline area
 V = volume of water pushed aside
 BG = distance from the centre of buoyancy to the centre of gravity
 ## 10.3
+V₁ | V₂ = speed of the water at the first and at the second place, m/s
+A₁ | A₂ = area of the pipe at the first and at the second place, m²
 u | v | w = velocity in the x, y and z directions
 x | y | z = position
 a = acceleration
@@ -944,6 +1004,9 @@ V = velocity
 t = time
 ψ₁ | ψ₂ = stream function on two streamlines
 ## 10.4
+V₁ | V₂ = speed of the water before and after, m/s
+F = the force that the water feels, N
+θ = the angle of the notch
 p = pressure
 ρ = density of water
 V = velocity
@@ -993,6 +1056,8 @@ K = bulk modulus of water
 E = Young's modulus of the pipe
 t = wall thickness
 ## 10.7
+A = area of the hull that touches the water, m²
+ρ = density of the water, 1000 kg/m³
 δ = thickness of the boundary layer
 x = distance from the front edge
 Re_x = Reynolds number at distance x
@@ -1009,6 +1074,8 @@ G = specific gravity of the grain
 d = grain diameter
 ν = kinematic viscosity
 ## 10.8
+S1 = slope of the energy line
+R1 | R2 = hydraulic radius at the first and the second place, m
 V = average velocity, m/s
 n = Manning's roughness: bigger for rougher channels
 R = hydraulic radius: flow area divided by wetted perimeter
@@ -1152,6 +1219,8 @@ d_w = depth of water to add
 B = base period: days from first to last watering
 D = duty: hectares that 1 m³/s can irrigate
 ## 11.8
+Q1 = the flow, under a sixth root
+f5 = silt factor, to the fifth power
 τ₀ = drag of the water on each square metre of the bed
 γ_s = unit weight of the grains
 γ = unit weight of water
@@ -1232,6 +1301,8 @@ q | Q = flow when part full and when full
 v = velocity when part full
 D = diameter of the sewer
 ## 12.6
+C = the temperature in degrees Celsius
+COD = chemical oxygen demand: oxygen used when a strong chemical burns everything
 BOD_t = oxygen used in t days, mg/L
 BOD₅ = oxygen used in 5 days, mg/L
 BOD = biochemical oxygen demand
@@ -1248,6 +1319,8 @@ T = temperature, °C
 θ = temperature factor, 1.047
 e = 2.718, the base of natural logarithms
 ## 12.7
+L = BOD that's still left in the water, mg/L
+BOD = biochemical oxygen demand: oxygen that bacteria use up, mg/L
 t_c = time at which the oxygen is lowest, days
 D_c = oxygen deficit at that time
 k_d = rate at which bacteria use oxygen
@@ -1284,6 +1357,7 @@ H = effective height of the chimney
 ## 13.1
 L = length of road needed
 ## 13.2
+L = length of the vehicle from axle to axle, m
 e = superelevation: how much the road is banked
 f = sideways friction between tyre and road
 V = speed, km/h
@@ -1295,6 +1369,7 @@ t = reaction time, s
 n = slope of the road, %; for widening, number of lanes
 l = wheelbase of the longest vehicle, m
 ## 13.3
+GmbPs = density of the pressed sample (Gmb) times the share of stone in it (Ps)
 V_a = air voids, %
 G_mm = specific gravity of the mix if it had no air
 G_mb = specific gravity of the compacted mix
@@ -1331,6 +1406,7 @@ k = modulus of subgrade reaction: how springy the ground is
 L = slab length
 f = friction between slab and base
 ## 13.6
+C = length of one whole round of the traffic light, s
 v = speed
 v_f = free speed: speed on an empty road
 k = density: vehicles per km
@@ -1370,11 +1446,12 @@ T_m = monthly average of the daily maximum temperature
 ## 14.1
 WBS = work breakdown structure
 ## 14.2
+z = how many spreads (σ) the promised date lies beyond the middle
 EF = earliest finish
 TF = total float: how long it can slip without delaying the project
 FF = free float: how long it can slip without delaying the next activity
 IF = independent float
-A | B | C | D | E | F = the activities
+A | B | C | D | E | F = names of the pieces of work
 t_e = expected time
 t_o | t_m | t_p = shortest, most likely and longest time
 σ = standard deviation
@@ -1392,6 +1469,9 @@ EPC = engineering, procurement and construction: one company designs and builds 
 BOT = build, operate, transfer: a company builds it, runs it for some years, then hands it over
 PPP = public–private partnership
 ## 14.7
+c = the number of faults in one piece
+p = the share of bad pieces
+R = range: the best result minus the worst
 x̿ = average of all the sample averages
 x̄ = average of a sample
 R̄ = average range of the samples
@@ -1427,6 +1507,12 @@ BAC = budget at completion
 ## 15.2
 OSI = Open Systems Interconnection, a standard seven-layer model
 ## 15.4
+y′ = how fast y changes
+eˣ = the number e (2.718) to the power x
+kL = the rate k times L
+dL = a very small change of L
+L₀ = the dirt at the beginning
+L = the dirt that's still left
 λ = eigenvalue
 det = determinant
 h = step size
@@ -1435,7 +1521,6 @@ x | y = the variables
 e = 2.718, the base of natural logarithms
 ## 15.5
 x | y = the two speeds
-## 16.1
 K = frequency factor; in flood routing, the travel time through the reach, h
 T = return period, years
 x = weighting between inflow and outflow
@@ -1450,4 +1535,6 @@ O₁ | O₂ = outflow at the start and end of the time step
 K_t = water missing so far, at the end of this month
 D = what the town uses in a month
 Q = what the river brings in a month
+## 16.1
+K = how many standard deviations (σ) the flood lies above the average
 `;

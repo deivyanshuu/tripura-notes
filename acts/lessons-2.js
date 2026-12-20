@@ -377,7 +377,7 @@ NAGAR.lesson(2,9,[
 ["h",`How do the lines survive the digging?`],
 ["d",`When the trench is dug, the pegs at the corners are gone. How does anyone find the line again?`],
 ["v",`You put the marks outside. Drive in boards about 1 to 2 m beyond the trench, at each end of every wall, and cut a notch where the line passes. Whenever you need it, stretch a string from notch to notch.`],
-["g",FIG.profiles,`Boards outside the trenches keep the lines while the digging goes on.`],
+["g",FIG.boards,`Boards outside the trenches keep the lines while the digging goes on.`],
 ["d",`And I can take the string away while they dig, and put it back exactly. I can also mark the width of the trench and of the wall on the same board.`],
 ["v",`And the height. The top of the boards can all be set to one level, so that you measure down from them.`],
 ["h",`How is a bridge set out?`],
