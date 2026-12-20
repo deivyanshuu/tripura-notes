@@ -25,6 +25,8 @@ F = any one of the forces
 F_x | F_y = the parts of a force along x and along y
 θ_R = direction of the resultant, measured from the x-axis
 ## 1.2
+O = the point about which you take the moment
+a = distance between the two forces of the couple, m
 M = moment: the turning effect of a force, N·m
 F = the force, N
 d = perpendicular distance from the turning point to the line of the force, m
@@ -46,6 +48,10 @@ m = mass, kg
 m₁ | m₂ = the two masses, kg
 a = acceleration, m/s²
 ## 1.4
+L = length of the ladder
+R = push of the wall on the ladder
+α = slope angle
+W = weight
 F = friction force, N
 N = normal reaction: how hard the two surfaces press together, N
 μ = coefficient of friction
@@ -59,6 +65,8 @@ T₁ = tension on the tight (heavy) side of the rope
 T₂ = tension on the slack side, the side you hold
 e = 2.718, the base of natural logarithms
 ## 1.5
+ΔM = change in bending moment
+ΔV = change in shear force
 N = axial force: push or pull along the beam
 V = shear force at the cut, kN
 M = bending moment at the cut, kN·m
@@ -71,6 +79,7 @@ L = span, m
 R_A = reaction at support A
 M₀ = moment applied directly to the beam (a couple)
 ## 1.6
+F = force in the member that is cut, kN
 m = number of members
 j = number of joints
 r = number of support reactions
@@ -131,6 +140,7 @@ L = length of the pendulum, m
 a = acceleration
 b = the constant in a = −bx
 ## 2.1
+C_h = correction for slope
 h = height difference between the two ends of the tape
 L = length measured, m
 C_t = correction for temperature
@@ -148,6 +158,7 @@ w = weight of the tape per metre, N/m
 ## 2.2
 E | W = east and west declination
 ## 2.3
+n = number of sides
 L = latitude: how far north a line goes
 D = departure: how far east a line goes
 l = length of the line
@@ -266,6 +277,7 @@ i_c = critical gradient, about 1
 k_x | k_z = permeability sideways and up-and-down
 k′ = the single permeability to use in the redrawn net
 ## 3.6
+R = radius of the circular load
 σ_z = vertical stress added at depth z, kPa
 Q = point load at the surface, kN
 z = depth below the surface, m
@@ -298,6 +310,7 @@ k = permeability
 NC = normally consolidated: never loaded more than it is now
 OC = overconsolidated: once carried more than it does now
 ## 3.8
+τ = shear strength: the sliding stress the soil can resist
 τ_f = shear strength: shear stress at which the soil fails, kPa
 c′ = effective cohesion, kPa
 σ′ = effective stress pressing on the failure plane, kPa
@@ -353,6 +366,7 @@ W = weight as received
 W_d = weight after oven drying
 FSP = fibre saturation point: cell walls full of water, cavities empty
 ## 4.8
+d = diameter of the bar, mm
 Fe250 | Fe415 | Fe500 | Fe550 = steel grades; the number is the yield stress in N/mm²
 HYSD = high yield strength deformed bars
 TMT = thermo-mechanically treated bars
