@@ -58,7 +58,7 @@ NAGAR.lesson(1,2,[
 ["b",`M = 50 × sin 30° × 2 = 50 N·m`],
 ["v",`You may split any slanted force into two parts like this, find the moment of each, and add them. The answer is the same as the moment of the whole force. This is Varignon's theorem.`],
 ["h",`Who carries more?`],
-["d",`Two labourers carry a bag on a pole between them. The bag slides towards one of them, and he complains. Can I calculate how much each one carries?`],
+["d",`Two labourers carry a bag on a pole between them. The bag slides towards one of them, who complains. Can I calculate how much each one carries?`],
 ["v",`Yes. Say the pole is 3 m long and the bag weighs 600 N and hangs 1 m from the person in front. Look at the turning effect about the front person's shoulder. The bag tries to turn the pole down, and the person behind holds it up.`],
 ["b",`RB × 3 = 600 × 1 → RB = 200 N`],
 ["b",`RA = 600 − 200 = 400 N`],
