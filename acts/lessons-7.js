@@ -181,7 +181,7 @@ NAGAR.lesson(7,4,[
 ["d",`For this canal, the simplest cure would be to empty it slowly. Over two weeks, not in one day.`],
 ["v",`It costs nothing. Then make the slope flatter, roll the soil in layers, and put a drain inside. And plant grass. Its roots hold the surface, and it uses up some of the water.`],
 ["d",`How much safety is enough?`],
-["v",`About 1.5 for the long term, and 1.2 to 1.3 for the short dangerous moments. If people live below, take more.`]
+["v",`For earth dams, IS 7894 asks for 1.5 with water seeping steadily, and 1.3 when the water is let out suddenly. If people live below, take more.`]
 ]);
 NAGAR.scene(7,4,{
 talk:[

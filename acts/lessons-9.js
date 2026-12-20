@@ -238,7 +238,9 @@ why:[`The pressed flange is the one that wants to bend out. If it's held, the be
 NAGAR.lesson(9,6,[
 ["h",`Which forces come from moving?`],
 ["g",FIG.crane,`A travelling crane on its two girders, and the forces it brings.`],
-["v",`The code gives simple shares. For an electric crane, add 25 % to the wheel loads for the impact. Sideways, take 10 % of the trolley and its load. Along the girder, 5 % of the wheel loads.`],
+["v",`The code gives simple shares. For an electric crane, add 25 % to the wheel loads for the impact. Sideways, take 5 % of the trolley and its load, all on one rail. Along the girder, 5 % of the wheel loads.`],
+["d",`In class I wrote down 10 % for the sideways push.`],
+["v",`Many books use 10 % for every electric crane. IS 875 gives 10 % only for cranes whose trolley has a stiff mast, as in steel mills. In an exam, use the figure in the question.`],
 ["h",`How heavy is one wheel?`],
 ["v",`The load is 100 kN, the trolley 30, and the bridge of the crane 150. It spans 12 m. The trolley can come as close as 1 m to the girder.`],
 ["d",`Then that's the worst place. Nearly all of the trolley's weight goes to this side.`],
@@ -249,7 +251,7 @@ NAGAR.lesson(9,6,[
 ["b",`M = W (L − a/2)²/(2L) = 121.4 × (6 − 1.5)²/12 = 205 kN·m`],
 ["d",`One wheel in the middle gives 121.4 × 6/4 = 182. So this is 12 % worse.`],
 ["h",`And the sideways push?`],
-["b",`10 % of 130 = 13 kN, shared by four wheels: 3.25 kN each`],
+["b",`5 % of 130 = 6.5 kN on one rail, shared by its two wheels: 3.25 kN each`],
 ["b",`sideways moment: 205 × 3.25/121.4 = 5.5 kN·m`],
 ["d",`That's very little compared with 205. Can I forget it?`],
 ["v",`Compare it with the strength. Sideways, the girder is weak, and the push acts on the rail, at the very top. So only the top flange resists it. In this girder, the small sideways moment makes nearly as much extra stress as you'd save by leaving out the impact.`],
@@ -277,10 +279,10 @@ talk:[
 ["d",`So the movement itself is a load?`],
 ["v",`Yes, several. When it rolls over a gap in the rail, it hits. When the trolley stops, it pushes sideways. When the crane stops, it pushes along the girder. Let's add them up.`]
 ],
-feeling:`<p>A crane that moves is heavier than one that stands still. Add 25 % for impact, 10 % sideways and 5 % along the girder. The worst position is when one wheel and the centre of both are equally far from the middle. Repeated loading makes small cracks grow, even at low stress. So keep the stress low, make smooth welds and look for cracks.</p>`,
+feeling:`<p>A crane that moves is heavier than one that stands still. Add 25 % for impact, 5 % sideways and 5 % along the girder. The worst position is when one wheel and the centre of both are equally far from the middle. Repeated loading makes small cracks grow, even at low stress. So keep the stress low, make smooth welds and look for cracks.</p>`,
 voice:{who:`The crane girder speaks`,text:`<p>They weighed the crane, they weighed the load,<br>and wrote it down, and said, "She'll do."<br>But every day along my road<br>it stopped, it swung, it hit me too.</p><p>A million times, and each one small.<br>No single one was more than fair.<br>A crack begins with nothing at all.<br>So come and look, and find it there.</p>`},
 mistakes:[`The worst position isn't the one where both wheels are equally far from the middle.`],
-why:[`The wheels hit at the joints of the rail, and so the wheel loads are increased by a quarter.`,`When the trolley stops, it pushes sideways with a tenth of its weight and load.`,`Then the moment under that load is the largest one that can occur.`,`There a large force goes into a thin web, so it needs a plate to help it.`,`The crane pushes sideways at the top, and a channel there makes the flange stiffer sideways.`,`The web pulls like a cloth between the stiffeners, so it can carry more after it has buckled.`]
+why:[`The wheels hit at the joints of the rail, and so the wheel loads are increased by a quarter.`,`When the trolley stops, it pushes sideways. IS 875 takes 5 % of its weight and load for this, on one rail, and 10 % if the trolley has a stiff mast.`,`Then the moment under that load is the largest one that can occur.`,`There a large force goes into a thin web, so it needs a plate to help it.`,`The crane pushes sideways at the top, and a channel there makes the flange stiffer sideways.`,`The web pulls like a cloth between the stiffeners, so it can carry more after it has buckled.`]
 });
 NAGAR.lesson(9,7,[
 ["h",`How strong is the wind?`],
