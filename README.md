@@ -16,5 +16,6 @@ Then open http://localhost:8765.
 
 ## Sources and credits
 
+- Past GATE questions are restated in simpler words from the official question papers and answer keys of 2022 to 2026, published at https://gate2026.iitg.ac.in/download.html. The worked solutions are our own. The years on ESE questions come from a coaching question bank and were not checked against UPSC papers.
 - Compiled from class notes and practice sheets, with IS code clauses quoted or summarised as labelled on each page. Always check against the current edition of a code before using it in design.
 - Photographs come from Wikimedia Commons. Each one's author and licence are shown beside it and listed in `data/photos.js`; those licences apply to the photographs.

@@ -201,7 +201,8 @@ ${part("Worked examples",Q.solved&&solvedHTML(Q.solved))}
 ${part("In Tripura: engineering practice",Q.apply)}
 ${part("The code says",code)}
 ${part("What is really happening",Q.stops&&`<p class="aside">${Q.stops}</p>`)}
-${part("Practice",Q.practice&&`<p class="small">Levels: Basic · ESE Prelims · ESE Mains. No question here carries a previous-year label unless its year is verified.</p><div class="quiz">${quizHTML(Q.practice,k)}</div>`)}
+${part("Practice",Q.practice&&`<p class="small">Levels: Basic · ESE Prelims · ESE Mains. These are written for practice; real exam questions follow below where there are any.</p><div class="quiz">${quizHTML(Q.practice,k)}</div>`)}
+${part("Past exam questions",N.past&&N.past(k))}
 ${part("Remember",Q.remember&&`<ul class="remember">${Q.remember.map(r=>`<li>${r}</li>`).join("")}</ul>`)}
 ${part("In the town",ending+devAt(`Act ${n}.${qi}:`))}
 ${part("Sources",Q.sources&&`<ul class="srcs">${Q.sources.map(r=>`<li>${r}</li>`).join("")}</ul>`)}
@@ -238,7 +239,7 @@ ${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}"
 
 /* ---------- router ---------- */
 function route(){const h=location.hash.slice(1),m=/^act(\d+)(?:-q(\d+))?$/.exec(h);
- if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(h==="marks")marksPage();else home();
+ if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(h==="past"){setNav("past");N.pastPage(ACTS.map(a=>a.t))}else if(h==="marks")marksPage();else home();
  const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" · ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.notes.page()}
 N.boot=()=>{if(LS.get("nagar-noacc",false))document.documentElement.classList.add("noacc");addEventListener("hashchange",route);route();
  const tb=$("theme");const th=LS.get("nagar-theme",null);if(th)document.documentElement.dataset.theme=th;

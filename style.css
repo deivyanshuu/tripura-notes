@@ -434,3 +434,28 @@ footer{padding-bottom:calc(var(--s7) + 56px)}
 .thfig svg{height:auto;touch-action:pan-y;max-width:620px}.gd{cursor:grab;touch-action:none}.gd:focus{outline:none}.gd:focus-visible circle:nth-child(2){stroke:var(--ink);stroke-width:3}
 /* a long result in a simulation wraps instead of widening the page */
 .readout b{white-space:normal;text-align:right}
+
+/* past exam questions */
+.pq{padding:var(--s5) 0;border-top:1px solid var(--rule)}
+.pq>p{margin:0}
+.pq .pqh{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s4);margin-bottom:var(--s2);font:400 13px/1.4 var(--sans);color:var(--ink3)}
+.pqh b{font-weight:600;color:var(--ink)}
+.pq .lfig{margin:var(--s4) 0}
+.pq .opts button i{font-style:normal}
+.pq .opts button[aria-pressed=true]{border-color:var(--ink);background:var(--tint)}
+.pq .opts button:disabled{cursor:default;color:var(--ink)}
+.pq .opts button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--paper))}
+.pq .opts button.no{border-color:var(--red)}
+.pqc{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s4);margin-top:var(--s4);font:400 14px/1.4 var(--sans)}
+.pqc input{font:400 16px/1 var(--mono);padding:11px 12px;margin-left:var(--s2);width:9em;color:var(--ink);background:var(--paper);border:1px solid var(--rule2);border-radius:2px}
+.pql{font:400 14px/1 var(--sans);color:var(--ink2);background:none;border:0;padding:12px 0;min-height:44px;text-decoration:underline;text-decoration-color:var(--rule2);text-underline-offset:3px;cursor:pointer}
+.pql:hover{text-decoration-color:var(--red)}
+.pqa{margin-top:var(--s4);padding-left:var(--s4);border-left:2px solid var(--rule2);font-size:17px}
+.pqa[data-s=right]{border-color:var(--ok)}.pqa[data-s=wrong]{border-color:var(--red)}
+.pqa .pqv{margin:0 0 var(--s2);font:400 15px/1.45 var(--sans)}
+.pqa ol{margin:0 0 var(--s4);padding-left:1.3em}.pqa li{margin:0 0 var(--s1)}
+.pqf{display:flex;flex-wrap:wrap;gap:var(--s4);margin:var(--s5) 0}
+.pqf label{display:grid;gap:var(--s1);font:400 13px/1.3 var(--sans);color:var(--ink3);max-width:100%}
+.pqf select{font:400 16px/1.2 var(--sans);min-height:44px;max-width:100%;padding:0 var(--s3);color:var(--ink);background:var(--paper);border:1px solid var(--rule2);border-radius:2px}
+#pqmore{margin-top:var(--s5)}
+@media print{.pqc,.pqf,#pqmore{display:none}}

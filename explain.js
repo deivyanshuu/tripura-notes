@@ -56,7 +56,7 @@ const TERM=new RegExp("(?<![\\p{L}\\p{N}-])("+forms.sort((a,b)=>b.length-a.lengt
 /* words that mean something else outside their own subject are linked only in these acts */
 const ONLY={};"cover:4,8 bond:4,8 float:14 head:3,10,11,12 heel:7,8,11 toe:7,8,11,3 web:5,6,8,9 flange:5,8,9 pile:7 raft:3,7,8 tender:14 creep:4,8 dip:2 overhang:1,5,6 strike:2,13 fault:2,13 cant:13 yield:5,8,9 groyne:11 bleeding:4,13 regime:11,12 sleeper:13 inversion:12 crashing:14 couple:1,5 apron:10,11 seasoning:4 shrinkage:4,8,13 hardness:12 ballast:13 camber:13 hydration:4 slump:4 tension:1,5,6,7,8,9 truss:1,6,9 spur:11 header:4 stretcher:4 crest:10,11".split(" ").forEach(x=>{const [t,a]=x.split(":");ONLY[t]=a.split(",")});
 const odd=(t,s,i,act)=>(ONLY[t]&&!ONLY[t].includes(act))||/^ (?:of|up)\b/.test(s.slice(i))&&/^(?:pile|couple|yield)$/.test(t)||t==="cover"&&/covers$/i.test(s.slice(0,i))||t==="head"&&/^ discharge/.test(s.slice(i))||t==="ghat"&&/Western $/.test(s.slice(0,i-5));
-const NO="a,button,h1,h2,h3,h4,svg,.sim,.quiz,.board,.eq,.where,.f,.who,.dev,.srcs,.gl,figcaption b,.kicker,.sub,label,input";
+const NO="a,button,h1,h2,h3,h4,svg,.sim,.quiz,.pqa,.pqh,.pqc,.board,.eq,.where,.f,.who,.dev,.srcs,.gl,figcaption b,.kicker,.sub,label,input";
 function words(note,act){
  const areas=[...note.querySelectorAll(":scope > .walk,:scope > .part")],talk=[...note.querySelectorAll(":scope > .line")];
  const run=(roots)=>{const seen=new Set();roots.forEach(root=>{
