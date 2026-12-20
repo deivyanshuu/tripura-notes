@@ -61,9 +61,9 @@ NAGAR.lesson(12,2,[
 ["h",`How did the sickness get into the well?`],
 ["g",FIG.wellpit,`Dirty water from the pit reaches the well through the ground.`],
 ["d",`Through four metres of soil? I thought that the soil cleans the water.`],
-["v",`It does, if the water goes slowly through enough of it. Fine sand of 15 m or more holds back nearly all germs. But here it's 4 m, and the ground has cracks. After the first heavy rain, the pit was full and the water ran across in hours.`],
+["v",`It does, if the water goes slowly through enough of it. Many metres of fine sand hold back nearly all germs. But here it's 4 m, and the ground has cracks. After the first heavy rain, the pit was full and the water ran across in hours.`],
 ["d",`So it needs a distance, and a closed pit, and a wall around the well so that nothing runs in from the top.`],
-["v",`At least 15 m, and the pit on the lower side. And chlorine in the well until all that is done.`],
+["v",`At least 18 m, says the National Building Code, and the pit on the lower side. And chlorine in the well until all that is done.`],
 ["h",`What is hard water?`],
 ["d",`At my aunt's house, soap makes no foam, and there's a white crust in every kettle. Is that water unhealthy?`],
 ["v",`No, only a nuisance. It contains calcium and magnesium from the rock. To add up the two, we turn both into the same unit, as if it were all chalk.`],
@@ -74,7 +74,7 @@ NAGAR.lesson(12,2,[
 ["b",`alkalinity 150 → temporary 150 · permanent 198.8 − 150 = 48.8 mg/L`],
 ["h",`What else can be in water?`],
 ["d",`Are there poisons that come from the ground itself?`],
-["v",`Yes. Fluoride: a little is good for the teeth, but above 1.5 mg/L it stains them, and later it makes bones stiff and bent. Arsenic, in some parts of Bengal and Bihar. Nitrate from fertiliser, which is dangerous for babies. You can't see, smell or taste any of them.`],
+["v",`Yes. Fluoride: a little is good for the teeth, but too much stains them, and later it makes bones stiff and bent. It should stay below 1 mg/L, and 1.5 is the most that's allowed if there's no other source. Arsenic, in some parts of Bengal and Bihar. Nitrate from fertiliser, which is dangerous for babies. You can't see, smell or taste any of them.`],
 ["d",`So there are only two kinds of water. The kind that has been tested, and the kind that hasn't.`],
 ["v",`I couldn't say it better. IS 10500 gives the limits for all of them.`],
 ["h",`What can I see for myself?`],
@@ -88,7 +88,7 @@ talk:[
 ["d",`Then how can I ever know? I can't look for every disease.`],
 ["v",`No. But there's a clever way around that. You look for something else.`]
 ],
-feeling:`<p>Clear water isn't necessarily safe. We look for coliform bacteria, because they show that sewage has got in, and with it any disease can come. A well must be far from every pit, at least 15 m, and closed around the top. Hardness, fluoride, arsenic and nitrate come from the ground or the fields. Only a test can show them.</p>`,
+feeling:`<p>Clear water isn't necessarily safe. We look for coliform bacteria, because they show that sewage has got in, and with it any disease can come. A well must be far from every pit, at least 18 m, and closed around the top. Hardness, fluoride, arsenic and nitrate come from the ground or the fields. Only a test can show them.</p>`,
 voice:{who:`The market well speaks`,text:`<p>I'm cool, I'm clear, I taste so sweet,<br>you trusted what your eyes could see.<br>But from that pit, just thirteen feet<br>away, the rain brought death to me.</p><p>I did not know. I have no nose,<br>I give you what the ground lets through.<br>So test me, and where water flows,<br>keep every pit away from you.</p>`},
 why:[`They live in the gut of people and animals, so they can only come from sewage.`,`Everything is turned into chalk, so that calcium and magnesium can be added.`,`In a baby's body it turns into nitrite and stops the blood from carrying oxygen.`,`Carbonate would also colour the indicator. If there's no colour, only bicarbonate is left.`,`Several amounts of water are tested in tubes, and from the tubes with gas you estimate the number.`,`It's defined as the part that goes with the alkalinity, so it can't be more than that.`]
 });
@@ -217,9 +217,9 @@ NAGAR.lesson(12,5,[
 ["d",`A full pipe carries less than a nearly full one? Because the last bit of wall at the top holds it back more than it helps.`],
 ["v",`You can explain it yourself. But at a quarter full, the speed is only 70 %. That's why sand settles at night.`],
 ["h",`What are manholes for?`],
-["d",`Every 30 m or so there's a lid in the street. Couldn't there be fewer?`],
+["d",`Every 50 m or so there's a lid in the street. Couldn't there be fewer?`],
 ["p",`g-manhole`,`A manhole being built over a sewer.`],
-["v",`A person or a rod must be able to reach every bit of the pipe. So there's one at each bend, at each change of slope or size, and where pipes join. And never send anyone down without testing the air first. Every year people die in there, because a gas without smell has taken the place of the oxygen.`],
+["v",`A person or a rod must be able to reach every bit of the pipe. So there's one at each bend, at each change of slope or size, and where pipes join. On a straight street the building code wants one every 45 m for small pipes and every 90 m for large ones. And never send anyone down without testing the air first. Every year people die in there, because a gas without smell has taken the place of the oxygen.`],
 ["d",`Couldn't a machine do that work?`],
 ["v",`It can, and it must. The law forbids sending people in to clean.`],
 ["h",`What's the bent pipe under the sink for?`],
@@ -327,7 +327,7 @@ NAGAR.lesson(12,7,[
 ["v",`And there's a way without any air. In a closed tank, other bacteria turn the dirt into gas. It gives energy and doesn't use any. In warm India this works well. It's called UASB. But afterwards the water needs a second step with air.`],
 ["d",`And the gas could run the blowers for the second step.`],
 ["h",`And a house without a sewer?`],
-["v",`A septic tank. The heavy parts sink and slowly rot, and the water goes into the ground. It must be emptied every two or three years, and it must be far from every well.`],
+["v",`A septic tank. The heavy parts sink and slowly rot, and the water goes into the ground. IS 2470 wants it emptied every year, and a small one at least every two years. And it must be 18 m from every well.`],
 ["d",`In this town there is a plant. It was opened with speeches and flowers. And it has never run.`],
 ["v",`On paper, the river is clean. The fish can't read.`]
 ]);
