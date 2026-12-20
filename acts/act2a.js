@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act2_checks.py; QA: _build/curriculum/qa/act2.md */
 NAGAR.add(2,{
 prologue:`<p>Before anything in Tripura can be rebuilt, someone must know where things are and how high they stand. The town's old maps disagree; boundary walls were built on guesses; plinths were set below the flood line because nobody carried levels from a bench mark; a road curve was pegged by eye and the bus left it.</p>
-<p>Viśvakarmā hands Deivyanshuu a tape, a compass and a level. "Every structure begins as a line on the ground," he says. "Measure it truly, check it twice, and know how wrong you might be."</p>
+<p>Bhagavān Viśvakarmā hands Deivyanshuu a tape, a compass and a level. "Every structure begins as a line on the ground," He says. "Measure it truly, check it twice, and know how wrong you might be."</p>
 <p class="small" style="margin-top:24px">ESE Paper II "Surveying and Geology": distance, direction, traversing, levelling, contours, areas and volumes, tacheometry, plane tabling, photogrammetry and remote sensing, curves, setting out, and engineering geology. PW practice questions are used with their keys, each recomputed.</p>`
 });
 

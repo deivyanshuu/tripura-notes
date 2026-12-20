@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act7_checks.py; QA: _build/curriculum/qa/act7.md */
 NAGAR.add(7,{
 prologue:`<p>Act 3 taught Deivyanshuu to listen to the ground. Act 7 asks the question that follows: given this ground, what should each structure stand on, and what pushes against the walls that hold the ground back?</p>
-<p>Viśvakarmā takes Deivyanshuu up to the temple on the hill. Below it, the town's retaining wall leans outward. "When it was built," he says, "they held a pūjā here, and they never designed the drainage. Blessing does not drain a wall. Engineering does. Let us find out what pushed it."</p>
+<p>Bhagavān Viśvakarmā takes Deivyanshuu up to the temple on the hill. Below it, the town's retaining wall leans outward. "When it was built," He says, "they held a pūjā here, and they never designed the drainage. Blessing does not drain a wall. Engineering does. Let us find out what pushed it."</p>
 <p class="small" style="margin-top:24px">This act is ESE Paper II "Geo-technical Engineering" (earth pressure, foundation types and design criteria, bearing capacity, settlement, piles, slopes and embankments) and links to the RCC retaining walls and footings of Act 8.</p>`
 });
 

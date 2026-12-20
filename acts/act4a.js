@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act4_checks.py; QA: _build/curriculum/qa/act4.md */
 NAGAR.add(4,{
 prologue:`<p>Half of Tripura's failures began before any design: bricks that crumbled, cement that had set in its bags, sand full of silt, concrete never cured, timber eaten from within, steel rusted before it was laid. A town is only as good as what it is made of.</p>
-<p>Viśvakarmā takes Deivyanshuu to the brick kiln, the cement godown, the river sand pit and the batching yard. "Every material has a nature," he says. "Learn what it is good at, what harms it, and how to test it before you trust it."</p>
+<p>Bhagavān Viśvakarmā takes Deivyanshuu to the brick kiln, the cement godown, the river sand pit and the batching yard. "Every material has a nature," He says. "Learn what it is good at, what harms it, and how to test it before you trust it."</p>
 <p class="small" style="margin-top:24px">ESE Paper I "Building Materials" and general-studies "Material Science": stone, bricks, lime, cement, aggregates and admixtures, concrete and its tests, mix design, mortars, timber, metals, glass, polymers and paints, and the science of materials. IS 456 clauses on concrete are quoted from the page images; cement, aggregate and brick standards are not on disk and their values are given as in the PW notes.</p>`
 });
 

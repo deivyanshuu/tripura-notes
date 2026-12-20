@@ -137,7 +137,7 @@ apply:`<div class="apply">
 code:[],codeNote:`IS 2911 (Part 3, under-reamed piles) and IS 9451 (CNS layer) are not on disk; IS 2720 Part 40 (free swell) is not on disk.`,
 relief:"The school's east wing is underpinned and its doors close again; children walk back through the gate. The clinic's floor is relaid on a non-swelling cushion, and the first patients are seen.",
 blessing:"Bhūmi Devī, the earth: the ground accepts the load.",
-stops:`Soil has no spite; montmorillonite swells because water enters between its sheets. The respect Viśvakarmā asks for is engineering respect: measure the swell, and design for it.`,
+stops:`Soil has no spite; montmorillonite swells because water enters between its sheets. The respect Bhagavān Viśvakarmā asks for is engineering respect: measure the swell, and design for it.`,
 practice:[
 {level:"basic",q:"Vertical sand drains in a soft clay:",o:["Reduce the final settlement","Speed up consolidation","Increase the void ratio","Prevent swelling"],a:1,w:"They shorten the drainage path."},
 {level:"basic",q:"The free swell index of a soil whose 10 g sample occupies 18 cm³ in water and 10 cm³ in kerosene is:",o:["8 %","44 %","80 %","180 %"],a:2,w:"(18 − 10)/10."},

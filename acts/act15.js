@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act15_checks.py; QA: _build/curriculum/qa/act15.md */
 NAGAR.add(15,{
 prologue:`<p>Tripura is rising again. Its walls are drained, its water clean, its roads safe, its hall finished honestly. What remains is the engineer: the judgement that refuses a bribe, the knowledge that keeps up with new tools and new facts, the mathematics under every calculation, and the clear reasoning the public service examination asks for.</p>
-<p>Viśvakarmā and Deivyanshuu sit on the ghat where they first met. "Everything we built rested on two things," he says. "Knowing how, and choosing rightly. This act is about both."</p>
+<p>Bhagavān Viśvakarmā and Deivyanshuu sit on the ghat where they first met. "Everything we built rested on two things," He says. "Knowing how, and choosing rightly. This act is about both."</p>
 <p class="small" style="margin-top:24px">ESE Paper I general studies: engineering ethics, ICT, current issues, engineering mathematics and numerical analysis, and general aptitude. Current affairs change every year; this chapter gives the framework and asks you to verify dated facts against official sources before the exam.</p>`
 });
 

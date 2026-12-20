@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act12_checks.py; QA: _build/curriculum/qa/act12.md */
 NAGAR.add(12,{
 prologue:`<p>Before the floods emptied Tripura, sickness did its share. After a monsoon, cholera came from a well dug beside a soak pit; the treatment plant had long since stopped treating; the drains ran black into the river; the dump at the edge of town smouldered; the brick kilns filled the evening air.</p>
-<p>Viśvakarmā leads Deivyanshuu from the river intake through the plant to the taps, and from the drains back to the river. "A city is healthy when its water is clean going in and clean coming out," he says. "Engineering saved more lives than medicine ever did, with sand filters, chlorine and sewers."</p>
+<p>Bhagavān Viśvakarmā leads Deivyanshuu from the river intake through the plant to the taps, and from the drains back to the river. "A city is healthy when its water is clean going in and clean coming out," He says. "Engineering saved more lives than medicine ever did, with sand filters, chlorine and sewers."</p>
 <p class="small" style="margin-top:24px">ESE Paper II "Environmental Engineering": water supply, quality and treatment, distribution, sewerage, sewage characteristics and treatment, industrial effluents, solid waste, air and noise, ecology and climate. The CPHEEO manuals, IS 10500 and the pollution-control rules are not on disk as text; design values are labelled as typical or as given in the PW notes.</p>`
 });
 

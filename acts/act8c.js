@@ -137,6 +137,6 @@ practice:[
 remember:["Ah = (Z/2)(I/R)(Sa/g); VB = AhW ≥ minimum.","Z 0.10/0.16/0.24/0.36; I 1.5/1.2/1.0; R 3/5.","Ta = 0.075h^0.75 (RC frame); 0.09h/√d (infilled).","Qi ∝ Wihi².","Drift ≤ 0.004h.","Soft storey, short column, torsion: avoid.","IS 13920: strong column–weak beam 1.4; 135° hooks."],
 formulas:[["Design coefficient","Ah = (Z/2)(I/R)(Sa/g)"],["Base shear","VB = AhW"],["Storey force","Qi = VBWihi²/ΣWjhj²"],["Period","Ta = 0.075h^0.75"]],
 relief:"The market hall's beam is plated and its columns jacketed with close ties; the cinema beam is stitched; the verandahs and the balcony are recast with steel where the tension is; the temple wall stands drained; the tank on the hill holds its water. On the first market morning, without a word, a woman sets out tomatoes under the mended roof, and the stalls fill around her.",
-blessing:"Viśvakarmā, maker of all: what is built in right order stands.",
+blessing:"Bhagavān Viśvakarmā, maker of all: what is built in right order stands.",
 sources:["Companion guide: IS 1893 (Part 1):2016 summary (Tables 3, 5–10), IS 13920:2016 summary","PW · RCC · Miscellaneous 07 (earthquake design) (class notes)","Numbers in qa/act8_checks.py"]
 });

@@ -1,9 +1,9 @@
-/* Tripura: router, rendering, highlights, progress, formula sheet. Content lives in acts/*.js */
+/* Tripura: router, rendering, progress, formula sheet. Content lives in acts/*.js */
 (()=>{
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const LS={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const WHO={d:"Deivyanshuu",v:"Viśvakarmā"};
+const WHO={d:"Deivyanshuu",v:"Bhagavān Viśvakarmā"};
 const WHYL={"corruption":"corruption","poor engineering":"poor engineering","poor planning":"poor planning","bad materials":"bad materials","climate change":"climate change"};
 
 /* the approved acts (curriculum/blueprint.md §1); planned chapter titles come from data/plan.js */
@@ -31,7 +31,10 @@ const N=window.NAGAR={acts:{},sims:{},
  add(a,meta){N.acts[a]=Object.assign(N.acts[a]||{qs:[]},meta)},
  q(a,obj){(N.acts[a]||(N.acts[a]={qs:[]})).qs.push(obj)},
  sim(name,fn){N.sims[name]=fn},
- lessons:{},lesson(a,q,lines){N.lessons[a+"."+q]=lines}};
+ lessons:{},lesson(a,q,lines){N.lessons[a+"."+q]=lines},
+ /* story text kept beside the lessons; it replaces the same parts of the chapter */
+ scene(a,q,o){const c=N.acts[a]&&N.acts[a].qs[q-1];if(!c)return;const {why,mistakes,...r}=o;Object.assign(c,r);
+  (why||[]).forEach((t,i)=>{if(t!=="-"&&c.practice[i])c.practice[i].w=t});(mistakes||[]).forEach((t,i)=>{if(t!=="-"&&c.solved[i])c.solved[i].mistakes=t})}};
 
 /* ---------- shared bits ---------- */
 const view=()=>$("view");
@@ -143,6 +146,8 @@ ${n===1?devAt("Prologue"):""}
 }
 
 /* ---------- question page ---------- */
+const credit=P=>`Photo: <a href="${P.page}">${P.title}</a>, ${P.author}, ${P.licUrl?`<a href="${P.licUrl}">${P.lic}</a>`:P.lic}, via Wikimedia Commons.`;
+const photo=(k,cap)=>{const P=window.NAGAR_PHOTOS&&NAGAR_PHOTOS[k];return P?`<figure class="lfig lpic"><img src="${P.src}" alt="${esc(P.shows)}" loading="lazy"><figcaption>${cap||P.shows} <span class="cr">${credit(P)}</span></figcaption></figure>`:""};
 const part=(h,body)=>body?`<div class="part"><h3>${h}</h3>${body}</div>`:"";
 const LVL={basic:"Basic",pre:"ESE Prelims",main:"ESE Mains"};
 const lvl=l=>l?`<span class="lvl lvl-${l}">${LVL[l]||l}</span>`:"";
@@ -164,11 +169,14 @@ function qPage(n,qi){
  LS.set("nagar-last",{a:n,q:qi});
  const PH=Q.walk&&Q.walk.photo&&window.NAGAR_PHOTOS?NAGAR_PHOTOS[Q.walk.photo]:null;
  const DD=!PH&&window.DIA?DIA[`${n}.${qi}`]:null;
- const walk=Q.walk?`<figure class="walk${PH?" hasphoto":DD?" hasdia":""}"><div class="wfig">${PH?`<img src="${PH.src}" alt="${esc(PH.shows)}" loading="lazy">`:DD?DG.svg(DD.svg):(window.SKETCH?SKETCH(Q.walk.sk):"")}</div><figcaption><span class="wk">On the walk · ${Q.walk.place}</span><span>${Q.walk.sees}</span>${Q.walk.why&&Q.walk.why.length?`<span class="whyt">Why it failed: ${Q.walk.why.map(w=>`<b>${WHYL[w]||w}</b>`).join(" ")}</span>`:""}${PH?`<span class="pnote"><b>Real example:</b> ${PH.shows} Photo: <a href="${PH.page}">${PH.title}</a>, ${PH.author}, ${PH.licUrl?`<a href="${PH.licUrl}">${PH.lic}</a>`:PH.lic}, via Wikimedia Commons.</span>`:DD?`<span class="pnote"><b>Diagram:</b> ${DD.cap}</span>`:`<span class="pnote">Drawing for now; a photograph of a real failure of this kind will replace it.</span>`}</figcaption></figure>`:"";
+ const walk=Q.walk?`<figure class="walk${PH?" hasphoto":DD?" hasdia":""}"><div class="wfig">${PH?`<img src="${PH.src}" alt="${esc(PH.shows)}" loading="lazy">`:DD?DG.svg(DD.svg):(window.SKETCH?SKETCH(Q.walk.sk):"")}</div><figcaption><span class="wk">On the walk · ${Q.walk.place}</span><span>${Q.walk.sees}</span>${Q.walk.why&&Q.walk.why.length?`<span class="whyt">Why it failed: ${Q.walk.why.map(w=>`<b>${WHYL[w]||w}</b>`).join(" ")}</span>`:""}${PH?`<span class="pnote"><b>Real example:</b> ${PH.shows} ${credit(PH)}</span>`:DD?`<span class="pnote"><b>Diagram:</b> ${DD.cap}</span>`:`<span class="pnote">Drawing for now; a photograph of a real failure of this kind will replace it.</span>`}</figcaption></figure>`:"";
  const ending=(Q.relief||Q.blessing)?`<div class="ending">${Q.relief?`<p><span class="tag rel">Relief</span>${Q.relief}</p>`:""}${Q.blessing?`<p><span class="tag bless">Blessing</span>${Q.blessing}</p>`:""}</div>`:"";
- const talk=Q.talk.map(([w,t])=>w==="n"?`<p class="line n">${t}</p>`:`<p class="line"><span class="who${w==="v"?" k":""}"${w==="v"?' title="Bhagavān Viśvakarmā"':""}>${WHO[w]}</span><span>${t}</span></p>`).join("");
+ /* n narration, d and v speakers, b formula, h heading, g figure; a speaker's name is not repeated while they keep talking */
+ const script=list=>{let last="";return list.map(([w,t,cap])=>{if(w==="b")return `<div class="board">${t}</div>`;if(w==="g")return `<figure class="lfig">${t}${cap?`<figcaption>${cap}</figcaption>`:""}</figure>`;if(w==="p")return photo(t,cap);if(w==="h"||w==="n"){last="";return w==="h"?`<h4>${t}</h4>`:`<p class="line n">${t}</p>`}
+  const same=last===w;last=w;return `<p class="line"><span class="who${w==="v"?" k":""}"${w==="v"?' title="Bhagavān Viśvakarmā"':""}>${same?"":WHO[w]}</span><span>${t}</span></p>`}).join("")};
+ const talk=script(Q.talk);
  const LL=N.lessons[n+"."+qi];
- const lesson=LL?`<div class="lesson">${LL.map(([w,t])=>w==="n"?`<p class="line n">${t}</p>`:w==="b"?`<div class="board">${t}</div>`:`<p class="line"><span class="who${w==="v"?" k":""}"${w==="v"?' title="Bhagavān Viśvakarmā"':""}>${WHO[w]}</span><span>${t}</span></p>`).join("")}</div>`:"";
+ const lesson=LL?`<div class="lesson">${script(LL)}</div>`:"";
  const voice=Q.voice?`<figure class="voice"><figcaption>${Q.voice.who}</figcaption><blockquote>${Q.voice.text}</blockquote></figure>`:"";
  const code=Q.code&&Q.code.length?Q.code.map(c=>`<div class="clause"><cite>${c.cite}${c.kind?` · <span class="kind">${KIND[c.kind]||c.kind}</span>`:""}</cite>${c.text}</div>`).join("")+(Q.codeNote?`<p>${Q.codeNote}</p>`:""):"";
  const sim=Q.sim?`<div class="sim" data-sim="${Q.sim.name}"></div>${Q.sim.cap?`<p class="small">${Q.sim.cap}</p>`:""}`:"";
@@ -184,25 +192,24 @@ ${Q.leads?`<div><dt>Leads to</dt><dd>${Q.leads}</dd></div>`:""}
 <h1>${Q.t}</h1><p class="sub">${Q.sub}</p>
 ${walk}
 ${talk}
-${part("Learning it with Viśvakarmā",lesson)}
-${part("The feeling",(Q.feeling||"")+voice)}
+${part("Bhagavān Śrī Viśvakarmā teaches",lesson)}
+${part("In short",(Q.feeling||"")+voice)}
 ${part("The theory",Q.theory)}
 ${part("Derivations",Q.deriv&&derivHTML(Q.deriv))}
 ${part(Q.sim?("Try it: "+Q.sim.title):"",sim)}
 ${part("Worked examples",Q.solved&&solvedHTML(Q.solved))}
 ${part("In Tripura: engineering practice",Q.apply)}
 ${part("The code says",code)}
-${part("Where the feeling stops",Q.stops&&`<p class="aside">${Q.stops}</p>`)}
+${part("What is really happening",Q.stops&&`<p class="aside">${Q.stops}</p>`)}
 ${part("Practice",Q.practice&&`<p class="small">Levels: Basic · ESE Prelims · ESE Mains. No question here carries a previous-year label unless its year is verified.</p><div class="quiz">${quizHTML(Q.practice,k)}</div>`)}
 ${part("Remember",Q.remember&&`<ul class="remember">${Q.remember.map(r=>`<li>${r}</li>`).join("")}</ul>`)}
 ${part("In the town",ending+devAt(`Act ${n}.${qi}:`))}
 ${part("Sources",Q.sources&&`<ul class="srcs">${Q.sources.map(r=>`<li>${r}</li>`).join("")}</ul>`)}
-<div class="done-row"><button class="btn" type="button" id="donebtn" aria-pressed="${!!d[k]}">${d[k]?"Understood ✓":"Mark as understood"}</button><span class="small">Select any sentence to highlight it. Highlights collect on <a href="#marks">one page</a>.</span></div>
+<div class="done-row"><button class="btn" type="button" id="donebtn" aria-pressed="${!!d[k]}">${d[k]?"Understood ✓":"Mark as understood"}</button><span class="small">Select any words to highlight them or add a note. Everything you save is on <a href="#marks">My notes</a>.</span></div>
 <nav class="pager" aria-label="Questions">${prev?`<a href="#act${n}-q${qi-1}"><small>Previous</small><span>${prev.t}</span></a>`:""}${next?`<a class="nx" href="#act${n}-q${qi+1}"><small>Next</small><span>${next.t}</span></a>`:ACTS[n]?`<a class="nx" href="#act${n+1}"><small>Next · ${actName(n+1)}</small><span>${ACTS[n].t}</span></a>`:`<a class="nx" href="#act${n}"><small>End of the notes</small><span>Back to the ${actName(n)}</span></a>`}</nav>
 </article></div></div>`;
  view().querySelectorAll("[data-sim]").forEach(el=>{const f=N.sims[el.dataset.sim];if(f)f(el)});
  $("donebtn").addEventListener("click",e=>{const m=doneMap();m[k]=!m[k];LS.set("nagar-done",m);e.currentTarget.setAttribute("aria-pressed",m[k]);e.currentTarget.textContent=m[k]?"Understood ✓":"Mark as understood";const a=document.querySelector(`.meta ol a[aria-current]`);if(a)a.classList.toggle("on",m[k])});
- applyMarks($("note"),k);
  scrollTo(0,0);
 }
 document.addEventListener("click",e=>{const b=e.target.closest(".q .opts button");if(!b)return;const box=b.closest(".q"),a=+box.dataset.a,j=+b.dataset.o;
@@ -217,22 +224,8 @@ N.mkSim=(el,{ctl,read,cap})=>{
  return {api,run(draw){const go=()=>{el.querySelectorAll("[data-i]").forEach(i=>V[i.dataset.i]=+i.value);if(svg.clientWidth<40||svg.clientHeight<40)return;draw(api,svg.clientWidth,svg.clientHeight)};el.querySelectorAll("[data-i]").forEach(i=>i.addEventListener("input",go));new ResizeObserver(go).observe(svg);setTimeout(go,50);}};
 };
 
-/* ---------- highlights ---------- */
-const HK="nagar-hl2";
-const marks=()=>LS.get(HK,[]);
-function wrapText(root,t){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(n.parentElement.closest("mark,.sim,svg,button"))continue;const i=n.data.indexOf(t);if(i>=0){const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+t.length);try{r.surroundContents(document.createElement("mark"))}catch(e){}return true}}return false}
-function applyMarks(root,k){marks().filter(m=>m.k===k).forEach(m=>wrapText(root,m.t))}
-const hb=document.createElement("button");hb.id="hl";hb.type="button";hb.textContent="Highlight";document.body.appendChild(hb);
-document.addEventListener("selectionchange",()=>{const sel=getSelection(),note=$("note");if(!sel||sel.isCollapsed||!note||!note.contains(sel.anchorNode)){hb.style.display="none";return}
- const r=sel.getRangeAt(0).getBoundingClientRect();hb.style.display="block";hb.style.left=Math.max(8,Math.min(r.left+scrollX,innerWidth-110))+"px";hb.style.top=(r.bottom+scrollY+8)+"px";});
-hb.addEventListener("mousedown",e=>e.preventDefault());
-hb.addEventListener("click",()=>{const sel=getSelection(),note=$("note");if(!sel||sel.isCollapsed||!note)return;const rg=sel.getRangeAt(0),t=sel.toString().trim();if(!t)return;
- try{rg.surroundContents(document.createElement("mark"))}catch(err){wrapText(note,t)}
- const m=marks();m.push({k:note.dataset.k,t,at:Date.now()});LS.set(HK,m);sel.removeAllRanges();hb.style.display="none";});
-
-function marksPage(){setNav("marks");const m=marks(),by={};m.forEach((x,i)=>{(by[x.k]=by[x.k]||[]).push([x,i])});
- view().innerHTML=`<section style="border:0"><div class="shell row"><div class="margin"><h2>My highlights</h2><p class="small" style="margin-top:8px">${m.length} saved in this browser</p></div><div class="main mine">${m.length?Object.keys(by).sort().map(k=>{const [a,q]=k.split(".").map(Number),Q=N.acts[a]&&N.acts[a].qs[q-1];return `<h3><a href="#act${a}-q${q}">Act ${a}, Q${q}${Q?": "+Q.t:""}</a></h3><ul>${by[k].map(([x,i])=>`<li><mark>${esc(x.t)}</mark><button type="button" data-del="${i}">Remove</button></li>`).join("")}</ul>`}).join(""):`<p>Nothing highlighted yet. In any question, select a sentence and tap Highlight.</p>`}</div></div></section>`;
- view().querySelector(".mine").addEventListener("click",e=>{const b=e.target.closest("[data-del]");if(!b)return;const m=marks();m.splice(+b.dataset.del,1);LS.set(HK,m);marksPage()});scrollTo(0,0);}
+/* ---------- my notes: highlights, typed notes and drawings live in notes.js ---------- */
+function marksPage(){setNav("marks");view().innerHTML="";N.notes.list();scrollTo(0,0)}
 
 /* ---------- formula sheet ---------- */
 const CONST=[["g","9.81 m/s²"],["Unit weight of water γw","9.81 kN/m³ (often 10 kN/m³ in quick work)"],["RCC / PCC unit weight","25 / 24 kN/m³ (IS 875 Part 1)"],["Brickwork / steel","19–20 / 78.5 kN/m³"],["1 kgf","9.81 N"],["1 tonne-force","9.81 kN"],["1 MPa","1 N/mm² = 1000 kN/m²"],["1 kN·m","10⁶ N·mm"],["1 bar","10⁵ Pa = 100 kPa"],["1 atm","101.325 kPa = 10.33 m of water = 760 mm Hg"],["1 hectare","10⁴ m² = 2.471 acres"],["1 cumec","1 m³/s = 86.4 ML/day"],["1 HP (metric)","735.5 W; 1 HP (British) = 746 W"],["1 radian","57.296°; 1° = 0.01745 rad"],["E steel / concrete","2 × 10⁵ N/mm² / 5000√fck N/mm² (IS 456 cl. 6.2.3.1)"]];
@@ -246,7 +239,7 @@ ${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}"
 /* ---------- router ---------- */
 function route(){const h=location.hash.slice(1),m=/^act(\d+)(?:-q(\d+))?$/.exec(h);
  if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(h==="marks")marksPage();else home();
- const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" · ":"")+"Tripura notes";}
+ const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" · ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.notes.page()}
 N.boot=()=>{if(LS.get("nagar-noacc",false))document.documentElement.classList.add("noacc");addEventListener("hashchange",route);route();
  const tb=$("theme");const th=LS.get("nagar-theme",null);if(th)document.documentElement.dataset.theme=th;
  tb.addEventListener("click",()=>{const cur=document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),nx=cur==="dark"?"light":"dark";document.documentElement.dataset.theme=nx;LS.set("nagar-theme",nx)});};

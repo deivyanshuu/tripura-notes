@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act13_checks.py; QA: _build/curriculum/qa/act13.md */
 NAGAR.add(13,{
 prologue:`<p>A town lives by its connections. Tripura's link road washed out every monsoon; the hill road took a bus over its edge; the highway's trucks broke the pavement into potholes; the junction jammed; the market siding's rails buckled in the heat. People stopped coming, and goods stopped leaving.</p>
-<p>Viśvakarmā walks Deivyanshuu along the roads, the rails and down to the river jetty. "A road is a promise that a stranger can travel safely at speed," he says. "Every curve, every slope, every layer under the wheels keeps that promise or breaks it."</p>
+<p>Bhagavān Viśvakarmā walks Deivyanshuu along the roads, the rails and down to the river jetty. "A road is a promise that a stranger can travel safely at speed," He says. "Every curve, every slope, every layer under the wheels keeps that promise or breaks it."</p>
 <p class="small" style="margin-top:24px">ESE Paper II "Transportation Engineering": highway planning, geometric design, materials, flexible and rigid pavements, traffic, construction, railways, tunnels, harbours and airports. IRC codes, Indian Railways manuals and ICAO documents are not on disk; their values are labelled as given in the PW notes.</p>`
 });
 

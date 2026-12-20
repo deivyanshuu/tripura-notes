@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act10_checks.py; QA: _build/curriculum/qa/act10.md */
 NAGAR.add(10,{
 prologue:`<p>Tripura sits between a river and a hill. Its water once came up from the river by pump, through a main, to the tank on the hill, and down to every tap; its fields were watered by a canal from the weir; a little turbine on the stream lit the mill. Every one of those systems failed: taps on the hill ran dry, the main burst when a valve slammed, the canal overflowed, the apron below the weir was torn away, the pump screamed and pitted.</p>
-<p>Viśvakarmā sits with Deivyanshuu at the water's edge. "Water obeys three laws only," he says. "It keeps its mass, it keeps its energy except what friction takes, and it pushes back with exactly the momentum it is given. Everything in this act is those three laws, written carefully."</p>
+<p>Bhagavān Viśvakarmā sits with Deivyanshuu at the water's edge. "Water obeys three laws only," He says. "It keeps its mass, it keeps its energy except what friction takes, and it pushes back with exactly the momentum it is given. Everything in this act is those three laws, written carefully."</p>
 <p class="small" style="margin-top:24px">ESE Paper II "Fluid Mechanics, Open Channel Flow, Pipe Flow" and "Hydraulic Machines and Hydropower". No IS code governs these chapters directly; every formula is derived or taken from standard texts, and PW practice-sheet questions are used with their keys, each recomputed.</p>`
 });
 

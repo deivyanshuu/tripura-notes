@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act8_checks.py; QA: _build/curriculum/qa/act8.md */
 NAGAR.add(8,{
 prologue:`<p>The ground is understood (Act 3) and the foundations chosen (Act 7). Now the town must rise again in concrete and brick. Most of Tripura's buildings were reinforced concrete, and most of them failed in the same few ways: too little cover, too few bars, stirrups too far apart, steel in the wrong face, columns too weak for the beams above them.</p>
-<p>Viśvakarmā walks Deivyanshuu through the old school, the market hall, the cinema, the verandahs and the water tank, member by member. "Concrete is honest in compression and useless in tension," he says. "Steel is the opposite. Put each where it belongs, in the right amount, and protect the steel from the weather. That is all of reinforced concrete. The rest is arithmetic."</p>
+<p>Bhagavān Viśvakarmā walks Deivyanshuu through the old school, the market hall, the cinema, the verandahs and the water tank, member by member. "Concrete is honest in compression and useless in tension," He says. "Steel is the opposite. Put each where it belongs, in the right amount, and protect the steel from the weather. That is all of reinforced concrete. The rest is arithmetic."</p>
 <p class="small" style="margin-top:24px">ESE Paper I "Design of Concrete and Masonry Structures": limit state design of beams, slabs, columns and footings, retaining walls, water tanks, masonry, prestressed concrete and earthquake-resistant design. IS 456:2000 clauses are quoted from the page images; IS 1893:2016, IS 13920, IS 1905 and IS 3370 are not on disk as code text and are given from the project's companion guides or PW class notes, labelled.</p>`
 });
 

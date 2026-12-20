@@ -5,7 +5,7 @@ sub:"Centre of gravity, centre of mass, centroid · standard shapes · composite
 builds:`<a href="#act1-q2">1.2 Resultant of parallel forces</a>`,leads:`<a href="#act1-q8">1.8 Moment of inertia</a> · Act 8: T-beams`,
 walk:{place:"The panchayat porch",sk:"boundary",why:["poor engineering"],sees:"The porch of the panchayat office rests on a T-shaped beam. Its designer took the neutral axis at mid-depth; the cracks in its web say otherwise."},
 talk:[
-["n","Evening at the temple. Viśvakarmā carries a full brass thali of prasād across the hall on one flat palm, without spilling a grain. Deivyanshuu tries; the halwa slides to the edge."],
+["n","Evening at the temple. Bhagavān Viśvakarmā carries a full brass thali of prasād across the hall on one flat palm, without spilling a grain. Deivyanshuu tries; the halwa slides to the edge."],
 ["d","How? I held it exactly in the middle!"],
 ["v","Not the middle of the plate. The middle of the <em>food</em>. The halwa is heavy on one side. Support a body at its centre of gravity and it balances; anywhere else, it tips towards its heavy side."],
 ["d","Then the T-shaped beam under the panchayat porch: its centre isn't at mid-height either, is it?"],
@@ -71,7 +71,7 @@ sub:"Second moment of area · parallel and perpendicular axis theorems · radius
 builds:`<a href="#act1-q7">1.7 Centroid</a>`,leads:`Act 5: bending stress σ = My/I, deflection, buckling`,
 walk:{place:"The cinema roof",sk:"contbeam",why:["poor engineering"],sees:"Between the trusses, one steel purlin sags visibly. It was bolted lying flat instead of on edge. Its neighbours, on edge, are straight."},
 talk:[
-["n","On the cinema roof. Deivyanshuu bridges two bricks with a bamboo slat lying flat and sets the water pot on it; it sags almost to the floor. Viśvakarmā turns the slat on its edge. It hardly sags at all."],
+["n","On the cinema roof. Deivyanshuu bridges two bricks with a bamboo slat lying flat and sets the water pot on it; it sags almost to the floor. Bhagavān Viśvakarmā turns the slat on its edge. It hardly sags at all."],
 ["d","Same slat! Same bamboo! Why?"],
 ["v","What matters isn't how much material you have; it's where you keep it. On its edge, most of the slat is far from the line it bends about, and far-away material resists bending enormously."],
 ["d","Like that purlin, bolted flat, sagging between its straight neighbours?"],

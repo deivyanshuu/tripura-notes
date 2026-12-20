@@ -5,7 +5,7 @@ sub:"Short and long columns · Euler buckling · effective length and end condit
 builds:`<a href="#act1-q8">1.8 Radius of gyration</a> · <a href="#act5-q10">5.10 Elastic curve</a>`,leads:`8.5 RCC columns and slenderness · 9.4 Steel compression members (IS 800 buckling curves)`,
 walk:{place:"The bus shelter",sk:"column",why:["poor engineering","corruption"],sees:"One thin steel column of the bus shelter has bowed outward at mid-height; the roof sits crooked. The column is not crushed anywhere: it simply bent sideways. It is far more slender than the drawing's section."},
 talk:[
-["n","The bus shelter. Deivyanshuu sets a long, thin bamboo prop under the crooked roof to hold it while they work. Viśvakarmā leans gently on the prop's top; it suddenly bows sideways and springs out."],
+["n","The bus shelter. Deivyanshuu sets a long, thin bamboo prop under the crooked roof to hold it while they work. Bhagavān Viśvakarmā leans gently on the prop's top; it suddenly bows sideways and springs out."],
 ["d","Bhaiya, you barely pushed! That bamboo could carry a sack of rice end-on."],
 ["v","End-on and short, yes. Long and thin, it doesn't crush: it bows. Below one particular load it stays straight; at that load, the slightest nudge sends it sideways, and it gives up all at once."],
 ["d","So the shelter column wasn't too weak. It was too thin for its length."],

@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act3_checks.py; QA: _build/curriculum/qa/act3.md */
 NAGAR.add(3,{
 prologue:`<p>Everything in Tripura stands on soil, and much of what failed in Tripura failed in the soil first. The school leans because half of it was built on a filled pond. Sand boiled up behind the river embankment the night it nearly gave way. The clinic's floor rose like dough. A road dipped behind a culvert where the backfill was dumped and never pressed.</p>
-<p>Viśvakarmā gives Deivyanshuu a glass jar, a spatula and a notebook. "Soil is not dirt. It is grains, water and air, in proportions that decide everything. Weigh it, dry it, wet it, squeeze it, and it will tell you whether it can carry a house, and for how long."</p>
+<p>Bhagavān Viśvakarmā gives Deivyanshuu a glass jar, a spatula and a notebook. "Soil is not dirt. It is grains, water and air, in proportions that decide everything. Weigh it, dry it, wet it, squeeze it, and it will tell you whether it can carry a house, and for how long."</p>
 <p class="small" style="margin-top:24px">This act is ESE Paper II "Geo-technical Engineering": soil types and structure, index properties, classification, compaction, effective stress, permeability, seepage, stress distribution, consolidation, shear strength, exploration and ground improvement. Earth pressure and foundations follow in Act 7.</p>`
 });
 

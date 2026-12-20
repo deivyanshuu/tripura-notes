@@ -56,6 +56,6 @@ practice:[
 remember:["Rain → runoff → routing → stage → scour → foundations.","Seepage → exit gradient → piping; drainage.","Water table → effective stress → bearing.","Risk = 1 − (1 − 1/T)^n, chosen at design.","Own failures; audit; improve."],
 formulas:[["Risk","R = 1 − (1 − 1/T)^n"],["Gumbel","xT = x̄ + Kσ"],["Muskingum","O2 = C0I2 + C1I1 + C2O1"]],
 relief:"The flood recedes. Mud is swept from the bazaar; the school opens on the third day; the culvert under the school lane is rebuilt wider and higher; new flood marks are painted on the ghat steps with the date. In the evening, without a word, people of every lane come down to the ghat with lamps, and set them on the water.",
-blessing:"Viśvakarmā, maker of all, who sees on every side: may what we build shelter those who come after.",
+blessing:"Bhagavān Viśvakarmā, maker of all, who sees on every side: may what we build shelter those who come after.",
 sources:["All acts; numbers in qa/finale_checks.py reuse each chapter's verified results"]
 });

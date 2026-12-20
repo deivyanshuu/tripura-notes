@@ -1,0 +1,82 @@
+/* Tripura: explains itself. Puts the meaning of every letter under its formula (data/symbols.js)
+   and links technical words to a plain explanation (data/glossary.js). app.js calls NAGAR.explain(note,key). */
+(()=>{
+const N=window.NAGAR,esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SUB="₀₁₂₃₄₅₆₇₈₉";
+const canon=s=>s.normalize("NFC").replace(/[₀-₉]/g,c=>SUB.indexOf(c)).replace(/ᵢ/g,"i").replace(/_/g,"");
+/* ---------- symbols ---------- */
+const TAB={};let at=null;
+window.NAGAR_SYM.split("\n").forEach(l=>{
+ l=l.trim();if(!l)return;if(l.startsWith("## ")){at=TAB[l.slice(3)]={};return}
+ const i=l.indexOf(" = ");l.slice(0,i).split(" | ").forEach(k=>at[canon(k.trim())]={k:k.trim(),m:l.slice(i+3)});
+});
+const pretty=k=>{const i=k.indexOf("_");return i<0||/[/(]/.test(k)?esc(k):esc(k.slice(0,i))+"<sub>"+esc(k.slice(i+1))+"</sub>"};
+const UNIT="(?:mm|cm|km|m|kN|MN|N|kPa|MPa|GPa|Pa|kg|g|mg|ML|L|s|h|min|t|kW|MW|MWh|W|V|Hz|rad|dB|J|kJ|ha|lakh|bars?|days?|years?|weeks?)";
+const MASK=new RegExp("([\\d½⅓⅔¼¾%⁰¹²³⁴⁵⁶⁷⁸⁹]\\s?)"+UNIT+"(?:[²³⁴]?[·/]"+UNIT+")*(?![\\p{L}₀-₉_])","gu");
+const RUN=/(?!ⁿ)[\p{L}](?:(?!ⁿ)[\p{L}\p{M}′₀-₉0-9_])*(?:,(?:lim|max|safe)\b)?/gu;
+const WORD=new Set("at of to in is up so by on or as no be an if and the for per sin cos tan log ln exp min max atan dx dy dz dA dV dM dt".split(" "));
+function lookup(T,r){return T[r]||TAB["*"][r]||null}
+function split(T,run){/* "wL" → w, L: longest known pieces that cover the whole run */
+ const c=canon(run);if(lookup(T,c))return[[0,run.length,lookup(T,c)]];
+ if(WORD.has(run)||/^[a-z]{3,}$/.test(run)||/^[A-Z][a-z]{2,}/.test(run)||run.length>14)return null;
+ const go=i=>{if(i>=run.length)return[];for(let j=run.length;j>i;j--){if(/[\p{M}′₀-₉0-9_]/u.test(run[j]||""))continue;const s=run.slice(i,j)==="π"||lookup(T,canon(run.slice(i,j)));if(s===true){const rest=go(j);if(rest)return rest}else if(s){const rest=go(j);if(rest)return[[i,j,s],...rest]}}return null};
+ return go(0);
+}
+function find(k,text){
+ const T=TAB[k]||{},hits=[],miss=[],used=[];
+ Object.values({...TAB["*"],...T}).filter(s=>/[/(]/.test(s.k)).forEach(s=>{let i=-1;while((i=text.indexOf(s.k,i+1))>=0){hits.push([i,i+s.k.length,s]);used.push([i,i+s.k.length])}});
+ const masked=text.replace(MASK,(m,a)=>a+" ".repeat(m.length-a.length));
+ for(const m of masked.matchAll(RUN)){
+  const a=m.index,r=m[0];if(used.some(u=>a<u[1]&&a+r.length>u[0]))continue;
+  if(r==="a"&&/^ [a-z]{3}/.test(masked.slice(a+1)))continue;
+  const p=split(T,r);if(p)p.forEach(([i,j,s])=>hits.push([a+i,a+j,s]));
+  else if(!WORD.has(r)&&!/^[a-zA-Z]?[a-z]{2,}$/.test(r)&&!/^[πδ∞]$/.test(r))miss.push(r);
+ }
+ return{hits:hits.sort((x,y)=>x[0]-y[0]),miss};
+}
+function where(list){return list.length?`<dl class="where">${list.map(s=>`<div><dt>${pretty(s.k)}</dt><dd>${esc(s.m)}</dd></div>`).join("")}</dl>`:""}
+function symbols(note,k){
+ const block=(els,wrap)=>{const seen=new Set();els.forEach(el=>{
+  const text=wrap?el.textContent:el.innerText,{hits}=find(k,text),fresh=[];
+  hits.forEach(h=>{if(!seen.has(h[2].k)){seen.add(h[2].k);fresh.push(h[2])}});
+  if(wrap&&el.children.length===0){let out="",i=0;hits.forEach(([a,b,s])=>{if(a<i)return;const raw=text.slice(a,b),u=s.k.indexOf("_"),sub=u>0&&raw===s.k.replace("_","");out+=esc(text.slice(i,a))+`<span class="sy" title="${esc(s.m)}">${sub?pretty(s.k):esc(raw)}</span>`;i=b});el.innerHTML=out+esc(text.slice(i))}
+  if(fresh.length){el.classList.add("haswhere");el.insertAdjacentHTML("afterend",where(fresh))}
+ })};
+ block(note.querySelectorAll(".lesson .board"),true);
+ block([...note.querySelectorAll(".part .eq:not([data-own])")],false);
+}
+/* for checking: formulas whose letters nobody has explained */
+N.unexplained=()=>{const out={};for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),d=document.createElement("div");d.innerHTML=q.theory||"";const t=[...(N.lessons[k]||[]).filter(l=>l[0]==="b").map(l=>l[1]),...[...d.querySelectorAll(".eq")].map(e=>e.innerHTML.replace(/<\/(div|span)>/g," ").replace(/<[^>]+>/g,""))];const m=new Set(t.flatMap(x=>find(k,x).miss));if(m.size)out[k]=[...m]});return out};
+
+/* ---------- words ---------- */
+const DEF={},forms=[];
+window.NAGAR_GLOSS.split("\n").forEach(l=>{const i=l.indexOf(" = ");if(i<0)return;const names=l.slice(0,i).split(" | ").map(s=>s.trim()),d={t:names[0],m:l.slice(i+3).trim()};names.forEach(n=>{DEF[n.toLowerCase()]=d;forms.push(n)})});
+const rx=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/\s+/g,"\\s+");
+const TERM=new RegExp("(?<![\\p{L}\\p{N}-])("+forms.sort((a,b)=>b.length-a.length).map(rx).join("|")+")(?:es|s)?(?![\\p{L}\\p{N}])","giu");
+/* words that mean something else outside their own subject are linked only in these acts */
+const ONLY={};"cover:4,8 bond:4,8 float:14 head:3,10,11,12 heel:7,8,11 toe:7,8,11,3 web:5,6,8,9 flange:5,8,9 pile:7 raft:3,7,8 tender:14 creep:4,8 dip:2 overhang:1,5,6 strike:2,13 fault:2,13 cant:13 yield:5,8,9 groyne:11 bleeding:4,13 regime:11,12 sleeper:13 inversion:12 crashing:14 couple:1,5 apron:10,11 seasoning:4 shrinkage:4,8,13 hardness:12 ballast:13 camber:13 hydration:4 slump:4 tension:1,5,6,7,8,9 truss:1,6,9 spur:11".split(" ").forEach(x=>{const [t,a]=x.split(":");ONLY[t]=a.split(",")});
+const odd=(t,s,i,act)=>(ONLY[t]&&!ONLY[t].includes(act))||/^ (?:of|up)\b/.test(s.slice(i))&&/^(?:pile|couple|yield)$/.test(t)||t==="cover"&&/covers$/i.test(s.slice(0,i))||t==="head"&&/^ discharge/.test(s.slice(i))||t==="ghat"&&/Western $/.test(s.slice(0,i-5));
+const NO="a,button,h1,h2,h3,h4,svg,.sim,.quiz,.board,.eq,.where,.f,.who,.dev,.srcs,.gl,figcaption b,.kicker,.sub,label,input";
+function words(note,act){
+ const areas=[...note.querySelectorAll(":scope > .walk,:scope > .part")],talk=[...note.querySelectorAll(":scope > .line")];
+ const run=(roots)=>{const seen=new Set();roots.forEach(root=>{
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=w.nextNode())if(n.data.trim()&&!n.parentElement.closest(NO))ns.push(n);
+  ns.forEach(n=>{let last=0,f=null;const s=n.data;
+   for(const m of s.matchAll(TERM)){const d=DEF[m[1].toLowerCase().replace(/\s+/g," ")];if(!d||seen.has(d.t)||odd(d.t,s,m.index+m[0].length,act)||(m[1]==="BOD"?false:/^(BOD|COD|CBR)$/i.test(m[1])&&m[1]!==m[1].toUpperCase()))continue;seen.add(d.t);f=f||document.createDocumentFragment();f.append(s.slice(last,m.index));const e=document.createElement("span");e.className="gl";e.tabIndex=0;e.setAttribute("role","button");e.dataset.t=d.t.toLowerCase();e.textContent=m[0];f.append(e);last=m.index+m[0].length}
+   if(f){f.append(s.slice(last));n.replaceWith(f)}})})};
+ if(talk.length)run(talk);areas.forEach(a=>run([a]));
+}
+const tip=document.createElement("div");tip.id="gltip";tip.hidden=true;tip.setAttribute("role","tooltip");document.body.append(tip);
+let cur=null,tm;
+function show(e){const d=DEF[e.dataset.t];if(!d)return;clearTimeout(tm);cur=e;e.setAttribute("aria-describedby","gltip");const P=(window.NAGAR_PHOTOS||{})[(window.NAGAR_GLPIC||{})[d.t.toLowerCase()]];tip.classList.toggle("pic",!!P);tip.innerHTML=(P?`<img src="${P.src}" alt="${esc(P.shows)}">`:"")+`<b>${esc(d.t[0].toUpperCase()+d.t.slice(1))}</b>${esc(d.m)}`+(P?`<small>Photo: ${esc(P.author)}, ${esc(P.lic)}, Wikimedia Commons</small>`:"");tip.hidden=false;
+ const r=e.getClientRects()[0],w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(r.left,document.documentElement.clientWidth-w-8))+"px";tip.style.top=(r.top-h-8>64?r.top-h-8:r.bottom+8)+"px"}
+function off(){clearTimeout(tm);if(cur)cur.removeAttribute("aria-describedby");cur=null;tip.hidden=true}
+const gl=e=>e.target.closest&&e.target.closest(".gl");
+document.addEventListener("pointerover",e=>{if(e.pointerType!=="mouse"||e.buttons)return;const g=gl(e);if(g){clearTimeout(tm);tm=setTimeout(()=>show(g),120)}else if(cur&&!tip.contains(e.target)){clearTimeout(tm);tm=setTimeout(off,200)}else if(tip.contains(e.target))clearTimeout(tm);else clearTimeout(tm)});
+document.addEventListener("focusin",e=>{const g=gl(e);if(g&&g.matches(":focus-visible"))show(g)});document.addEventListener("focusout",e=>{if(gl(e))off()});
+document.addEventListener("click",e=>{const g=gl(e);if(g&&getSelection().isCollapsed)show(g);else if(!tip.contains(e.target))off()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")off();else if((e.key==="Enter"||e.key===" ")&&gl(e)){e.preventDefault();show(gl(e))}});
+addEventListener("scroll",()=>{if(!tip.hidden)off()},{passive:true});
+N.explain=(note,k)=>{off();if(!note)return;symbols(note,k);words(note,k.split(".")[0])};
+N.explainOff=off;
+})();

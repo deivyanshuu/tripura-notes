@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act9_checks.py; QA: _build/curriculum/qa/act9.md */
 NAGAR.add(9,{
 prologue:`<p>Some of Tripura's needs are too long or too heavy for concrete: the new market shed must span 24 m without a column, the workshop needs a crane, and the water tower's frame must be light. That is work for steel.</p>
-<p>Steel is strong in tension and compression alike, and ductile; but it is thin, so it buckles, and it rusts, and it is only as good as its joints. Viśvakarmā walks Deivyanshuu through the town's steel failures: a snapped railing, a fallen canopy truss, a broken hanger, a buckled tower leg, a twisted beam, a crane girder, a roof lifted by the wind, and a workshop frame. "In concrete the material is the problem," he says. "In steel it is the joints and the buckling."</p>
+<p>Steel is strong in tension and compression alike, and ductile; but it is thin, so it buckles, and it rusts, and it is only as good as its joints. Bhagavān Viśvakarmā walks Deivyanshuu through the town's steel failures: a snapped railing, a fallen canopy truss, a broken hanger, a buckled tower leg, a twisted beam, a crane girder, a roof lifted by the wind, and a workshop frame. "In concrete the material is the problem," He says. "In steel it is the joints and the buckling."</p>
 <p class="small" style="margin-top:24px">ESE Paper I "Design of Steel Structures": properties and limit state principles, connections, tension and compression members, beams and beam–columns, plate and gantry girders, industrial roofs, plastic analysis. IS 800:2007 is quoted from page images; IS 875 Part 3:2015 from its text on disk; crane impact allowances from the PW class notes (labelled).</p>`
 });
 

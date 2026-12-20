@@ -156,7 +156,7 @@ sub:"Assumptions · perfect, deficient and redundant frames · method of joints 
 builds:`<a href="#act1-q3">1.3 Two-force members</a>`,leads:`Act 6: truss deflection, indeterminate trusses · Act 9: roof truss design`,
 walk:{photo:"a1-truss",place:"Inside the cinema hall",sk:"truss",why:["poor engineering","corruption"],sees:"Light comes through the cinema roof. In one steel truss a single diagonal is bent like a bow; every other member is straight. It was the thinnest angle in the yard."},
 talk:[
-["n","Inside the cinema. Viśvakarmā picks up four sticks and four pins from the floor and makes a square. He presses one corner; it folds into a rhombus."],
+["n","Inside the cinema. Bhagavān Viśvakarmā picks up four sticks and four pins from the floor and makes a square. He presses one corner; it folds into a rhombus."],
 ["d","It collapses! Are the pins loose?"],
 ["v","The pins are fine. A square can change shape without any stick changing length. Put one stick across the diagonal."],
 ["d","Now it won't move at all."],

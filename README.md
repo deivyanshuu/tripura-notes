@@ -1,6 +1,6 @@
 # Tripura notes
 
-Story-led civil engineering notes for the UPSC ESE and GATE Civil exams: 15 acts and a finale, 147 chapters. Deivyanshuu walks through the ruined town of Tripura, and Viśvakarmā teaches the engineering behind each failure.
+Story-led civil engineering notes for the UPSC ESE and GATE Civil exams: 15 acts and a finale, 147 chapters. Deivyanshuu walks through the ruined town of Tripura, and Bhagavān Śrī Viśvakarmā teaches the engineering behind each failure.
 
 **Read it here:** https://deivyanshuu.github.io/tripura-notes/
 

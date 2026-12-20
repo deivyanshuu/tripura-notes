@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act14_checks.py; QA: _build/curriculum/qa/act14.md */
 NAGAR.add(14,{
 prologue:`<p>Good design is not enough. Tripura's half-built community hall stood for years: started without a plan, stalled when money ran out, padded with false extras, built with unchecked concrete, and closed after a worker fell from a rotten scaffold. Every engineering failure in this town had a management failure beside it.</p>
-<p>Viśvakarmā takes Deivyanshuu to the empty site. "Management is engineering too," he says. "A schedule is a structure in time; an estimate is a structure in money; a safety plan is a structure for people. Build them as carefully as walls."</p>
+<p>Bhagavān Viśvakarmā takes Deivyanshuu to the empty site. "Management is engineering too," He says. "A schedule is a structure in time; an estimate is a structure in money; a safety plan is a structure for people. Build them as carefully as walls."</p>
 <p class="small" style="margin-top:24px">ESE Paper I "Construction Practice, Planning and Management" and the general-studies "Project Management", "Standards and Quality Practices" and "Basics of Design, Drawing and Safety". Estimation, tendering and land acquisition have no PW source; the chapters say so and keep to well-established principles. IS 4130 (demolition safety) is quoted from its text on disk.</p>`
 });
 

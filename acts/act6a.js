@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act6a_checks.py; QA: _build/curriculum/qa/act6.md */
 NAGAR.add(6,{
 prologue:`<p>Act 5 asked how much one member hurts. Act 6 asks how the members of a structure share what they carry, and what happens when one of them can no longer do its part.</p>
-<p>Viśvakarmā takes Deivyanshuu along the canal. The little steel footbridge that children crossed to school has folded in the middle: one pin, eaten thin by rust, sheared, and with no spare member to take its share the whole span came down. Upstream, a hundred-year-old stone arch stands untouched beside a new slab bridge that has lost a span. In the panchayat hall, a long beam over three supports has cracked on its top surface. "Some structures share their load with spares to call on," he says, "and some have exactly as many members as they need, not one more. Before you trust a structure, count."</p>
+<p>Bhagavān Viśvakarmā takes Deivyanshuu along the canal. The little steel footbridge that children crossed to school has folded in the middle: one pin, eaten thin by rust, sheared, and with no spare member to take its share the whole span came down. Upstream, a hundred-year-old stone arch stands untouched beside a new slab bridge that has lost a span. In the panchayat hall, a long beam over three supports has cracked on its top surface. "Some structures share their load with spares to call on," He says, "and some have exactly as many members as they need, not one more. Before you trust a structure, count."</p>
 <p class="small" style="margin-top:24px">This act is ESE Paper I "Structural Analysis": indeterminacy, energy methods, force and displacement methods, matrix methods, influence lines, arches and cables, and vibration. Chapters 6.1–6.5 are written; 6.6–6.9 follow.</p>`
 });
 
@@ -18,7 +18,7 @@ talk:[
 ["d","So when one member went, the equations couldn't be satisfied any more."],
 ["v","And a structure whose equations can't be satisfied moves. The old arch upstream has spare ways to carry its load; this bridge had none. Today you learn to count, before you trust."]],
 feeling:`<p>A structure is a set of promises: each joint promises to stay still, and each member promises to carry what the joints ask of it. If there are exactly as many members as promises, the structure is <em>determinate</em>: statics alone tells you every force, and nothing is spare. If there are more, it is <em>indeterminate</em>: it has redundancy, extra paths for the load, and when one member fails the others can often take its share. If there are fewer, it is a <em>mechanism</em>: it moves.</p>`,
-voice:{who:"The last pin speaks",text:`<p>We were exactly as many as needed, not one more. When rust ate through my brother, his member let go, and none of us could take its share: the span folded at once. A bridge with a spare member might still be standing. Count us next time.</p>`},
+voice:{who:"The last pin speaks",text:`<p>We were exactly as many as needed, not one more. When rust ate through my brother, its member let go, and none of us could take its share: the span folded at once. A bridge with a spare member might still be standing. Count us next time.</p>`},
 theory:`<h4>Static indeterminacy D<sub>s</sub></h4>
 <p>D<sub>s</sub> = (unknown forces) − (independent equilibrium equations). D<sub>s</sub> = 0: determinate; D<sub>s</sub> &gt; 0: indeterminate to that degree; D<sub>s</sub> &lt; 0: unstable (a mechanism).</p>
 <div class="tbl"><table><thead><tr><th>Structure</th><th>D<sub>s</sub></th></tr></thead><tbody>

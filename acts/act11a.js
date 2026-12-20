@@ -2,7 +2,7 @@
    Numbers: _build/curriculum/qa/act11_checks.py; QA: _build/curriculum/qa/act11.md */
 NAGAR.add(11,{
 prologue:`<p>The river made Tripura and the river emptied it. Twice in a generation a flood called "once in a hundred years" came through the lanes. The rains are heavier now and less regular; the hills above are bare; the fields drink too much in one season and too little in the next.</p>
-<p>Viśvakarmā walks with Deivyanshuu up the catchment and down to the fields. "You cannot fight a river," he says. "You can measure the rain, understand where it goes, store what you can, give the fields what they need and no more, and leave the river room. Hydrology is humility with numbers."</p>
+<p>Bhagavān Viśvakarmā walks with Deivyanshuu up the catchment and down to the fields. "You cannot fight a river," He says. "You can measure the rain, understand where it goes, store what you can, give the fields what they need and no more, and leave the river room. Hydrology is humility with numbers."</p>
 <p class="small" style="margin-top:24px">ESE Paper II "Hydrology" and "Water Resources Engineering": precipitation, abstractions, runoff and hydrographs, floods and their routing, groundwater, reservoirs, irrigation requirement, canals, headworks, gravity dams, river training. No IS code text for these topics is on disk; formulas are derived or taken from standard texts, and PW sheet questions are used with their keys, each recomputed.</p>`
 });
 
@@ -12,39 +12,65 @@ sub:"Hydrologic cycle and water budget · forms and types of precipitation · ra
 builds:`2 Surveying (maps)`,leads:`<a href="#act11-q3">11.3 Runoff</a> · <a href="#act11-q4">11.4 Floods</a>`,
 walk:{photo:"a11-raingauge",place:"The old rain gauge on the school roof",sk:"register",why:["poor planning"],sees:"On the school roof, the old rain gauge's funnel is cracked and full of leaves; the register beside it has years of blank pages. The town has no record of the storms that flooded it."},
 talk:[
-["n","The school roof. A dented funnel, a register with dust on its open page."],
-["d","Without these numbers, how did they decide how high to build the flood wall?"],
-["v","They guessed. Rain is not uniform: it falls heavier on the hills than in the valley, and one gauge on a roof cannot speak for a whole catchment. We need a network of gauges, a way to fill their gaps, to test their consistency, and to average them over the area."],
-["d","Then every flood estimate begins with honest rain."],
-["v","Yes. Let's fill a missing record and average a storm."]],
-feeling:`<p>Water circulates: evaporation, condensation, precipitation, infiltration, runoff, groundwater flow back to rivers and the sea. Over a catchment and a period, inflow minus outflow equals change in storage (the water budget). Rain is measured at points; hydrology turns point measurements into areal rainfall, fills missing data, checks consistency, and relates intensity, duration and frequency.</p>`,
-voice:{who:"The rain gauge speaks",text:`<p>I held every storm that fell on this roof for thirty years, and then nobody read me. The floods came and nobody knew how much rain had made them. Clean me, and add my brothers on the hills.</p>`},
-theory:`<h4>Precipitation</h4>
-<p>Forms: drizzle, rain, snow, hail, sleet. Types by lifting: convective, orographic (windward slopes), cyclonic (frontal, non-frontal). India: south-west monsoon (June–September) brings most rain.</p>
-<h4>Measurement</h4>
-<ul class="plain"><li>Non-recording (Symons' gauge, standard in India); recording (tipping bucket, weighing, natural siphon); radar and satellite estimates.</li>
-<li>Optimal number of gauges N = (C<sub>v</sub>/ε)² (C<sub>v</sub> coefficient of variation of existing gauges, ε allowable error, usually 10 %).</li>
-<li>Missing data: arithmetic mean if normals differ by less than 10 %; otherwise normal ratio P<sub>x</sub> = (N<sub>x</sub>/n)Σ(P<sub>i</sub>/N<sub>i</sub>).</li>
-<li>Consistency: double mass curve (cumulative station vs cumulative group mean); a break in slope shows a change (shifted gauge, new obstruction): correct by the slope ratio.</li></ul>
-<h4>Areal rainfall and design storms</h4>
-<p>Arithmetic mean, Thiessen polygons (weights = area fractions), isohyetal (most accurate with good data). DAD curves (depth–area–duration), IDF curves (intensity–duration–frequency; i = KT<sup>x</sup>/(t + a)<sup>n</sup>), PMP (probable maximum precipitation) for spillways of large dams.</p>
-<p class="trap"><b>Exam traps.</b> Normal ratio when normals differ by more than 10 %. Thiessen ignores topography; isohyetal includes it. A double mass curve detects inconsistency, not missing data.</p>`,
+["n","They are on the roof of the school. The old rain gauge is cracked, and the register beside it has been blank for years."],
+["d","What is this used for?"],
+["v","It's a rain gauge. Rain falls into the funnel and collects in the bottle below. Every morning someone is supposed to measure the water and write it in that register. If they write 40 mm, it means that the rain would stand 40 mm deep on flat ground if none of it drained away."],
+["d","Nobody has written anything here for years. Does that matter?"],
+["v","It matters a lot. You have seen the flood wall, the raised wall along the river that is supposed to keep flood water out of the town. To decide where it should go and how high it should be, you have to know how much water the river can bring. That water comes from rain, and they had no rain records. So they guessed, and the river went around the wall."],
+["d","What should they have done?"],
+["v","They should have kept rain records for the whole catchment. The catchment is all the land whose rain drains into this river, so those hills are part of it too. I'll take you through it step by step. First, how many gauges you need. Then what to do when a reading is missing, how to check an old record, and how to get one average figure for the whole area."]],
+feeling:`<p>Rain is measured with gauges, and each gauge only tells you about the spot where it stands. To get one reliable figure for a whole catchment, you need enough gauges, you have to fill in missing readings and correct records that changed part-way, and then you average the gauges according to the area each one stands for.</p>`,
+voice:{who:"The rain gauge speaks",text:`<p>For thirty years I caught the rain<br>that fell upon this roof of mine.<br>Each morning someone read me plain<br>and wrote the depth down, line by line.</p>
+<p>Then one by one the mornings passed<br>and no one climbed the stair to look.<br>The flood came through the lanes at last.<br>They searched for numbers in my book.</p>
+<p>The book was blank. So mend me, please,<br>and put more gauges on the hill.<br>Write down each storm, and by degrees<br>you'll know how high the stream can fill.</p>`},
+theory:`<h4>Where rain comes from</h4>
+<p>The sun evaporates water from the sea, lakes, soil and plants. The vapour rises, cools and turns into tiny drops, which we see as clouds. When the drops grow heavy enough, they fall. Some of that water runs into rivers, some soaks into the ground, and some evaporates again. This loop is called the <b>hydrologic cycle</b>.</p>
+<p>For any catchment you can keep an account of the water, just like a bank account. What comes in, minus what goes out, is the change in what is stored. This is the <b>water budget</b>:</p>
+<div class="eq" data-own>P − R − G − E − T = ΔS</div>
+<p>P is the rain that falls, R is the water that runs off in streams, G is the groundwater that flows out, E is evaporation and T is the water given off by plants. ΔS is the change in the water stored in the catchment. All of them are measured over the same period, in the same unit.</p>
+<h4>What makes it rain</h4>
+<p>Air has to rise before it can rain. As it rises it cools, and cold air can't hold as much vapour, so the extra turns into drops. Rain is put into three types according to <b>what makes the air rise</b>.</p>
+<figure class="lfig">${FIG.rise}</figure>
+<ul class="plain"><li><b>Convective:</b> the ground gets hot and warms the air above it. Warm air is lighter, so it rises. This gives short, heavy showers over a small area, like a summer afternoon thunderstorm.</li>
+<li><b>Orographic:</b> moist wind meets a hill or mountain and has to climb it. It rains on the side facing the wind (the windward side), and the far side stays dry. The heavy rain on the western side of the Western Ghats is an example.</li>
+<li><b>Cyclonic:</b> air flows in from all sides towards an area of low pressure and is pushed upward. If warm and cold air meet along a boundary (a front), it is called frontal. If there is no front, it is non-frontal. This rain covers a large area and can last for days.</li></ul>
+<p>In India, the south-west monsoon from June to September brings about three-quarters of the year's rain.</p>
+<h4>The forms it falls in</h4>
+<p>All water that falls from the sky is called <b>precipitation</b>, not only rain.</p>
+<ul class="plain"><li><b>Rain:</b> drops from 0.5 mm to about 6 mm across.</li>
+<li><b>Drizzle:</b> drops smaller than 0.5 mm that seem to float, falling at less than 1 mm per hour.</li>
+<li><b>Snow:</b> ice crystals. Fresh snow is light: about 10 mm of it melts down to 1 mm of water.</li>
+<li><b>Sleet:</b> raindrops that freeze on the way down.</li>
+<li><b>Hail:</b> lumps of ice more than about 8 mm across, formed in strong thunderstorms.</li></ul>
+<h4>The gauges themselves</h4>
+<p>A <b>non-recording</b> gauge only collects the rain, and a person measures it once a day, at 8:30 in the morning in India. The standard one here is Symons' gauge. A <b>recording</b> gauge also notes the time, so you can see how hard it rained at each moment. The three kinds are:</p>
+<ul class="plain"><li><b>Tipping bucket:</b> a tiny bucket tips over each time it fills, and every tip is counted.</li>
+<li><b>Weighing:</b> the collected rain is weighed all the time.</li>
+<li><b>Natural siphon (float type):</b> a float rises with the water and moves a pen on a chart. When the chamber is full it empties itself by a siphon.</li></ul>
+<h4>Three terms used in design</h4>
+<ul class="plain"><li><b>DAD curves (depth–area–duration):</b> the larger the area, the smaller the average depth of rain from one storm, because the heaviest rain falls only near the centre. These curves show how the depth falls off with area for storms of different lengths.</li>
+<li><b>IDF curves (intensity–duration–frequency):</b> short storms can be very intense, and long storms are gentler on average. Rare storms are more intense than common ones. These curves give the intensity to use when you design a drain.</li>
+<li><b>PMP (probable maximum precipitation):</b> the most rain that is physically possible at a place in a given time. It is used for the spillways of large dams, where failure would be a disaster.</li></ul>
+<p>IDF curves are often written as one formula:</p>
+<div class="eq" data-own>i = K T<sup>x</sup> / (t + a)<sup>n</sup></div>
+<p>i is the rainfall intensity, T is the return period (how rare the storm is, in years) and t is how long the storm lasts. K, x, a and n are constants found from the rain records of that place.</p>
+<p class="trap"><b>For the exam.</b> Use the normal ratio method when the normals differ by more than 10 %. The Thiessen method ignores hills, and the isohyetal method allows for them. A double mass curve checks whether a record is consistent. It does not fill in missing readings.</p>`,
 solved:[
-{t:"Filling the missing storm",level:"main",given:"Station X (normal 1000 mm) missed a storm; neighbours A, B, C (normals 1100, 950, 1200 mm) recorded 90, 80, 100 mm.",req:"Storm rainfall at X.",assume:"Normals differ by more than 10 %: normal ratio method.",eq:"P<sub>x</sub> = (N<sub>x</sub>/n)Σ(P<sub>i</sub>/N<sub>i</sub>)",rows:[["Σ P/N","90/1100 + 80/950 + 100/1200","0.2494"],["P<sub>x</sub>","1000/3 × 0.2494","83.1 mm"]],answer:"About 83 mm.",meaning:"X usually gets less rain than its neighbours, so its estimate is less than their average (90 mm).",mistakes:"Using a simple average when normals differ widely."},
-{t:"How many gauges, and the catchment average",level:"pre",given:"(a) Existing gauges show C<sub>v</sub> = 30 %; allowable error 10 %. (b) Four gauges with Thiessen area fractions 0.30, 0.25, 0.20, 0.25 recorded 85, 92, 77, 105 mm.",req:"(a) Optimal number; (b) mean rainfall.",assume:"Thiessen polygons drawn on the map.",eq:"N = (C<sub>v</sub>/ε)²; P̄ = Σa<sub>i</sub>P<sub>i</sub>",rows:[["(a) N","(30/10)²","9 gauges"],["(b) P̄","0.30 × 85 + 0.25 × 92 + 0.20 × 77 + 0.25 × 105","90.15 mm"]],answer:"9 gauges; 90.2 mm.",meaning:"The town had one.",mistakes:"Weighting by gauge count instead of area."}],
+{t:"Finding a missing reading",level:"main",given:"Gauge X was broken during a storm. Its normal yearly rainfall is 1000 mm. Three gauges near it, A, B and C, have normals of 1100, 950 and 1200 mm. In this storm they recorded 90, 80 and 100 mm.",req:"How much rain probably fell at X in this storm.",assume:"Gauge C's normal is 20 % more than X's. That is over the 10 % limit, so a simple average is not allowed and we use the normal ratio method.",eq:"P<sub>x</sub> = (N<sub>x</sub>/n) × Σ(P<sub>i</sub>/N<sub>i</sub>), where N<sub>x</sub> is the normal at X, n is the number of neighbours, and P<sub>i</sub> and N<sub>i</sub> are the storm rain and the normal at each neighbour",rows:[["Divide each neighbour's storm rain by its normal, and add","90/1100 + 80/950 + 100/1200","0.2494"],["Multiply by X's normal, divided by 3 neighbours","(1000/3) × 0.2494","83.1 mm"]],answer:"About 83 mm of rain fell at X.",meaning:"A simple average of the three neighbours would be 90 mm. The answer is lower because two of the three neighbours are usually wetter than X.",mistakes:"Many students just average the three readings. Always compare the normals first. If any of them differs from X's by more than 10 %, the simple average is wrong."},
+{t:"How many gauges, and the average over the catchment",level:"pre",given:"(a) The readings of the present gauges have a coefficient of variation of 30 %, and an error of 10 % is acceptable. (b) Four gauges recorded 85, 92, 77 and 105 mm. Their Thiessen polygons cover 0.30, 0.25, 0.20 and 0.25 of the catchment.",req:"(a) The number of gauges needed. (b) The average rain over the catchment.",assume:"The polygons have already been drawn on the map and their areas measured.",eq:"(a) N = (C<sub>v</sub>/ε)², where C<sub>v</sub> is the coefficient of variation and ε is the acceptable error. (b) P̄ = Σ(a<sub>i</sub>P<sub>i</sub>), where a<sub>i</sub> is each gauge's share of the area and P<sub>i</sub> is its rain",rows:[["(a) Number of gauges","(30/10)²","9 gauges"],["(b) Multiply each reading by its share of the area, and add","0.30 × 85 + 0.25 × 92 + 0.20 × 77 + 0.25 × 105","90.15 mm"]],answer:"(a) 9 gauges. (b) About 90 mm.",meaning:"Nine gauges are needed for this much variation, and the town has had only one.",mistakes:"In part (b), don't add the four readings and divide by 4. That treats all four gauges as equal, but the gauge with 0.30 of the area stands for more land than the one with 0.20, so it has to count for more."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>IMD-standard gauges with daily readings; recording gauges on the hills; check every record with a double mass curve before design use.</p>
-<p><span class="tag acad">Academic simplification</span>Thiessen weights assume rain varies linearly between gauges; hilly catchments need isohyets.</p></div>`,
+<p><span class="tag rec">Good practice</span>Use standard gauges and read them every day at the same time. Put recording gauges in the hills, because that is where floods begin. Before you use an old record for design, check it with a double mass curve.</p>
+<p><span class="tag acad">Where it is simplified</span>The Thiessen method pretends that all the land in a polygon gets exactly the same rain as its gauge. That is acceptable on flat land. In hills, draw isohyets.</p></div>`,
 code:[],
-stops:`A gauge does not "hold" storms out of duty; it samples rain at one point, which is why a network and areal averaging are needed.`,
+stops:`No gauge is perfect. Wind blows some of the rain past the funnel, so a gauge usually reads a little low. That is why it should stand in the open, away from walls and trees, with its rim level.`,
 practice:[
-{level:"basic",q:"The standard non-recording rain gauge in India is:",o:["Tipping bucket","Symons' gauge","Weighing gauge","Siphon gauge"],a:1,w:"IMD standard."},
-{level:"basic",q:"Orographic precipitation results from:",o:["Convection","Air lifted over mountains","Fronts","Cyclones only"],a:1,w:"Windward slopes."},
-{level:"pre",q:"A double mass curve is used to check:",o:["Missing data","Consistency of a record","Areal average","PMP"],a:1,w:"Break in slope."},
-{level:"pre",q:"Optimal number of gauges for C<sub>v</sub> = 40 % and ε = 10 %:",o:["4","8","16","40"],a:2,w:"(40/10)²."},
-{level:"pre",q:"The normal ratio method is used when normal annual rainfalls differ by more than:",o:["5 %","10 %","25 %","50 %"],a:1,w:"Otherwise simple mean."},
-{level:"main",ar:true,q:"Assertion (A): The isohyetal method is the most accurate for areal rainfall in hilly catchments. Reason (R): Isohyets can be drawn using the influence of topography on rainfall.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Judgement enters."}],
-remember:["Water budget: P − R − E − G = ΔS.","N = (Cv/ε)².","Normal ratio: Px = (Nx/n)Σ(Pi/Ni).","Double mass curve: consistency.","Arithmetic, Thiessen, isohyetal; DAD, IDF, PMP."],
+{level:"basic",q:"Which is the standard non-recording rain gauge in India?",o:["Tipping bucket gauge","Symons' gauge","Weighing gauge","Natural siphon gauge"],a:1,w:"The other three record the time as well, so they are recording gauges."},
+{level:"basic",q:"Orographic rain falls when:",o:["The hot ground warms the air above it","Moist air is forced to climb over a mountain","Warm and cold air meet along a front","Air flows into an area of low pressure"],a:1,w:"“Oros” is Greek for mountain. The first option is convective rain, and the last two are cyclonic."},
+{level:"pre",q:"What is a double mass curve used for?",o:["Filling in missing readings","Checking whether a gauge's record is consistent","Finding the average rain over an area","Finding the largest possible rain"],a:1,w:"If the line changes slope, something changed at the gauge."},
+{level:"pre",q:"The coefficient of variation is 40 % and the acceptable error is 10 %. How many gauges are needed?",o:["4","8","16","40"],a:2,w:"N = (40/10)² = 16."},
+{level:"pre",q:"The normal ratio method is used when the neighbours' normal rainfall differs from the missing gauge's by more than:",o:["5 %","10 %","25 %","50 %"],a:1,w:"Within 10 %, a simple average is good enough."},
+{level:"main",ar:true,q:"Assertion (A): In hilly catchments, the isohyetal method gives the most accurate average rainfall. Reason (R): Isohyets can be drawn to allow for the effect of hills on rain.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The person drawing the lines can take the hills into account. The Thiessen method can't."}],
+remember:["Water budget: rain, minus everything that leaves the catchment, equals the change in the water stored there.","Number of gauges: N = (Cv/ε)². Cv is how much the readings vary and ε is the error you accept.","Missing reading: use a simple average if the normals are within 10 %. Otherwise use the normal ratio method.","Double mass curve: a change in slope means something changed at the gauge. Correct the later readings by the old slope divided by the new slope.","Average over an area: simple average if the gauges are evenly spread, Thiessen on flat land, isohyets in hills."],
 formulas:[["Gauges","N = (Cv/ε)²"],["Normal ratio","Px = (Nx/n)Σ(Pi/Ni)"],["Thiessen","P̄ = Σ(Ai/A)Pi"],["IDF","i = KT^x/(t + a)^n"]],
 sources:["PW · Hydrology · Precipitation (class notes, extra question sheet)","Numbers in qa/act11_checks.py"]
 });
