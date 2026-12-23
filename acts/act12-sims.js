@@ -29,16 +29,16 @@ N.sim("settle",el=>N.mkSim(el,{cap:"Silt G = 2.65, water at 20 °C (ν = 10⁻�
  for(let k=0;k<6;k++){const h0=y0+dep*k/5,slope=dep/L*(vs/sor);const yEnd=h0+slope*L;const xs=yEnd>y1?x0+(y1-h0)/slope:x1;o+=`<line x1="${x0}" y1="${h0}" x2="${xs}" y2="${Math.min(y1,yEnd)}" stroke="${yEnd>y1?"var(--ink2)":"var(--red)"}" stroke-dasharray="3 3"/>`}
  o+=T(x0,y0-8,"inlet")+T(x1-50,y0-8,"weir")+T(x0+4,y1+16,"sludge zone");s.svg.innerHTML=o;}));
 /* 12.7 oxygen sag */
-N.sim("sag",el=>N.mkSim(el,{cap:"River 9 m³/s (DO 8, BOD 2); effluent 1 m³/s (DO 1); kd 0.2, kr 0.4 per day; saturation 9.1 mg/L",
- ctl:[{id:"L",l:"Effluent ultimate BOD (mg/L)",min:10,max:400,step:5,v:200}],
- read:[{id:"L0",l:"Mixed L0"},{id:"tc",l:"Critical time"},{id:"mn",l:"Minimum DO"}]}).run((s,W,H)=>{
- const kd=0.2,kr=0.4,L0=(18+s.V.L)/10,D0=1.8,Dt=t=>kd*L0/(kr-kd)*(Math.exp(-kd*t)-Math.exp(-kr*t))+D0*Math.exp(-kr*t);
- const arg=kr/kd*(1-D0*(kr-kd)/(kd*L0)),tc=arg>1?Math.log(arg)/(kr-kd):0,Dc=Dt(tc),mn=9.1-Dc;
- s.out("L",s.V.L);s.set("L0",f(L0,1)+" mg/L");s.set("tc",f(tc,2)+" days");s.set("mn",f(mn,2)+" mg/L");
- s.mood(mn<4?"hurt":mn<5?"tense":"calm",mn<4?"Below about 4 mg/L: fish die downstream.":mn<5?"Marginal for fish.":"The river breathes.");
- const x0=50,x1=W-20,y0=16,y1=H-30,X=t=>x0+t/10*(x1-x0),Y=c=>y1-c/10*(y1-y0);let o=axes(x0,x1,y0,y1,"days","DO"),p="";
- for(let t=0;t<=10;t+=0.05)p+=(t?"L":"M")+X(t).toFixed(1)+" "+Y(Math.max(0,9.1-Dt(t))).toFixed(1);
- o+=`<line x1="${x0}" x2="${x1}" y1="${Y(9.1)}" y2="${Y(9.1)}" stroke="var(--ink3)" stroke-dasharray="3 3"/>`+T(x1-90,Y(9.1)-4,"saturation")+`<line x1="${x0}" x2="${x1}" y1="${Y(4)}" y2="${Y(4)}" stroke="var(--red)" stroke-dasharray="3 3"/>`+TR(x1-60,Y(4)-4,"4 mg/L");
+N.sim("sag",el=>N.mkSim(el,{cap:"River 2.6 m³/s with 7.2 mg/L of oxygen and L₀ 2.9; k_d 0.33 and k_r 0.35 per day; water can hold 7.7 mg/L",
+ ctl:[{id:"L",l:"Ultimate BOD of the drain (mg/L)",min:10,max:1200,step:5,v:1025},{id:"q",l:"Flow of the drain (m³ per day)",min:500,max:15000,step:20,v:3520}],
+ read:[{id:"L0",l:"BOD after mixing"},{id:"tc",l:"Lowest point after"},{id:"mn",l:"Lowest oxygen"}]}).run((s,W,H)=>{
+ const kd=0.23*Math.pow(1.047,8),kr=0.35,q=s.V.q/86400,Q=2.6+q,L0=(2.6*2.9+q*s.V.L)/Q,D0=7.7-2.6*7.2/Q,Dt=t=>kd*L0/(kr-kd)*(Math.exp(-kd*t)-Math.exp(-kr*t))+D0*Math.exp(-kr*t);
+ const arg=kr/kd*(1-D0*(kr-kd)/(kd*L0)),tc=arg>1?Math.log(arg)/(kr-kd):0,mn=Math.max(0,7.7-Dt(tc));
+ s.out("L",s.V.L);s.out("q",s.V.q);s.set("L0",f(L0,1)+" mg/L");s.set("tc",f(tc,1)+" days");s.set("mn",f(mn,1)+" mg/L");
+ s.mood(mn<4?"hurt":mn<5?"tense":"calm",mn<=0?"No oxygen left: the river stinks, and nothing larger than bacteria lives here.":mn<4?"Below 4 mg/L the fish suffer or die.":mn<5?"Just enough for most fish.":"Enough oxygen for fish everywhere.");
+ const x0=50,x1=W-20,y0=16,y1=H-30,X=t=>x0+t/10*(x1-x0),Y=c=>y1-c/9*(y1-y0);let o=axes(x0,x1,y0,y1,"days","mg/L"),p="";
+ for(let t=0;t<=10;t+=0.05)p+=(t?"L":"M")+X(t).toFixed(1)+" "+Y(Math.max(0,7.7-Dt(t))).toFixed(1);
+ o+=`<line x1="${x0}" x2="${x1}" y1="${Y(7.7)}" y2="${Y(7.7)}" stroke="var(--ink3)" stroke-dasharray="3 3"/>`+T(x1-160,Y(7.7)-5,"most it can hold")+`<line x1="${x0}" x2="${x1}" y1="${Y(4)}" y2="${Y(4)}" stroke="var(--red)" stroke-dasharray="3 3"/>`+TR(x1-130,Y(4)-5,"needed by fish");
  o+=`<path d="${p}" fill="none" stroke="var(--water)" stroke-width="2.5"/><circle cx="${X(tc)}" cy="${Y(mn)}" r="5" fill="var(--red)"/>`;for(let t=0;t<=10;t+=2)o+=T(X(t)-4,y1+16,t);s.svg.innerHTML=o;}));
 /* 12.10 plume shapes */
 N.sim("plume",el=>N.mkSim(el,{cap:"Dry adiabatic lapse rate 9.8 °C/km. Positive ELR = temperature falls with height; negative = inversion",
