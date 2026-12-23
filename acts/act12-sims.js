@@ -4,6 +4,20 @@ const N=NAGAR,f=N.fmt,g=9.81;
 const T=(x,y,t,o="")=>`<text x="${x}" y="${y}" ${o} style="font-family:var(--mono);font-size:12px" fill="var(--ink2)">${t}</text>`;
 const TR=(x,y,t,o="")=>`<text x="${x}" y="${y}" ${o} style="font-family:var(--mono);font-size:12px" fill="var(--red)">${t}</text>`;
 const axes=(x0,x1,y0,y1,xl,yl)=>`<line x1="${x0}" x2="${x1}" y1="${y1}" y2="${y1}" stroke="var(--ink)"/><line x1="${x0}" x2="${x0}" y1="${y0}" y2="${y1}" stroke="var(--ink)"/>`+T(x1-70,y1+18,xl)+T(4,y0+10,yl);
+/* 12.1 four forecasts */
+N.sim("popfore",el=>N.mkSim(el,{cap:"Three census counts ten years apart and four ways to continue them",
+ ctl:[{id:"a",l:"First count (thousand)",min:10,max:100,step:1,v:40},{id:"b",l:"Second count",min:12,max:120,step:1,v:52},{id:"c",l:"Last count",min:15,max:140,step:1,v:62},{id:"n",l:"Years ahead",min:10,max:50,step:5,v:30}],
+ read:[{id:"g",l:"Geometric"},{id:"r",l:"Arithmetic"},{id:"i",l:"Incremental"},{id:"s",l:"Logistic: town full at"}]}).run((s,W,H)=>{
+ const {a,b,c}=s.V,n=s.V.n/10,x=(c-a)/2,y=c-2*b+a,q=Math.sqrt(c/a),G=t=>c*q**t,R=t=>c+t*x,I=t=>c+t*x+t*(t+1)/2*y,den=a*c-b*b,Ps=den<0?(2*a*b*c-b*b*(a+c))/den:0,ok=Ps>c,m=(Ps-a)/a,k=ok?Math.log(a*(Ps-b)/(b*(Ps-a))):0,L=t=>Ps/(1+m*Math.exp(k*(t+2)));
+ for(const i of ["a","b","c","n"])s.out(i,s.V[i]);const sh=v=>v>0?f(v,1)+" thousand":"none";
+ s.set("g",sh(G(n)));s.set("r",sh(R(n)));s.set("i",sh(I(n)));s.set("s",ok?f(Ps,1)+" thousand":"no limit found");
+ s.mood(y>0?"tense":"calm",c<b||b<a?"The town is shrinking. These methods are made for growing towns.":y>0?"The increase is growing: a young town. The incremental result is above the arithmetic one.":y<0?"The increase is falling: the town is getting full. The geometric result is too high here.":"The increase is the same in both decades, so the arithmetic and the incremental method agree.");
+ const x0=48,x1=W-20,y0=16,y1=H-34,mx=Math.max(c,G(n),R(n),I(n))*1.08,X=t=>x0+(t+2)/(n+2)*(x1-x0),Y=v=>y1-Math.max(0,v)/mx*(y1-y0);let o=axes(x0,x1,y0,y1,"","");
+ const st=[10,20,25,50,100,200,500].find(z=>mx/z<=6)||1000;for(let v=st;v<mx;v+=st)o+=`<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule2)" stroke-width=".7"/>`+T(x0-6,Y(v)+4,v,'text-anchor="end"');
+ for(let t=-2;t<=n;t++)o+=T(X(t),y1+18,t?(t>0?"+":"\u2212")+Math.abs(t*10):"last",'text-anchor="middle"');
+ const cv=(F,col)=>{let p="";for(let i=0;i<=40;i++){const t=n*i/40;p+=(i?"L":"M")+X(t).toFixed(1)+" "+Y(F(t)).toFixed(1)}o+=`<path d="${p}" fill="none" stroke="${col}" stroke-width="2.5"/>`};
+ cv(G,"var(--red)");cv(R,"var(--ink)");cv(I,"var(--water)");if(ok)cv(L,"var(--ink3)");o+=`<path d="M${X(-2)} ${Y(a)}L${X(-1)} ${Y(b)}L${X(0)} ${Y(c)}" fill="none" stroke="var(--ink)" stroke-width="3.5"/>`;[a,b,c].forEach((v,i)=>o+=`<circle cx="${X(i-2)}" cy="${Y(v)}" r="5" fill="var(--ink)"/>`);
+ o+=TR(x0+10,y0+10,"geometric")+`<text x="${x0+10}" y="${y0+26}" style="font-family:var(--mono);font-size:12px" fill="var(--ink)">arithmetic</text>`+`<text x="${x0+10}" y="${y0+42}" style="font-family:var(--mono);font-size:12px" fill="var(--water)">incremental</text>`+`<text x="${x0+10}" y="${y0+58}" style="font-family:var(--mono);font-size:12px" fill="var(--ink3)">logistic</text>`;s.svg.innerHTML=o;}));
 /* 12.3 ideal settling tank */
 N.sim("settle",el=>N.mkSim(el,{cap:"Silt G = 2.65, water at 20 °C (ν = 10⁻⁶ m²/s); tank depth 3 m",
  ctl:[{id:"Q",l:"Flow (ML/day)",min:5,max:50,step:.5,v:23},{id:"A",l:"Plan area (m²)",min:200,max:1500,step:10,v:770},{id:"d",l:"Particle size (mm)",min:.005,max:.05,step:.001,v:.01}],
