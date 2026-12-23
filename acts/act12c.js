@@ -1,7 +1,7 @@
 /* Act 12 · chapters 12.9–12.11. Numbers: _build/curriculum/qa/act12_checks.py */
 NAGAR.q(12,{
 t:"Why does the dump at the edge of town keep burning?",short:"Solid waste management",
-sub:"Sources and classification · properties · generation · collection and transport (hauled and stationary container systems) · segregation and processing · composting, incineration, pyrolysis, RDF · sanitary landfill · reuse: fly ash, construction waste, plastics",
+sub:"How much and what is in it · density, water, energy · bins, trucks and transfer stations · sorting · compost · burning, gasification, pyrolysis · landfill: size, liner, leachate, gas · hazardous, medical and other waste",
 builds:`<a href="#act12-q8">12.8 Wastes</a>`,leads:`<a href="#act12-q10">12.10 Air</a> · 13 Roads (plastics, fly ash)`,
 walk:{photo:"a12-dump",place:"The open dump by the highway",sk:"dump",why:["poor planning","corruption"],sees:"At the edge of the town there's a hill of mixed rubbish that burns in many places, day and night. Rain runs through it and comes out as a black pool. Nothing was ever sorted, covered or sealed off from the ground."},
 talk:[
@@ -12,40 +12,68 @@ talk:[
 ["v","More than half of town waste is wet and compostable. Separate at source, collect efficiently, process, and landfill only the remainder, properly lined. Let's plan it for 95 000 people."]],
 feeling:`<p>Municipal solid waste is a resource in the wrong place. Wet waste can be composted or digested for biogas; dry waste recycled; inert waste used in construction; only the residue should reach an engineered landfill with a liner, leachate collection, gas management and daily cover. Collection is the costliest part, so routes and vehicles matter.</p>`,
 voice:{who:"The dump speaks",text:`<p>I am everything the town did not want, piled together until I rot and burn. Sort me at your doors. The green part of me can feed your fields, the dry part can be made again, and only a little of me needs to be buried.</p>`},
-theory:`<h4>Properties and generation</h4>
-<p>Composition (Indian towns: high organic and moisture fraction); density (loose about 250–500 kg/m³; compacted in landfill 700–1000); moisture content (wet basis = (w − d)/w); calorific value; per capita generation about 0.3–0.6 kg/day (larger in big cities).</p>
-<h4>Collection and transport</h4>
-<p>Hauled container system (HCS): time per trip T<sub>hcs</sub> = P<sub>hcs</sub> + s + h, haul time h = a + bx (x round-trip distance); trips per day N = H(1 − W)/T<sub>hcs</sub> (W off-route fraction). Stationary container system (SCS): compactor trucks visit many containers. Transfer stations for long hauls.</p>
-<h4>Processing and disposal</h4>
-<ul class="plain"><li>Segregation at source (wet, dry, hazardous) as required by the Solid Waste Management Rules 2016 (named; PW notes).</li>
-<li>Composting (windrow, aerobic, vermi; C/N ratio about 25–30, moisture 50–60 %); anaerobic digestion (biogas).</li>
-<li>Incineration (needs high calorific value, low moisture), pyrolysis, gasification, refuse-derived fuel.</li>
-<li>Sanitary landfill: site selection (away from water bodies, airports, flood plains; low permeability), composite liner (compacted clay plus geomembrane), leachate collection and treatment, gas vents and recovery, daily, intermediate and final cover.</li>
-<li>Reuse: fly ash in cement, bricks and embankments; construction and demolition waste as aggregate; waste plastics in bituminous roads (13.3).</li></ul>
-<p class="trap"><b>Exam traps.</b> Indian MSW's high moisture makes incineration poor; composting suits it. Leachate is produced by water passing through waste, not by the waste alone.</p>`,
+theory:`<p>This part is for looking things up. The lesson above shows where each formula comes from.</p>
+<h4>Densities (kg/m³)</h4>
+<ul class="plain"><li>Loose 90 to 180, in a compacting truck 350 to 530, baled 710 to 825, in a landfill 440 to 740.</li>
+<li>From shares by mass: 1/ρ = Σ(share/ρ<sub>i</sub>). From shares by volume: ρ = Σ(share × ρ<sub>i</sub>).</li></ul>
+<h4>Analysis</h4>
+<ul class="plain"><li>Proximate: water (105 °C), volatile matter (950 °C, closed), fixed carbon, ash.</li>
+<li>Ultimate: C, H, O, N, S and ash.</li>
+<li>Energy of dry matter = energy × 100/(100 − water %). Without ash as well = energy × 100/(100 − water % − ash %).</li>
+<li>Part of the volatile matter that bacteria can eat: 0.83 − 0.028 × lignin %.</li></ul>
+<h4>Oxygen for composting</h4>
+<ul class="plain"><li>C<sub>a</sub>H<sub>b</sub>O<sub>c</sub>N<sub>d</sub> needs (4a + b − 2c − 3d)/4 mol of O₂ if the nitrogen becomes NH₃.</li>
+<li>Methane without air: (4a + b − 2c − 3d)/8 mol of CH₄ and (4a − b + 2c + 3d)/8 mol of CO₂.</li></ul>
+<h4>Order of preference</h4>
+<ul class="plain"><li>Avoid and reuse, then recycle, then compost, then get energy, and only then landfill.</li></ul>
+<h4>Landfill</h4>
+<ul class="plain"><li>Layers of 0.15 to 0.3 m, a day's lift about 1.5 m or more, daily cover 15 to 30 cm, final cover at least 60 cm of soil on a tight layer.</li>
+<li>Trench method: groundwater deep. Area method: groundwater high, or an old quarry.</li>
+<li>It sinks by 20 to 40 % over the years.</li></ul>
+<h4>Hazardous waste, four signs</h4>
+<ul class="plain"><li>Burns easily (flash point below 60 °C), corrodes (pH ≤ 2 or ≥ 12.5), reacts violently, or is poisonous.</li></ul>
+<h4>Plastic codes</h4>
+<ul class="plain"><li>1 PET, 2 HDPE, 3 PVC, 4 LDPE, 5 PP, 6 PS, 7 others. These soften with heat and can be recycled. Bakelite, for example, can't.</li></ul>
+<h4>Rules in India</h4>
+<ul class="plain"><li>Solid Waste Management Rules 2016 (new rules have been announced since; check which are in force), Bio-medical Waste Management Rules 2016, and separate rules for plastic, e-waste, construction waste and hazardous waste.</li></ul>`,
 solved:[
-{t:"A plan for Tripura's waste",level:"main",given:"Population 95 000; 0.4 kg/person/day; landfill only the residue but size for the worst case (all waste) for 20 years at 750 kg/m³ compacted, plus 20 % for cover. Hauled container trucks: pickup 0.4 h, site 0.133 h, haul a = 0.016 h, b = 0.0112 h/km, round trip 10 km; 8 h day with 15 % off-route.",req:"Generation; landfill volume; truck trips per day.",assume:"No growth (conservative upper bound would include it).",eq:"T = P + s + a + bx; N = H(1 − W)/T",rows:[["Generation","95 000 × 0.4","38 t/day"],["Landfill (all waste, 20 years)","38 × 365 × 20/0.75 × 1.2","4.4 × 10⁵ m³"],["Trip time","0.4 + 0.133 + 0.016 + 0.112","0.661 h"],["Trips per truck","8 × 0.85/0.661","10 per day"]],answer:"38 t/day; a 20-year landfill of 440 000 m³ if nothing were processed; each truck makes 10 trips a day.",meaning:"Composting the wet half and recycling dry waste would shrink the landfill to a fraction and stop the fires.",mistakes:"Using loose density for landfill volume."},
-{t:"The power plant's sulphur (PW sheet)",level:"pre",given:"Coal burned at 12 t/h with 5.5 % sulphur.",req:"SO₂ emission rate.",assume:"All S to SO₂ (S 32 → SO₂ 64).",eq:"SO₂ = 2 × S",rows:[["S","12 000 × 0.055","660 kg/h"],["SO₂","2 × 660","1320 kg/h"]],answer:"1320 kg/h (PW key).",meaning:"Fly ash and SO₂ are the waste of coal; the first can be reused (13.3), the second must be scrubbed.",mistakes:"Forgetting the mass ratio 64/32."}],
+{t:"Methane from one kilogram of rubbish",level:"main",given:"Rubbish with 35 % water. 70 % can be decomposed. The dry part has C 44, H 6, O 43 and N 0.8 % by mass. (GATE 2019)",req:"Grams of methane from 1 kg.",assume:"All of the part that can be decomposed becomes CH₄, CO₂ and NH₃.",eq:"CH₄ = (4a + b − 2c − 3d)/8 mol",
+rows:[["Dry and decomposable","1000 × 0.65 × 0.70","455 g"],["a (carbon)","455 × 0.44/12","16.68 mol"],["b (hydrogen)","455 × 0.06/1","27.3 mol"],["c (oxygen)","455 × 0.43/16","12.23 mol"],["d (nitrogen)","455 × 0.008/14","0.26 mol"],["Methane","(66.73 + 27.3 − 24.46 − 0.78)/8","8.60 mol"],["Mass","8.60 × 16","137.6 g"]],
+answer:"About 138 g of methane.",meaning:"That's 0.21 m³ at 25 °C from each kilogram. The town's 38 tonnes a day could give about 8000 m³ a day, spread over many years.",mistakes:"Taking 70 % of the wet mass."},
+{t:"Air for a waste-to-energy plant",level:"main",given:"1000 t of dry waste a day: C 35 %, H 10, O 26, S 6, N 3, the rest doesn't burn. Air is 23 % oxygen by mass. (GATE 2020)",req:"Tonnes of air a day.",assume:"Complete burning to CO₂, H₂O, SO₂ and NO₂.",eq:"oxygen = Σ(mass × oxygen per mass) − oxygen in the waste",
+rows:[["C","350 × 32/12","933.3 t"],["H","100 × 8","800 t"],["S","60 × 32/32","60 t"],["N","30 × 32/14","68.6 t"],["Oxygen in the waste","","−260 t"],["Needed","1861.9 − 260","1601.9 t"],["Air","1601.9/0.23","6965 t"]],
+answer:"6965 tonnes a day.",meaning:"About 7 tonnes of air for each tonne of waste. All of it goes through the filters and the chimney, and in practice even more.",mistakes:"Forgetting that the waste already contains oxygen."},
+{t:"How long will the landfill last?",level:"main",given:"150 × 100 m. 500 000 people send 0.05 t each per year. Density 500 kg/m³. 80 % of the volume is rubbish, the rest soil. Largest height 25 m.",req:"Height per year, and the life.",assume:"Vertical sides.",eq:"height = volume/area",
+rows:[["Mass","500 000 × 0.05","25 000 t a year"],["Volume of rubbish","25 000/0.5","50 000 m³"],["With soil","50 000/0.8","62 500 m³"],["Height per year","62 500/15 000","4.17 m"],["Life","25/4.17","6 years"]],
+answer:"4.17 m a year, 6 years.",meaning:"With real, sloping sides it would be full even sooner.",mistakes:"Multiplying by 0.8 instead of dividing."},
+{t:"Mixing sewage sludge into the compost",level:"main",given:"Food waste with 60 % water, dry leaves with 10 % and sludge with 75 %. For each tonne of leaves, 2 t of food waste are used.",req:"Sludge that can be added so that the mixture has 55 % water.",assume:"Nothing evaporates while mixing.",eq:"Σ water = 0.55 × Σ mass",
+rows:[["Water without sludge","1 × 0.10 + 2 × 0.60","1.30 t"],["Balance","1.30 + 0.75x = 0.55(3 + x)",""],["Sludge","(1.65 − 1.30)/(0.75 − 0.55)","1.75 t"]],
+answer:"1.75 t of sludge for 3 t of the mixture.",meaning:"Sludge brings water and nitrogen, leaves bring carbon and let air in. Together they fit.",mistakes:"Averaging the percentages without the masses."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Door-to-door segregated collection; decentralised composting; material recovery facilities; capping and gas control of old dumps (biomining); engineered landfills for residue only.</p>
-<p><span class="tag acad">Academic simplification</span>Average composition; waste varies with season and neighbourhood.</p></div>`,
+<p><span class="tag mand">Law</span>Sorting at the house into wet, dry and hazardous has been compulsory in India since the Solid Waste Management Rules 2016. Burning rubbish in the open is forbidden.</p>
+<p><span class="tag rec">Good practice</span>Collect the wet part every day and the dry part twice a week. Give the ragpickers fixed work in the sorting hall. They know the materials better than anyone else.</p>
+<p><span class="tag acad">Academic simplification</span>The composition is different in each quarter of a town and in each season. After Diwali and in the mango season, measure again.</p></div>`,
 code:[],
-stops:`The dump does not burn by spite; anaerobic decomposition makes methane, which ignites in air at 5–15 % concentration.`,
+stops:`Bacteria do the same work in the hill and in the compost heap. The only difference is the air. With air they make CO₂ and humus, without it methane and leachate.`,
 practice:[
-{level:"basic",q:"Indian municipal solid waste is best suited to:",o:["Incineration","Composting","Pyrolysis only","Deep-well injection"],a:1,w:"High organic, high moisture."},
-{level:"basic",q:"Leachate is:",o:["Landfill gas","Liquid that has passed through waste","Fly ash","Compost"],a:1,w:"Contaminated water."},
-{level:"pre",q:"Optimum C/N ratio for composting is about:",o:["5","25–30","100","500"],a:1,w:"Balanced nutrition for microbes."},
-{level:"pre",q:"In a hauled container system, the time per trip includes:",o:["Only travel","Pickup, at-site and haul times","Only pickup","Processing time"],a:1,w:"T = P + s + h."},
-{level:"pre",q:"A composite landfill liner combines:",o:["Sand and gravel","Compacted clay and a geomembrane","Concrete and steel","Compost and soil"],a:1,w:"Low permeability."},
-{level:"main",ar:true,q:"Assertion (A): Segregation at source is the key step in solid waste management. Reason (R): Mixed waste is hard to compost, recycle or burn efficiently.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"SWM Rules 2016."}],
-remember:["Per capita 0.3–0.6 kg/day; loose 250–500, compacted 700–1000 kg/m³.","HCS T = P + s + a + bx; N = H(1 − W)/T.","Compost C/N 25–30, moisture 50–60 %.","Landfill: liner, leachate, gas, cover.","Fly ash, C&D waste, plastics: reuse."],
-formulas:[["Haul time","h = a + bx"],["Trips","N = H(1 − W)/T"],["Moisture","(w − d)/w"]],
-sources:["PW · Environment · Solid Waste Management (class notes); SWM DPP Q5 (typed key)","Numbers in qa/act12_checks.py"]
+{level:"basic",q:"Paper (80 kg/m³) and stones (500 kg/m³) are mixed, half and half by mass. What's the density?",o:["290 kg/m³","420 kg/m³","138 kg/m³","250 kg/m³"],a:2,w:"1/(0.5/80 + 0.5/500) = 138. The light part takes up nearly all the space. 290 would be right for half and half by volume."},
+{level:"pre",q:"A compost heap smells strongly of ammonia. What do you add?",o:["Dry leaves or straw","More kitchen waste","Water","Lime"],a:0,w:"The heap has more nitrogen than the bacteria can use. Dry leaves bring carbon. Lime would drive out even more ammonia."},
+{level:"pre",q:"Rubbish has 12 MJ/kg as thrown away and 40 % water. What's the energy of the dry matter?",o:["7.2 MJ/kg","16.8 MJ/kg","30 MJ/kg","20 MJ/kg"],a:3,w:"All the energy is in the 60 % dry matter: 12/0.6 = 20."},
+{level:"main",q:"A truck needs T = 0.5 + 0.02x hours for a trip (x km there and back) and works 7 hours a day. The site is moved from 5 km away to 25 km away. How do the trips change?",o:["From 10 to 2","From 10 to 4 or 5","From 14 to 7","They stay the same"],a:1,w:"x = 10: 7/0.7 = 10 trips. x = 50: 7/1.5 = 4.7. You'd need twice as many trucks, or a transfer station."},
+{level:"pre",q:"Why does a landfill get a plastic sheet and also clay under it?",o:["The sheet is tight except at holes, and at a hole the clay lets only little through","The clay protects the sheet from the sun","The clay gives off methane","The sheet carries the weight"],a:0,w:"A sheet over gravel would leak freely through a hole. Clay alone lets a little through over the whole area."},
+{level:"pre",q:"In a cellar beside an old dump, 8 % methane is measured in the air. What's true?",o:["Harmless, methane isn't poisonous","Too much methane to burn","It's dangerous only above 50 %","It can explode at any spark. Leave, switch nothing on, let air in"],a:3,w:"Between 5 and 15 % it explodes. Even a light switch can make the spark."},
+{level:"main",q:"A town of 50 000 people makes 3 kg per person and day. The landfill density is 500 kg/m³ and the height 6 m. How much land is used in a year?",o:["0.6 ha","5.5 ha","1.8 ha","11 ha"],a:2,w:"50 000 × 3 × 365 = 54 750 t, which is 109 500 m³. Divided by 6 m: 18 250 m² = 1.8 ha."},
+{level:"pre",q:"Which waste should be burned and not composted?",o:["Vegetable peels","Dry cardboard soiled with paint","Garden leaves","Cow dung"],a:1,w:"It burns well, and paint would poison the compost. The other three are wet or good food for bacteria."},
+{level:"pre",q:"What's the difference between pyrolysis and incineration?",o:["Pyrolysis needs more air","Pyrolysis works without oxygen and needs heat from outside","Incineration needs heat from outside all the time","There's none"],a:1,w:"Without oxygen nothing burns. The heat only splits the material into gas, oil and char. Incineration gives off heat."},
+{level:"main",ar:true,q:"Assertion (A): Mixed rubbish of an Indian town burns badly. Reason (R): It contains much plastic, which has a low energy value.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:2,w:"It burns badly because of the wet food and the dust. Plastic has 32 MJ/kg, more than coal."}],
+remember:["0.4 to 0.8 kg per person and day. About half is wet food.","Density from shares by mass: add the volumes.","Compost: air, 50 to 60 % water, C/N about 30 (30 to 50 in the class notes), above 55 °C for 3 days.","Indore with air, Bangalore nearly without.","Incineration: much air. Gasification: little. Pyrolysis: none.","Landfill: clay and HDPE, leachate pipes, gas pipes, 15 cm of soil every day.","Methane explodes at 5 to 15 % in air.","Magnet for iron, eddy current for aluminium, air for light things, drum for size."],
+formulas:[["Density of a mixture","1/ρ = Σ(share by mass/ρ_i)"],["Water content","(wet − dry)/wet × 100"],["Energy of the dry matter","E × 100/(100 − water %)"],["Time for a trip","T = P + s + a + b x"],["Oxygen needed","(4a + b − 2c − 3d)/4 mol of O₂"],["Methane","(4a + b − 2c − 3d)/8 mol of CH₄"],["Volume of a landfill","mass/density × (1 + share of soil)"]],
+sources:["PW class notes: Environment, Solid Waste Management lectures 1 to 3 and practice sheet","Numbers checked in tools/check_12.py"]
 });
 
 NAGAR.q(12,{
 t:"Why does the smoke hug the ground in the mornings?",short:"Air and noise pollution",
-sub:"Pollutants and effects · meteorology: lapse rates, stability, inversions, plume shapes · mixing height · Gaussian dispersion and effective stack height · control devices · air quality standards and AQI · noise: decibels, addition, Leq, standards, control",
+sub:"Pollutants and limits · AQI · lapse rate, stability, inversion · mixing height · plume shapes · chimney height, plume rise, Gaussian plume · cyclone, bag filter, precipitator, scrubber · decibels, distance, L_eq, limits for noise",
 builds:`<a href="#act12-q9">12.9 Waste burning</a>`,leads:`<a href="#act12-q11">12.11 Climate</a>`,
 walk:{photo:"a12-smog",place:"The brick kilns and the highway",sk:"lorry",why:["poor planning","climate change"],sees:"On winter mornings the smoke of the brick kilns and of the burning dump lies over the town. By noon it's gone, and in the evening it comes back. The horns of the lorries can be heard from the highway all day."},
 talk:[
@@ -56,41 +84,69 @@ talk:[
 ["v","Exactly. Atmospheric stability decides where the smoke goes. And noise, too, adds in its own strange way."]],
 feeling:`<p>Air pollutants come from combustion, industry, traffic and dust; some form in the air (ozone, secondary particles). Their concentration at the ground depends on the emission, the wind and the atmosphere's stability: unstable air mixes them up and away, stable air and inversions trap them. Noise is measured on a logarithmic scale: doubling the energy adds only 3 dB, but the ear and health feel the difference.</p>`,
 voice:{who:"The morning smoke speaks",text:`<p>I wanted to rise, but the cold air held me down like a lid. I spread across your roofs and into your children's breath. Build my chimneys taller, clean me before I leave, and I will be gone by sunrise.</p>`},
-theory:`<h4>Meteorology</h4>
-<p>Dry adiabatic lapse rate (ALR) about 9.8 °C/km. Environmental lapse rate (ELR) greater than ALR: unstable (superadiabatic) → looping plume; ELR less than ALR: stable (subadiabatic) → coning; inversion (temperature rising with height) → fanning; inversion above the stack → fumigation (worst for ground level); inversion below → lofting (best). Mixing height from the intersection of the ALR from the surface temperature with the ELR.</p>
-<h4>Dispersion</h4>
-<div class="eq">Ground-level, centreline: C(x, 0, 0) = [Q/(πσ<sub>y</sub>σ<sub>z</sub>u)]exp(−H²/2σ<sub>z</sub>²)</div>
-<p>Effective stack height H = h + Δh (Holland, Briggs plume rise). σ<sub>y</sub>, σ<sub>z</sub> from Pasquill–Gifford stability classes A (very unstable) to F (very stable).</p>
-<h4>Control and standards</h4>
-<p>Gravity settling chambers, cyclones (coarse particles), fabric (bag) filters (fine, high efficiency), electrostatic precipitators (Deutsch η = 1 − e<sup>−wA/Q</sup>), wet scrubbers (gases and particles), flue-gas desulphurisation. National Ambient Air Quality Standards and AQI (CPCB; values not on disk). Units: ppm = (μg/m³ × 24.45/M) × 10⁻³ at 25 °C.</p>
+theory:`<p>This part is for looking things up. The lesson above shows where each formula comes from.</p>
+<h4>Dust</h4>
+<ul class="plain"><li>Smoke 0.01 to 1 µm, fumes 0.1 to 1 µm, dust 1 to 200 µm, mist below 10 µm, aerosol below 1 µm. A hair is 50 to 70 µm.</li>
+<li>Measured by weighing a filter: (weight after − weight before)/(flow × time).</li></ul>
+<h4>Instruments</h4>
+<ul class="plain"><li>SO₂: West and Gaeke method, UV fluorescence. NO₂: Jacob and Hochheiser, chemiluminescence. CO: infrared (NDIR). Hydrocarbons: gas chromatography. Ozone: UV.</li></ul>
+<h4>Meteorology</h4>
+<ul class="plain"><li>Dry air cools by 9.8 °C/km, wet air by about 6 °C/km, because condensing water gives off heat.</li>
+<li>Falls faster than 9.8: superadiabatic, unstable. Slower: subadiabatic, stable. Same: neutral. Rises: inversion.</li>
+<li>Radiation inversion: at the ground on clear nights. Subsidence inversion: sinking air in a high-pressure area, up to 1500 m and more, for days.</li>
+<li>Wind at another height: u<sub>2</sub>/u<sub>1</sub> = (z<sub>2</sub>/z<sub>1</sub>)<sup>1/7</sup>.</li></ul>
+<h4>Gaussian plume at the ground</h4>
+<ul class="plain"><li>C = Q/(πuσ<sub>y</sub>σ<sub>z</sub>) × exp[−½(y²/σ<sub>y</sub>² + H²/σ<sub>z</sub>²)]. Largest value about where σ<sub>z</sub> = 0.707H.</li></ul>
+<h4>Chimneys</h4>
+<ul class="plain"><li>At least 30 m for factories, 220 m for power stations of 200 to 500 MW and 275 m above 500 MW (class notes).</li></ul>
+<h4>AQI in India</h4>
+<ul class="plain"><li>8 pollutants: PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃, Pb. Good up to 50, satisfactory 100, moderate 200, poor 300, very poor 400, severe 500.</li></ul>
 <h4>Noise</h4>
-<p>L = 10 log(I/I<sub>0</sub>) = 20 log(p/p<sub>0</sub>); adding levels L = 10 log Σ10<sup>L<sub>i</sub>/10</sup>; Leq = 10 log[(1/T)Σt<sub>i</sub>10<sup>L<sub>i</sub>/10</sup>]; point source: −6 dB per doubling of distance (20 log); Ldn adds 10 dB to night levels. Control at source, path (barriers), receiver.</p>
-<p class="trap"><b>Exam traps.</b> Fumigation, not fanning, gives the worst ground-level concentrations. Two equal sources add 3 dB, not double. Inverse-square law: −6 dB per doubling of distance for a point source.</p>`,
-sim:{name:"plume",title:"read the morning sky",cap:"Plume shape for a stack under different atmospheric conditions: compare the environmental lapse rate with the dry adiabatic rate (9.8 °C/km)."},
+<ul class="plain"><li>Adding two levels quickly: difference 0 or 1, add 3; 2 or 3, add 2; 4 to 8, add 1; 9 and more, add nothing.</li>
+<li>L<sub>10</sub> is the level that's exceeded 10 % of the time. L<sub>90</sub> is the background.</li>
+<li>Some exam questions average levels with 20 log[(1/N)Σ10<sup>L/20</sup>], which averages the pressure. L<sub>eq</sub> uses energy, 10 log.</li></ul>`,
+sim:{name:"plume",title:"read the shape of the smoke",cap:"Set how the temperature changes with height, below and above the top of the chimney. Falling by more than 9.8 °C per km means unstable air. A negative number means that it gets warmer with height, an inversion."},
 solved:[
-{t:"Smoke from the old power plant (PW sheet)",level:"pre",given:"(a) 1000 MW coal plant at 38 % efficiency; coal 21 MJ/kg with 3 % sulphur. (b) Air sample with 830 μg/m³ of SO₂ at 25 °C, 1 atm (24.5 L/mol).",req:"(a) SO₂ emission; (b) ppm.",assume:"All S to SO₂.",eq:"coal = P/(ηCV); ppm = (μg/m³)(24.5/64) × 10⁻³",rows:[["(a) Coal","10⁹/(0.38 × 21 × 10⁶)","125.3 kg/s"],["(a) SO₂","125.3 × 0.03 × 2","7.52 kg/s"],["(b) ppm","0.830 × 24.5/64","0.318 ppm"]],answer:"7.52 kg/s; 0.318 ppm (PW keys).",meaning:"Over 650 tonnes of SO₂ a day from one plant without desulphurisation.",mistakes:"Using electrical output without dividing by efficiency."},
-{t:"Ground-level concentration on a stable morning",level:"main",given:"Emission Q = 100 g/s; effective height H = 60 m; wind u = 5 m/s; at the point of interest σ<sub>y</sub> = 80 m, σ<sub>z</sub> = 40 m.",req:"Ground-level centreline concentration.",assume:"Gaussian plume with ground reflection.",eq:"C = [Q/(πσ<sub>y</sub>σ<sub>z</sub>u)]exp(−H²/2σ<sub>z</sub>²)",rows:[["Q/(πσ<sub>y</sub>σ<sub>z</sub>u)","100/(π × 80 × 40 × 5)","1.99 × 10⁻³ g/m³"],["exp(−H²/2σ<sub>z</sub>²)","exp(−3600/3200)","0.325"],["C","","646 μg/m³"]],answer:"About 650 μg/m³: far above healthy levels.",meaning:"A taller stack (larger H) cuts this exponentially; an ESP or scrubber cuts Q.",mistakes:"Forgetting the square on H and σ<sub>z</sub>."},
-{t:"Noise along the highway (PW sheet)",level:"pre",given:"(a) 90 dB for 5 min then 60 dB for 50 min. (b) 60 dB 8 h, 80 dB 4 h, 100 dB 1 h, 70 dB 5 h. (c) 63 dB at 50 m from a point source; at 100 m? (d) Two 80 dB sources together.",req:"Leq and levels.",assume:"Energy averaging.",eq:"Leq = 10 log[(1/T)Σt<sub>i</sub>10<sup>L<sub>i</sub>/10</sup>]",rows:[["(a)","10 log[(5 × 10⁹ + 50 × 10⁶)/55]","79.6 dB"],["(b)","10 log[(8 × 10⁶ + 4 × 10⁸ + 10¹⁰ + 5 × 10⁷)/18]","87.6 dB"],["(c)","63 − 20 log 2","57.0 dB"],["(d)","10 log(2 × 10⁸)","83.0 dB"]],answer:"79.6, 87.6, 57.0 and 83.0 dB (PW keys for a–c).",meaning:"Five minutes of loud noise dominates nearly an hour's average.",mistakes:"Averaging decibels arithmetically."}],
+{t:"How much air dilutes the exhaust?",level:"main",given:"An engine gives off 0.03 m³ of CO per minute. In the tunnel, at most 50 ppm are allowed.",req:"Fresh air per minute.",assume:"The fresh air contains no CO, and everything is mixed.",eq:"flow × concentration = amount",
+rows:[["Allowed","50 ppm","50 × 10<sup>−6</sup>"],["Air","0.03/(50 × 10<sup>−6</sup>)","600 m³ a minute"]],
+answer:"600 m³ a minute.",meaning:"In a tunnel 8 m wide and 5 m high, that's wind of 0.25 m/s for one engine. For 20 engines it would be 5 m/s.",mistakes:"Converting to µg/m³ first. ppm already is a share of the volume."},
+{t:"Dust from a filter",level:"main",given:"A filter weighs 21.876 g before and 26.589 g after 48 hours. The flow falls evenly from 1.8 to 1.6 m³ a minute.",req:"Dust in µg/m³.",assume:"Average flow 1.7 m³ a minute.",eq:"C = mass/(flow × time)",
+rows:[["Dust","26.589 − 21.876","4.713 g"],["Air","1.7 × 2880","4896 m³"],["Concentration","4.713 × 10⁶/4896","963 µg/m³"]],
+answer:"963 µg/m³.",meaning:"Nearly ten times the limit for PM10. The flow falls because the filter gets clogged.",mistakes:"Using 1.8 for the whole time."},
+{t:"Better precipitator",level:"main",given:"A precipitator with 5600 m² of plates holds back 96 % of the dust in 185 m³/s of gas.",req:"Plate area for 99 %.",assume:"The same drift speed w.",eq:"η = 1 − e<sup>−wA/Q</sup>",
+rows:[["w","−ln(0.04) × 185/5600","0.106 m/s"],["A","−ln(0.01) × 185/0.1063","8012 m²"],["More","8012/5600","+43 %"]],
+answer:"8012 m².",meaning:"What gets through falls from 4 to 1 %, a quarter. For that, 43 % more plate is needed.",mistakes:"Scaling with the efficiency: 5600 × 99/96 = 5775 m²."},
+{t:"Number of filter bags",level:"main",given:"10 m³/s of gas. Bags of 0.45 m diameter and 7.5 m length. The gas may pass through the cloth at 2 m a minute. (GATE 2016)",req:"Number of bags.",assume:"Only the side of the bag counts.",eq:"area = flow/speed",
+rows:[["Area","10 × 60/2","300 m²"],["One bag","π × 0.45 × 7.5","10.6 m²"],["Bags","300/10.6 = 28.3","29"]],
+answer:"29 bags.",meaning:"In practice you build more, so that some can be shaken clean while the others work.",mistakes:"Mixing seconds and minutes, or rounding down."},
+{t:"Noise of a whole day",level:"main",given:"60 dB for 8 h, 80 dB for 4 h, 100 dB for 1 h and 70 dB for 5 h.",req:"L<sub>eq</sub> of the 18 hours.",assume:"Energy average.",eq:"L<sub>eq</sub> = 10 log[Σ t 10<sup>L/10</sup>/Σ t]",
+rows:[["60 dB","8 × 10⁶","0.008 × 10⁹"],["80 dB","4 × 10⁸","0.4 × 10⁹"],["100 dB","1 × 10¹⁰","10 × 10⁹"],["70 dB","5 × 10⁷","0.05 × 10⁹"],["Average","10.458 × 10⁹/18","5.81 × 10⁸"],["L<sub>eq</sub>","10 log(5.81 × 10⁸)","87.6 dB"]],
+answer:"87.6 dB.",meaning:"96 % of the energy comes in the single loud hour.",mistakes:"Averaging the decibels: 71 dB."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Taller stacks and ESPs or bag filters on kilns and plants; shifting kilns to cleaner technology (zig-zag firing); no open burning of waste; green belts and noise barriers along highways; CPCB standards and AQI monitoring (values not on disk).</p>
-<p><span class="tag acad">Academic simplification</span>Gaussian model assumes steady wind and flat terrain.</p></div>`,
+<p><span class="tag mand">Law</span>Air (Prevention and Control of Pollution) Act 1981, National Ambient Air Quality Standards 2009, Noise Pollution Rules 2000. A silence zone reaches 100 m around hospitals, schools and courts.</p>
+<p><span class="tag rec">Good practice</span>Before you choose the place for a kiln or a factory, get the wind rose of the whole year, and draw the plume for calm winter nights.</p>
+<p><span class="tag acad">Academic simplification</span>The Gaussian plume assumes flat land and steady wind. In a valley or between tall houses it can be wrong by several times.</p></div>`,
 code:[],
-stops:`The smoke does not "want" to rise; buoyant air rises only while it is warmer than its surroundings, which an inversion prevents.`,
+stops:`A lid of warm air sounds strange, because warm air should rise. But this warm air is already on top. It has no reason to come down, and the cold air below is too heavy to go up.`,
 practice:[
-{level:"basic",q:"An inversion is a layer in which temperature:",o:["Falls with height faster than ALR","Rises with height","Is constant","Falls at ALR"],a:1,w:"Very stable."},
-{level:"basic",q:"The worst ground-level pollution from a stack occurs during:",o:["Looping","Coning","Fumigation","Lofting"],a:2,w:"Inversion above, unstable below."},
-{level:"pre",q:"Two equal noise sources of 70 dB together give:",o:["70 dB","73 dB","76 dB","140 dB"],a:1,w:"+3 dB."},
-{level:"pre",q:"The device best for fine particles at high efficiency:",o:["Settling chamber","Cyclone","Fabric filter or ESP","Spray tower"],a:2,w:"Submicron capture."},
-{level:"pre",q:"Doubling the distance from a point noise source reduces the level by about:",o:["3 dB","6 dB","10 dB","20 dB"],a:1,w:"20 log 2."},
-{level:"main",ar:true,q:"Assertion (A): A superadiabatic atmosphere produces a looping plume. Reason (R): Displaced air parcels keep accelerating vertically in unstable air.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"ELR > ALR."}],
-remember:["ALR ≈ 9.8 °C/km.","ELR > ALR unstable (looping); < ALR stable (coning); inversion (fanning); fumigation worst; lofting best.","C = Q/(πσyσzu)·exp(−H²/2σz²).","ESP η = 1 − e^(−wA/Q).","dB add by energy; −6 dB per doubling of distance."],
-formulas:[["Gaussian ground-level","C = Q/(πσyσzu)exp(−H²/2σz²)"],["Deutsch","η = 1 − exp(−wA/Q)"],["Noise addition","L = 10 log Σ10^(Li/10)"],["Leq","10 log[(1/T)Σti10^(Li/10)]"]],
-sources:["PW · Environment · Air Pollution DPP Q15, Q16; Noise Pollution DPP Q1, Q3, Q6 (typed keys)","Numbers in qa/act12_checks.py"]
+{level:"basic",q:"At 10 m it's 15.5 °C, and at 60 m 15.0 °C. What's the air like?",o:["Unstable, just more than 9.8 °C per km","Stable","An inversion","It can't be known"],a:0,w:"0.5 °C in 50 m is 10 °C per km. That's slightly more than 9.8, so a parcel that rises stays warmer than the air around it."},
+{level:"pre",q:"A kiln owner builds his chimney twice as high and changes nothing else. What happens to the SO₂?",o:["It's halved","It disappears in the upper air","The same amount is let out. Near the kiln there's less at the ground, but it's spread further","It becomes harmless"],a:2,w:"The chimney only changes the place and the thinning. Further away it still becomes acid rain."},
+{level:"pre",q:"PM2.5 gives an index of 180, PM10 one of 140 and ozone one of 90. What's the AQI?",o:["137","410","90","180"],a:3,w:"The highest single index counts. Neither the average nor the sum."},
+{level:"main",q:"Ground temperature 30 °C. The air measured in the morning has 22 °C at the ground and gets 6 °C colder per km. How high is the mixing height? (10 °C per km for the parcel)",o:["0.8 km","2.0 km","3.0 km","5.2 km"],a:1,w:"30 − 10z = 22 − 6z, so z = 8/4 = 2 km."},
+{level:"pre",q:"Which device do you choose for sticky, damp smoke that also contains SO₂?",o:["Bag filter","Dry cyclone","Wet scrubber with lime","Settling chamber"],a:2,w:"Damp dust would clog the bags. The scrubber takes out both, dust and gas. But its water must be treated."},
+{level:"main",q:"Three precipitators after each other hold back 80, 60 and 50 % of the dust that reaches them. What's the total?",o:["96 %","63 %","90 %","190 %"],a:0,w:"0.2 × 0.4 × 0.5 = 0.04 gets through."},
+{level:"pre",q:"A generator makes 74 dB at 30 m. How loud is it at 60 m, without walls?",o:["37 dB","71 dB","72 dB","68 dB"],a:3,w:"A point source: 20 log 2 = 6 dB less for each doubling."},
+{level:"main",q:"Machines with 60, 69, 70 and 79 dB run in one hall. What do you do first to make it quieter?",o:["Make all four 3 dB quieter","Treat the one with 79 dB, because it makes nearly all of the noise","Turn off the one with 60 dB","Turn off the ones with 69 and 70 dB"],a:1,w:"Together they make 79.9 dB. Without the loudest it would be 72.8. Without the two at 69 and 70 it would still be 79.1."},
+{level:"pre",q:"Why is ozone highest in the early afternoon and not in the morning rush hour?",o:["The cars give off ozone in the afternoon","Ozone comes down from above at noon","It's formed from NO₂ and hydrocarbons by sunlight, and that takes hours","People measure only at noon"],a:2,w:"It's a secondary pollutant. The exhaust of the morning is the raw material, and the sun does the work."},
+{level:"main",ar:true,q:"Assertion (A): The air at the ground is often worst shortly after sunrise. Reason (R): The sun mixes the air at the ground, while an inversion above still holds the smoke down.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"That's fumigation. The smoke that collected in a layer during the night is mixed down to the ground."}],
+remember:["Rising dry air cools by 9.8 °C per km.","Air around it cools faster: unstable. Slower: stable. Warmer above: inversion.","Fumigation is the worst for the ground, lofting the best.","SO₂ = 2 × sulphur. µg/m³ = ppm × M × 1000/24.45.","AQI = the highest single index.","In series, multiply what gets through.","Cyclone for coarse dust, bag filter and precipitator for fine dust, scrubber for gases too.","Two equal sources +3 dB. Double distance −6 dB (point), −3 dB (line).","L_eq averages energy. The loudest minutes decide."],
+formulas:[["From ppm to mass","µg/m³ = ppm × M × 1000/24.45"],["Index","I = I_lo + (C − C_lo)/(C_hi − C_lo) × (I_hi − I_lo)"],["Chimney for SO₂","h = 14 Q^(1/3), Q in kg/h"],["Chimney for dust","h = 74 Q^0.27, Q in t/h"],["Plume rise (Holland)","Δh = (V d/u)[1.5 + 0.00268 p d (T_s − T_a)/T_s]"],["Gaussian plume at the ground","C = Q/(π u σ_y σ_z) e^(−H²/(2σ_z²))"],["Precipitator (Deutsch)","η = 1 − e^(−w A/Q)"],["Sound level","L = 20 log(p/p₀)"],["Adding","L = 10 log Σ10^(L_i/10)"],["Distance, point","L₂ = L₁ − 20 log(r₂/r₁)"],["Equivalent level","L_eq = 10 log[Σ t_i 10^(L_i/10)/Σ t_i]"]],
+sources:["PW class notes: Environment, Air Pollution lectures 1 to 3, Noise Pollution, practice sheets","National Ambient Air Quality Standards 2009 and Noise Rules 2000, as given in the class notes","Numbers checked in tools/check_12.py"]
 });
 
 NAGAR.q(12,{
 t:"Why are the hills bare and the summers hotter?",short:"Ecology, energy and climate",
-sub:"Ecosystems: structure, food chains, energy flow, nutrient cycles · biodiversity and conservation · environmental degradation · energy resources and conservation · climate change: greenhouse gases, impacts, agreements, India's missions · environmental impact assessment",
+sub:"Ecosystem, food chain, energy pyramid · cycles of carbon, nitrogen and phosphorus · eutrophication · biodiversity · greenhouse effect and warming potential · agreements · energy sources · environmental impact assessment",
 builds:`<a href="#act12-q10">12.10 Air</a> · <a href="#act11-q2">11.2 Abstractions</a>`,leads:`14 Planning · Finale`,
 walk:{photo:"a12-gully",place:"The hills above the town",sk:"ghat",why:["climate change","poor planning"],sees:"The hills above the town were once covered with forest. Now they're bare, with deep gullies. The springs have dried up, and old people say that the summers are hotter and the rain is heavier and shorter than it used to be."},
 talk:[
@@ -101,32 +157,56 @@ talk:[
 ["v","That is what an environmental impact assessment is for: to ask, before building, what the project will do to everything around it."]],
 feeling:`<p>An ecosystem is a web of living things and their environment, linked by flows of energy (one way, from the sun, about 10 % passed up each level) and cycles of matter (carbon, nitrogen, water). Human activity degrades them: deforestation, pollution, overuse. Burning fossil fuels raises atmospheric CO₂ and warms the climate, changing rainfall and extremes. Engineers respond by reducing emissions, adapting designs, and assessing impacts before projects begin.</p>`,
 voice:{who:"The bare hill speaks",text:`<p>My trees held the rain and gave it to the springs. They were cut, and now I give my soil to your reservoir and my rain to your floods. Plant me again; I am your first dam.</p>`},
-theory:`<h4>Ecosystems</h4>
-<p>Producers, consumers, decomposers; food chains and webs; ecological pyramids (numbers, biomass, energy: always upright); Lindeman's 10 % law of energy transfer; biogeochemical cycles (carbon, nitrogen, phosphorus, water); ecological succession; biodiversity (genetic, species, ecosystem), hotspots, in-situ and ex-situ conservation.</p>
-<h4>Energy</h4>
-<p>Conventional (coal, oil, gas, nuclear, large hydro) and renewable (solar, wind, small hydro, biomass, geothermal, tidal); energy conservation and efficiency in buildings (codes such as ECBC) and transport.</p>
-<h4>Climate change</h4>
-<p>Greenhouse gases (CO₂, CH₄, N₂O, fluorinated gases) and global warming potential; impacts (temperature, extremes, sea level, glaciers, agriculture, health); mitigation and adaptation. International framework: UNFCCC (1992), Kyoto Protocol (1997), Paris Agreement (2015) with nationally determined contributions. India's National Action Plan on Climate Change (2008) and its national missions (solar, energy efficiency, sustainable habitat, water, Himalayan ecosystem, green India, sustainable agriculture, strategic knowledge). Dated targets and current figures change; consult the latest official sources.</p>
-<h4>Environmental impact assessment</h4>
-<p>Screening, scoping, baseline studies, impact prediction and evaluation, mitigation and environmental management plan, public consultation (hearing), appraisal and decision, monitoring. In India, under the EIA notification (2006, amended), projects are in categories A (central) and B (state).</p>
-<p class="trap"><b>Exam traps.</b> The pyramid of energy is never inverted. Energy flows, matter cycles. Public hearing is part of public consultation in EIA.</p>`,
+theory:`<p>This part is for looking things up. The lesson above explains the ideas.</p>
+<h4>Ecology</h4>
+<ul class="plain"><li>Pyramid of energy: always upright. Pyramid of numbers: can be upside down (one tree, many insects). Pyramid of biomass: upside down in the sea, where the small algae multiply quickly.</li>
+<li>Habitat: where a species lives. Niche: what it does there. Ecotone: the zone between two ecosystems, with many species. Keystone species: a few animals on which many others depend, such as the tiger.</li>
+<li>Succession: primary on bare rock, secondary where soil is still left (after a fire). The final state is called climax.</li>
+<li>How species live together: mutualism (both gain), commensalism (one gains, the other doesn't mind), parasitism (one gains, the other loses).</li></ul>
+<h4>Protected areas</h4>
+<ul class="plain"><li>National park: no grazing, no private rights. Wildlife sanctuary: some uses are allowed. Biosphere reserve: core, buffer and transition zone.</li></ul>
+<h4>Air layers</h4>
+<ul class="plain"><li>Troposphere to about 12 km (weather), stratosphere to about 50 km (ozone layer), mesosphere to about 90 km, then thermosphere.</li></ul>
+<h4>Laws in India</h4>
+<ul class="plain"><li>Wildlife (Protection) Act 1972, Water Act 1974, Forest (Conservation) Act 1980, Air Act 1981, Environment (Protection) Act 1986, Biological Diversity Act 2002, National Green Tribunal Act 2010.</li></ul>
+<h4>International</h4>
+<ul class="plain"><li>Ramsar 1971 (wetlands), Stockholm 1972, CITES 1973 (trade in species), Montreal 1987, Basel 1989 (hazardous waste), Rio 1992 (climate, biodiversity, desertification), Kyoto 1997, Stockholm Convention 2001 (long-lived poisons), Paris 2015.</li>
+<li>Targets and figures change every year. Before the exam, check the latest ones.</li></ul>
+<h4>EIA</h4>
+<ul class="plain"><li>Methods: checklist, matrix (Leopold: actions against effects), network, overlay of maps.</li></ul>`,
 solved:[
-{t:"How much of the sun reaches the eagle?",level:"basic",given:"Producers fix 10 000 kJ; 10 % transfer between levels.",req:"Energy at the tertiary consumer level.",assume:"Lindeman's 10 % law.",eq:"E<sub>n</sub> = E<sub>0</sub> × 0.1<sup>n</sup>",rows:[["Primary consumers","10 000 × 0.1","1000 kJ"],["Secondary","× 0.1","100 kJ"],["Tertiary","× 0.1","10 kJ"]],answer:"10 kJ.",meaning:"Long food chains are energy-poor; top predators are few and vulnerable.",mistakes:"Inverting the pyramid of energy."}],
+{t:"Three rivers and one pollutant",level:"main",given:"R1: 5 m³/s with 8 g/m³. R2: 15 m³/s with 12 g/m³. They join, then 3 m³/s are taken out for irrigation. After that R3 joins, 8 m³/s with 10 g/m³. The pollutant isn't broken down. (After GATE 2023)",req:"The concentration at the end.",assume:"Complete mixing each time.",eq:"C = ΣQC/ΣQ",
+rows:[["After R1 and R2","(40 + 180)/20","11 g/m³"],["After the outlet","17 m³/s","still 11 g/m³"],["After R3","(17 × 11 + 8 × 10)/25","10.68 g/m³"]],
+answer:"10.68 g/m³.",meaning:"Taking out water changes the mass but not the concentration.",mistakes:"Lowering the concentration at the outlet."},
+{t:"Fish for one eagle",level:"pre",given:"An eagle needs 2000 kJ a day from fish. The fish live on small animals, and these on algae. 10 % passes on at each step. Algae make 60 kJ a day on each m² of the lake.",req:"The lake area for one eagle.",assume:"It uses all fish that grow, and all the food passes along this chain.",eq:"E<sub>n</sub> = E<sub>0</sub> × 0.1<sup>n</sup>",
+rows:[["Small animals","2000/0.1","20 000 kJ"],["Algae","20 000/0.1","200 000 kJ"],["Area","200 000/60","3333 m²"]],
+answer:"In theory 0.33 hectares.",meaning:"In reality it's many hectares, because the eagle never finds all the fish. If people ate algae and not fish, the same lake could feed a hundred times as many.",mistakes:"Counting one step too few. Here 2000 kJ is the energy in the fish."},
+{t:"Which gas first?",level:"main",given:"A treatment plant lets out, each day, 1000 kg of CO₂ from the gas engine, 60 kg of methane through leaks and 4 kg of N₂O from the aeration tank.",req:"The effect as CO₂, and what to repair first.",assume:"Warming potential 28 for methane and 265 for N₂O.",eq:"CO₂ equivalent = mass × potential",
+rows:[["CO₂","1000 × 1","1000 kg"],["Methane","60 × 28","1680 kg"],["N₂O","4 × 265","1060 kg"],["Total","","3740 kg"]],
+answer:"3.7 tonnes a day. First close the methane leaks.",meaning:"The 60 kg that nobody sees do more than all the CO₂ from the chimney. And that CO₂ comes from food, so the plants took it from the air a short time before.",mistakes:"Judging by the mass."},
+{t:"Phosphorus limit for a lake",level:"main",given:"A lake has 0.5 km² of surface and an outflow of 3 million m³ a year. 2190 kg of phosphorus come in each year. Phosphorus sinks into the mud at 10 m a year.",req:"The concentration, and the load for at most 20 mg/m³.",assume:"Steady state, well mixed.",eq:"C = W/(Q + v A)",
+rows:[["v A","10 × 500 000","5 × 10⁶ m³/year"],["Q + v A","3 + 5","8 × 10⁶ m³/year"],["C","2190 × 10⁶ mg/(8 × 10⁶)","274 mg/m³"],["Allowed load","20 × 8 × 10⁶/10⁶","160 kg a year"],["Reduction","1 − 160/2190","93 %"]],
+answer:"274 mg/m³. The load must fall by 93 %.",meaning:"A treatment plant without a special step takes out only about a quarter of the phosphorus. So here the drains must be led around the lake.",mistakes:"Forgetting the part that sinks into the mud."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Catchment afforestation (it is also flood and sediment control, 11.4, 11.6); EIA for every major project; climate-resilient design values (rainfall intensities, flood frequencies) updated with new data; energy-efficient buildings.</p>
-<p><span class="tag acad">Academic simplification</span>The 10 % law is an average; transfer efficiencies vary between about 5 and 20 %.</p></div>`,
+<p><span class="tag mand">Law</span>For the projects listed in the EIA Notification 2006, nobody may begin building without the environmental clearance.</p>
+<p><span class="tag rec">Good practice</span>Always include the choice "build nothing" and at least one other place in the comparison. Collect the baseline over a whole year, or at least in one season that isn't the monsoon, as the rules ask.</p>
+<p><span class="tag acad">Academic simplification</span>10 % is a rough average. In real food chains it's 5 to 20 %. Our earth without greenhouse gases also ignores that it would then have more ice and reflect more light.</p></div>`,
 code:[],
-stops:`The hill does not "give" its soil in grief; without roots and litter, raindrop impact and overland flow detach and carry soil, which is erosion physics.`,
+stops:`The lake isn't "ill", and the algae aren't bad. They do in a green lake what they do in a clear one: they use what's there. The only thing that changed is how much is there.`,
 practice:[
-{level:"basic",q:"Which ecological pyramid is always upright?",o:["Numbers","Biomass","Energy","All of them"],a:2,w:"Energy is lost at each level."},
-{level:"basic",q:"The Paris Agreement was adopted in:",o:["1992","1997","2015","2021"],a:2,w:"COP 21."},
-{level:"pre",q:"Which is a greenhouse gas with high global warming potential relative to CO₂?",o:["Nitrogen","Methane","Oxygen","Argon"],a:1,w:"About 25–30 times over 100 years."},
-{level:"pre",q:"The first step of an EIA is:",o:["Public hearing","Screening","Monitoring","EMP"],a:1,w:"Is an EIA needed?"},
-{level:"pre",q:"In an ecosystem, energy:",o:["Cycles","Flows in one direction","Is created by decomposers","Is constant at each level"],a:1,w:"Sun to heat."},
-{level:"main",ar:true,q:"Assertion (A): Deforestation of a catchment increases flood peaks and reservoir sedimentation. Reason (R): Forest cover increases interception and infiltration and protects soil from erosion.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Act 11 in one sentence."}],
-remember:["Energy flows; matter cycles; 10 % law.","Pyramid of energy always upright.","GHGs: CO2, CH4, N2O, F-gases.","UNFCCC 1992, Kyoto 1997, Paris 2015; NAPCC 2008 missions.","EIA: screening, scoping, baseline, prediction, mitigation/EMP, public consultation, decision, monitoring."],
-formulas:[["10 % law","En = E0 × 0.1^n"]],
+{level:"basic",q:"Which pyramid can never be upside down?",o:["Energy","Numbers","Biomass","All of them can"],a:0,w:"Each level uses up most of its energy, so there's always less on the next one. One tree with thousands of insects shows that numbers can be upside down."},
+{level:"pre",q:"A lake has 0.9 mg/L of nitrogen and 0.3 mg/L of phosphorus. What limits the algae?",o:["Phosphorus","Neither","Oxygen","Nitrogen"],a:3,w:"N/P = 3, less than 7. Nitrogen runs out first. Still, one usually reduces phosphorus, because some algae can take nitrogen from the air."},
+{level:"pre",q:"Fish die at a green lake, always just before sunrise. Why?",o:["It's too cold for them","At night the algae make no oxygen, but use it, like the bacteria. Before sunrise the least is left","The algae are poisonous only at night","The water is too salty in the morning"],a:1,w:"During the day there's even too much oxygen. A measurement at noon would show nothing wrong."},
+{level:"pre",q:"Mercury in the water of a bay is far below the limit. The doctors still warn people not to eat large tuna. Why?",o:["Tuna drinks much water","Mercury is formed in the kitchen","The poison becomes more concentrated at each step of the food chain, and tuna is near the top","The limit is wrong for salt water"],a:2,w:"Biomagnification. Small fish are safer than large old ones."},
+{level:"main",q:"With 1 % less reflection, how does the heat coming in change (1361 W/m², reflection 30 % → 29 %)?",o:["+13.6 W/m²","+0.3 W/m²","No change","+3.4 W/m²"],a:3,w:"1361 × 0.01/4 = 3.4 W/m². That's about as much as all the additional CO₂ since 1750 and shows why melting ice makes the warming stronger."},
+{level:"pre",q:"Which of these is adaptation and not mitigation?",o:["A storm drain built for 15 % more rain","Solar panels on the pump house","A forest that stores CO₂","Burning landfill gas"],a:0,w:"It doesn't reduce the warming. It prepares the town for its effects."},
+{level:"pre",q:"Why is landfill gas burned even when nobody needs the heat?",o:["Burning removes the CO₂","To keep animals away","Burning turns methane into CO₂, which warms far less","It's cheaper than a pipe"],a:2,w:"1 kg of methane (28) becomes 2.75 kg of CO₂ (2.75). The effect falls to about a tenth."},
+{level:"pre",q:"What's the first step of an EIA?",o:["Public hearing","Screening: is an assessment needed?","Monitoring","Mitigation plan"],a:1,w:"First it's decided whether and at which level it's needed. Then comes scoping."},
+{level:"pre",q:"What did the Montreal Protocol deal with?",o:["CO₂ from cars","Trade in rare animals","Wetlands","CFCs that destroy the ozone layer"],a:3,w:"1987. The ozone layer is recovering since then. Kyoto and Paris deal with the climate."},
+{level:"main",ar:true,q:"Assertion (A): After forest is cut down on a hill, floods get higher and springs dry up earlier. Reason (R): Trees and leaf litter let more rain sink into the ground, and it feeds the springs slowly.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The same rain now runs off within hours. It's missing later in the ground."}],
+remember:["Energy passes through once, about 10 % per step. Matter goes in circles.","The energy pyramid is always upright.","N/P above 7: phosphorus is the limit.","Eutrophication: nutrients, algae, dead algae, no oxygen at the bottom.","Without greenhouse gases −18 °C, with them 15 °C.","Warming potential: CO₂ 1, methane 28 (25 in the class notes), N₂O 265.","Montreal 1987 ozone, Kyoto 1997, Paris 2015 climate.","EIA: screening, scoping, baseline, prediction, mitigation, hearing, decision, monitoring."],
+formulas:[["Energy in a food chain","E_n = E₀ × 0.1^n"],["Effect as CO₂","mass × warming potential"],["Mixing of rivers","C = Σ Q C/Σ Q"],["Temperature without greenhouse gases","T = (S(1 − reflected share)/(4σ))^(1/4)"]],
 relief:"The new treatment plant runs within its flow; the hill tank is filled at night and water stays in the pipes all day; the trunk sewer is relaid with slope; the drain reaches a working treatment plant before the river; the dump is capped and the wet waste composted; saplings stand in rows on the bare hill. In the evening, without a word, a mother fills a glass at the tap and hands it to her child.",
 blessing:"Dhanvantari, who carries the vessel of healing: what is clean keeps the city well.",
-sources:["PW · Energy and Environment (class notes); current affairs dated items to be checked against official sources","Numbers in qa/act12_checks.py"]
+sources:["PW class notes: Environment, Air Pollution lecture 3 (greenhouse gases, ozone, laws), Water Pollution (lakes)","General facts on treaties and laws: standard textbooks. Check current targets before the exam","Numbers checked in tools/check_12.py"]
 });
