@@ -463,3 +463,6 @@ footer{padding-bottom:calc(var(--s7) + 56px)}
 /* tables inside a lesson */
 .ltab{margin:var(--s4) 0;overflow-x:auto}
 .ltab caption{caption-side:top;text-align:left;padding-bottom:var(--s2);font:500 14px/1.4 var(--sans);color:var(--ink2)}
+
+/* drawings keep readable labels on a phone: they scroll sideways inside their own box */
+@media (max-width:700px){.lesson .lfig:not(.lpic){overflow-x:auto;padding-bottom:var(--s2)}.lesson .lfig:not(.lpic) svg{min-width:580px}.lesson .lfig:not(.lpic) figcaption{position:sticky;left:0;max-width:calc(100vw - 2*var(--gut))}}

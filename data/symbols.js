@@ -764,6 +764,9 @@ A_st,min = least steel area
 l_0 = distance between the points where the moment is zero
 D_f = thickness of the slab (flange)
 d′ = depth of the top steel below the top of the beam
+z = lever arm: distance between C and T
+y_f = reduced slab thickness that has the full stress
+w_u = factored load on each metre of the beam
 
 ## 8.3
 τ_v = shear stress in the beam
