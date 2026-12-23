@@ -758,6 +758,13 @@ A_st = area of tension steel
 E_s = Young's modulus of steel, 2 × 10⁵ N/mm²
 M_u = factored moment; for a given beam, the moment it can resist
 M_u,lim = the most the section can resist with tension steel only
+l | L = span of the beam
+A_st,lim = steel area at which xu is exactly at its limit
+A_st,min = least steel area
+l_0 = distance between the points where the moment is zero
+D_f = thickness of the slab (flange)
+d′ = depth of the top steel below the top of the beam
+
 ## 8.3
 τ_v = shear stress in the beam
 V_u = factored shear force

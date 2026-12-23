@@ -13,7 +13,7 @@ window.NAGAR_SYM.split("\n").forEach(l=>{
 const pretty=k=>{const i=k.indexOf("_");return i<0||/[/(]/.test(k)?esc(k):esc(k.slice(0,i))+"<sub>"+esc(k.slice(i+1))+"</sub>"};
 const UNIT="(?:mm|cm|km|m|kN|MN|N|kPa|MPa|GPa|Pa|kg|g|mg|ML|L|s|h|min|t|kW|MW|MWh|W|V|Hz|rad|dB|J|kJ|ha|lakh|bars?|days?|years?|weeks?)";
 const MASK=new RegExp("([\\d½⅓⅔¼¾%⁰¹²³⁴⁵⁶⁷⁸⁹]\\s?)"+UNIT+"(?:[²³⁴]?[·/]"+UNIT+")*(?![\\p{L}₀-₉_])","gu");
-const RUN=/(?!ⁿ)[\p{L}](?:(?!ⁿ)[\p{L}\p{M}′₀-₉0-9_])*(?:,(?:lim|max|safe)\b)?/gu;
+const RUN=/(?!ⁿ)[\p{L}](?:(?!ⁿ)[\p{L}\p{M}′₀-₉0-9_])*(?:,(?:lim|max|min|safe)\b)?/gu;
 const WORD=new Set("at of to in is up so by on or as no be an if and the for per sin cos tan log ln exp min max atan dx dy dz dA dV dM dt".split(" "));
 function lookup(T,r){return T[r]||TAB["*"][r]||null}
 function split(T,run){/* "wL" → w, L: longest known pieces that cover the whole run */

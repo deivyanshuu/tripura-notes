@@ -459,3 +459,7 @@ footer{padding-bottom:calc(var(--s7) + 56px)}
 .pqf select{font:400 16px/1.2 var(--sans);min-height:44px;max-width:100%;padding:0 var(--s3);color:var(--ink);background:var(--paper);border:1px solid var(--rule2);border-radius:2px}
 #pqmore{margin-top:var(--s5)}
 @media print{.pqc,.pqf,#pqmore{display:none}}
+
+/* tables inside a lesson */
+.ltab{margin:var(--s4) 0;overflow-x:auto}
+.ltab caption{caption-side:top;text-align:left;padding-bottom:var(--s2);font:500 14px/1.4 var(--sans);color:var(--ink2)}
