@@ -83,7 +83,7 @@ N.explainOff=off;
 /* x_u, x_{n+1}, h^0.75 and the usual short names (fck, xu, Ast) become proper sub- and superscripts, also inside drawings */
 const SHORT="fck fcr fcd fsc fst fyw fy fu xu,max xu,lim xu Ast,lim Ast,min Ast Asc Asv Mu,lim Mu Mcr Vus Vu Puz Pu Tu wu Ec Es Df bf bw yf Ld Zp Ze Mp Tdg Tdn Tdb Nq Nc Nγ sc sq sγ dq dγ τc,max τc τv τbd γm γf σcbc σst σct σcc emin",
  PAT=new RegExp("(?<![\\p{L}_.])([\\p{L}Σ√]{1,3}′?)_(?!checks)(\\{[^{}]{1,8}\\}|[\\p{L}\\d]+(?:,(?:max|min|lim|safe))?)|(\\p{L})\\^(\\d+(?:\\.\\d+)?)|(?<![\\p{L}_])("+SHORT.split(" ").map(x=>x.replace(".","\\.")).join("|")+")(?![\\p{L}\\d_])","gu"),
- SKIP="sub,sup,tspan,.sy,.where dt,script,style,textarea,input,select,[contenteditable],.gl,#gltip",SVGNS="http://www.w3.org/2000/svg";
+ SKIP="sub,sup,tspan,.where dt,script,style,textarea,input,select,[contenteditable],.gl,#gltip",SVGNS="http://www.w3.org/2000/svg";
 N.subs=root=>{if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=w.nextNode()){PAT.lastIndex=0;if(PAT.test(n.data)&&!n.parentElement.closest(SKIP))ns.push(n)}
  ns.forEach(n=>{const s=n.data,svg=n.parentElement.namespaceURI===SVGNS,f=document.createDocumentFragment();let last=0;
   const small=(t,up)=>{if(!svg){const e=document.createElement(up?"sup":"sub");e.textContent=t;f.append(e);return}

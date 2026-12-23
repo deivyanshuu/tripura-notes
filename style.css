@@ -466,3 +466,4 @@ footer{padding-bottom:calc(var(--s7) + 56px)}
 
 /* drawings keep readable labels on a phone: they scroll sideways inside their own box */
 @media (max-width:700px){.lesson .lfig:not(.lpic){overflow-x:auto;padding-bottom:var(--s2)}.lesson .lfig:not(.lpic) svg{min-width:580px}.lesson .lfig:not(.lpic) figcaption{position:sticky;left:0;max-width:calc(100vw - 2*var(--gut))}}
+.walk.plain{grid-template-columns:minmax(0,1fr)}

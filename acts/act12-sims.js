@@ -20,7 +20,7 @@ N.sim("popfore",el=>N.mkSim(el,{cap:"Three census counts ten years apart and fou
  o+=TR(x0+10,y0+10,"geometric")+`<text x="${x0+10}" y="${y0+26}" style="font-family:var(--mono);font-size:12px" fill="var(--ink)">arithmetic</text>`+`<text x="${x0+10}" y="${y0+42}" style="font-family:var(--mono);font-size:12px" fill="var(--water)">incremental</text>`+`<text x="${x0+10}" y="${y0+58}" style="font-family:var(--mono);font-size:12px" fill="var(--ink3)">logistic</text>`;s.svg.innerHTML=o;}));
 /* 12.3 ideal settling tank */
 N.sim("settle",el=>N.mkSim(el,{cap:"Silt G = 2.65, water at 20 °C (ν = 10⁻⁶ m²/s); tank depth 3 m",
- ctl:[{id:"Q",l:"Flow (ML/day)",min:5,max:50,step:.5,v:23},{id:"A",l:"Plan area (m²)",min:200,max:1500,step:10,v:770},{id:"d",l:"Particle size (mm)",min:.005,max:.05,step:.001,v:.01}],
+ ctl:[{id:"Q",l:"Flow (ML/day)",min:5,max:90,step:.4,v:28.8},{id:"A",l:"Plan area (m²)",min:200,max:1500,step:10,v:960},{id:"d",l:"Particle size (mm)",min:.005,max:.05,step:.001,v:.01}],
  read:[{id:"sor",l:"Overflow rate"},{id:"vs",l:"Settling velocity"},{id:"rem",l:"Removal"},{id:"td",l:"Detention"}]}).run((s,W,H)=>{
  const {Q,A,d}=s.V,sor=Q*1000/A,vs=g*1.65*(d/1000)**2/(18e-6)*86400,rem=Math.min(1,vs/sor),td=A*3/(Q*1000/24);
  s.out("Q",f(Q,1));s.out("A",A);s.out("d",f(d,3));s.set("sor",f(sor,1)+" m/day");s.set("vs",f(vs,1)+" m/day");s.set("rem",f(rem*100,0)+" %");s.set("td",f(td,2)+" h");

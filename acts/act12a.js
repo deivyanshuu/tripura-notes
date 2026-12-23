@@ -10,7 +10,7 @@ NAGAR.q(12,{
 t:"Why did the colony queue for tanker water?",short:"Water demand and sources",
 sub:"Design period · forecasting the population · water per person · losses · hottest day and busiest hour · fire · sources, wells and springs · intakes · pumping main and economical diameter · pumps",
 builds:`<a href="#act11-q5">11.5 Groundwater</a>`,leads:`<a href="#act12-q3">12.3 Treatment</a> · <a href="#act12-q4">12.4 Distribution</a>`,
-walk:{place:"The colony's water point",sk:"hilltaps",why:["poor planning"],sees:"In the colony, a line of pots waits by a dry standpost while a tanker idles. The scheme was designed for the town's population of thirty years ago; the town doubled and the supply did not."},
+walk:{place:"The colony's water point",sk:"hilltaps",why:["poor planning"],plain:1,sees:"In the colony, a line of pots stands beside a dry tap, and a tanker waits. The water supply was designed in 1991 for the number of people who lived here then. Since that time the number has doubled, and the supply hasn't grown."},
 talk:[
 ["n","A queue of pots by a dry tap. A tanker's engine runs."],
 ["d","The scheme was built well. Why isn't there enough?"],
@@ -77,9 +77,9 @@ sources:["PW class notes: Environment, Water Demand lectures 1 to 3, Source of W
 
 NAGAR.q(12,{
 t:"Where did the cholera come from?",short:"Water quality and standards",
-sub:"Physical, chemical and biological characteristics · tests: turbidity, colour, pH, alkalinity, hardness, chlorides, nitrates, fluoride, iron, dissolved oxygen · coliforms and MPN · health effects · drinking water standards",
+sub:"Turbidity, colour and smell · solids · pH · alkalinity and acidity · hardness · chloride and nitrogen · E. coli and MPN · fluoride, arsenic and metals · dissolved oxygen · limits of IS 10500",
 builds:`<a href="#act12-q1">12.1 Sources</a>`,leads:`<a href="#act12-q3">12.3 Treatment</a>`,
-walk:{place:"The well behind the market",sk:"septic",why:["poor planning","poor engineering"],sees:"Behind the market, a shared well sits four metres from a household soak pit. After the first heavy rain the water turned faintly cloudy; within a week the cholera began."},
+walk:{place:"The well behind the market",sk:"septic",why:["poor planning","poor engineering"],plain:1,sees:"Behind the market there's a shared well, only four metres from the pit of a toilet. After the first heavy rain the water became slightly cloudy. Within a week, people in the lane had cholera."},
 talk:[
 ["n","A well with a low parapet, and beside it a cracked concrete lid over a soak pit."],
 ["d","The water looked almost clear."],
@@ -88,41 +88,67 @@ talk:[
 ["v","And a distance from every pit. Let's look at what we measure in water and why."]],
 feeling:`<p>Water quality is judged by physical tests (turbidity, colour, taste, odour, temperature), chemical tests (pH, alkalinity, hardness, chlorides, nitrates, fluoride, iron and manganese, dissolved oxygen, toxic metals) and biological tests (coliforms as indicators of faecal contamination). Each has a health or aesthetic reason, and standards set acceptable and permissible limits.</p>`,
 voice:{who:"The market well speaks",text:`<p>I looked as clear as ever. But the rain carried the pit's water through the soil into me, and I gave it to everyone who drank. Seal my sides, move the pit, test me every month.</p>`},
-theory:`<h4>Physical and chemical</h4>
-<ul class="plain"><li>Turbidity (NTU, nephelometer); colour (Hazen units); pH; total solids (dissolved, suspended).</li>
-<li>Alkalinity (OH⁻, CO₃²⁻, HCO₃⁻; phenolphthalein P and total T: if P = 0 all bicarbonate; P = T all hydroxide, etc.).</li>
-<li>Hardness (Ca²⁺, Mg²⁺) as CaCO₃: mg/L × 50/equivalent weight (Ca 20, Mg 12.15). Carbonate hardness = lesser of total hardness and alkalinity; the rest is non-carbonate (permanent).</li>
-<li>Chlorides, nitrates (methaemoglobinaemia, 'blue baby'), fluoride (dental and skeletal fluorosis above about 1.5 mg/L; caries if too low), iron and manganese (taste, staining), arsenic, lead.</li>
-<li>Dissolved oxygen (saturation about 9 mg/L at 20 °C).</li></ul>
-<h4>Biological</h4>
-<p>Coliforms as indicators; tests: multiple tube fermentation (presumptive, confirmed, completed) giving MPN per 100 mL; membrane filtration. Drinking water: no E. coli in any 100 mL sample.</p>
-<h4>Standards</h4>
-<p>IS 10500 (drinking water) gives acceptable and permissible limits; its text is not on disk, so no limits are quoted here beyond the widely taught fluoride range. Water-borne diseases: cholera, typhoid, dysentery, hepatitis A; water-washed and water-based diseases.</p>
-<p class="trap"><b>Exam traps.</b> Coliforms are indicators, not necessarily pathogens. Carbonate hardness cannot exceed alkalinity. Turbidity in NTU, colour in Hazen (platinum–cobalt) units.</p>`,
+theory:`<p>This part is for looking things up. The lesson above shows where each formula comes from.</p>
+<h4>Units</h4>
+<ul class="plain"><li>Equivalent weight = atomic or molecular mass/charge. Ca 20, Mg 12.15 (12 in many exams), Na 23, Fe²⁺ 28, Al 9, HCO₃ 61, CO₃ 30, OH 17, Cl 35.5, SO₄ 48, NO₃ 62, CaCO₃ 50.</li>
+<li>mg/L as CaCO₃ = mg/L × 50/equivalent weight. 1 meq/L = 50 mg/L as CaCO₃.</li></ul>
+<h4>Hardness</h4>
+<ul class="plain"><li>Total hardness = sum of all ions with two or more charges, as CaCO₃.</li>
+<li>If hardness is more than alkalinity: temporary = alkalinity, permanent = hardness − alkalinity.</li>
+<li>If alkalinity is equal or more: all of it is temporary, and there is sodium alkalinity left.</li>
+<li>Methods: EDTA titration for the sum, spectrophotometer for each metal.</li></ul>
+<h4>pH</h4>
+<div class="eq">pH + pOH = 14; [OH<sup>−</sup>] in mg/L = 10<sup>pH − 14</sup> × 17 000</div>
+<p>Below pH 4.5 there is mineral acidity from strong acids. From 4.5 to 8.3 there is bicarbonate with dissolved CO₂, from 8.3 to about 10 bicarbonate and carbonate, and above that carbonate and hydroxide.</p>
+<h4>Bacteria</h4>
+<ul class="plain"><li>MPN tables are made for 10, 1 and 0.1 mL. If you start with 1 mL, multiply by 10. If you start with 0.1 mL, multiply by 100.</li>
+<li>With more than three dilutions, take the highest dilution in which all tubes are positive, and the next two. If no row has all tubes positive, take the three rows that contain the middle of the results.</li>
+<li>E. coli index = 1/(smallest amount of water, in mL, that still gave gas), as used in the class notes.</li>
+<li>Shapes: cocci are round, bacilli are rods, vibrio are bent, spirilla are spirals.</li></ul>
+<h4>Instruments</h4>
+<ul class="plain"><li>Turbidity: Jackson candle (above 25 JTU, absorption), Baylis (0 to 5), Hellige (10 to 50), nephelometer (all values, scattering).</li>
+<li>Colour: tintometer or Nessler tubes. Smell: osmoscope. Settleable solids: Imhoff cone. Volatile solids: muffle furnace.</li>
+<li>Fluoride: colour test with a zirconium dye. Sulphate: turbidity with barium chloride. Iron: 1,10-phenanthroline.</li></ul>`,
 solved:[
-{t:"Hardness of the market well",level:"main",given:"Ca²⁺ 40 mg/L, Mg²⁺ 24 mg/L; total alkalinity 150 mg/L as CaCO₃.",req:"Total, carbonate and non-carbonate hardness.",assume:"Equivalent weights Ca 20, Mg 12.15, CaCO₃ 50.",eq:"Hardness = Σ mg/L × 50/eq. wt",rows:[["Ca","40 × 50/20","100 mg/L"],["Mg","24 × 50/12.15","98.8 mg/L"],["Total","","198.8 mg/L (hard)"],["Carbonate","min(198.8, 150)","150 mg/L"],["Non-carbonate","198.8 − 150","48.8 mg/L"]],answer:"Total hardness 199 mg/L; 150 carbonate, 49 non-carbonate.",meaning:"Hardness is a nuisance; coliforms are a killer. The well needed both tests, and only the second mattered for the cholera.",mistakes:"Adding mg/L of Ca and Mg directly."}],
+{t:"Hardness from a long list of ions",level:"main",given:"In mg/L: Ca²⁺ 85, Mg²⁺ 65, Al³⁺ 5, Fe²⁺ 1, Na⁺ 56, K⁺ 78, HCO₃⁻ 135, CO₃²⁻ 62, SO₄²⁻ 55, Cl⁻ 65.",req:"Total hardness, alkalinity, temporary and permanent hardness.",assume:"Mg 12.2, Al 9, Fe 28, HCO₃ 61, CO₃ 30.",eq:"as CaCO₃ = Σ (mg/L ÷ equivalent weight) × 50",
+rows:[["Ions that count","Ca, Mg, Al, Fe: two or more charges","Na and K don't count"],["Hardness in meq/L","85/20 + 65/12.2 + 5/9 + 1/28","10.17"],["Total hardness","10.17 × 50","508 mg/L"],["Alkalinity in meq/L","135/61 + 62/30","4.28"],["Alkalinity","4.28 × 50","214 mg/L"],["Temporary","the smaller of 508 and 214","214 mg/L"],["Permanent","508 − 214","294 mg/L"]],
+answer:"508 mg/L in total, of which 214 is temporary and 294 permanent.",meaning:"Boiling would remove less than half of it.",mistakes:"Counting sodium and potassium, or adding the mg/L directly."},
+{t:"Alkalinity with two indicators",level:"main",given:"200 mL of water with pH 10. The first colour change comes after 11 mL of 0.02 N acid, the second after 30 mL.",req:"OH⁻, CO₃²⁻ and HCO₃⁻ as CaCO₃.",assume:"1 mL of 0.02 N acid neutralises 1 mg of CaCO₃.",eq:"P = 1000 V₁/V<sub>sample</sub>, T = 1000 V₂/V<sub>sample</sub>",
+rows:[["P","11 × 1000/200","55 mg/L"],["T","30 × 1000/200","150 mg/L"],["Which case?","55 is less than 75","carbonate and bicarbonate"],["From the table","CO₃²⁻ = 2 × 55; HCO₃⁻ = 150 − 110","110 and 40"],["OH⁻ from the pH","10<sup>−4</sup> × 17 000 = 1.7 mg/L; × 50/17","5 mg/L"],["Corrected","CO₃²⁻ = 2 × (55 − 5); HCO₃⁻ = 150 − 5 − 100","100 and 45"]],
+answer:"OH⁻ 5, carbonate 100 and bicarbonate 45 mg/L as CaCO₃.",meaning:"The table says that OH⁻ is zero here. The pH shows that there is a little. If a question gives the pH, use it. If not, use the table.",mistakes:"Forgetting that the sample was 200 mL, not 100 or 1000."},
+{t:"Solids in a dish",level:"pre",given:"An empty dish weighs 50.000 g. With 25 mL of water, dried at 103 °C, it weighs 50.020 g. After heating to 500 °C it weighs 50.005 g.",req:"Total, fixed and volatile solids.",assume:"All organic matter burns, and no mineral is lost.",eq:"solids = mass/volume",
+rows:[["Total","(50.020 − 50.000) × 1000/0.025","800 mg/L"],["Fixed","(50.005 − 50.000) × 1000/0.025","200 mg/L"],["Volatile","800 − 200","600 mg/L"]],
+answer:"800 mg/L, of which 200 is mineral and 600 organic.",meaning:"Three quarters are organic. That isn't well water, it looks like sewage.",mistakes:"Dividing by 25 instead of 0.025 L."},
+{t:"Which three rows do I use?",level:"main",given:"Positive tubes out of five: 10 mL: 5, 1 mL: 5, 0.1 mL: 4, 0.01 mL: 3, 0.001 mL: 2. Table for 10, 1 and 0.1 mL: 5-5-4 → 1600, 5-4-3 → 280, 4-3-2 → 39.",req:"MPN in 100 mL.",assume:"The usual rule for choosing the rows.",eq:"MPN = table value × 10/(largest amount used, mL)",
+rows:[["Highest dilution with all positive","1 mL","5 of 5"],["Take this row and the next two","1, 0.1 and 0.01 mL","5-4-3"],["Table","for 10, 1, 0.1 mL","280"],["Factor","10/1","10"],["MPN","280 × 10","2800 in 100 mL"],["Check with 0.1, 0.01, 0.001","4-3-2: 39 × 100","3900 in 100 mL"]],
+answer:"About 2800 in 100 mL.",meaning:"The two choices give 2800 and 3900. The difference shows how rough the method is. The class notes choose the last three rows and get 3900, so look at which rows a question asks for.",mistakes:"Using 5-5-4. The first row says only that there are many."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Keep wells at a safe distance from soak pits and latrines (the CPHEEO manual sets minimum separations by soil and depth); seal well linings and parapets; regular bacteriological testing; chlorinate after floods.</p>
-<p><span class="tag acad">Academic simplification</span>Indicator organisms do not detect viruses and protozoa reliably.</p></div>`,
-code:[],
-stops:`The well did not "give" the disease knowingly; pathogens travel with seepage through soil when the separation and filtering distance are too small.`,
+<p><span class="tag mand">Code</span>IS 10500:2012, Tables 1 to 3 (limits) and Table 6 (bacteria). IS 3025 (methods of testing). National Building Code 2016, Part 9: distance between a well and a soak pit.</p>
+<p><span class="tag rec">Good practice</span>Take bacteria samples in a sterile bottle, keep them cold, and test them within a day. For a tap, let the water run first. Otherwise you test the tap and not the pipe.</p>
+<p><span class="tag acad">Academic simplification</span>E. coli dies faster in chlorinated water than some viruses and protozoa. So a clean result after chlorination doesn't prove that there are no viruses. That's why IS 10500 also asks for clear water and for some chlorine at the tap.</p></div>`,
+code:[{cite:"IS 10500:2012 · Table 6, item i",kind:"mandatory",text:`<p>"All water intended for drinking: E. coli or thermotolerant coliform bacteria: Shall not be detectable in any 100 ml sample"</p>`}],
+stops:`The well didn't make anyone ill on purpose. Water carries whatever it meets on its way. Sewage reached it because the pit was too near, the ground was cracked, and nobody tested the water.`,
 practice:[
-{level:"basic",q:"Coliforms in drinking water indicate:",o:["Hardness","Faecal contamination","Iron","High pH"],a:1,w:"Indicator organisms."},
-{level:"basic",q:"Hardness is expressed as:",o:["mg/L CaCl₂","mg/L CaCO₃","NTU","Hazen"],a:1,w:"Equivalents × 50."},
-{level:"pre",q:"Excess nitrate in drinking water causes:",o:["Fluorosis","Methaemoglobinaemia","Goitre","Cholera"],a:1,w:"Blue-baby syndrome."},
-{level:"pre",q:"If phenolphthalein alkalinity is zero, the alkalinity is due to:",o:["Hydroxide","Carbonate","Bicarbonate","Hydroxide + carbonate"],a:2,w:"P = 0."},
-{level:"pre",q:"MPN is determined by:",o:["Jar test","Multiple tube fermentation","Nephelometer","Titration with EDTA"],a:1,w:"Statistical estimate."},
-{level:"main",ar:true,q:"Assertion (A): Carbonate hardness can never exceed total alkalinity. Reason (R): Carbonate hardness is the part of hardness associated with carbonate and bicarbonate alkalinity.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Definition."}],
-remember:["Hardness as CaCO3 = mg/L × 50/eq. wt (Ca 20, Mg 12.15).","CH = min(TH, alkalinity).","Turbidity NTU; colour Hazen.","Coliforms (MPN/100 mL) as indicators; no E. coli.","Nitrate: blue baby; fluoride: fluorosis."],
-formulas:[["Hardness","mg/L × 50/equivalent weight"],["Carbonate hardness","min(TH, alkalinity)"]],
-sources:["PW · Environment · Quality of Water (class notes, DPP)","Numbers in qa/act12_checks.py"]
+{level:"basic",q:"Village A has clear water with 20 E. coli in 100 mL. Village B has water with 450 mg/L of hardness and no E. coli. Where do you act first?",o:["In B, because 450 is above the acceptable limit","In A, because sewage has got into the water","In both, they are equally dangerous","In neither, both are below the permissible limits"],a:1,w:"E. coli must not be found at all, because with sewage any disease can come within days. Hardness of 450 is a nuisance, and it's below the permissible limit of 600."},
+{level:"pre",q:"A well has hardness 180 and alkalinity 240, both in mg/L as CaCO₃. How much permanent hardness is there?",o:["60 mg/L","0","180 mg/L","240 mg/L"],a:1,w:"There is more alkalinity than hardness, so every calcium and magnesium ion has a bicarbonate partner. The remaining 60 mg/L of alkalinity belongs to sodium."},
+{level:"pre",q:"A sample gives P = 200 and T = 350 mg/L. What does it contain?",o:["OH⁻ 50 and CO₃²⁻ 300","CO₃²⁻ 200 and HCO₃⁻ 150","OH⁻ 200 and CO₃²⁻ 150","CO₃²⁻ 350 only"],a:0,w:"P is more than T/2. So OH⁻ = 2 × 200 − 350 = 50 and CO₃²⁻ = 2 × (350 − 200) = 300. Check: P = 50 + 300/2 = 200."},
+{level:"main",q:"The pH of the water leaving a plant changes evenly from 7.8 to 8.6. The average is taken from the hydrogen ions at the two ends. What is it?",o:["8.20","8.03","7.95","8.35"],a:1,w:"[H⁺] = (10⁻⁷·⁸ + 10⁻⁸·⁶)/2 = 9.2 × 10⁻⁹, so pH = 8.03. The average is nearer to 7.8, because there are six times more hydrogen ions at that end."},
+{level:"pre",q:"A well has much nitrate, but no ammonia, no nitrite and no E. coli. What is the most likely explanation?",o:["Sewage got in yesterday","An old pollution, or fertiliser from the fields","The water comes from a deep rock without any nitrogen","The laboratory made a mistake"],a:1,w:"Nitrate is the last step of the decay. If the earlier steps are missing, the pollution is old, or the nitrate came directly from fertiliser."},
+{level:"main",q:"Four families use 540 litres a day each. The hardness is 420 mg/L, and they want 75 mg/L. The softener takes out all the hardness. How much water should go around the softener each day?",o:["386 litres","1774 litres","540 litres","162 litres"],a:0,w:"All the hardness in the mixture comes from the water that isn't softened: 420 × x = 75 × 2160, so x = 386 litres. The other 1774 litres go through the softener."},
+{level:"pre",q:"25 mL of a sample must be diluted to 200 mL until nobody can smell it any more. What is its threshold odour number, and is it fit for drinking?",o:["7, no","8, no","0.125, yes","2, yes"],a:1,w:"TON = 200/25 = 8, and the class notes allow 3 at most. If you divide the added water by the sample, 175/25, you get 7, and that isn't the definition."},
+{level:"main",q:"Out of five tubes each: 1 mL: 4 positive, 0.1 mL: 3, 0.01 mL: 1, 0.001 mL: 0. Find the MPN in 100 mL by Thomas.",o:["304","144","1440","80"],a:0,w:"8 positive tubes. Volume in the negative ones: 1 + 0.2 + 0.04 + 0.005 = 1.245 mL. All tubes: 5.555 mL. 100 × 8/√(1.245 × 5.555) = 304."},
+{level:"pre",q:"Conductivity rises from 400 to 1200 µS/cm in a well near the coast, and the chloride rises too. What's the best explanation?",o:["Sewage","Sea water is entering the well","Hardness from limestone","A broken probe"],a:1,w:"Salt water conducts well and contains much chloride. If too much groundwater is pumped near the coast, sea water moves in. Sewage would also bring ammonia and E. coli, so test for these to be sure."},
+{level:"main",ar:true,q:"Assertion (A): Turbid water should be cleared before chlorine is added. Reason (R): Germs inside or behind particles are protected from the chlorine.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The chlorine reacts with the surface of the particles first, and the germs behind them survive. That's why the limit for turbidity is so strict, although clay itself is harmless."}],
+remember:["As CaCO₃: mg/L × 50/equivalent weight. Ca 20, Mg 12.15.","Temporary hardness = the smaller of total hardness and alkalinity.","P is at pH 8.3, T at pH 4.5. P = OH⁻ + half of the carbonate.","E. coli: none in 100 mL. It's an indicator of sewage, not the disease itself.","Ammonia = fresh pollution, nitrate = old pollution.","Nitrate above 45 mg/L: blue babies. Fluoride above 1.5 mg/L: spots on teeth.","Limits: pH 6.5 to 8.5, turbidity 1 (5) NTU, TDS 500 (2000), hardness 200 (600), chloride 250 (1000)."],
+formulas:[["Hardness as CaCO₃","Σ mg/L × 50/equivalent weight"],["Temporary hardness","smaller of total hardness and alkalinity"],["Carbonate and hydroxide","CO₃²⁻ = 2(T − P), OH⁻ = 2P − T, if P > T/2"],["Carbonate and bicarbonate","CO₃²⁻ = 2P, HCO₃⁻ = T − 2P, if P < T/2"],["Thomas","MPN = 100 n/√(V_neg V_all)"],["Threshold odour number","TON = total volume/volume of sample"]],
+sources:["PW class notes: Environment, Quality of Water lectures 1 and 2, practice sheets","IS 10500:2012, Drinking water, read in the text of the standard","National Building Code of India 2016, Part 9","Numbers checked in tools/check_12.py"]
 });
 
 NAGAR.q(12,{
 t:"Why did the treatment plant stop treating?",short:"Water treatment",
-sub:"Treatment train · screening · plain sedimentation: settling, overflow rate, detention · coagulation and flocculation · filtration: slow and rapid sand · disinfection: chlorination · softening · fluoride and iron removal · aeration · desalination",
+sub:"Settling and overflow rate · colloids and alum · jar test · mixing and flocculation · slow and rapid sand filters · backwash · chlorine, breakpoint and contact time · softening · iron, fluoride and salt",
 builds:`<a href="#act10-q7">10.7 Stokes' law</a> · <a href="#act12-q2">12.2 Quality</a>`,leads:`<a href="#act12-q4">12.4 Distribution</a>`,
-walk:{place:"The old water treatment plant",sk:"wtp",why:["poor engineering","corruption"],sees:"At the old treatment plant, the clarifier overflows with brown water; the filters are caked with mud because backwashing stopped years ago; the chlorine room is empty. The plant was overloaded beyond its design flow and its chemicals budget vanished."},
+walk:{place:"The old water treatment plant",sk:"wtp",why:["poor engineering","corruption"],plain:1,sees:"In the old treatment plant, brown water flows over the edge of the settling tank. The filters are covered with mud, because nobody has washed them for years, and the chlorine room is empty. Twice as much water is sent through the plant as it was built for."},
 talk:[
 ["n","The treatment plant. Water pours over the clarifier's weir as brown as it came in."],
 ["d","The water goes through every tank, and comes out unchanged."],
@@ -131,43 +157,74 @@ talk:[
 ["v","Let's size each link for 23 megalitres a day."]],
 feeling:`<p>Treatment removes what is in the water in order of size: screens for floating debris, sedimentation for heavy particles, coagulation and flocculation to clump fine and colloidal particles, filtration for what remains, and disinfection to kill pathogens. A settling tank's performance depends on its surface overflow rate (flow per unit plan area), not its depth: particles settling faster than the overflow rate are removed.</p>`,
 voice:{who:"The clarifier speaks",text:`<p>I was made to let silt fall in still water. They poured twice my flow into me, and the water rushed across before the silt could sink. Give me back my area, or my partner tank.</p>`},
-theory:`<h4>Sedimentation</h4>
-<ul class="plain"><li>Stokes: V<sub>s</sub> = g(G − 1)d²/18ν (10.7). Ideal tank: particles with V<sub>s</sub> ≥ SOR = Q/A are fully removed; smaller ones in the ratio V<sub>s</sub>/SOR.</li>
-<li>Typical plain sedimentation: SOR 12–20 m³/m²/day; with coagulation 20–40; detention 2–4 h; depth 3–4.5 m.</li></ul>
+theory:`<p>This part is for looking things up. The lesson above shows where each formula comes from.</p>
+<h4>Settling velocity</h4>
+<ul class="plain"><li>General: V<sub>s</sub>² = (4/3) g d (G − 1)/C<sub>D</sub>. C<sub>D</sub> = 24/Re for Re below 1, then 24/Re + 3/√Re + 0.34, and 0.4 above 10⁴.</li>
+<li>Stokes, d below 0.1 mm: V<sub>s</sub> = g(G − 1)d²/(18ν).</li>
+<li>Hazen, T in °C, d in mm, V<sub>s</sub> in mm/s: 418(G − 1)d²(3T + 70)/100 below 0.1 mm, and with d instead of d² from 0.1 to 1 mm.</li>
+<li>Newton, above 1 mm: V<sub>s</sub> = 1.8√(gd(G − 1)).</li></ul>
+<h4>Settling tanks</h4>
+<ul class="plain"><li>V<sub>0</sub> = Q/A. Share caught = V<sub>s</sub>/V<sub>0</sub>, at most 1. For a mixture, add share × V<sub>s</sub>/V<sub>0</sub> for all sizes.</li>
+<li>Plain settling: 10 to 20 m/day, 4 to 8 hours. After alum: 20 to 30 m/day, 2 to 4 hours.</li>
+<li>Round tank with a sloping floor: volume = D²(0.785H + 0.011D).</li>
+<li>Weir load = Q/length of the weir; for a round tank Q/(πD).</li></ul>
 <h4>Coagulation and flocculation</h4>
-<p>Alum (and lime, ferric salts, polyelectrolytes); dose by jar test. Rapid mix, then flocculation with velocity gradient G = √(P/μV) (about 20–75 s⁻¹) and Gt about 10⁴–10⁵.</p>
-<h4>Filtration</h4>
-<p>Slow sand filters (about 0.1–0.2 m/h; biological 'schmutzdecke'; scraped). Rapid sand filters (about 5 m/h; mechanical action; backwashed when head loss reaches the limit). Pressure filters; dual-media filters. Negative head and air binding when head loss exceeds the water depth over the bed.</p>
-<h4>Disinfection and others</h4>
-<p>Chlorination: dose = demand + residual; breakpoint chlorination (residual free chlorine after combined residuals are destroyed); contact time; bleaching powder (about 30 % available chlorine). Others: chloramine, ozone, UV. Softening: lime–soda, ion exchange (zeolite). Fluoride removal (Nalgonda technique), iron and manganese removal (aeration, oxidation and filtration), desalination (RO).</p>
-<p class="trap"><b>Exam traps.</b> Removal depends on SOR, not on depth (ideal tank). Slow sand filters remove bacteria better than rapid filters without disinfection. Breakpoint: residual falls before rising as free chlorine.</p>`,
-deriv:[{t:"Removal in an ideal settling tank",open:true,steps:["A particle entering at the top must fall the depth H in the detention time t = V/Q = AH/Q.","It is removed if V<sub>s</sub> ≥ H/t = Q/A = SOR.","A slower particle entering at height h is removed if h ≤ V<sub>s</sub>t; with uniform entry, the fraction is V<sub>s</sub>/SOR."],res:"Removal = Vs/SOR (Vs < SOR)"}],
-sim:{name:"settle",title:"slow the water down",cap:"Ideal settling tank: change the flow and the tank's plan area. Particles fall at their Stokes velocity; those slower than the overflow rate are only partly removed."},
+<ul class="plain"><li>1 mg of alum uses 0.45 mg of alkalinity (as CaCO₃), and forms 0.234 mg of Al(OH)₃ and 0.40 mg of CO₂.</li>
+<li>Paddles: P = C<sub>D</sub>A<sub>p</sub>ρV<sub>r</sub>³/2, C<sub>D</sub> = 1.8, V<sub>r</sub> = about 0.75 of the paddle's speed.</li></ul>
+<h4>Filters</h4>
+<ul class="plain"><li>Carman–Kozeny: h<sub>f</sub> = f z V²(1 − n)/(g φ d n³), f = 150(1 − n)/Re + 1.75, Re = φρVd/μ. Some solutions, also in the PW notes, leave out φ in the first formula and get a smaller value.</li>
+<li>Pipes under a rapid filter: holes together 0.2 to 0.3 % of the sand area, side pipes 2 to 4 times the area of their holes, main pipe twice all side pipes, side pipe length less than 60 diameters.</li>
+<li>Depth and turbidity: C = C<sub>0</sub>e<sup>−λz</sup>.</li>
+<li>A deeper bed: breakthrough comes later, but the head loss limit comes sooner. A higher rate: both come sooner.</li></ul>
+<h4>Disinfection</h4>
+<ul class="plain"><li>pH below 5: Cl₂; 5 to 7.5: mostly HOCl; above 7.5: mostly OCl⁻; above 10: only OCl⁻.</li>
+<li>Chloramines: NH₂Cl above pH 7.5, NHCl₂ from 5 to 6.5, NCl₃ below 4.4.</li>
+<li>Chick–Watson: C<sup>n</sup>t = constant for the same kill.</li></ul>`,
+sim:{name:"settle",title:"slow the water down",cap:"The settling tanks of the new plant. Send 60 ML a day through and see which grains still sink in time. Then make the grains smaller."},
 solved:[
-{t:"Sizing the new plant's units",level:"main",given:"Design flow (maximum day) 23.1 ML/day; SOR 30 m³/m²/day with coagulation; tank depth 3 m; rapid sand filters at 5 m/h; chlorine dose 2.5 mg/L.",req:"Settling area and detention; removal of 0.02 mm and 0.01 mm silt (G 2.65, 20 °C) without coagulation; filter area; chlorine and bleaching powder.",assume:"Ideal settling; ν = 10⁻⁶ m²/s.",eq:"A = Q/SOR; V<sub>s</sub> = g(G − 1)d²/18ν",rows:[["Area","23 085/30","770 m²"],["Detention","770 × 3/(23 085/24)","2.4 h"],["V<sub>s</sub> 0.02 mm","9.81 × 1.65 × (2 × 10⁻⁵)²/(18 × 10⁻⁶)","31.1 m/day ≥ 30: removed"],["V<sub>s</sub> 0.01 mm","","7.8 m/day: removal 7.8/30 = 26 %"],["Filter area","23 085/24/5","192 m² (e.g. 4 beds of 48 m²)"],["Chlorine","2.5 × 23.085","58 kg/day"],["Bleaching powder (30 %)","58/0.3","192 kg/day"]],answer:"770 m² of clarifier, 192 m² of filters, 58 kg of chlorine a day.",meaning:"Fine silt needs coagulation; the overloaded old plant halved its area per unit flow and lost even the coarse fraction.",mistakes:"Designing for average instead of maximum-day flow."},
-{t:"Flocculator power",level:"pre",given:"Flocculator volume 1000 m³; target G = 40 s⁻¹; μ = 10⁻³ Pa·s; detention 30 min.",req:"Power and Gt.",assume:"G = √(P/μV).",eq:"P = G²μV",rows:[["P","40² × 10⁻³ × 1000","1600 W"],["Gt","40 × 1800","72 000"]],answer:"1.6 kW; Gt = 7.2 × 10⁴.",meaning:"Gentle, long stirring grows floc; vigorous stirring breaks it.",mistakes:"Using kinematic viscosity."}],
+{t:"A settling tank with three kinds of grains",level:"main",given:"10 % of the particles sink at 0.1 mm/s, 60 % at 0.2 mm/s and 30 % at 1.0 mm/s. The overflow rate is 43.2 m³ per m² and day. (After GATE 2009)",req:"Share of the particles that is caught.",assume:"An ideal tank: even flow, and a grain that reaches the floor stays there.",eq:"caught = Σ share × V<sub>s</sub>/V<sub>0</sub>, each ratio at most 1",
+rows:[["V<sub>0</sub> in mm/s","43.2 × 1000/86 400","0.5"],["Slowest","0.1/0.5 = 0.2; × 10 %","2 %"],["Middle","0.2/0.5 = 0.4; × 60 %","24 %"],["Fastest","1.0/0.5 = 2, so 1; × 30 %","30 %"],["Together","2 + 24 + 30","56 %"]],
+answer:"56 %.",meaning:"To catch all the middle grains too, the area must be 2.5 times as large. Alum is cheaper.",mistakes:"Using the ratio 2 for the fastest grains. More than all of them can't be caught."},
+{t:"Paddles for a flocculator",level:"main",given:"Volume 2000 m³, G = 40 per second, μ = 1.1 × 10⁻³ N·s/m². The paddle tips move at 0.8 m/s, and the paddles move at 70 % of this speed relative to the water. C<sub>D</sub> = 1.8, ρ = 1002 kg/m³.",req:"Power and area of the paddles.",assume:"All the power goes into the water.",eq:"P = G²μV = C<sub>D</sub>A<sub>p</sub>ρV<sub>r</sub>³/2",
+rows:[["Power","40² × 1.1 × 10⁻³ × 2000","3520 W"],["Relative speed","0.7 × 0.8","0.56 m/s"],["Force on 1 m²","1.8 × 1002 × 0.56²/2","283 N"],["Power of 1 m²","283 × 0.56","158 W"],["Area","3520/158","22.2 m²"]],
+answer:"3.52 kW and 22.2 m² of paddles.",meaning:"The power grows with the cube of the speed. If the tips move a quarter faster, the power almost doubles, and the flakes break.",mistakes:"Using 0.8 m/s instead of 0.56. The water moves along with the paddles, so only the difference counts."},
+{t:"Sand filters for a town of 75 000",level:"main",given:"150 litres per person and day. The hottest day is 1.8 times the average. Rate 6 m/h. Each filter stands still for 30 minutes a day, and 4 % of the water is used for washing.",req:"Sand area, number and size of the beds, and the wash water for one bed at 0.45 m a minute for 10 minutes.",assume:"Number of beds from 1.22√Q.",eq:"A = Q/rate",
+rows:[["Hottest day","75 000 × 0.150 × 1.8","20 250 m³"],["With wash water","20 250 × 1.04","21 060 m³"],["In 23.5 hours","21 060/23.5","896 m³/h"],["Sand area","896/6","149 m²"],["Number","1.22√21.06 = 5.6","6"],["One bed","149/6 = 24.9 m²","4.5 × 6 m = 27 m²"],["Wash water","0.45 × 10 × 27","122 m³"]],
+answer:"Six beds of 4.5 × 6 m, and 122 m³ of water to wash one bed.",meaning:"With 27 m² each, five beds have 135 m² and run at 6.6 m/h while the sixth is washed. That's acceptable for a short time.",mistakes:"Forgetting the wash water and the time when the bed stands still."},
+{t:"More water through the same pipe",level:"main",given:"16 ML a day flow through a pipe 2.5 km long and 450 mm wide. It serves as the contact tank. 32 kg of chlorine a day are enough. The flow rises to 22 ML a day. (After GATE 2014)",req:"The new amount of chlorine.",assume:"Concentration × time stays the same for the same kill (n = 1).",eq:"C<sub>1</sub>t<sub>1</sub> = C<sub>2</sub>t<sub>2</sub>",
+rows:[["Concentration now","32/16","2 mg/L"],["Time","t = volume/Q, so t<sub>2</sub>/t<sub>1</sub> = 16/22","0.727"],["New concentration","2/0.727","2.75 mg/L"],["Chlorine","2.75 × 22","60.5 kg a day"]],
+answer:"60.5 kg a day.",meaning:"The flow grew by 38 %, but the chlorine nearly doubled. You need more for the extra water, and more for the shorter time.",mistakes:"Only multiplying 32 by 22/16, which gives 44 kg."},
+{t:"Lime and soda for hard water",level:"main",given:"200 000 litres a day with CO₂ 39.6, Ca²⁺ 44, Mg²⁺ 18, Na⁺ 16 and HCO₃⁻ 122 mg/L.",req:"Lime as Ca(OH)₂ and soda as Na₂CO₃ for a day.",assume:"Equivalent weights: CO₂ 22, Ca 20, Mg 12, HCO₃ 61, Ca(OH)₂ 37, Na₂CO₃ 53.",eq:"lime = CO₂ + HCO₃ + Mg; soda = Ca + Mg − HCO₃, in meq/L",
+rows:[["In meq/L","39.6/22; 44/20; 18/12; 122/61","CO₂ 1.8; Ca 2.2; Mg 1.5; HCO₃ 2.0"],["Lime","1.8 + 2.0 + 1.5 = 5.3; × 37","196 mg/L"],["Lime for a day","196 × 0.2","39.2 kg"],["Soda","2.2 + 1.5 − 2.0 = 1.7; × 53","90.1 mg/L"],["Soda for a day","90.1 × 0.2","18.0 kg"]],
+answer:"39.2 kg of lime and 18.0 kg of soda.",meaning:"A third of the lime is used up by CO₂, which isn't hardness at all. If you aerate the water first, you save this part.",mistakes:"Counting sodium. It isn't hardness and needs neither lime nor soda."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Operate within design flow; backwash filters on schedule; keep chemicals stocked and dosing measured; maintain chlorine residual at the farthest tap (CPHEEO manual, named).</p>
-<p><span class="tag acad">Academic simplification</span>Ideal-tank theory ignores turbulence, short-circuiting and flocculent settling; real tanks use a safety factor on SOR.</p></div>`,
+<p><span class="tag mand">Code</span>IS 10500:2012: at least 0.2 mg/L of free chlorine at the tap if the water is chlorinated, and 0.5 mg/L where protection against viruses is needed. Turbidity 1 NTU, at most 5.</p>
+<p><span class="tag rec">Good practice</span>Do a jar test every day, and again after rain. Measure turbidity after each filter, not only at the end, so that you can find the bad one. Keep two chlorinators, one in reserve.</p>
+<p><span class="tag acad">Academic simplification</span>Real tanks catch less than Q/A promises, because of currents. The rates used in design (20 to 30 m/day) already contain a reserve for this.</p></div>`,
 code:[],
-stops:`The clarifier did not "let the silt pass" by haste; at double flow the overflow rate doubled, and every particle slower than the new rate was carried over.`,
+stops:`Sand doesn't decide what it holds back. Particles stick to it if alum has taken away their charge, if the flow is slow enough, and if there's still clean sand to stick to.`,
 practice:[
-{level:"basic",q:"The efficiency of an ideal settling tank depends on:",o:["Depth","Surface overflow rate","Length only","Temperature only"],a:1,w:"Q/A."},
-{level:"basic",q:"The most common coagulant:",o:["Lime","Alum","Chlorine","Soda ash"],a:1,w:"Aluminium sulphate."},
-{level:"pre",q:"Typical filtration rate of a rapid sand filter:",o:["0.1–0.2 m/h","About 5 m/h","50 m/h","1 m/day"],a:1,w:"About 30–40 times a slow filter."},
-{level:"pre",q:"Velocity gradient G =",o:["√(P/μV)","P/μV","√(μV/P)","PV/μ"],a:0,w:"Camp–Stein."},
-{level:"pre",q:"Breakpoint chlorination produces:",o:["Only combined chlorine","Free available chlorine residual","No residual","Chloramines only"],a:1,w:"Beyond the breakpoint."},
-{level:"main",ar:true,q:"Assertion (A): Doubling the flow through a settling tank reduces the removal of fine particles. Reason (R): It doubles the surface overflow rate.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Removal = V<sub>s</sub>/SOR."}],
-remember:["Vs = g(G − 1)d²/18ν; SOR = Q/A; removal Vs/SOR.","Detention 2–4 h; SOR 12–40 m/d.","G = √(P/μV); Gt 10⁴–10⁵.","SSF 0.1–0.2 m/h; RSF ≈ 5 m/h.","Chlorine dose = demand + residual; bleaching powder ~30 %."],
-formulas:[["Stokes","Vs = g(G − 1)d²/(18ν)"],["Overflow rate","SOR = Q/A"],["Velocity gradient","G = √(P/μV)"],["Chlorine","dose = demand + residual"]],
-sources:["PW · Environment · Water Treatment (class notes, DPP)","Numbers in qa/act12_checks.py"]
+{level:"basic",q:"A settling tank catches too little. Which change helps most?",o:["Make it 1 m deeper","Add a second tank beside it, so that each gets half the flow","Make the outlet pipe wider","Paint the floor smooth"],a:1,w:"Q/A decides, and a second tank halves it. More depth keeps the water longer, but the grains have further to fall by the same factor."},
+{level:"pre",q:"Two kinds of particles enter a tank with an overflow rate of 3 m/h. 200 mg/L sink at 3 m/h, and 300 mg/L sink at 1 m/h. What's the concentration at the outlet?",o:["0","100 mg/L","200 mg/L","300 mg/L"],a:2,w:"The first kind is caught completely. Of the second kind, 1/3 is caught and 2/3 × 300 = 200 mg/L remain."},
+{level:"pre",q:"In winter the water of a flocculator is colder and its viscosity is 1.5 times as large. The motor gives the same power. What happens to G?",o:["It rises by half","It falls to 82 %","It falls to 67 %","It stays the same"],a:1,w:"G = √(P/(μV)), so G changes with 1/√1.5 = 0.82. If you want the same G, you need 1.5 times the power."},
+{level:"main",q:"40 ML a day get 18 mg/L of alum. The water has 5 mg/L of alkalinity. How much quicklime (pure CaO) is needed per day?",o:["70 kg","124 kg","182 kg","324 kg"],a:0,w:"Needed alkalinity: 18 × 300/666 = 8.1 mg/L. Missing: 3.1. CaO: 3.1 × 56/100 = 1.74 mg/L, times 40 = 70 kg. If you forget the 5 mg/L that are already there, you get 182."},
+{level:"pre",q:"A sand bed of 5 cm holds back 90 % of the turbidity. What depth holds back 99 % at the same conditions?",o:["5.5 cm","10 cm","45 cm","50 cm"],a:1,w:"Each 5 cm lets 10 % through. After two such layers 0.1 × 0.1 = 1 % is left. So 10 cm. Real beds are much deeper, because the upper layers fill up."},
+{level:"pre",q:"A filter bed is 0.60 m deep with a porosity of 0.42. During washing it expands to a porosity of 0.60. How deep is it then?",o:["0.70 m","0.86 m","0.87 m","1.45 m"],a:2,w:"The sand stays the same: 0.60 × 0.58 = z × 0.40, so z = 0.87 m. If you multiply 0.60 by 0.60/0.42, you get 0.86, which is close here only by chance."},
+{level:"main",q:"At pH 7.5, 0.6 mg/L of free chlorine are enough. The pH rises to 8.5. How much do you need for the same amount of HOCl?",o:["0.6 mg/L","1.2 mg/L","3.3 mg/L","6.6 mg/L"],a:2,w:"At pH 7.5 half is HOCl, so 0.3 mg/L. At pH 8.5 the share is 1/(1 + 10) = 1/11. So 0.3 × 11 = 3.3 mg/L. It's cheaper to correct the pH."},
+{level:"pre",q:"The breakpoint of a water is at 1.8 mg/L with 0.4 mg/L left. You add 3.0 mg/L. How much free chlorine is there?",o:["1.2 mg/L","1.6 mg/L","2.6 mg/L","3.0 mg/L"],a:1,w:"Beyond the breakpoint everything stays: 0.4 + (3.0 − 1.8) = 1.6 mg/L. Or: demand = 1.8 − 0.4 = 1.4, and 3.0 − 1.4 = 1.6."},
+{level:"main",q:"A village of 800 people has a clear lake, cheap land, no steady electricity and no trained operator. What do you build?",o:["Alum, settling tank and rapid sand filter","Slow sand filter and chlorine","Reverse osmosis","Ion exchange and chlorine"],a:1,w:"The slow filter needs no alum, no backwash pump and little skill. It holds back 98 to 99 % of the bacteria. 800 people with 70 litres need 56 m³ a day, so only about 16 m² of sand at 0.15 m/h, and a second bed for the time of cleaning."},
+{level:"pre",q:"Bubbles rise in a rapid sand filter shortly before it must be washed, and the flow drops. Why?",o:["The chlorine is boiling","The pressure in the sand fell below the pressure of the air, so dissolved air comes out","The sand is too clean","The wash water contains air"],a:1,w:"The dirty top layer uses up more head than the depth of water above it. Below it there's negative head, and the air comes out of the water and blocks the gaps. Wash the filter earlier, or keep more water above the sand."},
+{level:"main",ar:true,q:"Assertion (A): Alum turns temporary hardness into permanent hardness. Reason (R): Alum uses up bicarbonate and leaves sulphate in the water.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Calcium stays in the water, but its partner changes from bicarbonate to sulphate. Calcium sulphate doesn't fall out when you boil the water. So the total hardness is the same, but less of it is temporary."}],
+remember:["A grain is always caught if Vs ≥ Q/A. The depth doesn't matter.","Stokes: Vs = g(G − 1)d²/(18ν), for d below 0.1 mm.","1 mg of alum uses 0.45 mg of alkalinity. Alum works at pH 6.5 to 8.5.","G = √(P/μV). Flash mixer 700 to 1000 per second, flocculator 20 to 80, G t = 10⁴ to 10⁵.","Rapid filter 3 to 6 m/h with backwash, slow filter 0.1 to 0.2 m/h with a living skin.","Backwash head h = z(1 − n)(G − 1). Depth × (1 − n) stays the same.","HOCl is the strong form. Its share falls above pH 7.5.","Lime = CO₂ + HCO₃ + Mg, soda = hardness − alkalinity, in meq/L."],
+formulas:[["Stokes","V_s = g(G − 1)d²/(18ν)"],["Overflow rate","V₀ = Q/A"],["Velocity gradient","G = √(P/(μV))"],["Paddle power","P = C_D A_p ρ V_r³/2"],["Backwash head","h = z(1 − n)(G − 1)"],["Expanded bed","z_e = z(1 − n)/(1 − n_e), V_B = V_s n_e^4.5"],["Share of HOCl","1/(1 + 10^(pH − pK)), pK = 7.5"],["Chick","N = N₀ e^(−kt)"],["Lime (meq/L)","CO₂ + HCO₃ + Mg"],["Soda (meq/L)","total hardness − alkalinity"]],
+sources:["PW class notes: Environment, Water Treatment lectures 1 to 4, Miscellaneous Treatment, practice sheets","IS 10500:2012, Table 2 (free chlorine)","Numbers checked in tools/check_12.py"]
 });
 
 NAGAR.q(12,{
 t:"Why does water come for only an hour a day?",short:"Distribution networks",
-sub:"Gravity, pumped and combined systems · layouts: dead-end, grid-iron, ring, radial · balancing storage by mass curve · pipes, valves, hydrants, meters · network analysis · pressures · leakage",
+sub:"Leaks and night flow · continuous and intermittent supply · balancing reservoir · pressure and Hazen–Williams · layouts · Hardy Cross · pipes, joints and valves · water hammer · house connection",
 builds:`<a href="#act10-q6">10.6 Hardy Cross</a> · <a href="#act10-q4">10.4 HGL</a>`,leads:`<a href="#act12-q5">12.5 Sewerage</a>`,
-walk:{place:"The old town's lanes",sk:"pipeburst",why:["poor engineering","poor planning"],sees:"In the old town, water comes for one hour each morning through a web of dead-end pipes. At the dead ends it arrives last and least; between supply hours the empty pipes suck in dirty water through their leaks."},
+walk:{place:"The old town's lanes",sk:"pipeburst",why:["poor engineering","poor planning"],plain:1,sees:"In the old town, water comes for one hour each morning. The houses at the ends of the pipes get it last, and often not at all. When the pipes are empty, dirty water from the ground runs into them through the leaks."},
 talk:[
 ["n","A lane at dawn. Buckets wait under a tap that will run for an hour."],
 ["d","Why only an hour?"],
@@ -176,28 +233,55 @@ talk:[
 ["v","Exactly. Let's size the balancing storage."]],
 feeling:`<p>Distribution brings treated water to every tap at adequate pressure. Gravity systems are simplest; pumped systems need storage to balance uniform pumping against peaky demand. Grid-iron and ring layouts let water reach each point from more than one direction, unlike dead-end systems where water stagnates. Continuous pressurised supply keeps contaminants out.</p>`,
 voice:{who:"The dead-end pipe speaks",text:`<p>I am the last stop on a long branch. Water reaches me late and slow and waits in me stale. When the supply stops, I drink from the soil through my cracks. Join me into a loop.</p>`},
-theory:`<h4>Systems and layouts</h4>
-<p>Gravity, pumped without storage, pumped with storage (most common). Layouts: dead-end (tree: simple, stagnation, poor for fires), grid-iron (loops, multiple paths), ring (around districts), radial (zones fed from central reservoirs).</p>
+theory:`<p>This part is for looking things up. The lesson above shows where each formula comes from.</p>
 <h4>Storage</h4>
-<p>Balancing (service) reservoir capacity from the mass curve: the sum of the maximum surplus and maximum deficit of cumulative pumping against cumulative demand, plus fire and breakdown reserves. Elevated tanks provide pressure.</p>
-<h4>Pipes and analysis</h4>
-<p>Materials: DI, CI, steel, PVC, HDPE, RCC, PSC. Appurtenances: sluice valves, air valves, scour valves, non-return and pressure-reducing valves, hydrants, meters. Network analysis by Hardy Cross (10.6) or software; Hazen–Williams V = 0.849CR<sup>0.63</sup>S<sup>0.54</sup>. Residual pressure at the farthest point (CPHEEO typical values depend on building height; 7 m for single-storey, 12 m for two, 17 m for three storeys).</p>
-<p class="trap"><b>Exam traps.</b> Balancing storage = max surplus + max deficit (both measured from the cumulative lines). Dead-end systems give least reliability for fire.</p>`,
+<ul class="plain"><li>Balancing storage = largest surplus + largest shortage of the added-up supply and use. Work hour by hour. Large blocks of hours can hide the real peak.</li>
+<li>If the supply is constant, the storage is the distance between two lines parallel to the supply line that touch the curve of use at its highest and lowest points.</li>
+<li>Fire reserve and breakdown reserve are added.</li></ul>
+<h4>Head loss</h4>
+<ul class="plain"><li>Darcy–Weisbach: h<sub>f</sub> = f L V²/(2 g D) = f L Q²/(12.1 D⁵), here n = 2.</li>
+<li>Hazen–Williams: V = 0.849 C R<sup>0.63</sup> S<sup>0.54</sup>, here n = 1.852. For water pipes only.</li>
+<li>Manning: V = (1/n) R<sup>2/3</sup> S<sup>1/2</sup>, mainly for sewers.</li>
+<li>Pipes one after the other: L/D⁵ = Σ L<sub>i</sub>/D<sub>i</sub>⁵ (same f). Side by side: √(D⁵/L) = Σ √(D<sub>i</sub>⁵/L<sub>i</sub>).</li></ul>
+<h4>Networks</h4>
+<ul class="plain"><li>Hardy Cross: ΔQ = −Σ r Q|Q|<sup>n−1</sup>/Σ n r |Q|<sup>n−1</sup>, clockwise positive.</li>
+<li>Equivalent pipe method: replace a ring by one pipe that has the same loss at the same flow.</li>
+<li>Mains are designed for the busiest hour of the hottest day, or the hottest day plus fire, whichever is more.</li></ul>
+<h4>Pipes</h4>
+<ul class="plain"><li>Wall thickness against inner pressure: t = pD/(2σ).</li>
+<li>Water hammer: Δh = aV/g if the valve closes in less than 2L/a. a = 900 to 1400 m/s, depending on the wall.</li>
+<li>Langelier index = pH − pH<sub>s</sub>. Positive: crust forms. Negative: water is aggressive.</li></ul>`,
 solved:[
-{t:"Balancing storage for the hill tank",level:"main",given:"Daily demand 12 ML: 20 % between 0–6 h, 40 % 6–12 h, 30 % 12–18 h, 10 % 18–24 h. Pumping only 6–18 h at a uniform rate (50 % each half).",req:"Balancing storage.",assume:"Mass curve.",eq:"Storage = max(Σpump − Σdemand) − min(Σpump − Σdemand)",rows:[["At 6 h","0 − 20","−20 %"],["At 12 h","50 − 60","−10 %"],["At 18 h","100 − 90","+10 %"],["At 24 h","100 − 100","0"],["Storage","10 − (−20)","30 % of 12 ML = 3.6 ML"]],answer:"3.6 ML of balancing storage (plus fire and emergency reserves).",meaning:"With it, the pumps run 12 hours and taps run all day.",mistakes:"Taking only the largest deficit."}],
+{t:"Reservoir with pumping for ten hours",level:"main",given:"A district uses 200 000 L a day: 6 to 9 h 30 %, 9 to 16 h 35 %, 16 to 19 h 25 %, 19 to 6 h 10 %. The pumps run evenly from 8 to 18 h.",req:"Size of the balancing reservoir.",assume:"The use is even within each period.",eq:"storage = largest surplus + largest shortage",
+rows:[["Pumps","200 000/10","20 000 L/h"],["Use per hour","60 000/3; 70 000/7; 50 000/3; 20 000/11","20 000; 10 000; 16 667; 1818"],["6 to 8 h","no pumping: −2 × 20 000","−40 000"],["8 to 9 h","20 000 − 20 000","−40 000"],["9 to 16 h","+7 × 10 000","+30 000"],["16 to 18 h","+2 × 3333","+36 667"],["18 to 19 h","−16 667","+20 000"],["19 to 6 h","−20 000","0"],["Storage","36 667 + 40 000","76 667 L"]],
+answer:"About 77 000 litres.",meaning:"That's 38 % of a day, because the pumps stand still in the busiest hours. The class solution uses the four periods as they are and gets 70 000. It misses that the tank keeps filling until 18 h.",mistakes:"Taking only the largest shortage, 40 000."},
+{t:"One round of Hardy Cross",level:"main",given:"100 units flow into the triangle at A, 40 leave at B and 60 at C. Loss = r Q² with r = 1 (AB), 2 (BC) and 1 (CA). First guess: AB 50, BC 10, AC 50.",req:"The flows after one correction.",assume:"Clockwise A to B to C is positive.",eq:"ΔQ = −Σ rQ²/Σ 2rQ",
+rows:[["Losses","50² + 2 × 10² − 50²","+200"],["Slopes","2 × 50 + 2 × 2 × 10 + 2 × 50","240"],["Correction","−200/240","−0.83"],["AB","50 − 0.83","49.17"],["BC","10 − 0.83","9.17"],["AC","50 + 0.83","50.83"],["Check at B","49.17 − 9.17","40"]],
+answer:"AB 49.17, BC 9.17, AC 50.83.",meaning:"The junctions are still right after the correction, because the same amount is added all around the ring.",mistakes:"Subtracting the correction from AC too. AC runs against the direction, so its amount grows."},
+{t:"Is the pressure high enough?",level:"main",given:"The lowest water level in the tank is 145 m. A pipe of 300 mm and 2 km leads to a district at 118 m. In the busiest hour it carries 0.070 m³/s. Friction factor f = 0.02.",req:"Pressure at the street, and the number of floors it can serve.",assume:"Only friction in this pipe. 7 m for one floor, 5 m more for each other floor.",eq:"h<sub>f</sub> = f L Q²/(12.1 D⁵)",
+rows:[["D⁵","0.30⁵","0.00243"],["Loss","0.02 × 2000 × 0.070²/(12.1 × 0.00243)","6.7 m"],["Level of the pressure line","145 − 6.7","138.3 m"],["Pressure at the street","138.3 − 118","20.3 m"],["Floors","7 + 5 × 2 = 17; 7 + 5 × 3 = 22","3 floors"]],
+answer:"20.3 m, enough for three floors.",meaning:"At night nearly nothing flows, so the pressure rises to 145 − 118 = 27 m. The pipes must withstand this, and leaks run faster at night.",mistakes:"Using the difference in height, 27 m, without the loss."},
+{t:"A second pipe beside the old one",level:"main",given:"A main of 400 mm carries 0.10 m³/s. A pipe of 300 mm and the same length and roughness is laid beside it. The loss of head stays the same.",req:"The new total flow, and the diameter of one pipe that would carry the same.",assume:"Same f for both.",eq:"Q ∝ D<sup>2.5</sup> for the same loss and length",
+rows:[["Small pipe","0.10 × (300/400)<sup>2.5</sup> = 0.10 × 0.487","0.049 m³/s"],["Together","0.10 + 0.049","0.149 m³/s"],["One pipe","400 × 1.487<sup>1/2.5</sup>","469 mm"]],
+answer:"0.149 m³/s, like one pipe of 469 mm.",meaning:"The second pipe has 56 % of the area of the first but carries only 49 % of its flow, because a thin pipe has more wall for each litre.",mistakes:"Adding the diameters or the areas."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>District metered areas, pressure management and active leak detection; continuous 24 × 7 supply; looped networks; chlorine residual monitoring.</p>
-<p><span class="tag acad">Academic simplification</span>Uniform demand within each period; real demand curves come from metering.</p></div>`,
+<p><span class="tag mand">Code</span>IS 10500:2012 asks for free chlorine at the tap, so the quality counts where people drink, not at the works. IS 9668 gives the water for fires.</p>
+<p><span class="tag rec">Good practice</span>Lay water pipes above sewers and away from them. The usual distance is 3 m sideways. Where they cross, the water pipe goes above. Test each new section with pressure before you cover it, then fill it with strong chlorine water and rinse it.</p>
+<p><span class="tag acad">Academic simplification</span>In Hardy Cross, all water leaves at the junctions. In a real street it leaves at every house on the way.</p></div>`,
 code:[],
-stops:`The pipe does not "drink"; when pressure inside falls below that of the surrounding groundwater, flow reverses through every leak.`,
+stops:`The last house isn't dry because the people there are unlucky. The friction in a long thin pipe has used up the pressure, and the houses before it take the water first.`,
 practice:[
-{level:"basic",q:"The layout that best avoids stagnant water:",o:["Dead-end","Grid-iron","Tree","Single main"],a:1,w:"Loops."},
-{level:"basic",q:"Balancing storage is found from:",o:["Rational method","Mass curve of pumping and demand","Hardy Cross","Kuichling"],a:1,w:"Cumulative curves."},
-{level:"pre",q:"An air valve is placed in a main at:",o:["Low points","Summits","Valves","Hydrants"],a:1,w:"Air collects at high points."},
-{level:"pre",q:"Hazen–Williams velocity is proportional to:",o:["R<sup>0.63</sup>S<sup>0.54</sup>","R<sup>2/3</sup>S<sup>1/2</sup>","RS","R<sup>0.5</sup>S"],a:0,w:"V = 0.849CR<sup>0.63</sup>S<sup>0.54</sup>."},
-{level:"pre",q:"Intermittent supply is undesirable mainly because:",o:["It wastes power","Contaminants can enter empty mains through leaks","Pipes rust faster","Meters fail"],a:1,w:"Health."},
-{level:"main",ar:true,q:"Assertion (A): Elevated service reservoirs reduce the required capacity of pumps. Reason (R): They supply the peak demand while pumps run at the average rate.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Balancing."}],
-remember:["Layouts: dead-end, grid-iron, ring, radial.","Storage = max surplus + max deficit.","Hazen–Williams V = 0.849CR^0.63 S^0.54.","Air valves at summits, scour valves at low points.","24 × 7 supply protects quality."],
-formulas:[["Hazen–Williams","V = 0.849CR^0.63S^0.54"],["Storage","max(ΣP − ΣD) − min(ΣP − ΣD)"]],
-sources:["PW · Environment · Distribution System (class notes, DPP)","Numbers in qa/act12_checks.py"]
+{level:"basic",q:"Which reservoir is larger for the same town: one that is filled day and night, or one that is filled only from 8 to 16 h?",o:["Day and night","Only from 8 to 16 h","Both are equal, because the daily amount is the same","It depends only on the height"],a:1,w:"If the pumps stand still for 16 hours, including the morning and evening peaks, the reservoir has to supply all of that time alone."},
+{level:"main",q:"18 ML a day come in evenly. The use is 40 % from 0 to 8 h, 40 % from 8 to 16 h and 20 % from 16 to 24 h, even within each period. How large is the balancing storage?",o:["1.2 ML","2.4 ML","3.6 ML","7.2 ML"],a:1,w:"6 ML come in every 8 hours. Use added up: 7.2, 14.4, 18. Supply: 6, 12, 18. The shortage is 1.2, 2.4 and 0, and there's never a surplus."},
+{level:"pre",q:"After 30 years, C of a pipe has fallen from 130 to 90. What happens to the flow, if the available head stays the same?",o:["It falls to 69 %","It falls to 48 %","It stays the same","It falls to 83 %"],a:0,w:"In V = 0.849 C R^0.63 S^0.54 the speed is proportional to C. 90/130 = 0.69. The loss at the same flow would be 1.98 times as large."},
+{level:"pre",q:"In a ring you find Σ r Q² = −3.0 m and Σ 2 r |Q| = 0.5 for clockwise as positive. What do you do with a pipe that carries 20 L/s against the clock?",o:["Change it to 26","Change it to 14","Change it to 23","Leave it"],a:1,w:"ΔQ = +3.0/0.5 = +6. The pipe counts as −20, so it becomes −14: 14 L/s against the clock."},
+{level:"pre",q:"A new main delivers less and less water over the weeks, although the pump is fine. It crosses a hill. What do you check first?",o:["The scour valve in the valley","The air valve on the hill","The check valve","The hydrant"],a:1,w:"Air collects at the high point and narrows the pipe. If the air valve is stuck, the air can't get out."},
+{level:"main",q:"A valve at the end of a 1.5 km pipe closes in 2 seconds. V = 1.5 m/s, wave speed 1000 m/s. How much does the head rise?",o:["15 m","75 m","153 m","It doesn't rise"],a:2,w:"The wave needs 2 × 1500/1000 = 3 s to the tank and back, which is longer than 2 s. So the full rise occurs: 1000 × 1.5/9.81 = 153 m."},
+{level:"pre",q:"At night the flow into a district is 60 m³/h, and the known use at that time is 12 m³/h. You lower the night pressure from 40 to 20 m. The leak behaves like a hole, with a flow proportional to √h. How much do you save per hour?",o:["14 m³","24 m³","30 m³","48 m³"],a:0,w:"The leak is 48 m³/h. At half the pressure it's 48 × √0.5 = 34 m³/h. You save 14 m³ in each hour."},
+{level:"basic",q:"In which order does the water pass these parts on the way into the house?",o:["Meter, stop cock, ferrule, goose neck","Ferrule, goose neck, stop cock, meter","Goose neck, ferrule, meter, stop cock","Ferrule, meter, goose neck, stop cock"],a:1,w:"The ferrule is screwed into the main, the goose neck takes up movements, the stop cock closes the house, and the meter comes after it, so that you can change the meter."},
+{level:"main",q:"Which district of a town should get a pressure reducing valve?",o:["The highest one","The one that lies 60 m below the reservoir","The one with the longest pipe","The one with the largest hospital"],a:1,w:"With 60 m of head the leaks run fast and taps and joints suffer. The valve lowers the pressure behind it to the 17 or 22 m that the houses need."},
+{level:"main",ar:true,q:"Assertion (A): With intermittent supply, water from the ground can get into the pipes. Reason (R): Empty pipes have less pressure inside than the wet ground outside.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"A leak works in both directions. When the pipe is full, water runs out. When it's empty, water from the ground or from a sewer runs in."}],
+remember:["Balancing storage = largest surplus + largest shortage. Add fire and breakdown.","Head at the street: 7 m for one floor, 5 m more for each other floor.","Hazen–Williams: V = 0.849 C R^0.63 S^0.54.","Hardy Cross: ΔQ = −Σ rQ²/Σ 2rQ, clockwise positive.","Air valve at high points, scour valve at low points, check valve behind the pump.","Water hammer: Δh = aV/g if the valve closes faster than 2L/a.","Keep the pipes full: empty pipes suck in dirt."],
+formulas:[["Hazen–Williams","V = 0.849 C R^0.63 S^0.54"],["Head loss","h_f = 10.67 L Q^1.852/(C^1.852 D^4.87)"],["Darcy–Weisbach","h_f = f L Q²/(12.1 D⁵)"],["Hardy Cross","ΔQ = −Σ r Q²/Σ 2 r Q"],["Water hammer","Δh = a V/g"],["Critical closing time","2L/a"],["Wall of a pipe","t = p D/(2σ)"]],
+sources:["PW class notes: Environment, Distribution System lecture and practice sheet","IS 10500:2012; IS 9668:1990","Numbers checked in tools/check_12.py"]
 });

@@ -3,7 +3,7 @@ NAGAR.q(12,{
 t:"Why does the dump at the edge of town keep burning?",short:"Solid waste management",
 sub:"Sources and classification · properties · generation · collection and transport (hauled and stationary container systems) · segregation and processing · composting, incineration, pyrolysis, RDF · sanitary landfill · reuse: fly ash, construction waste, plastics",
 builds:`<a href="#act12-q8">12.8 Wastes</a>`,leads:`<a href="#act12-q10">12.10 Air</a> · 13 Roads (plastics, fly ash)`,
-walk:{photo:"a12-dump",place:"The open dump by the highway",sk:"dump",why:["poor planning","corruption"],sees:"At the town's edge, a hill of mixed waste smoulders day and night. Rain seeps through it into a black pool; methane bubbles and catches fire; plastic bags blow across the fields. Nothing was ever segregated, covered or lined."},
+walk:{photo:"a12-dump",place:"The open dump by the highway",sk:"dump",why:["poor planning","corruption"],sees:"At the edge of the town there's a hill of mixed rubbish that burns in many places, day and night. Rain runs through it and comes out as a black pool. Nothing was ever sorted, covered or sealed off from the ground."},
 talk:[
 ["n","The dump. Smoke curls from a dozen places; a dog picks through bags."],
 ["d","Why does it burn with nobody lighting it?"],
@@ -47,7 +47,7 @@ NAGAR.q(12,{
 t:"Why does the smoke hug the ground in the mornings?",short:"Air and noise pollution",
 sub:"Pollutants and effects · meteorology: lapse rates, stability, inversions, plume shapes · mixing height · Gaussian dispersion and effective stack height · control devices · air quality standards and AQI · noise: decibels, addition, Leq, standards, control",
 builds:`<a href="#act12-q9">12.9 Waste burning</a>`,leads:`<a href="#act12-q11">12.11 Climate</a>`,
-walk:{photo:"a12-smog",place:"The brick kilns and the highway",sk:"lorry",why:["poor planning","climate change"],sees:"On winter mornings, smoke from the brick kilns and the smouldering dump lies flat over the town in a grey blanket, and the highway's horns echo off it. By noon it lifts; by evening it returns."},
+walk:{photo:"a12-smog",place:"The brick kilns and the highway",sk:"lorry",why:["poor planning","climate change"],sees:"On winter mornings the smoke of the brick kilns and of the burning dump lies over the town. By noon it's gone, and in the evening it comes back. The horns of the lorries can be heard from the highway all day."},
 talk:[
 ["n","A winter dawn. Smoke lies in a flat layer over the roofs; trucks roar along the highway."],
 ["d","The smoke should rise. Why does it spread sideways?"],
@@ -92,7 +92,7 @@ NAGAR.q(12,{
 t:"Why are the hills bare and the summers hotter?",short:"Ecology, energy and climate",
 sub:"Ecosystems: structure, food chains, energy flow, nutrient cycles · biodiversity and conservation · environmental degradation · energy resources and conservation · climate change: greenhouse gases, impacts, agreements, India's missions · environmental impact assessment",
 builds:`<a href="#act12-q10">12.10 Air</a> · <a href="#act11-q2">11.2 Abstractions</a>`,leads:`14 Planning · Finale`,
-walk:{photo:"a12-gully",place:"The hills above the town",sk:"ghat",why:["climate change","poor planning"],sees:"The hills above Tripura, once forested, are bare and gullied. The springs that fed the stream have dried; the summers are hotter than the elders remember; the rains come harder and shorter."},
+walk:{photo:"a12-gully",place:"The hills above the town",sk:"ghat",why:["climate change","poor planning"],sees:"The hills above the town were once covered with forest. Now they're bare, with deep gullies. The springs have dried up, and old people say that the summers are hotter and the rain is heavier and shorter than it used to be."},
 talk:[
 ["n","A bare hilltop at noon. Below, the town shimmers in the heat."],
 ["d","Everything we have studied comes back here: the floods, the silt, the dry wells."],

@@ -3,7 +3,7 @@ NAGAR.q(12,{
 t:"Why does the manhole overflow every evening?",short:"Sewerage and plumbing",
 sub:"Separate, combined and partially separate systems · dry weather flow and peak factors · storm water · sewer hydraulics: self-cleansing and non-scouring velocities, partial flow · materials and appurtenances · laying and testing · building plumbing",
 builds:`<a href="#act10-q8">10.8 Manning</a> · <a href="#act11-q3">11.3 Rational method</a>`,leads:`<a href="#act12-q6">12.6 Sewage</a>`,
-walk:{photo:"a12-manhole",place:"The main road manhole",sk:"pothole",why:["poor engineering","poor planning"],sees:"On the main road, a manhole lid lifts every evening and sewage spills across the street. The sewer below was laid too flat and too small; silt settled in it, and houses were connected far beyond its capacity."},
+walk:{photo:"a12-manhole",place:"The main road manhole",sk:"pothole",why:["poor engineering","poor planning"],sees:"On the main road, the lid of a manhole lifts every evening, and sewage runs over the street. The sewer below it was laid too flat. Sand has settled in it, and more houses were connected than it can carry."},
 talk:[
 ["n","Evening on the main road. A manhole cover rattles; grey water seeps around it."],
 ["d","It overflows at the same hour every day."],
@@ -44,7 +44,7 @@ NAGAR.q(12,{
 t:"How strong is the black drain?",short:"Sewage characteristics",
 sub:"Physical, chemical and biological characteristics · solids · BOD: first-order kinetics, temperature correction · COD, ThOD · nitrogen and phosphorus · population equivalent · relative stability",
 builds:`<a href="#act12-q5">12.5 Sewers</a>`,leads:`<a href="#act12-q7">12.7 Treatment</a>`,
-walk:{place:"The black drain at the river",sk:"drainback",why:["poor planning","corruption"],sees:"Where the town's main drain meets the river, the water is black and smells of rotten eggs; bubbles rise from the mud. The sewage treatment plant was 'commissioned' on paper and never run."},
+walk:{place:"The black drain at the river",sk:"drainback",why:["poor planning","corruption"],plain:1,sees:"Where the main drain of the town meets the river, the water is black and smells of rotten eggs. Bubbles rise from the mud. The sewage treatment plant exists only in the files. It was never switched on."},
 talk:[
 ["n","The outfall. Black water spreads into the river's brown."],
 ["d","It smells of rotten eggs."],
@@ -83,7 +83,7 @@ NAGAR.q(12,{
 t:"Why did the fish die below the outfall?",short:"Sewage treatment, sludge and disposal",
 sub:"Preliminary and primary treatment · biological kinetics · activated sludge: F/M, SRT, HRT, SVI, recirculation · trickling filters · ponds, lagoons, ditches · anaerobic (UASB) · septic and Imhoff tanks · sludge · effluent disposal and the oxygen sag · reuse",
 builds:`<a href="#act12-q6">12.6 BOD</a>`,leads:`<a href="#act12-q8">12.8 Industrial waste</a>`,
-walk:{photo:"a12-fishkill",place:"Far below the outfall",sk:"siltline",why:["poor planning","corruption"],sees:"Far downstream of the outfall, about three days' flow in the slow summer river, dead fish line the river's edge after the first hot week of summer. Just below the outfall the fish were fine; the oxygen fell slowly with distance and reached its lowest point here."},
+walk:{photo:"a12-fishkill",place:"Far below the outfall",sk:"siltline",why:["poor planning","corruption"],sees:"Dead fish lie along the river, about three days downstream of the drain. Just below the drain the fish were still alive. The oxygen fell slowly on the way and was lowest here."},
 talk:[
 ["n","The riverbank, silver with dead fish, far below the drain."],
 ["d","Why here, so far downstream, and not at the drain itself?"],
@@ -129,7 +129,7 @@ NAGAR.q(12,{
 t:"What is the dyeing unit pouring into the drain?",short:"Industrial wastewater and effluent treatment",
 sub:"Characteristics of industrial wastes (textile, dairy, tannery, distillery, sugar, paper) · volume and strength reduction · equalisation and neutralisation · effluent treatment plants and common ETPs · institutional sewage",
 builds:`<a href="#act12-q7">12.7 Treatment</a>`,leads:`<a href="#act12-q9">12.9 Solid waste</a>`,
-walk:{place:"The dyeing unit's back wall",sk:"salt",why:["corruption","poor planning"],sees:"Behind the old dyeing unit, a pipe through the wall pours bright blue, hot, alkaline water into the town drain. The unit's ETP stood idle; running it cost money nobody checked."},
+walk:{place:"The dyeing unit's back wall",sk:"salt",why:["corruption","poor planning"],plain:1,sees:"Behind the dyeing works, a pipe sticks out of the wall. Bright blue, hot and alkaline water runs from it into the town's drain. The works has a treatment plant of its own, but it stands still, because running it costs money and nobody checked."},
 talk:[
 ["n","A wall, a pipe, and a stream of blue water steaming into the drain."],
 ["d","It's coloured, hot and smells of soap and chemicals."],
