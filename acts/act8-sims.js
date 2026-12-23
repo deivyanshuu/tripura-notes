@@ -19,14 +19,17 @@ N.sim("stressblock",el=>N.mkSim(el,{cap:"300 × 550 beam, d = 500 mm, M25, Fe500
  s.out("As",As);s.set("xu",f(xu,1)+" mm");s.set("es",f(es,5));s.set("Mu",f(Mu,1)+" kN·m");s.set("ty",over?"over-reinforced":xu>0.97*xm?"near balanced":"under-reinforced");
  if(over)s.mood("hurt","x<sub>u</sub> exceeds x<sub>u,max</sub>: the concrete would crush before the steel yields. IS 456 does not allow this; deepen the beam or add compression steel.".replace(/<\/?sub>/g,""));
  else if(As<255)s.mood("tense","Below the minimum steel 0.85bd/fy = 255 mm².");else s.mood("calm","The steel yields first: the beam will warn by cracking and sagging.");
- const y0=20,sc=(H-40)/D,X0=W*0.2,bw=300*sc*0.6;
- let g=`<rect x="${X0}" y="${y0}" width="${bw}" height="${D*sc}" fill="var(--paper)" stroke="var(--ink)"/>`;
- const nb=Math.max(2,Math.min(6,Math.round(As/314)));for(let i=0;i<nb;i++)g+=`<circle cx="${X0+bw*(i+1)/(nb+1)}" cy="${y0+d*sc}" r="4" fill="var(--ink)"/>`;
- g+=`<line x1="${X0-10}" x2="${W-20}" y1="${y0+xu*sc}" y2="${y0+xu*sc}" stroke="var(--red)" stroke-dasharray="4 3"/>`+TR(X0-8,y0+xu*sc-4,"NA",'text-anchor="end"');
- g+=`<line x1="${X0}" x2="${W-20}" y1="${y0+xm*sc}" y2="${y0+xm*sc}" stroke="var(--ink3)" stroke-dasharray="2 3"/>`+T(W-150,y0+xm*sc+14,"x_u,max");
- const sx=W*0.52,k=60/0.0035;g+=`<path d="M${sx} ${y0} L${sx-0.0035*k} ${y0} L${sx+Math.min(es,0.012)*k} ${y0+d*sc} L${sx} ${y0+d*sc} Z" fill="var(--water)" fill-opacity=".2" stroke="var(--water)"/>`+T(sx-60,y0-6,"strain");
- const cx=W*0.78,cw=60;g+=`<rect x="${cx}" y="${y0}" width="${cw}" height="${xu*sc*3/7}" fill="var(--ink)" fill-opacity=".25"/><path d="M${cx} ${y0+xu*sc*3/7} L${cx+cw} ${y0+xu*sc*3/7} Q ${cx+cw*0.6} ${y0+xu*sc} ${cx} ${y0+xu*sc} Z" fill="var(--ink)" fill-opacity=".25"/>`+T(cx,y0-6,"stress");
- g+=`<line x1="${cx}" x2="${cx+50}" y1="${y0+d*sc}" y2="${y0+d*sc}" stroke="var(--red)" stroke-width="3"/>`+TR(cx+54,y0+d*sc+4,f(fs,0)+" MPa");
+ /* three pictures side by side at the same height: section, strain, stress; the two depths are labelled on the right */
+ const y0=34,sc=(H-66)/D,L=(x,y,t,a="middle",c="var(--ink)",z=15,w=600)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${z}px var(--sans);fill:${c}">${t}</text>`;
+ const X0=8,bw=W*.2,yn=y0+xu*sc,ym=y0+xm*sc,ys=y0+d*sc,ax=W*.46,cx=W*.66,cw=W*.12,R=W-6;
+ let g=L(X0+bw/2,20,"section")+L(ax,20,"strain")+L(cx+cw/2,20,"stress");
+ g+=`<rect x="${X0}" y="${y0}" width="${bw}" height="${D*sc}" fill="var(--tint)" stroke="var(--ink)" stroke-width="1.6"/><rect x="${X0}" y="${y0}" width="${bw}" height="${xu*sc}" fill="var(--mark-b)" stroke="var(--ink)"/>`;
+ const nb=Math.max(2,Math.min(6,Math.round(As/314))),rb=Math.max(3.5,Math.min(8,Math.sqrt(As/nb/Math.PI)*.62));for(let i=0;i<nb;i++)g+=`<circle cx="${X0+bw*(i+.5)/nb}" cy="${ys}" r="${rb}" fill="var(--red)"/>`;
+ const kc=W*.085/0.0035,sw=Math.min(es*kc*.9,W*.17);
+ g+=`<path d="M${ax} ${yn}V${y0}H${ax+0.0035*kc}Z" fill="var(--mark-b)" stroke="var(--ink)" stroke-width="1.4"/><path d="M${ax} ${yn}V${ys}H${ax-sw}Z" fill="var(--mark)" stroke="var(--ink)" stroke-width="1.4"/>`+L(ax+0.0035*kc+4,y0+12,"0.0035","start","var(--ink)",13)+L(ax+6,ys+4,f(es,4),"start",over?"var(--red)":"var(--ink)",13);
+ g+=`<path d="M${cx} ${y0}H${cx+cw}V${y0+xu*sc*3/7}Q${cx+cw} ${y0+xu*sc*.86} ${cx} ${yn}Z" fill="var(--mark-b)" stroke="var(--ink)" stroke-width="1.4"/><line x1="${cx}" x2="${cx}" y1="${y0}" y2="${ys}" stroke="var(--ink)"/><line x1="${cx}" x2="${cx+cw*fs/435}" y1="${ys}" y2="${ys}" stroke="var(--red)" stroke-width="6"/>`+L(cx,ys+22,f(fs,0)+" N/mm²","start","var(--red)",13);
+ g+=`<line x1="${X0}" x2="${R}" y1="${ym}" y2="${ym}" stroke="var(--ink)" stroke-width="1.4" stroke-dasharray="2 4"/><line x1="${X0}" x2="${R}" y1="${yn}" y2="${yn}" stroke="var(--red)" stroke-width="2.2"/>`;
+ const up=xu<=xm;g+=L(R,(up?yn-8:yn+20),"x_u = "+f(xu,0),"end","var(--red)",16,700)+L(R,(up?ym+20:ym-8),"x_u,max = 228","end","var(--ink)",14,600);
  s.svg.innerHTML=g;}));
 /* 8.5 P-M interaction */
 N.sim("pmcurve",el=>N.mkSim(el,{cap:"400 × 400 column, M25, Fe500, 4 bars of 20 mm on each of two faces (d′ = 50 mm); strain compatibility with the IS 456 stress block",
@@ -39,7 +42,7 @@ N.sim("pmcurve",el=>N.mkSim(el,{cap:"400 × 400 column, M25, Fe500, 4 bars of 20
  const curve=[];for(let i=1;i<=200;i++){curve.push(pt(D*0.05+i*D*4/200))}const Puz=(0.45*fck*(b*D-2*Af)+0.75*fy*2*Af)/1e3;curve.push([Puz,0]);
  const xb=0.0035/(0.0055+0.87*fy/Es)*(D-dp),Pb=pt(xb);
  const {P,M}=s.V;let cap=0;for(let i=1;i<curve.length;i++){const[p1,m1]=curve[i-1],[p2,m2]=curve[i];if((p1-P)*(p2-P)<=0&&p1!==p2){cap=Math.max(cap,m1+(m2-m1)*(P-p1)/(p2-p1))}}
- s.out("P",P);s.out("M",M);s.set("cap",P>Puz?"none (P > P_uz)":f(cap,0)+" kN·m");s.set("Puz",f(Puz,0)+" kN");s.set("bal","P "+f(Pb[0],0)+" kN, M "+f(Pb[1],0)+" kN·m");
+ s.out("P",P);s.out("M",M);s.set("cap",P>Puz?"none (P > P<sub>uz</sub>)":f(cap,0)+" kN·m");s.set("Puz",f(Puz,0)+" kN");s.set("bal","P "+f(Pb[0],0)+" kN, M "+f(Pb[1],0)+" kN·m");
  s.mood(M<=cap&&P<=Puz?"calm":"hurt",M<=cap&&P<=Puz?"Inside the curve: the column carries this combination.":"Outside the curve: the column fails under this combination.");
  const x0=50,x1=W-20,y0=16,y1=H-30,Pm=Math.max(Puz*1.05,3000),Mm=320,X=m=>x0+m/Mm*(x1-x0),Y=p=>y1-p/Pm*(y1-y0);
  let g=`<line x1="${x0}" x2="${x1}" y1="${y1}" y2="${y1}" stroke="var(--ink)"/><line x1="${x0}" x2="${x0}" y1="${y0}" y2="${y1}" stroke="var(--ink)"/>`+T(x1-70,y1+30,"M (kN·m)")+T(4,y0+10,"P");

@@ -240,7 +240,7 @@ ${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}"
 /* ---------- router ---------- */
 function route(){const h=location.hash.slice(1),m=/^act(\d+)(?:-q(\d+))?$/.exec(h);
  if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(h==="past"){setNav("past");N.pastPage(ACTS.map(a=>a.t))}else if(h==="marks")marksPage();else home();
- const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" · ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.notes.page()}
+ const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" · ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.subsLive(view());N.notes.page()}
 N.boot=()=>{if(LS.get("nagar-noacc",false))document.documentElement.classList.add("noacc");addEventListener("hashchange",route);route();
  const tb=$("theme");const th=LS.get("nagar-theme",null);if(th)document.documentElement.dataset.theme=th;
  tb.addEventListener("click",()=>{const cur=document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),nx=cur==="dark"?"light":"dark";document.documentElement.dataset.theme=nx;LS.set("nagar-theme",nx)});};
