@@ -467,3 +467,6 @@ footer{padding-bottom:calc(var(--s7) + 56px)}
 /* drawings keep readable labels on a phone: they scroll sideways inside their own box */
 @media (max-width:700px){.lesson .lfig:not(.lpic){overflow-x:auto;padding-bottom:var(--s2)}.lesson .lfig:not(.lpic) svg{min-width:580px}.lesson .lfig:not(.lpic) figcaption{position:sticky;left:0;max-width:calc(100vw - 2*var(--gut))}}
 .walk.plain{grid-template-columns:minmax(0,1fr)}
+/* the variable x, so that it differs from the sign × */
+.vx,.fig svg text .vx,.walk svg text .vx,.lfig svg text .vx{font-family:"Newsreader",Georgia,"Times New Roman",serif;font-style:italic;font-weight:500;font-size:1.06em;line-height:1}
+.board .vx,.eq .vx,.f .vx,.num .vx,td.r .vx,.readout .vx,.where dt .vx,.fig svg text .vx,.walk svg text .vx,.lfig svg text .vx{font-size:1.24em}
