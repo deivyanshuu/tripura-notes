@@ -163,16 +163,16 @@ NAGAR.lesson(12,1,[
 ["t",`<table><caption>The new water supply of Tripura for 2051</caption><thead><tr><th>Part</th><th>Designed for</th><th>Flow</th></tr></thead><tbody><tr><td>Population</td><td>census, falling increase and master plan</td><td>95 000 people</td></tr><tr><td>Yearly average</td><td>use plus 15 % losses</td><td>16.0 ML/day</td></tr><tr><td>River intake and treatment works</td><td>hottest day</td><td>28.8 ML/day</td></tr><tr><td>Raw water main, 750 mm, 3 km</td><td>hottest day in 16 hours</td><td>0.50 m³/s</td></tr><tr><td>Service reservoir</td><td>differences between the hours, and fire</td><td>chapter 12.4</td></tr><tr><td>Distribution pipes</td><td>busiest hour</td><td>0.50 m³/s</td></tr></tbody></table>`],
 ["d",`The river pipe and the town pipes both have 0.50 m³/s. Is that a rule?`],
 ["v",`No, it's a coincidence. The first number comes from 24/16 = 1.5 because the pumps rest, and the second from the morning peak, which is also 1.5. If the pumps ran for 20 hours, the first would be 0.40.`],
-["d",`Now I see what went wrong in 1991. Someone took the number of people of that day. They didn't ask how many would come.`],
+["d",`Now I see what went wrong in 1991. They multiplied the people of that day by the use of an average day. Nobody asked how many would come, or how much they'd need in May.`],
 ["v",`And nobody looked at the plan again when the next census came. A forecast is an estimate. So it has to be compared with every new count.`]
 ]);
 NAGAR.scene(12,1,{
 talk:[
 ["n",`In the colony, forty pots stand in a line by a dry tap. A tanker has just arrived, and people are running towards it.`],
-["d",`Bhagavan, the pumps are running and the pipes are sound. I found the old plans from 1991, and I can't find a mistake in them. The scheme was designed for 30 000 people. Why isn't there enough water?`],
-["v",`How much water can the old works supply in a day?`],
-["d",`30 000 people times 135 litres, so about 4 million litres. But 62 000 people live here now. That leaves 65 litres for each, and the pipes lose a part of it on the way.`],
-["v",`So the calculation was right, and the number of people in it was wrong. Today we'll design the supply again, from the number of people to the pump at the river.`]
+["d",`Bhagavan, the reason for this dry tap is easy to see. The works were built in 1991 for 30 000 people, and 62 000 live here now. So we need larger ones. But how large? If I build for 62 000, the same thing happens again in a few years. If I build for 200 000, the town pays for pipes and tanks that it may never need.`],
+["v",`How did they decide it in 1991?`],
+["d",`In the old plans it's a single line: 30 000 people times 135 litres, so about 4 million litres a day. It doesn't say for which year that is. And there's nothing about the summer, about leaks or about fire.`],
+["v",`Then you've already found what was missing. Today we'll do that calculation properly, from the number of people to the pump at the river.`]
 ],
 feeling:`<p>First forecast the population for the end of the design period, about 30 years ahead. Multiply it by the water per person and add schools, hospitals, industry and losses. This gives the yearly average. The works are designed for the hottest day, 1.8 times the average, and the distribution pipes for the busiest hour, 2.7 times the average, or for the hottest day plus a fire if that is more. A service reservoir makes up for the difference. For the pumping main, choose the diameter at which pipe and electricity together cost least.</p>`,
 voice:{who:`The dry tap speaks`,text:`<p>They made me for the town they knew,<br>and I was plenty, I was pride.<br>But children came, and houses grew,<br>and now the pots stand side by side.</p><p>Nobody's sum was ever wrong,<br>they only asked too near a day.<br>So count the ones who'll come along<br>before you lay your pipes away.</p>`}
@@ -526,10 +526,10 @@ NAGAR.lesson(12,3,[
 NAGAR.scene(12,3,{
 talk:[
 ["n",`In the old treatment plant, brown water flows over the edge of the settling tank, as brown as it came in. The sand in the filters is hard and cracked.`],
-["d",`Bhagavan, all the parts are here: a mixing tank, a settling tank, filters and a chlorine room. The operator starts the pumps every morning. But the water comes out just as it went in.`],
-["v",`How much water goes through, and how much was the plant built for?`],
-["d",`It was built for 4 million litres a day. Ten years ago they added a second pump, and now it's 8 million.`],
-["v",`So every drop has only half the time in each tank. Let's see what each tank does and how much time and space it needs. Then you can say what's wrong here, and you can design the new plant.`]
+["d",`Bhagavan, I've found two faults. The plant was built for 4 million litres a day, and since they added a second pump, 8 million go through it. And nobody has washed the filters for years. What I can't judge is which fault does the damage. If I turn off the second pump tomorrow, will the water be clean? Or do we need a new plant?`],
+["v",`To answer that, you must know what each tank can do, and what happens in it when twice as much water comes.`],
+["d",`So I need to know how large each tank should be for a given flow, and what gets through when it's too small.`],
+["v",`Yes. We'll go through the plant tank by tank, and size a new one on the way. At the end you can decide about the second pump yourself.`]
 ],
 feeling:`<p>River water is cleaned in steps, from the largest particles to the smallest. A settling tank catches every grain that sinks faster than Q/A, whatever its depth. Alum takes away the charge of the clay, so that it forms flakes. Sand filters hold what's left, as long as they're washed by an upward flow. Chlorine kills the germs, and a small free residual protects the water in the pipes. Groundwater needs other steps: air against iron, lime or ion exchange against hardness, and alum or alumina against fluoride.</p>`,
 voice:{who:`The old filter speaks`,text:`<p>A bed of sand, that's all I am,<br>and patient work is what I do:<br>I hold the silt, I am the dam<br>that lets the clearest water through.</p><p>But every day or two at most<br>you have to wash my sand from below.<br>You left me choking at my post,<br>so now I crack, and let it flow.</p>`}
@@ -1291,8 +1291,8 @@ NAGAR.lesson(12,10,[
 ["b",`L = 20 log(p/p₀) = 10 log(I/I₀), with p₀ = 20 µPa`],
 ["v",`p is the pressure, and I the energy that passes through a square metre each second. It grows with the square of the pressure. That's why there's 20 in one formula and 10 in the other.`],
 ["g",FIG.db1210,`Decibels of things that you know.`],
-["d",`If one lorry makes 85 dB, do two make 170?`],
-["v",`No. Energies are added, not decibels.`],
+["d",`Two lorries side by side, 85 dB each. Decibels are logarithms, so I can't simply add them. How loud is it together?`],
+["v",`You add the energies, and then take the logarithm again.`],
 ["b",`L = 10 log(10^8.5 + 10^8.5) = 10 log 2 + 85 = 88 dB`],
 ["d",`Only 3 more. So if I take away half of all lorries, it gets only 3 dB quieter.`],
 ["v",`And you'd hardly notice it. 10 dB less sounds half as loud. That's why many small measures against noise help so little, and the loudest source has to be stopped first.`],
@@ -1316,10 +1316,10 @@ NAGAR.lesson(12,10,[
 NAGAR.scene(12,10,{
 talk:[
 ["n",`It's a winter morning, half past six. The smoke of the brick kilns lies over the roofs like a flat grey blanket. Children cough on the way to school.`],
-["d",`Bhagavan, yesterday at noon I was standing here too. The same kilns were burning, and the sky was clear. Do they burn more coal in the morning?`],
-["v",`No, the same amount all day and night. So what else is different in the morning?`],
-["d",`It's cold, and there's no wind. But smoke is warm, and warm air rises. It should rise even better when it's cold around it!`],
-["v",`It does rise at first. Look at how far it gets. At a certain height it stops, as if there were a lid. So there must be something up there that's different from what you expect.`]
+["d",`Bhagavan, yesterday at noon I was standing here too. The same kilns were burning the same coal, and the sky was clear. So the amount of smoke can't be the reason. It must be the air. But I'd expect the opposite: smoke is warm, and in cold air it should rise even better.`],
+["v",`It does rise at first. Look at how far it gets.`],
+["d",`Up to about twice the height of the chimneys. Then it stops and spreads to the side, as if there were a lid. What holds it down?`],
+["v",`The air above it. So you have to know how warm the air is at each height, and that's different in the morning and at noon.`]
 ],
 feeling:`<p>Smoke rises only as long as it's warmer than the air around it. On clear winter mornings the air above is warmer than at the ground, and this inversion holds the smoke down like a lid. Chimney height, wind and weather decide how much arrives at the ground. But it's better to make less smoke and to filter it. Noise is measured in decibels, a logarithm: two equal sources give only 3 dB more, and a few loud minutes decide the average.</p>`,
 voice:{who:`The morning smoke speaks`,text:`<p>I'm warm, I want to climb and go,<br>but warmer air lies overhead.<br>It holds me down, and so I flow<br>along the lane, above your bed.</p><p>Wait till the sun has warmed the ground,<br>and I'll be gone without a trace.<br>Or burn less coal the whole year round.<br>Then there's no smoke for me to place.</p>`}
@@ -1336,13 +1336,13 @@ NAGAR.lesson(12,11,[
 ["v",`And with some poisons it's the other way round. DDT and mercury aren't broken down and aren't excreted. Each frog collects the poison of all the grasshoppers it eats. This is called biomagnification. In the water there may be only 0.000 003 mg/L, and in the fish-eating bird 25 mg/kg.`],
 ["t",`<table><caption>Matter goes in circles</caption><thead><tr><th>Cycle</th><th>How it goes round</th><th>What people change</th></tr></thead><tbody><tr><td>Carbon</td><td>plants take CO₂ from the air, breathing and burning give it back</td><td>we burn in 200 years what was stored in millions</td></tr><tr><td>Nitrogen</td><td>bacteria fix it from the air (Rhizobium), others make nitrate (Nitrosomonas, Nitrobacter), others give it back to the air</td><td>fertiliser, exhaust</td></tr><tr><td>Phosphorus</td><td>from rock through soil and plants into the sea, no gas</td><td>fertiliser, sewage</td></tr><tr><td>Water</td><td>evaporation, rain, runoff</td><td>less forest, more concrete</td></tr></tbody></table>`],
 ["h",`Why is the lake green?`],
-["d",`Something must have changed in the lake. Did somebody put in dye again?`],
-["v",`No, these are living algae. Algae need light, CO₂, nitrogen and phosphorus. In a clear lake there's very little phosphorus, so few algae can grow. What's scarcest decides. It's called the limiting nutrient.`],
+["d",`So what's the green in it, if brown water flows in?`],
+["v",`Living algae. Algae need light, CO₂, nitrogen and phosphorus. In a clear lake there's very little phosphorus, so few algae can grow. What's scarcest decides. It's called the limiting nutrient.`],
 ["p",`a12-bloom`,`A lake with too many nutrients. The green comes from algae.`],
 ["v",`For 1 g of phosphorus, algae need about 7 g of nitrogen. If there's more nitrogen than that in the water, phosphorus is the limit. In this lake there are 1.2 mg/L of nitrogen and 0.06 mg/L of phosphorus.`],
 ["b",`N/P = 1.2/0.06 = 20, more than 7: phosphorus is the limit`],
-["d",`Where does the phosphorus come from? From the soil that's washed down?`],
-["v",`Partly. But the drains of 3000 people also lead into the lake, and each adds about 2 g a day, from urine and detergents.`],
+["d",`Which brings more phosphorus, the soil or the drains?`],
+["v",`Here it's the drains. 3000 people live beside the lake, and each adds about 2 g a day, from urine and detergents.`],
 ["b",`phosphorus = 3000 × 2 = 6000 g = 6 kg a day`],
 ["b",`1 g of phosphorus makes about 114 g of algae: 6 × 114 = 684 kg of algae a day`],
 ["v",`When they die, they sink, and bacteria eat them. For 1 g of phosphorus that takes 142 g of oxygen.`],
@@ -1382,7 +1382,7 @@ NAGAR.lesson(12,11,[
 ["v",`Your storm drain from Act 11 was calculated with old rain data. If you build it for 50 years, you must add something for this. There are two ways to respond. You can reduce the cause: this is mitigation. Or you can prepare for the effects: this is adaptation.`],
 ["t",`<table><caption>What this means in Tripura</caption><thead><tr><th>Mitigation: less greenhouse gas</th><th>Adaptation: be prepared</th></tr></thead><tbody><tr><td>Gas from the digester drives the plant</td><td>storm drains with 15 % reserve</td></tr><tr><td>Compost and not a dump</td><td>tanks and wells that store water for longer dry times</td></tr><tr><td>Zigzag kilns, bricks with fly ash</td><td>higher bridges, flood warning</td></tr><tr><td>Forest on the hill</td><td>shade, light-coloured roofs, trees in the lanes</td></tr></tbody></table>`],
 ["t",`<table><caption>Agreements</caption><thead><tr><th>Year</th><th>Name</th><th>What it says</th></tr></thead><tbody><tr><td>1987</td><td>Montreal Protocol</td><td>no more CFCs, protects the ozone layer. It works</td></tr><tr><td>1992</td><td>UN climate convention (UNFCCC), Rio</td><td>the countries agree to act</td></tr><tr><td>1997</td><td>Kyoto Protocol</td><td>fixed targets for industrial countries only</td></tr><tr><td>2008</td><td>India's National Action Plan on Climate Change</td><td>eight missions, among them sun, water, energy saving, green India</td></tr><tr><td>2015</td><td>Paris Agreement</td><td>well below 2 °C, if possible 1.5 °C; every country sets its own target</td></tr><tr><td>2021</td><td>India's promise in Glasgow</td><td>net zero by 2070</td></tr></tbody></table>`],
-["d",`The ozone hole and the warming aren't the same thing, are they?`],
+["d",`The Montreal Protocol is about ozone. Why is it in the same table? Does the ozone hole cause the warming?`],
 ["v",`No, many people mix them up. The ozone layer keeps out ultraviolet light, and CFCs destroyed it. The warming comes from heat that can't get out. Only CFCs do both.`],
 ["h",`Where should the energy come from?`],
 ["v",`Coal, oil and gas are used up once and make CO₂. Sun, wind, water and biomass come again. Nuclear power makes little CO₂, but waste that must be guarded for thousands of years.`],
@@ -1403,10 +1403,10 @@ NAGAR.lesson(12,11,[
 NAGAR.scene(12,11,{
 talk:[
 ["n",`You climb up to the bare hills above the town. The ground is cracked, and gullies run down the slope. Below, the small lake beside the old temple is as green as paint.`],
-["d",`Bhagavan, my grandmother says that there was forest up here, and that the lake was clear. The springs ran all summer. Nobody poured poison on the hill. How can all of this change at once?`],
-["v",`Perhaps it isn't "all at once". Which of these things depend on each other?`],
-["d",`The trees held the soil and let the rain sink in. Without them there's no water for the springs, and the soil is washed down. Into the lake and into the reservoir, I suppose. So it began with the trees.`],
-["v",`Yes. You've learned about the parts one by one: water, soil, sewage, air. Today let's look at how they're connected.`]
+["d",`Bhagavan, my grandmother says that there was forest up here, that the springs ran all summer, and that the lake was clear. The springs I can explain: without trees, the rain runs off and doesn't sink in. But why did the lake turn green? Is that a second problem, or does it come from the same one?`],
+["v",`What flows into the lake?`],
+["d",`Soil from this slope, when it rains. And the drains of the houses beside the temple. But soil is brown, and so is sewage.`],
+["v",`And still the two together make it green. You've learned about the parts one by one: water, soil, sewage, air. Today let's look at how they're connected.`]
 ],
 feeling:`<p>In an ecosystem, matter goes round in circles, and energy passes through once, with only about a tenth reaching the next level. If people add too much at one place, the circle can't keep up: phosphorus turns a lake green, and CO₂ and methane hold back heat. An engineer can reduce the causes and prepare for the effects, and with an environmental impact assessment asks about all this before building.</p>`,
 voice:{who:`The bare hill speaks`,text:`<p>My trees once caught the falling rain<br>and gave it slowly to the spring.<br>You cut them down, and now it's plain:<br>I can't hold on to anything.</p><p>My soil lies in your lake below.<br>Dig little pits, plant grass, then trees.<br>Be patient with me. I am slow.<br>But I'll give water, shade and breeze.</p>`}
