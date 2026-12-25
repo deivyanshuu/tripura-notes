@@ -16,7 +16,7 @@ theory:`<h4>Aquifer properties</h4>
 <p>Porosity n = specific yield S<sub>y</sub> + specific retention S<sub>r</sub>. Storativity S (confined, small: 10⁻⁵–10⁻³; unconfined ≈ S<sub>y</sub>). Transmissivity T = Kb. Types: confined, unconfined, perched; aquiclude, aquitard, aquifuge. Artesian (flowing) wells where the piezometric surface is above ground.</p>
 <h4>Steady flow to wells</h4>
 <div class="eq">Confined (Thiem): Q = 2πKb(s<sub>1</sub> − s<sub>2</sub>)/ln(r<sub>2</sub>/r<sub>1</sub>) · Unconfined (Dupuit): Q = πK(h<sub>2</sub>² − h<sub>1</sub>²)/ln(r<sub>2</sub>/r<sub>1</sub>)</div>
-<p>Radius of influence (empirical, Sichardt R = 3000s√K, K in m/s). Specific capacity Q/s. Well losses (turbulent) add to aquifer drawdown.</p>
+<p>Radius of influence: Sichardt's R = 3000s√K (s at the well in m, K in m/s) is a rough empirical estimate for unconfined aquifers only. Don't use it for a confined aquifer, or to find K or s; take the R that is given. Specific capacity Q/s. Well losses (turbulent) add to aquifer drawdown.</p>
 <h4>Unsteady flow and tests</h4>
 <p>Theis: s = (Q/4πT)W(u), u = r²S/(4Tt); Jacob's approximation for small u: s = (2.303Q/4πT)log(2.25Tt/r²S). Open wells: recuperation test, K/A = (2.303/t)log(s<sub>1</sub>/s<sub>2</sub>), yield Q = (K/A)AH. Tube wells: strainer, slotted pipes, gravel pack, development. Recharge: check dams, percolation tanks, recharge wells, rooftop harvesting.</p>
 <p class="trap"><b>Exam traps.</b> Unconfined uses h², confined uses drawdown s. Specific yield + specific retention = porosity. Interference adds drawdowns (superposition in confined aquifers).</p>`,

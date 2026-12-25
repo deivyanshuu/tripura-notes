@@ -24,6 +24,7 @@ flood routing = Working out how a flood gets lower and later as it passes down a
 rating curve = A graph that gives the river's flow from its water level.
 time of concentration = The time rain takes to travel from the farthest point of the catchment to its outlet.
 aquifer = A layer of sand, gravel or cracked rock that holds water and lets it flow to wells.
+radius of influence = The distance from a pumped well at which the drawdown has become almost zero.
 confined aquifer = An aquifer trapped under a layer that water can't pass through, so its water is under pressure.
 water table = The level below which the ground is full of water.
 cone of depression = The funnel-shaped dip in the water table around a well that is being pumped.

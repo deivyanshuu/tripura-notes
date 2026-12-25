@@ -1208,6 +1208,7 @@ Q = pumping rate
 K = permeability of the aquifer
 h₁ | h₂ = water level in the two observation wells, above the bottom of the aquifer
 r₁ | r₂ = distance of those wells from the pumped well
+R = radius of influence: the distance from the well at which the drawdown has become almost zero
 b = thickness of the confined aquifer
 s = drawdown: how far the water level has dropped
 s₁ | s₂ = drawdown at the two wells; for the open well, at the start and end
