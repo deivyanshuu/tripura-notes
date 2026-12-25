@@ -10,6 +10,7 @@ NAGAR.lesson(6,1,[
 ["b",`10 + 3 − 14 = −1`],
 ["d",`Minus one means there are more conditions than forces to satisfy them. So at some joint, the forces can't balance.`],
 ["v",`And what can't balance, moves. It has become a mechanism, like a pair of scissors.`],
+["s",`spare`,`Two bridges lose the same member. The other two drawings belong to the questions further down, the beam on rollers and the frame.`],
 ["g",FIG.redund,`The same bridge with and without one extra member, after one member is lost.`],
 ["h",`What if it has more than enough?`],
 ["d",`If the answer is plus one, I can't find all the forces by balance alone. Isn't that a disadvantage?`],
@@ -61,6 +62,7 @@ NAGAR.lesson(6,2,[
 ["d",`I still don't see why the builder didn't make one continuous beam.`],
 ["v",`Think about what happens if the post sinks by 1 cm. A continuous beam is bent by force, and that causes stress. With the hinge, the right part just tilts a little. The same is true on a hot day. In long bridges, hinges made the calculation simple as well, before there were computers.`],
 ["v",`But they have to be kept clean and greased. A hinge that nobody looks after is worse than none.`],
+["s",`hinges`,`What happens when the post sinks, and how hard the market shed pushes on the ground.`],
 ["h",`What is a three-hinged frame?`],
 ["d",`The new market shed has hinges at both feet and one at the top of the roof. Why three?`],
 ["v",`Two hinged feet give four reactions. Three equations aren't enough. The hinge at the top gives a fourth, because the moment is zero there.`],
@@ -106,6 +108,7 @@ NAGAR.lesson(6,3,[
 ["b",`δ = 2 × 100 000 × 1 × 3000/(1000 × 200 000) = 3.0 mm`],
 ["d",`Each bar is only 1.5 mm shorter, but the top goes down by 3 mm.`],
 ["v",`Because the bars are so flat. The flatter they are, the more the top sinks. For a footbridge, you do this for each member and add everything up. A table with five columns is enough.`],
+["s",`rides`,`The two bars at any slope. Then the check with 10 kN that follows below.`],
 ["h",`Does it work for beams and frames?`],
 ["v",`Yes. There you use the moments, and you integrate where you added before.`],
 ["b",`δ = ∫ M m dx/(E I)`],
@@ -150,6 +153,7 @@ NAGAR.lesson(6,4,[
 ["b",`RA = RC = 3 w L/8 = 22.5 kN · RB = 10 w L/8 = 75 kN`],
 ["d",`With two separate beams, I'd have said 30, 60, 30. The middle column really carries 75, a quarter more.`],
 ["v",`And many middle columns have been made too thin because of that. Keep it in mind when you estimate loads.`],
+["s",`pushup`,`Our beam loses its middle column and gets it back. Then the end column sinks.`],
 ["h",`What happens when a support sinks?`],
 ["d",`The end column here has sunk. If the beam were two separate ones, they would just tilt.`],
 ["v",`Yes. But a continuous beam has to bend to follow it, and bending means stress. For a beam held at both ends, when one end sinks by Δ:`],
@@ -197,6 +201,7 @@ NAGAR.lesson(6,5,[
 ["b",`to A: 14.1/2 = 7.1`],
 ["b",`MB = 60 − 14.1 = 45.9 · MA = 60 + 7.1 = 67.1 kN·m`],
 ["d",`So over the column there are 45.9 kN·m with the top pulled, and the builder put no steel there. Now I understand the crack.`],
+["s",`clamp`,`The whole calculation as a movement. The bars show the moments.`],
 ["h",`What if there are many joints?`],
 ["d",`Here it was finished after one round. But if a joint passes something on, the next one is out of balance again.`],
 ["v",`Then you go round again. Each round leaves less, because only half is passed on. After three or four rounds the rest is so small that you can forget it. This is called moment distribution.`],
@@ -241,6 +246,7 @@ NAGAR.lesson(6,6,[
 ["b",`MA = −60 + (2/6)(−21.18) = −67.06 kN·m`],
 ["d",`The same 67.06 as by hand. And where C was free to turn, I had to think about 3EI/L. The computer just took it as one more unknown.`],
 ["v",`Yes. It's less clever, but it works for ten thousand joints.`],
+["s",`becomputer`,`Find the two angles yourself. The computer does the same.`],
 ["g",FIG.stiffmat,`How the table is put together: each beam adds its numbers at the joints it touches.`],
 ["h",`Where do mistakes happen?`],
 ["d",`If the arithmetic is always right, the mistakes must be in what we tell it.`],
@@ -306,6 +312,7 @@ NAGAR.lesson(6,7,[
 ["d",`In a continuous bridge, I can't calculate it with straight lines.`],
 ["v",`There is a wonderful trick, found by Heinrich Müller-Breslau. If you want the influence line of a reaction, take away that support and lift the beam there by one unit. The shape it bends into is the influence line.`],
 ["d",`So I can see which spans to load just by imagining the shape!`],
+["s",`crossing`,`A lorry crosses the bridge. Then the trick of Müller-Breslau on a bridge with three spans.`],
 ["v",`Exactly. For the moment in the middle of one span, load that span and every second one. For the moment over a support, load the two spans beside it. You'll use this for every continuous floor.`]
 ]);
 NAGAR.scene(6,7,{
@@ -328,6 +335,8 @@ NAGAR.lesson(6,8,[
 ["g",FIG.chain,`A hanging chain is only pulled. The same shape turned over is only pressed.`],
 ["d",`Then every pull becomes a push. And that's an arch! So that's how the old builders found the shape?`],
 ["v",`Some of them did exactly that, with chains and small bags of sand. For a load that's the same on every metre, the shape is a parabola.`],
+["s",`chains`,`A chain becomes an arch. The other two drawings show the cart on the arch and the cable for the school bridge.`],
+["y",`kTl8dbpInmc`,`Hanging chains and arches in real life (2 minutes).`],
 ["b",`H = w L²/(8 h)`],
 ["v",`H is the sideways push at the feet, and h is the height of the arch. In a flat arch h is small, and it pushes very hard.`],
 ["h",`What if the load isn't even?`],
@@ -401,6 +410,8 @@ NAGAR.lesson(6,9,[
 ["g",FIG.modes,`The two ways in which a building with two floors can swing.`],
 ["v",`In the slow one, both floors move to the same side. In the fast one, they move against each other. Every movement of the building is a mixture of these two.`],
 ["b",`k = 8000 kN/m, m = 20 t: T₁ = 0.51 s · T₂ = 0.19 s`],
+["s",`shake`,`The huller at any speed, first on the bare floor and then on springs. Then the two ways a house can swing.`],
+["y",`uFlIbujTuIY`,`Three model buildings of different height, each with its own rhythm (2 minutes).`],
 ["d",`Then in an earthquake, I have to ask which of these rhythms the ground is shaking in.`],
 ["v",`The ground shakes in many rhythms at once. So engineers have drawn curves that show how strongly each rhythm answers. They're called response spectra. You read off one value for each of your rhythms and put them together. We'll do that in Act 8.`]
 ]);
