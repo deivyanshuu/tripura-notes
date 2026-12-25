@@ -27,6 +27,7 @@ aquifer = A layer of sand, gravel or cracked rock that holds water and lets it f
 confined aquifer = An aquifer trapped under a layer that water can't pass through, so its water is under pressure.
 water table = The level below which the ground is full of water.
 cone of depression = The funnel-shaped dip in the water table around a well that is being pumped.
+recuperation test = A test for an open well: pump the water down, stop, and measure how fast the level comes back.
 drawdown = How far the water level falls when a well is pumped.
 recharge = Water soaking down to refill the groundwater.
 permeability = How easily water passes through a soil.

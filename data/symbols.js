@@ -1216,6 +1216,8 @@ t = time since pumping began
 r = distance from the pumped well
 S = storativity: water released as the level drops
 K/A = specific yield of the open well, per hour
+A = area of the open well, seen from above
+H = working head: how far down the level is kept while pumping
 ## 11.7
 Q = flow needed at the head of the canal, m³/s
 γ_d = dry unit weight of the soil

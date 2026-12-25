@@ -171,8 +171,10 @@ function qPage(n,qi){
  const PL=!PH&&Q.walk&&Q.walk.plain,DD=!PH&&!PL&&window.DIA?DIA[`${n}.${qi}`]:null;
  const walk=Q.walk?`<figure class="walk${PH?" hasphoto":PL?" plain":DD?" hasdia":""}">${PL?"":`<div class="wfig">`}${PH?`<img src="${PH.src}" alt="${esc(PH.shows)}" loading="lazy">`:DD?DG.svg(DD.svg):PL?"":(window.SKETCH?SKETCH(Q.walk.sk):"")}${PL?"":"</div>"}<figcaption><span class="wk">On the walk · ${Q.walk.place}</span><span>${Q.walk.sees}</span>${Q.walk.why&&Q.walk.why.length?`<span class="whyt">Why it failed: ${Q.walk.why.map(w=>`<b>${WHYL[w]||w}</b>`).join(" ")}</span>`:""}${PH?`<span class="pnote"><b>Real example:</b> ${PH.shows} ${credit(PH)}</span>`:DD?`<span class="pnote"><b>Diagram:</b> ${DD.cap}</span>`:PL?"":`<span class="pnote">Drawing for now; a photograph of a real failure of this kind will replace it.</span>`}</figcaption></figure>`:"";
  const ending=(Q.relief||Q.blessing)?`<div class="ending">${Q.relief?`<p><span class="tag rel">Relief</span>${Q.relief}</p>`:""}${Q.blessing?`<p><span class="tag bless">Blessing</span>${Q.blessing}</p>`:""}</div>`:"";
+ /* a YouTube video is loaded only after a click; inside claude.ai, where players are blocked, there is only the link */
+ const video=(id,cap)=>`<figure class="yt" data-yt="${id}"><div class="ytbox">${/claude|anthropic/.test(location.hostname+document.referrer)&&!/github\.io$/.test(location.hostname)?"":`<button type="button" class="btn">Play the video here</button>`}<a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Open it on YouTube</a></div>${cap?`<figcaption>${cap}</figcaption>`:""}</figure>`;
  /* n narration, d and v speakers, b formula, h heading, g figure; a speaker's name is not repeated while they keep talking */
- const script=list=>{let last="";return list.map(([w,t,cap])=>{if(w==="b")return `<div class="board">${t}</div>`;if(w==="t"){last="";return `<div class="tbl ltab">${t}</div>`}if(w==="g")return `<figure class="lfig">${t}${cap?`<figcaption>${cap}</figcaption>`:""}</figure>`;if(w==="p")return photo(t,cap);if(w==="h"||w==="n"){last="";return w==="h"?`<h4>${t}</h4>`:`<p class="line n">${t}</p>`}
+ const script=list=>{let last="";return list.map(([w,t,cap])=>{if(w==="b")return `<div class="board">${t}</div>`;if(w==="t"){last="";return `<div class="tbl ltab">${t}</div>`}if(w==="g")return `<figure class="lfig">${t}${cap?`<figcaption>${cap}</figcaption>`:""}</figure>`;if(w==="p")return photo(t,cap);if(w==="s")return `<div class="sim wide" data-sim="${t}"></div>${cap?`<p class="small simnote">${cap}</p>`:""}`;if(w==="y")return video(t,cap);if(w==="h"||w==="n"){last="";return w==="h"?`<h4>${t}</h4>`:`<p class="line n">${t}</p>`}
   const same=last===w;last=w;return `<p class="line"><span class="who${w==="v"?" k":""}"${w==="v"?' title="Bhagavān Viśvakarmā"':""}>${same?"":WHO[w]}</span><span>${t}</span></p>`}).join("")};
  const talk=script(Q.talk);
  const LL=N.lessons[n+"."+qi];
@@ -216,6 +218,8 @@ ${part("Sources",Q.sources&&`<ul class="srcs">${Q.sources.map(r=>`<li>${r}</li>`
 document.addEventListener("click",e=>{const b=e.target.closest(".q .opts button");if(!b)return;const box=b.closest(".q"),a=+box.dataset.a,j=+b.dataset.o;
  box.querySelectorAll("button").forEach(x=>{x.classList.remove("ok","no");if(+x.dataset.o===a)x.classList.add("ok")});if(j!==a)b.classList.add("no");box.classList.add("done");
  const r=LS.get("nagar-quiz",{});r[box.dataset.id]=j;LS.set("nagar-quiz",r);});
+
+document.addEventListener("click",e=>{const b=e.target.closest(".yt button");if(!b)return;const f=b.closest(".yt"),i=document.createElement("iframe");i.src=`https://www.youtube-nocookie.com/embed/${f.dataset.yt}?autoplay=1&rel=0`;i.title="YouTube video";i.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";i.allowFullscreen=true;i.referrerPolicy="strict-origin-when-cross-origin";b.replaceWith(i);f.classList.add("on")});
 
 /* ---------- sim helper: builds controls from a spec ---------- */
 N.mkSim=(el,{ctl,read,cap})=>{

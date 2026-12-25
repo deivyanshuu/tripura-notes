@@ -26,7 +26,7 @@ function marks(){
 }
 
 /* ---------- highlights: finding the words on the page ---------- */
-const SKIP=".sim,svg,button,.part>h3,script,style";
+const SKIP=".sim,.yt,svg,button,.part>h3,script,style";
 function textMap(root){
  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];let n,flat="";
  while(n=w.nextNode()){if(n.parentElement.closest(SKIP))continue;nodes.push({n,s:flat.length});flat+=n.data}
