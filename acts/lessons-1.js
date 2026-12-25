@@ -32,7 +32,8 @@ NAGAR.lesson(1,1,[
 ["d",`The wire is tied to a peg in the ground 6 m away. Is the force at the peg or at the pole?`],
 ["v",`For the pole as a whole it makes no difference. You can slide a force along its own line and the effect on the body stays the same. This is called the principle of transmissibility.`],
 ["d",`"As a whole"? So there's a case where it does matter?`],
-["v",`Yes, inside the body. Push a rod from one end and it is squeezed. Pull it from the other end with the same force along the same line, and it is stretched. The rod moves the same way in both cases, but inside it's the opposite. So use the principle for whole bodies, and not when you want to know what happens inside.`]
+["v",`Yes, inside the body. Push a rod from one end and it is squeezed. Pull it from the other end with the same force along the same line, and it is stretched. The rod moves the same way in both cases, but inside it's the opposite. So use the principle for whole bodies, and not when you want to know what happens inside.`],
+["s",`pulls`,`Five wires added up one after the other. Then a rod that is pushed, and one that is pulled.`]
 ]);
 NAGAR.scene(1,1,{
 talk:[
@@ -73,6 +74,7 @@ NAGAR.lesson(1,2,[
 ["b",`M = F × a`],
 ["d",`About which point?`],
 ["v",`Any point. This is special about a couple. For a single force you must always say about which point. A couple has the same moment about every point.`],
+["s",`turns`,`A gate, a bag on a pole, and a single push against a couple.`],
 ["d",`Then if something is being turned by a couple, can I stop it with one well-placed push?`],
 ["v",`No. Your push would stop the turning at one moment, but then the body would start to move along. Only another couple can balance a couple.`],
 ["h",`What does a load do when it is off-centre?`],
@@ -128,6 +130,7 @@ NAGAR.lesson(1,3,[
 ["g",FIG.supports,`What each support can push back with.`],
 ["d",`Why would anyone use a roller? It seems weaker than a hinge.`],
 ["v",`Because a bridge gets longer on a hot day. If both ends were hinged, it would push against its supports with a huge force. One end is fixed and the other is free to slide. You'll see this under every bridge.`],
+["s",`balance`,`Our bell with two equal ropes, the lift from below, and a bridge in the sun.`],
 ["h",`What if the body is moving?`],
 ["d",`In a lift going up, I feel heavier. Am I still in equilibrium?`],
 ["v",`You aren't, because you're speeding up. But there is a trick. If you add one more force, equal to mass times acceleration and opposite to the motion, you may use the same equations as before. This is D'Alembert's principle. For a person of 60 kg in a lift that speeds up at 2 m/s²:`],
@@ -186,7 +189,8 @@ NAGAR.lesson(1,4,[
 ["v",`θ is how far the rope goes round, in radians. One and a half turns is 1.5 × 2π = 9.42. With μ = 0.25 and 50 N in the hand:`],
 ["b",`T₁ = 50 × e^(0.25 × 9.42) = 527 N`],
 ["d",`And with one more turn?`],
-["v",`The ratio goes from about 10 to about 50. So 50 N would hold 2500 N.`]
+["v",`The ratio goes from about 10 to about 50. So 50 N would hold 2500 N.`],
+["s",`rubs`,`The crate, the ladder and the post. The ladder of this example weighs 150 N, and the person 700 N.`]
 ]);
 NAGAR.scene(1,4,{
 talk:[
@@ -224,6 +228,7 @@ NAGAR.lesson(1,5,[
 ["v",`Bend a ruler so that it sags. The bottom gets longer and the top gets shorter. So the bottom is being pulled apart. Wood with a knot or a crack is weak in pulling, so that's where it starts.`],
 ["d",`Then in a balcony, which is held at one end only, it should be the other way round.`],
 ["v",`Right. There the top is pulled. Sagging is taken as a positive moment and the opposite, hogging, as negative. If you put the steel of a concrete balcony at the bottom, it will fall. People have died because of that one mistake.`],
+["s",`cutwalk`,`The beam from above, cut at every point. Then a load that walks, and then a beam beside a balcony.`],
 ["h",`Are there results I should know by heart?`],
 ["v",`Three of them. They come again and again.`],
 ["b",`one load W in the middle: M = WL/4`],
@@ -280,6 +285,7 @@ NAGAR.lesson(1,6,[
 ["b",`33.33 − 40 − F sin 45° = 0 → F = −9.43 kN`],
 ["d",`So the diagonal is pushed with 9.43 kN. That isn't much.`],
 ["v",`It isn't much for a thick member. This one was the thinnest in the yard. Someone chose it because the force was small, and didn't think about whether it was a push or a pull.`],
+["s",`trussmove`,`A square and two triangles, a roof that loses its tie, and our truss with a cart of 60 kN on it.`],
 ["h",`Can some members carry nothing?`],
 ["v",`Yes. If only two members meet at a joint and there's no load on it, both are zero. Neither of them can balance the other. If three meet, two of them in one line, and there is no load, the third is zero.`],
 ["d",`Then why build them at all?`],
@@ -303,6 +309,7 @@ NAGAR.lesson(1,7,[
 ["v",`Every small part of the body has its own weight. All these small weights together act like one single weight at one point. That point is the centre of gravity. If you hold the body there, it doesn't tip to any side.`],
 ["d",`And what is the difference between that and the centroid?`],
 ["v",`The centroid belongs to a shape, not to a weight. It's the balance point of the area, as if you had cut the shape from a sheet of card. For a beam made of one material, the two are the same.`],
+["s",`gravity`,`How to find the point without any calculation, and what it has to do with tipping over.`],
 ["h",`How do I find it for a T-shape?`],
 ["v",`Cut it into rectangles, because for a rectangle you know it's in the middle. Then find the average of their heights. But a big rectangle must count for more than a small one, so multiply each height by its area.`],
 ["b",`ȳ = Σ(Aᵢ yᵢ)/ΣAᵢ`],
@@ -361,6 +368,7 @@ NAGAR.lesson(1,8,[
 ["h",`Why is a steel beam shaped like an I?`],
 ["d",`If depth is so good, why not make a beam very deep and very thin, like a sheet of paper on its edge?`],
 ["v",`Try it with paper. It bends out sideways before it carries anything. So you need a web to keep it upright, and thick plates at the top and bottom, where they do the most work. That's the I-shape.`],
+["s",`bendy`,`The slat with sand hanging from it (example), and two plates that move apart.`],
 ["h",`How do I find it for a T or an I?`],
 ["v",`You know I for each rectangle about its own middle. But you need it about the middle of the whole section. So you add a correction, the area times the square of the distance between the two lines. This is the parallel axis theorem.`],
 ["b",`I = IG + A h²`],
@@ -422,6 +430,8 @@ NAGAR.lesson(1,9,[
 ["b",`at resonance: 1/(2ξ) = 1/(2 × 0.05) = 10 times`],
 ["d",`Ten times! Then what stops it from growing for ever?`],
 ["v",`Only the damping. At some point, each swing loses as much energy as each push gives. Without damping it would grow until something broke.`],
+["s",`sway`,`Our tank after one push, and then in the wind. Try gusts of 0.3, 0.63 and 1.5 seconds.`],
+["y",`j-zczJXSxnw`,`The Tacoma bridge in 1940, in a steady wind. This was more than simple resonance: the twisting deck itself made the wind push at the right moments, which is called flutter (6 minutes).`],
 ["d",`Look at the right side of the graph. If the pushes come very fast, the movement is smaller than with no rhythm at all.`],
 ["v",`Yes. The tank has no time to follow them. This is used for machines. They are placed on soft springs, so that they run far faster than the natural frequency of the springs, and the floor hardly feels them.`],
 ["h",`What would the bracing have done?`],

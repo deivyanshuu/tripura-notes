@@ -35,12 +35,13 @@ N.play=(name,c)=>N.sim(name,el=>{
   put($("[data-play]"),S.on?"Pause":S.t>=1?"Play again":"Play");$("[data-t]").value=Math.round(S.t*1000);
   el.querySelectorAll("[data-m]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.m===S.m));
   (c.ctl||[]).forEach(q=>{put($(`[data-o="${q.id}"]`),q.show?q.show(S.V[q.id]):String(S.V[q.id]));$(`[data-w="${q.id}"]`).hidden=!!q.modes&&!q.modes.includes(S.m)});
-  if(rd){const r=c.read(S),k=r.map(q=>q[0]).join("|");if(k!==rl){rl=k;rd.innerHTML=r.map(()=>`<div><small></small><b></b></div>`).join("");rd.style.setProperty("--n",r.length);rd.querySelectorAll("small").forEach((e,i)=>e.textContent=r[i][0])}rd.querySelectorAll("b").forEach((e,i)=>put(e,String(r[i][1])))}
+  const st=!!M().still;$("[data-play]").closest(".rcbar").hidden=st;/* still: only the sliders matter */
+  if(rd){const r=c.read(S)||[],k=r.map(q=>q[0]).join("|")||"-";rd.hidden=!r.length;if(k!==rl){rl=k;rd.innerHTML=r.map(()=>`<div><small></small><b></b></div>`).join("");rd.style.setProperty("--n",r.length);rd.querySelectorAll("small").forEach((e,i)=>e.textContent=r[i][0])}rd.querySelectorAll("b").forEach((e,i)=>put(e,String(r[i][1])))}
  };
  const step=now=>{if(!S.on)return;if(!el.isConnected){S.on=false;return}const d=Math.min(.1,(now-last)/1000);last=now;S.ph+=d;S.t+=d/M().dur;if(S.t>=1){if(M().loop)S.t-=1;else{S.t=1;S.on=false}}draw();if(S.on)requestAnimationFrame(step)};
  const go=()=>{if(S.t>=1)S.t=0;S.on=true;last=performance.now();draw();requestAnimationFrame(step)};
  const mode=i=>{S.m=i;S.t=M().at??0;S.on=false;draw()};
- el.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.m){mode(+b.dataset.m);S.t=0;go()}else if(S.on){S.on=false;draw()}else go()});
+ el.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.m){mode(+b.dataset.m);if(M().still)return;S.t=0;go()}else if(S.on){S.on=false;draw()}else go()});
  el.addEventListener("input",e=>{const i=e.target;if(i.dataset.t!==undefined){S.on=false;S.t=i.value/1000}else if(i.dataset.c)S.V[i.dataset.c]=+i.value;draw()});
  /* stop when the drawing has left the screen */
  if("IntersectionObserver"in window)new IntersectionObserver(r=>{if(!r[0].isIntersecting&&S.on){S.on=false;draw()}}).observe(el);
