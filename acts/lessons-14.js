@@ -22,6 +22,7 @@ NAGAR.lesson(14,1,[
 ["g",FIG.sitelay,`The same site, laid out along the way of the material.`],
 ["d",`The cement goes into a dry shed on a raised floor, near the mixer. The sand and stone are on the other side of the mixer, and the water is next to it. And the earth goes to where nothing will be built!`],
 ["v",`And the lorry drives in on one side and out on the other, so that it needn't turn. And don't forget the things that will be taken away again: scaffolding, formwork, fences, power and water for the building work. They need a plan and a calculation too. More people die under temporary things than under finished ones.`],
+["s",`tidyyard`,`The site as it was, and laid out well.`],
 ["h",`What do I do tomorrow morning?`],
 ["d",`First the cement. It's getting wet.`],
 ["v",`Good. And then?`],
@@ -78,6 +79,7 @@ NAGAR.lesson(14,2,[
 ["v",`This method is called PERT. It was made for things that nobody had built before. For ordinary work, one number for each piece is enough. That's CPM.`],
 ["h",`How do I use it every week?`],
 ["v",`On Monday, write down what's really finished, and calculate again. The path can change. Something with float uses it up, and suddenly it's critical.`],
+["s",`lateweeks`,`Make something late and see whether the hall gets late. Then three hundred halls.`],
 ["d",`So the plan isn't a picture that hangs on the wall. It's something to work with.`]
 ]);
 NAGAR.scene(14,2,{
@@ -122,6 +124,7 @@ NAGAR.lesson(14,3,[
 ["v",`Use the spare time. Move the pieces that can wait, until you need about the same number each week. If the end date stays fixed, that's called smoothing.`],
 ["d",`And if I have only 12 people, whatever happens?`],
 ["v",`Then the 12 decide, and not the date. It takes longer. That's called levelling. And it's honest, because you can't build with people who exist only in the plan.`],
+["s",`hurryup`,`Save one week after the other. In the second drawing, spread the walls over more weeks.`],
 ["h",`And if it rains earlier?`],
 ["v",`Then there's the money for what you can't know. Put aside about 10 % from the beginning, and some weeks. If someone shows you a plan without any reserve, they're showing you a wish.`]
 ]);
@@ -148,6 +151,7 @@ NAGAR.lesson(14,4,[
 ["v",`What would be best here, if you can only get six lorries?`],
 ["d",`Send one excavator back. Today.`],
 ["v",`The dearest machine should never wait for the cheapest. So rather take one lorry more than you need.`],
+["s",`lorryloop`,`Send as many lorries as you like.`],
 ["h",`How much does a machine really do?`],
 ["v",`Don't believe the brochure. Take a stopwatch. This bulldozer pushes earth for 30 m.`],
 ["b",`there at 3 km/h: 36 s · back at 6 km/h: 18 s · changing gear: 15 s → 69 s`],
@@ -201,6 +205,7 @@ NAGAR.lesson(14,5,[
 ["v",`From the density of steel. Calculate it once yourself.`],
 ["b",`π/4 × (0.001)² × 7850 = 1/162`],
 ["v",`And for each bar you write down the shape, the length with its hooks and bends, and how many there are. This list is called a bar bending schedule.`],
+["s",`bendbar`,`A bar is cut and bent. Then a wall with a window of any width.`],
 ["p",`g-rebar`,`Bars being tied together.`],
 ["g",FIG.bbs,`A bar in a beam, and its line in the list.`],
 ["d",`With this list they can cut the bars, and I can check the bill. And if there's no list?`],
@@ -246,6 +251,7 @@ NAGAR.lesson(14,6,[
 ["d",`And how do I keep out those who only want to try?`],
 ["v",`Everyone who makes an offer leaves about 2 % with you. Whoever wins and then runs away loses it. It's called earnest money. The others get it back.`],
 ["v",`And ask for two envelopes. Open first the one that tells what the firm has already built. Open the one with the price only if that's good.`],
+["s",`extras`,`How the cheapest offer grew. Then a tender with two envelopes.`],
 ["d",`So that the price doesn't blind me before I've looked at the rest.`],
 ["h",`Must I take the cheapest?`],
 ["v",`The cheapest of those that make sense. If someone is far below your own estimate, let them explain each price. If they can't, then you may say no, and write down why.`],
@@ -304,6 +310,7 @@ NAGAR.lesson(14,7,[
 ["v",`12 000 bags a year, 500 rupees for each delivery, 20 rupees to store one bag for a year.`],
 ["g",FIG.eoq,`Cost of ordering and cost of storing.`],
 ["d",`That's about 15 deliveries a year, one every three and a half weeks. And cement may lie for three months, so that's all right.`],
+["s",`dailycubes`,`The chart day by day. Then the cement store, with orders of any size.`],
 ["v",`You checked that by yourself. Very good. And at the lowest point, both costs are equal.`],
 ["h",`When does the mixer break down?`],
 ["v",`In 4000 hours it stood still five times.`],
@@ -348,6 +355,7 @@ NAGAR.lesson(14,8,[
 ["g",FIG.roofs,`The cost of both roofs in each year.`],
 ["d",`So concrete, by 9000 rupees a year. But it's close. With another interest rate it could turn over again.`],
 ["v",`So always try that. At 12 % the sheets win. If the answer changes so easily, say that too. The panchayat has a right to know how close it is.`],
+["s",`moneyage`,`Change the interest and see which roof is cheaper.`],
 ["d",`And in a heavy rain nobody can hear a word under metal sheets. In a hall, that matters.`],
 ["v",`That isn't in any formula. Write it down beside it.`],
 ["h",`What if something is to last forever?`],
@@ -413,6 +421,7 @@ NAGAR.lesson(14,9,[
 ["h",`Is there another way than buying?`],
 ["d",`If the road is there, the land beside it gets more valuable. But they don't have it any more.`],
 ["v",`In some towns, all the owners put their land together. The road is built, and everyone gets back a smaller piece, with a right shape and on the road. It's often worth more than before. This is called land pooling.`],
+["s",`sharedland`,`A road straight across the fields, and the same fields put together first.`],
 ["d",`That would be fair. Everyone gives something, and everyone gets something.`],
 ["v",`If it's explained well. And if they may say no.`]
 ]);
@@ -447,6 +456,8 @@ NAGAR.lesson(14,10,[
 ["v",`It stands on plates, on firm ground. It's tied to the wall, every 4 m or so. It has braces, because you know what happens to a frame without a diagonal. The floor is closed. There's a railing at about 1 m, another one halfway up, and a board at the foot.`],
 ["d",`What's that board for?`],
 ["v",`So that no hammer falls on the one below. And someone checks it before it's used, every seven days, and after every storm, and signs. That's in IS 4014.`],
+["s",`whyfell`,`Repair the safeguards one by one. Then a scaffold in the wind.`],
+["y",`ouwG9b9oFzk`,`Work at a height, from the safest way to the last resort, made in Australia (3 minutes).`],
 ["h",`What else kills people on sites?`],
 ["v",`After falls come trenches that cave in. You know that from Act 3: deeper than 1.5 m, support it or slope it. Then electricity: a wire in the puddle. Then machines that drive backward. And things that fall from above.`],
 ["d",`For electricity, there's that switch that cuts off at once.`],
@@ -494,6 +505,8 @@ NAGAR.lesson(14,11,[
 ["v",`Cut through it. Imagine a saw that goes straight through the house, and take the front half away. What has been cut is hatched. It's called a section.`],
 ["d",`Only there can one see how high the steps are, and where the steel lies. And this is just what was missing here!`],
 ["v",`And where on the plan the cut was made, you show with a line and two arrows.`],
+["s",`unfoldbox`,`Three views fall on paper, and the paper is folded flat. Then a house is cut open.`],
+["y",`uF-VUr28FJA`,`First angle in a computer animation (2 minutes).`],
 ["h",`What about a picture for people who can't read drawings?`],
 ["v",`For the panchayat, draw it at a slant, with all three directions at the same angle of 120°. Then they see it as a solid thing. That's isometric. The lengths get shorter by the same share, to 0.816, but mostly one draws them in full.`],
 ["h",`How large do I draw it?`],
@@ -538,6 +551,7 @@ NAGAR.lesson(14,12,[
 ["v",`And if it goes on like this?`],
 ["b",`100/0.89 = 112.5 lakh at the end, and not 100`],
 ["d",`That's what made me feel ill. But it was only the sixth month. There was still time to do something. If I'd noticed it in the eleventh, there'd have been nothing left but excuses.`],
+["s",`threesums`,`The three sums, month by month.`],
 ["h",`What did you do about it?`],
 ["d",`I looked at what was slow. It was the roof, and it was on the critical path. We gave it a second team. And we left out the marble at the entrance, after we'd asked everyone.`],
 ["v",`So you had three things that you could turn: the time, the money, and what's built.`],
