@@ -149,10 +149,10 @@ ${n===1?devAt("Prologue"):""}
 const credit=P=>`Photo: <a href="${P.page}">${P.title}</a>, ${P.author}, ${P.licUrl?`<a href="${P.licUrl}">${P.lic}</a>`:P.lic}, via Wikimedia Commons.`;
 const photo=(k,cap)=>{const P=window.NAGAR_PHOTOS&&NAGAR_PHOTOS[k];return P?`<figure class="lfig lpic"><img src="${P.src}" alt="${esc(P.shows)}" loading="lazy"><figcaption>${cap||P.shows} <span class="cr">${credit(P)}</span></figcaption></figure>`:""};
 const part=(h,body)=>body?`<div class="part"><h3>${h}</h3>${body}</div>`:"";
-const LVL={basic:"Basic",pre:"ESE Prelims",main:"ESE Mains"};
+const LVL={basic:"Basic",pre:"ESE Prelims",main:"ESE Mains",hard:"ESE Prelims, harder"};
 const lvl=l=>l?`<span class="lvl lvl-${l}">${LVL[l]||l}</span>`:"";
 function quizHTML(list,k){const res=LS.get("nagar-quiz",{});
- return list.map((x,i)=>{const id=k+"."+i,r=res[id];return `<div class="q${r!=null?" done":""}" data-id="${id}" data-a="${x.a}"><p><span class="num">Q${i+1}</span>${lvl(x.level)}${x.ar?`<span class="lvl">Assertion–reason</span>`:""}${x.q}${x.src?`<span class="src">${x.src}</span>`:""}</p><div class="opts${x.o.some(o=>o.length>60)?" long":""}">${x.o.map((o,j)=>`<button type="button" data-o="${j}" class="${r!=null&&j===x.a?"ok":""}${r!=null&&r===j&&j!==x.a?"no":""}"><span>${"abcd"[j]}</span>${o}</button>`).join("")}</div><p class="why">${x.w}</p></div>`}).join("")}
+ return list.map((x,i)=>{const id=k+"."+i,r=res[id];return `<div class="q${r!=null?" done":""}" data-id="${id}" data-a="${x.a}"><p><span class="num">Q${i+1}</span>${lvl(x.level==="main"?"hard":x.level)}${x.ar?`<span class="lvl">Assertion–reason</span>`:""}${x.q}${x.src?`<span class="src">${x.src}</span>`:""}</p><div class="opts${x.o.some(o=>o.length>60)?" long":""}">${x.o.map((o,j)=>`<button type="button" data-o="${j}" class="${r!=null&&j===x.a?"ok":""}${r!=null&&r===j&&j!==x.a?"no":""}"><span>${"abcd"[j]}</span>${o}</button>`).join("")}</div><p class="why">${x.w}</p></div>`}).join("")}
 /* worked examples: new structured form (req present) or the older rows form */
 function solvedHTML(list){return list.map((s,i)=>{
  const head=`<h4>${list.length>1?`Example ${i+1}. `:""}${s.t}${lvl(s.level)}</h4>`;

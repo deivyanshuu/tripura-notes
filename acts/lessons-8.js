@@ -87,7 +87,7 @@ NAGAR.lesson(8,2,[
 ["b",`factored load wu = 1.5 × (20 + 15) = 52.5 kN/m`],
 ["h",`How long is the span?`],
 ["v",`The opening between the two walls is 5.70 m, and each wall is 300 mm thick. The beam doesn't rest on the edge of the wall. Its reaction acts somewhere inside the wall, so the span for the calculation is a little more than 5.70 m.`],
-["v",`IS 456 cl. 22.2 gives two values for a beam on two supports, and you take the smaller one. The first is the clear span plus the effective depth d. The second is the distance between the centres of the supports. The effective depth is the distance from the top of the beam to the centre of the steel. We'll choose 500 mm for it below.`],
+["v",`IS 456 cl. 22.2 gives two values for a beam on two supports, and you take the smaller one. The first is the clear span plus the effective depth d. The second is the distance between the centres of the supports. The effective depth is the distance from the top of the beam to the centre of the steel. We don't know d yet, so we start with a guess. A beam on two supports is usually chosen with d between span/15 and span/12, because then it's stiff enough and the steel isn't wasted. The span is about 6000 mm, so d lies between 400 and 500 mm. We try 500 mm and check it later in this chapter.`],
 ["b",`clear span + d = 5.70 + 0.50 = 6.20 m`],
 ["b",`centre to centre of the walls = 5.70 + 2 × 0.15 = 6.00 m`],
 ["g",FIG.span82,`The two lengths from which the effective span is chosen.`],
