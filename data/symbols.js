@@ -2560,9 +2560,23 @@ T_e = expected project time
 T_s = target time
 Z = how many standard deviations the target is from the expected time
 P = probability of finishing in time
+i | j = the circle where an arrow begins, and where it ends
+E_i | E_j = earliest time of a circle
+L_i | L_j = latest time of a circle
+t = time the work takes
+i | j = the circle where an arrow begins, and where it ends
+E_i | E_j = earliest time of a circle
+L_i | L_j = latest time of a circle
 ## 14.3
 C_c | C_n = cost when crashed and at normal speed
 T_n | T_c = normal time and crashed time
+## 14.4
+P = price
+S = what it still brings at the end
+n = years
+H | H₀ = power under normal conditions, and as measured
+p₀ = air pressure at the test, mm of mercury
+t₀ = temperature at the test, °C
 ## 14.5
 d = bar diameter, mm
 ## 14.6
@@ -2585,6 +2599,24 @@ D = demand per year
 S = cost of placing one order
 H = cost of keeping one bag for a year
 MTBF = mean time between failures
+c̄ | ū = average number of faults
+N = size of the load
+P_a = chance that the load is kept
+C_o = cost of one order
+C_h = cost of storing one for a year
+C_s = cost of missing one for a year
+R | R₁ | R₂ | R₃ = chance that it works
+Cp | Cpk = how well the machine fits the limits
+L = loss
+k = number for the money
+y = what you got
+m = what you aimed at
+c̄ | ū = average number of faults
+R | R₁ | R₂ | R₃ = chance that it works
+Cp | Cpk = how well the machine fits the limits
+σ = how much the pieces scatter
+t = time
+e = 2.718
 ## 14.8
 P = amount today
 F = amount in the future
@@ -2593,8 +2625,26 @@ i = interest rate per year
 n = number of years
 ⁿ = number of years
 B/C = benefit–cost ratio
+Q | Q₀ = number of pieces, and at break-even
+F | F₁ | F₂ = fixed cost
+C₁ | C₂ = running cost of each piece
+q = 1 + i
+c = how often interest is added in a year
+k = years between two payments
+C = price
+S = what it still brings at the end
+Q | Q₀ = number of pieces, and at break-even
+F | F₁ | F₂ = fixed cost
+C₁ | C₂ = running cost of each piece
+V = running gain on each rupee, with P
 ## 14.10
 PPE = personal protective equipment
+## 14.11
+α = angle of the side of the cone from its middle line
+β = angle of the cut from the middle line
+e = distance to the point divided by distance to the line
+r = radius of the base
+R = slanted side of the cone
 ## 14.12
 PV = planned value: work that should be done by now
 EV = earned value: work actually done
