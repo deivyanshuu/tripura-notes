@@ -2657,6 +2657,7 @@ EAC = estimate at completion
 BAC = budget at completion
 ## 15.2
 OSI = Open Systems Interconnection, a standard seven-layer model
+n = number of computers
 ## 15.4
 y′ = how fast y changes
 eˣ = the number e (2.718) to the power x
