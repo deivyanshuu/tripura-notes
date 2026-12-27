@@ -42,7 +42,7 @@ const doneMap=()=>LS.get("nagar-done",{});
 const qkey=(a,i)=>a+"."+(i+1);
 const fmt=(v,n=1)=>Number(v).toLocaleString("en-IN",{maximumFractionDigits:n,minimumFractionDigits:n});
 N.fmt=fmt;
-const setNav=r=>document.querySelectorAll(".mast nav a").forEach(a=>a.toggleAttribute("aria-current",a.dataset.r===r));
+const setNav=r=>document.querySelectorAll(".mast nav a").forEach(a=>{const on=a.dataset.r===r;a.toggleAttribute("aria-current",on);if(on){const n=a.parentNode;n.scrollLeft=a.offsetLeft-n.offsetLeft-(n.clientWidth-a.offsetWidth)/2}});
 
 /* ---------- home ---------- */
 const CALL=[[1,"Forces and balance"],[2,"Reading the land"],[3,"The ground"],[4,"Materials"],[5,"Stress and pain"],[6,"Load sharing"],[7,"Foundations"],[8,"Concrete and stone"],[9,"Steel"],[10,"Water that moves"],[11,"River and rain"],[12,"Clean water, clean air"],[13,"Roads, rails, ports"],[14,"Making it happen"],[15,"People and conscience"]];
@@ -204,6 +204,7 @@ ${part("In Tripura: engineering practice",Q.apply)}
 ${part("The code says",code)}
 ${part("What is really happening",Q.stops&&`<p class="aside">${Q.stops}</p>`)}
 ${part("Practice",Q.practice&&`<p class="small">Levels: Basic · ESE Prelims · ESE Mains. These are written for practice; real exam questions follow below where there are any.</p><div class="quiz">${quizHTML(Q.practice,k)}</div>`)}
+${part("Class questions and DPPs",N.cls&&N.cls(k))}
 ${part("Past exam questions",N.past&&N.past(k))}
 ${part("Remember",Q.remember&&`<ul class="remember">${Q.remember.map(r=>`<li>${r}</li>`).join("")}</ul>`)}
 ${part("In the town",ending+devAt(`Act ${n}.${qi}:`))}
@@ -242,8 +243,8 @@ ${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}"
 </div></div></section>`;scrollTo(0,0);}
 
 /* ---------- router ---------- */
-function route(){const h=location.hash.slice(1),m=/^act(\d+)(?:-q(\d+))?$/.exec(h);
- if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(h==="past"){setNav("past");N.pastPage(ACTS.map(a=>a.t))}else if(h==="marks")marksPage();else home();
+function route(){const h=location.hash.slice(1),m=/^act(\d+)(?:-q(\d+))?$/.exec(h),c=/^class(?:(\d+)-q(\d+))?$/.exec(h);
+ if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(c){setNav("class");N.clsPage(ACTS.map(a=>a.t),c[1]&&c[1]+"."+c[2])}else if(h==="past"){setNav("past");N.pastPage(ACTS.map(a=>a.t))}else if(h==="marks")marksPage();else home();
  const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" · ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.subsLive(view());N.notes.page()}
 N.boot=()=>{if(LS.get("nagar-noacc",false))document.documentElement.classList.add("noacc");addEventListener("hashchange",route);route();
  const tb=$("theme");const th=LS.get("nagar-theme",null);if(th)document.documentElement.dataset.theme=th;
