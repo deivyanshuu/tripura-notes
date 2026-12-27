@@ -244,7 +244,7 @@ ${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}"
 
 /* ---------- router ---------- */
 function route(){const h=location.hash.slice(1),m=/^act(\d+)(?:-q(\d+))?$/.exec(h),c=/^class(?:(\d+)-q(\d+))?$/.exec(h);
- if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(c){setNav("class");N.clsPage(ACTS.map(a=>a.t),c[1]&&c[1]+"."+c[2])}else if(h==="past"){setNav("past");N.pastPage(ACTS.map(a=>a.t))}else if(h==="marks")marksPage();else home();
+ if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(c||h==="past"){setNav(c?"class":"past");const f=c?N.clsPage:N.pastPage;if(f)f(ACTS.map(a=>a.t),c&&c[1]&&c[1]+"."+c[2]);else view().innerHTML=`<div class="shell" style="padding-block:var(--s7)"><p>A part of the notes did not load. Reload the page to see the questions.</p></div>`}else if(h==="marks")marksPage();else home();
  const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" · ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.subsLive(view());N.notes.page()}
 N.boot=()=>{if(LS.get("nagar-noacc",false))document.documentElement.classList.add("noacc");addEventListener("hashchange",route);route();
  const tb=$("theme");const th=LS.get("nagar-theme",null);if(th)document.documentElement.dataset.theme=th;
