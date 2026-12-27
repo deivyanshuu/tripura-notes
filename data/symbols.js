@@ -26,6 +26,9 @@ R = resultant: the single force that does the same job as all of them together
 F = any one of the forces
 F_x | F_y = the parts of a force along x and along y
 θ_R = direction of the resultant, measured from the x-axis
+A | B = two arrows; also their size
+a_x | a_y | a_z | b_x | b_y | b_z = parts of the arrows along the three directions
+i | j | k = one step east, north and up
 ## 1.2
 O = the point about which you take the moment
 a = distance between the two forces of the couple, m
@@ -66,6 +69,11 @@ F_k = friction while sliding, N
 T₁ = tension on the tight (heavy) side of the rope
 T₂ = tension on the slack side, the side you hold
 e = 2.718, the base of natural logarithms
+Q = load on the wedge
+P = push
+M | m = masses of the two blocks
+μk = friction number while sliding
+a = acceleration
 ## 1.5
 ΔM = change in bending moment
 ΔV = change in shear force
@@ -80,6 +88,7 @@ w = load spread along the beam, kN per metre
 L = span, m
 R_A = reaction at support A
 M₀ = moment applied directly to the beam (a couple)
+RA | RB = push of the two supports
 ## 1.6
 F = force in the member that is cut, kN
 m = number of members
@@ -102,6 +111,12 @@ S = surface swept out when a curve is spun about an axis
 L = length of the curve being spun
 x_cm = position of the centre of mass
 m_i = each mass
+k = number of the curve
+n = power of the curve
+b | h = width and height of the area
+R = radius of the disc
+dx = width of one thin strip
+y = height of the curve
 ## 1.8
 I = second moment of area (moment of inertia), mm⁴: how well the shape resists bending
 I_xx | I_yy = second moment of area about the x-axis and about the y-axis
@@ -116,6 +131,7 @@ Z = section modulus, mm³
 y_max = distance from the axis to the farthest edge
 b = width
 d = depth; for a circle, the diameter
+I_x | I_y = about the two lines in the paper
 ## 1.9
 m = mass, kg
 k = stiffness: force needed to push the top 1 m sideways, N/m
@@ -142,6 +158,15 @@ r = forcing frequency divided by natural frequency
 L = length of the pendulum, m
 a = acceleration
 b = the constant in a = −bx
+A = greatest distance from the middle
+ω = speed of the swing, rad/s
+φ = where it starts
+f = swings in a second
+l = length of the pendulum
+k₁ | k₂ = stiffness of each spring
+E = stiffness of the material
+I = second moment of area
+t = time
 ## 2.1
 C_h = correction for slope
 h = height difference between the two ends of the tape
