@@ -160,7 +160,12 @@ NAGAR.lesson(1,3,[
 ["d",`In a lift going up, I feel heavier. Am I still in equilibrium?`],
 ["v",`You aren't, because you're speeding up. But there is a trick. If you add one more force, equal to mass times acceleration and opposite to the motion, you may use the same equations as before. This is D'Alembert's principle. For a person of 60 kg in a lift that speeds up at 2 m/s²:`],
 ["b",`R = 60 × (9.81 + 2) = 708.6 N`],
-["d",`My weight is 588.6 N, and the floor pushes with 708.6 N. So that is why I feel heavier.`]
+["d",`My weight is 588.6 N, and the floor pushes with 708.6 N. So that is why I feel heavier.`],
+["d",`And two buckets on one rope over a pulley, 12 kg and 10 kg?`],
+["v",`The rope pulls both with the same force. The difference of the weights moves both masses together:`],
+["b",`a = (12 − 10) × 9.81/(12 + 10) = 0.89 m/s² · after 3 s: a t = 2.67 m/s, a t²/2 = 4.0 m`],
+["v",`For a row of carts on a string, find a for the whole row first. Then each string pulls everything behind it.`],
+["b",`7 kg and 2 kg, pulled with 27 N: a = 27/9 = 3 m/s², string 2 × 3 = 6 N`]
 ]);
 NAGAR.scene(1,3,{
 talk:[
@@ -494,6 +499,8 @@ NAGAR.lesson(1,9,[
 ["b",`EI = 4000 N·m², L = 1.5 m: k = 3556 N/m · below it a spring of 500 and 10 kg: k = 438 N/m, T = 2π √(10/438) = 0.95 s`],
 ["b",`12 tonnes on four columns, 0.3 × 0.3 m, 3 m high, E = 25 000 N/mm²: k = 4 × 7500 = 30 000 N/mm, T = 0.126 s`],
 ["v",`Cut a spring in two, and each piece is stiffer than the whole, because it's shorter. 900 N/m cut 3 : 2 gives 1500 and 2250.`],
+["v",`And a stiff arm, hinged at one end, held by a spring at b from the hinge, with the mass at its end, at a? The mass moves further than the spring and pulls with a longer arm. Both count, so it sinks by (a/b)² as much:`],
+["b",`Δ = (m g/k) (a/b)² → ω = (b/a) √(k/m)`],
 ["v",`If the spring is heavy itself, add a third of its mass:`],
 ["b",`2.7 kg on a spring of 0.9 kg, 300 N/m: ω = √(300/3.0) = 10 rad/s, f = 1.59 Hz`],
 ["d",`Why a third?`],

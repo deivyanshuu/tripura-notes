@@ -52,6 +52,7 @@ T = tension in the string, N
 m = mass, kg
 m₁ | m₂ = the two masses, kg
 a = acceleration, m/s²
+t = time
 ## 1.4
 L = length of the ladder
 R = push of the wall on the ladder
@@ -156,8 +157,8 @@ N = number of swings counted
 DMF = dynamic magnification factor: how many times bigger the movement is than under a steady load
 r = forcing frequency divided by natural frequency
 L = length of the pendulum, m
-a = acceleration
-b = the constant in a = −bx
+a = acceleration; for the hinged arm, its length
+b = the constant in a = −bx; for the hinged arm, how far the spring is from the hinge
 A = greatest distance from the middle
 ω = speed of the swing, rad/s
 φ = where it starts
