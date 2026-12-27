@@ -183,6 +183,20 @@ A = cross-section area of the tape
 E = Young's modulus of the tape steel
 w = weight of the tape per metre, N/m
 σ = standard deviation of the readings
+W = weight of the whole tape
+P_n = normal tension
+v = reading minus average
+e | e₁ | e₂ | e_a | e_b | e_x = errors
+s = metres for 1 cm of paper; on the vernier, one part of the main scale
+n = how many; on the vernier, its parts
+R = radius of the earth
+θ = slope
+d = how far off the line
+L₁ | L₂ = the two pieces
+x = one reading
+a | b = two measured sides
+k = a fixed number
+l = longest offset, m
 ## 2.2
 E | W = east and west declination
 ## 2.3
@@ -192,6 +206,9 @@ D = departure: how far east a line goes
 l = length of the line
 θ = bearing of the line
 e = closing error: the gap between where you end and where you began
+ΔN | ΔE = how far north and east
+ΣL = sum of all latitudes
+δl = error of the length
 ## 2.4
 HI = height of instrument: level of the telescope's line of sight
 RL = reduced level: height above the datum
@@ -203,6 +220,18 @@ V = volume of earthwork, m³
 L = length between the two end sections, m
 A₁ | A₂ = areas of the two end sections, m²
 A_m = area of the middle section, m²
+a₁ | b₁ | a₂ | b₂ = readings from the middle and from outside
+e = how much the sight rises in each metre
+S = change of the reading
+D = distance to the staff
+R = radius of the glass tube
+h = height of the eye, m
+O₁ | O₂ | O₃ | O₄ | O₅ | O_n = offsets
+B = width of the top
+y = height of the bank
+h₁ | h₂ | h₃ | h₄ = depths where 1, 2, 3 or 4 squares meet
+A = area
+n = number of marks, of offsets, or of the side slope
 ## 2.5
 D = horizontal distance to the staff, m
 k = multiplying constant of the telescope, usually 100
@@ -214,6 +243,9 @@ V = height difference, m
 f = focal length of the object lens
 i = spacing of the stadia hairs
 d = distance from the lens to the instrument's axis
+θ₁ | θ₂ = the two angles
+β = angle of the bar
+h = height of the top; for the leaning staff, the middle reading
 ## 2.7
 S = scale of the photograph
 f = focal length of the camera
@@ -222,6 +254,12 @@ h = height of the ground or object
 d = relief displacement: how far the top of an object leans outward on the photo
 r = distance of its image from the centre of the photo
 L | W = ground length and width covered by one photo
+X | Y = place on the ground
+x | y = place on the photograph
+t = tilt
+h₁ = height of the foot
+L | W = length and width of the land
+l | w = length and width of a photograph
 ## 2.8
 T = tangent length: from the intersection point back to the start of the curve
 R = radius of the curve, m
@@ -236,6 +274,14 @@ L = length of the curve; in the shift formula, length of the transition
 E = external distance: from the intersection point to the middle of the curve
 M = mid-ordinate: from the long chord to the middle of the curve
 LC = long chord: straight line from the start to the end of the curve
+D = degree of the curve
+x = distance along the line
+c_n | c_{n−1} = this chord and the one before
+l = length along the spiral
+y = distance from the tangent
+v = speed, m/s
+a = how fast the sideways push may grow
+g₁ | g₂ = the two slopes
 ## 2.10
 RQD = rock quality designation
 ## 3.1
