@@ -1302,6 +1302,10 @@ H = total head that the pump has to overcome, m
 γ_w = weight of water, 9.81 kN/m³
 η = efficiency of pump and motor together
 ML = million litres
+BHP = brake horsepower: power given to the shaft of the pump
+WHP = water horsepower: power that ends up in the water
+hp = horsepower, a unit of power: metric 735.5 W, British 745.7 W
+kW = kilowatt, 1000 W
 ## 12.2
 CaCO₃ = calcium carbonate (limestone); hardness and alkalinity are reported as if they were this
 Ca | Mg | Na | Al | Fe = calcium, magnesium, sodium, aluminium, iron
