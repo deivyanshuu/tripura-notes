@@ -120,7 +120,7 @@ button{font:inherit;color:inherit}
 /* question page */
 .qpage{padding-block:var(--s7) var(--s8)}
 .qpage .margin{position:relative}
-.meta{position:sticky;top:88px;font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--ink2);margin:0}
+.meta{position:sticky;top:88px;max-height:calc(100vh - 104px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--rule2) transparent;padding:0 var(--s2) var(--s2) 4px;margin-left:-4px!important;font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--ink2);margin:0}
 .meta dt{color:var(--ink3);margin-top:var(--s4)}
 .meta dt{margin-top:0}
 .meta>div+div{margin-top:var(--s4)}
@@ -246,7 +246,7 @@ footer{padding-block:var(--s6) var(--s7);border-top:1px solid var(--ink)}
  .act .margin{flex-direction:row;align-items:baseline;gap:var(--s4)}
  .act .n{font-size:40px}
  .acthead .margin .n{font-size:64px}
- .meta{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--s5);padding-bottom:var(--s4);border-bottom:1px solid var(--rule)}
+ .meta{position:static;max-height:none;overflow:visible;margin-left:0!important;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--s5);padding-bottom:var(--s4);border-bottom:1px solid var(--rule)}
  .meta>div+div{margin-top:0}
  .meta .tocwrap{display:none}
 }

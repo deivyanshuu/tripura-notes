@@ -213,6 +213,7 @@ ${part("Sources",Q.sources&&`<ul class="srcs">${Q.sources.map(r=>`<li>${r}</li>`
 <nav class="pager" aria-label="Questions">${prev?`<a href="#act${n}-q${qi-1}"><small>Previous</small><span>${prev.t}</span></a>`:""}${next?`<a class="nx" href="#act${n}-q${qi+1}"><small>Next</small><span>${next.t}</span></a>`:ACTS[n]?`<a class="nx" href="#act${n+1}"><small>Next · ${actName(n+1)}</small><span>${ACTS[n].t}</span></a>`:`<a class="nx" href="#act${n}"><small>End of the notes</small><span>Back to the ${actName(n)}</span></a>`}</nav>
 </article></div></div>`;
  view().querySelectorAll("[data-sim]").forEach(el=>{const f=N.sims[el.dataset.sim];if(f)f(el)});
+ {const m=document.querySelector(".meta"),c=m&&m.querySelector("a[aria-current]");if(c&&m.scrollHeight>m.clientHeight)m.scrollTop=c.getBoundingClientRect().top-m.getBoundingClientRect().top-m.clientHeight/2}
  $("donebtn").addEventListener("click",e=>{const m=doneMap();m[k]=!m[k];LS.set("nagar-done",m);e.currentTarget.setAttribute("aria-pressed",m[k]);e.currentTarget.textContent=m[k]?"Understood ✓":"Mark as understood";const a=document.querySelector(`.meta ol a[aria-current]`);if(a)a.classList.toggle("on",m[k])});
  scrollTo(0,0);
 }
