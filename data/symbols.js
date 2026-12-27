@@ -530,6 +530,8 @@ C₂S = dicalcium silicate
 C₃A = tricalcium aluminate
 C₄AF = tetracalcium aluminoferrite
 OPC = ordinary Portland cement
+P = water for normal stiffness, in % of the cement
+H = water
 ## 4.3
 FM = fineness modulus: a bigger number means coarser sand
 FM_c = fineness modulus of the coarse aggregate
@@ -545,6 +547,14 @@ f_cr = flexural strength: stress at which concrete cracks in bending
 x = gel–space ratio: how much of the space is filled by hardened cement
 α = share of the cement that has reacted
 c | w = weights of cement and water
+C = cement, g
+W₀ = water, g
+P = load when it breaks
+L = span, or length of the cylinder
+b | d = width and depth of the beam
+a = distance of the crack from the support
+D = thickness of the cylinder
+f = strength in pulling
 ## 4.5
 f′_ck = target mean strength: the average to aim for
 s = standard deviation: how much the cube results scatter
