@@ -152,7 +152,7 @@ const part=(h,body)=>body?`<div class="part"><h3>${h}</h3>${body}</div>`:"";
 const LVL={basic:"Basic",pre:"ESE Prelims",main:"ESE Mains",hard:"ESE Prelims, harder"};
 const lvl=l=>l?`<span class="lvl lvl-${l}">${LVL[l]||l}</span>`:"";
 function quizHTML(list,k){const res=LS.get("nagar-quiz",{});
- return list.map((x,i)=>{const id=k+"."+i,r=res[id];return `<div class="q${r!=null?" done":""}" data-id="${id}" data-a="${x.a}"><p><span class="num">Q${i+1}</span>${lvl(x.level==="main"?"hard":x.level)}${x.ar?`<span class="lvl">Assertion–reason</span>`:""}${x.q}${x.src?`<span class="src">${x.src}</span>`:""}</p><div class="opts${x.o.some(o=>o.length>60)?" long":""}">${x.o.map((o,j)=>`<button type="button" data-o="${j}" class="${r!=null&&j===x.a?"ok":""}${r!=null&&r===j&&j!==x.a?"no":""}"><span>${"abcd"[j]}</span>${o}</button>`).join("")}</div><p class="why">${x.w}</p></div>`}).join("")}
+ return list.map((x,i)=>{const id=k+"."+i,r=res[id];return `<div class="q${r!=null?" done":""}" data-id="${id}" data-a="${x.a}"><p><span class="num">Q${i+1}</span>${lvl(x.level==="main"?"hard":x.level)}${x.ar?`<span class="lvl">Assertion–reason</span>`:""}${x.q}${x.src?`<span class="src">${x.src}</span>`:""}</p><div class="opts${x.o.some(o=>o.length>60)?" long":""}">${x.o.map((o,j)=>`<button type="button" data-o="${j}" class="${r!=null&&j===x.a?"ok":""}${r!=null&&r===j&&j!==x.a?"no":""}"><span>${"abcd"[j]}</span>${o}</button>`).join("")}</div>${r==null?`<p class="qs"><button type="button" class="btn alt" data-show>I don't know, show the solution</button></p>`:""}<p class="why">${r===-1?`<b>Answer: ${"abcd"[x.a]}.</b> `:""}${x.w}</p></div>`}).join("")}
 /* worked examples: new structured form (req present) or the older rows form */
 function solvedHTML(list){return list.map((s,i)=>{
  const head=`<h4>${list.length>1?`Example ${i+1}. `:""}${s.t}${lvl(s.level)}</h4>`;
@@ -216,6 +216,9 @@ ${part("Sources",Q.sources&&`<ul class="srcs">${Q.sources.map(r=>`<li>${r}</li>`
  $("donebtn").addEventListener("click",e=>{const m=doneMap();m[k]=!m[k];LS.set("nagar-done",m);e.currentTarget.setAttribute("aria-pressed",m[k]);e.currentTarget.textContent=m[k]?"Understood ✓":"Mark as understood";const a=document.querySelector(`.meta ol a[aria-current]`);if(a)a.classList.toggle("on",m[k])});
  scrollTo(0,0);
 }
+document.addEventListener("click",e=>{const b=e.target.closest(".q [data-show]");if(!b)return;const box=b.closest(".q"),a=+box.dataset.a,w=box.querySelector(".why");
+ box.querySelectorAll(".opts button").forEach(x=>x.classList.toggle("ok",+x.dataset.o===a));w.insertAdjacentHTML("afterbegin",`<b>Answer: ${"abcd"[a]}.</b> `);box.classList.add("done");w.tabIndex=-1;w.focus({preventScroll:true});
+ const r=LS.get("nagar-quiz",{});r[box.dataset.id]=-1;LS.set("nagar-quiz",r);});
 document.addEventListener("click",e=>{const b=e.target.closest(".q .opts button");if(!b)return;const box=b.closest(".q"),a=+box.dataset.a,j=+b.dataset.o;
  box.querySelectorAll("button").forEach(x=>{x.classList.remove("ok","no");if(+x.dataset.o===a)x.classList.add("ok")});if(j!==a)b.classList.add("no");box.classList.add("done");
  const r=LS.get("nagar-quiz",{});r[box.dataset.id]=j;LS.set("nagar-quiz",r);});

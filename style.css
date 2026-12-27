@@ -448,6 +448,7 @@ footer{padding-bottom:calc(var(--s7) + 56px)}
 .pq .opts button.no{border-color:var(--red)}
 .pqc{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s4);margin-top:var(--s4);font:400 14px/1.4 var(--sans)}
 .pqc input{font:400 16px/1 var(--mono);padding:11px 12px;margin-left:var(--s2);width:9em;color:var(--ink);background:var(--paper);border:1px solid var(--rule2);border-radius:2px}
+.btn.alt{background:none;color:var(--ink);border:1px solid var(--rule2)}.btn.alt:hover{border-color:var(--ink)}.q .qs{margin:var(--s3) 0 0!important;padding:0!important;text-indent:0!important}.q.done .qs{display:none}.q .why:focus{outline:none}
 .pql{font:400 14px/1 var(--sans);color:var(--ink2);background:none;border:0;padding:12px 0;min-height:44px;text-decoration:underline;text-decoration-color:var(--rule2);text-underline-offset:3px;cursor:pointer}
 .pql:hover{text-decoration-color:var(--red)}
 .pqa{margin-top:var(--s4);padding-left:var(--s4);border-left:2px solid var(--rule2);font-size:17px}
