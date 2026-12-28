@@ -14,7 +14,7 @@ NAGAR.lesson(16,1,[
 ["d",`The gates are open. The lake was half empty, because I'd asked for that a week ago. And below it the river spreads over the fields that we left free.`],
 ["v",`What was said about those fields at the time?`],
 ["d",`That it was a waste of good land.`],
-["g",FIG.route16,`The flood above and below the stretch of river where it can spread.`],
+["g",FIG.route16,`Flood routing: inflow and outflow hydrographs. The flood above and below the stretch of river where it can spread.`],
 ["b",`2800 → 1936 m³/s in the town, and 12 hours later`],
 ["v",`It lay down in the fields and got tired. And you've won half a day.`],
 ["h",`Hour 9: does the bridge stand?`],
@@ -49,7 +49,7 @@ NAGAR.lesson(16,1,[
 ["d",`That was mine. The others wanted it larger. I said that for such a small lane, a 25-year flood is enough. It saved 80 000 rupees. I even calculated the risk.`],
 ["b",`1 − 0.96¹⁰ = 33.5 % in ten years
 with a 100-year flood: 1 − 0.99¹⁰ = 9.6 %`],
-["g",FIG.risk16,`How likely it is that the design flood is exceeded at least once.`],
+["g",FIG.risk16,`Hydrologic risk curve. How likely it is that the design flood is exceeded at least once.`],
 ["d",`One in three. I'd written it down and I didn't see it. Children walk there every morning.`],
 ["v",`What do you want to do with it?`],
 ["d",`Say it tomorrow. At the meeting, in front of everyone. Not "the culvert failed" but "I chose it too small".`],

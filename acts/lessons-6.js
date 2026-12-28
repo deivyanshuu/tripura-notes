@@ -101,7 +101,7 @@ from the beam: 19.33 × 3 − 4 × 3²/2 = 40 kN·m`],
 ["d",`The new market shed has hinges at both feet and one at the top of the roof. Why three?`],
 ["v",`Two hinged feet give four reactions. Three equations aren't enough. The hinge at the top gives a fourth, because the moment is zero there.`],
 ["v",`The shed is 6 m wide and 4 m high, with 10 kN on every metre of the roof.`],
-["b",`V = 10 × 6/2 = 30 kN
+["b",`V = w L/2 = 10 × 6/2 = 30 kN
 H = w L²/(8h) = 10 × 6²/(8 × 4) = 11.25 kN`],
 ["d",`There's a sideways force, though the load only presses down. Where does it come from?`],
 ["v",`Stand with your legs apart on a smooth floor. Your feet want to slide outward. The frame does the same. The ground has to hold its feet together, or a tie between them.`],
@@ -327,7 +327,7 @@ MA = 60 + 7.1 = 67.1 kN·m`],
 ["v",`A cantilever beyond the last support has stiffness zero, because it's free to turn along. Its moment simply stands at the joint. If a moment from outside acts on a joint, share that as well. And if a support sinks, add its 6EIΔ/L² to the fixed-end moments at the start.`],
 ["h",`Are there shortcuts?`],
 ["v",`If the structure and the load are the same on both sides, the joint in the middle doesn't turn at all. For two equal spans of 5 m with 12 kN on every metre, both outer ends fixed:`],
-["b",`12 × 5²/12 = 25 kN·m at all three supports`],
+["b",`w L²/12 = 12 × 5²/12 = 25 kN·m at all three supports`],
 ["d",`From the left and the right comes the same, so there's nothing to share. I'd be finished in one line.`],
 ["v",`And when the middle of the structure cuts through a span, calculate only half, with a new stiffness for the span that you've cut:`],
 ["t",`<table><caption>Stiffness of a span L at the joint</caption><thead><tr><th>The far end</th><th>Stiffness</th><th>Carry over</th></tr></thead><tbody><tr><td>is fixed</td><td>4 E I/L</td><td>half</td></tr><tr><td>is hinged</td><td>3 E I/L</td><td>nothing</td></tr><tr><td>turns the same amount the other way (symmetric)</td><td>2 E I/L</td><td>nothing</td></tr><tr><td>turns the same amount the same way (antisymmetric)</td><td>6 E I/L</td><td>nothing</td></tr></tbody></table>`],
@@ -477,7 +477,7 @@ NAGAR.lesson(6,7,[
 ["t",`<table><caption>Lines for a beam on two supports, C at a from A</caption><thead><tr><th>For</th><th>Load at A</th><th>At C</th><th>Load at B</th></tr></thead><tbody><tr><td>Reaction A</td><td>1</td><td>1 − a/L</td><td>0</td></tr><tr><td>Reaction B</td><td>0</td><td>a/L</td><td>1</td></tr><tr><td>Shear at C</td><td>0</td><td>−a/L just left, 1 − a/L just right</td><td>0</td></tr><tr><td>Moment at C</td><td>0</td><td>a(L − a)/L</td><td>0</td></tr></tbody></table>`],
 ["v",`If the beam goes on beyond a support, just draw the straight lines on. Beyond the support they go to the other side. The numbers for reaction and shear have no unit, the ones for a moment are in metres.`],
 ["v",`From class: 10 m between the supports, C at 4 m, an overhang of 2 m at the right. The line for the moment at C is 2.4 at C and −0.8 at the free end. Loads of 30 at C, 20 kN 3 m further on, and 10 at the free end:`],
-["b",`M = 30 × 2.4 + 20 × 1.2 − 10 × 0.8 = 88 kN·m`],
+["b",`M = Σ(load × height of the line under it) = 30 × 2.4 + 20 × 1.2 − 10 × 0.8 = 88 kN·m`],
 ["h",`What can I do with it?`],
 ["v",`Put the wheels of the lorry on it. Multiply each wheel load by the height of the line below it, and add. And if a load is spread out, take the area under the line.`],
 ["b",`whole bridge covered with 20 kN/m: 20 × (½ × 10 × 2.4) = 240 kN·m`],
@@ -501,7 +501,7 @@ NAGAR.lesson(6,7,[
 ["g",FIG.lorry,`Two axles on a bridge of 10 m in the worst position.`],
 ["v",`The axles have 100 and 60 kN and are 2 m apart. The centre of the load is 0.75 m from the heavy one.`],
 ["b",`heavy axle at 5 − 0.375 = 4.625 m
-RA = 160 × 4.625/10 = 74 kN`],
+RA = both loads × distance to B/span = 160 × 4.625/10 = 74 kN`],
 ["b",`M = 74 × 4.625 = 342.25 kN·m`],
 ["d",`If I'd simply put the heavy axle in the middle, I'd have got 100 × 5/2 + 60 × 3/2 = 340. That's nearly the same.`],
 ["v",`Yes. For a quick check the middle is good enough. And this lorry carried three times what it was allowed to. So here there would have been about 1000.`],
@@ -554,7 +554,7 @@ NAGAR.lesson(6,8,[
 ["v",`Then it has to bend. Take an arch with three hinges, 8 m wide and 4 m high, with 10 kN at 2 m from the left.`],
 ["b",`VA = 7.5 kN
 VB = 2.5 kN
-H = 2.5 × 4/4 = 2.5 kN`],
+H = V × half the span/height = 2.5 × 4/4 = 2.5 kN`],
 ["b",`moment under the load = 7.5 × 2 − 2.5 × 3 = 7.5 kN·m`],
 ["d",`In a plain beam it would be 7.5 × 2 = 15. So the push H takes away half.`],
 ["v",`Yes. And a heavy stone arch has another advantage. Its own weight is so large that a cart hardly changes the line of the push. As long as that line stays inside the stones, nothing opens.`],
@@ -563,7 +563,7 @@ H = 2.5 × 4/4 = 2.5 kN`],
 ["b",`M = M₀ − H y, with y = 4 h x (L − x)/L²`],
 ["v",`From class: span 25 m, rise 5 m, three hinges, 12 kN/m only on the left half.`],
 ["b",`V_B = 37.5 kN, V_A = 112.5 kN
-H = 37.5 × 12.5/5 = 93.75 kN`],
+H = V × half the span/rise = 37.5 × 12.5/5 = 93.75 kN`],
 ["b",`6 m from B: y = 4 × 5 × 6 × 19/625 = 3.65 m, M = 37.5 × 6 − 93.75 × 3.65 = −117 kN·m`],
 ["d",`Negative, so the empty side bends upward.`],
 ["v",`Yes, the loaded half goes down and pushes the other half up. With the load on the whole span, M is zero everywhere in a parabola.`],
@@ -587,8 +587,8 @@ S = V cos θ − H sin θ, with tan θ = 4 h (L − 2x)/L²`],
 ["h",`How do I design the cable of a bridge?`],
 ["d",`The school needs a bridge over the wide part of the river, 60 m. An arch isn't possible there. Could I use a cable?`],
 ["v",`Yes. A cable is an arch turned over. The deck, the people and the cables weigh 8 kN on each metre. Let the cable sag by 6 m.`],
-["b",`H = 8 × 60²/(8 × 6) = 600 kN
-V = 8 × 60/2 = 240 kN`],
+["b",`H = w L²/(8 × sag) = 8 × 60²/(8 × 6) = 600 kN
+V = w L/2 = 8 × 60/2 = 240 kN`],
 ["b",`largest pull = √(600² + 240²) = 646 kN, shared by two cables`],
 ["g",FIG.cable,`The pull is smallest at the lowest point and largest at the towers.`],
 ["d",`If I let it sag only 3 m, H would be 1200 kN. And with 12 m, it's 300. So why not let it sag a lot?`],
@@ -596,7 +596,7 @@ V = 8 × 60/2 = 240 kN`],
 ["v",`We assume that the cable carries only pull, doesn't stretch, bends freely, and weighs little compared with its load. So at any point the moment is zero. That's the equation you use.`],
 ["v",`For one load on a cable: 100 kN, 7 m from A and 3 m from B, and the cable sags 4 m there.`],
 ["b",`V_B = 70, V_A = 30 kN
-H = 70 × 3/4 = 52.5 kN`],
+H = V at B × distance to the load/sag there = 70 × 3/4 = 52.5 kN`],
 ["b",`pull on the short side: √(70² + 52.5²) = 87.5 kN
 on the long side: √(30² + 52.5²) = 60.5 kN`],
 ["d",`So the shorter, steeper side is pulled more. H is the same in both.`],
@@ -637,7 +637,7 @@ NAGAR.lesson(6,9,[
 ["d",`Five times as much! And at half speed?`],
 ["b",`r = 0.45 → DMF = 1.26`],
 ["d",`So it's only a quarter more. That's why I hardly felt it.`],
-["g",FIG.iso,`How much of the machine's shaking reaches the floor, depending on the ratio of the two rhythms.`],
+["g",FIG.iso,`Transmissibility curve (vibration isolation). How much of the machine's shaking reaches the floor, depending on the ratio of the two rhythms.`],
 ["h",`How do I calculate such a rhythm?`],
 ["d",`You said that the floor swings 22 times a second. If I can't jump on it, can I work it out?`],
 ["v",`You need two things: how stiff it is, k, and how heavy, m.`],
@@ -645,7 +645,7 @@ NAGAR.lesson(6,9,[
 f = ω/(2π)
 T = 1/f`],
 ["v",`k is the force that moves it by 1. For a cantilever it's 3EI/L³, for a beam on two supports, in the middle, 48EI/L³. From class: a cantilever of 3 m, EI = 1150 kN·m², with 250 kg at its tip.`],
-["b",`k = 3 × 1150/27 = 127.8 kN/m
+["b",`k = 3EI/L³ = 3 × 1150/27 = 127.8 kN/m
 ω = √(127 800/250) = 22.6 per second
 f = 3.6 Hz`],
 ["v",`Two springs side by side add up. Two springs one after the other are softer than either:`],

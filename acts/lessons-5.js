@@ -14,7 +14,7 @@ NAGAR.lesson(5,1,[
 ["v",`A copper rod is 305 mm long and carries 276 N/mm². For copper, E is 110 000.`],
 ["b",`δ = 276 × 305/110 000 = 0.765 mm`],
 ["h",`What happens in the test, step by step?`],
-["g",FIG.tensile,`The test in the polytechnic. The red line uses the area at the start, and the blue one the real area of the waist.`],
+["g",FIG.tensile,`Stress–strain curve of mild steel (tensile test). The test in the polytechnic. The red line uses the area at the start, and the blue one the real area of the waist.`],
 ["v",`At first, if you take the load off, the bar goes back to its old length. This is the elastic part. Then it begins to stretch for good. This is yielding. Then it gets stronger again as it stretches, up to the highest load. After that the waist forms.`],
 ["g",FIG.mild51,`Mild steel, pulled slowly. The first part is drawn much too wide, so that you can see it.`],
 ["t",`<table><caption>The points on the curve</caption><thead><tr><th>Point</th><th>What happens there</th></tr></thead><tbody><tr><td>A, limit of the straight line</td><td>up to here stress and strain grow in step</td></tr><tr><td>B, elastic limit</td><td>up to here it goes back completely</td></tr><tr><td>C and D, upper and lower yield point</td><td>it stretches without more load</td></tr><tr><td>E</td><td>it begins to get stronger again</td></tr><tr><td>F, highest stress</td><td>the waist begins, at 12 to 20 % strain</td></tr><tr><td>G</td><td>it breaks</td></tr></tbody></table>`],
@@ -232,8 +232,8 @@ NAGAR.lesson(5,4,[
 ["v",`y is the distance from the neutral axis, I is the moment of inertia from Act 1, and R is the radius of the curve that the beam bends into.`],
 ["h",`How do I use it?`],
 ["v",`A timber beam is 300 mm wide and 400 mm deep. It spans 6 m and carries 8 kN on every metre. What's the stress 100 mm above the neutral axis?`],
-["b",`M = 8 × 6²/8 = 36 kN·m
-I = 300 × 400³/12 = 1.6 × 10⁹ mm⁴`],
+["b",`M = w L²/8 = 8 × 6²/8 = 36 kN·m
+I = b d³/12 = 300 × 400³/12 = 1.6 × 10⁹ mm⁴`],
 ["b",`σ = 36 × 10⁶ × 100/(1.6 × 10⁹) = 2.25 N/mm²`],
 ["d",`And at the bottom it's twice as far, so 4.5. Most of the time I only need that largest value, don't I?`],
 ["v",`Right. So we put I and the largest y together in one number, the section modulus Z.`],
@@ -269,7 +269,7 @@ steel ruler 0.625 mm thick bent to R = 239 mm: σ = E y/R = 200 000 × 0.3125/23
 ["v",`The architect, usually, who wants more headroom. You'll have that argument many times.`],
 ["h",`How much can a beam carry?`],
 ["v",`A beam 200 mm wide and 300 mm deep may be stressed up to 4 N/mm². It's 4 m long.`],
-["b",`Z = 200 × 300²/6 = 3 × 10⁶ mm³ → M = 4 × 3 × 10⁶ = 12 kN·m`],
+["b",`Z = b d²/6 = 200 × 300²/6 = 3 × 10⁶ mm³ → M = σ Z = 4 × 3 × 10⁶ = 12 kN·m`],
 ["b",`on two supports: w = 8 × 12/4² = 6 kN/m
 as a cantilever: w = 2 × 12/4² = 1.5 kN/m`],
 ["v",`If the section isn't the same above and below, or the material isn't equally strong both ways, check both edges.`],
@@ -317,7 +317,7 @@ NAGAR.lesson(5,5,[
 ["g",FIG.shear55,`Shear stress over the height of five sections.`],
 ["t",`<table><caption>Shear stress at the distance y from the neutral axis</caption><thead><tr><th>Section</th><th>Formula</th><th>Largest</th></tr></thead><tbody><tr><td>Rectangle</td><td>6V (d²/4 − y²)/(b d³)</td><td>1.5 times the average, in the middle</td></tr><tr><td>Circle</td><td>V (R² − y²)/(3I)</td><td>4/3, in the middle</td></tr><tr><td>Triangle</td><td>12 V x (h − x)/(b h³), x from the top</td><td>1.5 at half the height, and 4/3 at the neutral axis</td></tr></tbody></table>`],
 ["v",`In a rectangle, the stress is just the average at 0.289 d from the middle.`],
-["b",`1.5 × 50 000/(100 × 250) = 3 N/mm²`],
+["b",`τ_max = 1.5 V/(b d) = 1.5 × 50 000/(100 × 250) = 3 N/mm²`],
 ["h",`Who carries the shear in an I-beam?`],
 ["d",`In an I-beam the width suddenly changes from the flange to the web. Does the stress jump there?`],
 ["v",`It does. Q is the same just above and just below, but b drops from 150 to 10 mm. So the stress becomes 15 times larger.`],
@@ -376,7 +376,7 @@ both together: √(σθ² + τθ²)`],
 ["v",`Otto Mohr found one in 1882. Draw a circle. Its centre is at the average of the two stresses, and its radius is the square root in the formula.`],
 ["v",`Take a point with σx = 60, σy = −20 and τ = 30.`],
 ["b",`centre = 20
-radius = √(40² + 30²) = 50
+radius = √([(σx − σy)/2]² + τ²) = √(40² + 30²) = 50
 σ₁ = 20 + 50 = 70 N/mm²
 σ₂ = 20 − 50 = −30 N/mm²`],
 ["g",FIG.mohr5,`Mohr's circle for this point. Each point of the circle is one plane through the material.`],
@@ -397,7 +397,7 @@ radius = √(40² + 30²) = 50
 ["h",`Can I measure it in a real structure?`],
 ["d",`In an old bridge I don't know the loads. Could I find the stresses from outside?`],
 ["v",`Glue three small strain gauges on it, at 0°, 45° and 90°. Each one tells you how much the surface stretches in its own direction. From the three you can find the two principal strains, and then the stresses.`],
-["b",`γ = 2 × 500 − (600 + 200) = 200
+["b",`γ = 2 × strain at 45° − (strain at 0° + strain at 90°) = 2 × 500 − (600 + 200) = 200
 strains: 400 ± √(200² + 100²) = 623.6 and 176.4 millionths`],
 ["v",`Strain has its own circle. Put ε in place of σ, and γ/2 in place of τ.`],
 ["b",`centre (ε_x + ε_y)/2
@@ -568,7 +568,7 @@ NAGAR.lesson(5,9,[
 ["d",`Suppose a load is a little off in one direction and a little off in the other. Each of them is inside its own middle third. Is it safe?`],
 ["v",`Let's see. A section of 300 × 400 mm carries 100 kN, 20 mm off one way and 50 mm off the other.`],
 ["b",`6e/b: 6 × 20/300 = 0.40
-6 × 50/400 = 0.75
+6 e/depth = 6 × 50/400 = 0.75
 sum = 1.15`],
 ["b",`the far corner: 0.833 × (1 − 1.15) = −0.12 N/mm²`],
 ["b",`at any place: σ = P/A ± M_x y/I_x ± M_y x/I_y`],
@@ -592,7 +592,7 @@ equivalent moment: Me = ½[M + √(M² + T²)]`],
 ["b",`the two principal stresses: 16 [M ± √(M² + T²)]/(π d³)
 d = 75 mm, M = 2.5, T = 4.2 kN·m: 89.2 and −28.8 N/mm², shear 59`],
 ["v",`In a beam, bending and shear come together too. But where one is largest, the other is zero. So take a point in between, for example where web and flange meet, and use Mohr's circle.`],
-["b",`Te = √(0.7² + 0.4²) = 0.806 kN·m → d = 28.2 mm`]
+["b",`Te = √(M² + T²) = √(0.7² + 0.4²) = 0.806 kN·m → d = 28.2 mm`]
 ]);
 NAGAR.scene(5,9,{
 talk:[
@@ -622,7 +622,7 @@ twice: sag`],
 ["h",`What helps the most?`],
 ["d",`The span has the power of 3. If a room is twice as wide, its beam sags eight times as much!`],
 ["v",`With the same load in the middle, yes. With a load on every metre it's even the power of 4, so sixteen times.`],
-["g",FIG.spandefl,`How much the same beam sags under the same load on each metre, as the span grows.`],
+["g",FIG.spandefl,`Deflection–span curve. How much the same beam sags under the same load on each metre, as the span grows.`],
 ["d",`And I has the cube of the depth. So if someone makes a beam 20 % shallower than in the drawing...`],
 ["v",`Then it has only half its stiffness, because 0.8 × 0.8 × 0.8 is 0.51. And that's what they did here. They needed more headroom for a duct.`],
 ["h",`Which formulas should I know?`],
@@ -734,7 +734,7 @@ NAGAR.lesson(5,11,[
 ["v",`Compare its effective length with its radius of gyration, k. This is the slenderness ratio.`],
 ["b",`λ = Le/k
 stress at buckling = π² E/λ²`],
-["g",FIG.slender,`Short columns crush and long ones buckle. Real columns in between fail at less than either.`],
+["g",FIG.slender,`Column strength curve: crushing, Euler and Rankine. Short columns crush and long ones buckle. Real columns in between fail at less than either.`],
 ["v",`For mild steel, the two lines meet at about λ = 89. Below that the steel yields first. Above, it buckles first.`],
 ["d",`And near the place where they meet?`],
 ["v",`There both happen at the same time, and real columns fail earlier than either formula says. Rankine joined the two into one.`],
@@ -791,8 +791,8 @@ volume: three times that`],
 ["v",`They're hard to make and they don't stand well. A cylinder with round ends is the usual compromise.`],
 ["h",`How thick must our new pipe be?`],
 ["v",`The new main has a diameter of 300 mm, and the water in the hill tank stands 60 m above it.`],
-["b",`p = 9.81 × 60/1000 = 0.589 N/mm²
-t = 0.589 × 300/(2 × 40) = 2.2 mm`],
+["b",`p = unit weight × height = 9.81 × 60/1000 = 0.589 N/mm²
+t = p d/(2 × allowed stress) = 0.589 × 300/(2 × 40) = 2.2 mm`],
 ["d",`2.2 mm? That's a tin can. Real pipes are much thicker.`],
 ["v",`And for good reason. If someone closes a valve quickly, the pressure can double for a moment. Then you need 4.5 mm. The pipe also has to carry the earth and the lorries above it, it must survive being dropped from a truck, and it rusts for fifty years. You add something for each of these.`],
 ["d",`So the old one had been eaten by rust until the wall was too thin for the next valve that someone closed in a hurry.`],
@@ -813,7 +813,7 @@ t = 0.589 × 300/(2 × 40) = 2.2 mm`],
 ["b",`thick ball: σθ = A + B/r³
 σr = A − 2B/r³`],
 ["v",`For a pipe of 100 mm inner and 150 mm outer radius with 20 N/mm² inside, the hoop stress is 52 at the inside and 32 at the outside.`],
-["g",FIG.lame,`Hoop stress through a thick wall. The thin-wall formula gives only one value for the whole wall.`],
+["g",FIG.lame,`Hoop stress distribution (Lamé's equations). A thick wall. The thin-wall formula gives only one value for the whole wall.`],
 ["d",`So making the wall thicker and thicker helps less and less, because the outer part hardly works.`],
 ["v",`That's why gun barrels and very strong pipes are made of two tubes. The outer one is heated and slipped over the inner one. When it cools, it squeezes it. The inner tube starts out pressed, and the pressure has to take that away first.`],
 ["d",`When do I have to use Lamé?`],

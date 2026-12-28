@@ -72,7 +72,7 @@ NAGAR.lesson(13,2,[
 ["b",`a car that has stopped on the curve stays only if e is not more than f`],
 ["h",`What does this curve need?`],
 ["v",`The road is meant for 80 km/h, and the radius is 200 m.`],
-["b",`80²/(127 × 200) = 0.252`],
+["b",`e + f = V²/(127 R) = 80²/(127 × 200) = 0.252`],
 ["v",`How steeply may you tilt it? A slow bullock cart mustn't slide to the inside. So the code allows at most 7 %, and 10 % in hills without snow. This road gets heavy carts, so we stay at 7.`],
 ["b",`friction needed: 0.252 − 0.07 = 0.182, but only 0.15 is allowed`],
 ["d",`So even with the steepest tilt, it's too much. And this curve isn't tilted at all!`],
@@ -185,7 +185,7 @@ NAGAR.lesson(13,3,[
 ["v",`Between the stones there are gaps. The bitumen fills a part of them. What happens if it fills all of them?`],
 ["d",`In summer it expands, and there's no room left. So it's pressed out at the top!`],
 ["v",`That's what you see. It's called bleeding. In the rain such a place is as slippery as soap. And the stones are swimming, so the wheels press ruts into it.`],
-["g",FIG.marshall,`How strength and air gaps change with the amount of bitumen. Typical curves.`],
+["g",FIG.marshall,`Marshall curves: stability, flow, air voids. How strength and air gaps change with the amount of bitumen. Typical curves.`],
 ["d",`And with too little, the stones don't stick, and they come out one by one.`],
 ["s",`bitumen`,`A wheel rolls over the road again and again. Change the amount of bitumen.`],
 ["y",`HcOZmbPcAAQ`,`The Marshall test in a laboratory, from mixing to crushing the sample (5 minutes).`],
@@ -253,7 +253,7 @@ NAGAR.lesson(13,4,[
 ["v",`Around 1960, in Illinois, they built test roads and let lorries drive in circles for two years, day and night. The result surprised everyone. The damage grows with about the fourth power of the load on an axle.`],
 ["b",`twice the load: 2⁴ = 16 times the damage`],
 ["d",`Sixteen! So one such lorry wears out the road like sixteen normal ones!`],
-["g",FIG.fourth,`Damage done by one axle, compared with the standard axle of 80 kN.`],
+["g",FIG.fourth,`Fourth power law (axle damage curve). Damage done by one axle, compared with the standard axle of 80 kN.`],
 ["v",`And a car? Its axle has about 8 kN, a tenth of the standard.`],
 ["b",`(8/80)⁴ = 1/10 000`],
 ["d",`So ten thousand cars do as much as one lorry axle. Then I can leave out all the cars.`],
@@ -412,7 +412,7 @@ NAGAR.lesson(13,6,[
 ["d",`So in between there must be a best point!`],
 ["v",`Bruce Greenshields measured it in 1934. The more cars on a kilometre, the slower they go, in a straight line.`],
 ["b",`flow = density × speed`],
-["g",FIG.green,`The flow on one lane, depending on how close together the cars are.`],
+["g",FIG.green,`Flow–density curve (Greenshields model, fundamental diagram). The flow on one lane, depending on how close together the cars are.`],
 ["b",`most: 80 × 120/4 = 2400 vehicles an hour, at 40 km/h and 60 vehicles on a kilometre`],
 ["b",`V = V_f (1 − k/k_j)
 q = k V
@@ -476,12 +476,12 @@ w = 14, e = 10, l = 60 m: Q = 4110 vehicles an hour`],
 ["v",`Each change costs time, when nobody drives. If you change too often, you lose a lot. If you change too seldom, the queues get long. F. V. Webster found the best in between.`],
 ["b",`C = (1.5 L + 5)/(1 − Y)`],
 ["v",`L is the time lost in one round, 8 seconds here. Y tells you how full the junction is: for each direction, take the traffic that comes divided by what could pass, and add. Main road 0.35, side road 0.25.`],
-["b",`C = (1.5 × 8 + 5)/(1 − 0.60) = 42.5 s → 43 seconds`],
+["b",`C = (1.5 L + 5)/(1 − Y) = (1.5 × 8 + 5)/(1 − 0.60) = 42.5 s → 43 seconds`],
 ["b",`green: main road 34.5 × 0.35/0.60 = 20 s
 side road 34.5 × 0.25/0.60 = 14 s`],
 ["v",`If all lights are red once for the people on foot, that time belongs to L as well.`],
 ["b",`from class: 480 of 1200 and 250 of 1000: Y = 0.40 + 0.25
-L = 2 × 2 + 12 = 16 s`],
+L = phases × loss in each + all-red time = 2 × 2 + 12 = 16 s`],
 ["b",`C = 29/0.35 = 82.9 s
 green 41.1 and 25.7 s`],
 ["b",`what can pass in an hour of green = 3600/(seconds between two cars that start)
@@ -589,7 +589,7 @@ why:[`It glues two black layers together, so that they work as one.`,`The more t
 NAGAR.lesson(13,8,[
 ["h",`How hard does a rail press?`],
 ["v",`Such long welded rails are fixed when they're neither too hot nor too cold, here at about 40 °C. Today the steel has 65.`],
-["b",`200 000 × 0.0000115 × 25 = 57.5 N/mm² → on 7686 mm²: 442 kN in each rail`],
+["b",`stress = E α ΔT = 200 000 × 0.0000115 × 25 = 57.5 N/mm² → on 7686 mm²: 442 kN in each rail`],
 ["d",`That's 45 tonnes, as much as two or three loaded lorries. In each rail!`],
 ["v",`And what does something long and thin do when it's pressed?`],
 ["d",`It bends out sideways. Every rail is a column lying down.`],
@@ -830,7 +830,7 @@ NAGAR.lesson(13,11,[
 ["v",`And also up here. The higher you are, the thinner the air. This plateau is 270 m above the sea.`],
 ["h",`How much longer?`],
 ["v",`The makers give a length for the best conditions: at sea level, at 15 °C, on level ground, without wind. Say it's 2000 m. Now make it longer, step by step. First for the height: 7 % for every 300 m.`],
-["b",`2000 × 0.07 × 270/300 = 126 → 2126 m`],
+["b",`extra = length × 0.07 × height/300 = 2000 × 0.07 × 270/300 = 126 → 2126 m`],
 ["v",`Then for the heat. Take the hottest month. The average is 31 °C, and the average of the daily highest is 46.`],
 ["b",`31 + (46 − 31)/3 = 36 °C`],
 ["d",`Why not the 46?`],

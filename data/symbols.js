@@ -133,6 +133,8 @@ y_max = distance from the axis to the farthest edge
 b = width
 d = depth; for a circle, the diameter
 I_x | I_y = about the two lines in the paper
+B = outer width
+D = outer depth
 ## 1.9
 m = mass, kg
 k = stiffness: force needed to push the top 1 m sideways, N/m
@@ -472,6 +474,8 @@ OCR = overconsolidation ratio
 e = void ratio
 G = specific gravity of the grains
 Δσ = added stress
+w_L = liquid limit, %
+w = water content
 ## 3.8
 τ = shear strength: the sliding stress the soil can resist
 τ_f = shear strength: shear stress at which the soil fails, kPa
@@ -747,6 +751,7 @@ D = width of the log, or whole depth of an I
 B = whole width of an I
 f = allowed stress
 x = distance along the beam
+L = span
 ## 5.5
 τ = shear stress, N/mm²
 V = shear force
@@ -992,6 +997,7 @@ M_BC | M_CB | M_CD | M_DC = moments at the ends of the members
 θB | θC | θA = rotation of the joints
 P = push at the top
 B = the joint in the middle
+w = load per metre
 ## 6.6
 B | C = names of joints
 EI = flexural rigidity
@@ -1021,6 +1027,7 @@ IL = influence line
 P = wheel load
 R_A | R_B = reactions
 x = place of the load
+B = the other support
 ## 6.8
 y = height of the arch at distance x
 h = rise of the arch
@@ -1066,6 +1073,8 @@ t = time
 T = time of one swing
 k₁ | k₂ = stiffness of the two springs
 x_m = largest movement
+EI = bending stiffness
+L = height of the post
 ## 7.1
 K_a = active earth pressure coefficient: share of the soil's weight that pushes sideways on the wall
 K_p = passive earth pressure coefficient, when the wall is pushed into the soil
@@ -1127,6 +1136,7 @@ S = settlement
 E = elastic modulus of the soil
 I = factor for shape and stiffness
 c_m | φ_m = reduced values for local shear
+D = depth of the footing
 ## 7.3
 Q_u = ultimate load of the pile, kN
 Q_b = load carried at the tip
@@ -1295,9 +1305,9 @@ D = thickness of the slab
 e = how far off the middle the load may be, mm
 φ = diameter of the main bars
 l_ex = effective length of the column
-D = depth of the column
-e_min = minimum eccentricity to allow for
-l = unsupported length
+D = width of the column in the direction in which it bends
+e_min = smallest distance off the middle that must be allowed for, mm
+l = free length between the floors, mm
 P_u = factored load the column can carry
 A_c = area of concrete
 A_sc = area of steel
@@ -1384,6 +1394,8 @@ f_c = stress in the concrete beside the wire
 M_d | M_L = moment from the own weight and from the other loads
 f_cc | f_ct = allowed push and pull in the concrete
 D = depth of the girder
+E = elastic modulus of the steel, 200 000 N/mm²
+α = change of direction of the cable, in radians
 ## 8.11
 T = the time that the building takes for one swing, s
 A_h = share of the building's weight that acts sideways
@@ -1416,6 +1428,8 @@ f_y = yield strength of the steel, N/mm²
 G = shear modulus
 M = bending moment
 V = shear force
+w = load per metre
+L = span
 ## 9.2
 V_dsb = strength of one bolt in shear
 V_dpb = strength of one bolt in bearing on the plate
@@ -1501,6 +1515,7 @@ C = distance between the battens
 S = distance between the lines of bolts
 w = pressure under the plate
 a | b = how far the plate sticks out
+A = area of the section
 ## 9.5
 M_d = design bending strength
 Z_p = plastic section modulus
@@ -2369,6 +2384,9 @@ V₂ = volume of the second stage, hectare-metres (filters); volume of the diges
 F₂ = recirculation factor of the second stage
 Q_L = water load on the bed
 q = water that the soil takes, litres per m² and day
+B = width of the channel
+v = speed of the water
+h = depth of the water
 ## 12.8
 BOD₅ = oxygen that bacteria use in 5 days at 20 °C
 COD = oxygen for all the organic matter, measured with a chemical
@@ -2453,6 +2471,7 @@ f = frequency, Hz
 c = speed of sound, 343 m/s
 L_avg = average sound pressure level, dB
 N = number of readings
+T = temperature in kelvin
 ## 12.11
 N/P = grams of nitrogen for each gram of phosphorus
 T = temperature of the earth in kelvin
@@ -2619,6 +2638,7 @@ n = number of driving axles
 d = gap at the thick end of the tongue, m
 M = length of a rail, m
 ΔT = change of temperature, °C
+E = elastic modulus of the steel
 ## 13.9
 TBM = tunnel boring machine
 ## 13.11

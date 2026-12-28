@@ -19,13 +19,13 @@ NAGAR.lesson(9,1,[
 ["t",`<table><caption>Load factors</caption><thead><tr><th>Loads</th><th>Dead</th><th>Imposed</th><th>Wind or earthquake</th></tr></thead><tbody><tr><td>Dead + imposed</td><td>1.5</td><td>1.5</td><td>–</td></tr><tr><td>Dead + wind</td><td>1.5 or 0.9</td><td>–</td><td>1.5</td></tr><tr><td>All, imposed load leading</td><td>1.2</td><td>1.2</td><td>0.6</td></tr><tr><td>All, wind leading</td><td>1.2</td><td>1.2</td><td>1.2</td></tr></tbody></table>`],
 ["v",`There were two older ways. In the working stress method, you divided f_y by a safety of 1.67 for ties, beams and short columns, 1.92 for long columns. The plastic method multiplied the loads by 1.7, or by 1.3 with wind.`],
 ["v",`From class: a beam of 6 m with 15 kN/m dead, 10 imposed and 5 from wind. The three sums are 37.5, 21 and 36. So 37.5 decides:`],
-["b",`M = 37.5 × 6²/8 = 168.75 kN·m
+["b",`M = w L²/8 = 37.5 × 6²/8 = 168.75 kN·m
 V = 112.5 kN`],
 ["b",`for the sag, without factors: 15 + 0.8 × (10 + 5) = 27 kN/m, more than 15 + 10 = 25`],
 ["h",`Can every shape use its full strength?`],
 ["d",`If I make a beam from very thin plates, set far apart, I could save a lot of steel. Is there a limit?`],
 ["v",`Press a thin sheet of tin from its edge. It buckles long before it's strong. So the code looks at how thin each part is compared with its width, and puts the sections into four classes.`],
-["g",FIG.classes,`What each class of section can do.`],
+["g",FIG.classes,`Moment–rotation curves (section classification). What each class of section can do.`],
 ["b",`free half of the flange, b/tf: up to 9.4 plastic
 up to 10.5 compact
 up to 15.7 semi-compact
@@ -118,7 +118,7 @@ row 3: 943 kN`],
 ["v",`If it's cut and pulled at once, both count, with squares:`],
 ["b",`(V/V_db)² + (T/T_db)² ≤ 1`],
 ["v",`From class: a slanted brace pulls with 200 kN at 45° on eight bolts of 16 mm. Each gets 17.7 kN across and 17.7 along.`],
-["b",`(17.7/29.0)² + (17.7/43.9)² = 0.37 + 0.16 = 0.53, safe`],
+["b",`(shear/its strength)² + (pull/its strength)² = (17.7/29.0)² + (17.7/43.9)² = 0.37 + 0.16 = 0.53, safe`],
 ["v",`And be careful with thin flanges. When they bend, their edge presses against the other side and works like a lever. The bolt gets more pull than you think. This is called prying.`],
 ["h",`What if the load is beside the bolts?`],
 ["d",`A bracket carries a load at some distance from its bolts. Do all the bolts get the same?`],
@@ -270,7 +270,7 @@ NAGAR.lesson(9,4,[
 ["v",`It's never quite straight. The load is never quite in the middle. And when a hot section cools down, the edges cool first and get stuck, so some parts are already under stress before any load comes.`],
 ["d",`So it starts to bend from the first day, only very little?`],
 ["v",`Yes. And the edge that's pressed most begins to yield before Euler's load is reached. So the code gives curves that were found by testing more than a thousand columns.`],
-["g",FIG.buckcurves,`How much stress a column can take, depending on its slenderness. Four classes of section.`],
+["g",FIG.buckcurves,`Column buckling curves a, b, c and d (IS 800). How much stress a column can take, depending on its slenderness. Four classes of section.`],
 ["t",`<table><caption>Five ways for a column to fail</caption><thead><tr><th>Way</th><th>Which columns</th></tr></thead><tbody><tr><td>Squashing</td><td>short and thick</td></tr><tr><td>Local buckling</td><td>thin flanges or webs</td></tr><tr><td>Bending out</td><td>the usual one, about the weak axis</td></tr><tr><td>Twisting</td><td>thin open sections, like a cross</td></tr><tr><td>Bending and twisting together</td><td>angles, channels, T-sections</td></tr></tbody></table>`],
 ["h",`How do I use them?`],
 ["v",`The leg is 5600 mm² in area, and its radius of gyration about the weak axis is 30 mm. With the brace, the free length is 3 m.`],
@@ -301,7 +301,7 @@ NAGAR.lesson(9,4,[
 ["v",`Two angles, one on each side of the plate, count as pressed in the middle. Their length is 0.7 to 0.85 of the real one.`],
 ["v",`At this slenderness it's the worst. Very short columns don't notice it, and for very long ones Euler is nearly right. In the middle, both dangers come together.`],
 ["h",`And without the brace?`],
-["b",`6000/30 = 200 → fcd = 38.5 N/mm² → 5600 × 38.5 = 216 kN`],
+["b",`KL/r = 6000/30 = 200 → fcd = 38.5 N/mm² → P_d = A fcd = 5600 × 38.5 = 216 kN`],
 ["d",`Less than a third! And the code doesn't even allow more than 180.`],
 ["v",`No. So you know now how much that little brace was worth: 450 kN.`],
 ["s",`crookedleg`,`A column of any slenderness. Then two legs of the tower, one without its brace.`],
@@ -363,7 +363,7 @@ NAGAR.lesson(9,5,[
 ["b",`held every 2 m: Md = 130 kN·m, 89 %`],
 ["s",`rollover`,`Add clips one by one and see how the strength comes back.`],
 ["y",`jHRCv6Bc0x8`,`A cantilever beam sags, then goes sideways and twists. Red means that the steel yields (10 seconds, computer model).`],
-["g",FIG.ltbcurve,`What's left of the strength of this beam, depending on how far apart the top flange is held.`],
+["g",FIG.ltbcurve,`Lateral torsional buckling curve. What's left of the strength of this beam, depending on how far apart the top flange is held.`],
 ["h",`Which beams are in danger?`],
 ["v",`Deep narrow ones over a long span. They're strong in bending and weak sideways. Broad ones and hollow boxes hardly ever do it.`],
 ["d",`Then the trick that helps in bending, making it deep and narrow, is dangerous here.`],
@@ -385,7 +385,7 @@ NAGAR.lesson(9,5,[
 ["h",`How do I design a whole beam?`],
 ["v",`From class: 7 m, held by a floor. 100 kN dead and 150 imposed, spread out, and in the middle 50 dead and 50 imposed.`],
 ["b",`with 1.5: 375 kN spread and 150 kN in the middle
-M = 375 × 7/8 + 150 × 7/4 = 590.6 kN·m
+M = spread load × L/8 + single load × L/4 = 375 × 7/8 + 150 × 7/4 = 590.6 kN·m
 V = 262.5 kN`],
 ["b",`Z_p needed = 590.6 × 10⁶ × 1.10/250 = 2599 cm³`],
 ["b",`ISMB 550: Z_p = 2360 × 1.149 = 2711 cm³, M_d = 616 kN·m, below 1.2 Z_e f_y/1.10 = 644`],
@@ -431,7 +431,7 @@ NAGAR.lesson(9,6,[
 ["h",`How heavy is one wheel?`],
 ["v",`The load is 100 kN, the trolley 30, and the bridge of the crane 150. It spans 12 m. The trolley can come as close as 1 m to the girder.`],
 ["d",`Then that's the worst place. Nearly all of the trolley's weight goes to this side.`],
-["b",`130 × 11/12 + 150/2 = 194 kN, on two wheels: 97 kN each
+["b",`load at that end = trolley × distance/span + bridge/2 = 130 × 11/12 + 150/2 = 194 kN, on two wheels: 97 kN each
 with impact: 121 kN`],
 ["h",`Where do the wheels do the most harm?`],
 ["d",`The two wheels are 3 m apart, and the girder is 6 m long. It's like the lorry on the culvert. Not both at equal distances from the middle.`],
@@ -447,7 +447,7 @@ with impact: 121 kN`],
 ["h",`But why did it crack after forty years?`],
 ["d",`If it had been too weak, it would have failed in the first year.`],
 ["v",`Bend a paper clip once. Nothing happens. Bend it back and forth twenty times. It breaks, at a load that it carried easily the first time. This is called fatigue. A tiny crack starts at a weld or a notch and grows a little each time.`],
-["g",FIG.fatigue,`The more often a load is repeated, the less stress a detail can bear.`],
+["g",FIG.fatigue,`S–N curve (fatigue strength curve). The more often a load is repeated, the less stress a detail can bear.`],
 ["d",`So for something that's loaded a million times, I have to keep the stress low, and avoid sharp corners and bad welds.`],
 ["s",`cranego`,`The crane rolls along its girder. Then the same load comes again and again.`],
 ["y",`AIeHoK_EEFA`,`A fatigue crack grows in a steel specimen, seen under a microscope (43 seconds).`],
@@ -503,7 +503,7 @@ NAGAR.lesson(9,7,[
 ["v",`Yes. With the climate changing, that's an important sentence.`],
 ["v",`A gust never hits the whole roof with full force at the same moment. So you may reduce it, but not below 70 %.`],
 ["v",`Three factors do this. K_d is 0.9, because the strongest wind seldom comes from the worst side (1.0 for round towers and near cyclones). K_a goes from 1.0 for 10 m² to 0.9 for 25 m² and 0.8 for 100 m² and more. K_c is 0.9, because the largest pressures don't come everywhere at once.`],
-["b",`0.9 × 0.8 × 0.9 × 1325 = 859, but at least 0.7 × 1325 = 928 N/m²`],
+["b",`K_d K_a K_c p_z = 0.9 × 0.8 × 0.9 × 1325 = 859, but at least 0.7 × 1325 = 928 N/m²`],
 ["h",`Which way does it push?`],
 ["g",FIG.wind,`Wind on an open shed. The arrows show the direction of the pressure.`],
 ["v",`On the wall that faces the wind, it pushes. On the other sides and on most of the roof, it pulls. The code gives a coefficient for each surface. Minus means that it pulls away from the building.`],
@@ -571,7 +571,7 @@ NAGAR.lesson(9,8,[
 ["v",`A T from class: flange 120 × 20, web 20 × 180 mm. The area is 6000 mm², so the line lies 150 mm above the bottom.`],
 ["b",`ȳ₁ = 35 mm, ȳ₂ = 75 mm
 Z_p = 3000 × 110 = 330 000 mm³
-M_p = 330 000 × 250 = 82.5 × 10⁶ N·mm = 82.5 kN·m`],
+M_p = Z_p f_y = 330 000 × 250 = 82.5 × 10⁶ N·mm = 82.5 kN·m`],
 ["d",`Is the hinge really only one point?`],
 ["v",`No, it's a zone, where the moment is larger than M_y. For one load in the middle of a beam on two supports, its length is L (1 − 1/S). For a rectangle that's L/3. With an even load, the rectangle gives L/√3.`],
 ["d",`So if I add more load, that place says, "I have enough", and passes the rest on to the others?`],
