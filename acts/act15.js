@@ -172,7 +172,7 @@ sources:["PW · Engineering Mathematics (class notes, DPP)","Numbers in qa/act15
 NAGAR.q(15,{
 t:"How clearly can you think under the clock?",short:"Reasoning and aptitude",
 sub:"Analytical reasoning: arrangements, relations, coding, directions, Venn diagrams · quantitative aptitude: percentages, ratios, time and work, speed and distance, number systems, counting, data interpretation · spatial aptitude · verbal ability",
-builds:`<a href="#act15-q4">15.4</a>`,leads:`Finale`,
+builds:`<a href="#act15-q4">15.4</a>`,leads:`<a href="#act15-q6">15.6 Everyday numbers</a>`,
 walk:{place:"The examination hall",sk:"school",why:["poor planning"],sees:"In the school's examination hall, desks stand in rows for the coming public service examination. Deivyanshuu sits at one, a watch beside the paper."},
 talk:[
 ["n","An empty exam hall; a watch ticks on a desk."],
@@ -208,7 +208,157 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): The average speed for a round trip at 30 and 60 km/h is 40 km/h. Reason (R): Average speed over equal distances is the harmonic mean of the speeds.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"2 × 30 × 60/90."}],
 remember:["Successive %: a + b + ab/100.","Work rates add.","Equal-distance average: 2xy/(x + y).","Trains: own length (pole), sum of lengths (platform).","n!, nCr; read carefully."],
 formulas:[["Successive change","a + b + ab/100"],["Average speed","2xy/(x + y)"],["Combinations","nCr = n!/[r!(n − r)!]"]],
+relief:"The hall is empty again. On the last desk lies the sheet with the trial exam, and beside the wrong answers stands, in small writing, what was read over.",
+sources:["PW · General Aptitude, Verbal Aptitude (class notes, DPP)","Numbers in qa/act15_checks.py"]
+});
+
+NAGAR.q(15,{
+t:"How much, how many, what day?",short:"Everyday numbers",
+sub:"Calendars and clocks · averages · percentages · profit and loss · mixtures · number system and remainders",
+builds:`<a href="#act15-q5">15.5 Reasoning and aptitude</a>`,leads:`<a href="#act15-q7">15.7 Work, travel, charts</a>`,
+walk:{place:"The market",plain:true,why:["corruption"],sees:"Between the stalls hangs a clock that's always wrong. The cloth dealer's metre is a little short, and the milk is a little thin. The buyers feel it, but nobody can say by how much."},
+theory:`<p>This part is for looking things up.</p>
+<h4>Odd days</h4>
+<ul class="plain"><li>Normal year 1, leap year 2. 100 years 5, 200 years 3, 300 years 1, 400 years 0.</li>
+<li>Months, days over whole weeks: January 3, February 0 or 1, March 3, April 2, May 3, June 2, July 3, August 3, September 2, October 3, November 2, December 3.</li>
+<li>The last day of a century is never a Tuesday, a Thursday or a Saturday.</li></ul>
+<h4>Clock</h4>
+<ul class="plain"><li>Angle: 30H − 5.5M. After 180° take it away from 360°.</li>
+<li>Together or opposite: 22 times a day each. Right angle: 44 times.</li></ul>
+<h4>Numbers</h4>
+<ul class="plain"><li>5 as a factor of n!: n/5 + n/25 + n/125 and so on, whole parts only.</li>
+<li>Last digits repeat after at most four powers. Divide the power by 4. If nothing is left, take the fourth of the circle.</li>
+<li>Greatest common divisor × least common multiple = product of the two numbers.</li></ul>
+<p class="trap"><b>Exam traps.</b> 1900 wasn't a leap year. Profit is per cent of the cost, discount of the label. "20 % dearer" and "20 % cheaper" don't cancel. The average of two averages is only right if both groups have the same size.</p>`,
+solved:[
+{t:"The milkman",level:"main",given:"He pays Rs 72 for a litre of milk and sells at only Rs 60. But he pours 200 ml of water into each litre of milk, and his litre jug holds only 800 ml.",req:"Profit in per cent",assume:"All of it is sold.",eq:"profit = (what he gets − what he paid)/what he paid",rows:[["Out of 1 litre of milk","1000 + 200","1200 ml"],["Jugs sold","1200/800","1.5"],["He gets","1.5 × 60","Rs 90"],["Profit","(90 − 72)/72","25 %"]],answer:"25 % profit.",meaning:"He seems to lose 12 rupees on each litre and still earns.",mistakes:"Comparing 60 with 72."}],
+apply:`<div class="apply">
+<p><span class="tag rec">Good practice</span>On the site, too, turn every "per cent extra" of the contract into a factor and write down of what it's taken.</p>
+<p><span class="tag acad">Academic simplification</span>Real dealers have rent, waste and taxes. In the exam only buying and selling count.</p></div>`,
+code:[],
+stops:`Scales don't "know" anything. They compare two weights, and only as well as they're looked after.`,
+practice:[
+{level:"basic",q:"What's the angle between the hands at 4:40?",o:["80°","90°","100°","120°"],a:2,w:"120 − 5.5 × 40 = −100."},
+{level:"basic",q:"A price rises by 20 % and then falls by 20 %. In the end it is",o:["as before","4 % lower","4 % higher","2 % lower"],a:1,w:"1.2 × 0.8 = 0.96."},
+{level:"pre",q:"Rice at 48 and at 60 rupees is mixed to sell at 52. In which ratio?",o:["1 : 2","2 : 1","3 : 2","4 : 3"],a:1,w:"(60 − 52) : (52 − 48) = 8 : 4."},
+{level:"pre",q:"How many zeros stand at the end of 50!?",o:["10","11","12","14"],a:2,w:"50/5 + 50/25 = 10 + 2."},
+{level:"pre",q:"By how much must a dealer raise the label above the cost, so that he still gains 20 % after 25 % discount?",o:["45 %","50 %","60 %","75 %"],a:2,w:"1.2/0.75 = 1.6."},
+{level:"main",ar:true,q:"Assertion (A): When a 56-year-old teacher joins 20 children with an average age of 14, the average becomes 16. Reason (R): An average is the sum divided by the number.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"(280 + 56)/21 = 16."}],
+remember:["Odd days: year 1, leap year 2; centuries 5, 3, 1, 0.","Angle = 30H − 5.5M.","Average → sum. Per cent → factor.","Label × (1 − discount) = cost × (1 + profit).","Mix crosswise.","Last digits: circle of four. Zeros of n!: count the fives.","\"To be sure\": the worst luck, plus one."],
+formulas:[["Two changes in a row","a + b + ab/100"],["Clock","30H − 5.5M"],["Mixture","cheap : dear = (dear − mean) : (mean − cheap)"],["Label and cost","label = cost × (1 + profit)/(1 − discount)"]],
+relief:"A tested metre and a set of stamped weights hang at the entrance of the market. Anybody may check. The clock is still wrong.",
+sources:["PW · General Aptitude (class notes, DPP 1 to 5)","All results recalculated in tools/build_cls.py"]
+});
+
+NAGAR.q(15,{
+t:"When will they meet?",short:"Work, travel, charts",
+sub:"Time and work · pipes · speed and distance · trains, boats, races · counting · areas and volumes · data interpretation",
+builds:`<a href="#act15-q6">15.6 Everyday numbers</a>`,leads:`<a href="#act15-q8">15.8 Order, cubes, pictures</a>`,
+walk:{place:"The ferry landing",plain:true,why:["poor planning"],sees:"Two boats wait for each other because nobody worked out the timetable. The crew with the bricks has too many people in the morning and too few in the afternoon."},
+theory:`<p>This part is for looking things up.</p>
+<h4>Work</h4>
+<ul class="plain"><li>Size of the work = least common multiple of the days. Share of each = work/days. Pay in the ratio of the work done.</li>
+<li>Same work: men × days × hours stays the same.</li></ul>
+<h4>Travel</h4>
+<ul class="plain"><li>Same distance: 2xy/(x + y). Same time: (x + y)/2.</li>
+<li>Late and early: d(1/slow − 1/fast) = the whole difference in time.</li>
+<li>Boat: down = b + r, up = b − r.</li>
+<li>Round track of length L: meet after L/(u + v), or L/(u − v) in the same direction.</li></ul>
+<h4>Counting</h4>
+<ul class="plain"><li>In order: n!/(n − r)!. Without order: n!/(r!(n − r)!).</li>
+<li>Squares on a board with n × n fields: n(n + 1)(2n + 1)/6.</li></ul>
+<p class="trap"><b>Exam traps.</b> A train on a platform covers both lengths. In races don't add the leads. A first digit can't be zero. Minutes and hours in one sum give nonsense.</p>`,
+solved:[
+{t:"Late once, early once",level:"main",given:"At 60 km/h a driver comes 10 min late, at 80 km/h 5 min early.",req:"Distance, and the speed that's just right",assume:"Constant speeds, same start",eq:"d/60 − d/80 = 15/60",rows:[["Difference","1/60 − 1/80","1/240 h per km"],["Distance","15/60 × 240","60 km"],["Time at 60","60/60 = 60 min, 10 too many","50 min"],["Right speed","60/(50/60)","72 km/h"]],answer:"60 km; 72 km/h.",meaning:"The right speed isn't the middle of the two, 70.",mistakes:"Taking 5 minutes as the difference instead of 15."}],
+apply:`<div class="apply">
+<p><span class="tag rec">Good practice</span>Counting worker-hours is just what you do in 14.4 when you plan crews and machines.</p>
+<p><span class="tag acad">Academic simplification</span>Twice as many people aren't really twice as fast. They stand in each other's way.</p></div>`,
+code:[],
+stops:`A river doesn't "help". Its water moves, and the boat moves with the water.`,
+practice:[
+{level:"basic",q:"One needs 10 days, the other 20. They take turns by the day, the faster one begins. How long does it take?",o:["6.67 days","13 days","13.5 days","15 days"],a:1,w:"After 12 days 18 of 20 parts are done, the faster one does 2 on day 13."},
+{level:"basic",q:"A thief drives 80 km/h, the police 170 km/h, 800 m behind. When do they catch the thief?",o:["16 s","32 s","36 s","45 s"],a:1,w:"800 m at 25 m/s."},
+{level:"pre",q:"A boat makes 18 km/h down the river and 10 up. In still water it makes",o:["8 km/h","12.9 km/h","14 km/h","28 km/h"],a:2,w:"(18 + 10)/2."},
+{level:"pre",q:"How many three-digit numbers have three different digits?",o:["504","648","720","900"],a:1,w:"9 × 9 × 8."},
+{level:"pre",q:"Over 1000 m, A beats B by 100 m and B beats C by 50 m. By how much does A beat C?",o:["140 m","145 m","150 m","155 m"],a:1,w:"0.9 × 0.95 = 0.855."},
+{level:"main",ar:true,q:"Assertion (A): In a pie chart of 24 000 people, a slice of 150° stands for 10 000 people. Reason (R): A slice's angle is to 360° as its number is to the whole.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"24 000 × 150/360 = 10 000."}],
+remember:["Work = LCM. A leak counts as minus.","km/h × 5/18 = m/s.","Towards each other: add. Behind each other: subtract.","Still water = half of (down + up).","Races: ask where the loser stands.","Pick the picky box first."],
+formulas:[["Together","ab/(a + b)"],["There and back","2xy/(x + y)"],["Meeting on a round track","L/(u ± v)"],["Parcel","(n − k + 1)! × k!"]],
+relief:"A timetable is nailed to the landing. The two boats now meet in the middle of the river and greet each other with their horns.",
+sources:["PW · General Aptitude (class notes, DPP 6 to 10)","All results recalculated in tools/build_cls.py"]
+});
+
+NAGAR.q(15,{
+t:"Who sits beside whom?",short:"Order, cubes, pictures",
+sub:"Blood relations · coding · directions · ranking and seating · puzzles · painted cubes and dice · Venn diagrams, conclusions · mirror images, folding and cutting, odd one out",
+builds:`<a href="#act15-q7">15.7 Work, travel, charts</a>`,leads:`<a href="#act15-q9">15.9 English</a>`,
+walk:{place:"The wedding behind the school",plain:true,why:["poor planning"],sees:"Sixty chairs stand in rows and nobody sits. Three aunts explain at the same time who's related to whom, and children play with a big die between the chairs."},
+theory:`<p>This part is for looking things up.</p>
+<h4>Relations</h4>
+<ul class="plain"><li>The only daughter of my father: I myself (woman) or my sister (man).</li>
+<li>Children of uncle and aunt: cousins. Children of brother and sister: nephew, niece. By marriage: -in-law.</li></ul>
+<h4>Letters</h4>
+<p>A1 B2 C3 D4 E5 F6 G7 H8 I9 J10 K11 L12 M13 N14 O15 P16 Q17 R18 S19 T20 U21 V22 W23 X24 Y25 Z26. Counterpart: 27 − number.</p>
+<h4>Painted cube, n pieces along an edge (n − 1 cuts)</h4>
+<ul class="plain"><li>Three sides 8, two 12(n − 2), one 6(n − 2)², none (n − 2)³.</li></ul>
+<h4>Groups</h4>
+<ul class="plain"><li>Exactly two = AB + BC + CA − 3ABC. Exactly one = all − none − exactly two − all three.</li></ul>
+<p class="trap"><b>Exam traps.</b> A name doesn't say man or woman. "Four between them" allows two cases if they may overlap. A paper that's only folded shows both halves.</p>`,
+solved:[
+{t:"Three games",level:"main",given:"160 children. 65 play cricket, 70 hockey, 90 football. Cricket and hockey 30, cricket and football 40, hockey and football 35. 15 play nothing.",req:"All three; exactly one",assume:"The pairs include those who play all three.",eq:"A + B + C − (AB + BC + CA) + ABC = all − none",rows:[["Playing something","160 − 15","145"],["Sum of the three","65 + 70 + 90","225"],["Sum of the pairs","30 + 40 + 35","105"],["All three","145 − 225 + 105","25"],["Exactly two","105 − 3 × 25","30"],["Exactly one","145 − 30 − 25","90"]],answer:"25 play all three, 90 exactly one.",meaning:"Whoever plays all three is counted three times in the sum of the three and three times in the pairs.",mistakes:"Taking 105 as exactly two."}],
+apply:`<div class="apply">
+<p><span class="tag rec">Good practice</span>Seeing a body from its unfolded sheet is what a bar bender and a shuttering carpenter do every day.</p>
+<p><span class="tag acad">Academic simplification</span>The painted cube loses nothing to the saw.</p></div>`,
+code:[],
+stops:`A mirror doesn't swap left and right. It swaps front and back, and we turn ourselves around in our thoughts.`,
+practice:[
+{level:"basic",q:"Vishal says of a girl: \"Her mother is the only daughter of my mother-in-law.\" He is the girl's",o:["uncle","brother","father","cousin"],a:2,w:"The only daughter of his mother-in-law is his wife."},
+{level:"basic",q:"10 m south, 20 m west, 10 m south, 20 m north. How far from the start?",o:["10 m","20 m","40 m","60 m"],a:1,w:"North and south cancel, 20 m west are left."},
+{level:"pre",q:"P is 14th from the left, Q 7th from the right, and four sit between them, P to the left of Q. How many in the row?",o:["21","23","25","27"],a:2,w:"14 + 4 + 7."},
+{level:"pre",q:"A painted cube is cut into 64 equal ones. How many have just one painted side?",o:["8","16","24","32"],a:2,w:"Four in the middle of each side."},
+{level:"pre",q:"Of 160 students 65 speak English, 75 Hindi, 30 neither. How many speak both?",o:["5","10","15","20"],a:1,w:"65 + 75 − 130."},
+{level:"main",ar:true,q:"Assertion (A): A paper folded twice and cut through once away from the folds has four holes when it's opened. Reason (R): Each fold is a mirror and doubles what was cut.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"1 → 2 → 4."}],
+remember:["Draw. Always.","Who's speaking?","Left + right − 1.","Cube: 8, 12(n − 2), 6(n − 2)², (n − 2)³.","Dice: go round from the common number.","\"Only\" decides in circles.","Unfold backwards, each fold is a mirror."],
+formulas:[["Row","all = left + right − 1"],["Two groups","A + B − both + neither"],["Three groups","A + B + C − (AB + BC + CA) + ABC + none"]],
+relief:"All sit. The two families have found out that they're a little related anyway, and the die has turned up under the cake.",
+sources:["PW · General Aptitude, analytical and spatial (class notes, DPP)","Pictures drawn anew by tools/figs_cls15.py, all answers worked out again"]
+});
+
+NAGAR.q(15,{
+t:"Which word belongs here?",short:"English",
+sub:"Parts of speech · one or many · pronouns, comparisons, adverbs, prepositions · conditionals · word list · reading comprehension, sentence order, gaps",
+builds:`<a href="#act15-q8">15.8 Order, cubes, pictures</a>`,leads:`Finale`,
+walk:{place:"The office of the town newspaper",plain:true,why:["poor planning"],sees:"The front page about the new bridge hangs on the wall to dry. Five mistakes are in it. Tomorrow three thousand people will read it."},
+theory:`<p>This part is for looking things up. Some school rules are stricter than today's usage. In the exam follow the rule.</p>
+<h4>Agreement</h4>
+<ul class="plain"><li>One: each, every, either, neither, everyone, news, physics, a sum, a dish, two names for one person.</li>
+<li>Many: two joined by "and", police, cattle, people, the rich, a good many.</li>
+<li>Nearer one decides: either ... or, neither ... nor.</li></ul>
+<h4>With "to" instead of "than"</h4>
+<p>senior, junior, superior, inferior, prior, anterior, posterior, prefer, preferable.</p>
+<h4>No more and most</h4>
+<p>empty, perfect, complete, unique, universal, round, square, final, eternal, chief, extreme.</p>
+<h4>Reading questions</h4>
+<ul class="plain"><li>Only what follows from the text. Mistrust all, always, only, never.</li>
+<li>First sentence: introduces a name or a subject, no "this", "they", "therefore".</li></ul>
+<p class="trap"><b>Exam traps.</b> its and it's. Advice and advise. Few and a few. Hardly isn't hard. Beside isn't besides. No sooner goes with than, hardly with when.</p>`,
+solved:[
+{t:"One line from the front page",level:"main",given:"\"Neither the engineer nor the workers was senior than the mason, who only had slept two hours.\"",req:"Correct it",assume:"Exam rules",eq:"Look for the verb, the comparison, and where \"only\" stands",rows:[["Verb","the nearer one: the workers","were"],["Comparison","senior goes with to","senior to"],["Only","belongs to two hours","had slept only two hours"]],answer:"Neither the engineer nor the workers were senior to the mason, who had slept only two hours.",meaning:"Three mistakes, three different rules.",mistakes:"Stopping after the first one."}],
+apply:`<div class="apply">
+<p><span class="tag rec">Good practice</span>In a tender or a site instruction one misplaced "only" can cost money. Read the sentence as somebody who wants to misunderstand it.</p>
+<p><span class="tag acad">Academic simplification</span>Language changes. Exams are a few decades behind.</p></div>`,
+code:[],
+stops:`A pen doesn't find mistakes. Whoever holds it has to read slowly.`,
+practice:[
+{level:"basic",q:"The news about the bridge ____ good.",o:["are","is","were","have been"],a:1,w:"News is one."},
+{level:"basic",q:"If I ____ a bird, I would fly to Australia.",o:["am","was","were","will be"],a:2,w:"Pure wish: were."},
+{level:"pre",q:"She is senior ____ me.",o:["than","to","from","over"],a:1,w:"Senior, junior, superior, inferior: to."},
+{level:"pre",q:"After his operation Raja ____.",o:["hardly could walk","could hardly walk","could walk hardly","hardly walked could"],a:1,w:"After the helping verb."},
+{level:"pre",q:"Somebody who speaks little is",o:["garrulous","gregarious","reticent","grandiloquent"],a:2,w:"Garrulous is the opposite."},
+{level:"main",ar:true,q:"Assertion (A): In a reading question, a statement that's true in the world can still be the wrong answer. Reason (R): Only what follows from the given text is asked for.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"That's what \"can be inferred from the passage\" means."}],
+remember:["Cover what stands between subject and verb.","Only: right before its word.","No will or would after if.","Senior to, prefer to.","No sooner ... than, hardly ... when.","Ten words a day, each in a sentence of your own."],
+formulas:[],
 relief:"The envelope goes back unopened, with a note in the register; permits move online; the reading room is busy in the evenings; the school's exam hall fills with candidates. At dawn, without a word, a young woman with a borrowed textbook sits on the ghat steps beside Deivyanshuu, opens it to Act 1, and begins.",
 blessing:"Sarasvatī, giver of knowledge: what is learned with a clear mind serves well.",
-sources:["PW · General Aptitude, Verbal Aptitude (class notes, DPP)","Numbers in qa/act15_checks.py"]
+sources:["PW · Verbal Aptitude (class notes, DPP)"]
 });

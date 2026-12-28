@@ -454,3 +454,506 @@ feeling:`<p>Read slowly and calculate fast. Ask for every per cent, "of what?". 
 voice:{who:`The watch speaks`,text:`<p>They say I'm cruel. I only tick,<br>the same for you as for the rest.<br>I've never made a question thick,<br>I've never hurried any guest.</p><p>You run because you hear me run.<br>Sit still a moment. Read it through.<br>Two minutes, and the thing is done.<br>I've sixty more, and all for you.</p>`},
 why:[`The second 10 % are taken from 110: 1.1 × 1.1 = 1.21.`,`72 km/h are 20 m/s, and the train has to travel 200 + 300 m.`,`In one hour, 1/6 + 1/3 = 1/2 of the tank gets full.`,`6 × 5 = 30, and each pair was counted twice.`,`North, then east, then south, and left of south is east.`,`On the slow way you spend more time: 2 × 30 × 60/90 = 40.`]
 });
+NAGAR.lesson(15,6,[
+["h",`What day of the week was it?`],
+["v",`Today is Monday. What day is it in 100 days?`],
+["d",`98 days are fourteen whole weeks. Two days are left. So Wednesday.`],
+["v",`That's the whole secret of the calendar. Whole weeks change nothing. Only the days that are left over count, and people call them odd days.`],
+["b",`365 days = 52 × 7 + 1 → 1 odd day
+leap year: 366 days → 2 odd days`],
+["d",`So my birthday moves on by one day of the week each year, and by two if a 29 February lies in between.`],
+["v",`Right. A year is a leap year if 4 divides it. The full centuries are stricter, there it has to be 400. So 2000 was one and 1900 wasn't.`],
+["d",`And how do I count through hundreds of years?`],
+["b",`100 years: 24 leap years + 76 others = 48 + 76 = 124 = 17 × 7 + 5 → 5 odd days
+200 years → 10 → 3
+300 years → 15 → 1
+400 years → 15 + 5 + 1 = 21 → 0`],
+["v",`After 400 years everything begins again. So throw away 400, 800, 1200, 1600, 2000 at once.`],
+["t",`<table><caption>What the odd days mean, counted from the year 1</caption><thead><tr><th>Left over</th><th>Day</th></tr></thead><tbody><tr><td>0</td><td>Sunday</td></tr><tr><td>1</td><td>Monday</td></tr><tr><td>2</td><td>Tuesday</td></tr><tr><td>3</td><td>Wednesday</td></tr><tr><td>4</td><td>Thursday</td></tr><tr><td>5</td><td>Friday</td></tr><tr><td>6</td><td>Saturday</td></tr></tbody></table>`],
+["d",`I'll try it. 31 December 1947.`],
+["b",`up to 1600: 0
+1601 to 1900: 1
+47 years with 11 leap years: 47 + 11 = 58 = 8 × 7 + 2 → 2
+together 3 → Wednesday`],
+["v",`And 3 June 1947? Then only 46 full years, and after that the days up to 3 June.`],
+["b",`1600: 0, then 300 years: 1
+46 years with 11 leap years: 57 → 1
+January to May: 3 + 0 + 3 + 2 + 3 = 11 → 4
+3 days in June → 3
+1 + 1 + 4 + 3 = 9 → 2 → Tuesday`],
+["d",`When can I use an old calendar again?`],
+["v",`When the odd days add up to seven, and both years are of the same kind. That gives a short rule. A leap year comes back after 28 years. Otherwise look at how long the last leap year is ago: one year, add 6. Two or three years, add 11.`],
+["b",`2005: one year after 2004 → 2005 + 6 = 2011
+2007: three years after 2004 → 2007 + 11 = 2018
+2016: leap year → 2016 + 28 = 2044`],
+["v",`The rule fails if a year like 1900 or 2100 lies in between. And for very old dates, ask which calendar was in use. Today's began in 1582.`],
+["h",`When do the two hands meet?`],
+["d",`The dealer's clock says twenty to five, which it isn't. The hands look like a straight line that somebody has bent.`],
+["g",FIG.clock156,`4:40. The small hand has moved on as well, by two thirds of the way to 5.`],
+["v",`How far does each one go in a minute?`],
+["b",`long hand: 360°/60 = 6° a minute
+short hand: 30°/60 = 0.5° a minute
+the long one gains 5.5° a minute`],
+["b",`angle = 30 × hours − 5.5 × minutes
+4:40: 120 − 220 = −100 → 100°`],
+["v",`The minus only says which hand is in front. And if you get more than 180°, take it away from 360.`],
+["d",`Between two and three, when do they lie on each other?`],
+["v",`At two o'clock the long one is 60° behind. It gains 5.5 a minute.`],
+["b",`60/5.5 = 10 10/11 → 10 10/11 minutes past two`],
+["v",`For a right angle it must gain 90° more or less than that, for a straight line 180.`],
+["d",`So in every hour once. Twenty-four times a day.`],
+["v",`Try it between eleven and one.`],
+["d",`They meet at twelve. Only once in two hours! So eleven times in twelve hours.`],
+["b",`in 12 hours: 11 times together, 11 times opposite, 22 times at a right angle
+in a day: 22, 22, 44`],
+["d",`And this clock? The dealer says it gains five minutes an hour. He set it at 5 in the morning.`],
+["v",`Then don't ask what's right. Ask what it shows while one true hour goes by.`],
+["b",`1 true hour → 65 minutes on the clock
+5 am to 1 pm: 8 × 65 = 520 min = 8 h 40 min → it shows 1:40`],
+["v",`And the other way round: another one gains 10 minutes an hour, was set at 6, and shows 1. What time is it really?`],
+["b",`7 hours on the clock = 420 min
+420/70 = 6 true hours → 12 o'clock`],
+["h",`Average means: go back to the sum`],
+["v",`Twenty children are 14 years old on average. With their teacher it's 16. How old is the teacher?`],
+["b",`before: 20 × 14 = 280
+after: 21 × 16 = 336
+teacher: 336 − 280 = 56`],
+["d",`I'd have fiddled about with the averages.`],
+["v",`An average can't be added. A sum can. So always turn it into the sum first. Or do it like this: the teacher brings his own 16, and 2 for each of the twenty.`],
+["d",`16 + 40. Also 56.`],
+["v",`Two more things. In five years, everybody is five years older, so the average is too. And rows with equal steps have their average in the middle.`],
+["b",`1 to n: (n + 1)/2
+first n even numbers: n + 1
+first n odd numbers: n`],
+["d",`And if one of them leaves and nobody comes?`],
+["v",`Same thing. Sum before, minus sum after, is what went away.`],
+["h",`Per cent of what?`],
+["v",`That was our question from the exam hall. The rice gets 40 % dearer. How much less may a family buy, so that it costs the same?`],
+["d",`40 % less. No. The new price is 1.4 times the old one. So 1/1.4 of the amount.`],
+["b",`1/1.4 = 0.7143 → 28.57 % less`],
+["v",`Turn every per cent into a factor and multiply. Then you can't get lost.`],
+["b",`+20 % → × 1.2
+−20 % → × 0.8
+three discounts of 20, 10 and 5 %: 0.8 × 0.9 × 0.95 = 0.684 → 31.6 % off`],
+["b",`two changes a and b in one line: a + b + ab/100`],
+["t",`<table><caption>Fractions worth knowing by heart</caption><thead><tr><th>Fraction</th><th>Per cent</th></tr></thead><tbody><tr><td>1/3</td><td>33.33</td></tr><tr><td>1/6</td><td>16.67</td></tr><tr><td>1/7</td><td>14.29</td></tr><tr><td>1/8</td><td>12.5</td></tr><tr><td>1/9</td><td>11.11</td></tr><tr><td>1/11</td><td>9.09</td></tr><tr><td>1/12</td><td>8.33</td></tr></tbody></table>`],
+["d",`"M earns 25 % more than N." Then N earns 25 % less than M?`],
+["v",`Say it with 100. N has 100, M has 125. Now look from M.`],
+["b",`25/125 = 20 % less`],
+["d",`Elections come up often too. "20 % of the votes were invalid, A got 56 % and won by 48 000."`],
+["v",`Of what does he get 56 %?`],
+["d",`Of the valid ones. 56 against 44, that's 12 %.`],
+["b",`0.12 × 0.8 × all = 48 000 → all = 500 000`],
+["h",`He sells at a loss and still earns`],
+["v",`Two words first. Profit and loss are always per cent of what the dealer paid. A discount is per cent of what's on the label.`],
+["b",`price = cost × (1 + profit)
+price = label × (1 − discount)
+label × (1 − discount) = cost × (1 + profit)`],
+["d",`So if he wants 20 % profit after 25 % discount?`],
+["b",`label = 1.2/0.75 × cost = 1.6 × cost → write 60 % more on it`],
+["v",`Now the cloth dealer. He says he sells with 4 % loss, but gains 25 %. How long is his metre?`],
+["d",`He charges 96 for what cost 100. And he really earns 25 %. So what he hands over cost him only 96/1.25.`],
+["b",`96/1.25 = 76.8 → his metre is 76.8 cm long`],
+["d",`That's a crook.`],
+["v",`And you've found him with one division. The same with fruit: he buys 11 for 10 rupees and sells 10 for 11.`],
+["b",`cost of one: 10/11
+price of one: 11/10
+11/10 ÷ 10/11 = 121/100 → 21 % profit`],
+["v",`And the milkman pours in water and also fills the jug too low. Write down what he paid for the milk he really gives away, and what he gets for it. That's always enough.`],
+["h",`How much of each goes into the mix?`],
+["d",`Rice for 48 and rice for 60, and it should come to 52.`],
+["v",`Look how far each one is away from 52.`],
+["g",FIG.mix156,`The one that lies closer has to give more.`],
+["b",`60 − 52 = 8 parts of the cheap one
+52 − 48 = 4 parts of the dear one
+8 : 4 = 2 : 1`],
+["d",`Crosswise. Like a seesaw!`],
+["v",`It is one. The heavier child sits closer to the middle. That's why it also works with boys and girls and their averages, with two speeds, and with two gains.`],
+["b",`25 % of the horses were sold, 20 % of the brown and 40 % of the white ones: 15 : 5 = 3 : 1`],
+["v",`With milk and water, look for the thing that doesn't change. If only water is poured in, the milk stays the same.`],
+["b",`40 litres, milk to water 4 : 1 → 32 and 8
+wanted 2 : 3 → water = 32 × 3/2 = 48 → pour in 40 litres`],
+["h",`What's left when I divide?`],
+["v",`3 to the power 193, divided by 8. What's left?`],
+["d",`I can't even write that down.`],
+["v",`Don't. Look at the first few.`],
+["b",`3 → left 3
+9 → left 1
+27 → left 3
+81 → left 1`],
+["d",`It goes back and forth. With an odd power 3 is left. So 3.`],
+["v",`Remainders walk in circles. The last digits do as well, and their circle is at most four long.`],
+["b",`2: 2, 4, 8, 6
+3: 3, 9, 7, 1
+7: 7, 9, 3, 1
+8: 8, 4, 2, 6
+4: 4, 6
+9: 9, 1
+0, 1, 5, 6 stay as they are`],
+["b",`2362⁹¹¹: 911 = 4 × 227 + 3 → third in the circle → 8`],
+["t",`<table><caption>Can I divide it? Look without dividing</caption><thead><tr><th>By</th><th>Look at</th></tr></thead><tbody><tr><td>2, 4, 8</td><td>last 1, 2, 3 digits</td></tr><tr><td>5, 10</td><td>last digit</td></tr><tr><td>3, 9</td><td>sum of the digits</td></tr><tr><td>6</td><td>2 and 3</td></tr><tr><td>7</td><td>take the last digit off, take it twice away from the rest</td></tr><tr><td>11</td><td>every second digit added, minus the others: 0 or 11</td></tr><tr><td>12</td><td>3 and 4</td></tr><tr><td>15</td><td>3 and 5</td></tr><tr><td>18</td><td>2 and 9</td></tr></tbody></table>`],
+["d",`How many zeros stand at the end of 1 × 2 × 3 up to 50?`],
+["v",`Where does a zero come from?`],
+["d",`From a 2 and a 5. Twos there are plenty. So I count the fives.`],
+["b",`50/5 = 10
+50/25 = 2
+12 zeros`],
+["v",`For any other number, take it apart into primes first, and count the one that's scarce.`],
+["v",`And two old friends from school. If you want the longest stick that measures several lengths exactly, take the greatest common divisor. If things should meet again, or a number should leave the same remainder with several others, take the least common multiple and add the remainder.`],
+["b",`7 m, 3.85 m, 12.95 m → 35 cm
+remainder 3 with 7, 16, 28: LCM 112 → 115`],
+["d",`And a number like 42.444..., that never stops?`],
+["b",`x = 42.444... → 10x = 424.444...
+10x − x = 382 → x = 382/9`],
+["h",`And the riddles?`],
+["v",`Eight balls look alike, one is lighter. How often must you weigh?`],
+["d",`Four against four, two against two, one against one. Three times.`],
+["v",`The scales have three answers, not two. Left, right, and equal.`],
+["d",`Oh! Three against three, and leave two out. Then I'm left with at most three. Twice.`],
+["v",`And the sock drawer: 40 socks, 16 black, 24 white, and it's dark. How many do you take out to be sure of two white ones?`],
+["d",`I have bad luck and get all 16 black ones first. Then two more. 18.`],
+["v",`"To be sure" always means, count the worst luck.`],
+["n",`The dealer has been listening the whole time. He takes the calendar off the wall, looks at it, and hangs it up again. It will be right once more, he says. One only has to wait long enough.`]
+]);
+NAGAR.scene(15,6,{
+talk:[
+["n",`Market day. The old clock over the grain stall is wrong again, and the dealer's calendar still shows last year.`],
+["d",`Bhagavan, I've written a trial exam. With the beams I was fast. With the dealers I wasn't.`],
+["v",`With which dealers?`],
+["d",`One sells rice at a loss and still earns something. One mixes milk with water. And one wants to know what day of the week it was in 1947.`],
+["v",`Then we've come to the right place. They're all here this morning.`]
+],
+feeling:`<p>With calendars only the days left over after whole weeks count. With clocks the long hand gains 5.5° a minute. Turn every average into a sum and every per cent into a factor. Profit belongs to the cost, discount to the label. When you mix, take the distances crosswise. Remainders and last digits go in circles. And with "to be sure", count the worst luck.</p>`,
+voice:{who:`The dealer's scales speak`,text:`<p>I have two pans. I don't know names,<br>nor who is poor nor who is proud.<br>I've seen the milk, I've seen the games,<br>and never said a word out loud.</p><p>Put on what's paid, put on what's sold,<br>and take your thumb off, if you may.<br>The rest is only being told<br>which side went down, and by which way.</p>`},
+why:[`Two thirds of an hour have passed, so the short hand has moved on by 20°.`,`1.2 × 0.8 = 0.96.`,`The distances are 8 and 4, and they're taken crosswise.`,`Each 5 meets one of the many twos, and 25 = 5 × 5 counts twice.`,`Cost 100, price with profit 120, and 120 are three quarters of the label.`,`The teacher brings 16 of his own and lifts twenty others by 2 each.`]
+});
+NAGAR.lesson(15,7,[
+["h",`How much does each do in a day?`],
+["v",`One needs 20 days for the bank wall, another 30, the third 60. They begin together. The first leaves after two days, the second three days before the end.`],
+["d",`Tenths and thirtieths and sixtieths...`],
+["v",`Avoid the fractions. Say the wall has 60 stones. 60, because 20, 30 and 60 all divide it.`],
+["b",`1st: 60/20 = 3 stones a day
+2nd: 60/30 = 2
+3rd: 60/60 = 1`],
+["d",`That's nice. The first does 2 × 3 = 6. If the second had stayed to the end, he'd have done 3 × 2 = 6 more. So the second and third together would have 60 − 6 + 6 = 60 stones to lay, 3 a day.`],
+["b",`60/3 = 20 days`],
+["v",`If they take turns, add up two days and see how often that fits in.`],
+["b",`10 days and 20 days: 20 stones, 2 and 1 a day
+two days: 3 stones, twelve days: 18
+the first lays the last 2 → 13 days`],
+["d",`And if the other one begins?`],
+["b",`twelve days: 18
+day 13: 1 more, 19
+then half a day of the faster one → 13.5 days`],
+["v",`Whoever is paid, is paid for his stones and not for his days. And with many workers count worker-days, or worker-hours.`],
+["b",`12 men × 15 days × 8 h = 1440
+9 men × 10 h = 90 a day → 16 days`],
+["d",`And if after a while people are missing? "Food for 600 students for 210 days, after 30 days 240 leave."`],
+["b",`left: 600 × 180 = 108 000 portions
+108 000/360 = 300 days`],
+["h",`A tank with a hole`],
+["v",`The pipes are workers too. What's the leak?`],
+["d",`One who takes stones away again.`],
+["b",`fills in 4 h: +4
+fills in 8 h: +2
+empties in 16 h: −1
+tank = 16 → 16/5 = 3.2 h`],
+["v",`And here's one where you learn how big the tank is. A leak alone empties it in 8 hours. If a tap brings 6 litres a minute, it takes 12 hours.`],
+["b",`tank of 24 parts: leak 3 a hour, together 2 a hour → tap 1 part an hour
+1 part = 6 × 60 = 360 l → 24 × 360 = 8640 l`],
+["h",`Same road, two speeds`],
+["v",`Before anything else, bring the units together.`],
+["b",`km/h × 5/18 = m/s
+72 km/h = 20 m/s`],
+["d",`There and back I know: 2xy/(x + y). But with a third of the road at 60 and the rest at 40?`],
+["v",`Give the road a length that suits you. 120 km.`],
+["b",`40/60 h + 80/40 h = 0.667 + 2 = 2.667 h
+120/2.667 = 45 km/h`],
+["v",`Now the most common one of all. At 60 you come 10 minutes late, at 80 you come 5 minutes early. How far is it?`],
+["d",`Between the two lie 15 minutes.`],
+["b",`d/60 − d/80 = 15/60
+d/240 = 1/4 → d = 60 km`],
+["v",`If he needs a certain time at one speed, then at 4/5 of the speed he needs 5/4 of the time. That's the quick way: one quarter more is 16 minutes, so the usual time is 64.`],
+["h",`When will they meet?`],
+["d",`A thief runs with 80 km/h, 800 m ahead. The police drive 170.`],
+["v",`Sit down in the thief's car and look back. What do you see?`],
+["d",`They're coming closer at 90.`],
+["b",`90 km/h = 25 m/s
+800/25 = 32 s`],
+["v",`Towards each other the speeds add up, behind each other they're subtracted. If one starts later, let the first drive alone for that long.`],
+["b",`820 km between the two towns. One goes at 60 from 5 o'clock, the other at 80 from 7
+at 7: 820 − 120 = 700 km left
+700/140 = 5 h → noon`],
+["v",`If you're only told the hours, invent a road again. One train goes from 6 till 20 o'clock, the other comes from 8 till 22. Each takes 14 hours.`],
+["b",`road 14, both 1 an hour
+at 8: 12 left → 12/2 = 6 h → 14 o'clock`],
+["d",`With trains I add the length. Past a man who walks along?`],
+["v",`Then he's a pole that runs. Take the train's speed as he sees it.`],
+["b",`train 52 km/h, man 10 km/h, same way: 42 km/h = 35/3 m/s
+24 s → 280 m long`],
+["h",`The river helps, and then it doesn't`],
+["v",`The boat from up there makes 18 km/h downstream and 10 up. What would it do on a lake?`],
+["b",`still water: (18 + 10)/2 = 14
+river: (18 − 10)/2 = 4 km/h`],
+["d",`So down is boat plus river, and up is boat minus river. And the average is what the river can't change.`],
+["v",`Whoever wants there and back in still water at 7.5, with 1.5 of current, in 5 hours?`],
+["b",`d/9 + d/6 = 5 → 5d/18 = 5 → d = 18 km`],
+["h",`He wins by 100 metres`],
+["v",`In a race over 1000 m, A beats B by 100. How far is B when A arrives?`],
+["d",`900. So whenever A runs 1000, B runs 900.`],
+["v",`And B beats C by 50.`],
+["b",`B 1000 → C 950
+B 900 → C 950 × 0.9 = 855
+A beats C by 145 m`],
+["g",FIG.race157,`Don't add 100 and 50. While B runs only 900, C loses only 45.`],
+["v",`And if somebody wins by "150 m or 3 seconds", what does that tell you?`],
+["d",`That the loser needs 3 seconds for the last 150 metres. 50 m a second!`],
+["v",`No runner can, it's an exam. On a round track they meet when together they've done one round, or if they run the same way, when one is a full round ahead.`],
+["h",`In how many ways?`],
+["v",`Draw a box for each place, and write into it how many can still go there.`],
+["b",`PIN with 4 digits: 10 × 10 × 10 × 10 = 10 000
+three-digit numbers: 9 × 10 × 10 = 900
+all digits different: 9 × 9 × 8 = 648`],
+["d",`In the first box only 9, because zero can't stand in front.`],
+["v",`Always start with the box that's picky. If letters should stay together, tie them up to a parcel.`],
+["b",`PLEADING, with the vowels E, A, I together: parcel + 5 letters = 6! = 720
+inside the parcel: 3! = 6
+720 × 6 = 4320`],
+["v",`And choosing without order you know from the exam hall: divide by the ways in which the chosen ones can change places.`],
+["h",`Areas and bodies`],
+["t",`<table><caption>Flat figures</caption><thead><tr><th>Figure</th><th>Area</th><th>Around it</th></tr></thead><tbody><tr><td>Triangle</td><td>half base × height, or √(s(s − a)(s − b)(s − c)) with s = (a + b + c)/2</td><td>a + b + c</td></tr><tr><td>Triangle with equal sides</td><td>(√3/4)a²</td><td>3a</td></tr><tr><td>Parallelogram</td><td>base × height</td><td>2(a + b)</td></tr><tr><td>Rhombus</td><td>half of diagonal × diagonal</td><td>4a</td></tr><tr><td>Trapezium</td><td>(a + b)/2 × height</td><td>all four sides</td></tr><tr><td>Circle</td><td>πr²</td><td>2πr</td></tr><tr><td>Slice of a circle</td><td>half arc × r</td><td>arc + 2r</td></tr></tbody></table>`],
+["t",`<table><caption>Bodies</caption><thead><tr><th>Body</th><th>Volume</th><th>Outside</th></tr></thead><tbody><tr><td>Cube</td><td>a³</td><td>6a²</td></tr><tr><td>Box</td><td>lbh</td><td>2(lb + bh + hl)</td></tr><tr><td>Cylinder</td><td>πr²h</td><td>2πr(r + h)</td></tr><tr><td>Cone</td><td>πr²h/3</td><td>πr(r + l), l = slanted side</td></tr><tr><td>Ball</td><td>4πr³/3</td><td>4πr²</td></tr><tr><td>Half a ball</td><td>2πr³/3</td><td>3πr²</td></tr></tbody></table>`],
+["v",`Don't only learn them. A cube of 6 cm is cut into cubes of 2 cm.`],
+["d",`216/8 = 27. Three along each edge.`],
+["v",`And the longest line inside a room goes from the corner at the bottom to the opposite one at the ceiling: root of l² + b² + h².`],
+["v",`And one that you can only solve with a pencil: two circles with the same centre. A line 80 long goes from edge to edge of the big one and just touches the small one. The small radius is 9.`],
+["d",`I draw the radius to the point where it touches. It stands square on the line and cuts it in half.`],
+["b",`R² = 40² + 9² = 1681 → R = 41`],
+["h",`Reading a picture full of numbers`],
+["v",`Now the newspaper with its charts. What do you read first?`],
+["d",`The highest bar.`],
+["v",`The heading, the units, the little print. Then the question. Only then the bar.`],
+["g",FIG.pie157,`A pie chart: the whole circle is 360°, so 1 % is 3.6°.`],
+["b",`24 000 people
+private 80°: 80/360 = 22.2 % → 5333
+without work 150° → 10 000`],
+["v",`Watch out for charts that show only per cent. "60 % profit" doesn't tell you how much money. You need one more number: the income or the cost.`],
+["b",`profit = 60 % of the cost → income 600: cost = 600/1.6 = 375`],
+["d",`And if the income in two firms is the same, one with 35 % and one with 30?`],
+["b",`costs = 1/1.35 : 1/1.3 = 1.30 : 1.35 = 26 : 27`],
+["v",`The one with more profit had less cost. That's sense, isn't it? Ask yourself that each time before you put down the pen.`],
+["n",`The ferry comes in. Deivyanshuu has written on the back of the ticket: road = something that suits me.`]
+]);
+NAGAR.scene(15,7,{
+talk:[
+["n",`The ferry landing. Two boats, one going up and one down, a crew unloading bricks, and a tank that's just being filled.`],
+["d",`Everything here moves at the same time, Bhagavan. In the exam I always lose track of who started when.`],
+["v",`What do you do when two loads act on a beam?`],
+["d",`I look at one after the other. Then I add them.`],
+["v",`Good. More than that you won't need today.`]
+],
+feeling:`<p>Choose a size for the work, the tank or the road that all numbers divide, and the fractions are gone. Leaks take away. Bring units together first. Towards each other speeds add up, one behind the other they're subtracted, and a river is added going down and taken away going up. In races ask where the loser stands. Count places box by box, the picky one first. With charts read the heading before the bars.</p>`,
+voice:{who:`The ferry speaks`,text:`<p>Down with the river, up against,<br>I've gone both ways since I was new.<br>It never pushed me out of spite.<br>It only had its own way too.</p><p>They ask how fast I really am.<br>Add what I did, and halve it. There.<br>What helps you once and holds you once<br>is not a part of you. It's fair.</p>`},
+why:[`20 stones: 2 + 1 a day are 3, and 20/3 days would be 6.67.`,`Behind each other the speeds are subtracted: 90 km/h are 25 m/s.`,`Half of 18 + 10.`,`Two slow boxes: 9 choices for the first digit, then 9 again with the zero, then 8.`,`C runs 855 m while A runs 1000.`,`150/360 of 24 000.`]
+});
+NAGAR.lesson(15,8,[
+["h",`Who's related to whom?`],
+["v",`Take paper. Parents above, children below, a double line between husband and wife. A plus for a man, a minus for a woman.`],
+["g",FIG.tree158,`One line for each sentence. Then you only have to read.`],
+["d",`"The only son of my mother's mother." Mother's mother goes two steps up. Her son is one step down again, beside my mother. So he's my uncle, and the aunt is his niece.`],
+["v",`Two sentences save most of the work. "The only daughter of my father" is me, if I'm a woman, or else my sister. "The only son of my father's father" is my father.`],
+["d",`And "the only daughter of my mother-in-law"?`],
+["v",`Who's saying it?`],
+["d",`Vishal. A man. So it's his wife. Then the girl he's introducing is his daughter.`],
+["v",`Always look first who's speaking. And don't take a name for a man or a woman. If it isn't written, it's open, and then the answer may be "cannot be determined".`],
+["v",`Sometimes the words are hidden behind signs. "A + B means that A is the father of B." Then translate it first, from the back to the front, and draw.`],
+["h",`The secret writing on the envelopes`],
+["d",`On the gift list someone has written the names in code.`],
+["v",`Three things are possible. The letters have moved, they've changed places, or each has a number. Write the alphabet with its numbers.`],
+["b",`A 1, E 5, J 10, O 15, T 20, Z 26
+seen from behind: 27 − number, A ↔ Z, B ↔ Y`],
+["d",`SOCIAL became TQFMFR. S to T is one, O to Q two, C to F three. One more each time!`],
+["b",`DIMPLE → E K P T Q K`],
+["v",`And when whole sentences are coded, compare two of them. What's in both, belongs to what's in both.`],
+["b",`389 = run very fast
+964 = come back fast
+487 = run and come
+9 = fast, 8 = run, 4 = come`],
+["d",`And "sky is called sea, sea is called water, water is called air". What does one drink?`],
+["v",`Water. And what's water called there?`],
+["d",`Air.`],
+["h",`Left, right, and how far from home`],
+["v",`Draw north to the top. Turning right goes with the clock.`],
+["d",`30 north, left, 40, left, 50. Then I'm 20 south and 40 west.`],
+["b",`√(40² + 20²) = 44.7 m`],
+["v",`Add up north against south, and east against west. Everything else drops out. In the evening the sun is in the west, so shadows fall to the east. In the morning it's the other way round.`],
+["d",`"Two are talking face to face before sunset. Mohit's shadow falls to his right." So east is on Mohit's right. Then he looks north, and Sumit south.`],
+["h",`Who sits where?`],
+["v",`A row. Someone is 14th from the left. Another is 7th from the right, with four between them. How many are there?`],
+["b",`14 + 4 + 7 = 25`],
+["v",`And if it's the same person?`],
+["b",`from the left + from the right − 1 = all`],
+["d",`Because otherwise I'd count them twice. But what if the two overlap, so the first sits to the right of the second?`],
+["v",`Good. Then it's fewer. Look at whether both are possible, before you answer.`],
+["v",`Two who change places: the new seat belongs to the other one. K was 10th from the left, P 9th from the right. After changing, K is 15th from the left.`],
+["b",`K sits where P was: 15 + 9 − 1 = 23`],
+["v",`With "taller than" and "faster than", write one below the other and leave gaps. With many facts at once, draw a table and cross out what can't be.`],
+["t",`<table><caption>Five speakers, five cities, five subjects, after all the crossing out</caption><thead><tr><th>Who</th><th>City</th><th>Subject</th></tr></thead><tbody><tr><td>P</td><td>Bhopal</td><td>Economics</td></tr><tr><td>Q</td><td>Jabalpur</td><td>Physics</td></tr><tr><td>R</td><td>Raipur</td><td>History</td></tr><tr><td>S</td><td>Delhi</td><td>Chemistry</td></tr><tr><td>T</td><td>Hyderabad</td><td>Mathematics</td></tr></tbody></table>`],
+["d",`And if they ask "Is statement 1 enough, or do you need both?"`],
+["v",`Then you needn't find the answer, only whether it can be found. Try each one alone first, and forget the other.`],
+["h",`The cake that was painted`],
+["n",`The cake is a cube with green icing on all six sides. It's being cut.`],
+["d",`Three cuts along each edge. That's four pieces each way, so 64.`],
+["g",FIG.cube158,`Corners have three painted sides, edges two, the middle of a side one, and the heart none.`],
+["b",`n pieces along an edge
+all: n³
+three sides: 8
+two sides: 12(n − 2)
+one side: 6(n − 2)²
+none: (n − 2)³`],
+["b",`n = 4: 64 = 8 + 24 + 24 + 8`],
+["v",`Check with the sum, it must come out. If the sides have different colours, go along the twelve edges and ask what meets there.`],
+["h",`The children's dice`],
+["v",`On an ordinary one, opposite sides make 7. In exams that's only true if they say so.`],
+["d",`And otherwise?`],
+["v",`Look at two pictures of it. If one number is in both, go round from it, both times with the clock. Then the numbers stand in pairs, and each pair is opposite. If two numbers are in both, the two others are opposite each other.`],
+["b",`picture 1: 5, 1, 4
+picture 2: 4, 3, 6
+from 4 with the clock: 5, 1 and 3, 6 → 5 opposite 3, 1 opposite 6, 4 opposite 2`],
+["v",`You can also collect neighbours. Whoever is a neighbour of four numbers has only one left.`],
+["g",FIG.dice158,`A die that's been unfolded. In a straight row, every second one is opposite.`],
+["h",`Who eats what?`],
+["v",`160 guests. 65 take tea, 75 take coffee, 30 neither. How many take both?`],
+["d",`65 + 75 = 140, but only 130 are there. Ten were counted twice.`],
+["g",FIG.venn158,`Start in the middle and work your way out.`],
+["b",`two groups: all = A + B − both + neither
+three groups: all = A + B + C − (AB + BC + CA) + ABC + none`],
+["v",`"Tea and coffee" includes those who take all three. "Only tea and coffee" doesn't. That one little word decides everything.`],
+["v",`Sentences can be drawn as circles, too. "Some actors are dancers. All dancers are fat."`],
+["d",`Then the dancers lie wholly in the fat ones, and some actors among them. So some actors are fat. All of them, I can't say.`],
+["v",`Only what's true in every possible picture follows.`],
+["h",`In the mirror`],
+["n",`The bride stands in front of the mirror. On the wall behind her is the word MAGAZINE, and in the mirror it's the wrong way round.`],
+["g",FIG.mirror158,`Mirror: left and right change. Water: top and bottom change.`],
+["d",`The order runs backwards, and every letter is turned as well.`],
+["v",`Some don't mind. A, H, I, M, O, T, U, V, W, X, Y look the same in the mirror. In the water it's B, C, D, E, H, I, K, O, X.`],
+["v",`Look for one letter that's different in all four answers. Don't read the whole word.`],
+["h",`Folding, and cutting with scissors`],
+["d",`The children are folding paper stars. They fold it twice, cut out a corner, and when they open it, there are four.`],
+["v",`Open it in your head just as they do, but backwards. The last fold first. Every fold is a mirror, and what's cut out appears on the other side again.`],
+["g",FIG.fold158,`Folded twice, cut once: four holes. The fold lines are the mirrors.`],
+["v",`With see-through paper that's only folded and not cut, one half lands on the other, mirrored. Nothing disappears. So what doesn't lie on its twin must still be seen.`],
+["h",`Which one doesn't belong?`],
+["d",`Those with the five little pictures drive me mad. I always see three reasons.`],
+["v",`Go through a list, and always in the same order. How many lines, corners, parts? Curved or straight? Open or closed? Shaded? Which way does it turn? And last: is one of them a mirror image, while the others are only turned?`],
+["d",`The last one is mean.`],
+["v",`Turn it in your thoughts until it stands like its neighbour. If it can't be done without lifting it off the paper, that's the one.`],
+["v",`And when a corner is missing in a pattern, look at the other three quarters. Mostly each is the mirror image of the next, or turned by 90°.`],
+["n",`By evening all are seated. The aunt has discovered that she's related to the bridegroom twice.`]
+]);
+NAGAR.scene(15,8,{
+talk:[
+["n",`A wedding in the street behind the school. Sixty guests are to sit in rows, and nobody knows who belongs to whom.`],
+["d",`Bhagavan, they asked me to help with the seating, because I'm an engineer. There's an aunt who says, "That's the only son of my mother's mother." I've been thinking about it for ten minutes.`],
+["v",`In your head?`],
+["d",`Yes.`],
+["v",`And how do you do that with a truss?`]
+],
+feeling:`<p>Never in your head, always on paper. Family: parents above, children below. Ways: north against south, east against west. Rows: left plus right minus one. Cubes: count corners, edges, sides and heart. Dice: go round from the common number. Groups: begin in the middle where all meet. Folds are mirrors. And if several pictures fit, only what's true in all of them follows.</p>`,
+voice:{who:`The bride's mirror speaks`,text:`<p>I show you all, and all reversed,<br>the parting on the other side.<br>You laughed at me, when you were first<br>too small to reach me, little bride.</p><p>I never lied. I only stand<br>across from you, and that is why.<br>Whoever faces you, their hand<br>moves to your left, and so do I.</p>`},
+why:[`Her mother-in-law's only daughter would be her husband's sister; for a man it's his wife.`,`East and west cancel, only 20 m remain.`,`14 + 4 + 7, if neither sits between.`,`6 × (4 − 2)² = 24.`,`65 + 75 − 130.`,`Folding shows each cut again on the other side of the fold.`]
+});
+NAGAR.lesson(15,9,[
+["h",`What does each word do?`],
+["v",`A sentence is like a building. Which are the parts?`],
+["t",`<table><caption>Eight kinds of words</caption><thead><tr><th>Kind</th><th>What it does</th><th>Example</th></tr></thead><tbody><tr><td>Noun</td><td>names something</td><td>bridge, Kalidas, kindness</td></tr><tr><td>Pronoun</td><td>stands for a noun</td><td>she, it, which</td></tr><tr><td>Adjective</td><td>describes a noun</td><td>a good game</td></tr><tr><td>Verb</td><td>says what happens</td><td>builds, is</td></tr><tr><td>Adverb</td><td>describes a verb, an adjective or another adverb</td><td>runs very fast</td></tr><tr><td>Preposition</td><td>shows how two things are connected</td><td>with a pen, in the sky</td></tr><tr><td>Conjunction</td><td>joins</td><td>and, not only ... but also</td></tr><tr><td>Interjection</td><td>a sudden feeling</td><td>Alas! Hurrah!</td></tr></tbody></table>`],
+["v",`Articles come before the noun. "The" for one that we both know, "a" or "an" for any one.`],
+["h",`One or many?`],
+["v",`The most common mistake of all: the verb must fit its subject. An s on the noun means many, an s on the verb means one.`],
+["b",`one pen lies here
+many pens lie here`],
+["d",`But "news" has an s.`],
+["v",`And is still one. News, physics, economics, mathematics: one. Cattle, police, people: many, though there's no s. Scissors, trousers, earnings: always many.`],
+["t",`<table><caption>One or many?</caption><thead><tr><th>Subject</th><th>Verb</th><th>Example</th></tr></thead><tbody><tr><td>two joined by "and"</td><td>many</td><td>My friend and his father are in Japan</td></tr><tr><td>two names for the same person or one dish</td><td>one</td><td>Bread and milk is good for breakfast</td></tr><tr><td>each, every, everyone, many a</td><td>one</td><td>Every boy and girl was present</td></tr><tr><td>a group as a whole</td><td>one</td><td>The group consists of five</td></tr><tr><td>a group whose members act singly</td><td>many</td><td>The committee have taken their seats</td></tr><tr><td>a sum or a distance</td><td>one</td><td>Ten thousand rupees is a lot</td></tr><tr><td>either ... or, neither ... nor</td><td>the nearer one decides</td><td>Neither the manager nor his workers were there</td></tr><tr><td>none, a lot of, most of</td><td>what follows decides</td><td>A lot of work has to be done, a lot of people were there</td></tr><tr><td>the majority</td><td>one, alone; many, with "of the students"</td><td>The majority of the students were protesting</td></tr><tr><td>the rich, the poor</td><td>many</td><td>The rich are not always happy</td></tr></tbody></table>`],
+["d",`So "One of the students was late."`],
+["v",`Yes. Cover up everything between the subject and the verb with your finger, and then read.`],
+["v",`Some words don't take a plural s: advice, information, hair, grain, furniture. And "advice" is the thing, "advise" is what you do.`],
+["h",`Whose is it?`],
+["v",`One owner: 's. Many with s: only the apostrophe, the girls' hostel. Many without s: 's again, the men's club. A long title carries it at the very end: the Prime Minister of India's visit. Two together: Amar and Anil's visit.`],
+["d",`And "it's"?`],
+["v",`That's "it is". Its, yours, hers, ours don't have one. The class rule says that lifeless things don't own anything: the leg of the table, not the table's leg. In newspapers you'll see it anyway.`],
+["h",`Who's he, who's she?`],
+["v",`Three rules for pronouns get asked again and again. In polite order it's "you, he and I". When you admit a mistake, begin with yourself: "I, you and he". "One" goes on with "one's". And "which", "who" and "that" stand as near as possible to the word they mean.`],
+["v",`"Each other" is said of two, "one another" of more. And compare like with like.`],
+["b",`wrong: The weather of Hyderabad is better than Mumbai
+right: The weather of Hyderabad is better than that of Mumbai`],
+["h",`Good, better, best`],
+["b",`as good as
+better than
+the best`],
+["v",`Short words take -er and -est, long ones more and most. Never both. "More better" is wrong.`],
+["d",`"She is the better of the two sisters."`],
+["v",`Between two it's better, and with "the". Between more it's best. Somebody compared with his own group: "better than any other player". Otherwise he'd be better than himself.`],
+["v",`Senior, junior, superior, inferior, prior, prefer, preferable go with "to", not with "than". And what's perfect, unique, empty or round can't be more of it.`],
+["t",`<table><caption>Mixed up easily</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>few, fewer, many</td><td>for things you can count</td></tr><tr><td>little, less, much</td><td>for things you can't</td></tr><tr><td>few</td><td>hardly any</td></tr><tr><td>a few</td><td>some</td></tr><tr><td>very</td><td>to a high degree</td></tr><tr><td>too</td><td>more than is good</td></tr><tr><td>enough</td><td>as much as is needed</td></tr><tr><td>farther</td><td>distance</td></tr><tr><td>further</td><td>in addition</td></tr><tr><td>hard</td><td>with effort</td></tr><tr><td>hardly</td><td>almost not</td></tr></tbody></table>`],
+["h",`Where does the word belong?`],
+["v",`"I only solved two problems." "I solved only two problems." Is that the same?`],
+["d",`In the first one I didn't do anything else with them. Didn't check, didn't draw.`],
+["v",`So put "only" and "just" right before the word they mean. "Often" goes between the helping verb and the main verb: "I have often told him". Hardly and scarcely also stand after the helping verb: "He could hardly walk."`],
+["v",`After the senses comes an adjective. The soup smells delicious.`],
+["d",`Because it's the soup that's delicious, and not the smelling.`],
+["v",`And these come in pairs: hardly ... when, scarcely ... when, no sooner ... than.`],
+["b",`No sooner had I reached the station than the train left
+No sooner did I reach the station than the train left`],
+["h",`If I were a bird`],
+["t",`<table><caption>Three kinds of "if"</caption><thead><tr><th>In the if-part</th><th>In the other part</th><th>Meaning</th></tr></thead><tbody><tr><td>present</td><td>will</td><td>may really happen: If he comes, I will give him the books</td></tr><tr><td>past</td><td>would</td><td>only imagined: If she came, I would tell her</td></tr><tr><td>had + third form</td><td>would have + third form</td><td>too late: If she had come, I would have told her</td></tr></tbody></table>`],
+["v",`"Would" and "will" don't stand in the if-part. And for a pure wish it's "were" for everybody: if I were you.`],
+["h",`The little words`],
+["v",`In a month: at its end. Within a month: before it's over. In the garden: already inside. Into the garden: from outside. On: at rest, and with days and dates. Upon: jumping onto. Beside: next to. Besides: in addition. Between two, among many.`],
+["v",`After a preposition, the verb gets -ing. Learn them as one word.`],
+["b",`refrain from, prevent from, abstain from, desist from
+tired of, fond of, capable of
+succeed in, expert in
+insist on, bent upon
+aim at, a pretext for, averse to`],
+["d",`"They arrived at the village."`],
+["v",`At a point, in a big city or a country. The boat arrives at the jetty.`],
+["h",`Words I've never seen`],
+["d",`Benign. Callow. Taciturn. How am I to learn 3000 of them?`],
+["v",`Ten a day, each with a sentence of your own. And learn the parts. "Bene" is good, "mal" is bad, "phobia" is fear, "mis" and "anti" are against.`],
+["t",`<table><caption>Words from class, A to C</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>abysmal, egregious</td><td>very bad</td></tr><tr><td>exacerbate</td><td>make worse</td></tr><tr><td>adamant</td><td>won't give way</td></tr><tr><td>admonish, reprimand, castigate, censure, chastise</td><td>scold, each harder than the last</td></tr><tr><td>alacrity</td><td>cheerful readiness</td></tr><tr><td>allure</td><td>attraction</td></tr><tr><td>antecedent</td><td>what goes before</td></tr><tr><td>apprise</td><td>inform</td></tr><tr><td>arduous</td><td>very hard</td></tr><tr><td>assiduous</td><td>hard-working</td></tr><tr><td>avarice</td><td>greed</td></tr><tr><td>bacchanalian</td><td>wild feasting</td></tr><tr><td>banal</td><td>ordinary</td></tr><tr><td>bane</td><td>what ruins</td></tr><tr><td>bastion</td><td>fortress</td></tr><tr><td>beget</td><td>bring forth</td></tr><tr><td>belabour</td><td>go over again and again</td></tr><tr><td>belligerent</td><td>hostile</td></tr><tr><td>benevolent</td><td>kind</td></tr><tr><td>benign</td><td>harmless</td></tr><tr><td>blasphemy</td><td>insult to what is holy</td></tr><tr><td>blithe</td><td>cheerful</td></tr><tr><td>bovine</td><td>like a cow</td></tr><tr><td>burgeon</td><td>grow fast</td></tr><tr><td>burlesque</td><td>mocking imitation</td></tr><tr><td>cacophony</td><td>harsh noise</td></tr><tr><td>cajole</td><td>persuade by flattery</td></tr><tr><td>callow</td><td>immature</td></tr><tr><td>candour</td><td>honesty</td></tr><tr><td>capitulate</td><td>surrender</td></tr><tr><td>capricious</td><td>changes without reason</td></tr><tr><td>categorical</td><td>without conditions</td></tr></tbody></table>`],
+["t",`<table><caption>Words from class, C to E</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>chagrin</td><td>annoyed shame</td></tr><tr><td>charisma</td><td>power to attract people</td></tr><tr><td>charlatan</td><td>fraud, quack</td></tr><tr><td>chicanery</td><td>trickery</td></tr><tr><td>chimera</td><td>illusion</td></tr><tr><td>choleric</td><td>hot-tempered</td></tr><tr><td>chronic</td><td>lasting</td></tr><tr><td>circumlocution</td><td>talking around it</td></tr><tr><td>clandestine</td><td>secret</td></tr><tr><td>condone</td><td>overlook, tolerate</td></tr><tr><td>conjecture</td><td>guess</td></tr><tr><td>construe</td><td>interpret</td></tr><tr><td>contagion</td><td>spread of illness by touch</td></tr><tr><td>contrite</td><td>sorry for it</td></tr><tr><td>countenance</td><td>face</td></tr><tr><td>coup</td><td>sudden brilliant move, also seizing power</td></tr><tr><td>cringe</td><td>shrink with embarrassment</td></tr><tr><td>cue</td><td>signal</td></tr><tr><td>dauntless</td><td>fearless</td></tr><tr><td>delicacy</td><td>fineness</td></tr><tr><td>depict</td><td>show in a picture</td></tr><tr><td>desolate</td><td>lonely, empty</td></tr><tr><td>destitute</td><td>without the basic things</td></tr><tr><td>diabolical</td><td>devilish</td></tr><tr><td>discrepancy</td><td>two facts that don't agree</td></tr><tr><td>dismantle</td><td>take apart</td></tr><tr><td>edifice</td><td>large building</td></tr><tr><td>elegy</td><td>poem for the dead</td></tr><tr><td>endeavour</td><td>try hard</td></tr><tr><td>endure</td><td>bear</td></tr><tr><td>enigma</td><td>riddle</td></tr><tr><td>epitaph</td><td>words on a grave</td></tr><tr><td>extinction</td><td>dying out</td></tr><tr><td>extricate</td><td>free from a difficulty</td></tr></tbody></table>`],
+["t",`<table><caption>Words from class, E to G</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>exculpate</td><td>clear of guilt</td></tr><tr><td>exigency</td><td>urgent need</td></tr><tr><td>extrapolation</td><td>carrying known facts on into the unknown</td></tr><tr><td>facetious</td><td>joking at the wrong time</td></tr><tr><td>facilitate</td><td>make easier</td></tr><tr><td>fallacious</td><td>based on false reasoning</td></tr><tr><td>fatuous</td><td>foolish</td></tr><tr><td>fawning</td><td>flattering</td></tr><tr><td>felicitous</td><td>well chosen</td></tr><tr><td>fervour</td><td>strong feeling</td></tr><tr><td>flag</td><td>cloth on a pole, also to grow tired</td></tr><tr><td>fledgling</td><td>young bird, beginner</td></tr><tr><td>flout</td><td>openly disregard</td></tr><tr><td>foment</td><td>stir up</td></tr><tr><td>forestall</td><td>prevent by acting first</td></tr><tr><td>frugality</td><td>not wasting</td></tr><tr><td>futile</td><td>useless</td></tr><tr><td>gainsay</td><td>contradict</td></tr><tr><td>garrulous</td><td>talks too much</td></tr><tr><td>goad</td><td>urge on</td></tr><tr><td>gouge</td><td>scoop out</td></tr><tr><td>grandiloquent</td><td>pompous</td></tr></tbody></table>`],
+["t",`<table><caption>One word for many</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>egoist</td><td>thinks only of himself</td></tr><tr><td>reticent, taciturn</td><td>speaks little</td></tr><tr><td>altruist</td><td>puts others first</td></tr><tr><td>misanthrope</td><td>hates people</td></tr><tr><td>placid</td><td>calm</td></tr><tr><td>gregarious</td><td>likes company</td></tr><tr><td>virtuoso</td><td>great master of an instrument</td></tr><tr><td>neophyte</td><td>beginner</td></tr><tr><td>claustrophobia</td><td>fear of closed spaces</td></tr><tr><td>agoraphobia</td><td>fear of open places</td></tr><tr><td>illegible</td><td>can't be read</td></tr><tr><td>portable</td><td>can be carried</td></tr><tr><td>potable</td><td>fit to drink</td></tr><tr><td>pantomime</td><td>acting without words</td></tr><tr><td>vindicated</td><td>proved right</td></tr></tbody></table>`],
+["h",`What does the text really say?`],
+["d",`In reading questions I always choose what's true.`],
+["v",`And that's wrong?`],
+["d",`Often.`],
+["v",`They don't ask what's true in the world. They ask what follows from these lines. Take a text: a beach can't be reached, a company plans a hotel with helicopters. What follows?`],
+["d",`That the beach will be crowded and dirty.`],
+["v",`Who says so?`],
+["d",`The environmentalists. They fear it. It isn't sure. What's sure is that more tourists can come by helicopter.`],
+["v",`Beware of "all", "always", "only" and "never". Beware of what's reasonable but isn't there. And of numbers: "vaccinating 70 % of the dogs would lower the figures a lot" doesn't mean that the illness disappears.`],
+["h",`Sentences in the wrong order`],
+["v",`How do you find the first one?`],
+["d",`It introduces something new. It doesn't begin with "this" or "therefore" or "they".`],
+["v",`Then look for pairs. "This" needs something it points to. A name comes before the pronoun. "Notwithstanding" needs the hurdles to have been mentioned. Two sure pairs are mostly enough to rule out three answers.`],
+["h",`And the gaps?`],
+["v",`Read the whole sentence first, and put your own word in. Then look for the option that's like it. With two gaps, try the easier one first, that already throws out two.`],
+["b",`The paths of glory lead but to the grave
+Where ignorance is bliss, it is folly to be wise`],
+["v",`Those are two old lines by Thomas Gray, by the way. With proverbs it's no use thinking, you have to have met them.`],
+["n",`Deivyanshuu takes the red pen. "The committee have taken their seats. The news is good." The first line then says that the bridge opens tomorrow.`]
+]);
+NAGAR.scene(15,9,{
+talk:[
+["n",`The office of the town newspaper. Tomorrow's front page hangs on the wall. The editor has gone home, and Deivyanshuu is reading the proof about the new bridge.`],
+["d",`"The committee has took their seats." "The news are good." Bhagavan, that hurts, but I can't say why.`],
+["v",`Then you have an ear for it. That's the bigger half. For the smaller half there are rules.`],
+["d",`In the exam I only have the options, and all four sound right.`],
+["v",`That's why we look for the reason today.`]
+],
+feeling:`<p>Look for the subject, cover up what's in between, and let the verb fit it. Put "only" before the word it means. Never "will" or "would" in the if-part. Compare like with like. Learn little words together with their verbs, and ten new words a day, each in a sentence. In reading questions only what's in the text counts, and always, all and never are mostly wrong.</p>`,
+voice:{who:`The red pen speaks`,text:`<p>I'm not your judge. I'm only red.<br>I put a hook where you went by<br>too quickly for what should be said,<br>and never ask you more than why.</p><p>One day you'll read a page of yours<br>with me beside you, lying still.<br>I'll have no work. And that, of course,<br>is what I'm for, and what I will.</p>`},
+why:[`News is one, though it ends in s.`,`What's only imagined takes "were", for everybody.`,`"Senior" goes with "to".`,`"Hardly" stands after the helping verb.`,`Reticent means that somebody speaks little.`,`The text says only what it says; the rest is our own guess.`]
+});

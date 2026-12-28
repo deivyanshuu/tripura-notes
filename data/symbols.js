@@ -2797,16 +2797,41 @@ dS = a very small piece of the surface
 x₀ | x₁ = first and next value of x
 ## 15.5
 x | y = the two speeds
-K = frequency factor; in flood routing, the travel time through the reach, h
-T = return period, years
-x = weighting between inflow and outflow
-Δt = time step
-HFL = highest flood level
-R = risk: chance of at least one such flood in n years
-n = life of the structure, years
-C₀ | C₁ | C₂ = routing coefficients
-I₁ | I₂ = inflow at the start and end of the time step
-O₁ | O₂ = outflow at the start and end of the time step
+A | B = two workers or two pipes; the days each needs alone
+a | b = two changes in per cent
+nCr = number of ways to choose r out of n
+n | r = how many there are, and how many are taken
+n! = all whole numbers from 1 to n multiplied
+## 15.6
+H | M = hours and minutes on the clock
+a | b = two changes in per cent, one after the other
+n = a whole number
+n! = all whole numbers from 1 to n multiplied
+x = the unknown number
+LCM = least common multiple
+## 15.7
+x | y = two speeds
+a | b = days each needs alone; in the tables, sides
+d = distance
+u | v = speeds of the two
+L = length of the round track
+b = speed of the boat in still water; in figures, a side
+r = speed of the river; in figures, radius; in counting, how many are taken
+n | k = how many there are, and how many of them are tied together
+n! = all whole numbers from 1 to n multiplied
+R = radius of the big circle
+s = half of the way around a triangle
+c = third side
+h = height
+l = length; with a cone, the slanted side
+A | B | C = the three runners
+LCM = least common multiple
+π = 3.1416, circle divided by its width
+## 15.8
+n = number of pieces along an edge; in the alphabet, a letter
+A | B | C = the groups
+AB | BC | CA = those in two groups, whether or not they're in the third
+ABC = those in all three
 ## 11.6
 K_t = water missing so far, at the end of this month
 D = what the town uses in a month

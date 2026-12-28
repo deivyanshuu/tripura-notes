@@ -5,7 +5,7 @@
 (()=>{
 const N=window.NAGAR,P=window.NAGAR_PYQ||{},$=id=>document.getElementById(id);
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-const KEY="nagar-past",AB="ABCD",LIST=[],IT={};
+const KEY="nagar-past",AB="ABCDEF",LIST=[],IT={};
 const order=k=>{const [a,b]=k.split(".");return a*100+ +b};
 Object.keys(P).sort((a,b)=>order(a)-order(b)).forEach(k=>P[k].forEach((q,i)=>{const id=q.r?q.e+" "+q.r:q.e+" "+k+"."+i;LIST.push(IT[id]={id,q,k})}));
 const eq=(a,b)=>a.length===b.length&&a.every((x,i)=>x===b[i]);
@@ -14,12 +14,12 @@ const SRC={C:"Class slides",D:"DPP",P:"Practice sheet",T:"Theory question bank"}
 const keyText=q=>q.a!=null?String(q.a):q.t==="nat"?q.k.map(([a,b])=>a===b?String(a):a+" to "+b).join(", or "):q.k.map(s=>s.map(i=>AB[i]).join(" and ")).join(", or ");
 const ASK={mcq:"One answer",msq:"One or more answers",nat:"Type a number",open:"Write it out, then compare"};
 const verdict=(q,r)=>r.ok?"Correct.":r.a==null?"":"Not correct.";
-const fig=q=>q.f&&window.FIG&&FIG[q.f]?`<figure class="lfig">${FIG[q.f]}</figure>`:"";
+const fig=q=>q.f&&window.FIG&&FIG[q.f]?`<figure class="lfig${/^q15/.test(q.f)?" fit":""}">${FIG[q.f]}</figure>`:"";
 const stat=r=>r&&r.ok?"right":r&&r.a!=null?"wrong":"new";
 function card(it,link){const {id,q,k}=it,r=get(KEY,{})[id],done=!!r,a=r?r.a:null;
  const picked=i=>Array.isArray(a)&&a.includes(i),good=i=>done&&q.t!=="nat"&&q.k&&q.k.some(s=>s.includes(i));
  return `<div class="pq" data-id="${id}"><p class="pqh"><b>${q.e||[...q.r].map(x=>SRC[x]).join(", ")}</b>${q.e&&q.r?`<span>${q.r}</span>`:""}${q.m?`<span>${q.m} mark${q.m>1?"s":""}</span>`:""}<span>${ASK[q.t]}</span>${link?`<a href="#act${k.replace(".","-q")}">Chapter ${k}</a>`:""}</p><p>${q.q}</p>${fig(q)}
-${q.o?`<div class="opts${q.o.some(o=>o.length>60)?" long":""}" role="group" aria-label="Options">${q.o.map((o,i)=>`<button type="button" data-po="${i}" aria-pressed="${picked(i)}" class="${good(i)?"ok":done&&picked(i)?"no":""}"${done?" disabled":""}><span>${AB[i]}</span><i>${o}</i></button>`).join("")}</div>`:""}
+${q.o?`<div class="opts${q.o.some(o=>o.length>60)?" long":""}" role="group" aria-label="Options">${q.o.map((o,i)=>`<button type="button" data-po="${i}" aria-pressed="${picked(i)}" class="${good(i)?"ok":done&&picked(i)?"no":""}"${done?" disabled":""}><span>${AB[i]}</span><i>${o===AB[i]?"":o}</i></button>`).join("")}</div>`:""}
 ${done?`<div class="pqa" data-s="${q.t==="open"?"right":stat(r)}"><p class="pqv"><b>${q.t==="open"?"A model answer":verdict(q,r)}</b>${q.k?` ${q.e?"Official answer":"Answer"}: ${keyText(q)}${q.t==="nat"&&typeof a==="number"?`. You wrote ${a}`:""}.`:""}</p><ol>${q.s.map(s=>`<li>${s}</li>`).join("")}</ol>${q.n?`<p class="pqnote"><b>Note.</b> ${q.n}</p>`:""}<button type="button" class="btn" data-pd="again">Try again</button></div>`
 :`<div class="pqc">${q.t==="nat"?`<label>Your answer <input type="text" inputmode="text" autocomplete="off" size="10"></label>`:""}${q.t==="nat"||q.t==="msq"?`<button type="button" class="btn" data-pd="check">Check</button>`:""}<button type="button" class="btn${q.t==="open"?"":" alt"}" data-pd="show">${q.t==="open"?"Show a model answer":"I don't know, show the solution"}</button><span class="pqm small" role="status"></span></div>`}</div>`}
 const find=id=>IT[id];
