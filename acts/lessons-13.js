@@ -68,7 +68,8 @@ from v²/(g R): 9.81 × 3.6² = 127, because V is in km/h`],
 ["b",`e = (0.75 V)²/(127 R) = V²/(225 R), but not more than the limit`],
 ["b",`90 km/h, R = 370 m: e = 8100/(225 × 370) = 0.097, so 0.07 on the plain, 0.097 in the hills`],
 ["v",`If the tilt comes out smaller than the normal camber, you don't need any extra tilt:`],
-["b",`camber 3 %, 80 km/h: R = 6400/(225 × 0.03) = 948 m. From there on, the curve needs nothing`],
+["b",`set e = camber, so R = V²/(225 × camber)
+camber 3 %, 80 km/h: R = 6400/(225 × 0.03) = 948 m. From there on, the curve needs nothing`],
 ["b",`smallest radius: R = V²/[127 (e_max + f)]
 80 km/h, 1 in 18, f = 0.13: 80²/[127 × (0.0556 + 0.13)] = 272 m`],
 ["b",`a car that has stopped on the curve stays only if e is not more than f`],
@@ -78,8 +79,9 @@ from v²/(g R): 9.81 × 3.6² = 127, because V is in km/h`],
 ["v",`How steeply may you tilt it? A slow bullock cart mustn't slide to the inside. So the code allows at most 7 %, and 10 % in hills without snow. This road gets heavy carts, so we stay at 7.`],
 ["b",`friction needed: 0.252 − 0.07 = 0.182, but only 0.15 is allowed`],
 ["d",`So even with the steepest tilt, it's too much. And this curve isn't tilted at all!`],
-["b",`with 7 %: V = √(127 × 200 × 0.22) = 75 km/h
-flat: V = √(127 × 200 × 0.15) = 62 km/h`],
+["b",`turned round: V = √[127 R (e + f)]
+with 7 %: V = √[127 × 200 × (0.07 + 0.15)] = 75 km/h
+flat, e = 0: V = √(127 × 200 × 0.15) = 62 km/h`],
 ["d",`So the road promised 80, and the curve could only take 62. And that's on good tyres.`],
 ["d",`Could a car also tip over before it slides?`],
 ["v",`A tall one, yes. If b is the distance between the wheels and h the height of its centre of gravity, a flat curve lets it tip at:`],
@@ -113,8 +115,11 @@ T = √(4 s/a)
 d₂ = v_B T + 2 s
 d₃ = v T`],
 ["b",`s = 0.7 v_B + 6 m is the gap between the cars, a the acceleration. If you don't know v_B, take 16 km/h less than the design speed`],
-["b",`from class: 90 km/h, a = 0.833 m/s²: v_B = 20.6, d₁ = 41 m, s = 20.8 m, T = 10 s`],
-["b",`d₂ = 206 + 42 = 247 m
+["b",`from class: 90 km/h, a = 0.833 m/s²: V_B = 90 − 16 = 74 km/h, v_B = 74/3.6 = 20.6 m/s
+d₁ = 20.6 × 2 = 41 m, 2 s to decide
+s = 20.8 m, because the class rounds 0.7 v_B to 0.2 V_B in km/h: 0.2 × 74 + 6
+T = √(4 × 20.8/0.833) = 10 s`],
+["b",`d₂ = 20.6 × 10 + 2 × 20.8 = 206 + 42 = 247 m
 d₃ = v T = 25 × 10 = 250 m
 together 538 m`],
 ["v",`On a one-way or divided road nobody comes towards you, so d₁ + d₂ = 288 m is enough. If you can't give this distance everywhere, build stretches for overtaking, at least 3 times and better 5 times as long.`],
@@ -678,8 +683,8 @@ too much = given − needed
 50 km/h on this bend needs 39.4 mm: 85.8 − 39.4 = 46.4 mm too much`],
 ["t",`<table><caption>Limits</caption><thead><tr><th>Gauge</th><th>Broad, 1676 mm</th><th>Metre, 1000 mm</th></tr></thead><tbody><tr><td>Distance of the rail middles G</td><td>1750 mm</td><td>1058 mm</td></tr><tr><td>Most tilt</td><td>165 mm</td><td>90 mm</td></tr><tr><td>Lack for the fast ones</td><td>75 mm, 100 from 100 km/h</td><td>50 mm</td></tr><tr><td>Too much for the slow ones</td><td>75 mm</td><td>65 mm</td></tr></tbody></table>`],
 ["b",`the tilt must grow slowly. Length of the transition: the largest of 0.008 e V, 0.008 e_d V and 0.72 e`],
-["b",`2°, 90 km/h, e = 65: needed 127.6, so e_d = 62.6 mm
-the three lengths: 46.8, 45.0 and 46.8 m. Take 47 m
+["b",`2°, 90 km/h, e = 65: needed 1750 × 90²/(127 × 875) = 127.6, so e_d = 127.6 − 65 = 62.6 mm
+the three lengths: 0.008 × 65 × 90 = 46.8, 0.008 × 62.6 × 90 = 45.1 and 0.72 × 65 = 46.8 m. Take 47 m
 its shape: y = x³/(6 R L)`],
 ["d",`And if a branch turns off to the other side? Then its outer rail is the lower one!`],
 ["v",`Yes. For the branch the tilt is negative. So the main line gets only as little as it can bear, and the branch must go slowly.`],
@@ -709,16 +714,16 @@ branch 8°, R = 219 m: V = √(127 × 219 × 51.6/1750) = 28.6 km/h`],
 ["t",`<table><caption>The parts, from front to back</caption><thead><tr><th>Name</th><th>What it does</th></tr></thead><tbody><tr><td>Stock rail</td><td>stays where it is, the tongue lies against it</td></tr><tr><td>Tongue (point, switch) rail</td><td>tapered, moves about 10 cm at its tip, the toe</td></tr><tr><td>Heel</td><td>thick end of the tongue. There the gap must let the flange pass</td></tr><tr><td>Closure rail</td><td>joins the heel to the crossing</td></tr><tr><td>Crossing (frog)</td><td>the V where two rails cross</td></tr><tr><td>Wing rails</td><td>bent rails beside the nose, they carry the wheel over the gap</td></tr><tr><td>Check rail</td><td>beside the opposite rail. It pulls the wheels away from the nose</td></tr></tbody></table>`],
 ["v",`The nose where the rails cross has an angle α, and the turnout is called 1 in N. The larger N is, the gentler the bend, and the faster you can go.`],
 ["b",`N = cot α
-1 in 8.5: 6.7°
-1 in 12: 4.8°`],
+1 in 8.5: tan⁻¹(1/8.5) = 6.7°
+1 in 12: tan⁻¹(1/12) = 4.8°`],
 ["b",`curve lead = 2 G N
 radius of the outer rail = 1.5 G + 2 G N²
 switch lead = √(2 R d)
 here G is the gauge, 1.676 m`],
 ["b",`1 in 8.5, d = 0.12 m
-curve lead: 28.5 m
-radius: 245 m
-switch lead: 7.7 m
+curve lead: 2 × 1.676 × 8.5 = 28.5 m
+radius: 1.5 × 1.676 + 2 × 1.676 × 8.5² = 245 m
+switch lead: √(2 × 245 × 0.12) = 7.7 m
 so the lead is 28.5 − 7.7 = 20.8 m`],
 ["h",`And from one track to the next?`],
 ["v",`Two turnouts, one behind the other, with a straight piece between them.`],

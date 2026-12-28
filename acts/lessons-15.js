@@ -446,7 +446,7 @@ x³ − 2x − 5 = 0, f′ = 3x² − 2: start at 2 → 2 − (−1)/10 = 2.1 �
 1/a: x (2 − a x)`],
 ["t",`<table><caption>Other ways</caption><thead><tr><th>Name</th><th>How</th><th>Speed</th></tr></thead><tbody><tr><td>Halving</td><td>f has different signs at a and b, so take the middle and keep the half where it changes. Always works</td><td>1, slow</td></tr><tr><td>False position</td><td>the straight line between the two points</td><td>1</td></tr><tr><td>Secant</td><td>the same with the last two, wherever they are</td><td>1.62</td></tr><tr><td>Newton</td><td>the tangent</td><td>2, but it can run away</td></tr></tbody></table>`],
 ["b",`halving until the error is below ε: (b − a)/2ⁿ below ε
-1 to 2, 0.001: n = 10`],
+1 to 2, 0.001: 1/2¹⁰ = 0.00098, so n = 10`],
 ["b",`false position: x = a − f(a) (b − a)/[f(b) − f(a)]`],
 ["v",`Many equations at once: solve each for its own unknown and go round until nothing changes. If you always use the old values, that's Jacobi. If you use each new one at once, that's Gauss–Seidel, and it's faster. It's safe if in every row the number on the diagonal is larger than the others together.`],
 ["h",`How do I add up something that can't be added up?`],
@@ -800,7 +800,7 @@ at 8: 12 left → 12/2 = 6 h → 14 o'clock`],
 ["d",`With trains I add the length. Past a man who walks along?`],
 ["v",`Then he's a pole that runs. Take the train's speed as he sees it.`],
 ["b",`train 52 km/h, man 10 km/h, same way: 42 km/h = 35/3 m/s
-24 s → 280 m long`],
+24 s: 35/3 × 24 = 280 m long`],
 ["h",`The river helps, and then it doesn't`],
 ["v",`The boat from up there makes 18 km/h downstream and 10 up. What would it do on a lake?`],
 ["b",`still water: (18 + 10)/2 = 14

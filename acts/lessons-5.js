@@ -406,7 +406,7 @@ radius = √([(σx − σy)/2]² + τ²) = √(40² + 30²) = 50
 ["v",`The planes with the most shear lie at 45° to the principal ones. On them the pull isn't zero. It's the average.`],
 ["t",`<table><caption>What the circle looks like</caption><thead><tr><th>Stresses</th><th>Circle</th></tr></thead><tbody><tr><td>One pull</td><td>touches the upright axis</td></tr><tr><td>Equal pull from all sides</td><td>only a point, no shear</td></tr><tr><td>Only shear</td><td>its centre at zero, σ₁ = τ, σ₂ = −τ</td></tr><tr><td>τ² = σx σy</td><td>touches the axis, σ₂ = 0</td></tr></tbody></table>`],
 ["b",`however you turn: σx + σy = σ₁ + σ₂
-−60, 40 and σ₁ = 80 → σ₂ = −100`],
+−60, 40 and σ₁ = 80: σ₂ = −60 + 40 − 80 = −100`],
 ["v",`Mind the third direction. If σ₁ and σ₂ are both pulls, the largest shear isn't in the sheet, but σ₁/2, across it.`],
 ["s",`turnsq`,`The square that cracks. Then our point with 60, −20 and 30, turned to any angle.`],
 ["d",`So in the beam, the concrete would crack at a right angle to a line that rises at 18.43°.`],

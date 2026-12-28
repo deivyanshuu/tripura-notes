@@ -724,7 +724,8 @@ Ec = 1.5 yc`],
 triangle: y_c = (2 Q²/(g m²))^(1/5), E_c = 1.25 y_c`],
 ["v",`The two depths with the same energy are called alternate depths:`],
 ["b",`q²/(2g) = y₁² y₂²/(y₁ + y₂)`],
-["b",`from class: 2.5 m wide, 6.48 m³/s, E = 1.5 m: y = 1.30 m (Fr = 0.56) and 0.63 m (Fr = 1.67)`],
+["b",`from class: 2.5 m wide, 6.48 m³/s, E = 1.5 m: q = 6.48/2.5 = 2.592 m²/s
+y + 2.592²/(19.62 y²) = 1.5 is true for y = 1.30 m (Fr = 0.56) and 0.63 m (Fr = 1.67)`],
 ["v",`You can also turn it round: for a given energy, the flow is largest at the critical depth.`],
 ["v",`Now you can explain your stone. In the calm flow, you're on the upper branch. If the bed rises, the energy above it gets smaller, and you move to the left. What happens to the depth?`],
 ["d",`It gets smaller. So the surface dips! And on the lower branch, going to the left makes the water deeper. So it rises.`],
@@ -877,7 +878,7 @@ the same formula works backward with y₂ and Fr₂`],
 ["d",`And if the river below is too high?`],
 ["v",`Then the jump is pressed back against the weir and drowned. The fast water dives under the slow water and runs along the bottom for a long way. That isn't good either.`],
 ["t",`<table><caption>Where the jump stands</caption><thead><tr><th>Water below, y_t</th><th>Name</th></tr></thead><tbody><tr><td>equal to y₂</td><td>free jump, right at the gate</td></tr><tr><td>less than y₂</td><td>repelled, it runs away</td></tr><tr><td>more than y₂</td><td>drowned</td></tr></tbody></table>`],
-["b",`from class: 3 m wide, 18 m³/s, gate open 0.67 m, the jet gets narrower to 0.6 of it: y₁ = 0.40 m
+["b",`from class: 3 m wide, 18 m³/s, gate open 0.67 m, the jet gets narrower to 0.6 of it: y₁ = 0.6 × 0.67 = 0.40 m
 q = 18/3 = 6 m²/s, V₁ = 6/0.40 = 15 m/s, Fr₁ = 15/√(9.81 × 0.40) = 7.57
 y₂ = 0.20 × [√(1 + 8 × 7.57²) − 1] = 4.08 m`],
 ["b",`river 3.6 m: repelled

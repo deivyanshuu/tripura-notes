@@ -156,7 +156,8 @@ function quizHTML(list,k){const res=LS.get("nagar-quiz",{});
 /* worked examples: new structured form (req present) or the older rows form */
 function solvedHTML(list){return list.map((s,i)=>{
  const head=`<h4>${list.length>1?`Example ${i+1}. `:""}${s.t}${lvl(s.level)}</h4>`;
- const table=`<div class="tbl"><table><thead><tr><th>Step</th><th>Working</th><th class="r">Result</th></tr></thead><tbody>${s.rows.map(r=>`<tr><td>${r[0]}</td><td class="f">${r[1]}</td><td class="r">${r[2]}</td></tr>`).join("")}</tbody></table></div>`;
+ const nl=x=>x.replace(/(?<!&\w{2,4}); (?![^(\[]*[)\]])/g,"<br>");
+ const table=`<div class="tbl steps"><table><thead><tr><th>Step</th><th>Working</th><th class="r">Result</th></tr></thead><tbody>${s.rows.map(r=>`<tr><td>${r[0]}</td><td class="f">${nl(r[1])}</td><td class="r">${nl(r[2])}</td></tr>`).join("")}</tbody></table></div>`;
  if(!s.req)return head+(s.given?`<p class="given">${s.given}</p>`:"")+table+(s.after?`<p>${s.after}</p>`:"");
  return `<div class="ex">${head}<dl class="exmeta"><div><dt>Given</dt><dd>${s.given}</dd></div><div><dt>Required</dt><dd>${s.req}</dd></div>${s.assume?`<div><dt>Assumptions</dt><dd>${s.assume}</dd></div>`:""}${s.eq?`<div><dt>Governing equations</dt><dd class="f">${s.eq}</dd></div>`:""}</dl>${table}
 <p class="ans"><b>Answer.</b> ${s.answer}</p>${s.meaning?`<p><b>What it means.</b> ${s.meaning}</p>`:""}${s.mistakes?`<p class="trap"><b>Common mistakes.</b> ${s.mistakes}</p>`:""}</div>`;}).join("")}

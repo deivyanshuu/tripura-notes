@@ -93,7 +93,8 @@ area for 1″ = 6370²/206 265 = 197 km²`],
 ["v",`Paper shrinks. If 10 cm have become 9.5 cm, every length you read is too small:`],
 ["b",`true length = length read/0.95
 area/0.95²
-100 m → 105.3 m, 100 m² → 110.8 m²`],
+100 m: 100/0.95 = 105.3 m
+100 m²: 100/0.95² = 110.8 m²`],
 ["b",`read with the wrong ruler, 1 : 50 instead of 1 : 100: 50 m → 50 × 100/50 = 100 m`],
 ["v",`A line drawn on the map with its metres shrinks with it. So that one is always right.`],
 ["h",`How do you read between two marks?`],
@@ -193,7 +194,7 @@ departure = l sin θ`],
 ["v",`Add them up from a point with known coordinates, and you have the coordinates of each corner. The other way round, from two corners you get the line between them:`],
 ["b",`length = √(ΔN² + ΔE²)
 tan θ = ΔE/ΔN
-ΔN = 135.65, ΔE = −75.65: 360° − 29.1° = 330.9°`],
+ΔN = 135.65, ΔE = −75.65: tan⁻¹(75.65/135.65) = 29.1° to the west of north, so 360° − 29.1° = 330.9°`],
 ["v",`A traverse may also run between two known points. Then the sums must equal the difference between those two. If it ends in the open, nothing tells you about a mistake. Avoid that, or check it with the stars.`],
 ["d",`And if I come back to the starting point, I've gone as far north as south, and as far east as west. So both sums must be zero.`],
 ["v",`That's the whole test. Here the sums were +0.4 m and −0.3 m.`],
@@ -373,7 +374,7 @@ NAGAR.lesson(2,5,[
 ["v",`s is the length of staff between the two hairs, called the intercept. The maker chooses the lens so that k is 100. C is the small distance inside the instrument, and with an extra lens, called anallactic, it is zero.`],
 ["b",`k = f/i
 C = f + distance from the lens to the middle
-f = 200, i = 4 mm: k = 50`],
+f = 200, i = 4 mm: k = 200/4 = 50`],
 ["v",`To check k and C, measure two known distances: 30 m gives 0.298 m of staff and 60 m gives 0.599. So k = 30/0.301 = 99.7 and C = 0.3 m.`],
 ["d",`So I multiply by 100. If I read 1.104 m, the staff is 110.4 m away.`],
 ["v",`Yes, if the telescope is level.`],

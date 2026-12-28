@@ -337,7 +337,7 @@ w/c = 0.40 from the curve for this strength, durability allows 0.45, so 0.40`],
 ["b",`water: 186 for a slump of 50 mm, 3 % more for each 25 mm: 186 × 1.06 = 197
 14 % less with the plasticiser: 197 × 0.86 = 170 kg`],
 ["b",`cement = water/(w/c) = 170/0.40 = 425 kg, at least 320
-plasticiser 1 % = 4.25 kg`],
+plasticiser 1 %: 0.01 × 425 = 4.25 kg`],
 ["b",`share of the stone 0.60 for w/c 0.5, 0.01 more for each 0.05 less
 w/c = 0.40 is 2 × 0.05 less: 0.60 + 2 × 0.01 = 0.62`],
 ["b",`sand and stone = 1 m³ − air 1.5 % − cement − water − plasticiser (1145 kg/m³)

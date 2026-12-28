@@ -653,10 +653,13 @@ our column: 0.45 × 25 × 157 487 + 0.75 × 500 × 2513 = 2714 kN`],
 ["v",`And if you don't know the size yet, choose 1 % of steel:`],
 ["b",`A_g = P_u/(0.396 f_ck + 0.0067 f_y)`],
 ["b",`1000 kN × 1.5, M25, Fe415: A_g = 1 500 000/(9.9 + 2.78) = 118 300 mm², so 350 × 350 mm`],
-["b",`steel: 1 % = 1225 mm², four bars of 20 mm
-ties of 6 mm, every 280 mm`],
+["b",`steel: 1 % of 350 × 350 = 1225 mm²
+four bars of 20 mm: 4 × 314 = 1257 mm², enough`],
+["b",`thickness of the ties: at least 20/4 = 5 mm and at least 6 mm, so 6 mm
+spacing, the smallest of: width 350 mm, 16 × 20 = 320 mm, limit of the code 300 mm
+the smallest is 300 mm`],
 ["t",`<table><caption>Rules for the steel in a column</caption><thead><tr><th>What</th><th>Rule</th></tr></thead><tbody><tr><td>Least steel</td><td>0.8 % (pedestal 0.15 %)</td></tr><tr><td>Most steel</td><td>6 %, but 4 % where bars overlap</td></tr><tr><td>Bars</td><td>at least 12 mm; 4 in a rectangle, 6 in a circle; no more than 300 mm apart</td></tr><tr><td>Ties</td><td>at least a quarter of the thickest bar, and 6 mm</td></tr><tr><td>Cover</td><td>40 mm, or the diameter of the bar. 25 mm if the column is 200 mm or less</td></tr></tbody></table>`],
-["v",`My class adds one more limit for the ties, 48 times their own thickness. It comes from an older version of the code.`],
+["v",`My class adds one more limit for the ties, 48 times their own thickness. Here that's 48 × 6 = 288, so it wrote 280 mm. It comes from an older version of the code. Closer is never wrong, but today 300 mm is enough.`],
 ["h",`And which ties does this column get?`],
 ["d",`Let me try. The thickness first. At least a quarter of the thickest bar, and at least 6 mm.`],
 ["b",`diameter of the tie ≥ thickest long bar/4 = 20/4 = 5 mm, and at least 6 mm → take 8 mm`],
@@ -696,7 +699,8 @@ cut 1280 + 160 − 48 − 48 = 1344 mm`],
 balanced point: 184 kN·m at 383 kN`],
 ["v",`To use such a curve, divide by the size of the column. Then one chart fits all: P_u/(f_ck b D) on one axis and M_u/(f_ck b D²) on the other. From class: 400 × 400 mm, M20, 640 kN.`],
 ["b",`P_u/(f_ck b D) = 640 000/(20 × 400 × 400) = 0.20, and the chart gives 0.30 for it`],
-["b",`M_u = 0.30 × 20 × 400³ = 384 kN·m, so the load may be 384/640 = 0.6 m off the middle`],
+["b",`M_u = 0.30 f_ck b D² = 0.30 × 20 × 400 × 400² = 384 × 10⁶ N·mm = 384 kN·m
+off the middle: e = M_u/P_u = 384/640 = 0.6 m`],
 ["d",`When the whole section is pressed, but not evenly, how much can the concrete bear? 0.0035 or 0.002?`],
 ["v",`Something between, depending on the strain at the edge that is pressed least:`],
 ["b",`0.0035 − 0.75 × (least strain)`],
@@ -716,7 +720,11 @@ balanced point: 184 kN·m at 383 kN`],
 ["b",`volume of the spiral/volume of the core ≥ 0.36 (A_g/A_core − 1) f_ck/f_y`],
 ["b",`pitch: no more than 75 mm and 1/6 of the core
 no less than 25 mm and 3 times its bar`],
-["b",`400 mm column, core 320, 8 mm spiral, M25, Fe415: the formula gives a pitch of 50 mm`],
+["v",`Take a 400 mm column with 40 mm of cover, so the core is 320 mm wide. The spiral is a bar of 8 mm, 50.3 mm², and its middle runs on a circle of 320 − 8 = 312 mm. M25, Fe415.`],
+["b",`needed: 0.36 × (400²/320² − 1) × 25/415 = 0.0122
+in one turn: spiral π × 312 × 50.3 = 49 300 mm³, core (π/4) × 320² × pitch = 80 420 × pitch
+49 300/(80 420 × pitch) = 0.0122, so pitch = 50 mm
+limits: at most 75 mm and 320/6 = 53 mm, at least 25 mm, so 50 mm is allowed`],
 ["h",`What would you check first on a building site?`],
 ["d",`I'd look at the ties before the concrete is poured: the spacing, and whether the ends are bent inward.`],
 ["v",`Bent into the core by 135°. If they're bent only by 90°, they open as soon as the outer concrete falls off. Then you have no ties at all.`]
@@ -750,8 +758,9 @@ NAGAR.lesson(8,6,[
 depth needed: d = √[M_u/(0.133 f_ck b)] = √[258 × 10⁶/(0.133 × 25 × 2100)] = 192 mm`],
 ["d",`So 25 cm would be enough?`],
 ["v",`For bending. Now the punching. A cone breaks out, at a distance d/2 around the column. With d = 440 mm, the column of 400 mm pushes on a ring of 840 × 840 mm.`],
-["b",`force = 1500 − 340 × 0.84² = 1260 kN`],
-["b",`τ = 1 260 000/(4 × 840 × 440) = 0.85 N/mm², allowed 0.25 √25 = 1.25`],
+["b",`force = load − pressure × area inside the ring = 1500 − 340 × 0.84² = 1260 kN`],
+["b",`τ = force/(length around the ring × d) = 1 260 000/(4 × 840 × 440) = 0.85 N/mm²
+allowed: 0.25 √f_ck = 0.25 √25 = 1.25 N/mm² (IS 456, cl. 31.6.3)`],
 ["d",`With 192 mm it would be much more.`],
 ["b",`with d = 192: 1 381 000/(4 × 592 × 192) = 3.0 N/mm²`],
 ["d",`Two and a half times too much! That's what happened to the old footing. Someone designed it for bending and stopped.`],
@@ -803,7 +812,8 @@ NAGAR.lesson(8,7,[
 Mu = 1.5 × ⅓ × 18 × 4.5³/6 = 136.7 kN·m for each metre`],
 ["b",`the section must be able to take it: M_u = 0.138 f_ck b d², where 0.138 belongs to Fe415
 d = √[M_u/(0.138 f_ck b)] = √(136.7 × 10⁶/(0.138 × 20 × 1000)) = 223 → 250 mm`],
-["b",`steel: 1776 mm² → 16 mm bars every 110 mm`],
+["b",`A_st = 0.5 (f_ck/f_y) [1 − √(1 − 4.6 M_u/(f_ck b d²))] b d = 0.5 × (20/415) × [1 − √(1 − 4.6 × 136.7 × 10⁶/(20 × 1000 × 250²))] × 1000 × 250 = 1776 mm²
+a 16 mm bar has 201 mm²: 201 × 1000/1776 = 113, so one every 110 mm`],
 ["d",`With the third power, half of the height has only an eighth of the moment. So higher up most of the steel isn't needed!`],
 ["v",`Yes. You can stop every second bar where the moment has fallen to half.`],
 ["b",`M goes with h³, so half the moment is at height/∛2 = 4.5/1.26 = 3.57 m below the top`],
@@ -825,11 +835,14 @@ both must be at least 1.4 (IS 456, cl. 20.1 and 20.2)`],
 ["b",`load on the heel: 4.55 × 18 + 0.45 × 25 = 93.2 kN/m²
 pressure from below: 45 at the end, 45 + (106 − 45) × 2.1/3.2 = 85 at the stem
 M = 93.2 × 2.1²/2 − (45 × 2.1²/2 + 40 × 2.1²/6) = 205.4 − 128.6 = 76.8 kN·m
-with 1.5: M_u = 115 kN·m`],
+M_u = 1.5 × 76.8 = 115 kN·m`],
 ["b",`d = 450 − 50 − 8 = 392 mm
 A_st = 0.5 (f_ck/f_y) [1 − √(1 − 4.6 M_u/(f_ck b d²))] b d = 852 mm², so 12 mm every 130 mm, at the top`],
 ["v",`At the toe the ground wins, and the steel lies at the bottom.`],
-["b",`0.8 m long, 106 at the end, 91 at the stem, own weight 11.25: M = (91 − 11.25) × 0.8²/2 + 15 × 0.8²/3 = 28.7 kN·m, M_u = 43
+["b",`pressure from below: 106 at the end, 106 − (106 − 45) × 0.8/3.2 = 91 at the stem
+the even part: 91 less the base's own weight 0.45 × 25 = 11.25, its middle is 0.8/2 from the stem
+the triangle on top of it: 106 − 91 = 15 at the end, its middle is ⅔ × 0.8 from the stem, so ½ × 15 × 0.8 × ⅔ × 0.8 = 15 × 0.8²/3
+M = (91 − 11.25) × 0.8²/2 + 15 × 0.8²/3 = 28.7 kN·m, M_u = 43
 A_st = 309 mm², less than the least steel 0.12 % × 1000 × 450 = 540 mm², so 12 mm every 200 mm`],
 ["g",FIG.base87,`Base pressure diagram. The pressure under the base. It's largest at the toe.`],
 ["v",`This is the base pressure diagram.`],

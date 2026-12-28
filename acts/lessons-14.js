@@ -102,7 +102,7 @@ E: total 6, free 6`],
 free = E_j − E_i − t
 independent = E_j − L_i − t, at least 0`],
 ["b",`interfering = total − free = slack of j`],
-["b",`i: 6 and 8, j: 11 and 13, t = 4: total 3, free 1, independent −1, so 0`],
+["b",`i: 6 and 8, j: 11 and 13, t = 4: total 13 − 6 − 4 = 3, free 11 − 6 − 4 = 1, independent 11 − 8 − 4 = −1, so 0`],
 ["v",`A negative total float means that you're already too late for the promised date.`],
 ["h",`What if I don't know how long it takes?`],
 ["d",`All these numbers sound so certain. But it can rain, or the lorry can break down.`],
@@ -112,9 +112,11 @@ spread σ = (worst − best)/6`],
 ["v",`Add up the expected times on the critical path. The spreads you must square first, then add, and then take the root. For this hall that gives 18 weeks and 1.2.`],
 ["t",`<table><caption>Two methods</caption><thead><tr><th>PERT</th><th>CPM</th></tr></thead><tbody><tr><td>three times for each piece</td><td>one time</td></tr><tr><td>something new, research</td><td>ordinary building work</td></tr><tr><td>asks for the moments</td><td>asks for the pieces of work</td></tr><tr><td>only time counts</td><td>time and cost</td></tr></tbody></table>`],
 ["v",`The time of one piece isn't spread evenly around the middle. It has a long tail on one side, and that's called a beta curve. But the sum of many pieces is a bell curve. Within one σ to both sides lie 68 % of all cases, within two 95 %, within three 99.7 %.`],
-["b",`from class: S 3, T 8-14-17, Q 4-8-9, R 4-5-9: 3 + 13.5 + 7.5 + 5.5 = 29.5 days`],
-["b",`σ = √[(9/6)² + (5/6)² + (5/6)²] = 1.91
-done in 32 days: z = 2.5/1.91 = 1.31 → 90 %`],
+["b",`from class: S 3, T 8-14-17, Q 4-8-9, R 4-5-9
+T: (8 + 4 × 14 + 17)/6 = 13.5, in the same way Q 7.5 and R 5.5
+3 + 13.5 + 7.5 + 5.5 = 29.5 days`],
+["b",`σ = √[Σ(spread of each)²] = √[(9/6)² + (5/6)² + (5/6)²] = 1.91
+done in 32 days: z = (promised − expected)/σ = (32 − 29.5)/1.91 = 1.31, and the table of the bell curve gives 90 %`],
 ["v",`If two chains are equally long, watch the one with the larger σ.`],
 ["d",`So 18 weeks is only the middle. It could just as well take longer!`],
 ["v",`Exactly half and half. So what do you tell the panchayat?`],

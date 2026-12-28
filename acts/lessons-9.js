@@ -534,8 +534,10 @@ NAGAR.lesson(9,7,[
 ["b",`V_z = V_b × k₁ × k₂ × k₃ × k₄`],
 ["t",`<table><caption>The factors of IS 875 part 3</caption><thead><tr><th>Factor</th><th>For</th><th>Values</th></tr></thead><tbody><tr><td>k₁</td><td>how long the building should last</td><td>1.0 for 50 years, about 0.7 to 0.8 for sheds of 5 years, up to 1.08 for hospitals</td></tr><tr><td>k₂</td><td>height and surroundings</td><td>see the next table</td></tr><tr><td>k₃</td><td>hills, ridges, cliffs</td><td>1.0 to 1.36</td></tr><tr><td>k₄</td><td>cyclones, up to 60 km from the coast</td><td>1.30 for hospitals and shelters, 1.15 for factories, 1.0 for the rest</td></tr></tbody></table>`],
 ["t",`<table><caption>k₂</caption><thead><tr><th>Height</th><th>Open sea or plain</th><th>Scattered trees and houses</th><th>Town</th><th>Centre of a large city</th></tr></thead><tbody><tr><td>10 m</td><td>1.05</td><td>1.00</td><td>0.91</td><td>0.80</td></tr><tr><td>20 m</td><td>1.12</td><td>1.07</td><td>1.01</td><td>0.80</td></tr><tr><td>50 m</td><td>1.20</td><td>1.17</td><td>1.12</td><td>1.10</td></tr><tr><td>100 m</td><td>1.26</td><td>1.24</td><td>1.20</td><td>1.20</td></tr></tbody></table>`],
-["b",`47 m/s with k₂ = 0.98: V_z = 46.1 m/s, p_z = 0.6 × 46.1² = 1273 N/m²`],
-["b",`pz = 0.6 Vz² = 0.6 × 47² = 1325 N/m²`],
+["v",`The faster the wind, the harder it presses. 0.6 is half the density of air, 1.2 kg/m³. You know ½ ρ V² from the water.`],
+["b",`p_z = ½ ρ V_z² = 0.6 V_z², V_z in m/s and p_z in N/m²
+all factors 1: V_z = 47 × 1 = 47 m/s, p_z = 0.6 × 47² = 1325 N/m²
+with k₂ = 0.98: V_z = 47 × 0.98 = 46.1 m/s, p_z = 0.6 × 46.1² = 1273 N/m²`],
 ["d",`The speed is squared. So if storms get 10 % faster, the force grows by 21 %.`],
 ["v",`Yes. With the climate changing, that's an important sentence.`],
 ["v",`A gust never hits the whole roof with full force at the same moment. So you may reduce it, but not below 70 %.`],
@@ -609,8 +611,9 @@ NAGAR.lesson(9,8,[
 ["g",FIG.shape98,`Shape factors. The more steel lies near the middle, the larger the reserve.`],
 ["b",`rectangle: Z_p = (b d/2)(d/4 + d/4) = b d²/4, Z_e = b d²/6, S = 1.5`],
 ["v",`A T from class: flange 120 × 20, web 20 × 180 mm. The area is 6000 mm², so the line lies 150 mm above the bottom.`],
-["b",`ȳ₁ = 35 mm, ȳ₂ = 75 mm
-Z_p = 3000 × 110 = 330 000 mm³
+["b",`upper half: flange 2400 mm² at 40 mm above the line, 600 mm² of web at 15 mm: ȳ₁ = (2400 × 40 + 600 × 15)/3000 = 35 mm
+lower half, 150 mm of web: ȳ₂ = 150/2 = 75 mm
+Z_p = 3000 × (35 + 75) = 330 000 mm³
 M_p = Z_p f_y = 330 000 × 250 = 82.5 × 10⁶ N·mm = 82.5 kN·m`],
 ["d",`Is the hinge really only one point?`],
 ["v",`No, it's a zone, where the moment is larger than M_y. For one load in the middle of a beam on two supports, its length is L (1 − 1/S). For a rectangle that's L/3. With an even load, the rectangle gives L/√3.`],

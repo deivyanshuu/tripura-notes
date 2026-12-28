@@ -308,7 +308,7 @@ mixed surfaces: C = (C₁A₁ + C₂A₂ + ...)/A`],
 ["b",`30 % with 0.4 and 70 % with 0.6: C = 0.3 × 0.4 + 0.7 × 0.6 = 0.54`],
 ["v",`For the time of concentration, Z. P. Kirpich gave a formula, with the longest way L in metres and its slope S:`],
 ["b",`t_c = 0.0195 L^0.77/S^0.385 minutes
-2000 m at 1 in 100: 40 minutes`],
+2000 m at 1 in 100: 0.0195 × 2000^0.77/0.01^0.385 = 40 minutes`],
 ["v",`Lines from which the water needs the same time to the outlet are called isochrones. The rational method is good up to about 50 km². For larger ones there are formulas from experience:`],
 ["t",`<table><caption>Largest flood from the area A in km²</caption><thead><tr><th>Formula</th><th>Where</th></tr></thead><tbody><tr><td>Dickens: Q = C A^0.75, C = 6 to 30</td><td>north and central India</td></tr><tr><td>Ryves: Q = C A^0.67, C = 7 to 10</td><td>south India</td></tr><tr><td>Inglis: Q = 124 A/√(A + 10.4)</td><td>Western Ghats</td></tr></tbody></table>`],
 ["d",`Why not use a shorter storm? Short storms are more intense.`],
@@ -679,7 +679,7 @@ in 8 hours 0.110 × 8 × 3600 = 3168 m³, 445 run off: application (3168 − 445
 NIR = CIR + washing out + before sowing`],
 ["b",`FIR = NIR/application efficiency
 GIR = FIR/conveyance efficiency`],
-["b",`from class, November to February: use 24.8 cm, rain 10.9: CIR = 13.9
+["b",`from class, November to February: use 24.8 cm, rain 10.9: CIR = 24.8 − 10.9 = 13.9
 FIR = 13.9/0.65 = 21.4
 GIR = 21.4/0.70 = 30.5 cm`],
 ["d",`And should the canal be sized for the average day?`],
