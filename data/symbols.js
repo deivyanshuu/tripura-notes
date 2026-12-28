@@ -2795,6 +2795,26 @@ u′ | v′ | x′ = slope of u, of v, and of x
 θ | iθ = angle, and i times the angle
 dS = a very small piece of the surface
 x₀ | x₁ = first and next value of x
+Γ = gamma function
+adj | adj A = adjoint, the turned table of cofactors
+Σ = sum of
+D = short for "take the slope"
+M = largest value of the slope named there
+U = the upper table
+ω = how fast something swings
+nPr = number of ordered choices
+nCr = number of choices
+! = factorial: 5! = 5 × 4 × 3 × 2 × 1
+x_u | y_v | x_v | y_u = slopes of x and y in the new variables u and v
+σ_x | σ_y = spreads of x and y
+f_x | f_y = slopes of f in x and in y
+u_x | u_y | u_t = slopes of u in x, in y, in time
+x₂ | x₃ | y₂ | y₃ = places of the corners of the triangle
+g = a second function
+g′ = slope of g
+xᵐ = x to the power m
+sinᵐθ | cosⁿθ = sine and cosine to the powers m and n
+C = a free number
 ## 15.5
 x | y = the two speeds
 A | B = two workers or two pipes; the days each needs alone

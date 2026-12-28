@@ -15,9 +15,12 @@ NAGAR.lesson(15,1,[
 ["t",`<table><caption>The four questions in the books</caption><thead><tr><th>Question</th><th>Name</th><th>Who</th></tr></thead><tbody><tr><td>What comes of it?</td><td>consequences, teleology</td><td>Jeremy Bentham counts pleasure and pain, John Stuart Mill also asks which pleasure is better</td></tr><tr><td>Is it my duty?</td><td>duty, deontology</td><td>Immanuel Kant: a law for all, never use people only as a tool, and give yourself the law</td></tr><tr><td>Whose right?</td><td>rights, contract</td><td>Thomas Hobbes, John Locke, Jean-Jacques Rousseau</td></tr><tr><td>What do I become?</td><td>virtue</td><td>Plato: wisdom, courage, moderation, justice. Aristotle: the middle between too much and too little</td></tr></tbody></table>`],
 ["t",`<table><caption>More names from class</caption><thead><tr><th>Who</th><th>Idea</th></tr></thead><tbody><tr><td>John Rawls</td><td>justice is fairness. Judge a rule as if you didn't know who you'll be</td></tr><tr><td>W. D. Ross</td><td>seven duties, for example keeping promises and doing no harm. If two clash, weigh them</td></tr><tr><td>Richard Brandt</td><td>don't ask it for each deed but for each rule</td></tr><tr><td>John Dewey, William James</td><td>right is what works in practice</td></tr><tr><td>David Hume</td><td>reason serves feeling</td></tr><tr><td>G. E. Moore</td><td>good can't be explained by something else, you see it</td></tr><tr><td>Carol Gilligan</td><td>not only rules count, but also care for those near you</td></tr><tr><td>Bernard Williams</td><td>luck plays a part in guilt</td></tr></tbody></table>`],
 ["v",`You can ask in three ways. What do people do? That's descriptive. What should they do? That's normative. And what does "good" mean at all? That's metaethics. Engineering ethics is applied: the same questions for one kind of work.`],
+["v",`Beneficence means: do good to others. Its brothers are: do no harm, let people decide for themselves, be fair.`],
 ["h",`Where do my values come from?`],
 ["v",`First from home, then from school, friends and work. A value is what's important to you. If you show it in a certain situation, it's an attitude. And what you then do is behaviour. Morals speak from inside, ethics is what a group agrees on, and law is what a court can punish. Much that's wrong isn't forbidden by any law.`],
 ["t",`<table><caption>How people grow up in it (Lawrence Kohlberg)</caption><thead><tr><th>Level</th><th>Why I do it</th></tr></thead><tbody><tr><td>Before the rules</td><td>1: so that I'm not punished. 2: because it's useful to me</td></tr><tr><td>With the rules</td><td>3: so that others like me. 4: because order must be</td></tr><tr><td>Beyond the rules</td><td>5: because we've agreed on it, and it can be changed. 6: because it's just</td></tr></tbody></table>`],
+["v",`And careful with three words. Someone who knows better and does it anyway is immoral. A small child that doesn't know yet is amoral. And a chair is non-moral: the question doesn't touch it.`],
+["v",`Some say that all societies become more alike as they get modern, because factories, schools and towns are alike everywhere. That's called convergence.`],
 ["d",`So the man with the envelope was counting on me to be at the second step.`],
 ["v",`And if two duties clash, and each choice breaks one of them, that's a dilemma. Then write down both, and take the one you can explain to everybody.`],
 ["s",`fourasks`,`Put any of four cases through the four questions.`],
@@ -25,6 +28,7 @@ NAGAR.lesson(15,1,[
 ["d",`I have a boss, and a contract, and a family.`],
 ["v",`And all of them count. But there's an order. Every code of engineers in the world begins with the same sentence: first comes the safety of the people.`],
 ["b",`safety of the public → honesty → the employer → your own advantage`],
+["v",`Such a code does four things. It shows what all members stand for. It makes right behaviour normal. It reminds you when you hesitate. And it teaches those who come after you. But it doesn't decide for you.`],
 ["v",`Building is also a kind of experiment, with people inside. You never know everything beforehand. So tell them what you know, watch what happens, and learn from it.`],
 ["t",`<table><caption>What keeps good people from seeing</caption><thead><tr><th>Name</th><th>Meaning</th></tr></thead><tbody><tr><td>Many hands</td><td>everybody did a little, so nobody feels responsible</td></tr><tr><td>Blind spot</td><td>you don't want to see it</td></tr><tr><td>Getting used to it</td><td>the crack was there last year too</td></tr><tr><td>Microscope</td><td>you see your own part very clearly, and the whole not at all</td></tr><tr><td>Groupthink (Irving Janis)</td><td>nobody wants to spoil the harmony, so nobody says no</td></tr></tbody></table>`],
 ["h",`What's a conflict of interest?`],
@@ -98,13 +102,18 @@ what you see`],
 ["v",`An address like 192.149.252.76 has four parts of 8 bits, so 32 in all. That gives about 4.3 billion, too few for the world. The new kind has 128 bits. And because nobody remembers numbers, a phone book changes names into addresses, the DNS.`],
 ["v",`Speed is given in bits, storage in bytes, and a byte is 8 bits. So at 40 megabits a second, you load 5 megabytes a second.`],
 ["t",`<table><caption>Without a cable</caption><thead><tr><th>Name</th><th>Reach</th><th>For</th></tr></thead><tbody><tr><td>NFC</td><td>some cm</td><td>paying</td></tr><tr><td>RFID</td><td>cm to some metres</td><td>FASTag at the toll</td></tr><tr><td>Bluetooth</td><td>about 10 m</td><td>headphones</td></tr><tr><td>Wi-Fi</td><td>a house</td><td>2.4 and 5 GHz</td></tr><tr><td>Li-Fi</td><td>one room</td><td>with light</td></tr></tbody></table>`],
+["v",`For a whole town there's WiMAX, up to about 50 km. And where no cable goes at all, a small dish looks at a satellite, a VSAT.`],
+["d",`But the satellite flies! How does the dish keep looking at it?`],
+["v",`If it goes around in just 24 hours, in a circle above the equator, 35 786 km high, it stands still for us. That's the geostationary orbit.`],
 ["t",`<table><caption>Mobile phones</caption><thead><tr><th>Kind</th><th>What was new</th></tr></thead><tbody><tr><td>1G</td><td>speech, not digital</td></tr><tr><td>2G (GSM)</td><td>digital, short messages</td></tr><tr><td>3G</td><td>internet</td></tr><tr><td>4G (LTE)</td><td>video</td></tr><tr><td>5G</td><td>very fast, hardly any delay</td></tr></tbody></table>`],
+["v",`Many phones share the same air. Each can get its own frequency, FDMA, its own moment, TDMA, or its own code, CDMA. 3G uses codes, 4G many small frequencies.`],
 ["v",`On one of your slides GSM stands under 1G. It's 2G. The first generation wasn't digital at all.`],
 ["s",`packetway`,`Four packets on their way, also when a router fails. Then the seven layers.`],
 ["h",`What is the cloud?`],
 ["d",`Everyone says that the data is in the cloud. Where is that?`],
 ["v",`In large halls with many computers that belong to someone else. You rent what you need. Only the bare machine, or a machine with tools, or a finished program, such as your e-mail.`],
 ["t",`<table><caption>Cloud</caption><thead><tr><th>You rent</th><th>Name</th></tr></thead><tbody><tr><td>The bare machine</td><td>IaaS</td></tr><tr><td>A machine with tools</td><td>PaaS</td></tr><tr><td>A finished program</td><td>SaaS</td></tr></tbody></table>`],
+["t",`<table><caption>The web in steps, as the books count</caption><thead><tr><th>Step</th><th>What you can do</th></tr></thead><tbody><tr><td>Web 1.0</td><td>read</td></tr><tr><td>Web 2.0</td><td>read and write, social networks</td></tr><tr><td>Web 3.0</td><td>machines understand what's meant</td></tr><tr><td>Web 4.0</td><td>many things at once, everywhere</td></tr></tbody></table>`],
 ["v",`It can be open to all, only for you, shared by a few, or a mixture. And if many machines work on one problem at the same time, that's parallel, in one place, or distributed, in many.`],
 ["h",`What's inside the box?`],
 ["v",`One part calculates, one part leads, together they're the processor. It fetches an order from the memory, understands it, does it, and writes the result back. The working memory, RAM, is fast and forgets everything when the power goes. ROM keeps what the machine needs to wake up. The disk is slow and remembers.`],
@@ -116,12 +125,15 @@ availability`],
 ["d",`I'd be afraid of someone who breaks the code.`],
 ["v",`Hardly anyone does that. It's easier to call and say, "I'm from the bank, please tell me the number." Most locks are opened by the people who have the key.`],
 ["t",`<table><caption>What can happen</caption><thead><tr><th>Name</th><th>What it does</th></tr></thead><tbody><tr><td>Virus</td><td>hangs on to a program</td></tr><tr><td>Worm</td><td>spreads by itself</td></tr><tr><td>Trojan</td><td>looks useful</td></tr><tr><td>Ransomware</td><td>locks your data and wants money</td></tr><tr><td>Spyware, keylogger</td><td>watches what you type</td></tr><tr><td>Phishing</td><td>a false message asks for your password</td></tr><tr><td>Botnet</td><td>many captured computers obey one</td></tr><tr><td>Denial of service</td><td>so many requests that the page breaks down</td></tr></tbody></table>`],
+["v",`And clickjacking: over the button that you see lies one that you don't see. You think that you're clicking on a film, and you're giving something away.`],
 ["v",`A firewall stands at the gate and lets in only what the rules allow. And if someone only listens, it's a passive attack. If they change something, it's active.`],
 ["h",`What does it do for building?`],
 ["d",`You told me about the model in the computer. What else is there?`],
 ["v",`Small sensors on a bridge that tell you each minute how much it bends. Water meters that report a leak at night. Maps that know where every pipe is, so that nobody digs into it. Drones that look under a bridge. And programs that recognise cracks in photographs.`],
 ["v",`Things that report by themselves: that's the internet of things. If so much comes together that no table can hold it, people speak of big data: much, fast, and of all kinds. A net should treat all of it alike, whoever sends it. That's net neutrality, and in India it's been the rule since 2016.`],
 ["v",`And a program is made like a house: ask, plan, write, test, hand over, maintain. One after the other, that's the waterfall. Or in small rounds, so that people can see it early.`],
+["v",`How long will it take? COCOMO reckons the effort from the thousands of lines, and Putnam's model joins size, effort and time.`],
+["v",`Maps that know what lies where are called GIS, geographic information systems.`],
 ["d",`Then there's nothing left for me to do.`],
 ["v",`The program says, "There's a crack." Whether the bridge has to be closed is something that you say. And your name is under it.`]
 ]);
@@ -204,15 +216,32 @@ det A⁻¹ = 1/det A`],
 ["b",`(AB)ᵀ = Bᵀ Aᵀ
 (AB)⁻¹ = B⁻¹ A⁻¹
 det(adj A) = (det A)ⁿ⁻¹`],
+["v",`For a larger table, take each place, strike out its row and its column, and work out the determinant of what's left, with signs like a chessboard, + − + −. Those are the cofactors. Turned over, they're called the adjoint.`],
+["b",`A⁻¹ = adj A/det A
+area of a triangle = ½ det of the rows (x₁, y₁, 1), (x₂, y₂, 1), (x₃, y₃, 1)`],
+["b",`swap two rows: det changes its sign
+one row k times: det k times
+take a multiple of one row from another: det stays`],
 ["t",`<table><caption>Kinds of tables</caption><thead><tr><th>Name</th><th>Rule</th><th>Eigenvalues</th></tr></thead><tbody><tr><td>Symmetric</td><td>Aᵀ = A</td><td>real, directions at right angles</td></tr><tr><td>Skew</td><td>Aᵀ = −A</td><td>zero or imaginary. If n is odd, det = 0</td></tr><tr><td>Orthogonal</td><td>A Aᵀ = I</td><td>size 1, det = 1 or −1</td></tr><tr><td>Idempotent</td><td>A² = A</td><td>0 or 1</td></tr><tr><td>Involutory</td><td>A² = I</td><td>1 or −1</td></tr><tr><td>Nilpotent</td><td>Aᵏ = 0</td><td>all 0</td></tr></tbody></table>`],
+["v",`With complex numbers, you turn the table over and also write −i for i. Then symmetric is called Hermitian, and orthogonal is called unitary.`],
+["v",`The columns of an orthogonal table all have the length 1 and stand at right angles to each other. The one you know best only turns things:`],
+["b",`turn by θ against the clock: rows (cos θ, −sin θ), (sin θ, cos θ)
+(1, 1) by 45°: (0, √2)`],
 ["h",`When do equations have an answer?`],
 ["v",`The rank is the number of rows that really say something new. Make zeros below the diagonal and count the rows that are left. Compare the rank r of A with the rank of A with the right side added.`],
 ["t",`<table><caption>Answers of A x = b, with n unknowns</caption><thead><tr><th>Ranks</th><th>Answers</th></tr></thead><tbody><tr><td>different</td><td>none</td></tr><tr><td>same, r = n</td><td>exactly one</td></tr><tr><td>same, r less than n</td><td>endless many, n − r free choices</td></tr></tbody></table>`],
+["v",`It's the same question with arrows. They're independent if none of them can be made out of the others. Write them as columns. If the rank is as large as their number, they are. And as many independent arrows as the space has directions are called a basis: everything else can be made out of them.`],
+["b",`free answers of A x = 0: number of columns − rank, called the nullity
+rank (A Aᵀ) = rank A
+a column times a row: rank 1`],
 ["b",`x + y + z = 6, x + 2y + 3z = 10, x + 2y + λz = μ: last row (λ − 3) z = μ − 10`],
 ["b",`λ not 3: one
 λ = 3, μ = 10: endless
 λ = 3, μ not 10: none`],
 ["v",`If the right side is zero, x = 0 always fits. Something else fits only if det A = 0. To solve many equations quickly, split A into a lower and an upper table, A = L U.`],
+["t",`<table><caption>Three ways to split</caption><thead><tr><th>Name</th><th>Where the ones stand</th></tr></thead><tbody><tr><td>Doolittle</td><td>on the diagonal of L</td></tr><tr><td>Crout</td><td>on the diagonal of U</td></tr><tr><td>Cholesky</td><td>no ones, U is L turned over. Only for symmetric tables with all eigenvalues above 0</td></tr></tbody></table>`],
+["b",`rows (1, 2), (2, 13): Doolittle L = (1, 0), (2, 1), U = (1, 2), (0, 9)
+Cholesky L = (1, 0), (2, 3)`],
 ["h",`How things change`],
 ["d",`When I know the bending moment and want to know how far the beam sinks, I have to add up twice. And if I know how deep it sinks and want the slope, I go the other way.`],
 ["v",`Adding up is integrating, and asking how fast something changes is differentiating. And where's the largest moment?`],
@@ -234,6 +263,9 @@ below 0: a saddle`],
 (1 − cos x)/x² → 1/2
 (1 + 1/x)ˣ → e for large x
 x³/eˣ → 0 for large x`],
+["v",`If the power makes trouble, such as 1 to the power ∞, take the logarithm first.`],
+["b",`f → 1, g → ∞: f^g → e^[(f − 1) g]
+[(x + 3)/(x + 4)]^(x + 5): (f − 1) g = −(x + 5)/(x + 4) → −1, so 1/e`],
 ["v",`A curve is continuous if it comes near to its own value from both sides. It has a slope only if there's no corner. |x| is continuous at 0, but it has a corner there.`],
 ["v",`Between two points of a smooth curve, somewhere the slope is the average slope: f′(c) = [f(b) − f(a)]/(b − a). And if you know all slopes at one place, you know the curve nearby. That's Taylor:`],
 ["b",`f(x) = f(a) + (x − a) f′(a) + (x − a)² f″(a)/2! + ...`],
@@ -241,6 +273,12 @@ x³/eˣ → 0 for large x`],
 sin x = x − x³/3! + ...
 cos x = 1 − x²/2! + ...
 ln(1 + x) = x − x²/2 + x³/3 − ...`],
+["v",`Two relatives of the average slope. If the curve has the same height at both ends, somewhere it's flat. That's Michel Rolle. And Cauchy compares two curves:`],
+["b",`f′(c)/g′(c) = [f(b) − f(a)]/[g(b) − g(a)]`],
+["d",`And if something depends on x and on y?`],
+["v",`Hold one still and ask for the slope in the other. That's a partial slope.`],
+["t",`<table><caption>Rules for two variables</caption><thead><tr><th>When</th><th>Rule</th></tr></thead><tbody><tr><td>f(x, y) = constant</td><td>y′ = −f_x/f_y</td></tr><tr><td>x and y both depend on t</td><td>f′ = f_x x′ + f_y y′</td></tr><tr><td>f(kx, ky) = kⁿ f, so degree n</td><td>x f_x + y f_y = n f (Euler)</td></tr><tr><td>new variables u and v</td><td>a small area becomes |x_u y_v − x_v y_u| times as large. That's the Jacobian, after Carl Jacobi</td></tr></tbody></table>`],
+["b",`x³ + y³ + 3xy = 1: y′ = −(x² + y)/(y² + x)`],
 ["h",`How do I add up?`],
 ["t",`<table><caption>Integrals to know</caption><thead><tr><th>Function</th><th>Integral</th></tr></thead><tbody><tr><td>xⁿ</td><td>xⁿ⁺¹/(n + 1)</td></tr><tr><td>1/x</td><td>ln x</td></tr><tr><td>eᵃˣ</td><td>eᵃˣ/a</td></tr><tr><td>ln x</td><td>x ln x − x</td></tr><tr><td>tan x</td><td>−ln cos x</td></tr><tr><td>1/(x² + a²)</td><td>(1/a) tan⁻¹(x/a)</td></tr><tr><td>1/√(a² − x²)</td><td>sin⁻¹(x/a)</td></tr></tbody></table>`],
 ["b",`product: ∫ u v′ dx = u v − ∫ u′ v dx`],
@@ -249,6 +287,14 @@ from a to b you may put a + b − x for x`],
 ["b",`∫ xⁿ e⁻ˣ from 0 to ∞ = n!
 ∫ e^(−x²) from 0 to ∞ = √π/2
 ∫ sin x/x from 0 to ∞ = π/2`],
+["v",`That also works between the whole numbers. Then it's called the gamma function:`],
+["b",`Γ(n) = ∫ xⁿ⁻¹ e⁻ˣ dx from 0 to ∞
+Γ(n + 1) = n Γ(n)
+Γ(1/2) = √π
+Γ(5/2) = (3/2)(1/2)√π`],
+["b",`beta: ∫ xᵐ⁻¹ (1 − x)ⁿ⁻¹ dx from 0 to 1 = Γ(m) Γ(n)/Γ(m + n)`],
+["b",`∫ sinᵐθ cosⁿθ dθ from 0 to π/2 = Γ((m + 1)/2) Γ((n + 1)/2)/[2 Γ((m + n + 2)/2)]`],
+["b",`slope of ∫ f(t) dt from u(x) to v(x) = f(v) v′ − f(u) u′`],
 ["b",`area ∬ dx dy
 volume ∭ dx dy dz
 length ∫ √(1 + y′²) dx
@@ -262,10 +308,14 @@ ellipse: πab`],
 ["b",`dL/dt = −kL → L = L₀ e^(−kt)`],
 ["v",`That's a differential equation. It says how something changes, and you look for the thing itself. Swinging, settling, warming up: they're all like that.`],
 ["t",`<table><caption>How to solve it</caption><thead><tr><th>Looks like</th><th>Do this</th></tr></thead><tbody><tr><td>y′ = f(x) g(y)</td><td>bring all y to one side, all x to the other</td></tr><tr><td>y′ + P y = Q</td><td>multiply by e^(∫P dx), then y e^(∫P dx) = ∫ Q e^(∫P dx) dx</td></tr><tr><td>y′ + P y = Q yⁿ</td><td>put u = y¹⁻ⁿ, then as above (Jacob Bernoulli)</td></tr><tr><td>M dx + N dy = 0, with M_y = N_x</td><td>exact: ∫M dx, and from N what has no x</td></tr></tbody></table>`],
+["b",`y′ depends only on y/x: put y = v x, then y′ = v + x v′, and v and x come apart`],
 ["v",`The order is the highest slope in it, and there are just as many free numbers in the answer. The degree is the power of that highest slope, after you've removed all roots.`],
 ["v",`With constant numbers in front, try y = e^(mx). Then you have an ordinary equation for m:`],
 ["t",`<table><caption>y″ + a y′ + b y = 0</caption><thead><tr><th>m</th><th>Answer</th></tr></thead><tbody><tr><td>two different</td><td>C₁ e^(m₁x) + C₂ e^(m₂x)</td></tr><tr><td>twice the same</td><td>(C₁ + C₂ x) e^(mx)</td></tr><tr><td>α ± iβ</td><td>e^(αx)(C₁ cos βx + C₂ sin βx)</td></tr></tbody></table>`],
 ["v",`The third one is the swinging tank of Act 1. If something stands on the right side, add one single answer that fits it. For e^(ax), put a in place of m.`],
+["t",`<table><caption>The single answer, with D for "take the slope"</caption><thead><tr><th>Right side</th><th>Do this</th></tr></thead><tbody><tr><td>eᵃˣ</td><td>put a for D</td></tr><tr><td>sin ax or cos ax</td><td>put −a² for D²</td></tr><tr><td>xⁿ</td><td>write 1/(...) as a row 1 + D + D² ... and stop after Dⁿ</td></tr><tr><td>eᵃˣ times something</td><td>take eᵃˣ out and put D + a for D</td></tr><tr><td>you'd divide by 0</td><td>put x in front and take the slope of the bottom</td></tr></tbody></table>`],
+["b",`(D − 2)² y = e³ˣ: e³ˣ/(3 − 2)² = e³ˣ
+(D − 2)² y = e²ˣ: x² e²ˣ/2`],
 ["b",`x″ + 3x′ + 2x = 5: C₁ e⁻ᵗ + C₂ e⁻²ᵗ + 5/2. After a long time 2.5 is left`],
 ["v",`With x² y″ + a x y′ + b y = 0, put x = eᶻ. Then the numbers in front become constant.`],
 ["h",`Can I make it easier?`],
@@ -276,6 +326,10 @@ f″ becomes s² F − s f(0) − f′(0)`],
 ["t",`<table><caption>Laplace</caption><thead><tr><th>f(t)</th><th>F(s)</th></tr></thead><tbody><tr><td>1</td><td>1/s</td></tr><tr><td>tⁿ</td><td>n!/sⁿ⁺¹</td></tr><tr><td>eᵃᵗ</td><td>1/(s − a)</td></tr><tr><td>sin kt</td><td>k/(s² + k²)</td></tr><tr><td>cos kt</td><td>s/(s² + k²)</td></tr><tr><td>eᵃᵗ f(t)</td><td>F(s − a)</td></tr><tr><td>t f(t)</td><td>−F′(s)</td></tr><tr><td>f(t)/t</td><td>∫ F ds from s to ∞</td></tr><tr><td>0 until a, then 1</td><td>e⁻ᵃˢ/s</td></tr></tbody></table>`],
 ["b",`y″ + y = 0, y(0) = 0, y′(0) = 4: (s² + 1) F = 4 → y = 4 sin t`],
 ["v",`At the beginning f is s F for very large s, and at the end s F for s = 0, if it settles at all.`],
+["b",`f(at): F(s/a)/a
+∫ f from 0 to t: F/s`],
+["v",`And you can use it for hard integrals. Take the picture, and put in the s that you need.`],
+["b",`∫ sin 3t/t from 0 to ∞: tan⁻¹(3/s) at s = 0 → π/2`],
 ["h",`And something that repeats?`],
 ["v",`Joseph Fourier said: every repeating thing is a sum of sines and cosines, even one with corners.`],
 ["g",FIG.four154,`A square wave made of one, three and ten sines.`],
@@ -283,15 +337,27 @@ f″ becomes s² F − s f(0) − f′(0)`],
 aₙ = (1/π) ∫ f cos nx dx, bₙ = (1/π) ∫ f sin nx dx, from −π to π`],
 ["b",`−1, then +1: (4/π)(sin x + sin 3x/3 + sin 5x/5 + ...)`],
 ["v",`If f(−x) = f(x), only cosines are left, and if f(−x) = −f(x), only sines. At a jump the sum gives the middle.`],
+["v",`If you only know f from 0 to L, mirror it as you like, and you get only sines or only cosines. It mustn't run off to infinity, though. And if something doesn't repeat at all, the sum becomes an integral, the Fourier transform.`],
+["b",`only from 0 to L, with sines: bₙ = (2/L) ∫ f sin(nπx/L) dx
+with cosines: aₙ = (2/L) ∫ f cos(nπx/L) dx`],
+["b",`transform: ∫ f(t) e^(−iωt) dt
+a pulse of height 1 from −1 to 1: 2 sin ω/ω`],
 ["h",`If it depends on two things?`],
 ["v",`Heat in a rod changes with place and time. Then there are two kinds of slopes. Write it as A u_xx + B u_xy + C u_yy + ... = 0 and look at B² − 4AC:`],
 ["t",`<table><caption>Three famous ones</caption><thead><tr><th>Equation</th><th>Name</th><th>B² − 4AC</th></tr></thead><tbody><tr><td>u_xx + u_yy = 0</td><td>Laplace, seepage in Act 3</td><td>below 0, elliptic</td></tr><tr><td>u_t = c² u_xx</td><td>heat, consolidation in Act 3</td><td>0, parabolic</td></tr><tr><td>u_tt = c² u_xx</td><td>waves, a string</td><td>above 0, hyperbolic</td></tr></tbody></table>`],
 ["v",`Try u = X(x) T(t). Then both sides fall apart into two easy ones.`],
+["b",`u_x = 2 u_t + u, at the beginning 6 e⁻³ˣ: try 6 e^(−3x + mt): −3 = 2m + 1, so m = −2`],
 ["h",`And fields, like flowing water?`],
 ["t",`<table><caption>Three questions to a field</caption><thead><tr><th>Name</th><th>Asks</th><th>Formula</th></tr></thead><tbody><tr><td>Gradient</td><td>where does it climb most steeply?</td><td>(f_x, f_y, f_z)</td></tr><tr><td>Divergence</td><td>does something well up here?</td><td>F₁_x + F₂_y + F₃_z</td></tr><tr><td>Curl</td><td>does it turn? Twice the speed of turning</td><td>curl = 0: the way doesn't matter</td></tr></tbody></table>`],
 ["b",`slope in the direction of a: gradient
 a/size of a
 x² + y² + 2z² at (2, −1, 3): (4, −2, 12), steepest √164`],
+["v",`You can multiply two arrows in two ways. Length times length times cosine is a number, and 0 means a right angle. Length times length times sine is a new arrow, square on both, and as long as the area between them.`],
+["b",`area of a triangle = half the cross product of two sides
+three arrows lie in one plane if their determinant is 0`],
+["b",`square on a surface stands the gradient
+r = (x, y, z): divergence 3, curl 0
+r/(length of r)³: divergence 0, but not at the origin`],
 ["b",`Gauss: flow out through a closed skin = ∭ divergence dV
 for (x, y, z): 3 × volume`],
 ["b",`Stokes: sum around the edge = ∬ (curl)·dS
@@ -301,12 +367,20 @@ flat (Green): ∮ (P dx + Q dy) = ∬ (Q_x − P_y) dx dy`],
 ["b",`e^(iθ) = cos θ + i sin θ
 z = x + iy = r e^(iθ), r = √(x² + y²)
 (1 + i)⁸ = (√2)⁸ e^(2πi) = 16`],
+["b",`i = e^(iπ/2)
+i to the power i = e^(−π/2) = 0.208
+ln z = ln r + iθ, and θ may be 2π more, again and again`],
+["v",`If you know only u, you can find f. Take u_x − i u_y, write z for x and 0 for y, and integrate.`],
+["b",`u = x² − y²: 2x + 2iy → 2z → f = z² + C`],
+["v",`And such a function carries one drawing over into another. z² doubles each angle at the origin. 1/z turns lines and circles into lines or circles.`],
 ["v",`A function u + iv has a true slope only if u_x = v_y and u_y = −v_x (Augustin-Louis Cauchy and Bernhard Riemann). Then u and v both fit Laplace's equation, and their lines cross at right angles. That's the flow net of Act 3.`],
 ["b",`around a closed path: ∮ f dz = 0 if f is good everywhere inside
 otherwise 2πi × sum of the residues inside`],
 ["b",`residue at a simple bad point a: (z − a) f(z) at z = a
 twice: the slope of (z − a)² f(z) there`],
 ["b",`(12z − 7)/[(z − 1)²(2z + 3)]: residues 2 at 1, and −2 at −3/2. Around both: 0`],
+["v",`What does it look like close to a bad point? Write f as a row of powers of z − a, also negative ones. That's the row of Pierre Laurent. The number in front of 1/(z − a) is the residue.`],
+["t",`<table><caption>Kinds of bad points</caption><thead><tr><th>Negative powers</th><th>Name</th><th>Example at 0</th></tr></thead><tbody><tr><td>none</td><td>removable</td><td>sin z/z</td></tr><tr><td>some</td><td>pole</td><td>1/z²</td></tr><tr><td>endless many</td><td>essential</td><td>e^(1/z)</td></tr></tbody></table>`],
 ["h",`Chance`],
 ["d",`The hundred-year flood. The strength of the cubes. And how long the hall would take.`],
 ["v",`For the last two you used the bell curve. From the middle up to 1.65 times the spread, and everything below it: 95 %.`],
@@ -316,11 +390,19 @@ twice: the slope of (z − a)² f(z) there`],
 240 cars an hour, none in 30 s: λ = 2, e^(−2) = 0.135`],
 ["t",`<table><caption>Which one do I take?</caption><thead><tr><th>Question</th><th>Name</th><th>Formula</th><th>Mean</th><th>Variance</th></tr></thead><tbody><tr><td>r good ones of n tries</td><td>binomial</td><td>nCr pʳ (1 − p)ⁿ⁻ʳ</td><td>n p</td><td>n p (1 − p)</td></tr><tr><td>how many in an hour</td><td>Poisson</td><td>e^(−λ) λʳ/r!</td><td>λ</td><td>λ</td></tr><tr><td>how long until the next</td><td>exponential</td><td>μ e^(−μt)</td><td>1/μ</td><td>1/μ²</td></tr><tr><td>which try is the first good one</td><td>geometric</td><td>(1 − p)ʳ⁻¹ p</td><td>1/p</td><td>(1 − p)/p²</td></tr><tr><td>anywhere between a and b</td><td>uniform</td><td>1/(b − a)</td><td>(a + b)/2</td><td>(b − a)²/12</td></tr><tr><td>many small causes</td><td>normal, the bell</td><td>z = (x − mean)/σ</td><td>mean</td><td>σ²</td></tr></tbody></table>`],
 ["b",`green 2 minutes, red 3: average wait = (1/5) ∫ (5 − x) dx from 2 to 5 = 0.9 minutes = 54 s`],
+["h",`How do I count without counting?`],
+["v",`If you do one thing and then another, multiply. If you do one or the other, add.`],
+["b",`n things in a row: n!
+choose r of n and put them in order: nPr = n!/(n − r)!
+only choose: nCr = n!/[r! (n − r)!]`],
+["t",`<table><caption>Cases that come back</caption><thead><tr><th>Question</th><th>Count</th></tr></thead><tbody><tr><td>p and q equal ones among n</td><td>n!/(p! q!)</td></tr><tr><td>round a table</td><td>(n − 1)!</td></tr><tr><td>some always together</td><td>tie them into one, then order them inside</td></tr><tr><td>no two of them side by side</td><td>place the others first, then use the gaps</td></tr><tr><td>at least one</td><td>all − none</td></tr><tr><td>nobody at the right place</td><td>n! (1/2! − 1/3! + 1/4! − ...): 2 for 3, 9 for 4, 44 for 5</td></tr><tr><td>n equal things for r people</td><td>(n + r − 1)C(r − 1). If each must get one: (n − 1)C(r − 1)</td></tr></tbody></table>`],
+["d",`So MISSISSIPPI has 11!/(4! 4! 2!) orders. That's 34 650!`],
 ["h",`How do I calculate with chances?`],
 ["b",`A or B: P(A) + P(B) − P(A and B)
 at least one = 1 − none
 independent: P(A and B) = P(A) P(B)`],
 ["b",`A, if B is known: P(A and B)/P(B)`],
+["v",`"Never together" isn't the same as "independent". If two things can never happen together and one has happened, you know everything about the other.`],
 ["v",`Now a question where nearly everyone is wrong. One in ten people is ill. A test finds 95 % of the ill, and is right for 89 % of the healthy. Yours is positive. How sure is it that you're ill?`],
 ["d",`95 %?`],
 ["g",FIG.kit154,`A thousand people take the test.`],
@@ -332,10 +414,22 @@ independent: P(A and B) = P(A) P(B)`],
 ["b",`mean = Σx/n
 variance = mean of x² − (mean of x)²
 spread σ = √variance`],
+["b",`roughly: mode = 3 × median − 2 × mean`],
+["v",`For something that can take any value, such as a waiting time, the chance is an area under a curve f. All of it together is 1. The area up to x is called F(x), the distribution function.`],
+["b",`P(a to b) = ∫ f dx from a to b
+mean = ∫ x f dx
+variance = ∫ x² f dx − mean²`],
+["b",`bell: 68 % within 1σ
+95.5 % within 2σ
+99.7 % within 3σ`],
 ["v",`The median is the one in the middle, the mode the most frequent one. If you make all numbers a times as large and add b, the mean goes along, and σ becomes a times as large. b does nothing to it. If two things are independent, their variances add up, also when you subtract.`],
 ["b",`best line through points y = a + b x: Σy = n a + b Σx and Σxy = a Σx + b Σx²`],
 ["b",`1 to 5 and 3, 5, 7, 9, 11: 35 = 5a + 15b, 125 = 15a + 55b → y = 1 + 2x`],
 ["b",`how well two things go together: r = (mean of xy − mean x × mean y)/(σ_x σ_y), between −1 and 1`],
+["v",`What stands above the line is called the covariance. And there are two best lines, one to find y from x, and one to find x from y. They cross at the two means.`],
+["b",`y from x: slope r σ_y/σ_x
+x from y: slope r σ_x/σ_y
+the two multiplied: r²`],
 ["h",`Groping forward`],
 ["d",`And sometimes nothing worked any more. With the canal I tried out a depth, and then a better one.`],
 ["v",`You can do that cleverly. Draw the curve, and lay a straight line against it where you are. Where that line meets zero, try next.`],
@@ -349,6 +443,7 @@ spread σ = √variance`],
 ["t",`<table><caption>Other ways</caption><thead><tr><th>Name</th><th>How</th><th>Speed</th></tr></thead><tbody><tr><td>Halving</td><td>f has different signs at a and b, so take the middle and keep the half where it changes. Always works</td><td>1, slow</td></tr><tr><td>False position</td><td>the straight line between the two points</td><td>1</td></tr><tr><td>Secant</td><td>the same with the last two, wherever they are</td><td>1.62</td></tr><tr><td>Newton</td><td>the tangent</td><td>2, but it can run away</td></tr></tbody></table>`],
 ["b",`halving until the error is below ε: (b − a)/2ⁿ below ε
 1 to 2, 0.001: n = 10`],
+["b",`false position: x = a − f(a) (b − a)/[f(b) − f(a)]`],
 ["v",`Many equations at once: solve each for its own unknown and go round until nothing changes. If you always use the old values, that's Jacobi. If you use each new one at once, that's Gauss–Seidel, and it's faster. It's safe if in every row the number on the diagonal is larger than the others together.`],
 ["h",`How do I add up something that can't be added up?`],
 ["v",`Cut it into strips. If you give each strip a straight top, that's the trapezoidal rule. If you lay a parabola over two strips at a time, that's Simpson.`],
@@ -359,6 +454,8 @@ exact 1.71828`],
 Simpson: (h/3)[y₀ + yₙ + 4 (odd ones) + 2 (even ones)]`],
 ["b",`three strips at a time: (3h/8)[y₀ + yₙ + 3 (the others) + 2 (each third one)]`],
 ["v",`The straight tops are exact for straight lines, and the error falls with h². Simpson is exact up to x³, and the error falls with h⁴. Under a curve that bends upward, the straight tops always give too much.`],
+["b",`error of the straight tops at most (b − a) h² M/12, M = largest f″
+Simpson (b − a) h⁴ M/180, M = largest fourth slope`],
 ["b",`x⁴ + 10 from 0 to 4 with four strips: 245.33
 exact 244.80`],
 ["v",`And going forward step by step, as with the water behind the weir, has the same trick. If you look only at the beginning of the step, you go a little wrong each time. If you look four times within the step and take an average, you're almost exact.`],
@@ -377,6 +474,8 @@ backward: y₁ = y₀ + h f(x₁, y₁)`],
 ["v",`Lay a curve through them. Write down the differences, then the differences of those, until they're all equal.`],
 ["b",`y = y₀ + u Δy₀ + u (u − 1) Δ²y₀/2! + u (u − 1)(u − 2) Δ³y₀/3! + ..., u = (x − x₀)/h`],
 ["b",`1, 0, 1, 10 at x = 0, 1, 2, 3: Δ = −1, Δ² = 2, Δ³ = 6: y = x³ − 2x² + 1`],
+["v",`If one value is missing, use that. Four points fix a cubic, so its fourth difference is 0.`],
+["b",`8, 17, 32, y, 65: 65 − 4y + 6 × 32 − 4 × 17 + 8 = 0 → y = 49.25`],
 ["v",`If the points aren't at equal distances, take Lagrange: for each point a piece that's 1 there and 0 at all others.`],
 ["h",`How do I practise it?`],
 ["d",`In the exam I'll have two minutes for each.`],
