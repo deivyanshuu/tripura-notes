@@ -210,3 +210,39 @@ relief:"The new treatment plant runs within its flow; the hill tank is filled at
 blessing:"Dhanvantari, who carries the vessel of healing: what is clean keeps the city well.",
 sources:["PW class notes: Environment, Air Pollution lecture 3 (greenhouse gases, ozone, laws), Water Pollution (lakes)","General facts on treaties and laws: standard textbooks. Check current targets before the exam","Numbers checked in tools/check_12.py"]
 });
+
+NAGAR.q(12,{
+t:"What stood between the village and the storm?",short:"Living things, conventions, clean energy",
+sub:"Ecotones, niches, population interactions, biomes · kinds of biodiversity, Red List, protected areas, Indian laws · conventions on species, poisons, climate · renewable energy, biofuels, hydrogen, national missions · waste rules",
+builds:`<a href="#act12-q11">12.11 Ecology and climate</a>`,leads:`<a href="#act15-q3">15.3 Current issues</a>`,
+walk:{place:"The mangrove belt behind the harbour",plain:true,why:["poor planning","climate change"],sees:"Stakes with red ribbons stand in the mud between the mangrove roots. A truck park is planned here. The village behind these trees came through the last cyclone unharmed. The one next to it, without trees, lost forty houses."},
+theory:`<p>This part is for looking things up. Figures are as of December 2026 and change: check them before the exam.</p>
+<h4>Protected areas and species in India</h4>
+<ul class="plain"><li>18 biosphere reserves (13 in the UNESCO network), 58 tiger reserves, 103 Ramsar sites.</li>
+<li>Tigers: 3682 (2022). Next estimate: 2027.</li>
+<li>Four biodiversity hotspots: Himalaya, Western Ghats, Indo-Burma, Sundaland.</li></ul>
+<h4>Conventions by year</h4>
+<p>1971 Ramsar, 1972 Stockholm conference and UNEP, 1973 CITES and MARPOL, 1979 Bonn (CMS), 1985 Vienna, 1987 Montreal, 1988 IPCC, 1989 Basel, 1992 Rio: UNFCCC and CBD, 1994 UNCCD, 1997 Kyoto, 1998 Rotterdam, 2000 Cartagena, 2001 Stockholm (POPs), 2010 Nagoya, 2013 Minamata, 2015 Paris and the 17 goals, 2016 Kigali, 2022 Kunming–Montreal.</p>
+<h4>Energy and climate targets of India</h4>
+<ul class="plain"><li>By 2035: emissions for each rupee of GDP 47 % below 2005; 60 % of the installed capacity without fossil fuels. Net zero by 2070.</li>
+<li>July 2026: 300 GW without fossil fuels, 54 % of the capacity, about 29 % of the electricity produced.</li></ul>
+<p class="trap"><b>Exam traps.</b> The Stockholm conference (1972) and the Stockholm convention (2001, POPs) are two things. IUCN isn't part of the UN. IPCC was founded in 1988, not in Rio. HFCs don't harm ozone, they warm the earth. Capacity isn't energy.</p>`,
+solved:[
+{t:"Share of clean power",level:"main",given:"Installed in July 2026: 552 GW, of it without fossil fuels: solar 164.6, wind 58.1, hydro 57.2, bio 11.8, nuclear 8.8 GW.",req:"Share of the capacity.",assume:"Capacity, not energy produced.",eq:"share = sum of the clean kinds/all",rows:[["Sum","164.6 + 58.1 + 57.2 + 11.8 + 8.8","300.5 GW"],["Share","300.5/552","54 %"]],answer:"54 % of the capacity.",meaning:"Of the energy produced it's only about 29 %, because sun and wind don't run all day.",mistakes:"Taking capacity for energy."}],
+apply:`<div class="apply">
+<p><span class="tag rec">Good practice</span>Before you fill a wetland, check the Wetland Rules 2017 and the coastal zone rules, map what lives there, and look for another place.</p>
+<p><span class="tag acad">Academic simplification</span>How much a mangrove belt weakens a storm wave depends on its width, its density and the height of the wave.</p></div>`,
+code:[],
+stops:`A mangrove doesn't "protect" on purpose. Its roots and trunks take energy out of the waves and hold the mud.`,
+practice:[
+{level:"basic",q:"The border strip between two ecosystems is called",o:["a niche","an ecotone","a biome","a habitat"],a:1,w:"Mangroves, estuaries, marshes."},
+{level:"pre",q:"Which convention is about wetlands?",o:["Bonn","Basel","Ramsar","Nagoya"],a:2,w:"Ramsar in Iran, 1971."},
+{level:"pre",q:"Green hydrogen is made from",o:["natural gas","coal","water, with renewable power","ammonia"],a:2,w:"Electrolysis with power from sun or wind."},
+{level:"pre",q:"Which is critically endangered?",o:["Snow leopard","Gharial","Elephant","One-horned rhino"],a:1,w:"Snow leopard and rhino: vulnerable. Elephant: endangered."},
+{level:"main",ar:true,q:"Assertion (A): More than half of India's installed capacity is non-fossil. Reason (R): More than half of India's electricity comes from non-fossil sources.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:2,w:"54 % of the capacity, but only about 29 % of the energy."}],
+remember:["Ecotone: border strip, rich in life. Niche: profession, habitat: address.","Pyramid of energy: always upright.","CR: gharial, bustard. EN: tiger, elephant. VU: snow leopard, rhino.","Ramsar 1971, CITES 1973, Basel 1989, Rio 1992, Kyoto 1997, Paris 2015.","India 2035: −47 % intensity, 60 % non-fossil capacity. 2070: net zero."],
+formulas:[["Net primary production","all that plants make − what they breathe away"]],
+relief:"The stakes with the red ribbons are gone from the mangrove belt. The trucks stand on a dry field two kilometres inland, and children count herons from the harbour wall.",
+blessing:"Varuṇa, keeper of the waters: may the shore stay whole.",
+sources:["PW · Energy and Environment (class notes, practice sheet)","Checked in December 2026: PIB, MNRE, NTCA, pmindia.gov.in, UNFCCC, UNESCO reports"]
+});

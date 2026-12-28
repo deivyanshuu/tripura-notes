@@ -2464,6 +2464,8 @@ CO₂ = carbon dioxide
 N₂O = nitrous oxide, from fertiliser and from treatment plants
 CH₄ = methane
 CFC = gases with chlorine and fluorine, once used in fridges and spray cans
+## 12.12
+GW = gigawatt: a million kilowatts
 ## 13.1
 L = length of road needed
 R = radius of the curve, m
