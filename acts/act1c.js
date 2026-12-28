@@ -14,7 +14,7 @@ feeling:`<p>Every body has one point where, as far as gravity is concerned, the 
 voice:{who:"The centroid speaks",text:`<p>I'm not made of anything. Cut me out and nothing changes. I'm the place where every little piece of you, weighed by how far it is, agrees to meet. When you're lopsided I move towards your heavier side; when you have a hole, I move away from it.</p>`},
 theory:`<h4>Three nearly identical ideas</h4>
 <ul class="plain"><li><b>Centre of gravity (CG):</b> the point through which the resultant of all the elementary weights acts (1.2, resultant of parallel forces).</li><li><b>Centre of mass:</b> the same, weighted by mass. Identical to the CG in uniform gravity, which is assumed for all civil engineering structures.</li><li><b>Centroid:</b> the geometric centre of a line, area or volume. Identical to the CG for a homogeneous body.</li></ul>
-<div class="eq"><div>x̄ = ∫x dA / ∫dA = Σ A<sub>i</sub>x<sub>i</sub> / Σ A<sub>i</sub> <span>·</span> ȳ = Σ A<sub>i</sub>y<sub>i</sub> / Σ A<sub>i</sub></div><div>Point masses: x<sub>cm</sub> = Σ m<sub>i</sub>x<sub>i</sub> / Σ m<sub>i</sub></div></div>
+<div class="eq"><div>x̄ = ∫x dA / ∫dA = Σ A<sub>i</sub>x<sub>i</sub> / Σ A<sub>i</sub><br>ȳ = Σ A<sub>i</sub>y<sub>i</sub> / Σ A<sub>i</sub></div><div>Point masses: x<sub>cm</sub> = Σ m<sub>i</sub>x<sub>i</sub> / Σ m<sub>i</sub></div></div>
 <p>This is Varignon's theorem (1.2): the first moment of the whole area about an axis equals the sum of the first moments of its parts. The first moment of an area about an axis through its own centroid is zero, which is the defining property used again in 1.8 and Act 5.</p>
 <h4>Standard shapes</h4>
 <div class="tbl"><table><thead><tr><th>Shape</th><th>Centroid</th></tr></thead><tbody>
@@ -36,9 +36,9 @@ theory:`<h4>Three nearly identical ideas</h4>
 <p class="trap"><b>Exam pairs.</b> 4r/3π (area) vs 2r/π (wire); solid hemisphere 3r/8 vs shell r/2; solid cone h/4 vs hollow cone h/3.</p>`,
 deriv:[
 {t:"Triangle: centroid at h/3 from the base",open:true,
- steps:["Strip at height y above the base, parallel to it, of width b(h − y)/h and thickness dy.","First moment about the base: ∫₀ʰ y · b(h − y)/h dy = (b/h)(h³/2 − h³/3) = bh²/6.","Area = bh/2.","ȳ = (bh²/6)/(bh/2) = h/3."],res:"ȳ = h/3 from the base",check:"[length³]/[length²] = length ✓"},
+ steps:["Strip at height y above the base, parallel to it, of width b(h − y)/h and thickness dy.","First moment about the base: ∫₀ʰ y b(h − y)/h dy = (b/h)(h³/2 − h³/3) = bh²/6.","Area = bh/2.","ȳ = (bh²/6)/(bh/2) = h/3."],res:"ȳ = h/3 from the base",check:"[length³]/[length²] = length ✓"},
 {t:"Semicircular area: 4r/3π",
- steps:["Polar strip at angle θ: a thin triangle from the centre of area (r²/2) dθ, centroid at (2r/3) from the centre, height (2r/3) sin θ above the diameter.","First moment: ∫₀^π (2r/3) sin θ · (r²/2) dθ = (r³/3)[−cos θ]₀^π = 2r³/3.","Area = πr²/2.","ȳ = (2r³/3)/(πr²/2) = 4r/3π."],res:"ȳ = 4r/(3π) ≈ 0.424 r"}],
+ steps:["Polar strip at angle θ: a thin triangle from the centre of area (r²/2) dθ, centroid at (2r/3) from the centre, height (2r/3) sin θ above the diameter.","First moment: ∫₀^π (2r/3) sin θ × (r²/2) dθ = (r³/3)[−cos θ]₀^π = 2r³/3.","Area = πr²/2.","ȳ = (2r³/3)/(πr²/2) = 4r/3π."],res:"ȳ = 4r/(3π) ≈ 0.424 r"}],
 sim:{name:"tsection",title:"shape the T-beam",cap:"Change the flange and web. The red line is the centroidal axis; watch it climb towards the heavy flange. The readout also gives I, used in 1.8."},
 solved:[
 {t:"Two point masses (PW practice sheet)",level:"basic",given:"3 kg at x = 4 m and 5 kg at x = 8 m.",req:"Centre of mass.",assume:"Point masses on the x-axis.",eq:"x_cm = Σm x/Σm",rows:[["x_cm","(3 × 4 + 5 × 8)/8","6.5 m"]],answer:"6.5 m from the origin.",meaning:"PW's options are printed in cm, but the inputs are in metres; the answer is 6.5 m (key d).",mistakes:"Taking the simple average (6 m)."},
@@ -79,7 +79,7 @@ talk:[
 feeling:`<p>Resistance to bending isn't about size; it's about how far your strength sits from the line you bend about, and distance counts <em>squared</em>: material twice as far away resists four times as much. The flanges far from the middle hold the beam straight; the web near the middle barely resists bending, and its real job is keeping the flanges apart and carrying shear.</p>`,
 voice:{who:"The flange speaks",text:`<p>I live far from the neutral axis, at the edge of the beam. That's why I matter: every bit of me counts by the square of my distance. Bring me to the middle and I'm almost useless; keep me out here and I stop the whole beam from bending.</p>`},
 theory:`<h4>Second moment of area</h4>
-<div class="eq"><div>I<sub>xx</sub> = ∫ y² dA <span>·</span> I<sub>yy</sub> = ∫ x² dA <span>units mm⁴, cm⁴, m⁴</span></div><div>Radius of gyration k = √(I/A) <span>·</span> Section modulus Z = I/y<sub>max</sub> (mm³)</div></div>
+<div class="eq"><div>I<sub>xx</sub> = ∫ y² dA<br>I<sub>yy</sub> = ∫ x² dA <span>units mm⁴, cm⁴, m⁴</span></div><div>Radius of gyration k = √(I/A)<br>Section modulus Z = I/y<sub>max</sub> (mm³)</div></div>
 <p>Called "moment of inertia" by analogy, the area quantity measures <b>resistance to bending</b>: bending stress σ = My/I and deflection ∝ 1/(EI) both come from it (Act 5); buckling load ∝ I (Act 5, 5.11).</p>
 <h4>Two theorems</h4>
 <div class="eq"><div>Parallel axis: I = I<sub>G</sub> + A h² <span>h = distance between the axis and the parallel centroidal axis</span></div><div>Perpendicular axis (plane areas): I<sub>zz</sub> = J = I<sub>xx</sub> + I<sub>yy</sub></div></div>
@@ -150,7 +150,7 @@ feeling:`<p>A structure is not a dead thing. Stiff, light structures have a fast
 voice:{who:"The water tank speaks",text:`<p>I'm a heavy belly on thin legs, and I have my own rhythm. Push me once and I rock, slower and smaller, until I'm still. But if the wind or the ground pushes at my rhythm, push after push, I lose myself. Brace my legs and my rhythm quickens, out of reach of the wind.</p>`},
 theory:`<h4>Single degree of freedom (SDOF), free and undamped</h4>
 <p>A mass m on a spring of stiffness k, displaced and released, obeys m ẍ + k x = 0 (Newton, or D'Alembert, 1.3). The motion is simple harmonic: x = X sin(ω<sub>n</sub>t + φ), with velocity amplitude ω<sub>n</sub>X and acceleration amplitude ω<sub>n</sub>²X.</p>
-<div class="eq"><div>ω<sub>n</sub> = √(k/m) rad/s <span>·</span> f<sub>n</sub> = ω<sub>n</sub>/2π Hz <span>·</span> T = 2π√(m/k) s</div><div>Static deflection δ<sub>st</sub> = mg/k ⇒ ω<sub>n</sub> = √(g/δ<sub>st</sub>), f<sub>n</sub> ≈ 0.4985/√δ<sub>st</sub> (δ in m)</div><div>Simple pendulum: T = 2π√(L/g) <span>·</span> a = −b x ⇒ T = 2π/√b</div></div>
+<div class="eq"><div>ω<sub>n</sub> = √(k/m) rad/s<br>f<sub>n</sub> = ω<sub>n</sub>/2π Hz<br>T = 2π√(m/k) s</div><div>Static deflection δ<sub>st</sub> = mg/k ⇒ ω<sub>n</sub> = √(g/δ<sub>st</sub>), f<sub>n</sub> ≈ 0.4985/√δ<sub>st</sub> (δ in m)</div><div>Simple pendulum: T = 2π√(L/g)<br>a = −b x ⇒ T = 2π/√b</div></div>
 <h4>Stiffness</h4>
 <div class="tbl"><table><thead><tr><th>System</th><th>k</th></tr></thead><tbody>
 <tr><td>Springs in series</td><td class="f">1/k = Σ 1/k<sub>i</sub></td></tr>
@@ -162,10 +162,10 @@ theory:`<h4>Single degree of freedom (SDOF), free and undamped</h4>
 <tr><td>Axial bar</td><td class="f">AE/L</td></tr>
 </tbody></table></div>
 <h4>Viscous damping</h4>
-<div class="eq"><div>m ẍ + c ẋ + k x = 0 <span>·</span> c<sub>c</sub> = 2√(km) = 2mω<sub>n</sub> <span>·</span> ξ = c/c<sub>c</sub></div><div>ξ &lt; 1 underdamped (oscillates) · ξ = 1 critical (fastest return without oscillation) · ξ &gt; 1 overdamped</div><div>ω<sub>d</sub> = ω<sub>n</sub>√(1 − ξ²) <span>·</span> δ = ln(x<sub>n</sub>/x<sub>n+1</sub>) = 2πξ/√(1 − ξ²) ≈ 2πξ <span>·</span> over N cycles δ = (1/N) ln(x₀/x<sub>N</sub>)</div></div>
+<div class="eq"><div>m ẍ + c ẋ + k x = 0<br>c<sub>c</sub> = 2√(km) = 2mω<sub>n</sub><br>ξ = c/c<sub>c</sub></div><div>ξ &lt; 1 underdamped (oscillates)<br>ξ = 1 critical (fastest return without oscillation)<br>ξ &gt; 1 overdamped</div><div>ω<sub>d</sub> = ω<sub>n</sub>√(1 − ξ²)<br>δ = ln(x<sub>n</sub>/x<sub>n+1</sub>) = 2πξ/√(1 − ξ²) ≈ 2πξ<br>over N cycles δ = (1/N) ln(x₀/x<sub>N</sub>)</div></div>
 <h4>Forced vibration and resonance (preview of 6.9)</h4>
 <p>Under F₀ sin ωt, with r = ω/ω<sub>n</sub>, the steady amplitude = (F₀/k) × DMF:</p>
-<div class="eq">DMF = 1/√((1 − r²)² + (2ξr)²) <span>·</span> at r = 1: DMF = 1/(2ξ)</div>
+<div class="eq">DMF = 1/√((1 − r²)² + (2ξr)²)<br>at r = 1: DMF = 1/(2ξ)</div>
 <p>r ≪ 1: the structure follows the load (DMF ≈ 1). r ≫ 1: it can't keep up and barely moves. Near r = 1 only damping limits the response. Transmissibility falls below 1 only for r &gt; √2, the basis of machine isolation.</p>`,
 deriv:[
 {t:"Natural frequency by Newton's law",open:true,

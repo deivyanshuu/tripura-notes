@@ -16,7 +16,7 @@ voice:{who:"The bowed column speaks",text:`<p>I was never crushed. I was strong 
 theory:`<h4>Short and long columns</h4>
 <p>Short columns fail by crushing: P<sub>c</sub> = σ<sub>c</sub>A. Long columns fail by buckling at P<sub>E</sub> well below that. The divide is set by the <b>slenderness ratio</b> λ = L<sub>e</sub>/k<sub>min</sub>, with k<sub>min</sub> = √(I<sub>min</sub>/A). A column always buckles about its <b>weaker</b> axis (least I) unless it is braced against that.</p>
 <h4>Euler's critical load</h4>
-<div class="eq">P<sub>E</sub> = π²EI<sub>min</sub>/L<sub>e</sub>² <span>·</span> σ<sub>E</sub> = π²E/λ²</div>
+<div class="eq">P<sub>E</sub> = π²EI<sub>min</sub>/L<sub>e</sub>²<br>σ<sub>E</sub> = π²E/λ²</div>
 <div class="tbl"><table><thead><tr><th>End conditions</th><th>L<sub>e</sub> (theory)</th><th>IS 456 Table 28 (recommended)</th></tr></thead><tbody>
 <tr><td>Both ends hinged</td><td class="f">L</td><td class="f">1.00 L</td></tr>
 <tr><td>Both ends fixed</td><td class="f">0.5 L</td><td class="f">0.65 L</td></tr>
@@ -82,14 +82,14 @@ talk:[
 feeling:`<p>Blow up a long balloon until it bursts: the tear runs along its length. Inside any closed tube under pressure, the wall around the circumference (the hoop) works twice as hard as the wall along its length. A sphere shares the load equally in every direction, which is why gas holders and the ends of boilers are spherical.</p>`,
 voice:{who:"The water main speaks",text:`<p>For forty years I carried the town's water at sixty metres of head. My hoop worked twice as hard as my length, every day. They thinned my wall to save iron, and the soil ate a little more of me each monsoon. When the surge came, I opened along my length, where I had always been asked the most.</p>`},
 theory:`<h4>Thin cylinders (t ≤ d/20 approximately)</h4>
-<div class="eq">σ<sub>h</sub> = pd/2t <span>(hoop, circumferential)</span> · σ<sub>l</sub> = pd/4t <span>(longitudinal, closed ends)</span> · sphere σ = pd/4t</div>
+<div class="eq">σ<sub>h</sub> = pd/2t <span>(hoop, circumferential)</span><br>σ<sub>l</sub> = pd/4t <span>(longitudinal, closed ends)</span><br>sphere σ = pd/4t</div>
 <ul class="plain"><li>Stresses are taken as uniform through the thickness; radial stress (from −p to 0) is ignored.</li>
 <li>With joint efficiencies: σ<sub>h</sub> = pd/(2tη<sub>l</sub>) uses the longitudinal joint; σ<sub>l</sub> = pd/(4tη<sub>c</sub>) the circumferential joint.</li>
 <li>Strains: ε<sub>h</sub> = (pd/4tE)(2 − μ), ε<sub>l</sub> = (pd/4tE)(1 − 2μ).</li>
 <li>Volumetric strain: cylinder ε<sub>v</sub> = 2ε<sub>h</sub> + ε<sub>l</sub> = (pd/4tE)(5 − 4μ); sphere ε<sub>v</sub> = 3ε = (3pd/4tE)(1 − μ).</li>
 <li>Maximum shear: in-plane (σ<sub>h</sub> − σ<sub>l</sub>)/2 = pd/8t; absolute (counting σ<sub>r</sub> ≈ 0) σ<sub>h</sub>/2 = pd/4t.</li></ul>
 <h4>Thick cylinders (Lamé)</h4>
-<div class="eq">σ<sub>r</sub> = A − B/r² · σ<sub>θ</sub> = A + B/r²</div>
+<div class="eq">σ<sub>r</sub> = A − B/r²<br>σ<sub>θ</sub> = A + B/r²</div>
 <p>Constants from the boundary conditions (σ<sub>r</sub> = −p<sub>i</sub> at r₁, −p<sub>o</sub> at r₂). With internal pressure only, the hoop stress is greatest at the inner surface: σ<sub>θ,max</sub> = p(r₂² + r₁²)/(r₂² − r₁²). Both σ<sub>r</sub> and σ<sub>θ</sub> vary hyperbolically (as 1/r²) through the wall. σ<sub>θ</sub> − σ<sub>r</sub> = 2B/r² and σ<sub>θ</sub> + σ<sub>r</sub> = 2A (constant).</p>
 <h4>Compound cylinders</h4>
 <p>Shrinking an outer tube onto an inner one pre-compresses the inner tube's hoop; under working pressure the hoop stresses even out, so a compound cylinder carries more pressure for the same material.</p>

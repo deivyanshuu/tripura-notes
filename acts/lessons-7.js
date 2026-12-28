@@ -37,7 +37,9 @@ NAGAR.lesson(7,1,[
 ["d",`At the border between the layers K_a jumps from 0.4 to 0.6. So does the pressure jump too?`],
 ["v",`Yes, there's a step in the diagram. The push on the wall is the area of the whole diagram, and it acts at the height of the centre of that area.`],
 ["v",`One more from class: a 10 m wall, 14 kN/m² on the surface, dry sand to 3 m (15.76), then under water (γ′ = 9.81), φ = 30°.`],
-["b",`at the top: 14/3 = 4.7 · at 3 m: (14 + 47.3)/3 = 20.4 · at 10 m: (14 + 47.3 + 68.7)/3 + 68.7 = 112 kN/m²`],
+["b",`at the top: 14/3 = 4.7
+at 3 m: (14 + 47.3)/3 = 20.4
+at 10 m: (14 + 47.3 + 68.7)/3 + 68.7 = 112 kN/m²`],
 ["b",`push = ½ (4.7 + 20.4) × 3 + ½ (20.4 + 112) × 7 = 37.6 + 463.4 = 501 kN/m, 6.9 m below the top`],
 ["h",`And if there's clay behind the wall?`],
 ["v",`Clay sticks to itself, so it pushes less. Bell added that to Rankine's formula:`],
@@ -47,7 +49,8 @@ NAGAR.lesson(7,1,[
 ["v",`It would, but it can't hold on to a wall. It cracks open instead. The crack goes down to the depth where the pressure is zero:`],
 ["b",`z₀ = 2c/(γ √K_a)`],
 ["v",`From class: a 5 m wall, c = 15, φ = 12°, γ = 18, so K_a = 0.656.`],
-["b",`at the top: −2 × 15 × 0.81 = −24.3 · at the bottom: 0.656 × 90 − 24.3 = 34.7 kN/m²`],
+["b",`at the top: −2 × 15 × 0.81 = −24.3
+at the bottom: 0.656 × 90 − 24.3 = 34.7 kN/m²`],
 ["b",`z₀ = 30/(18 × 0.81) = 2.06 m`],
 ["b",`push after the crack: ½ × 34.7 × (5 − 2.06) = 51 kN/m`],
 ["g",FIG.cphi71,`The pressure of the clay. Above 2.06 m it would have to pull, so it cracks there. You count only the lower triangle.`],
@@ -168,7 +171,8 @@ NAGAR.lesson(7,2,[
 ["v",`The pit must be five plates wide, so that the soil beside the plate doesn't help. Plates are 30 to 75 cm wide, the large ones for loose soil. In clay the test is of little use, because it's over in a day and the clay needs years.`],
 ["d",`Can I get it from the blow count N as well?`],
 ["v",`Yes. Peck, Hanson and Thornburn give the net pressure for a settlement S_a in millimetres:`],
-["b",`single footings: q = 0.44 C_w N S_a · raft: q = 0.88 C_w N S_a, in kN/m²`],
+["b",`single footings: q = 0.44 C_w N S_a
+raft: q = 0.88 C_w N S_a, in kN/m²`],
 ["b",`C_w = 0.5 [1 + D_w/(D_f + B)], but not more than 1. D_w is the depth of the water table`],
 ["b",`N = 20, S_a = 25 mm, dry: 0.44 × 20 × 25 = 220 kN/m²`],
 ["b",`water 1.5 m down: C_w = 0.5 × (1 + 1.5/3.5) = 0.714, so 157 kN/m²`],
@@ -185,7 +189,8 @@ NAGAR.lesson(7,2,[
 ["v",`From class, in tonnes: a 2.2 m square, 1.6 m deep, γ = 1.65 t/m³, c = 1.1 t/m², φ = 20°, F = 2.5. φ is below 29°, so local shear, with N_c = 11.8, N_q = 3.8 and N_γ = 1.3:`],
 ["b",`q_nu = 1.3 × 0.733 × 11.8 + 1.65 × 1.6 × 2.8 + 0.4 × 2.2 × 1.65 × 1.3 = 20.5 t/m²`],
 ["b",`safe load = 20.5/2.5 × 2.2² = 39.8 t`],
-["b",`local: 354 kN/m² · general: 923 kN/m², for the same c and φ`],
+["b",`local: 354 kN/m²
+general: 923 kN/m², for the same c and φ`],
 ["s",`giveway`,`Dense sand, loose sand, and the ground water.`],
 ["y",`HkjVWkyLfig`,`Classroom models of footings that push into the ground (3 minutes).`],
 ["d",`That's a factor of 2.6! Choosing the wrong case is worse than any error in the numbers.`],
@@ -351,7 +356,8 @@ NAGAR.lesson(7,4,[
 ["g",FIG.slip,`The slice of soil turns about a centre. Its weight drives it, and the clay along the curve resists.`],
 ["b",`F = cu × La × R/(W × x)`],
 ["v",`La is the length of the curve, R its radius, W the weight of the slice, and x its distance from the centre. For a trial circle with R = 25 m and an arc of 60°:`],
-["b",`La = 25 × 1.047 = 26.2 m · F = 75 × 26.2 × 25/35 000 = 1.40`],
+["b",`La = 25 × 1.047 = 26.2 m
+F = 75 × 26.2 × 25/35 000 = 1.40`],
 ["d",`A trial circle? How do I know that it's the right one?`],
 ["v",`You don't. The soil chooses the weakest circle. So you try many centres and many radii and keep the smallest F. By hand this took days. A computer does thousands in a second.`],
 ["h",`What if the clay has friction too?`],
@@ -379,7 +385,8 @@ NAGAR.lesson(7,4,[
 ["d",`The canal bank was safe when it was full. So one calculation isn't enough.`],
 ["v",`You need three. The first is right after it's built, when the pressed clay has not yet let its water out. The second is when it's full and water seeps through for years. Then the dry side is in danger. The third is when it's emptied quickly. Then the wet side is in danger.`],
 ["v",`Look at how different the first days and the long run can be. GATE 2017: a cut for a road, the shear stress at a point is 50. The clay's undrained strength is 80. In the long run it has c′ = 20 and φ′ = 18°, and σ′ there is 76.8.`],
-["b",`right after digging: F = 80/50 = 1.6 · years later: F = (20 + 76.8 × 0.325)/50 = 0.90`],
+["b",`right after digging: F = 80/50 = 1.6
+years later: F = (20 + 76.8 × 0.325)/50 = 0.90`],
 ["v",`So a cut in clay can stand for years and then fall. For a cutting, always check the long run.`],
 ["g",FIG.drawdown,`Before and after the canal is emptied.`],
 ["d",`For this canal, the simplest cure would be to empty it slowly. Over two weeks, not in one day.`],
@@ -417,7 +424,8 @@ NAGAR.lesson(7,5,[
 ["v",`Sand at the edge has nothing beside it to hold it, so it moves away. Clay sticks together, and the stiff footing cuts into it at the edge. If the plate is soft, the pressure is even, and then it's the ground that bends: on clay it sinks most in the middle, on sand most at the edges.`],
 ["h",`Does the kitchen fit?`],
 ["v",`It's light and stands on sand. We calculated 30 mm, and 8 mm of difference between columns that are 5 m apart.`],
-["b",`30 mm against 60 mm · 8/5000 = 1/625 against 1/500`],
+["b",`sinking: 30 mm, allowed 60 mm
+slope between the columns: 8/5000 = 1/625, allowed 1/500`],
 ["d",`Both are fine. So simple footings are enough, the cheapest solution.`],
 ["t",`<table><caption>Kinds of shallow foundation</caption><thead><tr><th>Kind</th><th>When</th></tr></thead><tbody><tr><td>Strip</td><td>under a wall</td></tr><tr><td>Single footing</td><td>one column</td></tr><tr><td>Combined, rectangle</td><td>two columns close together or at the boundary, equal loads or room to extend</td></tr><tr><td>Combined, trapezium</td><td>two columns, the heavier one at the boundary</td></tr><tr><td>Strap</td><td>two footings joined by a stiff beam that doesn't press on the soil. For columns far apart</td></tr><tr><td>Raft</td><td>soft ground, heavy loads, columns close together</td></tr></tbody></table>`],
 ["v",`If the depth isn't more than the width, we call it shallow. Up to 15 widths it's moderately deep, beyond that deep.`],
@@ -443,7 +451,8 @@ NAGAR.lesson(7,5,[
 ["v",`Then connect it to the next column. Make one footing for both. Put it so that its middle is exactly below the centre of the two loads. Then the pressure is the same everywhere.`],
 ["g",FIG.combined,`One footing for two columns. Its middle lies under the centre of the two loads.`],
 ["b",`centre of the loads: 1200 × 4/2000 = 2.4 m from the first column`],
-["b",`length: 2 × (0.5 + 2.4) = 5.8 m · width: 2000/(5.8 × 200) = 1.72 m`],
+["b",`length: 2 × (0.5 + 2.4) = 5.8 m
+width: 2000/(5.8 × 200) = 1.72 m`],
 ["d",`So a footing of 5.8 m by 1.75 m, starting exactly at the boundary. That's neat.`],
 ["s",`unevens`,`How much uneven sinking the walls can take. Then change the length of the footing for two columns.`],
 ["h",`When do I change from footings to a raft?`],

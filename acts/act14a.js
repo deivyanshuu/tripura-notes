@@ -64,7 +64,7 @@ theory:`<h4>Networks</h4>
 <li>Total float TF = LS − ES; free float FF = min ES(successors) − EF; independent float IF = min ES(successors) − max LF(predecessors) − t (≥ 0); interfering float = TF − FF.</li>
 <li>Critical path: TF = 0; may be more than one.</li></ul>
 <h4>PERT</h4>
-<div class="eq">t<sub>e</sub> = (t<sub>o</sub> + 4t<sub>m</sub> + t<sub>p</sub>)/6 · σ² = [(t<sub>p</sub> − t<sub>o</sub>)/6]² · Z = (T<sub>s</sub> − T<sub>e</sub>)/σ (σ² summed along the critical path; central limit theorem)</div>
+<div class="eq">t<sub>e</sub> = (t<sub>o</sub> + 4t<sub>m</sub> + t<sub>p</sub>)/6<br>σ² = [(t<sub>p</sub> − t<sub>o</sub>)/6]²<br>Z = (T<sub>s</sub> − T<sub>e</sub>)/σ (σ² summed along the critical path; central limit theorem)</div>
 <p>Event-oriented; beta distribution for activities; slack of events.</p>
 <p class="trap"><b>Exam traps.</b> Free float ≤ total float. Variances add, not standard deviations. CPM is deterministic and activity-oriented; PERT probabilistic and event-oriented.</p>`,
 sim:{name:"network",title:"find the critical path",cap:"Six-activity network for the hall (A foundations, B columns, C walls, D roof, E plastering, F finishing). Change durations and watch the critical path and floats shift."},

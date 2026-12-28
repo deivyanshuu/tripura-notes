@@ -55,8 +55,12 @@ why:[`The bars lie next to each other, but nothing shows that one has to wait fo
 NAGAR.lesson(14,2,[
 ["h",`How do I write down who waits for whom?`],
 ["v",`Take six pieces of work. For each, write how long it takes and what must be finished before.`],
-["b",`A foundations, 4 weeks · B columns, 6, after A · C walls, 3, after A`],
-["b",`D roof, 5, after B and C · E pipes, 2, after C · F painting, 3, after D and E`],
+["b",`A foundations, 4 weeks
+B columns, 6, after A
+C walls, 3, after A`],
+["b",`D roof, 5, after B and C
+E pipes, 2, after C
+F painting, 3, after D and E`],
 ["g",FIG.net14,`The network of the hall. In each box: the earliest start and finish above, the latest below.`],
 ["d",`The arrows show who waits for whom. That's just what the bar chart didn't have. Altogether it's 23 weeks.`],
 ["v",`In your class, each piece of work is an arrow, and the circles between them are moments: something is finished, something can begin. In my drawing it's the other way round. Both are used.`],
@@ -68,35 +72,45 @@ NAGAR.lesson(14,2,[
 ["v",`If one person did everything. But while one team makes the columns, another builds walls.`],
 ["h",`How long will it take?`],
 ["v",`Go through it from the left. Each piece starts when everything before it is finished.`],
-["b",`A 0–4 · B 4–10 · C 4–7`],
+["b",`A: week 0 to 4
+B: 4 to 10
+C: 4 to 7`],
 ["d",`D needs B and C. B is finished after 10 weeks and C after 7. So D can only start at 10.`],
 ["v",`Always take the later one. Go on.`],
-["b",`D 10–15 · E 7–9 · F 15–18 → 18 weeks`],
+["b",`D: week 10 to 15
+E: 7 to 9
+F: 15 to 18
+the whole hall: 18 weeks`],
 ["h",`What can wait?`],
 ["v",`Now go backward. The hall shall be finished in week 18. When must each piece be finished at the latest?`],
 ["d",`F must start at 15. So D must be finished by 15 and start at 10. And E too must be finished by 15, but it's already done at 9. It has 6 weeks to spare!`],
-["b",`spare time: A 0 · B 0 · C 3 · D 0 · E 6 · F 0`],
+["b",`spare time in weeks: A 0, B 0, C 3, D 0, E 6, F 0`],
 ["v",`The spare time is called float. Four pieces have none: A, B, D, F. If one of them gets a day late, the whole hall gets a day late. That chain is the critical path.`],
 ["d",`So the columns were on it, and that's why the steel was so important. And the pipes could have waited.`],
 ["v",`Now you know where to look each morning. Not at all six but at one chain.`],
 ["h",`Can everyone use up the spare time?`],
 ["d",`C has 3 weeks. If the bricklayers use them all, does anyone notice?`],
 ["v",`Yes, the pipes. E can't start before C is finished. So the 3 weeks don't belong to C alone, they share them. This is the total float. What a piece may use without anyone noticing is its free float.`],
-["b",`C: total 3, free 0 · E: total 6, free 6`],
+["b",`C: total 3, free 0
+E: total 6, free 6`],
 ["v",`With circles you write two times beside each one: how early it can be reached, and how late it may be. The difference is its slack. From those you get all the floats of an arrow from i to j, which takes t:`],
-["b",`total = L_j − E_i − t · free = E_j − E_i − t · independent = E_j − L_i − t, at least 0`],
+["b",`total = L_j − E_i − t
+free = E_j − E_i − t
+independent = E_j − L_i − t, at least 0`],
 ["b",`interfering = total − free = slack of j`],
 ["b",`i: 6 and 8, j: 11 and 13, t = 4: total 3, free 1, independent −1, so 0`],
 ["v",`A negative total float means that you're already too late for the promised date.`],
 ["h",`What if I don't know how long it takes?`],
 ["d",`All these numbers sound so certain. But it can rain, or the lorry can break down.`],
 ["v",`Then ask for three numbers. How long if everything goes well? How long normally? How long if everything goes wrong?`],
-["b",`expected = (best + 4 × normal + worst)/6 · spread σ = (worst − best)/6`],
+["b",`expected = (best + 4 × normal + worst)/6
+spread σ = (worst − best)/6`],
 ["v",`Add up the expected times on the critical path. The spreads you must square first, then add, and then take the root. For this hall that gives 18 weeks and 1.2.`],
 ["t",`<table><caption>Two methods</caption><thead><tr><th>PERT</th><th>CPM</th></tr></thead><tbody><tr><td>three times for each piece</td><td>one time</td></tr><tr><td>something new, research</td><td>ordinary building work</td></tr><tr><td>asks for the moments</td><td>asks for the pieces of work</td></tr><tr><td>only time counts</td><td>time and cost</td></tr></tbody></table>`],
 ["v",`The time of one piece isn't spread evenly around the middle. It has a long tail on one side, and that's called a beta curve. But the sum of many pieces is a bell curve. Within one σ to both sides lie 68 % of all cases, within two 95 %, within three 99.7 %.`],
 ["b",`from class: S 3, T 8-14-17, Q 4-8-9, R 4-5-9: 3 + 13.5 + 7.5 + 5.5 = 29.5 days`],
-["b",`σ = √[(9/6)² + (5/6)² + (5/6)²] = 1.91 · done in 32 days: z = 2.5/1.91 = 1.31 → 90 %`],
+["b",`σ = √[(9/6)² + (5/6)² + (5/6)²] = 1.91
+done in 32 days: z = 2.5/1.91 = 1.31 → 90 %`],
 ["v",`If two chains are equally long, watch the one with the larger σ.`],
 ["d",`So 18 weeks is only the middle. It could just as well take longer!`],
 ["v",`Exactly half and half. So what do you tell the panchayat?`],
@@ -130,7 +144,9 @@ NAGAR.lesson(14,3,[
 ["d",`So the foundations, the columns, the roof and the painting. The foundations can't be hurried, because the concrete needs its time. Which of the three others?`],
 ["v",`For each, ask how many weeks you can save and what one week costs. This is the cost slope.`],
 ["b",`cost slope = (fast cost − normal cost)/(weeks saved)`],
-["b",`columns: 2 weeks at Rs 4000 · roof: 1 week at Rs 7000 · painting: 1 week at Rs 15 000`],
+["b",`columns: 2 weeks at Rs 4000
+roof: 1 week at Rs 7000
+painting: 1 week at Rs 15 000`],
 ["d",`Then first the cheapest. Two weeks on the columns, for 8000 rupees.`],
 ["h",`Doesn't a shorter time also save money?`],
 ["v",`What does the site cost on a day when nobody does anything?`],
@@ -145,9 +161,12 @@ NAGAR.lesson(14,3,[
 ["d",`And 15 is less than the 16 that we have! So the overtime for everyone would have been the worst way to do the right thing.`],
 ["v",`Try one from your class. A 8 days, B 4, then C 10, and D 6 after A and C. The site costs 1000 a day.`],
 ["t",`<table><caption>What each can save</caption><thead><tr><th>Piece</th><th>Days</th><th>At the fastest</th><th>Cost for each day</th></tr></thead><tbody><tr><td>A</td><td>8</td><td>4</td><td>1500</td></tr><tr><td>B</td><td>4</td><td>2</td><td>6000</td></tr><tr><td>C</td><td>10</td><td>4</td><td>667</td></tr><tr><td>D</td><td>6</td><td>4</td><td>2000</td></tr></tbody></table>`],
-["b",`B–C–D: 20 days · 16 000 + 20 × 1000 = 36 000`],
-["b",`C 6 days faster: 14 days · 36 000 − 6 × 1000 + 6 × 667 = 34 000. Now A is critical too`],
-["b",`D 2 days faster: 12 days · 34 000 − 2000 + 4000 = 36 000. So stop at 14`],
+["b",`B–C–D: 20 days
+16 000 + 20 × 1000 = 36 000`],
+["b",`C 6 days faster: 14 days
+36 000 − 6 × 1000 + 6 × 667 = 34 000. Now A is critical too`],
+["b",`D 2 days faster: 12 days
+34 000 − 2000 + 4000 = 36 000. So stop at 14`],
 ["h",`What must I be careful about?`],
 ["v",`The path can jump. If you shorten the columns by more than 3 weeks, the walls take just as long. Then both chains are critical, and you have to shorten both.`],
 ["d",`So after every step, calculate again.`],
@@ -176,7 +195,9 @@ why:[`It's the extra money divided by the time that you save with it.`,`Each day
 NAGAR.lesson(14,4,[
 ["h",`How many lorries do I need?`],
 ["v",`Look at one lorry. It's loaded, it drives, it empties, it comes back. Measure that.`],
-["b",`loading 4 minutes · driving, emptying and coming back 20 minutes → 24 minutes in all`],
+["b",`loading 4 minutes
+driving, emptying and coming back 20 minutes
+24 minutes in all`],
 ["d",`And while it's away for 20 minutes, the excavator could fill five others.`],
 ["b",`lorries for one excavator = 24/4 = 6`],
 ["g",FIG.fleet,`One excavator with one lorry, and with six.`],
@@ -187,7 +208,10 @@ NAGAR.lesson(14,4,[
 ["s",`lorryloop`,`Send as many lorries as you like.`],
 ["h",`How much does a machine really do?`],
 ["v",`Don't believe the brochure. Take a stopwatch. This bulldozer pushes earth for 30 m.`],
-["b",`there at 3 km/h: 36 s · back at 6 km/h: 18 s · changing gear: 15 s → 69 s`],
+["b",`there at 3 km/h: 36 s
+back at 6 km/h: 18 s
+changing gear: 15 s
+in all 69 s`],
 ["b",`3 m³ × 3600/69 × 50/60 = 130 m³ an hour`],
 ["d",`Why 50/60?`],
 ["v",`Because nobody works for 60 minutes in an hour. They drink water, they refuel, someone asks them something. 50 is a good value.`],
@@ -197,7 +221,8 @@ NAGAR.lesson(14,4,[
 ["h",`Can the machine get up that slope?`],
 ["v",`Two things hold it back. The wheels press into the ground, that's the rolling resistance, given in kg for each tonne. And uphill, it's 10 kg for each tonne and each per cent.`],
 ["b",`pull needed = weight × (rolling resistance + 10 × slope in %)`],
-["b",`45 t on level ground, 70 kg/t: 3150 kg · 10 t, 4 % uphill: 400 kg more, 5 % downhill: 500 kg less`],
+["b",`45 t on level ground, 70 kg/t: 3150 kg
+10 t, 4 % uphill: 400 kg more, 5 % downhill: 500 kg less`],
 ["v",`The maker gives the pull of a crawler for 55 kg/t. On worse ground, take the difference away. And count on only 85 %.`],
 ["b",`from class: pull 14.8 t, tractor 18.5 t, scraper 31.5 t, 90 and 105 kg/t: 0.85 × 14 800 = 12 580`],
 ["b",`12 580 − (90 − 55) × 18.5 − 105 × 31.5 = 8625 kg → 8625/(50 × 10) = 17 % slope`],
@@ -218,7 +243,8 @@ NAGAR.lesson(14,4,[
 ["b",`loss in value: (50 − 5)/10 = Rs 4.5 lakh a year`],
 ["d",`And interest, insurance and a garage. All that even if it doesn't move.`],
 ["v",`For the interest, take the average of what's tied up in it over the years:`],
-["b",`average = [P (n + 1) + S (n − 1)]/(2n) · 25 lakh, 5 years, 5 lakh left: (150 + 20)/10 = 17 lakh`],
+["b",`average = [P (n + 1) + S (n − 1)]/(2n)
+25 lakh, 5 years, 5 lakh left: (150 + 20)/10 = 17 lakh`],
 ["b",`40 000, 8 years, nothing left, 15 %: 5000 + 0.15 × 22 500 = Rs 8375 a year`],
 ["v",`With those, say 9 lakh a year. Working costs another 1500 rupees an hour, for diesel, the driver and repairs. Hiring costs 2500, with everything.`],
 ["b",`900 000/(2500 − 1500) = 900 hours a year`],
@@ -308,7 +334,9 @@ NAGAR.lesson(14,6,[
 ["v",`You can do both. It's always the question of who carries the risk. If you know exactly what you want, agree on one sum for everything. If you don't know how much it'll be, for example how deep you have to dig, agree on a price for each unit.`],
 ["d",`And if I don't know anything at all? After the flood, for example, when it had to be quick?`],
 ["v",`Then you pay what it costs and something on top. But then nobody has a reason to save.`],
-["b",`one sum: the drawings are finished · price for each unit: amounts uncertain · cost plus: an emergency`],
+["b",`one sum: the drawings are finished
+price for each unit: amounts uncertain
+cost plus: an emergency`],
 ["v",`And for large things there's one firm that designs and builds, EPC. Or one that pays for it itself, takes tolls for 20 years and then hands it over, BOT.`],
 ["h",`What if something does change?`],
 ["d",`Something always changes. You can't foresee everything.`],
@@ -352,7 +380,8 @@ NAGAR.lesson(14,7,[
 ["v",`If a lower limit comes out below zero, take zero.`],
 ["h",`Can this machine do it at all?`],
 ["v",`Compare what's allowed with what the machine scatters.`],
-["b",`Cp = (upper − lower limit)/(6σ) · 50 ± 0.02 mm, σ = 0.005: 0.04/0.03 = 1.33`],
+["b",`Cp = (upper − lower limit)/(6σ)
+50 ± 0.02 mm, σ = 0.005: 0.04/0.03 = 1.33`],
 ["b",`if it isn't centred: Cpk = the smaller of (upper − average)/(3σ) and (average − lower)/(3σ)`],
 ["v",`From 1.33 it's good, from 1 it's just enough, below that you'll get rejects.`],
 ["b",`within ±1σ 68.3 %, ±2σ 95.4 %, ±3σ 99.73 %, so 2700 bad ones in a million`],
@@ -368,7 +397,8 @@ NAGAR.lesson(14,7,[
 ["g",FIG.oc147,`How likely a load is kept, if you test 50 and allow 2 bad ones.`],
 ["v",`For the seller there's a share of bad ones that should nearly always pass, the AQL. For you there's a share that should nearly never pass, the LTPD. The steeper the curve, the better the test.`],
 ["v",`You can also test twice. If the first sample is clearly good or clearly bad, you're finished. Only in between do you take a second one.`],
-["b",`if you check every rejected load completely: tested on average = n + (N − n)(1 − P_a) · bad ones that still slip through = P_a p (N − n)/N`],
+["b",`if you check every rejected load completely: tested on average = n + (N − n)(1 − P_a)
+bad ones that still slip through = P_a p (N − n)/N`],
 ["h",`How much cement should I keep in store?`],
 ["d",`Once the store was so full that the bags at the bottom got hard. Then it was empty, and everyone waited.`],
 ["v",`If you order a lot at once, it lies around, costs space and gets old. If you order a little, you pay for each delivery. In between there's a best amount.`],
@@ -380,10 +410,13 @@ NAGAR.lesson(14,7,[
 ["t",`<table><caption>The best order, if something is different</caption><thead><tr><th>What's different</th><th>Multiply √(2 D C_o/C_h) by</th></tr></thead><tbody><tr><td>It comes slowly, p a day, while you use c</td><td>√[p/(p − c)]</td></tr><tr><td>It may run out, and that costs C_s</td><td>√[(C_h + C_s)/C_s]</td></tr></tbody></table>`],
 ["v",`And if there's a discount for large orders, calculate the whole cost at each step of the price.`],
 ["b",`2500 a year, 100 for each order, storing 25 % of the price, 10 rupees, from 500 pieces 9:`],
-["b",`at 9: 471, but that isn't 500 · at 10: 447 → 26 118 a year · with 500 at 9: 500 + 562.5 + 22 500 = 23 563. So order 500`],
+["b",`at 9: 471, but that isn't 500
+at 10: 447 → 26 118 a year
+with 500 at 9: 500 + 562.5 + 22 500 = 23 563. So order 500`],
 ["v",`When do you order again? When what's left just lasts until the lorry comes: use in a day × days of waiting, and some more for safety.`],
 ["t",`<table><caption>Which things need your eye?</caption><thead><tr><th>Sorted by</th><th>Groups</th></tr></thead><tbody><tr><td>Money in a year (ABC)</td><td>A: few things, about 70 % of the money, count them often. C: many things, little money</td></tr><tr><td>Need (VED)</td><td>vital, essential, desirable</td></tr><tr><td>Getting it (SDE)</td><td>scarce, difficult, easy</td></tr><tr><td>Movement (FSN)</td><td>fast, slow, not moving</td></tr></tbody></table>`],
-["b",`how often the store is turned over = cost of what you sold/average stock · 70 000/5000 = 14 times`],
+["b",`how often the store is turned over = cost of what you sold/average stock
+70 000/5000 = 14 times`],
 ["s",`dailycubes`,`The chart day by day. Then the cement store, with orders of any size.`],
 ["v",`You checked that by yourself. Very good. And at the lowest point, both costs are equal.`],
 ["h",`When does the mixer break down?`],
@@ -391,12 +424,15 @@ NAGAR.lesson(14,7,[
 ["b",`4000/5 = 800 hours from one breakdown to the next, on average`],
 ["d",`So after 600 or 700 hours I take it apart and oil it, before it breaks down in the middle of a slab.`],
 ["v",`New machines often fail at the beginning, then rarely for a long time, and then more and more when they're old. If you draw that, it looks like a bathtub.`],
-["b",`chance of no breakdown in the time t: R = e^(−t/MTBF) · 800 hours, after 200: e^(−0.25) = 78 %`],
+["b",`chance of no breakdown in the time t: R = e^(−t/MTBF)
+800 hours, after 200: e^(−0.25) = 78 %`],
 ["v",`MTBF is the average time from one breakdown to the next. If several things must all work, multiply. If one of several is enough, multiply the chances of failure.`],
-["b",`one after the other: R = R₁ R₂ R₃ · side by side: R = 1 − (1 − R₁)(1 − R₂)`],
+["b",`one after the other: R = R₁ R₂ R₃
+side by side: R = 1 − (1 − R₁)(1 − R₂)`],
 ["b",`from class: 0.8, then 0.9, 0.8 and 0.7 side by side, then 0.7 and 0.9 side by side: 0.8 × 0.994 × 0.97 = 0.77`],
 ["t",`<table><caption>When to repair</caption><thead><tr><th>Way</th><th>Meaning</th></tr></thead><tbody><tr><td>When it breaks</td><td>cheap until that day</td></tr><tr><td>On fixed days</td><td>no surprise, but you throw away good parts</td></tr><tr><td>When it shows signs</td><td>listen, measure heat and shaking</td></tr></tbody></table>`],
-["b",`how well a machine is used = time running × speed × good pieces · 0.908 × 0.802 × 0.974 = 71 %`],
+["b",`how well a machine is used = time running × speed × good pieces
+0.908 × 0.802 × 0.974 = 71 %`],
 ["v",`And before anything breaks, ask for each part: how bad would it be, how often might it happen, how hard is it to notice? Give 1 to 10 for each and multiply. Begin with the largest number. That's called FMEA.`],
 ["h",`What does quality really mean?`],
 ["d",`Is it when something is especially good?`],
@@ -439,15 +475,18 @@ NAGAR.lesson(14,8,[
 ["h",`How do I compare something for 15 years with something for 60?`],
 ["v",`Imagine that you take a loan for each roof and pay back the same amount each year, as long as it lasts. Then compare the yearly payments.`],
 ["b",`A = P × i(1 + i)ⁿ/((1 + i)ⁿ − 1)`],
-["b",`sheets: 6 × 0.1168 = 0.70 lakh a year · concrete: 10 × 0.0808 = 0.81 lakh a year`],
+["b",`sheets: 6 × 0.1168 = 0.70 lakh a year
+concrete: 10 × 0.0808 = 0.81 lakh a year`],
 ["t",`<table><caption>All six, with q = 1 + i</caption><thead><tr><th>You know</th><th>You want</th><th>Multiply by</th></tr></thead><tbody><tr><td>P today</td><td>F later</td><td>qⁿ</td></tr><tr><td>F later</td><td>P today</td><td>1/qⁿ</td></tr><tr><td>A each year</td><td>P today</td><td>(qⁿ − 1)/(i qⁿ)</td></tr><tr><td>P today</td><td>A each year</td><td>i qⁿ/(qⁿ − 1)</td></tr><tr><td>A each year</td><td>F later</td><td>(qⁿ − 1)/i</td></tr><tr><td>F later</td><td>A each year</td><td>i/(qⁿ − 1)</td></tr></tbody></table>`],
 ["v",`If interest is added more often than once a year, you pay more than it says.`],
-["b",`true rate = (1 + i/c)ᶜ − 1 · 10 %, twice a year: 10.25 %`],
+["b",`true rate = (1 + i/c)ᶜ − 1
+10 %, twice a year: 10.25 %`],
 ["b",`loan of 5 lakh, 12 % a year, monthly, 5 years: i = 1 %, n = 60: Rs 11 122 a month, 6.67 lakh in all`],
 ["d",`Now the sheet roof is cheaper! I'd have sworn that it was the other way round.`],
 ["v",`Is that everything that a roof costs?`],
 ["d",`The sheets have to be painted against rust. And the screws leak. That's about 25 000 a year. With the concrete, maybe 5000.`],
-["b",`sheets: 0.70 + 0.25 = 0.95 · concrete: 0.81 + 0.05 = 0.86 lakh a year`],
+["b",`sheets: 0.70 + 0.25 = 0.95
+concrete: 0.81 + 0.05 = 0.86 lakh a year`],
 ["g",FIG.roofs,`The cost of both roofs in each year.`],
 ["d",`So concrete, by 9000 rupees a year. But it's close. With another interest rate it could turn over again.`],
 ["v",`So always try that. At 12 % the sheets win. If the answer changes so easily, say that too. The panchayat has a right to know how close it is.`],
@@ -459,7 +498,8 @@ NAGAR.lesson(14,8,[
 ["b",`100 + 5/0.08 = 162.5 lakh`],
 ["d",`The 62.5 lakh are never touched, only their interest. That's beautiful.`],
 ["v",`And if something comes only every k years, for example a new roof, you need:`],
-["b",`P = A/[(1 + i)ᵏ − 1] · 25 000 every 10 years at 8 %: Rs 21 570`],
+["b",`P = A/[(1 + i)ᵏ − 1]
+25 000 every 10 years at 8 %: Rs 21 570`],
 ["h",`How do I know whether it's worth it at all?`],
 ["v",`Put on one side everything that it brings, also what can't be seen at once: hours saved, fewer accidents. On the other side what it costs. Both in today's money.`],
 ["b",`benefit/cost = 150/120 = 1.25 → more than 1, so it's worth it`],
@@ -470,16 +510,19 @@ NAGAR.lesson(14,8,[
 ["h",`Where does the money come from?`],
 ["v",`Some you borrow, some belongs to the owners. If too much is borrowed, one bad year can finish you. Between 1.5 and 2 times the owners' share is usual.`],
 ["t",`<table><caption>Borrowed and own money</caption><thead><tr><th>Name</th><th>Meaning</th></tr></thead><tbody><tr><td>Term loan</td><td>from a bank, for fixed years</td></tr><tr><td>Bond, debenture</td><td>many people lend, with fixed interest</td></tr><tr><td>Treasury bill</td><td>the state borrows for less than a year</td></tr><tr><td>Share</td><td>a piece of the firm, no promise</td></tr><tr><td>Overdraft</td><td>more taken out than there is</td></tr></tbody></table>`],
-["b",`interest lowers the tax: 10 million at 5 % and 2 at 6 %: 0.62/12 = 5.17 % · at 30 % tax: 3.6 %`],
+["b",`interest lowers the tax: 10 million at 5 % and 2 at 6 %: 0.62/12 = 5.17 %
+at 30 % tax: 3.6 %`],
 ["b",`what shares cost = dividend/price + growth of the dividend`],
 ["h",`When does a machine begin to pay for itself?`],
 ["v",`A block machine costs 2 lakh a year. A block costs 300 rupees to make, and you sell it for 500.`],
 ["b",`200 000/(500 − 300) = 1000 blocks`],
 ["d",`With the first thousand, I only pay for the machine. From then on I earn.`],
-["b",`Q₀ = F/(S − C) · profit = (S − C) Q − F`],
+["b",`Q₀ = F/(S − C)
+profit = (S − C) Q − F`],
 ["v",`The share of each rupee that's left after the running cost is the P/V ratio.`],
 ["b",`from class: sales 120 000, running cost 96 000, fixed 16 000: P/V = 24 000/120 000 = 0.20`],
-["b",`break-even at 16 000/0.20 = 80 000 · for 16 000 profit: 32 000/0.20 = 160 000`],
+["b",`break-even at 16 000/0.20 = 80 000
+for 16 000 profit: 32 000/0.20 = 160 000`],
 ["b",`two machines: the dearer one pays from Q = (F₂ − F₁)/(C₁ − C₂)`],
 ["h",`How does a machine lose its value?`],
 ["v",`The simplest way is the same amount each year. Or a fixed share of what's left, so more at the beginning. A car loses most on the day you drive it home.`],
@@ -635,18 +678,25 @@ NAGAR.lesson(14,11,[
 ["v",`And where on the plan the cut was made, you show with a line and two arrows.`],
 ["v",`Cut a cone, and you get a different curve each time. It depends on how the angle β of the cut compares with the angle α of the side, both measured from the middle line.`],
 ["g",FIG.cones1411,`Four cuts through a cone, seen from the side, and what you see on the cut.`],
-["b",`circle: β = 90° · ellipse: β > α · parabola: β = α · hyperbola: β < α · through the tip: a triangle`],
+["b",`circle: β = 90°
+ellipse: β > α
+parabola: β = α
+hyperbola: β < α
+through the tip: a triangle`],
 ["b",`distance to a point/distance to a line = e: ellipse below 1, parabola 1, hyperbola above 1`],
 ["h",`How do I cut it out of sheet metal?`],
 ["v",`Unfold it. A box becomes six rectangles, a pipe one rectangle, π d wide. A cone becomes a part of a circle:`],
 ["g",FIG.unfold1411,`A pipe and a cone, unfolded.`],
-["b",`angle = 360° × r/R, with r the radius of the base and R the slanted side · R = 2r: 180°, half a circle`],
+["b",`angle = 360° × r/R, with r the radius of the base and R the slanted side
+R = 2r: 180°, half a circle`],
 ["s",`unfoldbox`,`Three views fall on paper, and the paper is folded flat. Then a house is cut open.`],
 ["y",`uF-VUr28FJA`,`First angle in a computer animation (2 minutes).`],
 ["h",`What about a picture for people who can't read drawings?`],
 ["v",`For the panchayat, draw it at a slant, with all three directions at the same angle of 120°. Then they see it as a solid thing. That's isometric. The lengths get shorter by the same share, to 0.816, but mostly one draws them in full.`],
 ["h",`How large do I draw it?`],
-["b",`1 cm on paper at 1 : 100 = 1 m · 1 : 20 for details · 1 : 1000 for the site`],
+["b",`1 cm on paper at 1 : 100 = 1 m
+1 : 20 for details
+1 : 1000 for the site`],
 ["t",`<table><caption>Paper</caption><thead><tr><th>Sheet</th><th>mm</th></tr></thead><tbody><tr><td>A0</td><td>841 × 1189, just 1 m²</td></tr><tr><td>A1</td><td>594 × 841</td></tr><tr><td>A2</td><td>420 × 594</td></tr><tr><td>A3</td><td>297 × 420</td></tr><tr><td>A4</td><td>210 × 297</td></tr></tbody></table>`],
 ["v",`Each is half of the one before, and the shape stays the same, because the sides are 1 to √2.`],
 ["t",`<table><caption>Lines</caption><thead><tr><th>Line</th><th>For</th></tr></thead><tbody><tr><td>Thick</td><td>edges that you see</td></tr><tr><td>Thin</td><td>measures, hatching</td></tr><tr><td>Dashed</td><td>edges behind something</td></tr><tr><td>Long dash and dot</td><td>middle lines, where a cut is made</td></tr><tr><td>Thin wavy, or zigzag</td><td>the drawing is broken off here</td></tr></tbody></table>`],
@@ -683,7 +733,9 @@ NAGAR.lesson(14,12,[
 ["h",`Why aren't two numbers enough?`],
 ["d",`If I compare only what I planned and what I spent, I can't tell whether I'm good or just slow. Who builds nothing spends nothing. So I need a third number: what is the finished work worth, at the prices of the plan?`],
 ["g",FIG.evm,`Planned, earned and spent. After six months the hall was late and too dear.`],
-["b",`planned 50 · earned 40 · spent 45 (lakh)`],
+["b",`planned 50
+earned 40
+spent 45 (lakh)`],
 ["h",`What do the three tell you?`],
 ["d",`Earned against planned tells me whether I'm on time.`],
 ["b",`40/50 = 0.80 → behind the plan`],
@@ -691,7 +743,9 @@ NAGAR.lesson(14,12,[
 ["b",`40/45 = 0.89 → for each rupee, 89 paise of work`],
 ["v",`And if it goes on like this?`],
 ["b",`100/0.89 = 112.5 lakh at the end, and not 100`],
-["b",`earned − spent = −5 lakh: too dear · earned − planned = −10 lakh: too late · time in all: 12/0.80 = 15 months`],
+["b",`earned − spent = −5 lakh: too dear
+earned − planned = −10 lakh: too late
+time in all: 12/0.80 = 15 months`],
 ["v",`Take the whole budget here, 100. On one slide of your class the planned sum up to now stands in its place. That works only on the last day.`],
 ["d",`That's what made me feel ill. But it was only the sixth month. There was still time to do something. If I'd noticed it in the eleventh, there'd have been nothing left but excuses.`],
 ["s",`threesums`,`The three sums, month by month.`],
@@ -703,7 +757,9 @@ NAGAR.lesson(14,12,[
 ["h",`What could still have gone wrong?`],
 ["d",`In the first week we sat together and wrote down everything that we were afraid of. For each we asked: how likely is it, and how bad would it be? Then we multiplied.`],
 ["b",`expected money = Σ(chance × gain or loss)`],
-["b",`from class: seller A 60 % on time +10 000, else −4000: 4400 · seller B 70 %, +9000, else −3000: 5400 → B`],
+["b",`from class: seller A 60 % on time +10 000, else −4000: 4400
+seller B 70 %, +9000, else −3000: 5400
+so B`],
 ["t",`<table><caption>Chance × damage, each from 1 to 5</caption><thead><tr><th>Points</th><th>What to do</th></tr></thead><tbody><tr><td>up to 6</td><td>keep an eye on it</td></tr><tr><td>8 to 12</td><td>have a plan ready</td></tr><tr><td>15 and more</td><td>act before you begin</td></tr></tbody></table>`],
 ["v",`And then?`],
 ["d",`There are four things you can do with a danger. Avoid it: we didn't build in the monsoon. Make it smaller: we had two suppliers for steel. Pass it on: we insured the workers. Or accept it, if it's small, and keep some money for it.`],

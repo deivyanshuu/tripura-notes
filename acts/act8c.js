@@ -107,7 +107,7 @@ talk:[
 feeling:`<p>An earthquake does not push a building; it moves the ground under it, and the building's inertia resists. The force depends on the building's mass and on how its natural period compares with the ground motion (the response spectrum, 1.9 and 6.9). Designing to remain elastic in a great earthquake is uneconomic; instead the code reduces the force by R and demands ductile detailing so that the building can yield safely, in beams, not in columns.</p>`,
 voice:{who:"The open ground floor speaks",text:`<p>They gave the floors above me walls, and gave me only thin columns and cars. When the ground moved, the whole building leaned on me alone. Give me walls or stronger columns, and let the beams bend before I do.</p>`},
 theory:`<h4>Equivalent static method (IS 1893 Part 1:2016, from the companion guide)</h4>
-<div class="eq">A<sub>h</sub> = (Z/2)(I/R)(S<sub>a</sub>/g) · V<sub>B</sub> = A<sub>h</sub>W · Q<sub>i</sub> = V<sub>B</sub>W<sub>i</sub>h<sub>i</sub>²/ΣW<sub>j</sub>h<sub>j</sub>²</div>
+<div class="eq">A<sub>h</sub> = (Z/2)(I/R)(S<sub>a</sub>/g)<br>V<sub>B</sub> = A<sub>h</sub>W<br>Q<sub>i</sub> = V<sub>B</sub>W<sub>i</sub>h<sub>i</sub>²/ΣW<sub>j</sub>h<sub>j</sub>²</div>
 <ul class="plain"><li>Z = 0.10, 0.16, 0.24, 0.36 for zones II–V (Z/2 converts the maximum considered earthquake to the design basis earthquake); minimum V<sub>B</sub>/W 0.7, 1.1, 1.6, 2.4 %.</li>
 <li>I = 1.5 (hospitals, schools, emergency buildings), 1.2 (occupancy above 200), 1.0 others.</li>
 <li>R = 3 (RC ordinary moment frame), 5 (special moment frame detailed to IS 13920), 4 (ductile RC walls).</li>

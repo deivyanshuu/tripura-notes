@@ -5,7 +5,10 @@ NAGAR.lesson(11,1,[
 ["d",`Why do the hills need more gauges? They cover less land than the plains.`],
 ["v",`Because rain changes quickly there. One side of a ridge can get twice as much as the other side, only a few kilometres away. On a plain, a place 10 km from the gauge usually gets a similar amount over the year.`],
 ["v",`Now take our catchment. It is 1200 km²: 480 km² of plain, 420 km² of foothills and 300 km² of hills.`],
-["b",`plain 480/500 → 1 · foothills 420/400 → 2 · hills 300/150 → 2 · total = 5 gauges`],
+["b",`plain 480/500 → 1
+foothills 420/400 → 2
+hills 300/150 → 2
+total = 5 gauges`],
 ["d",`So five gauges would satisfy the code. But how do I know that five is enough for this particular catchment? Another catchment of the same size could have much more uneven rain.`],
 ["v",`That is why the code gives a second check. You look at how much the readings of your present gauges differ from each other. The more they differ, the more gauges you need before you can trust their average.`],
 ["v",`Four gauges already stand in this catchment. Their yearly rainfall is 640, 780, 950 and 1230 mm, and the average is 900 mm. First find the standard deviation, σ, which tells you how far the readings typically are from that average. Then write it as a percentage of the average. This percentage is called the coefficient of variation, Cv.`],
@@ -22,7 +25,9 @@ NAGAR.lesson(11,1,[
 ["h",`Where should the gauges go?`],
 ["d",`We need four more. Do I place them at equal distances, like a grid?`],
 ["v",`A grid would be fine if the rain were the same everywhere. Here it isn't, so first divide the catchment by rainfall. Draw lines through places that get the same yearly rain. These lines are called isohyets. Then give each zone its share of the gauges according to its area.`],
-["b",`plain 8 × 480/1200 = 3.2 → 3 · foothills 8 × 420/1200 = 2.8 → 3 · hills 8 × 300/1200 = 2`],
+["b",`plain 8 × 480/1200 = 3.2 → 3
+foothills 8 × 420/1200 = 2.8 → 3
+hills 8 × 300/1200 = 2`],
 ["g",FIG.network,`The catchment divided at the 800 mm and 1000 mm isohyets. The plain has two gauges and needs one more, the foothills need two more and the hills one more.`],
 ["v",`Inside a zone, spread them evenly, so that each gauge stands for about the same amount of land. Here that is 1200/8 = 150 km² each, so neighbouring gauges will be roughly 12 km apart. Then adjust for real life. Someone has to be able to reach the gauge every morning, even in the monsoon.`],
 ["d",`And the exact spot? This one is on a roof. Is that allowed?`],
@@ -144,7 +149,8 @@ NAGAR.lesson(11,2,[
 ["d",`And if it rains more gently than the soil could drink?`],
 ["v",`Then only what falls goes in, and nothing runs off. The real rate is always the smaller of the two, the rain or f. GATE 2006 is a good test: f = 6.8 + 8.7 e^(−t), three hours with 10, 20 and 10 mm.`],
 ["b",`at the start f is 15.5, more than 10. It falls to 10 after one hour. So in the first hour all 10 mm go in`],
-["b",`then: 6.8 × 2 + 8.7 × (e⁻¹ − e⁻³) = 16.4 mm · runoff = 40 − 10 − 16.4 = 13.6 mm`],
+["b",`then: 6.8 × 2 + 8.7 × (e⁻¹ − e⁻³) = 16.4 mm
+runoff = 40 − 10 − 16.4 = 13.6 mm`],
 ["t",`<table><caption>What lets water in, and what keeps it out</caption><thead><tr><th>More goes in</th><th>Less goes in</th></tr></thead><tbody><tr><td>sand, loose soil</td><td>clay, trodden or rolled soil</td></tr><tr><td>grass and forest: leaves break the drops</td><td>bare ground: drops seal the pores</td></tr><tr><td>warm water, it's thinner</td><td>cold water, frost</td></tr><tr><td>dry soil</td><td>soil that's already wet</td></tr></tbody></table>`],
 ["s",`infil`,`Ten hours of rain on the bazaar. Choose how hard it rains, then pave the ground.`],
 ["d",`How would I do that test on a real field?`],
@@ -186,7 +192,8 @@ NAGAR.lesson(11,2,[
 ["v",`H. L. Penman joined this with the wind. His method is the best one when you have the data.`],
 ["d",`What makes evaporation faster?`],
 ["v",`Dry air, wind and heat. Dry air has room for more vapour. Wind carries away the damp air lying on the water. John Dalton put these into one law: evaporation grows with the difference between the vapour pressure at the water surface and in the air, and with wind speed.`],
-["b",`E = C (e_w − e_a) · Meyer, in mm for a month: C (e_w − e_a)(1 + 0.062 V), C = 11 for deep lakes, 15 for small ponds`],
+["b",`E = C (e_w − e_a)
+Meyer, in mm for a month: C (e_w − e_a)(1 + 0.062 V), C = 11 for deep lakes, 15 for small ponds`],
 ["b",`Rohwer, in mm for a day: 0.771 (1.465 − 0.00073 p)(0.44 + 0.0733 V)(e_w − e_a)`],
 ["v",`The pressures are in mm of mercury, V is the wind in km/h.`],
 ["t",`<table><caption>More or less evaporation</caption><thead><tr><th>Cause</th><th>Effect</th></tr></thead><tbody><tr><td>More sun, more wind, warmer water</td><td>more</td></tr><tr><td>Lower air pressure, as in the hills</td><td>a little more</td></tr><tr><td>Salt in the water</td><td>2 to 3 % less in the sea</td></tr><tr><td>Large lake</td><td>fewer mm than a small pond, because its air is already moist</td></tr><tr><td>Deep lake</td><td>stores heat, so less in summer and more in winter</td></tr></tbody></table>`],
@@ -246,7 +253,8 @@ NAGAR.lesson(11,3,[
 ["h",`Where do I get a unit hydrograph from?`],
 ["v",`From one measured flood. Take away the base flow. The area under the rest is the volume of the runoff. Divide it by the area of the catchment, and you know how many centimetres ran off. Divide the whole graph by this number.`],
 ["b",`from class: 6, 18, 30, 24, 12, 8, 6 m³/s every 6 hours, base flow 6, area 50 km², a storm of 4 hours`],
-["b",`without base flow: 0, 12, 24, 18, 6, 2, 0, sum 62 · runoff = 62 × 6 × 3600/(50 × 10⁶) = 0.0268 m = 2.68 cm`],
+["b",`without base flow: 0, 12, 24, 18, 6, 2, 0, sum 62
+runoff = 62 × 6 × 3600/(50 × 10⁶) = 0.0268 m = 2.68 cm`],
 ["b",`4-hour unit hydrograph: 0, 4.5, 9.0, 6.7, 2.2, 0.7, 0 m³/s`],
 ["v",`If it's a triangle, one line is enough. ½ × base × peak = area × 1 cm:`],
 ["b",`72 hours, 500 km²: peak = 2 × 500 × 10⁶ × 0.01/(72 × 3600) = 38.6 m³/s`],
@@ -260,12 +268,16 @@ NAGAR.lesson(11,3,[
 ["v",`The height at which the S-curve levels off is easy to check. All the rain that falls is now running out: 1 cm every D hours over an area A in km².`],
 ["b",`Qe = 2.778 A/D`],
 ["g",FIG.scurve113,`The S-curve of a 2-hour unit hydrograph, and the same curve 3 hours later. The gap between them gives the 3-hour one.`],
-["b",`from class, 2-hour: 0, 3, 8, 6, 3, 2, 0 · S-curve: 0, 3, 8, 9, 11, 11, 11 · level: 22 × 1/2 = 11 m³/s`],
-["b",`minus itself 3 hours later: 0, 3, 8, 9, 8, 3, 2 · divided by 3/2: 0, 2, 5.3, 6, 5.3, 2, 1.3 m³/s`],
+["b",`from class, 2-hour: 0, 3, 8, 6, 3, 2, 0
+S-curve: 0, 3, 8, 9, 11, 11, 11
+level: 22 × 1/2 = 11 m³/s`],
+["b",`minus itself 3 hours later: 0, 3, 8, 9, 8, 3, 2
+divided by 3/2: 0, 2, 5.3, 6, 5.3, 2, 1.3 m³/s`],
 ["v",`The longer the rain, the lower the peak, the later it comes, and the longer the base. A 6-hour one from a 2-hour one is 6 − 2 = 4 hours longer. The other way round, if you make the rain shorter and shorter, you get the instantaneous unit hydrograph. It's the slope of the S-curve of a rain of 1 cm/h, and it belongs to flash floods.`],
 ["d",`And if nobody has ever measured this river?`],
 ["v",`Then you make one up from a similar river, a synthetic unit hydrograph. F. F. Snyder connected the delay between rain and peak with the size of the catchment:`],
-["b",`t_p = C_t (L L_c)^0.3 · Q_p = 2.78 C_p A/t_p`],
+["b",`t_p = C_t (L L_c)^0.3
+Q_p = 2.78 C_p A/t_p`],
 ["v",`L is the length of the river, L_c the length from the middle of the catchment, in km. C_t and C_p you take over from a neighbour that was measured.`],
 ["v",`Use unit hydrographs between about 2 and 5000 km², for rain and not for snow, and not if a big lake lies in the catchment.`],
 ["h",`Do I need all this for one small drain?`],
@@ -273,10 +285,12 @@ NAGAR.lesson(11,3,[
 ["v",`Yes, the rational method. For a small area, the worst storm is one that lasts just long enough for water from the farthest corner to arrive. This travel time is called the time of concentration. Take the rain intensity for that duration, and:`],
 ["b",`Q = C I A/3.6 = 0.6 × 50 × 2/3.6 = 16.7 m³/s`],
 ["v",`C is the share of the rain that runs off. Here it is 0.6. I is in mm per hour and A in km².`],
-["b",`with A in hectares: Q = C I A/360 · mixed surfaces: C = (C₁A₁ + C₂A₂ + ...)/A`],
+["b",`with A in hectares: Q = C I A/360
+mixed surfaces: C = (C₁A₁ + C₂A₂ + ...)/A`],
 ["b",`30 % with 0.4 and 70 % with 0.6: C = 0.54`],
 ["v",`For the time of concentration, Z. P. Kirpich gave a formula, with the longest way L in metres and its slope S:`],
-["b",`t_c = 0.0195 L^0.77/S^0.385 minutes · 2000 m at 1 in 100: 40 minutes`],
+["b",`t_c = 0.0195 L^0.77/S^0.385 minutes
+2000 m at 1 in 100: 40 minutes`],
 ["v",`Lines from which the water needs the same time to the outlet are called isochrones. The rational method is good up to about 50 km². For larger ones there are formulas from experience:`],
 ["t",`<table><caption>Largest flood from the area A in km²</caption><thead><tr><th>Formula</th><th>Where</th></tr></thead><tbody><tr><td>Dickens: Q = C A^0.75, C = 6 to 30</td><td>north and central India</td></tr><tr><td>Ryves: Q = C A^0.67, C = 7 to 10</td><td>south India</td></tr><tr><td>Inglis: Q = 124 A/√(A + 10.4)</td><td>Western Ghats</td></tr></tbody></table>`],
 ["d",`Why not use a shorter storm? Short storms are more intense.`],
@@ -310,7 +324,9 @@ NAGAR.lesson(11,4,[
 ["b",`T = 1/[1 − (1 − R)^(1/n)] = 1/[1 − 0.9^(1/50)] = 475 years`],
 ["v",`You can also ask for the chance that it comes exactly r times. With p = 1/T and q = 1 − p:`],
 ["b",`P = [n!/(r! (n − r)!)] p^r q^(n−r)`],
-["b",`T = 50, once in 20 years: 20 × 0.02 × 0.98¹⁹ = 27 % · never: 0.98²⁰ = 67 % · at least once: 33 %`],
+["b",`T = 50, once in 20 years: 20 × 0.02 × 0.98¹⁹ = 27 %
+never: 0.98²⁰ = 67 %
+at least once: 33 %`],
 ["d",`Then who decides what risk is acceptable?`],
 ["v",`It depends on what happens if it fails. If a street drain overflows, people get wet feet, so 2 to 10 years is enough. For bridges and barrages, about 50 to 100 years, with extra checks. If a large dam fails, a whole town is lost, so its spillway is designed for the largest flood that is physically possible there.`],
 ["t",`<table><caption>Which flood to design for (Central Water Commission)</caption><thead><tr><th>Structure</th><th>Flood</th></tr></thead><tbody><tr><td>Spillway of a dam with more than 60 million m³</td><td>probable maximum flood, or T = 1000 years</td></tr><tr><td>Barrage, small dam</td><td>standard project flood, or T = 100 years</td></tr><tr><td>Small weir</td><td>T = 50 to 100 years</td></tr><tr><td>Aqueduct</td><td>opening T = 50, foundation T = 100 years</td></tr></tbody></table>`],
@@ -338,7 +354,10 @@ NAGAR.lesson(11,4,[
 ["s",`valley`,`The same flood with open fields and with walls (example). Compare the highest flow at our town.`],
 ["v",`For a length of river, we use the Muskingum method. K is roughly the time the flood takes to travel through. The number x says how much the flood spreads out: 0 means it behaves like a reservoir, and 0.5 means it passes through with no change in shape.`],
 ["b",`O₂ = C₀ I₂ + C₁ I₁ + C₂ O₁`],
-["b",`N = K − K x + Δt/2 · C₀ = (Δt/2 − K x)/N · C₁ = (Δt/2 + K x)/N · C₂ = (K − K x − Δt/2)/N`],
+["b",`N = K − K x + Δt/2
+C₀ = (Δt/2 − K x)/N
+C₁ = (Δt/2 + K x)/N
+C₂ = (K − K x − Δt/2)/N`],
 ["v",`It comes from one simple rule: what flows in, less what flows out, is stored: I − O = dS/dt. And the storage has two parts. A prism, as if the water were level with the bed, and a wedge on top while the flood is rising:`],
 ["b",`S = K [x I + (1 − x) O]`],
 ["v",`I is the flow coming in, O is the flow going out, 1 is the start of the time step and 2 is the end. The three C's come from K, x and the time step, and they always add up to 1. With K = 12 hours, x = 0.2 and steps of 6 hours:`],
@@ -548,7 +567,8 @@ NAGAR.lesson(11,7,[
 ["g",FIG.ways117,`Four ways to water a field.`],
 ["t",`<table><caption>Ways to water</caption><thead><tr><th>Way</th><th>How</th><th>For</th></tr></thead><tbody><tr><td>Wild flooding</td><td>ditches 20 to 50 m apart, the water runs as it likes</td><td>pasture, uneven land</td></tr><tr><td>Border strips</td><td>strips 10 to 20 m wide and 100 to 400 m long between low banks</td><td>wheat, fodder</td></tr><tr><td>Check basins</td><td>level plots of 0.2 to 0.8 ha with banks, filled with water</td><td>rice</td></tr><tr><td>Ring basins</td><td>a small basin around each tree</td><td>orchards</td></tr><tr><td>Furrows</td><td>water only between the rows, 20 to 50 % of the ground gets wet</td><td>maize, cotton, potatoes</td></tr><tr><td>Sprinklers</td><td>like rain, about 80 % is used</td><td>sandy or sloping land</td></tr><tr><td>Drip</td><td>drop by drop at the root, about 90 % is used</td><td>fruit, vegetables, dry places</td></tr></tbody></table>`],
 ["v",`For a border strip you can calculate the time. While the water moves on, a part of it soaks in behind it:`],
-["b",`t = (y/f) ln[Q/(Q − f A)] · largest area: A = Q/f`],
+["b",`t = (y/f) ln[Q/(Q − f A)]
+largest area: A = Q/f`],
 ["b",`from class: a tube well of 0.02 m³/s, 0.04 ha, 10 cm deep, 5 cm/h soaks in: t = 2 × ln[0.02/(0.02 − 0.00556)] = 0.65 hours`],
 ["b",`largest area: 0.02 × 3600/0.05 = 1440 m²`],
 ["d",`If the strip is larger than that, the water never reaches the end?`],
@@ -559,7 +579,11 @@ NAGAR.lesson(11,7,[
 ["t",`<table><caption>How salty? Electrical conductivity in µS/cm</caption><thead><tr><th>Class</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td>Low, C1</td><td>up to 250</td><td>everything</td></tr><tr><td>Medium, C2</td><td>250 to 750</td><td>plants that bear a little salt, with some washing out</td></tr><tr><td>High, C3</td><td>750 to 2250</td><td>only plants that like it, with good drains</td></tr><tr><td>Very high, C4</td><td>above 2250</td><td>not usable</td></tr></tbody></table>`],
 ["v",`Sodium is worse than the other salts. It breaks up the clay lumps, and the soil becomes tight. What counts is its share compared with calcium and magnesium, in milliequivalents per litre:`],
 ["b",`SAR = Na/√[(Ca + Mg)/2]`],
-["b",`345 mg/L Na, 60 Ca, 18 Mg: 345/23 = 15 · 60/20 = 3 · 18/12 = 1.5 · SAR = 15/√2.25 = 10`],
+["b",`345 mg/L Na, 60 Ca, 18 Mg
+Na = 345/23 = 15
+Ca = 60/20 = 3
+Mg = 18/12 = 1.5
+SAR = 15/√2.25 = 10`],
 ["t",`<table><caption>Sodium classes</caption><thead><tr><th>SAR</th><th>up to 10</th><th>10 to 18</th><th>18 to 26</th><th>above 26</th></tr></thead><tbody><tr><td>Water</td><td>S1, good</td><td>S2, only for coarse soil</td><td>S3, with gypsum and drains</td><td>S4, not usable</td></tr></tbody></table>`],
 ["v",`Bicarbonate makes it worse, because it takes the calcium out of the water. A little boron, 0.3 mg/L, is needed. 2 mg/L harms some plants, 3 all of them.`],
 ["b",`72.8/5 = 14.6 days → water every 14 days`],
@@ -580,7 +604,9 @@ NAGAR.lesson(11,7,[
 ["b",`S = 4K (b² − a²)/q`],
 ["v",`a is the height of the pipes above the tight layer, b the highest point of the water between them, q the water that one metre of pipe has to carry off. Often 1 % of the yearly rain in one day is enough.`],
 ["b",`from class: pipes 1.5 m deep, tight layer at 9 m, water kept 1 m below the ground, rain 80 cm, K = 10⁻³ cm/s`],
-["b",`a = 7.5, b = 8 m · q = 0.008 × S/86 400 · S² = 4 × 10⁻⁵ × 7.75 × 86 400/0.008, S = 58 m`],
+["b",`a = 7.5, b = 8 m
+q = 0.008 × S/86 400
+S² = 4 × 10⁻⁵ × 7.75 × 86 400/0.008, S = 58 m`],
 ["b",`size, 6 ha, 1 cm a day, slope 0.3 %, n = 0.01: Q = 0.0069 m³/s, D = 12.7 cm`],
 ["d",`The board says 13.1 for that.`],
 ["v",`Manning's formula gives 12.7. You'd buy a 15 cm pipe in both cases.`],
@@ -604,19 +630,29 @@ NAGAR.lesson(11,7,[
 ["d",`Why divide by 0.9 and not multiply?`],
 ["v",`Because the canal has to start with more than the field needs. If you multiply, you get less at the head than at the field, and that can't be right.`],
 ["t",`<table><caption>Where does the water go?</caption><thead><tr><th>Efficiency</th><th>Compares</th><th>Lost</th></tr></thead><tbody><tr><td>Conveyance</td><td>water at the field/water let into the canal</td><td>seepage, evaporation</td></tr><tr><td>Application</td><td>water stored at the roots/water at the field</td><td>runs off the field, sinks too deep</td></tr><tr><td>Storage</td><td>water stored/water that was needed there</td><td>–</td></tr><tr><td>Distribution</td><td>1 − average deviation/average depth</td><td>uneven watering</td></tr><tr><td>Use</td><td>water that helped, also for washing out salt/water at the field</td><td>–</td></tr></tbody></table>`],
-["b",`from class: 150 litres per second leave, 110 arrive: 73 % · in 8 hours that's 3168 m³, 445 run off: (3168 − 445)/3168 = 86 %`],
+["b",`from class: 150 litres per second leave, 110 arrive: 73 %
+in 8 hours that's 3168 m³, 445 run off: (3168 − 445)/3168 = 86 %`],
 ["b",`needed: 2.2 ha × 1.5 m of roots × 200 mm per m × 50 % = 3300 m³, stored 2723: 82.5 %`],
 ["b",`1.5 m deep at the head and 1.1 at the end: average 1.3, deviation 0.2: 1 − 0.2/1.3 = 85 %`],
 ["v",`And from the plant back to the canal, step by step:`],
-["b",`CIR = consumptive use − useful rain · NIR = CIR + washing out + before sowing`],
-["b",`FIR = NIR/application efficiency · GIR = FIR/conveyance efficiency`],
-["b",`from class, November to February: use 24.8 cm, rain 10.9: CIR = 13.9 · FIR = 13.9/0.65 = 21.4 · GIR = 21.4/0.70 = 30.5 cm`],
+["b",`CIR = consumptive use − useful rain
+NIR = CIR + washing out + before sowing`],
+["b",`FIR = NIR/application efficiency
+GIR = FIR/conveyance efficiency`],
+["b",`from class, November to February: use 24.8 cm, rain 10.9: CIR = 13.9
+FIR = 13.9/0.65 = 21.4
+GIR = 21.4/0.70 = 30.5 cm`],
 ["d",`And should the canal be sized for the average day?`],
 ["v",`For the busiest days. The first watering after sowing is the critical one, called the kor watering, and every farmer needs it in the same few weeks.`],
-["b",`gram: 600 ha × 0.12 m in 18 days = 0.463 m³/s · wheat: 1000 ha × 0.15 m in 18 days = 0.965 m³/s · total 1.428 m³/s`],
+["b",`gram: 600 ha × 0.12 m in 18 days = 0.463 m³/s
+wheat: 1000 ha × 0.15 m in 18 days = 0.965 m³/s
+total 1.428 m³/s`],
 ["v",`Add only the crops that stand in the field at the same time. And if the canal rests on some days, it must carry more on the others:`],
 ["b",`from class: sugar cane 900/580 = 1.55, wheat 750/1600 = 0.47, bajra 600/2000 = 0.30 m³/s`],
-["b",`winter: 1.55 + 0.47 = 2.02 · summer: 1.55 + 0.30 = 1.85 · time factor 12/20: 2.02/0.6 = 3.37 · capacity factor 0.8: 4.2 m³/s`],
+["b",`winter: 1.55 + 0.47 = 2.02
+summer: 1.55 + 0.30 = 1.85
+time factor 12/20: 2.02/0.6 = 3.37
+capacity factor 0.8: 4.2 m³/s`],
 ["b",`a reservoir for 40 000 ha: water at the fields 30 170 ha·m, 20 % lost in the canal, 10 % in the lake: 30 170/(0.8 × 0.9) = 41 900 ha·m`],
 ["h",`How does the soil stay good?`],
 ["v",`Don't grow the same crop every year. Peas and gram bring nitrogen into the soil, deep roots and shallow roots take from different depths. That's crop rotation. Mixed cropping is something else: two crops at the same time on one field. Farmers do it when the rain isn't sure, so that one of the two survives.`]
@@ -645,7 +681,8 @@ NAGAR.lesson(11,8,[
 ["v",`D is the depth in metres. m is about 1 for the silt of those canals. It is a little more for coarser silt and a little less for finer silt.`],
 ["v",`Whirls that rise from the bed keep the silt floating. The deeper the water, the more speed you need for that. Here's how you design with it: guess the depth, get V₀, the area Q/V₀ and the width. Then calculate the speed that the slope really gives, by Kutter's or Manning's formula. If the two differ, change the depth.`],
 ["b",`from class: 50 m³/s, 1 in 4000, m = 1.1, sides ½ to 1, n = 0.023`],
-["b",`y = 2.5 m: V₀ = 1.09, B = 17.1 m, speed from the slope 1.11 · y = 2.7 m: V₀ = 1.142, B = 14.9 m, speed 1.136 m/s. Good enough`],
+["b",`y = 2.5 m: V₀ = 1.09, B = 17.1 m, speed from the slope 1.11
+y = 2.7 m: V₀ = 1.142, B = 14.9 m, speed 1.136 m/s. Good enough`],
 ["s",`silt`,`A canal 2 m deep. Choose a speed below, at and above 0.86 m/s.`],
 ["d",`That gives the speed, but it says nothing about how wide the canal should be.`],
 ["v",`That is the weakness of Kennedy's method. You have to try different widths yourself. Gerald Lacey went further. He said that a channel in its own silt will slowly shape itself until it is stable, and that its final width, depth and slope all depend on just two things: how much water it carries and how coarse its silt is. He called this state regime.`],
@@ -655,7 +692,8 @@ NAGAR.lesson(11,8,[
 ["v",`Then the speed, and from the speed the area.`],
 ["b",`V = (Q f²/140)^(1/6) = 0.773 m/s → A = Q/V = 38.8 m²`],
 ["v",`Then the wetted perimeter, which is the length of bed and sides that touches the water, and the hydraulic mean depth, which is the area divided by that perimeter.`],
-["b",`P = 4.75 √Q = 26.0 m · R = 2.5 V²/f = 1.50 m`],
+["b",`P = 4.75 √Q = 26.0 m
+R = 2.5 V²/f = 1.50 m`],
 ["v",`And the slope.`],
 ["b",`S = f^(5/3)/(3340 Q^(1/6)) = 1 in 5930`],
 ["g",FIG.lacey,`To carry four times the water, a regime canal becomes only twice as wide.`],
@@ -674,7 +712,8 @@ NAGAR.lesson(11,8,[
 ["v",`The drag on the bed is γ R S. For sand and gravel the ratio 0.056 gives a handy rule for grains above 6 mm: d = 11 R S. On the sides the drag is only three quarters as large, but the grains there also want to roll down:`],
 ["b",`resistance on a side slope θ: τ_c √(1 − sin²θ/sin²φ)`],
 ["b",`from class: 6 mm grains, φ = 40°, sides 1.5 to 1 (33.7°), S = 1 in 5000`],
-["b",`bed: R = 0.006 × 5000/11 = 2.73 m · sides: 2.73 × 0.505/0.75 = 1.84 m. The sides decide`],
+["b",`bed: R = 0.006 × 5000/11 = 2.73 m
+sides: 2.73 × 0.505/0.75 = 1.84 m. The sides decide`],
 ["b",`B = 5 m: y = 3.07 m, n = 0.025: V = 0.85 m/s, Q = 25.1 m³/s`],
 ["v",`The sand travels in two ways. Bed load rolls and hops along the bottom. Suspended load floats. And as the water gets faster, the bed changes its face:`],
 ["g",FIG.bed118,`The bed of a sandy canal while the water gets faster.`],
@@ -697,9 +736,11 @@ NAGAR.lesson(11,8,[
 ["t",`<table><caption>Fastest water a lining bears</caption><thead><tr><th>Concrete</th><th>Burnt clay tiles</th><th>Boulders</th></tr></thead><tbody><tr><td>2.0 to 2.5 m/s</td><td>1.8 m/s</td><td>1.5 m/s</td></tr></tbody></table>`],
 ["t",`<table><caption>Freeboard</caption><thead><tr><th>Flow in m³/s</th><th>above 10</th><th>5 to 10</th><th>1 to 5</th><th>below 1</th></tr></thead><tbody><tr><td>Freeboard</td><td>0.75 m</td><td>0.60 m</td><td>0.50 m</td><td>0.30 m</td></tr></tbody></table>`],
 ["v",`And is it worth it? Compare the money for one year:`],
-["b",`gain = water saved × its price + repairs saved · cost = C/n + (C/2) × interest`],
+["b",`gain = water saved × its price + repairs saved
+cost = C/n + (C/2) × interest`],
 ["b",`from class, 1 km: leak 3.3 falls to 0.01 m³/s for each million m², the wet edge from 18.8 to 18.5 m, 350 000 rupees for 1 m³/s: 21 650 + 752 saved on repairs = 22 400`],
-["b",`lining 333 000 rupees, 40 years, 8 %: 8325 + 13 320 = 21 645 · gain/cost = 1.03, just worth it`],
+["b",`lining 333 000 rupees, 40 years, 8 %: 8325 + 13 320 = 21 645
+gain/cost = 1.03, just worth it`],
 ["h",`What does a canal meet on its way?`],
 ["v",`It meets land that falls faster than it does, farmers who want water, and rivers that cross its path. For each there's a structure.`],
 ["v",`Falls first. Where the ground drops quickly, the canal would hang in the air on a high bank. So you let it fall in one place and kill the energy there.`],
@@ -748,15 +789,22 @@ NAGAR.lesson(11,9,[
 ["v",`You are right, and that is what E. W. Lane argued. He counted the horizontal path at only one third. But both of them are rules of thumb. A. N. Khosla worked out the actual flow.`],
 ["h",`What did Khosla find?`],
 ["v",`That the push is not lost evenly. What decides the danger is how steeply it drops just where the water comes out of the sand. He called this the exit gradient. It depends on the head H, the depth d of the last cut-off, and the length b of the floor compared with that depth.`],
-["b",`GE = (H/d) × 1/(π√λ) · λ = [1 + √(1 + α²)]/2 · α = b/d`],
-["b",`α = 30/3 = 10 · λ = 5.525 · GE = (4/3)/(π × 2.351) = 0.181`],
+["b",`GE = (H/d) × 1/(π√λ)
+λ = [1 + √(1 + α²)]/2
+α = b/d`],
+["b",`α = 30/3 = 10
+λ = 5.525
+GE = (4/3)/(π × 2.351) = 0.181`],
 ["d",`What should it be?`],
 ["v",`Sand starts to float when the gradient is about 1. But nobody goes near that, because ground is never uniform and failure is sudden. For coarse sand we stay below 1/5 to 1/6. Taking 1/6, which is 0.167, this weir fails.`],
 ["v",`Khosla also calculated how much push is left at the corners of the floor. With the last cut-off, E is where the floor meets it, D its lower tip, C the outside:`],
-["b",`φ_E = (1/π) cos⁻¹[(λ − 2)/λ] · φ_D = (1/π) cos⁻¹[(λ − 1)/λ] · φ_C = 0`],
+["b",`φ_E = (1/π) cos⁻¹[(λ − 2)/λ]
+φ_D = (1/π) cos⁻¹[(λ − 1)/λ]
+φ_C = 0`],
 ["b",`for a cut-off at the front end it's the mirror image: φ_C1 = 1 − φ_E, φ_D1 = 1 − φ_D, φ_E1 = 1`],
 ["b",`from class: floor 57 m, H = 4 m, front cut-off 6 m, back 10 m`],
-["b",`back: α = 5.7, λ = 3.39: φ_E = 0.365, φ_D = 0.25, so 1.46 and 1.0 m are left · G_E = (4/10)/(π × 1.842) = 0.069`],
+["b",`back: α = 5.7, λ = 3.39: φ_E = 0.365, φ_D = 0.25, so 1.46 and 1.0 m are left
+G_E = (4/10)/(π × 1.842) = 0.069`],
 ["b",`front: α = 9.5, λ = 5.28: φ_D1 = 0.80, φ_C1 = 0.71, so 3.2 and 2.85 m`],
 ["v",`For a real weir you correct three things: the thickness of the floor, the cut-offs that disturb each other, and floors that slope.`],
 ["d",`What happens if there is no cut-off at the end at all?`],
@@ -817,20 +865,26 @@ NAGAR.lesson(11,10,[
 ["v",`Masonry is weak in tension, so it cracks there. Water at full pressure enters the crack and pushes up over a larger area. Then the force moves further out, and the crack gets longer. It can continue until the dam goes. So in design we allow no tension at the heel.`],
 ["s",`damfails`,`Four ways in which a gravity dam can fail. The movements are drawn much larger than they are.`],
 ["v",`In numbers, with ΣV the sum of all upright forces, ΣH the sideways ones, and e the distance of their crossing point from the middle:`],
-["b",`sliding: μ ΣV/ΣH, at least 1 · with the grip of the rock: (μ ΣV + B q)/ΣH, at least 3 to 4`],
+["b",`sliding: μ ΣV/ΣH, at least 1
+with the grip of the rock: (μ ΣV + B q)/ΣH, at least 3 to 4`],
 ["b",`tipping: holding moments/tipping moments, at least 1.5`],
-["b",`stress at the toe: (ΣV/B)(1 + 6e/B) · at the heel: (ΣV/B)(1 − 6e/B), not below zero, so e ≤ B/6`],
-["b",`along the slanted face it's larger: σ₁ = σ_toe sec²α − p tan²α · shear: τ = (σ_toe − p) tan α`],
+["b",`stress at the toe: (ΣV/B)(1 + 6e/B)
+at the heel: (ΣV/B)(1 − 6e/B), not below zero, so e ≤ B/6`],
+["b",`along the slanted face it's larger: σ₁ = σ_toe sec²α − p tan²α
+shear: τ = (σ_toe − p) tan α`],
 ["v",`α is the angle of the back face to the upright, p the water pressure at the toe. One whole dam from class: 84 m high, 80 m of water, base 56 m, top 6 m, 6 m of water at the toe, drains 8 m from the heel, concrete 23.5 kN/m³.`],
-["b",`ΣV = 43 000 kN for each metre · the forces meet the base 18.1 m from the toe, so e = 28 − 18.1 = 9.9 m`],
+["b",`ΣV = 43 000 kN for each metre
+the forces meet the base 18.1 m from the toe, so e = 28 − 18.1 = 9.9 m`],
 ["b",`B/6 = 9.33 m. A little too far`],
-["b",`toe: (43 000/56)(1 + 6 × 9.93/56) = 1587 kN/m² · heel: −49 kN/m², a small pull`],
+["b",`toe: (43 000/56)(1 + 6 × 9.93/56) = 1587 kN/m²
+heel: −49 kN/m², a small pull`],
 ["b",`tan α = 50/75: σ₁ = 1587 × 1.444 − 58.9 × 0.444 = 2266 kN/m²`],
 ["v",`When the lake is empty, a simple triangle is just the other way round: all the stress is at the heel, 2W/B, and nothing at the toe.`],
 ["h",`How wide must the base be?`],
 ["v",`Take the simplest shape, a triangle with its upright side facing the water. Let Sc be how many times heavier the masonry is than water, and c the share of the uplift that acts: 1 if the drains don't work at all, 0 if there is no uplift. Setting the force exactly at the edge of the middle third gives:`],
 ["b",`B = H/√(Sc − c)`],
-["b",`no uplift: 60/√2.4 = 38.7 m · full uplift: 60/√1.4 = 50.7 m`],
+["b",`no uplift: 60/√2.4 = 38.7 m
+full uplift: 60/√1.4 = 50.7 m`],
 ["d",`So with blocked drains, the same dam needs 12 m more at its base.`],
 ["v",`Yes. And this dam can't grow. If it was built for working drains, it has been less safe than its designers intended ever since they were blocked.`],
 ["d",`And sliding?`],
@@ -843,7 +897,8 @@ NAGAR.lesson(11,10,[
 ["v",`Not with the same stone. At the toe the stress grows with the height, and at some point the stone would be crushed. For this shape the limit is:`],
 ["b",`H = f/[γw(Sc + 1)] = 3000/(9.81 × 3.4) = 89.9 m`],
 ["v",`f is the stress you allow, here 3000 kN/m². A dam lower than this is called a low dam, and the simple triangle is enough. A higher one has to be made wider near the bottom than the triangle would be.`],
-["b",`largest stress in the triangle: γ_w H (S_c − c + 1) · shear at the toe: γ_w H √(S_c − c)`],
+["b",`largest stress in the triangle: γ_w H (S_c − c + 1)
+shear at the toe: γ_w H √(S_c − c)`],
 ["b",`from class: S_c = 2.5, no uplift, 3.87 N/mm² allowed: H = 3870/(9.81 × 3.5) = 113 m`],
 ["v",`The formula above, with S_c + 1, leaves out the uplift. That's the safe side for the stress.`],
 ["h",`What should be done here?`],
@@ -852,7 +907,8 @@ NAGAR.lesson(11,10,[
 ["v",`Then the spillway, which is the part that lets flood water pass. Water has gone over the top twice. It falls on the ground at the toe and digs it away. The spillway must be made large enough for the floods we get now. And then the wet line: grout it, and watch whether the leak gets bigger.`],
 ["h",`Which spillway fits, and what kills the energy below it?`],
 ["g",FIG.spill1110,`An ogee spillway has the shape of the falling water.`],
-["b",`its curve below the crest: x^1.85 = 2 H_d^0.85 y · flow: Q = C L H^1.5, C about 2.2`],
+["b",`its curve below the crest: x^1.85 = 2 H_d^0.85 y
+flow: Q = C L H^1.5, C about 2.2`],
 ["t",`<table><caption>Spillways</caption><thead><tr><th>Kind</th><th>Where</th></tr></thead><tbody><tr><td>Straight drop</td><td>low dams, thin arch dams</td></tr><tr><td>Ogee</td><td>gravity dams, the usual one</td></tr><tr><td>Chute</td><td>beside an earth dam, on the hill</td></tr><tr><td>Side channel</td><td>narrow valley, the water turns by 90°</td></tr><tr><td>Shaft (morning glory)</td><td>a funnel in the lake, where there's no other room</td></tr><tr><td>Siphon</td><td>small space, starts by itself, but noisy and easily blocked</td></tr></tbody></table>`],
 ["v",`Below it you want a hydraulic jump. Compare the depth that the jump needs with the depth that the river has, for all floods:`],
 ["t",`<table><caption>What to build</caption><thead><tr><th>River compared with the jump</th><th>Build</th></tr></thead><tbody><tr><td>always just as deep</td><td>level concrete floor</td></tr><tr><td>always too shallow</td><td>stilling basin, deeper floor with a sill</td></tr><tr><td>much too shallow, good rock</td><td>ski jump that throws the water far away</td></tr><tr><td>always too deep</td><td>sloping floor, or a roller bucket below water</td></tr><tr><td>sometimes too deep, sometimes not</td><td>floor that's partly sloping, with blocks</td></tr></tbody></table>`],

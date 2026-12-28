@@ -89,18 +89,18 @@ feeling:`<p>Push a tray of chapatis diagonally across a table: they slide a litt
 voice:{who:"The slanting crack speaks",text:`<p>You drew your squares straight, with the beam. I don't follow your squares. I opened where the pull was greatest, and near the support that pull leans at about forty-five degrees, because there shear is strong and bending is weak. Put stirrups across my path and I will stay closed.</p>`},
 theory:`<h4>Stress on an inclined plane</h4>
 <p>For plane stress (σ<sub>x</sub>, σ<sub>y</sub>, τ<sub>xy</sub>), on a plane whose normal makes θ with x (anticlockwise positive):</p>
-<div class="eq">σ<sub>θ</sub> = (σ<sub>x</sub> + σ<sub>y</sub>)/2 + (σ<sub>x</sub> − σ<sub>y</sub>)/2 · cos 2θ + τ<sub>xy</sub> sin 2θ</div>
-<div class="eq">τ<sub>θ</sub> = −(σ<sub>x</sub> − σ<sub>y</sub>)/2 · sin 2θ + τ<sub>xy</sub> cos 2θ</div>
+<div class="eq">σ<sub>θ</sub> = (σ<sub>x</sub> + σ<sub>y</sub>)/2 + ½(σ<sub>x</sub> − σ<sub>y</sub>) cos 2θ + τ<sub>xy</sub> sin 2θ</div>
+<div class="eq">τ<sub>θ</sub> = −½(σ<sub>x</sub> − σ<sub>y</sub>) sin 2θ + τ<sub>xy</sub> cos 2θ</div>
 <p>σ<sub>θ</sub> + σ<sub>θ+90°</sub> = σ<sub>x</sub> + σ<sub>y</sub>: the sum of normal stresses on perpendicular planes is invariant.</p>
 <h4>Principal stresses and maximum shear</h4>
-<div class="eq">σ<sub>1,2</sub> = (σ<sub>x</sub> + σ<sub>y</sub>)/2 ± √[((σ<sub>x</sub> − σ<sub>y</sub>)/2)² + τ<sub>xy</sub>²] <span>·</span> tan 2θ<sub>p</sub> = 2τ<sub>xy</sub>/(σ<sub>x</sub> − σ<sub>y</sub>)</div>
+<div class="eq">σ<sub>1,2</sub> = (σ<sub>x</sub> + σ<sub>y</sub>)/2 ± √[((σ<sub>x</sub> − σ<sub>y</sub>)/2)² + τ<sub>xy</sub>²]<br>tan 2θ<sub>p</sub> = 2τ<sub>xy</sub>/(σ<sub>x</sub> − σ<sub>y</sub>)</div>
 <ul class="plain"><li>No shear on principal planes; they are 90° apart.</li>
 <li>In-plane τ<sub>max</sub> = (σ₁ − σ₂)/2 = radius of Mohr's circle, on planes at 45° to the principal planes, carrying normal stress (σ₁ + σ₂)/2.</li>
 <li>Absolute maximum shear (3-D): (σ<sub>max</sub> − σ<sub>min</sub>)/2 counting σ₃ = 0 for plane stress. If σ₁ and σ₂ have the same sign, it is σ₁/2, not (σ₁ − σ₂)/2.</li></ul>
 <h4>Mohr's circle</h4>
 <p>Plot X(σ<sub>x</sub>, τ<sub>xy</sub>) and Y(σ<sub>y</sub>, −τ<sub>xy</sub>). The line XY is a diameter; centre C = (σ<sub>x</sub> + σ<sub>y</sub>)/2, radius R = √[((σ<sub>x</sub> − σ<sub>y</sub>)/2)² + τ²]. A rotation θ of the plane is a rotation 2θ round the circle. Special cases: uniaxial σ — circle through the origin (tangent to the τ axis), τ<sub>max</sub> = σ/2; pure shear τ — centre at the origin, σ₁ = −σ₂ = τ; equal biaxial — the circle is a point, no shear on any plane.</p>
 <h4>Strain transformation and rosettes</h4>
-<p>Replace σ by ε and τ by γ/2: ε<sub>θ</sub> = (ε<sub>x</sub> + ε<sub>y</sub>)/2 + (ε<sub>x</sub> − ε<sub>y</sub>)/2 · cos 2θ + (γ<sub>xy</sub>/2) sin 2θ. A strain gauge measures only normal strain, so three gauges are used:</p>
+<p>Replace σ by ε and τ by γ/2: ε<sub>θ</sub> = (ε<sub>x</sub> + ε<sub>y</sub>)/2 + ½(ε<sub>x</sub> − ε<sub>y</sub>) cos 2θ + (γ<sub>xy</sub>/2) sin 2θ. A strain gauge measures only normal strain, so three gauges are used:</p>
 <ul class="plain"><li><b>0–45–90 rosette:</b> ε<sub>x</sub> = ε₀, ε<sub>y</sub> = ε₉₀, γ<sub>xy</sub> = 2ε₄₅ − ε₀ − ε₉₀.</li>
 <li><b>0–60–120 (delta) rosette:</b> ε<sub>x</sub> = ε₀, ε<sub>y</sub> = [2(ε₆₀ + ε₁₂₀) − ε₀]/3, γ<sub>xy</sub> = 2(ε₆₀ − ε₁₂₀)/√3.</li>
 <li>Principal stresses from principal strains (plane stress): σ₁ = E(ε₁ + με₂)/(1 − μ²), σ₂ = E(ε₂ + με₁)/(1 − μ²).</li></ul>

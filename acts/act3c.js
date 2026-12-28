@@ -13,7 +13,7 @@ talk:[
 feeling:`<p>Soil fails by sliding, not by crushing. Along any plane, the soil resists with friction (which grows with the effective normal stress pressing the grains together) and, in clays, cohesion (a grip that does not depend on pressure). Mohr–Coulomb puts both in one line: τ = c′ + σ′ tan φ′. A soil fails when any plane in it reaches that line.</p>`,
 voice:{who:"The trench wall speaks",text:`<p>My grip held my own weight to four metres. They kept digging. At five I could not hold myself any longer, and I slid along a curve, the way all soil gives way: not crushed, but sheared.</p>`},
 theory:`<h4>Mohr–Coulomb</h4>
-<div class="eq">τ<sub>f</sub> = c′ + σ′ tan φ′ <span>·</span> σ′₁ = σ′₃ tan²(45° + φ′/2) + 2c′ tan(45° + φ′/2) <span>·</span> failure plane at 45° + φ′/2 to the major principal plane</div>
+<div class="eq">τ<sub>f</sub> = c′ + σ′ tan φ′<br>σ′₁ = σ′₃ tan²(45° + φ′/2) + 2c′ tan(45° + φ′/2)<br>failure plane at 45° + φ′/2 to the major principal plane</div>
 <h4>Tests</h4>
 <ul class="plain"><li><b>Direct shear</b>: forced failure plane; easy for sands; drainage not controlled.</li>
 <li><b>Triaxial</b>: UU (undrained throughout; φ<sub>u</sub> = 0 for saturated clay, gives c<sub>u</sub>), CU (consolidated, then sheared undrained; pore pressure measured gives c′, φ′), CD (drained; slow; gives c′, φ′ directly).</li>
@@ -69,7 +69,7 @@ theory:`<h4>Planning (IS 1892:2021)</h4>
 <h4>Methods</h4>
 <p>Trial pits (shallow, visual); auger boring; shell and auger; rotary boring; percussion drilling (IS 1892:2021 deleted wash boring and mud-rotary boring from its list). Core drilling in rock (core recovery, RQD).</p>
 <h4>Sampling</h4>
-<div class="eq">Area ratio A<sub>r</sub> = (D<sub>w</sub>² − D<sub>c</sub>²)/D<sub>c</sub>² × 100 <span>·</span> inside clearance (D<sub>s</sub> − D<sub>c</sub>)/D<sub>c</sub> <span>·</span> outside clearance (D<sub>w</sub> − D<sub>t</sub>)/D<sub>t</sub></div>
+<div class="eq">Area ratio A<sub>r</sub> = (D<sub>w</sub>² − D<sub>c</sub>²)/D<sub>c</sub>² × 100<br>inside clearance (D<sub>s</sub> − D<sub>c</sub>)/D<sub>c</sub><br>outside clearance (D<sub>w</sub> − D<sub>t</sub>)/D<sub>t</sub></div>
 <p>IS 1892 advises an area ratio "not greater than about 20 percent for stiff formations; for soft sensitive clays an area ratio of 10 percent or less should be preferred". Thin-walled (Shelby) tubes for undisturbed samples; split spoon (SPT) for disturbed samples.</p>
 <h4>In-situ tests</h4>
 <ul class="plain"><li><b>SPT</b>: blows for the last 300 mm of 450 mm penetration with a 63.5 kg hammer falling 750 mm. Corrections (as in PW): overburden (for sands), and dilatancy for saturated fine sands with N &gt; 15: N′ = 15 + (N − 15)/2.</li>

@@ -87,7 +87,7 @@ theory:`<h4>Compound beams (Gerber beams)</h4>
 <li>Draw the BMD on the tension side (the usual frame convention), so the sense of bending is visible without a sign.</li></ul>
 <h4>Three-hinged frames and arches</h4>
 <p>Two supports (4 reactions) plus a crown hinge (M = 0) give 4 equations: determinate. For a symmetric three-hinged frame with a UDL w over span L and rise h (hinge at mid-span):</p>
-<div class="eq">V = wL/2 <span>·</span> H = wL²/(8h)</div>
+<div class="eq">V = wL/2<br>H = wL²/(8h)</div>
 <p>The moment at any section is the simply supported moment minus H × (height of the section): M = M<sub>0</sub> − Hy. A parabolic three-hinged arch under a UDL has M = 0 everywhere (6.8).</p>
 <h4>Trusses</h4>
 <p>Determinate trusses by joints and sections (1.6); their deflection by the unit-load method (6.3).</p>
@@ -141,7 +141,7 @@ theory:`<h4>Strain energy</h4>
 <h4>Castigliano's theorems</h4>
 <p><b>Second theorem</b> (the one used for deflections): δ<sub>i</sub> = ∂U/∂P<sub>i</sub> and θ<sub>i</sub> = ∂U/∂M<sub>i</sub>, where U is written in terms of the loads. <b>First theorem</b>: P<sub>i</sub> = ∂U/∂δ<sub>i</sub>, with U written in terms of displacements. Where there is no load at the point, add a dummy load and set it to zero after differentiating. For redundants, ∂U/∂R = 0 (the least-work principle, 6.4).</p>
 <h4>Unit-load method (virtual work)</h4>
-<div class="eq">δ = Σ N n L/AE <span>(trusses)</span> · δ = ∫ M m dx/EI <span>(beams, frames)</span></div>
+<div class="eq">δ = Σ N n L/AE <span>(trusses)</span><br>δ = ∫ M m dx/EI <span>(beams, frames)</span></div>
 <p>N, M: forces from the real loads; n, m: forces from a unit load at the point, in the direction of the required displacement (a unit couple for a rotation). Tabulate member by member.</p>
 <h4>Maxwell–Betti reciprocal theorem</h4>
 <p>The work done by load system A through the displacements caused by system B equals the work of B through the displacements of A. Maxwell's special case: δ<sub>ij</sub> = δ<sub>ji</sub>: the deflection at i due to a unit load at j equals the deflection at j due to a unit load at i. This is why flexibility matrices are symmetric and why influence lines can be drawn as deflected shapes (Müller-Breslau, 6.7).</p>

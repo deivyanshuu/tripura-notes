@@ -45,7 +45,7 @@ N.sim("rail",el=>N.mkSim(el,{cap:"A steel railing between two posts, with a gap 
  const x0=40,x1=W-40,y=H*.45,bw=(x1-x0-20),grow=Math.min(fr,gap)/3*14,bow=pr?Math.min(28,pr*14):0;
  let g=`<rect x="${x0-18}" y="${y-60}" width="18" height="120" fill="var(--paper)" stroke="var(--ink)"/><rect x="${x1}" y="${y-60}" width="18" height="120" fill="var(--paper)" stroke="var(--ink)"/>`;
  g+=`<path d="M${x0} ${y} Q${x0+(bw+grow)/2} ${y-bow*2} ${x0+bw+grow} ${y}" fill="none" stroke="${pr?"var(--red)":"var(--ink)"}" stroke-width="6" stroke-linecap="butt"/>`;
- g+=T(x0+4,y+80,`L = 3 m · α = 12 × 10⁻⁶ /°C · E = 200 GPa`)+T(x1-6,y-70,`gap left ${f(Math.max(0,gap-fr),2)} mm`,'text-anchor="end"');
+ g+=T(x0+4,y+80,`L = 3 m, α = 12 × 10⁻⁶ /°C, E = 200 GPa`)+T(x1-6,y-70,`gap left ${f(Math.max(0,gap-fr),2)} mm`,'text-anchor="end"');
  a.svg.innerHTML=g;}));
 
 /* 5.3 beam with overhang: UDL over all, point load anywhere */

@@ -174,7 +174,8 @@ NAGAR.lesson(3,2,[
 ["b",`PI of the A-line = 0.73 (wL − 20)`],
 ["g",FIG.achart,`The plasticity chart used in IS 1498. The road's soil is the red dot.`],
 ["v",`For the soil of the road, the liquid limit is 45 and the plastic limit 22.`],
-["b",`PI = 45 − 22 = 23 · A-line: 0.73 × (45 − 20) = 18.25`],
+["b",`PI = 45 − 22 = 23
+A-line: 0.73 × (45 − 20) = 18.25`],
 ["d",`23 is above 18.25, so it's clay. And the liquid limit lies between 35 and 50, so it's of medium plasticity. The name is CI.`],
 ["v",`Yes. And clays whose liquid limit is over 50 are called CH. Never put those in an embankment without treatment.`],
 ["d",`Are there soils that this chart can't handle?`],
@@ -311,7 +312,9 @@ NAGAR.lesson(3,4,[
 ["d",`Can I measure σ′ with an instrument?`],
 ["v",`No. You can measure σ with a pressure cell and u with a piezometer, a thin tube in which the water rises to the height u/γ_w. σ′ is only their difference. It isn't the real stress at the points where grains touch either. Those points are only 2 or 3 % of the area, and the stress there is enormous.`],
 ["v",`Let's calculate it at 12 m. The water table is at 4 m. Above it the soil weighs 17 kN/m³, and below it 20.`],
-["b",`σ = 4 × 17 + 8 × 20 = 228 kPa · u = 8 × 9.81 = 78.5 kPa · σ′ = 228 − 78.5 = 149.5 kPa`],
+["b",`σ = 4 × 17 + 8 × 20 = 228 kPa
+u = 8 × 9.81 = 78.5 kPa
+σ′ = 228 − 78.5 = 149.5 kPa`],
 ["g",FIG.effstress,`Total stress, water pressure, and what is left for the grains.`],
 ["d",`What happens if the river floods the field and stands 2 m deep over it?`],
 ["v",`Think. How much does σ grow?`],
@@ -421,7 +424,8 @@ NAGAR.lesson(3,5,[
 ["v",`Because the amount isn't the danger. Look at where the boxes are smallest.`],
 ["d",`Right at the end of the floor. In a small box, the same step of head is lost over a shorter distance. So there the slope is steepest!`],
 ["v",`And that is exactly where the sand is trembling. Each step loses 6/12 = 0.5 m. The last box is 1 m long.`],
-["b",`exit gradient = 0.5/1.0 = 0.5 · safety = 1.0/0.5 = 2`],
+["b",`exit gradient = 0.5/1.0 = 0.5
+safety = 1.0/0.5 = 2`],
 ["d",`Yesterday you said that it should be 4 or more.`],
 ["v",`Yes. 2 sounds safe, but one loose spot in the ground is enough to use it up.`],
 ["v",`Many books, and your class notes, ask for 6 at the exit. If a grain is washed out there, the way gets shorter and the slope steeper, and the next grain follows. A tunnel eats its way back under the weir. That's called piping.`],
@@ -448,7 +452,8 @@ NAGAR.lesson(3,5,[
 ["h",`Does it still work if the soil has layers?`],
 ["d",`Most ground lets water through more easily sideways. Are the boxes still square then?`],
 ["v",`No, the rule of right angles fails. But there's a trick. Draw the cross-section narrower, by the factor √(kz/kx). On this squeezed drawing the boxes are square again.`],
-["b",`√(1/9) = 1/3 · k′ = √(kx kz) = √(9 × 1) × 10⁻⁶ = 3 × 10⁻⁶ m/s`],
+["b",`√(1/9) = 1/3
+k′ = √(kx kz) = √(9 × 1) × 10⁻⁶ = 3 × 10⁻⁶ m/s`],
 ["v",`And if water passes from one soil into another, it changes its direction, like light in glass. The angles are measured from the line at right angles to the border:`],
 ["b",`tan α₁/tan α₂ = k₁/k₂`],
 ["b",`k₂ four times k₁, α₁ = 30°: tan α₂ = 4 × 0.577 = 2.31, α₂ = 66.6°`],
@@ -476,7 +481,8 @@ NAGAR.lesson(3,6,[
 ["d",`If I put a heavy stone on soft ground, how far away could someone feel it?`],
 ["v",`Joseph Boussinesq solved this in 1885, for one load on a point of the surface. Directly under it, the added stress is:`],
 ["b",`σz = 3Q/(2π z²)`],
-["b",`2 m below 500 kN: 59.7 kPa · 4 m below: 14.9 kPa`],
+["b",`2 m below 500 kN: 59.7 kPa
+4 m below: 14.9 kPa`],
 ["d",`At twice the depth there's only a quarter. Is that because it spreads over an area, and the area grows with the square?`],
 ["v",`Yes. And to the side it becomes less too. If you go down 2 m and 1 m to the side, it is:`],
 ["b",`59.7 × [1 + (1/2)²]^(−5/2) = 59.7 × 0.572 = 34.2 kPa`],
@@ -588,7 +594,8 @@ NAGAR.lesson(3,7,[
 ["v",`That depends on how quickly water can leave the clay, cv, and on how far it has to go, d.`],
 ["b",`t = Tv d²/cv`],
 ["v",`Tv is a number that depends on how much of the sinking you want. It is 0.197 for half and 0.848 for 90 %. Here the water can only go up, because there's rock below. So d is the whole 4 m. cv is 1.5 m² a year.`],
-["b",`half of it: 0.197 × 16/1.5 = 2.1 years · 90 % of it: 0.848 × 16/1.5 = 9.0 years`],
+["b",`half of it: 0.197 × 16/1.5 = 2.1 years
+90 % of it: 0.848 × 16/1.5 = 9.0 years`],
 ["s",`sponge`,`A pot with a spring, and then the clay under the school. Then put sand below the clay.`],
 ["g",FIG.consol,`The school's sinking over the years. With sand below the clay as well, it would have been over much sooner.`],
 ["d",`If the clay were twice as thick, it would take four times as long, because d is squared.`],
@@ -672,7 +679,8 @@ NAGAR.lesson(3,8,[
 ["v",`It's quick and cheap. But the soil has to break at the height of the gap, the water can leave as it likes, and the stress isn't even. So it's for sand and gravel, and for clay only if you pull very slowly.`],
 ["v",`Take a cylinder of soil and wrap it in a thin rubber skin. Put it in water under pressure, which squeezes it from all sides with σ₃. Then press on the top until it fails. This is the triaxial test.`],
 ["v",`A sand was tested with a cell pressure of 380 kPa. It failed when the extra push on top was 570. The water in it had 100.`],
-["b",`σ′₃ = 380 − 100 = 280 · σ′₁ = 380 + 570 − 100 = 850`],
+["b",`σ′₃ = 380 − 100 = 280
+σ′₁ = 380 + 570 − 100 = 850`],
 ["b",`sin φ′ = (850 − 280)/(850 + 280) = 570/1130 = 0.504 → φ′ = 30.3°`],
 ["g",FIG.mohr,`The same test as a circle. The line that touches it is the limit for this sand.`],
 ["d",`What does the circle show?`],

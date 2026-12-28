@@ -26,7 +26,7 @@ theory:`<h4>Direct load plus bending</h4>
 <p>Uses: retaining walls and gravity dams (resultant within the middle third, Acts 7 and 11), masonry piers, footings under moment (no uplift at the heel), chimneys under wind.</p>
 <h4>Bending with torsion (shafts)</h4>
 <p>A shaft with moment M and torque T has σ = 32M/πd³ and τ = 16T/πd³ at its surface. Combining them (5.6, 5.7):</p>
-<div class="eq">M<sub>e</sub> = ½[M + √(M² + T²)] <span>(max principal stress)</span> · T<sub>e</sub> = √(M² + T²) <span>(max shear stress)</span> · √(M² + 0.75T²) <span>(von Mises, as an equivalent moment)</span></div>
+<div class="eq">M<sub>e</sub> = ½[M + √(M² + T²)] <span>(max principal stress)</span><br>T<sub>e</sub> = √(M² + T²) <span>(max shear stress)</span><br>√(M² + 0.75T²) <span>(von Mises, as an equivalent moment)</span></div>
 <p class="trap"><b>Exam traps.</b> For a rectangle the kern is a rhombus, not a rectangle: its diagonals are b/3 and d/3. "Middle third" applies to one axis at a time. For a circle it is d/4 in diameter (middle quarter), not d/3. Z for the eccentricity direction must use the dimension in that direction.</p>`,
 deriv:[
 {t:"Middle third for a rectangle",open:true,
@@ -79,7 +79,7 @@ feeling:`<p>A strong friend who wobbles is still a poor support. A beam's sag is
 <p>The bent shape of a beam is its <em>elastic curve</em>. Its curvature at every point is the bending moment there divided by EI, so a beam bends most where the moment is largest, and a stiffer section (larger EI) bends less everywhere.</p>`,
 voice:{who:"The partition wall speaks",text:`<p>I was built straight and stiff, to stand on a beam that would not move. The beam above me sagged a little every year. It never broke, and it never told me. I cannot bend, so I cracked, in a curve that is the shape of its sag.</p>`},
 theory:`<h4>The elastic curve</h4>
-<div class="eq">EI d²y/dx² = M(x) <span>·</span> slope θ = dy/dx <span>·</span> EI d³y/dx³ = V, EI d⁴y/dx⁴ = −w</div>
+<div class="eq">EI d²y/dx² = M(x)<br>slope θ = dy/dx<br>EI d³y/dx³ = V, EI d⁴y/dx⁴ = −w</div>
 <p>Sign convention as in 5.3 (sagging M positive, y upward); deflections downward come out negative. Small slopes are assumed (dy/dx)² ≪ 1.</p>
 <h4>Methods</h4>
 <ul class="plain"><li><b>Double integration:</b> integrate M/EI twice; two constants from the boundary conditions (y = 0 at supports; θ = 0 at a fixed end or at a point of symmetry).</li>
@@ -101,7 +101,7 @@ theory:`<h4>The elastic curve</h4>
 <p class="trap"><b>Exam traps.</b> For a load off-centre the maximum deflection is not under the load; it is nearer mid-span. On a conjugate beam, a real fixed end becomes free. Use consistent units: kN with m and kN·m² for EI, or N with mm and N·mm².</p>`,
 deriv:[
 {t:"Central point load on a simply supported beam",open:true,
- steps:["For 0 ≤ x ≤ L/2: M = Wx/2. EI y″ = Wx/2.","EI y′ = Wx²/4 + C₁; symmetry gives y′ = 0 at x = L/2 ⇒ C₁ = −WL²/16.","EI y = Wx³/12 − WL²x/16 + C₂; y(0) = 0 ⇒ C₂ = 0.","At x = L/2: EI y = WL³/96 − WL³/32 = −WL³/48."],res:"δ = WL³/48EI; end slope WL²/16EI",check:"N·mm³/(N/mm² · mm⁴) = mm."},
+ steps:["For 0 ≤ x ≤ L/2: M = Wx/2. EI y″ = Wx/2.","EI y′ = Wx²/4 + C₁; symmetry gives y′ = 0 at x = L/2 ⇒ C₁ = −WL²/16.","EI y = Wx³/12 − WL²x/16 + C₂; y(0) = 0 ⇒ C₂ = 0.","At x = L/2: EI y = WL³/96 − WL³/32 = −WL³/48."],res:"δ = WL³/48EI; end slope WL²/16EI",check:"N·mm³/(N/mm² × mm⁴) = mm."},
 {t:"Cantilever with a UDL",
  steps:["From the free end, M(x) = −wx²/2 (hogging). Measure x from the free end; at the fixed end x = L, y = 0 and y′ = 0.","EI y′ = −wx³/6 + C₁; y′(L) = 0 ⇒ C₁ = wL³/6.","EI y = −wx⁴/24 + wL³x/6 + C₂; y(L) = 0 ⇒ C₂ = −wL⁴/8.","At the free end (x = 0): EI y = −wL⁴/8; slope EI y′ = wL³/6."],res:"δ = wL⁴/8EI; θ = wL³/6EI"},
 {t:"Moment-area: cantilever with an end load",

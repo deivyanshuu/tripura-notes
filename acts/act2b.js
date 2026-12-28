@@ -52,7 +52,7 @@ talk:[
 feeling:`<p>Photogrammetry measures from photographs: a vertical air photo's scale is f/(H − h), varying with terrain height; objects above the datum are displaced radially outward (relief displacement), which, seen in stereo pairs, gives heights. Remote sensing records reflected and emitted radiation in many bands from aircraft and satellites. GNSS fixes position by ranging to satellites.</p>`,
 voice:{who:"The satellite speaks",text:`<p>I passed over Tripura every few days for thirty years. I saw the ponds filled, the hills stripped, the river narrowed. Ask me, and I will show you what you did, and where to begin undoing it.</p>`},
 theory:`<h4>Photogrammetry</h4>
-<div class="eq">Scale S = f/(H − h) · relief displacement d = rh/H (r radial distance of the image from the principal point, h height of the object, H flying height above its base)</div>
+<div class="eq">Scale S = f/(H − h)<br>relief displacement d = rh/H (r radial distance of the image from the principal point, h height of the object, H flying height above its base)</div>
 <p>Flight planning: longitudinal overlap about 60 %, side overlap about 30 %; ground covered per photo L(1 − p<sub>l</sub>) × W(1 − p<sub>w</sub>); number of photographs ≈ area/net ground per photo. Stereoscopy and parallax bar: height differences from parallax differences. Tilted photographs; orthophotos.</p>
 <h4>Remote sensing</h4>
 <p>EM spectrum (visible, near and thermal infrared, microwave); passive (optical, thermal) and active (radar, LiDAR) sensors; resolutions: spatial, spectral, radiometric, temporal; platforms (aircraft, drones, satellites; Indian IRS, Cartosat, Resourcesat); applications: land use, floods, crops, urban growth; GIS for layering data.</p>
@@ -92,7 +92,7 @@ talk:[
 feeling:`<p>A simple circular curve joins two straights meeting at the point of intersection with deflection angle Δ. Its elements (tangent length, curve length, external distance, mid-ordinate, long chord) follow from R and Δ. It is set out by offsets from the tangents or chords, or by deflection angles from the tangent point (Rankine's method). Transitions and vertical curves are set out similarly.</p>`,
 voice:{who:"The curve speaks",text:`<p>I was drawn by a hand and a guess. My radius shrinks where you least expect it. Set me with angles and chords, and I will bend the same all the way round.</p>`},
 theory:`<h4>Simple curve elements</h4>
-<div class="eq">T = R tan(Δ/2) · L = πRΔ/180 · E = R[sec(Δ/2) − 1] · M = R[1 − cos(Δ/2)] · long chord = 2R sin(Δ/2)</div>
+<div class="eq">T = R tan(Δ/2)<br>L = πRΔ/180<br>E = R[sec(Δ/2) − 1]<br>M = R[1 − cos(Δ/2)]<br>long chord = 2R sin(Δ/2)</div>
 <p>Degree of curve: angle subtended by a 30 m (or 20 m) chord or arc; R ≈ 1719/D (30 m arc) or 1146/D (20 m). Chainages: PC = PI − T; PT = PC + L.</p>
 <h4>Setting out</h4>
 <p>Linear methods: offsets from the long chord, from tangents (radial or perpendicular), successive bisection, from chords produced. Angular: Rankine's deflection angles δ = 1718.9c/R minutes (c chord length), cumulative; two-theodolite method; total station coordinates.</p>

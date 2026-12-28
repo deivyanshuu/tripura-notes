@@ -108,7 +108,7 @@ voice:{who:"The stream speaks",text:`<p>I am strong for four months and thin for
 theory:`<h4>Classification and components</h4>
 <p>By head (low &lt; 30 m, medium 30–300 m, high &gt; 300 m: Kaplan, Francis, Pelton), by load (base, peak), by storage (run-of-river, with pondage, storage, pumped storage). Components: dam or weir, intake with trash rack, conveyance (canal, tunnel), forebay or surge tank, penstock, powerhouse, draft tube, tailrace.</p>
 <h4>Power and factors</h4>
-<div class="eq">P = ηρgQH · load factor = average load/peak load · capacity (plant) factor = average output/installed capacity · utilisation factor = peak load/installed capacity</div>
+<div class="eq">P = ηρgQH<br>load factor = average load/peak load<br>capacity (plant) factor = average output/installed capacity<br>utilisation factor = peak load/installed capacity</div>
 <p>Flow duration curve: flows plotted against the percentage of time they are equalled or exceeded; firm (primary) power from the flow available about 90–95 % of the time; secondary power from the rest.</p>
 <h4>Pondage and storage</h4>
 <p>Pondage holds water over a day or week to meet peaks from a steady river flow; storage carries water across seasons (11.6, mass curve).</p>

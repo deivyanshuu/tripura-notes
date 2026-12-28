@@ -15,7 +15,7 @@ voice:{who:"The printout speaks",text:`<p>I am exact to the sixth decimal. I am 
 theory:`<h4>Flexibility and stiffness</h4>
 <p><b>Flexibility</b> f<sub>ij</sub>: displacement at i due to a unit force at j (force method; unknowns are redundants). <b>Stiffness</b> k<sub>ij</sub>: force at i needed for a unit displacement at j with all other DOFs held (displacement method; unknowns are joint displacements). For the same coordinates, [k] = [f]⁻¹. Both are symmetric (Maxwell, 6.3); a stiffness matrix of a stable, supported structure is non-singular and positive definite.</p>
 <h4>Element stiffness</h4>
-<div class="eq">Truss bar (local): (AE/L)[1 −1; −1 1] <span>·</span> global, angle θ: (AE/L)[c² cs; cs s²] blocks</div>
+<div class="eq">Truss bar (local): (AE/L)[1 −1; −1 1]<br>global, angle θ: (AE/L)[c² cs; cs s²] blocks</div>
 <div class="eq">Beam (v₁, θ₁, v₂, θ₂): (EI/L³)[12 6L −12 6L; 6L 4L² −6L 2L²; −12 −6L 12 −6L; 6L 2L² −6L 4L²]</div>
 <p>Rotations only (no sway): [4EI/L 2EI/L; 2EI/L 4EI/L]: exactly the slope-deflection coefficients.</p>
 <h4>The direct stiffness method</h4>
@@ -129,7 +129,7 @@ theory:`<h4>Three-hinged arch</h4>
 <h4>Two-hinged arch</h4>
 <p>Indeterminate to one degree (H is the redundant). A temperature rise makes it try to lengthen; the abutments resist, changing H and inducing moments. A three-hinged arch takes temperature change without stress.</p>
 <h4>Cables</h4>
-<div class="eq">UDL w per horizontal metre, span L, sag d: H = wL²/8d · V = wL/2 · T<sub>max</sub> = √(H² + V²) · length ≈ L(1 + 8d²/3L²)</div>
+<div class="eq">UDL w per horizontal metre, span L, sag d: H = wL²/8d<br>V = wL/2<br>T<sub>max</sub> = √(H² + V²)<br>length ≈ L(1 + 8d²/3L²)</div>
 <p>Tension is least at the lowest point (= H) and greatest at the supports. For supports at different levels, measure the sag from the chord. Saddle and pulley supports change how the backstay shares the tension (a frictionless pulley keeps the same tension on both sides).</p>
 <p class="trap"><b>Exam traps.</b> In a parabolic three-hinged arch under a full UDL the moment is zero everywhere, not just at the crown. Cable tension is minimum at the lowest point, where the cable is horizontal. Halving the sag doubles H.</p>`,
 deriv:[
@@ -176,7 +176,7 @@ feeling:`<p>Push a child on a swing in time with its swing and a small push make
 <p>A building of several storeys has several natural frequencies, one for each way it can sway: the whole building swaying together, then the floors swaying against each other, and so on. Earthquakes excite them all.</p>`,
 voice:{who:"The mill floor speaks",text:`<p>I was built to carry the huller's weight, and I do. Nobody asked about its rhythm. When it runs at full speed it sings at almost my own note, and I cannot help answering. Give it soft feet, and I will be still.</p>`},
 theory:`<h4>Harmonic forcing of a single-degree system</h4>
-<div class="eq">mẍ + cẋ + kx = F₀ sin ωt · steady state x = (F₀/k) × DMF · DMF = 1/√[(1 − r²)² + (2ζr)²], r = ω/ω<sub>n</sub></div>
+<div class="eq">mẍ + cẋ + kx = F₀ sin ωt<br>steady state x = (F₀/k) × DMF<br>DMF = 1/√[(1 − r²)² + (2ζr)²], r = ω/ω<sub>n</sub></div>
 <ul class="plain"><li>r ≪ 1: DMF ≈ 1 (static). r = 1: DMF = 1/2ζ (resonance; 10 for 5 % damping). r ≫ 1: DMF → 0.</li>
 <li>Phase lag tan φ = 2ζr/(1 − r²): 90° at resonance.</li>
 <li>Half-power bandwidth: ζ ≈ (f₂ − f₁)/(2f<sub>n</sub>).</li>

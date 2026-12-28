@@ -131,7 +131,7 @@ theory:`<h4>Laboratory compaction</h4>
 <ul class="plain"><li><b>Standard (light) Proctor</b>: 1000 cm³ mould, 3 layers, 25 blows of a 2.6 kg rammer falling 310 mm (values as taught in PW; the IS 2720 Part 7 text is not on disk).</li>
 <li><b>Modified (heavy) Proctor</b>: 5 layers, 4.9 kg rammer, 450 mm drop: about 4.5 times the energy.</li>
 <li>Plot γ<sub>d</sub> against w: the peak gives MDD and OMC. More energy: higher MDD, lower OMC.</li></ul>
-<div class="eq">Zero-air-voids line γ<sub>d</sub> = Gγ<sub>w</sub>/(1 + wG) <span>·</span> any air voids n<sub>a</sub>: γ<sub>d</sub> = (1 − n<sub>a</sub>)Gγ<sub>w</sub>/(1 + wG)</div>
+<div class="eq">Zero-air-voids line γ<sub>d</sub> = Gγ<sub>w</sub>/(1 + wG)<br>any air voids n<sub>a</sub>: γ<sub>d</sub> = (1 − n<sub>a</sub>)Gγ<sub>w</sub>/(1 + wG)</div>
 <p>The compaction curve always lies below the ZAV line; it never reaches full saturation.</p>
 <h4>Soil type and structure</h4>
 <p>Well-graded coarse soils reach the highest MDD at the lowest OMC; heavy clays the lowest MDD at high OMC. Clays compacted dry of optimum have a flocculated structure (higher strength, more swell, more permeable); wet of optimum, a dispersed structure (less swell, more shrinkage, less permeable: used for clay cores).</p>
@@ -179,13 +179,13 @@ theory:`<h4>Effective stress (Terzaghi)</h4>
 <h4>Capillarity</h4>
 <p>Water rises above the water table in the fine pores: h<sub>c</sub> = 4T cos α/(γ<sub>w</sub>d) for a tube (empirically h<sub>c</sub> = C/(eD<sub>10</sub>)). In the capillary zone u is negative (water in tension), which increases σ′.</p>
 <h4>Permeability</h4>
-<div class="eq">Darcy: v = ki, q = kiA (laminar flow) <span>·</span> constant head k = QL/(Aht) <span>·</span> falling head k = 2.303(aL/At)log₁₀(h₁/h₂)</div>
+<div class="eq">Darcy: v = ki, q = kiA (laminar flow)<br>constant head k = QL/(Aht)<br>falling head k = 2.303(aL/At)log₁₀(h₁/h₂)</div>
 <ul class="plain"><li>Seepage velocity v<sub>s</sub> = v/n.</li><li>Factors: k ∝ D<sub>10</sub>² (Hazen k = CD<sub>10</sub>²), ∝ e³/(1 + e) (Kozeny–Carman), ∝ γ<sub>w</sub>/μ (fluid); entrapped air and organic matter reduce k.</li>
 <li>Typical k (m/s): gravel > 10⁻²; sand 10⁻²–10⁻⁵; silt 10⁻⁵–10⁻⁸; clay &lt; 10⁻⁹.</li>
 <li><b>Stratified soils</b>: horizontal k<sub>h</sub> = Σk<sub>i</sub>H<sub>i</sub>/ΣH<sub>i</sub> (always the larger); vertical k<sub>v</sub> = ΣH<sub>i</sub>/Σ(H<sub>i</sub>/k<sub>i</sub>).</li>
 <li>Field: pumping-out tests (Act 11).</li></ul>
 <h4>Upward flow and the quick condition</h4>
-<div class="eq">σ′ = z(γ′ − iγ<sub>w</sub>) <span>·</span> critical gradient i<sub>c</sub> = γ′/γ<sub>w</sub> = (G − 1)/(1 + e) ≈ 1</div>
+<div class="eq">σ′ = z(γ′ − iγ<sub>w</sub>)<br>critical gradient i<sub>c</sub> = γ′/γ<sub>w</sub> = (G − 1)/(1 + e) ≈ 1</div>
 <p class="trap"><b>Exam traps.</b> A pond's water level does not change σ′ below it. k<sub>h</sub> &gt; k<sub>v</sub> always for layered soils. Quicksand is a state of zero effective stress, not a soil type.</p>`,
 deriv:[
 {t:"Critical hydraulic gradient",open:true,

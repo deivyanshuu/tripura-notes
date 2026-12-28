@@ -159,7 +159,7 @@ voice:{who:"The tank on the hill speaks",text:`<p>I held the town's water for th
 theory:`<h4>Classification</h4>
 <p>By position (resting on ground, underground, elevated) and shape (circular, rectangular, Intze). Base joints: flexible (wall free to slide: pure hoop tension), rigid (wall fixed: hoop tension plus vertical bending near the base).</p>
 <h4>Circular tank, flexible base</h4>
-<div class="eq">Hoop tension at depth H: T = γ<sub>w</sub>HD/2 per unit height · A<sub>st</sub> = T/σ<sub>st</sub> · concrete check: T/[1000t + (m − 1)A<sub>st</sub>] ≤ σ<sub>ct</sub></div>
+<div class="eq">Hoop tension at depth H: T = γ<sub>w</sub>HD/2 per unit height<br>A<sub>st</sub> = T/σ<sub>st</sub><br>concrete check: T/[1000t + (m − 1)A<sub>st</sub>] ≤ σ<sub>ct</sub></div>
 <h4>Design values (IS 3370:2009)</h4>
 <p>Part 1, Table 1: reinforced concrete tanks need minimum M30, cement ≥ 320 kg/m³, w/c ≤ 0.45. Part 2, Tables 1 and 4 (working stress method): steel stress in HYSD bars 130 N/mm² (mild steel 115); concrete direct tension M25 1.3 and M30 1.5 N/mm², bending tension 1.8 and 2.0 N/mm². Minimum steel (cl. 8.1.1): 0.35 % of each surface zone with deformed bars, or 0.24 % if no dimension is over 15 m. Limit state design is also allowed, with cracks no wider than 0.2 mm (cl. 4.4.1.2).</p>
 <h4>Rectangular and Intze tanks; staging</h4>

@@ -15,7 +15,7 @@ voice:{who:"The aquifer speaks",text:`<p>I am a slow river under your feet. Each
 theory:`<h4>Aquifer properties</h4>
 <p>Porosity n = specific yield S<sub>y</sub> + specific retention S<sub>r</sub>. Storativity S (confined, small: 10⁻⁵–10⁻³; unconfined ≈ S<sub>y</sub>). Transmissivity T = Kb. Types: confined, unconfined, perched; aquiclude, aquitard, aquifuge. Artesian (flowing) wells where the piezometric surface is above ground.</p>
 <h4>Steady flow to wells</h4>
-<div class="eq">Confined (Thiem): Q = 2πKb(s<sub>1</sub> − s<sub>2</sub>)/ln(r<sub>2</sub>/r<sub>1</sub>) · Unconfined (Dupuit): Q = πK(h<sub>2</sub>² − h<sub>1</sub>²)/ln(r<sub>2</sub>/r<sub>1</sub>)</div>
+<div class="eq">Confined (Thiem): Q = 2πKb(s<sub>1</sub> − s<sub>2</sub>)/ln(r<sub>2</sub>/r<sub>1</sub>)<br>Unconfined (Dupuit): Q = πK(h<sub>2</sub>² − h<sub>1</sub>²)/ln(r<sub>2</sub>/r<sub>1</sub>)</div>
 <p>Radius of influence: Sichardt's R = 3000s√K (s at the well in m, K in m/s) is a rough empirical estimate for unconfined aquifers only. Don't use it for a confined aquifer, or to find K or s; take the R that is given. Specific capacity Q/s. Well losses (turbulent) add to aquifer drawdown.</p>
 <h4>Unsteady flow and tests</h4>
 <p>Theis: s = (Q/4πT)W(u), u = r²S/(4Tt); Jacob's approximation for small u: s = (2.303Q/4πT)log(2.25Tt/r²S). Open wells: recuperation test, K/A = (2.303/t)log(s<sub>1</sub>/s<sub>2</sub>), yield Q = (K/A)AH. Tube wells: strainer, slotted pipes, gravel pack, development. Recharge: check dams, percolation tanks, recharge wells, rooftop harvesting.</p>
@@ -101,7 +101,7 @@ voice:{who:"The salted field speaks",text:`<p>I asked for a drink, and was drown
 theory:`<h4>Methods and quality</h4>
 <p>Surface (flooding, border strip, check basin, furrow), sprinkler (efficiency about 70–80 %), drip (about 90 %), subsurface. Water quality: salinity (EC classes C1–C4), sodium hazard SAR = Na/√[(Ca + Mg)/2] (meq/L) (classes S1–S4), boron toxicity.</p>
 <h4>Soil–moisture–plant</h4>
-<div class="eq">Depth of water to refill: d<sub>w</sub> = (γ<sub>d</sub>/γ<sub>w</sub>)d(F<sub>c</sub> − m) · available water = (γ<sub>d</sub>/γ<sub>w</sub>)d(F<sub>c</sub> − w<sub>p</sub>) · frequency = readily available water/consumptive use per day</div>
+<div class="eq">Depth of water to refill: d<sub>w</sub> = (γ<sub>d</sub>/γ<sub>w</sub>)d(F<sub>c</sub> − m)<br>available water = (γ<sub>d</sub>/γ<sub>w</sub>)d(F<sub>c</sub> − w<sub>p</sub>)<br>frequency = readily available water/consumptive use per day</div>
 <h4>Crop water requirement</h4>
 <ul class="plain"><li>Duty D (ha/cumec), delta Δ (depth), base period B (days): Δ = 8.64B/D (m with B in days, D in ha/cumec).</li>
 <li>Kor period and kor depth: the critical first watering after sowing.</li>
@@ -146,7 +146,7 @@ voice:{who:"The earthen canal speaks",text:`<p>I carry the river to the fields, 
 theory:`<h4>Kennedy (1895)</h4>
 <p>Critical (non-silting, non-scouring) velocity V<sub>0</sub> = 0.55mD<sup>0.64</sup> (m critical velocity ratio, D depth); design by trial with Kutter's/Manning's equation for the slope.</p>
 <h4>Lacey's regime theory</h4>
-<div class="eq">f = 1.76√d<sub>mm</sub> · V = (Qf²/140)<sup>1/6</sup> · A = Q/V · R = 2.5V²/f · P = 4.75√Q · S = f<sup>5/3</sup>/(3340Q<sup>1/6</sup>)</div>
+<div class="eq">f = 1.76√d<sub>mm</sub><br>V = (Qf²/140)<sup>1/6</sup><br>A = Q/V<br>R = 2.5V²/f<br>P = 4.75√Q<br>S = f<sup>5/3</sup>/(3340Q<sup>1/6</sup>)</div>
 <p>Initial vs final regime; true regime rarely achieved in practice.</p>
 <h4>Lining</h4>
 <p>Types: concrete (cast in situ, precast tiles), brick, stone, asphalt, soil-cement, geomembranes. Benefits: seepage reduction, waterlogging prevention, higher velocity (smaller section), lower maintenance. Economics: savings in water vs cost; design sections (triangular with rounded bottom for small, trapezoidal for larger flows).</p>

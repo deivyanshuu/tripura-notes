@@ -63,7 +63,7 @@ theory:`<h4>Sight distances (IRC values as in PW notes)</h4>
 <li>OSD (two-way) = d<sub>1</sub> + d<sub>2</sub> + d<sub>3</sub> = v<sub>b</sub>t + (v<sub>b</sub>T + 2s) + vT, s = 0.7v<sub>b</sub> + 6 m, T = √(4s/a).</li>
 <li>ISD (intermediate) = 2 × SSD.</li></ul>
 <h4>Horizontal curves</h4>
-<div class="eq">e + f = v²/(gR) = V²/(127R) · design: e = V²/(225R) (75 % speed, no friction), limited to e<sub>max</sub> (7 % plain and rolling, 10 % hills as in PW notes), then check f ≤ 0.15; else restrict speed</div>
+<div class="eq">e + f = v²/(gR) = V²/(127R)<br>design: e = V²/(225R) (75 % speed, no friction), limited to e<sub>max</sub> (7 % plain and rolling, 10 % hills as in PW notes), then check f ≤ 0.15; else restrict speed</div>
 <ul class="plain"><li>Extra widening W<sub>e</sub> = nl²/(2R) + V/(9.5√R) (mechanical + psychological).</li>
 <li>Transition length: L = v³/(CR), C = 80/(75 + V) (0.5–0.8 m/s³); also by rate of introducing superelevation and by IRC empirical formula; adopt the largest.</li>
 <li>Set-back distance m = R − (R − d)cos(S/2(R − d)) radians (S < L<sub>c</sub>).</li></ul>
@@ -111,7 +111,7 @@ theory:`<h4>Subgrade and aggregates</h4>
 <h4>Binders</h4>
 <p>Bitumen (penetration grades, viscosity grades VG-10 to VG-40), tar, cutback bitumen (RC, MC, SC by solvent), emulsions (RS, MS, SS by setting). Tests: penetration (hardness), ductility, softening point (ring and ball), flash and fire points, viscosity, specific gravity, loss on heating. Modified binders (polymer, crumb rubber); waste plastics in mixes; reclaimed asphalt pavement.</p>
 <h4>Marshall mix design</h4>
-<div class="eq">V<sub>a</sub> = (G<sub>mm</sub> − G<sub>mb</sub>)/G<sub>mm</sub> × 100 · VMA = 100 − G<sub>mb</sub>P<sub>s</sub>/G<sub>sb</sub> · VFB = (VMA − V<sub>a</sub>)/VMA × 100</div>
+<div class="eq">V<sub>a</sub> = (G<sub>mm</sub> − G<sub>mb</sub>)/G<sub>mm</sub> × 100<br>VMA = 100 − G<sub>mb</sub>P<sub>s</sub>/G<sub>sb</sub><br>VFB = (VMA − V<sub>a</sub>)/VMA × 100</div>
 <p>Optimum binder content from stability, flow, density and air voids (typically about 4 % voids).</p>
 <p class="trap"><b>Exam traps.</b> Penetration measures hardness (higher = softer). Ductility measures adhesion and elongation. Rapid-setting emulsions for surface dressing; slow-setting for mixes with fines.</p>`,
 solved:[
@@ -150,7 +150,7 @@ voice:{who:"The quarry road speaks",text:`<p>I was built to carry millions of or
 theory:`<h4>Layers and stresses</h4>
 <p>Surface (bituminous), base (WMM, bituminous base), sub-base (GSB, drainage and filter), subgrade (compacted soil). Stresses spread with depth (Boussinesq, Burmister layered theory). ESWL for dual wheels: equals one wheel load at depth d/2, twice at 2S, log-linear between (Boyd and Foster).</p>
 <h4>Design traffic</h4>
-<div class="eq">N = 365A[(1 + r)<sup>n</sup> − 1]/r × D × F (standard axles) · EALF = (W/W<sub>s</sub>)⁴</div>
+<div class="eq">N = 365A[(1 + r)<sup>n</sup> − 1]/r × D × F (standard axles)<br>EALF = (W/W<sub>s</sub>)⁴</div>
 <p>A: commercial vehicles per day at the start of design life; r growth rate; n design life (years); D lane distribution factor (two-lane two-way: 0.5 as taught); F vehicle damage factor from axle load surveys (Σ fractions × (axle load/standard)⁴, standard single axle 80 kN; tandem and tridem standards larger).</p>
 <h4>IRC 37 approach (as in PW notes; code not on disk)</h4>
 <p>Mechanistic–empirical: limit horizontal tensile strain at the bottom of the bituminous layer (fatigue) and vertical compressive strain at the top of the subgrade (rutting) for the design msa; subgrade modulus from CBR; design charts and catalogues give layer thicknesses. Older CBR method: thickness from CBR and traffic curves.</p>
@@ -235,7 +235,7 @@ voice:{who:"The junction speaks",text:`<p>Four roads pour into me and none will 
 theory:`<h4>Traffic studies</h4>
 <p>Volume counts (manual, automatic), PCU conversion; spot speeds (time-mean vs space-mean speed; 85th percentile for limits, 98th for design, 15th for minimum); journey time (moving-car method: q = (x + y)/(t<sub>a</sub> + t<sub>w</sub>)); O–D surveys; parking (accumulation, turnover); accident studies (collision and condition diagrams).</p>
 <h4>Flow relations (Greenshields)</h4>
-<div class="eq">v = v<sub>f</sub>(1 − k/k<sub>j</sub>) · q = kv · q<sub>max</sub> = v<sub>f</sub>k<sub>j</sub>/4 at k = k<sub>j</sub>/2, v = v<sub>f</sub>/2</div>
+<div class="eq">v = v<sub>f</sub>(1 − k/k<sub>j</sub>)<br>q = kv<br>q<sub>max</sub> = v<sub>f</sub>k<sub>j</sub>/4 at k = k<sub>j</sub>/2, v = v<sub>f</sub>/2</div>
 <p>Headways: Poisson arrivals P(n) = (λt)ⁿe<sup>−λt</sup>/n!; exponential headways P(h ≥ t) = e<sup>−λt</sup>. Capacity and level of service A–F.</p>
 <h4>Intersections and signals</h4>
 <p>Conflict points: a 4-arm, two-way junction has 32 (16 crossing, 8 merging, 8 diverging). Channelisation; rotaries (Wardrop's capacity formula; weaving sections). Webster optimum cycle C<sub>0</sub> = (1.5L + 5)/(1 − Y), Y = Σy<sub>i</sub> (critical flow ratios q/s), effective green split in proportion to y<sub>i</sub>. Pedestrian crossing time; warrants for signals. Road safety: 4 E's (engineering, enforcement, education, emergency care); signs (regulatory, warning, informatory) and markings; ITS.</p>

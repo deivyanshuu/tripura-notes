@@ -82,15 +82,18 @@ NAGAR.lesson(4,2,[
 ["v",`C₃S works fast. It gives nearly all the strength of the first weeks, and much heat. C₂S is slow and gives strength over months. C₃A reacts almost at once, with a lot of heat, and later it can be attacked by sulphates. C₄AF does very little.`],
 ["t",`<table><caption>The four compounds</caption><thead><tr><th>Name</th><th>Share</th><th>Heat</th><th>Gives</th></tr></thead><tbody><tr><td>C₃S, alite</td><td>25 to 50 %</td><td>500 J/g</td><td>strength in the first weeks</td></tr><tr><td>C₂S, belite</td><td>25 to 40 %</td><td>260 J/g</td><td>strength after months, stands chemicals better</td></tr><tr><td>C₃A, celite</td><td>5 to 11 %</td><td>865 J/g</td><td>sets first, weak against sulphates</td></tr><tr><td>C₄AF, felite</td><td>8 to 14 %</td><td>420 J/g</td><td>little strength</td></tr></tbody></table>`],
 ["t",`<table><caption>What's in the powder</caption><thead><tr><th>Part</th><th>Share</th><th>If there's too much</th></tr></thead><tbody><tr><td>Lime CaO</td><td>60 to 65 %</td><td>swells later</td></tr><tr><td>Silica</td><td>17 to 25 %</td><td>sets slowly</td></tr><tr><td>Alumina</td><td>3 to 8 %</td><td>sets fast, weaker</td></tr><tr><td>Iron oxide</td><td>0.5 to 6 %</td><td>gives the grey</td></tr><tr><td>Magnesia</td><td>0.5 to 4 %, never above 6</td><td>swells after years</td></tr><tr><td>Alkalis</td><td>0.5 to 1 %</td><td>white powder, swelling stones</td></tr><tr><td>Sulphur SO₃</td><td>1 to 2 %</td><td>swells</td></tr></tbody></table>`],
-["b",`alkalis together: Na₂O + 0.658 K₂O · 1.0 % and 0.5 %: 1.33 %`],
-["b",`2 C₃S + 6 H → C₃S₂H₃ + 3 Ca(OH)₂ · 2 C₂S + 4 H → C₃S₂H₃ + Ca(OH)₂`],
+["b",`alkalis together: Na₂O + 0.658 K₂O
+1.0 % and 0.5 %: 1.33 %`],
+["b",`2 C₃S + 6 H → C₃S₂H₃ + 3 Ca(OH)₂
+2 C₂S + 4 H → C₃S₂H₃ + Ca(OH)₂`],
 ["v",`You see that C₂S gives more jelly and less of the lime that washes out. That's why old concrete goes on getting better.`],
 ["d",`Then for a road that has to open in three days I want more C₃S. And for a big dam?`],
 ["v",`For a dam you want less C₃S and C₃A. A thick block can't lose its heat, so it would swell, cool down and crack. That's low-heat cement. And if the ground water has sulphates in it, you choose a cement with very little C₃A.`],
 ["h",`If C₃A reacts at once, how is there time to work?`],
 ["d",`If I mix cement and water, I have more than half an hour to place it. Why doesn't it set at once?`],
 ["v",`That's the work of the gypsum. It forms a thin coat around the C₃A grains and holds them back for a while. Without it, the mix would be stiff in a few minutes. This is called flash set.`],
-["b",`initial set: not before 30 minutes · final set: not after 600 minutes`],
+["b",`initial set: not before 30 minutes
+final set: not after 600 minutes`],
 ["d",`And false set? I've heard that too.`],
 ["v",`That's only gypsum that got too hot in the mill. The mix stiffens, but if you go on mixing without water, it gets soft again. Flash set gives off heat and never comes back.`],
 ["h",`What does cement turn into?`],
@@ -105,8 +108,11 @@ NAGAR.lesson(4,2,[
 ["g",FIG.vicat42,`The Vicat apparatus: a plunger and two needles for three questions.`],
 ["t",`<table><caption>Tests in the laboratory (IS 4031)</caption><thead><tr><th>Question</th><th>How</th><th>Water</th><th>Limit for OPC</th></tr></thead><tbody><tr><td>How much water?</td><td>a 10 mm plunger stops 5 to 7 mm above the bottom</td><td>P, about 30 %</td><td>–</td></tr><tr><td>Begins to set</td><td>a needle of 1 mm² stops 5 to 7 mm above the bottom</td><td>0.85 P</td><td>30 minutes or more</td></tr><tr><td>Has set</td><td>the needle marks, but its ring doesn't</td><td>0.85 P</td><td>600 minutes or less</td></tr><tr><td>Swells from lime</td><td>Le Chatelier, 3 hours boiling</td><td>0.78 P</td><td>10 mm</td></tr><tr><td>Swells from lime and magnesia</td><td>autoclave, bar of 25 × 25 × 282 mm</td><td>–</td><td>0.8 %</td></tr><tr><td>Strength</td><td>cubes of 70.6 mm, 1 : 3 with sand</td><td>P/4 + 3 %</td><td>its grade</td></tr><tr><td>Pull</td><td>six briquettes</td><td>P/5 + 2.5 %</td><td>about a tenth of the strength</td></tr></tbody></table>`],
 ["v",`Fineness: not more than 10 % may stay on the 90 micron sieve. Or you press air through a small bed of cement. The finer it is, the harder the air gets through. OPC has at least 225 m² of surface in a kg.`],
-["b",`strength of OPC 33: 16, 22, 33 N/mm² after 3, 7, 28 days · OPC 43: 23, 33, 43 · OPC 53: 27, 37, 53`],
-["b",`a bag is 50 kg and 0.035 m³ · 1440 kg/m³ loose, 3150 kg/m³ solid`],
+["b",`strength of OPC 33: 16, 22, 33 N/mm² after 3, 7, 28 days
+OPC 43: 23, 33, 43
+OPC 53: 27, 37, 53`],
+["b",`a bag is 50 kg and 0.035 m³
+1440 kg/m³ loose, 3150 kg/m³ solid`],
 ["h",`Which cement for which job?`],
 ["t",`<table><caption>Kinds of cement</caption><thead><tr><th>Name</th><th>What's different</th><th>Use</th></tr></thead><tbody><tr><td>Rapid hardening</td><td>more C₃S, ground finer. After 1 day 16, after 3 days 27 N/mm²</td><td>repairs, early removal of forms, cold places</td></tr><tr><td>Extra rapid</td><td>the same with 2 % calcium chloride. Place it within 10 to 20 minutes</td><td>never with steel in it</td></tr><tr><td>High alumina</td><td>from bauxite and lime. 30 N/mm² after a day, stands acids and fire</td><td>ovens. In warm damp air it loses strength later</td></tr><tr><td>Sulphate resisting</td><td>C₃A at most 5 %</td><td>sewers, bad ground water</td></tr><tr><td>Slag</td><td>up to about 65 % slag from iron</td><td>sea, large blocks</td></tr><tr><td>Low heat</td><td>more C₂S. Sets after 60 minutes</td><td>dams</td></tr><tr><td>PPC</td><td>with fly ash or burnt clay</td><td>most work, dams, sea</td></tr><tr><td>Quick setting</td><td>no gypsum: 5 and 30 minutes</td><td>under water</td></tr><tr><td>White</td><td>no iron</td><td>joints, fronts</td></tr><tr><td>Water-repellent</td><td>a thin film of fatty acid around each grain</td><td>damp storage</td></tr><tr><td>Expanding</td><td>swells a little</td><td>closing cracks</td></tr><tr><td>Air-entraining</td><td>tiny bubbles</td><td>frost</td></tr><tr><td>Supersulphated</td><td>80 to 85 % slag with calcium sulphate</td><td>sea water</td></tr></tbody></table>`],
 ["d",`Why should it change its size?`],
@@ -189,10 +195,13 @@ NAGAR.lesson(4,4,[
 ["d",`And these people used 0.6 or more. What happens to the rest?`],
 ["v",`It doesn't react with anything. It stays between the grains, and later it dries out. Each drop leaves a tiny hole. The more holes, the weaker the concrete. Duff Abrams showed this in 1918.`],
 ["g",FIG.abrams,`Strength falls as the water–cement ratio rises. This curve is an example; every cement has its own.`],
-["b",`w/c = 0.5: 37.8 N/mm² · w/c = 0.6: 31.1 N/mm²`],
+["b",`w/c = 0.5: 37.8 N/mm²
+w/c = 0.6: 31.1 N/mm²`],
 ["v",`T. C. Powers looked closer. What counts is how much of the space is filled with the jelly:`],
-["b",`x = 0.657 C/(0.319 C + W₀) · strength about 240 x³`],
-["b",`500 g cement, 300 g water: x = 328.5/459.5 = 0.715 · 240 × 0.365 = 88 N/mm², if all the cement has reacted`],
+["b",`x = 0.657 C/(0.319 C + W₀)
+strength about 240 x³`],
+["b",`500 g cement, 300 g water: x = 328.5/459.5 = 0.715
+240 × 0.365 = 88 N/mm², if all the cement has reacted`],
 ["v",`And it needs time and warmth. Multiply the two, counted from −11 °C, and you have the maturity. 28 days at 18 °C:`],
 ["b",`28 × 24 × (18 + 11) = 19 488 °C·h`],
 ["d",`One tenth more water, and 18 % of the strength is gone. And nobody can see it from outside.`],
@@ -225,11 +234,15 @@ NAGAR.lesson(4,4,[
 ["b",`Ec = 5000 √fck = 5000 × √25 = 25 000 N/mm²`],
 ["h",`And how strong is it in pulling?`],
 ["g",FIG.conctests44,`Two tests for the pull: bend a beam, or split a cylinder.`],
-["b",`bending: f = P L/(b d²) if it breaks within the middle third or not far from it · 3 P a/(b d²) if the crack is a = 170 to 200 mm from the support · below that, throw the result away`],
-["b",`splitting: f = 2P/(π D L) · 100 kN on 150 × 300 mm: 1.41 N/mm²`],
+["b",`bending: f = P L/(b d²) if it breaks within the middle third or not far from it
+3 P a/(b d²) if the crack is a = 170 to 200 mm from the support
+below that, throw the result away`],
+["b",`splitting: f = 2P/(π D L)
+100 kN on 150 × 300 mm: 1.41 N/mm²`],
 ["b",`IS 456: f_cr = 0.7 √fck = 3.5 N/mm² for M25`],
 ["v",`Pulled straight it's weakest, then splitting, then bending, and by far the strongest is pressing. And a cube gives more than a cylinder, because the steel plates hold it at both ends, and in a cube that reaches everywhere.`],
-["b",`cylinder = 0.8 × cube · test cubes 150 mm, three for a sample, 140 kg/cm² each minute`],
+["b",`cylinder = 0.8 × cube
+test cubes 150 mm, three for a sample, 140 kg/cm² each minute`],
 ["v",`If the load stays, it keeps getting shorter slowly, for years. This is called creep. Loaded at 28 days, creep adds 1.6 times the first shortening.`],
 ["b",`creep strain = 1.6 × 8/25 000 = 0.00051`],
 ["d",`So a beam that bends by 5 mm when the props are removed could bend by 13 mm in the end.`],
@@ -293,18 +306,24 @@ NAGAR.lesson(4,5,[
 ["b",`1 − 0.01 − 413/3150 − 186/1000 = 0.673 m³`],
 ["g",FIG.mixbox,`One cubic metre of the mix by volume.`],
 ["v",`Let 35 % of this be sand and the rest stone.`],
-["b",`sand = 0.673 × 0.35 × 2600 = 612 kg · stone = 0.673 × 0.65 × 2700 = 1181 kg`],
+["b",`sand = 0.673 × 0.35 × 2600 = 612 kg
+stone = 0.673 × 0.65 × 2700 = 1181 kg`],
 ["d",`So for each kg of cement, 1.48 kg of sand and 2.86 kg of stone.`],
 ["s",`cubes`,`200 cube results falling into place around our target. And our mix, filling one cubic metre.`],
 ["v",`And 0.45 kg of water. But don't use it yet. This is a good guess, not a result. Make a trial mix, check the slump, cast cubes, and change it if you need to.`],
 ["h",`And a stronger one, near the sea?`],
 ["v",`M40, severe exposure, 20 mm stone, slump 100 mm, coarse sand of zone I, with a plasticiser:`],
-["b",`target: the larger of 40 + 1.65 × 5 = 48.25 and 40 + 6.5 = 46.5 · w/c = 0.40, allowed 0.45`],
-["b",`water: 186 for a slump of 50 mm, 3 % more for each 25 mm: 197 · 14 % less with the plasticiser: 170 kg`],
-["b",`cement 170/0.40 = 425 kg, at least 320 · plasticiser 1 % = 4.25 kg`],
+["b",`target: the larger of 40 + 1.65 × 5 = 48.25 and 40 + 6.5 = 46.5
+w/c = 0.40, allowed 0.45`],
+["b",`water: 186 for a slump of 50 mm, 3 % more for each 25 mm: 197
+14 % less with the plasticiser: 170 kg`],
+["b",`cement 170/0.40 = 425 kg, at least 320
+plasticiser 1 % = 4.25 kg`],
 ["b",`share of the stone 0.60 for w/c 0.5, 0.01 more for each 0.05 less: 0.62`],
 ["b",`1 − 0.015 − 425/3150 − 0.170 − 4.25/1145 = 0.676 m³`],
-["b",`stone 0.676 × 0.62 × 2740 = 1149 kg · sand 0.676 × 0.38 × 2740 = 704 kg · 1 : 1.66 : 2.70 : 0.40`],
+["b",`stone 0.676 × 0.62 × 2740 = 1149 kg
+sand 0.676 × 0.38 × 2740 = 704 kg
+cement : sand : stone : water = 1 : 1.66 : 2.70 : 0.40`],
 ["t",`<table><caption>How rough is the place? (IS 456, with steel)</caption><thead><tr><th>Exposure</th><th>Example</th><th>w/c at most</th><th>Cement at least</th><th>Grade</th></tr></thead><tbody><tr><td>Mild</td><td>dry inside</td><td>0.55</td><td>300 kg</td><td>M20</td></tr><tr><td>Moderate</td><td>always under water, normal soil</td><td>0.50</td><td>300 kg</td><td>M25</td></tr><tr><td>Severe</td><td>wet and dry, coast, in sea water</td><td>0.45</td><td>320 kg</td><td>M30</td></tr><tr><td>Very severe</td><td>sea spray, bad ground water</td><td>0.45</td><td>340 kg</td><td>M35</td></tr><tr><td>Extreme</td><td>between the tides, chemicals</td><td>0.40</td><td>360 kg</td><td>M40</td></tr></tbody></table>`],
 ["h",`What about the water in the sand?`],
 ["d",`It rained last night. The sand in the yard is wet. Doesn't that add water to the mix?`],
@@ -344,7 +363,8 @@ NAGAR.lesson(4,6,[
 ["g",FIG.closers46,`Cut pieces of a brick.`],
 ["t",`<table><caption>Words of the mason</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>Lap</td><td>how far one brick covers the next, at least a quarter of a brick</td></tr><tr><td>Perpend</td><td>the upright line through joints of every second course</td></tr><tr><td>Quoin</td><td>the corner of a wall</td></tr><tr><td>Bed</td><td>the lower face</td></tr><tr><td>Racking back</td><td>ending a wall in steps, to go on later</td></tr><tr><td>Toothing</td><td>ending it with every second brick sticking out</td></tr><tr><td>Bat</td><td>cut across, a half or three quarters</td></tr><tr><td>Closer</td><td>cut along</td></tr></tbody></table>`],
 ["t",`<table><caption>Bonds</caption><thead><tr><th>Name</th><th>What you see</th><th>For</th></tr></thead><tbody><tr><td>Stretcher</td><td>only long sides</td><td>half a brick thick, 10 cm</td></tr><tr><td>Header</td><td>only ends, three-quarter bats at the corner</td><td>one brick thick, curved walls</td></tr><tr><td>English</td><td>one course long, one course ends</td><td>strongest, thick walls</td></tr><tr><td>Flemish</td><td>long, end, long, end in every course</td><td>looks best</td></tr></tbody></table>`],
-["b",`brick with two ends and a joint: length = 2 × width + joint · 190 = 2 × 90 + 10`],
+["b",`brick with two ends and a joint: length = 2 × width + joint
+190 = 2 × 90 + 10`],
 ["s",`bonding`,`A stack and a bonded wall over a soft spot. Then a wall in English bond, with and without the queen closer.`],
 ["d",`Which of the two is better?`],
 ["v",`English is a little stronger, because it has no continuous joints inside the wall. Flemish looks nicer and needs a better mason. For a footing or a heavy wall, take English.`],
@@ -359,7 +379,9 @@ NAGAR.lesson(4,6,[
 ["v",`It's perhaps one to twelve, with dirty sand. And the bricks were laid dry. They sucked the water out, and the little cement that was there never hardened.`],
 ["d",`I've heard that old masons always added lime.`],
 ["v",`They knew why. Lime holds water and makes the mortar soft and easy to spread, so the joints are filled better. Cement with lime is still one of the best mortars. Pure fat lime hardens only by taking carbon dioxide from the air. In a thick wall it can stay soft inside for years.`],
-["b",`burn: CaCO₃ → CaO + CO₂ · slake: CaO + H₂O → Ca(OH)₂ + heat · harden: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O`],
+["b",`burn: CaCO₃ → CaO + CO₂
+slake: CaO + H₂O → Ca(OH)₂ + heat
+harden: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O`],
 ["v",`So it goes in a circle, from stone to stone. When you pour water on quicklime, it hisses, gets hot and swells to more than twice its size.`],
 ["t",`<table><caption>Three limes</caption><thead><tr><th>Name</th><th>From</th><th>Slakes</th><th>Hardens</th><th>For</th></tr></thead><tbody><tr><td>Fat</td><td>limestone above 95 % pure</td><td>fast, swells much</td><td>only in air</td><td>whitewash, plaster</td></tr><tr><td>Hydraulic</td><td>with 5 to 30 % clay</td><td>slowly</td><td>under water too</td><td>walls, foundations</td></tr><tr><td>Poor</td><td>more than 30 % clay</td><td>very slowly</td><td>badly</td><td>only simple work</td></tr></tbody></table>`],
 ["t",`<table><caption>IS 712</caption><thead><tr><th>Class</th><th>Lime</th></tr></thead><tbody><tr><td>A</td><td>strongly hydraulic, carries loads</td></tr><tr><td>B</td><td>half hydraulic, mortar</td></tr><tr><td>C</td><td>fat, finish</td></tr><tr><td>D</td><td>with magnesia, finish</td></tr><tr><td>E</td><td>kankar, mortar</td></tr></tbody></table>`],
@@ -506,7 +528,8 @@ NAGAR.lesson(4,8,[
 ["d",`To make it look nice?`],
 ["v",`On steel, that's the smallest part. It keeps out water and air. The first coat, the primer, is the one that prevents rust. The colour coat only protects the primer. Paint over rust, and the rust goes on working underneath.`],
 ["t",`<table><caption>What's in paint</caption><thead><tr><th>Part</th><th>What it does</th><th>Example</th></tr></thead><tbody><tr><td>Base</td><td>covers, makes the film</td><td>zinc oxide, titanium white, red lead on old steel (poisonous)</td></tr><tr><td>Vehicle</td><td>carries it, hardens</td><td>linseed oil, resin</td></tr><tr><td>Pigment</td><td>colour</td><td>ochre, chrome green</td></tr><tr><td>Thinner</td><td>makes it easy to spread, then leaves</td><td>turpentine</td></tr><tr><td>Drier</td><td>hardens faster. Too much makes it crack</td><td>cobalt salts</td></tr><tr><td>Extender</td><td>body, cheaper</td><td>barytes, chalk</td></tr></tbody></table>`],
-["b",`share of pigment = its volume/(pigment + binder) · shiny 25 to 35 %, half shiny 35 to 45, dull 50 to 75`],
+["b",`share of pigment = its volume/(pigment + binder)
+shiny 25 to 35 %, half shiny 35 to 45, dull 50 to 75`],
 ["v",`The more pigment, the less binder is left to make it smooth and tight. So outside, take a shiny one.`],
 ["t",`<table><caption>Which paint</caption><thead><tr><th>Name</th><th>For</th></tr></thead><tbody><tr><td>Oil</td><td>wood, steel, in three coats</td></tr><tr><td>Enamel</td><td>hard and shiny, stands acids</td></tr><tr><td>Aluminium</td><td>tanks, pipes in heat</td></tr><tr><td>Bitumen</td><td>steel under water</td></tr><tr><td>Cement</td><td>rough outside walls</td></tr><tr><td>Emulsion, with water</td><td>walls inside</td></tr><tr><td>Distemper, chalk and glue</td><td>cheap, only inside</td></tr></tbody></table>`],
 ["t",`<table><caption>When paint fails</caption><thead><tr><th>You see</th><th>Why</th></tr></thead><tbody><tr><td>Blisters</td><td>water behind it</td></tr><tr><td>Flakes</td><td>dirty or damp ground</td></tr><tr><td>Cracks like a crocodile's skin</td><td>too thick, or a hard coat on a soft one</td></tr><tr><td>Runs, sags</td><td>too much on a smooth wall</td></tr><tr><td>Powder on your hand</td><td>too little oil</td></tr><tr><td>Soft and soapy</td><td>alkali in new plaster</td></tr></tbody></table>`],
@@ -528,7 +551,8 @@ NAGAR.lesson(4,9,[
 ["h",`How are the atoms arranged in a metal?`],
 ["v",`In neat layers, like oranges on a fruit stall. There are a few ways to stack them. In iron at room temperature, there's one atom at each corner of a cube and one in its middle. This is called BCC. In aluminium and copper, there's one in the middle of each face. This is FCC.`],
 ["g",FIG.crystals,`Two ways to stack atoms. FCC is packed more tightly.`],
-["b",`BCC fills 68 % of the space · FCC fills 74 %`],
+["b",`BCC fills 68 % of the space
+FCC fills 74 %`],
 ["h",`How does metal bend without breaking?`],
 ["d",`To bend, the layers have to slide over each other. That would mean breaking millions of bonds at the same time. How can my hands bend a wire?`],
 ["v",`They don't slide all at once. Think of moving a heavy carpet. If you pull the whole thing, it won't move. But if you make a fold at one end and push the fold along, it goes easily. At the end, the whole carpet has moved a little.`],

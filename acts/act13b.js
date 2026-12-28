@@ -62,7 +62,7 @@ theory:`<h4>Track</h4>
 <h4>Resistance and haulage</h4>
 <p>Train resistance: rolling, journal, wind (speed-dependent), gradient (W × slope), curve. Hauling capacity = μ × weight on driving axles (μ about 0.2 dry). Grade compensation on curves (BG 0.04 % per degree, as in PW notes).</p>
 <h4>Curves and cant</h4>
-<div class="eq">Equilibrium cant e = GV²/(127R) (G centre-to-centre of rails, mm; V km/h; R m) · degree of curve D ≈ 1750/R (BG, 30.5 m chord)</div>
+<div class="eq">Equilibrium cant e = GV²/(127R) (G centre-to-centre of rails, mm; V km/h; R m)<br>degree of curve D ≈ 1750/R (BG, 30.5 m chord)</div>
 <p>Cant deficiency (higher speed) and cant excess (lower speed) limits as in PW notes (BG: deficiency 75 mm generally; maximum cant 165–185 mm by route). Maximum permissible speed from cant + allowed deficiency; transition curves (cubic parabola) and negative cant on turnouts from curves.</p>
 <h4>Points, crossings, stations, signals</h4>
 <p>Turnout: switches (tongue and stock rails), crossing (nose, wing rails), check rails, lead; crossing number N (1 in N; angle by right-angle method tan α = 1/N). Crossovers, diamonds, scissors. Stations and yards (marshalling yards: flat, gravity, hump). Signalling and interlocking (prevent conflicting routes). Maintenance (mechanised tamping, track recording). Modernisation: LWR/CWR, concrete sleepers, high-speed corridors, dedicated freight corridors, Kavach (dated facts: check official sources; no PW source).</p>

@@ -88,7 +88,8 @@ NAGAR.lesson(10,2,[
 ["b",`F = ρ g A h̄`],
 ["g",FIG.gatep,`The pressure on the gate before and after the bank was raised.`],
 ["v",`The gate is 2 m wide and 3 m high. Before, its top was at the surface.`],
-["b",`before: 9.81 × 6 × 1.5 = 88.3 kN · after: 9.81 × 6 × 2.5 = 147.2 kN`],
+["b",`before: 9.81 × 6 × 1.5 = 88.3 kN
+after: 9.81 × 6 × 2.5 = 147.2 kN`],
 ["d",`Two thirds more, for one metre of water!`],
 ["h",`Where does it act?`],
 ["d",`If the pressure is larger at the bottom, the total must act below the middle.`],
@@ -99,7 +100,8 @@ NAGAR.lesson(10,2,[
 ["v",`If the plate lies at an angle θ to the water surface, the formula for the push stays, but the second part shrinks:`],
 ["b",`h(cp) = h̄ + I_G sin²θ/(A h̄)`],
 ["b",`from class: 3 m wide, 4 m long, at 30°, upper edge 2 m deep: h̄ = 2 + 2 sin 30° = 3 m`],
-["b",`F = 9.81 × 12 × 3 = 353 kN · h(cp) = 3 + 16 × 0.25/(12 × 3) = 3.11 m`],
+["b",`F = 9.81 × 12 × 3 = 353 kN
+h(cp) = 3 + 16 × 0.25/(12 × 3) = 3.11 m`],
 ["t",`<table><caption>What you need for a shape</caption><thead><tr><th>Shape</th><th>Centre below its top</th><th>I_G</th></tr></thead><tbody><tr><td>Rectangle b × d</td><td>d/2</td><td>b d³/12</td></tr><tr><td>Triangle, tip up</td><td>2 d/3</td><td>b d³/36</td></tr><tr><td>Circle</td><td>d/2</td><td>π d⁴/64</td></tr><tr><td>Half circle, flat side up</td><td>2 d/(3π) = 0.212 d</td><td>0.0069 d⁴</td></tr></tbody></table>`],
 ["v",`With oil on top of the water, draw the pressure diagram. It's steeper in the water. The push is its area times the width.`],
 ["h",`What if the surface is curved?`],
@@ -121,7 +123,8 @@ NAGAR.lesson(10,2,[
 ["d",`And a pressure gauge, does it show the full pressure?`],
 ["v",`It shows how much more there is than around it. That's called gauge pressure. If you want the absolute value, add the pressure of the air, 10.3 m of water. And think about where the gauge is. If it's deep in the sea, the surroundings are not the air.`],
 ["b",`from class: a tank 220 m deep in the sea (1040 kg/m³, g = 10), its gauge shows 285 kN/m²`],
-["b",`around it: 100 + 1.04 × 10 × 220 = 2388 kN/m² · inside: 2388 + 285 = 2673 kN/m² absolute`],
+["b",`around it: 100 + 1.04 × 10 × 220 = 2388 kN/m²
+inside: 2388 + 285 = 2673 kN/m² absolute`],
 ["h",`When does a boat stay upright?`],
 ["d",`We need a floating platform to repair the gate. How do I know that it won't turn over when we all stand on one side?`],
 ["v",`It floats when it pushes away as much water as it weighs. Archimedes. Now tilt it a little. More of it goes under on the low side, so the push from below moves there.`],
@@ -132,20 +135,25 @@ NAGAR.lesson(10,2,[
 ["b",`GM = I/V − BG = 1.33 − 0.32 = 1.01 m`],
 ["t",`<table><caption>Will it stay upright?</caption><thead><tr><th>Thing</th><th>Stable if</th></tr></thead><tbody><tr><td>Swimming at the surface</td><td>M is above G</td></tr><tr><td>Completely under water, like a balloon in air</td><td>the centre of the pushed-away water is above G</td></tr></tbody></table>`],
 ["b",`from class: a wooden cylinder, 4 m wide, 3 m high, S = 0.6. It sinks in by 1.8 m.`],
-["b",`I/V = d²/(16 × 1.8) = 0.556 m · BG = (3 − 1.8)/2 = 0.6 m · GM = −0.044 m, so it falls over`],
+["b",`I/V = d²/(16 × 1.8) = 0.556 m
+BG = (3 − 1.8)/2 = 0.6 m
+GM = −0.044 m, so it falls over`],
 ["v",`A ship rolls slowly if GM is small: T = 2π √(k²/(g GM)), k being its radius of gyration. A very stable ship swings quickly and makes people sick.`],
 ["h",`What does water do in a moving tank?`],
 ["d",`Our water lorry spills at the back when it starts. Can I calculate how full it may be?`],
 ["v",`Yes. For the water it feels as if gravity were slanted. So its surface tilts:`],
 ["g",FIG.spin102,`The surface in a lorry that speeds up, and in a drum that turns.`],
-["b",`tan θ = a/g · on the way up: a_x/(g + a_z)`],
+["b",`tan θ = a/g
+on the way up: a_x/(g + a_z)`],
 ["b",`from class: 3 m long, 1 m high, 3 m/s²: tan θ = 0.306, so the back is 0.92 m higher than the front`],
 ["b",`full to the edge at the back, 0.08 m at the front: 0.54 m on average is all that stays`],
 ["v",`If the tank falls freely, g + a_z is zero. Then the water presses on nothing.`],
 ["v",`And if you turn a drum around its axis, the surface becomes a bowl. The outer water has to be held on its circle, and only more depth can do that:`],
 ["b",`z = ω² r²/(2 g)`],
 ["v",`A bowl of this shape holds half of the cylinder around it. So the middle sinks as much as the edge climbs. From class: 15 cm wide, 37.5 cm high, full, 320 turns a minute.`],
-["b",`ω = 33.5 per second · z = 33.5² × 0.075²/19.62 = 0.322 m · spilled: half of π × 0.075² × 0.322 = 2.8 litres`],
+["b",`ω = 33.5 per second
+z = 33.5² × 0.075²/19.62 = 0.322 m
+spilled: half of π × 0.075² × 0.322 = 2.8 litres`],
 ["t",`<table><caption>Two kinds of whirl</caption><thead><tr><th>Whirl</th><th>Speed</th><th>Example</th></tr></thead><tbody><tr><td>Forced, somebody turns it</td><td>V = ω r, faster outside</td><td>drum, stirred cup</td></tr><tr><td>Free, left alone</td><td>V = c/r, faster inside</td><td>water at the drain, outer part of a cyclone</td></tr></tbody></table>`],
 ["v",`In a free whirl nothing adds energy, so Bernoulli's sum is the same everywhere. In a forced one it isn't.`],
 ["d",`I is the second moment of area of the part at the water surface. So a wide platform is far more stable than a narrow one.`],
@@ -197,7 +205,8 @@ NAGAR.lesson(10,3,[
 ["b",`a_x = u ∂u/∂x + v ∂u/∂y + ∂u/∂t, and the same for a_y with v. The last part is the local acceleration`],
 ["b",`at the point (1, 1) of our first flow: ax = 4, ay = 4 → together 5.66`],
 ["v",`Another one from class: 0.2 m³/s through a pipe that widens from 10 to 20 cm within 1 m. In the middle:`],
-["b",`d = 15 cm, u = 11.3 m/s · u goes with 1/d², so du/dx = −2 × 11.3 × 0.1/0.15 = −15.1 per second`],
+["b",`d = 15 cm, u = 11.3 m/s
+u goes with 1/d², so du/dx = −2 × 11.3 × 0.1/0.15 = −15.1 per second`],
 ["b",`a = 11.3 × (−15.1) = −171 m/s²`],
 ["d",`On the board we got −320.`],
 ["v",`There the average change over the first half was taken. But the speed falls much faster at the narrow end than in the middle.`],
@@ -210,8 +219,10 @@ NAGAR.lesson(10,3,[
 ["v",`Close to the pier and behind it. Outside of that, hardly at all. Where it doesn't turn, there's a beautiful tool: lines of equal potential, which cross the streamlines at right angles.`],
 ["d",`A flow net! Like under the weir in Act 3.`],
 ["v",`Two functions belong to it. φ is the potential. Its slope gives the speed, and it exists only if nothing turns. ψ is the stream function. It's constant along a streamline, and the difference between two streamlines is the flow between them.`],
-["b",`u = −∂φ/∂x = −∂ψ/∂y · v = −∂φ/∂y = ∂ψ/∂x`],
-["b",`ψ = 2xy: u = −2x, v = 2y, at (2, 3): √(4² + 6²) = 7.2 · φ = x² − y²`],
+["b",`u = −∂φ/∂x = −∂ψ/∂y
+v = −∂φ/∂y = ∂ψ/∂x`],
+["b",`ψ = 2xy: u = −2x, v = 2y, at (2, 3): √(4² + 6²) = 7.2
+φ = x² − y²`],
 ["v",`Some books turn all the signs round. If φ fits ∂²φ/∂x² + ∂²φ/∂y² = 0, water can flow like this. If ψ fits the same equation, nothing turns.`],
 ["v",`It's the same mathematics. You can use it for ground water and for air around a wing.`],
 ["h",`Why is there a hole in front of the pier?`],
@@ -285,7 +296,8 @@ NAGAR.lesson(10,4,[
 ["d",`The watchman empties the drum with a bent hose. The water first goes up, over the edge, and then down. Without a pump!`],
 ["g",FIG.siph104,`A siphon. At the top, the pressure is lower than the air around it.`],
 ["v",`As long as the lower end is below the water surface. The speed comes only from that difference h. But at the top the pressure is low:`],
-["b",`V = √(2 g h) · at the top: p = p(air) − ρ g z − ρ V²/2`],
+["b",`V = √(2 g h)
+at the top: p = p(air) − ρ g z − ρ V²/2`],
 ["b",`from class: petrol (750 kg/m³), hose of 5 cm, h = 0.75 m, z = 2 m: Q = 7.5 litres per second`],
 ["b",`top: 101.3 − 14.7 − 5.5 = 81 kN/m², but petrol boils below 85. So the thread breaks`],
 ["d",`So a siphon can't be as high as I like. For water it can never be 10 m.`],
@@ -316,7 +328,8 @@ NAGAR.lesson(10,4,[
 ["v",`That's only the part from the moving water. The block has to hold both.`],
 ["h",`Is the average speed good enough?`],
 ["v",`Not quite. In the middle the water is faster. V² of the average isn't the average of V². So there are two factors, α for the energy and β for the momentum:`],
-["b",`α = ∫u³ dA/(V³ A) · β = ∫u² dA/(V² A)`],
+["b",`α = ∫u³ dA/(V³ A)
+β = ∫u² dA/(V² A)`],
 ["t",`<table><caption>The two factors</caption><thead><tr><th>Flow</th><th>α</th><th>β</th></tr></thead><tbody><tr><td>Laminar in a pipe</td><td>2</td><td>4/3</td></tr><tr><td>Laminar between two plates</td><td>1.54</td><td>1.2</td></tr><tr><td>Turbulent in a pipe</td><td>1.03 to 1.06</td><td>about 1.02</td></tr><tr><td>Same speed everywhere</td><td>1</td><td>1</td></tr></tbody></table>`],
 ["d",`So the bend wants to slide outward. That's why there are blocks of concrete at every bend of the main!`],
 ["v",`Yes, thrust blocks. Where one is missing, the pipe pulls apart at the next joint, usually at night, when the pressure is highest.`]
@@ -341,10 +354,15 @@ NAGAR.lesson(10,5,[
 ["v",`This ratio is called the Froude number. If it's equal, the waves and the currents look the same.`],
 ["d",`g is the same in both. So if L is 100 times smaller, V must be 10 times smaller.`],
 ["v",`Yes. And everything else follows from that.`],
-["b",`speed: √L → 1/10 · time: √L → 1/10 · flow: L^2.5 → 1/100 000`],
-["b",`force: L³ · power: L^3.5, with the same liquid`],
+["b",`speed: √L → 1/10
+time: √L → 1/10
+flow: L^2.5 → 1/100 000`],
+["b",`force: L³
+power: L^3.5, with the same liquid`],
 ["v",`From class: a spillway at 1 to 25. In the model 1.5 m/s, 50 litres per second on a width of 1 m, and 0.35 kW lost in the jump.`],
-["b",`real: 1.5 × 5 = 7.5 m/s · 0.05 × 25^2.5/25 = 6.25 m³/s for each metre · 0.35 × 25^3.5 = 27 300 kW`],
+["b",`real speed: 1.5 × 5 = 7.5 m/s
+flow: 0.05 × 25^2.5/25 = 6.25 m³/s for each metre
+power: 0.35 × 25^3.5 = 27 300 kW`],
 ["g",FIG.model,`One flood in the river and in the tray.`],
 ["v",`A flood of 1000 m³/s becomes:`],
 ["b",`1000/100 000 = 0.01 m³/s = 10 litres per second`],
@@ -370,7 +388,9 @@ NAGAR.lesson(10,5,[
 ["v",`That's the power of it. It saves thousands of tests. Edgar Buckingham put it into a rule: the number of groups is the number of quantities minus the number of basic dimensions.`],
 ["t",`<table><caption>Dimensions (M mass, L length, T time)</caption><thead><tr><th>Quantity</th><th>Dimension</th><th>Quantity</th><th>Dimension</th></tr></thead><tbody><tr><td>Speed</td><td>L T⁻¹</td><td>Pressure, stress, E</td><td>M L⁻¹ T⁻²</td></tr><tr><td>Acceleration</td><td>L T⁻²</td><td>Viscosity μ</td><td>M L⁻¹ T⁻¹</td></tr><tr><td>Flow Q</td><td>L³ T⁻¹</td><td>Viscosity ν</td><td>L² T⁻¹</td></tr><tr><td>Density</td><td>M L⁻³</td><td>Surface tension</td><td>M T⁻²</td></tr><tr><td>Unit weight</td><td>M L⁻² T⁻²</td><td>Work, energy</td><td>M L² T⁻²</td></tr><tr><td>Force</td><td>M L T⁻²</td><td>Power</td><td>M L² T⁻³</td></tr></tbody></table>`],
 ["v",`To find the groups, choose three quantities that together contain M, L and T, one for the size, one for the movement, one for the mass: here D, V and ρ. They may not form a group by themselves. Then join each of the others with them, with unknown powers:`],
-["b",`ρᵃ Vᵇ Dᶜ F has no dimension: M: a + 1 = 0 · T: −b − 2 = 0 · L: −3a + b + c + 1 = 0`],
+["b",`ρᵃ Vᵇ Dᶜ F has no dimension: M: a + 1 = 0
+T: −b − 2 = 0
+L: −3a + b + c + 1 = 0`],
 ["b",`a = −1, b = −2, c = −2, so F/(ρ V² D²)`],
 ["v",`If there are only three or four quantities, you can do it in one step, after Lord Rayleigh: y = C × x₁ᵃ × x₂ᵇ × x₃ᶜ. But the number C comes only from a test.`],
 ["d",`And it's also a check. If the two sides of an equation have different units, it must be wrong.`],
@@ -378,9 +398,12 @@ NAGAR.lesson(10,5,[
 ["h",`Are there limits?`],
 ["d",`The river is 200 m wide and 2 m deep. At 1 to 100, the water in my tray is only 2 cm deep. Doesn't it stick to the bottom?`],
 ["v",`It does. The flow gets too smooth, and surface tension becomes important, which the river doesn't even notice. So river models are often made deeper than they should be, for example 1 to 100 in length and 1 to 20 in depth. This is called a distorted model.`],
-["b",`speed: √(depth scale) · flow: length scale × (depth scale)^1.5 · time: length scale/√(depth scale)`],
+["b",`speed: √(depth scale)
+flow: length scale × (depth scale)^1.5
+time: length scale/√(depth scale)`],
 ["b",`harbour, 1 to 400 and 1 to 40: a tide of 16 hours takes 57 600 × √40/400 = 911 s`],
-["b",`roughness n: (depth scale)^(2/3)/√(length scale) · 1 to 800 and 1 to 40: 0.0855 × 28.3 = 2.42 times rougher`],
+["b",`roughness n: (depth scale)^(2/3)/√(length scale)
+1 to 800 and 1 to 40: 0.0855 × 28.3 = 2.42 times rougher`],
 ["d",`Doesn't that make it wrong?`],
 ["v",`A little. So you first play back a flood that you know, and change the roughness of the bed until the tray shows what really happened. Only then do you trust it with a flood that hasn't come yet.`],
 ["d",`I'd like to do that with the flood that went around the wall.`]
@@ -435,19 +458,28 @@ NAGAR.lesson(10,6,[
 ["h",`What does the flow look like inside the pipe?`],
 ["g",FIG.prof106,`The speed across a pipe, for the same flow.`],
 ["v",`If it's laminar, the speed is a parabola, and in the middle it's twice the average. The force between the layers grows evenly from zero in the middle to its largest value at the wall:`],
-["b",`u = (Δp/L)(R² − r²)/(4 μ) · V = u_max/2, found at r = 0.707 R`],
-["b",`Δp = 32 μ V L/D² = 128 μ Q L/(π D⁴) · τ₀ = Δp D/(4 L)`],
+["b",`u = (Δp/L)(R² − r²)/(4 μ)
+V = u_max/2, found at r = 0.707 R`],
+["b",`Δp = 32 μ V L/D² = 128 μ Q L/(π D⁴)
+τ₀ = Δp D/(4 L)`],
 ["b",`from class: oil of 0.1 N·s/m², 3.5 litres per second, 50 mm, 300 m: Re = 802, Δp = 684 kN/m², τ₀ = 28.5 N/m²`],
 ["v",`That's the law of Hagen and Poiseuille. Half the diameter means 16 times the pressure. Between two flat plates with the gap B, it's similar:`],
-["b",`V = (Δp/L) B²/(12 μ) = ⅔ u_max · if one plate moves with U, add U y/B to the speed`],
+["b",`V = (Δp/L) B²/(12 μ) = ⅔ u_max
+if one plate moves with U, add U y/B to the speed`],
 ["v",`When it's turbulent, whirls carry fast water outward and slow water inward. That works like an extra viscosity, and Prandtl described it with a mixing length of 0.4 y, y being the distance from the wall. Then the speed follows a logarithm:`],
-["b",`u* = √(τ₀/ρ) · (u_max − u)/u* = 5.75 log(R/y) · u_max = V + 3.75 u*`],
+["b",`u* = √(τ₀/ρ)
+(u_max − u)/u* = 5.75 log(R/y)
+u_max = V + 3.75 u*`],
 ["v",`You find the average speed at 0.223 R from the wall. From class: a pipe of 300 mm, 2 m/s in the middle, 1.6 m/s at 100 mm from it.`],
-["b",`0.4 = u* × 5.75 × log(150/50), u* = 0.146 · V = 2 − 3.75 × 0.146 = 1.45 m/s · Q = 0.103 m³/s`],
+["b",`0.4 = u* × 5.75 × log(150/50), u* = 0.146
+V = 2 − 3.75 × 0.146 = 1.45 m/s
+Q = 0.103 m³/s`],
 ["v",`Right at the wall there's still a thin calm layer, δ′ = 11.6 ν/u*. If the bumps k of the wall are hidden in it, the pipe counts as smooth. If they stick out, it's rough:`],
 ["t",`<table><caption>Smooth or rough? (J. Nikuradse)</caption><thead><tr><th>k/δ′</th><th>Wall</th><th>f</th></tr></thead><tbody><tr><td>below 0.25</td><td>smooth</td><td>0.316/Re^0.25, up to Re = 100 000</td></tr><tr><td>0.25 to 6</td><td>in between</td><td>from Moody's chart</td></tr><tr><td>above 6</td><td>rough</td><td>1/√f = 2 log(R/k) + 1.74, Re doesn't matter</td></tr></tbody></table>`],
 ["v",`And pipes get rougher with the years. The bumps grow evenly: k = k₀ + α t. From class: 300 mm, f was 0.020 when new and 0.025 after 10 years. After 25 years?`],
-["b",`new: R/k = 463, k = 0.32 mm · after 10 years: R/k = 196, k = 0.77 mm · after 25: k = 1.43 mm, R/k = 105, f = 0.030`],
+["b",`new: R/k = 463, k = 0.32 mm
+after 10 years: R/k = 196, k = 0.77 mm
+after 25: k = 1.43 mm, R/k = 105, f = 0.030`],
 ["v",`On the board R/k itself was taken as a straight line, which gives 0.035. But it's k that grows evenly.`],
 ["d",`So an old pipe with rust on the inside loses more, though it has the same diameter on paper.`],
 ["h",`And bends and valves?`],
@@ -472,7 +504,8 @@ NAGAR.lesson(10,6,[
 ["h",`And if three tanks meet at one point?`],
 ["v",`Guess the height of the energy line at the meeting point J. That gives the loss and so the flow in each pipe. What comes in must go out. If it doesn't fit, change the guess.`],
 ["b",`from class: tank 1 at 135 m, 1.5 m³/s through 1000 mm, 3000 m, f = 0.015: H_J = 135 − 8.4 = 126.6 m`],
-["b",`tank 2 at 120 m, lower than J, so water runs into it: 0.42 m³/s · for tank 3: 1.5 − 0.42 = 1.08 m³/s`],
+["b",`tank 2 at 120 m, lower than J, so water runs into it: 0.42 m³/s
+for tank 3: 1.5 − 0.42 = 1.08 m³/s`],
 ["v",`You start with a guess. Then go round the loop and add up the losses, plus for one direction and minus for the other. If it isn't zero, correct all the flows in the loop by a little.`],
 ["b",`ΔQ = −Σ(r Q²)/Σ(2 r Q)`],
 ["v",`Hardy Cross invented this too. After two or three rounds it fits.`],
@@ -507,7 +540,9 @@ NAGAR.lesson(10,7,[
 ["v",`Yes, as long as it stays laminar. That's why the same plate feels more pull if you turn its short side along the flow.`],
 ["h",`What does the layer take away from the flow?`],
 ["v",`Three things: water, momentum and energy. You describe each by how far you'd have to move the wall to lose the same.`],
-["b",`δ* = ∫(1 − u/U) dy · θ = ∫(u/U)(1 − u/U) dy · δ_E = ∫(u/U)(1 − u²/U²) dy`],
+["b",`δ* = ∫(1 − u/U) dy
+θ = ∫(u/U)(1 − u/U) dy
+δ_E = ∫(u/U)(1 − u²/U²) dy`],
 ["t",`<table><caption>Loss in the layer, as a share of δ</caption><thead><tr><th>Shape of the speed, η = y/δ</th><th>δ*</th><th>θ</th><th>δ_E</th><th>H = δ*/θ</th></tr></thead><tbody><tr><td>straight line, η</td><td>1/2</td><td>1/6</td><td>1/4</td><td>3.0</td></tr><tr><td>parabola, 2η − η²</td><td>1/3</td><td>2/15</td><td>22/105</td><td>2.5</td></tr><tr><td>cubic, 1.5η − 0.5η³</td><td>3/8</td><td>39/280</td><td>0.216</td><td>2.7</td></tr><tr><td>turbulent, η^(1/7)</td><td>1/8</td><td>7/72</td><td>7/40</td><td>1.3</td></tr></tbody></table>`],
 ["v",`In my class the laminar one was taken as η², which gives 2/3, 2/15 and 4/21. But that would mean no friction at the wall. Theodore von Kármán connected the friction with the lost momentum:`],
 ["b",`τ₀ = ρ U² dθ/dx`],
@@ -548,9 +583,11 @@ NAGAR.lesson(10,7,[
 ["v",`Remember that number. It will tell us how large the tank of the water works has to be.`],
 ["h",`And what lifts an aeroplane?`],
 ["v",`The wing pushes air downward, and the air pushes the wing up. Seen in another way, the air above is faster, so the pressure there is lower. It's the same for the roof of the market shed.`],
-["b",`lift = C_L × ½ ρ V² × A · for a thin wing C_L = 2π sin α, α being the angle to the wind`],
+["b",`lift = C_L × ½ ρ V² × A
+for a thin wing C_L = 2π sin α, α being the angle to the wind`],
 ["v",`A ball that spins drags the air around. On one side it adds to the wind, on the other it works against it. So it's pushed to the side. H. G. Magnus described this, and every spin bowler uses it.`],
-["b",`kite from class: 1 m², weight 10 N, string 30 N at 45°, wind 30 km/h: sideways 21.2 N, so C_D = 0.50 · up 10 + 21.2 = 31.2 N, so C_L = 0.73`],
+["b",`kite from class: 1 m², weight 10 N, string 30 N at 45°, wind 30 km/h: sideways 21.2 N, so C_D = 0.50
+up 10 + 21.2 = 31.2 N, so C_L = 0.73`],
 ["d",`So the wind that took the roof off and the wing of an aeroplane are one and the same thing.`]
 ]);
 NAGAR.scene(10,7,{
@@ -581,22 +618,26 @@ NAGAR.lesson(10,8,[
 ["b",`for the same 7.2 m³/s, the water must now be 2.19 m deep`],
 ["d",`69 cm higher! So cleaning a canal isn't housekeeping. It's a part of its strength.`],
 ["t",`<table><caption>Measures of a channel (side slope m to 1, depth y)</caption><thead><tr><th>Shape</th><th>Area A</th><th>Wet edge P</th><th>Width at the top T</th></tr></thead><tbody><tr><td>Rectangle</td><td>B y</td><td>B + 2y</td><td>B</td></tr><tr><td>Triangle</td><td>m y²</td><td>2y √(1 + m²)</td><td>2 m y</td></tr><tr><td>Trapezium</td><td>(B + m y) y</td><td>B + 2y √(1 + m²)</td><td>B + 2 m y</td></tr></tbody></table>`],
-["b",`hydraulic radius R = A/P · hydraulic depth D = A/T`],
+["b",`hydraulic radius R = A/P
+hydraulic depth D = A/T`],
 ["b",`from class: B = 10 m, m = 1.5, y = 3 m, S = 0.0003, n = 0.012: A = 43.5, P = 20.8, R = 2.09 m`],
 ["b",`V = 2.36 m/s, Q = 102.6 m³/s`],
 ["t",`<table><caption>Roughness n</caption><thead><tr><th>Channel</th><th>n</th></tr></thead><tbody><tr><td>Smooth concrete</td><td>0.012 to 0.014</td></tr><tr><td>Brick</td><td>0.015 to 0.017</td></tr><tr><td>Clean earth</td><td>0.020 to 0.025</td></tr><tr><td>River with weeds and stones</td><td>0.030 to 0.050</td></tr></tbody></table>`],
 ["v",`Antoine Chézy's older formula is V = C √(R S). The two belong together: C = R^(1/6)/n. And for a bed of loose stones with the size d in metres, A. Strickler found n = d^(1/6)/21. In my class it's 24, for a slightly different size of stone.`],
 ["v",`If a river is much wider than deep, R is simply the depth. Then:`],
-["b",`q = y^(5/3) √S/n · 20 % more depth gives 1.2^(5/3) = 1.36 times the flow`],
+["b",`q = y^(5/3) √S/n
+20 % more depth gives 1.2^(5/3) = 1.36 times the flow`],
 ["d",`Why does the water run steadily and not faster and faster, like a ball on a slope?`],
 ["v",`Because friction grows with the speed, until it holds the weight. That's called uniform flow. The pull along the bed is then:`],
-["b",`τ₀ = γ R S · 3 m wide, 1.5 m deep, S = 0.0002: 9810 × 0.75 × 0.0002 = 1.5 N/m²`],
+["b",`τ₀ = γ R S
+3 m wide, 1.5 m deep, S = 0.0002: 9810 × 0.75 × 0.0002 = 1.5 N/m²`],
 ["h",`Which kinds of flow are there?`],
 ["t",`<table><caption>Kinds of flow</caption><thead><tr><th>Name</th><th>Depth</th><th>Example</th></tr></thead><tbody><tr><td>Uniform</td><td>same everywhere</td><td>long straight canal</td></tr><tr><td>Gradually varied</td><td>changes slowly over kilometres</td><td>behind a weir</td></tr><tr><td>Rapidly varied</td><td>changes within metres</td><td>hydraulic jump</td></tr><tr><td>Spatially varied</td><td>water comes in or goes out along the way</td><td>roof gutter, side weir</td></tr><tr><td>Unsteady</td><td>changes with time</td><td>flood wave, gate that's closed</td></tr></tbody></table>`],
 ["h",`How do I measure the speed?`],
 ["g",FIG.vel108,`Lines of equal speed in a canal, and the speed over the depth.`],
 ["v",`The fastest water is a little below the surface, because the sides slow it and small cross currents carry slow water to the top. For the average, hang a current meter in the water:`],
-["b",`shallow: V at 0.6 of the depth · deeper: (V at 0.2 + V at 0.8)/2`],
+["b",`shallow: V at 0.6 of the depth
+deeper: (V at 0.2 + V at 0.8)/2`],
 ["b",`2.0 at 0.2 and 0.5 at 0.8: V = 1.25 m/s`],
 ["v",`Or let a float drift. The average is 0.8 to 0.95 of the speed at the surface.`],
 ["v",`I couldn't have said it better.`],
@@ -626,8 +667,10 @@ NAGAR.lesson(10,8,[
 ["g",FIG.energy,`For the same flow, the same energy can belong to two depths: one calm and one shooting.`],
 ["d",`The curve has a lowest point. So with less energy than that, this flow can't pass at all?`],
 ["v",`No. That lowest point is the critical depth. For a rectangle:`],
-["b",`yc = (q²/g)^(1/3) = (1.805²/9.81)^(1/3) = 0.69 m · Ec = 1.5 yc`],
-["b",`any shape: Q² T = g A³, E_c = y_c + A/(2T) · triangle: y_c = (2 Q²/(g m²))^(1/5), E_c = 1.25 y_c`],
+["b",`yc = (q²/g)^(1/3) = (1.805²/9.81)^(1/3) = 0.69 m
+Ec = 1.5 yc`],
+["b",`any shape: Q² T = g A³, E_c = y_c + A/(2T)
+triangle: y_c = (2 Q²/(g m²))^(1/5), E_c = 1.25 y_c`],
 ["v",`The two depths with the same energy are called alternate depths:`],
 ["b",`q²/(2g) = y₁² y₂²/(y₁ + y₂)`],
 ["b",`from class: 2.5 m wide, 6.48 m³/s, E = 1.5 m: y = 1.30 m (Fr = 0.56) and 0.63 m (Fr = 1.67)`],
@@ -638,7 +681,8 @@ NAGAR.lesson(10,8,[
 ["d",`Then there isn't enough energy to pass. The water has to pile up in front of it until there is.`],
 ["v",`That's called choking. You see it at bridges that are too narrow. In a flood, the river stands higher above them than below.`],
 ["v",`Now with numbers. A canal of 5 m carries 15 m³/s, 2 m deep. How high may a step in the bed be, before the water piles up?`],
-["b",`E = 2 + 3²/(2 × 9.81 × 2²) = 2.115 m · least energy: 1.5 × (3²/9.81)^(1/3) = 1.457 m`],
+["b",`E = 2 + 3²/(2 × 9.81 × 2²) = 2.115 m
+least energy: 1.5 × (3²/9.81)^(1/3) = 1.457 m`],
 ["b",`highest step: 2.115 − 1.457 = 0.66 m`],
 ["v",`Or how narrow may a bridge make it?`],
 ["b",`q_max = √(9.81 × (2.115/1.5)³) = 5.24 m³/s for each metre, so 15/5.24 = 2.86 m`],
@@ -685,17 +729,22 @@ NAGAR.lesson(10,9,[
 ["b",`dy/dx = (S₀ − Sf)/(1 − Fr²)`],
 ["d",`If friction takes away just what the slope gives, the top is zero. Then the depth doesn't change. That must be the normal depth.`],
 ["v",`This formula assumes that the depth changes slowly, that the pressure grows straight with the depth, and that friction is the same as in uniform flow at that depth, with Sf in place of the slope. Written with the energy it's even simpler:`],
-["b",`dE/dx = S₀ − Sf · Sf = n² V²/R^(4/3)`],
+["b",`dE/dx = S₀ − Sf
+Sf = n² V²/R^(4/3)`],
 ["v",`Yes. Near the weir the water is deep and slow, so there's hardly any friction, and the depth changes nearly as fast as the bed falls. Further up it gets shallower and faster, and the two come closer.`],
 ["h",`Can you show me the numbers?`],
 ["v",`The canal from the last chapter: normal depth 1.5 m, and 2.5 m at the weir. Go in steps. From 2.5 to 2.4 m:`],
 ["b",`step = (E₁ − E₂)/(S₀ − Sf) = 334 m`],
 ["d",`A third of a kilometre for only 10 cm!`],
-["b",`2.5 → 2.0 m: 1.9 km · 2.5 → 1.6 m: 4.6 km`],
+["b",`2.5 → 2.0 m: 1.9 km
+2.5 → 1.6 m: 4.6 km`],
 ["v",`And it never gets quite back to 1.5. It just comes closer and closer.`],
 ["v",`One more from class, in shooting flow: a wide channel, S₀ = 0.004, n = 0.015, q = 8, and the depth is 1 m. How far to the normal depth?`],
-["b",`y_n = (8 × 0.015/√0.004)^0.6 = 1.47 m · y_c = (64/9.81)^(1/3) = 1.87 m, so it's steep, and we're below both`],
-["b",`1.00 → 1.234 m: 131 m · 1.234 → 1.469 m: 251 m · together 382 m`],
+["b",`y_n = (8 × 0.015/√0.004)^0.6 = 1.47 m
+y_c = (64/9.81)^(1/3) = 1.87 m, so it's steep, and we're below both`],
+["b",`1.00 → 1.234 m: 131 m
+1.234 → 1.469 m: 251 m
+together 382 m`],
 ["v",`You choose the depths and get the lengths. That's the direct step method. In the standard step method you choose the lengths, for example 100 m, and try depths until the energy fits. You need it for rivers, where every cross-section is different.`],
 ["d",`So the fields at 1 km stand under 70 cm more than before. They had no chance.`],
 ["s",`backw`,`The canal with its weir. Choose how much the weir is raised.`],
@@ -707,9 +756,13 @@ NAGAR.lesson(10,9,[
 ["h",`Why are there twelve kinds of curves?`],
 ["d",`My book lists M1, M2, M3, S1 and so on. Do I have to learn them all by heart?`],
 ["v",`No, if you know how they're made. The letter tells you about the slope. M is mild, where the normal flow is calm. S is steep, where it's shooting. Then draw two lines: the normal depth and the critical depth. The number tells you where the water is: 1 above both, 2 between them, 3 below both.`],
-["b",`critical slope of a wide channel: S_c = g n²/y_c^(1/3) · mild: S₀ below it · steep: S₀ above it`],
+["b",`critical slope of a wide channel: S_c = g n²/y_c^(1/3)
+mild: S₀ below it
+steep: S₀ above it`],
 ["g",FIG.profiles,`The three curves on a mild slope, and where you meet them.`],
-["b",`M1: behind a weir · M2: before a fall · M3: after a gate with a small opening`],
+["b",`M1: behind a weir
+M2: before a fall
+M3: after a gate with a small opening`],
 ["g",FIG.gvf109,`All twelve curves. Red is the critical depth, dashed blue the normal depth.`],
 ["t",`<table><caption>The twelve curves</caption><thead><tr><th>Slope</th><th>Above both lines (1)</th><th>Between (2)</th><th>Below both (3)</th></tr></thead><tbody><tr><td>Mild, y_n above y_c</td><td>M1: dam</td><td>M2: fall</td><td>M3: gate</td></tr><tr><td>Steep, y_n below y_c</td><td>S1: dam, after a jump</td><td>S2: from mild to steep</td><td>S3: gate</td></tr><tr><td>Critical, y_n = y_c</td><td>C1: dam</td><td>–</td><td>C3: gate</td></tr><tr><td>Level bed</td><td>–</td><td>H2: fall</td><td>H3: gate</td></tr><tr><td>Rising bed</td><td>–</td><td>A2: fall</td><td>A3: gate</td></tr></tbody></table>`],
 ["v",`Three rules are enough to draw them. In zones 1 and 3 the depth grows along the flow, in zone 2 it shrinks. A curve comes to the normal depth slowly, like a road that joins another. And it would cross the critical depth at a right angle, but there the formula isn't right any more, because the change is too quick.`],
@@ -737,9 +790,11 @@ NAGAR.lesson(10,10,[
 ["v",`Energy is lost, so you can't use it here. But the push of the water and its momentum on both sides must fit together. This gives:`],
 ["b",`y₂ = (y₁/2) × [√(1 + 8 Fr₁²) − 1]`],
 ["v",`y₁ is the depth before the jump and y₂ after it. Each metre of the weir carries 5 m³/s, and at the bottom the water is 0.5 m deep.`],
-["b",`V₁ = 5/0.5 = 10 m/s · Fr₁ = 10/√(9.81 × 0.5) = 4.52`],
+["b",`V₁ = 5/0.5 = 10 m/s
+Fr₁ = 10/√(9.81 × 0.5) = 4.52`],
 ["b",`y₂ = 0.25 × [√(1 + 8 × 20.4) − 1] = 2.95 m`],
-["b",`or: y₁ y₂ (y₁ + y₂) = 2 q²/g = 2 y_c³ · the same formula works backward with y₂ and Fr₂`],
+["b",`or: y₁ y₂ (y₁ + y₂) = 2 q²/g = 2 y_c³
+the same formula works backward with y₂ and Fr₂`],
 ["g",FIG.jump,`The jump below the weir. The energy line drops by 2.5 m in the foam.`],
 ["h",`How much energy is destroyed?`],
 ["b",`EL = (y₂ − y₁)³/(4 y₁ y₂) = 2.45³/(4 × 0.5 × 2.95) = 2.50 m`],
@@ -761,7 +816,9 @@ NAGAR.lesson(10,10,[
 ["v",`Then the jump is pressed back against the weir and drowned. The fast water dives under the slow water and runs along the bottom for a long way. That isn't good either.`],
 ["t",`<table><caption>Where the jump stands</caption><thead><tr><th>Water below, y_t</th><th>Name</th></tr></thead><tbody><tr><td>equal to y₂</td><td>free jump, right at the gate</td></tr><tr><td>less than y₂</td><td>repelled, it runs away</td></tr><tr><td>more than y₂</td><td>drowned</td></tr></tbody></table>`],
 ["b",`from class: 3 m wide, 18 m³/s, gate open 0.67 m, the jet gets narrower to 0.6 of it: y₁ = 0.40 m, Fr₁ = 7.5, y₂ = 4.08 m`],
-["b",`river 3.6 m: repelled · 4.08 m: free · 5.0 m: drowned`],
+["b",`river 3.6 m: repelled
+4.08 m: free
+5.0 m: drowned`],
 ["v",`And if the channel isn't a rectangle, start from the specific force: A₁ ȳ₁ + Q²/(g A₁) = A₂ ȳ₂ + Q²/(g A₂). For a triangle with sides 1 to 1 and depths of 0.25 and 1.5 m that gives 0.84 m³/s and a loss of 8 m.`],
 ["s",`tailw`,`The jump below our weir. Change the depth of the river below.`],
 ["y",`v5gXfyViGIE`,`A jump forms in a glass channel when a small weir is put in at the end (2 minutes).`],
@@ -792,11 +849,13 @@ NAGAR.lesson(10,11,[
 ["b",`F = ρ a V²`],
 ["g",FIG.jets1011,`A jet on five kinds of plates. The red arrow is the force.`],
 ["t",`<table><caption>Force of a jet</caption><thead><tr><th>Plate</th><th>Force</th><th>Best efficiency</th></tr></thead><tbody><tr><td>Stands still, upright</td><td>ρ a V²</td><td>0, it does no work</td></tr><tr><td>Stands still, at an angle θ to the jet</td><td>ρ a V² sin θ, at a right angle to the plate</td><td>0</td></tr><tr><td>Curved, turns the water back to β from the jet's line</td><td>ρ a V² (1 + cos β)</td><td>0</td></tr><tr><td>One plate that moves away</td><td>ρ a (V − u)²</td><td>30 % at u = V/3</td></tr><tr><td>One curved cup that moves away</td><td>ρ a (V − u)² (1 + cos β)</td><td>59 % at u = V/3</td></tr><tr><td>Many plates on a wheel</td><td>ρ a V (V − u)</td><td>50 % at u = V/2</td></tr><tr><td>Many cups on a wheel</td><td>ρ a V (V − u)(1 + k cos β)</td><td>nearly 100 % at u = V/2</td></tr></tbody></table>`],
-["b",`100 mm, 30 m/s, upright plate: 1000 × 0.00785 × 900 = 7.07 kN · turned back to 60°: 10.6 kN`],
+["b",`100 mm, 30 m/s, upright plate: 1000 × 0.00785 × 900 = 7.07 kN
+turned back to 60°: 10.6 kN`],
 ["v",`On a slanted plate the water shares itself unevenly: Q (1 + cos θ)/2 to the easy side, Q (1 − cos θ)/2 to the other. And a plate that hangs on a hinge swings out until its weight holds it: sin θ = ρ a V²/W.`],
 ["b",`from class: 50 mm, 20 m/s, 60°: 680 N on the plate, 589 N of it along the jet`],
 ["v",`Now the plate moves away with speed u. The water catches up only with V − u. In a wheel there's always a next plate, so no water is lost.`],
-["b",`F = ρ a V (V − u) · power = F × u`],
+["b",`F = ρ a V (V − u)
+power = F × u`],
 ["g",FIG.wheel,`The power of a wheel at different speeds.`],
 ["d",`At u = 0 it's zero and at u = V it's zero. The top is right in the middle, at half the speed of the jet!`],
 ["v",`With flat plates you get at most half of the energy. Can you see why?`],
@@ -807,7 +866,9 @@ NAGAR.lesson(10,11,[
 ["t",`<table><caption>Pelton wheel</caption><thead><tr><th>What</th><th>Value</th></tr></thead><tbody><tr><td>Speed of the jet</td><td>0.98 √(2 g H)</td></tr><tr><td>Speed of the cups</td><td>0.43 to 0.47 √(2 g H)</td></tr><tr><td>Wheel/jet, m = D/d</td><td>11 to 14</td></tr><tr><td>Number of cups</td><td>15 + m/2</td></tr><tr><td>Angle through which the water is turned</td><td>160 to 170°</td></tr><tr><td>Loss on the cup, k</td><td>0.85 to 0.98</td></tr><tr><td>Jets</td><td>up to 2 on a lying shaft, up to 6 on an upright one</td></tr></tbody></table>`],
 ["v",`A needle in the nozzle regulates the flow. A deflector turns the jet aside, if the load goes away suddenly, so that you don't have to close the pipe quickly.`],
 ["b",`from class: two jets, 7500 kW, H = 400 m, η₀ = 0.8, k = 0.85, 15°, u = 0.47 √(2gH)`],
-["b",`each jet: Q = 3750/(0.8 × 9.81 × 400) = 1.19 m³/s · V = 86.8 m/s, u = 41.6 m/s · d = 132 mm`],
+["b",`each jet: Q = 3750/(0.8 × 9.81 × 400) = 1.19 m³/s
+V = 86.8 m/s, u = 41.6 m/s
+d = 132 mm`],
 ["b",`force: 1000 × 2.39 × (86.8 − 41.6) × (1 + 0.85 cos 15°) = 197 kN`],
 ["t",`<table><caption>Efficiencies</caption><thead><tr><th>Name</th><th>From</th><th>To</th></tr></thead><tbody><tr><td>Nozzle</td><td>γ Q H</td><td>energy of the jet</td></tr><tr><td>Wheel</td><td>energy of the jet</td><td>runner</td></tr><tr><td>Hydraulic</td><td>γ Q H</td><td>runner</td></tr><tr><td>Mechanical</td><td>runner</td><td>shaft</td></tr><tr><td>Overall η₀</td><td>γ Q H</td><td>shaft. All of them multiplied</td></tr></tbody></table>`],
 ["v",`H is the net height, what's left after the friction in the penstock.`],
@@ -823,19 +884,27 @@ NAGAR.lesson(10,11,[
 ["v",`N is the speed, P the power in kW and H the height. For 5000 kW, 500 turns a minute and 300 m:`],
 ["b",`Ns = 500 × √5000/300^1.25 = 28`],
 ["g",FIG.turbines,`Which turbine suits which height.`],
-["b",`up to about 50: Pelton · about 60 to 300: Francis · above 300: Kaplan`],
+["b",`up to about 50: Pelton
+about 60 to 300: Francis
+above 300: Kaplan`],
 ["d",`So little water from a great height: Pelton. A lot of water from a small height: Kaplan, which looks like a ship's propeller.`],
 ["v",`And Francis in between. In these two, the wheel is completely under water. The water pushes with its pressure, not only with its speed. They're called reaction turbines.`],
 ["t",`<table><caption>Sorted by the way of the water</caption><thead><tr><th>Way</th><th>Turbine</th></tr></thead><tbody><tr><td>Along the rim</td><td>Pelton</td></tr><tr><td>Inward</td><td>old Francis</td></tr><tr><td>Outward</td><td>Fourneyron</td></tr><tr><td>Along the shaft</td><td>propeller, and Kaplan with blades that can be turned</td></tr><tr><td>Inward, then along the shaft</td><td>modern Francis</td></tr></tbody></table>`],
 ["h",`How do I calculate a wheel that's under water?`],
 ["g",FIG.tri1011,`The velocity triangle where the water enters a Francis wheel.`],
 ["v",`Draw three arrows. V is the water as you see it from the bank. u is the edge of the wheel. V_r is the water as an ant on the blade would see it. V is always u and V_r together. Split V into two parts: along the rim, V_w, which does the work, and across, V_f, which carries the flow.`],
-["b",`P = ρ Q (V_w1 u₁ − V_w2 u₂) · efficiency = (V_w1 u₁ − V_w2 u₂)/(g H)`],
-["b",`u = π D N/60 · Q = π D B V_f, less 5 to 10 % for the thickness of the blades`],
+["b",`P = ρ Q (V_w1 u₁ − V_w2 u₂)
+efficiency = (V_w1 u₁ − V_w2 u₂)/(g H)`],
+["b",`u = π D N/60
+Q = π D B V_f, less 5 to 10 % for the thickness of the blades`],
 ["v",`Leonhard Euler found the first line. The best wheel lets the water out without any whirl, V_w2 = 0.`],
 ["v",`From class: 1.2 m, 450 turns, H = 120 m, 0.4 m², V at 20° and V_r at 60° to the rim, no whirl at the exit.`],
-["b",`u₁ = π × 1.2 × 450/60 = 28.3 m/s · V₁ = 38.1 m/s · V_w1 = 35.8, V_f1 = 13.0 m/s`],
-["b",`Q = 0.4 × 13.0 = 5.2 m³/s · P = 1000 × 5.2 × 35.8 × 28.3 = 5270 kW · efficiency = 35.8 × 28.3/(9.81 × 120) = 86 %`],
+["b",`u₁ = π × 1.2 × 450/60 = 28.3 m/s
+V₁ = 38.1 m/s
+V_w1 = 35.8, V_f1 = 13.0 m/s`],
+["b",`Q = 0.4 × 13.0 = 5.2 m³/s
+P = 1000 × 5.2 × 35.8 × 28.3 = 5270 kW
+efficiency = 35.8 × 28.3/(9.81 × 120) = 86 %`],
 ["v",`And a Kaplan: Q = (π/4)(D² − d²) V_f, with a hub of d = 0.35 to 0.6 D. The tips run at 1.3 to 2.3 √(2gH), and the water at about 0.6 to 0.7 of it.`],
 ["b",`from class: 15 MW, H = 30 m, η₀ = 0.9, hub 0.35 D, 0.65 and 2.0: Q = 56.6 m³/s, D = 2.28 m, N = 406, Ns = 708`],
 ["s",`turb`,`The three wheels at work.`],
@@ -851,12 +920,20 @@ NAGAR.lesson(10,11,[
 ["v",`H_a is the air, 10.3 m, H_v the vapour, H_s the height of the wheel above the water below. A cone that opens by no more than 8° is best. If there's no room below, use a bent tube with a wide flat end. And polish the blades, or make them of stainless steel.`],
 ["h",`How do I test a large turbine?`],
 ["v",`You build a small one of the same shape. If both have the same specific speed, they behave alike. From the small one you calculate the large one, as with your tray of sand.`],
-["b",`same for both: N D/√H · Q/(D³ N) · P/(D⁵ N³)`],
+["b",`these three are the same for both
+N D/√H
+Q/(D³ N)
+P/(D⁵ N³)`],
 ["v",`And for the same turbine under another height, D stays:`],
-["b",`unit speed N/√H · unit flow Q/√H · unit power P/H^1.5`],
+["b",`unit speed N/√H
+unit flow Q/√H
+unit power P/H^1.5`],
 ["b",`from class: 200 turns, 25 m, 9 m³/s, 1987 kW. Under 20 m: 179 turns, 8.05 m³/s, 1421 kW`],
 ["v",`Another: 5 MW at 100 m and 500 turns, efficiency 0.9. The laboratory has only 5 m of height and 0.5 m³/s.`],
-["b",`Q = 5.66 m³/s · Ns equal: N_m = 178 · D_m/D = √(5/100) × 500/178 = 0.63 · P_m = 22 kW`],
+["b",`Q = 5.66 m³/s
+Ns equal: N_m = 178
+D_m/D = √(5/100) × 500/178 = 0.63
+P_m = 22 kW`],
 ["d",`On the board the scale was 1 to 20.`],
 ["v",`That's the ratio of the heights. The size follows from N D/√H.`],
 ["v",`Large machines lose less at the walls. L. F. Moody's rule for that: (1 − η)/(1 − η_m) = (D_m/D)^0.2.`]
@@ -884,9 +961,12 @@ NAGAR.lesson(10,12,[
 ["h",`How high can the wheel throw the water?`],
 ["g",FIG.vanes1012,`Three shapes of blades. Nearly all pumps have the first.`],
 ["v",`The water goes in without whirl and leaves with the whirl V_w2. Euler again:`],
-["b",`height given to the water: V_w2 u₂/g · V_w2 = u₂ − V_f2/tan φ`],
+["b",`height given to the water: V_w2 u₂/g
+V_w2 = u₂ − V_f2/tan φ`],
 ["b",`from class: 450 mm outside, 200 inside, 1440 turns, V_f = 2.5 m/s, blades back at 25°`],
-["b",`u₂ = 33.9 m/s · V_w2 = 33.9 − 5.4 = 28.6 m/s · height = 28.6 × 33.9/9.81 = 99 m`],
+["b",`u₂ = 33.9 m/s
+V_w2 = 33.9 − 5.4 = 28.6 m/s
+height = 28.6 × 33.9/9.81 = 99 m`],
 ["v",`On the board the 5.4 was added, which gives about 136 m. That would be right for blades that lean forward. When they lean back, you subtract.`],
 ["d",`If forward blades give more, why does nobody use them?`],
 ["v",`Their power grows without end when more water flows, and the motor burns. And the water leaves so fast that much is lost. With blades that lean back, the power has a limit.`],
@@ -917,7 +997,9 @@ NAGAR.lesson(10,12,[
 ["b",`specific speed of a pump: Ns = N √Q/H_m^0.75 (for a turbine it has √P and H^1.25)`],
 ["b",`from class: 180 m to lift, pumps with Ns = 30, 1450 turns, 0.2 m³/s: each gives (1450 × √0.2/30)^(4/3) = 60 m, so 3 in a row`],
 ["h",`What if I run it faster?`],
-["b",`flow: with N · height: with N² · power: with N³`],
+["b",`flow: with N
+height: with N²
+power: with N³`],
 ["d",`If I let it run 20 % faster, it needs 73 % more power!`],
 ["v",`And the other way round. If you need a little less water, don't close a valve. Let the pump run slower. With 80 % of the speed, it needs only half of the power.`],
 ["h",`Why must it be filled with water first?`],
@@ -927,7 +1009,9 @@ NAGAR.lesson(10,12,[
 ["v",`That one works with a piston. With each stroke it lifts a fixed amount, however high it has to go. So it's good for small flows and great heights. But the water stops and starts with each stroke. In a long pipe, you put an air chamber near it, so that the flow becomes even.`],
 ["v",`There are others too. A jet pump has no moving part, a fast thin jet drags the water along. A gear pump pushes thick oil. And a hydraulic ram uses its own water hammer: a lot of water falls a little and throws some of it up high, without any motor.`],
 ["g",FIG.recip1012,`A piston pump. The upper valve is open when the piston pushes, the lower one when it pulls.`],
-["b",`one side: Q = A L N/60 · both sides: about twice that · slip = 1 − real flow/calculated flow, about 2 %`],
+["b",`one side: Q = A L N/60
+both sides: about twice that
+slip = 1 − real flow/calculated flow, about 2 %`],
 ["b",`from class: piston 200 mm, stroke 300 mm, 50 strokes a minute: 7.85 litres per second. Real 7.36, slip 6.3 %`],
 ["b",`power: 9.81 × 0.00736 × (3.5 + 11.5) = 1.08 kW`],
 ["v",`Sometimes more comes than calculated. Then the slip is negative. It happens with a long suction pipe and quick strokes: the water is still moving and both valves are open.`]

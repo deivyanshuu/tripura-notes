@@ -15,7 +15,7 @@ voice:{who:"The cube mould speaks",text:`<p>I was bought to hold the truth about
 theory:`<h4>Quality systems</h4>
 <p>Quality of design and conformance; cost of quality (prevention, appraisal, internal and external failure); Deming's PDCA; TQM (customer focus, continuous improvement, involvement); ISO 9000 family (quality management systems); six sigma (3.4 defects per million; DMAIC).</p>
 <h4>Statistical quality control</h4>
-<div class="eq">x̄-chart: x̿ ± A<sub>2</sub>R̄ · R-chart: D<sub>3</sub>R̄, D<sub>4</sub>R̄ · p-chart: p̄ ± 3√[p̄(1 − p̄)/n] · c-chart: c̄ ± 3√c̄</div>
+<div class="eq">x̄-chart: x̿ ± A<sub>2</sub>R̄<br>R-chart: D<sub>3</sub>R̄, D<sub>4</sub>R̄<br>p-chart: p̄ ± 3√[p̄(1 − p̄)/n]<br>c-chart: c̄ ± 3√c̄</div>
 <p>Acceptance sampling: single, double, sequential plans; OC curve; producer's (α) and consumer's (β) risks; AQL, LTPD.</p>
 <h4>Inventory and reliability</h4>
 <p>EOQ = √(2DS/H) (D annual demand, S cost per order, H holding cost per unit per year); reorder point; ABC analysis. Reliability: MTBF, failure rate, bathtub curve (infant mortality, useful life, wear-out); preventive and predictive maintenance.</p>
@@ -55,7 +55,7 @@ talk:[
 feeling:`<p>Engineering economy compares alternatives by converting all their cash flows to a common basis at an interest rate: present worth, equivalent annual worth, capitalised cost (for perpetual works), rate of return, or benefit–cost ratio. Depreciation spreads an asset's cost over its life for accounts and for replacement decisions.</p>`,
 voice:{who:"The cheap roof speaks",text:`<p>I am cheap to buy and dear to keep. Every fifteen years you will pay for me again. Count my whole life before you choose me.</p>`},
 theory:`<h4>Interest factors</h4>
-<div class="eq">F = P(1 + i)ⁿ · P = F/(1 + i)ⁿ · A = P[i(1 + i)ⁿ/((1 + i)ⁿ − 1)] (capital recovery) · A = F[i/((1 + i)ⁿ − 1)] (sinking fund) · capitalised cost = P + A/i</div>
+<div class="eq">F = P(1 + i)ⁿ<br>P = F/(1 + i)ⁿ<br>A = P[i(1 + i)ⁿ/((1 + i)ⁿ − 1)] (capital recovery)<br>A = F[i/((1 + i)ⁿ − 1)] (sinking fund)<br>capitalised cost = P + A/i</div>
 <p>Nominal vs effective interest; continuous compounding e<sup>rn</sup>.</p>
 <h4>Comparison methods</h4>
 <p>Present worth (equal lives or common multiple), annual worth, future worth, capitalised cost (infinite life), internal rate of return (where PW = 0), benefit–cost ratio (B/C &gt; 1 acceptable), payback period, break-even (fixed cost/(price − variable cost)).</p>

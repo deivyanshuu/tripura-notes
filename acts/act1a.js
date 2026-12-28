@@ -47,14 +47,14 @@ theory:`<p><b>Force</b> is an action that changes, or tends to change, the state
 <h4>Triangle and polygon laws</h4>
 <p>Placing forces tip to tail gives the same result: the closing side, from the first tail to the last tip, is the resultant. If the polygon closes by itself, the resultant is zero and the forces are in equilibrium (1.3). For three forces this closing triangle is the basis of Lami's theorem.</p>
 <h4>Resolution into components</h4>
-<div class="eq"><div>Fx = F cos θ <span>·</span> Fy = F sin θ <span>θ measured anticlockwise from the +x axis</span></div><div>R = √((ΣFx)² + (ΣFy)²) <span>·</span> direction: θR = atan2(ΣFy, ΣFx)</div></div>
+<div class="eq"><div>Fx = F cos θ<br>Fy = F sin θ <span>θ measured anticlockwise from the +x axis</span></div><div>R = √((ΣFx)² + (ΣFy)²)<br>direction: θR = atan2(ΣFy, ΣFx)</div></div>
 <p>Components need not be at right angles: a force can be split along any two non-parallel lines with the sine rule. But rectangular components are the ones that add simply, which is why they are used for many forces.</p>
 <p class="trap"><b>Exam trap.</b> Take the quadrant of the resultant from the <em>signs</em> of ΣFx and ΣFy, not from tan⁻¹ on a calculator: tan⁻¹ of a negative number returns a fourth-quadrant angle even when the force points into the second.</p>`,
 deriv:[
 {t:"Parallelogram law: magnitude and direction of the resultant",open:true,
  pre:"Let P lie along the x-axis and Q make angle θ with P. Resolve both into x and y components and add.",
  steps:["P = (P, 0); Q = (Q cos θ, Q sin θ).","R = P + Q = (P + Q cos θ, Q sin θ).","R² = (P + Q cos θ)² + (Q sin θ)² = P² + 2PQ cos θ + Q²(cos²θ + sin²θ).","Since cos²θ + sin²θ = 1: R² = P² + Q² + 2PQ cos θ.","The direction from P: tan α = (y-component)/(x-component) = Q sin θ / (P + Q cos θ)."],
- res:"R² = P² + Q² + 2PQ cos θ · tan α = Q sin θ/(P + Q cos θ)",
+ res:"R² = P² + Q² + 2PQ cos θ<br>tan α = Q sin θ/(P + Q cos θ)",
  check:"every term in R² is a force squared [N²]; tan α is a ratio of forces [–]."},
 {t:"Equal forces: R = 2P cos(θ/2)",
  steps:["Put Q = P: R² = 2P² + 2P² cos θ = 2P²(1 + cos θ).","Use 1 + cos θ = 2 cos²(θ/2): R² = 4P² cos²(θ/2).","R = 2P cos(θ/2); and tan α = sin θ/(1 + cos θ) = tan(θ/2), so α = θ/2."],
@@ -198,7 +198,7 @@ theory:`<h4>Conditions of equilibrium</h4>
 <p>If three concurrent coplanar forces are in equilibrium, each is proportional to the sine of the angle between the other two (derivation below): P/sin α = Q/sin β = R/sin γ.</p>
 <h4>When things move: Newton and D'Alembert</h4>
 <p>Newton's second law: ΣF = m a. D'Alembert's principle: adding the inertia force −m a to the FBD turns the dynamics problem into an equilibrium problem, ΣF − m a = 0, so the same tools apply.</p>
-<div class="eq"><div>Lift accelerating upward at a: R = m(g + a) <span>·</span> downward: R = m(g − a) <span>·</span> free fall: R = 0</div><div>Atwood machine (masses m₁ > m₂ over a light frictionless pulley): a = (m₁ − m₂)g/(m₁ + m₂) <span>·</span> T = 2m₁m₂g/(m₁ + m₂)</div></div>`,
+<div class="eq"><div>Lift accelerating upward at a: R = m(g + a)<br>downward: R = m(g − a)<br>free fall: R = 0</div><div>Atwood machine (masses m₁ > m₂ over a light frictionless pulley): a = (m₁ − m₂)g/(m₁ + m₂)<br>T = 2m₁m₂g/(m₁ + m₂)</div></div>`,
 deriv:[
 {t:"Lami's theorem from the triangle of forces",open:true,
  pre:"Three concurrent forces P, Q, R in equilibrium; α is the angle between Q and R, β between R and P, γ between P and Q.",
@@ -206,7 +206,7 @@ deriv:[
  res:"P/sin α = Q/sin β = R/sin γ",check:"forces divided by dimensionless sines [N] on every side."},
 {t:"Atwood machine",
  steps:["FBD of m₁ (moving down): m₁g − T = m₁a. FBD of m₂ (moving up): T − m₂g = m₂a (light, frictionless pulley: same T both sides).","Add: (m₁ − m₂)g = (m₁ + m₂)a, so a = (m₁ − m₂)g/(m₁ + m₂).","Back-substitute: T = m₂(g + a) = 2m₁m₂g/(m₁ + m₂)."],
- res:"a = (m₁ − m₂)g/(m₁ + m₂) · T = 2m₁m₂g/(m₁ + m₂)",check:"a: [kg][m/s²]/[kg] = m/s²; T: [kg²][m/s²]/[kg] = N."}],
+ res:"a = (m₁ − m₂)g/(m₁ + m₂)<br>T = 2m₁m₂g/(m₁ + m₂)",check:"a: [kg][m/s²]/[kg] = m/s²; T: [kg²][m/s²]/[kg] = N."}],
 sim:{name:"lami",title:"hang the bell",cap:"Change how steep each rope is. Watch the shallow rope's tension climb as it flattens."},
 solved:[
 {t:"The temple bell",level:"basic",given:"Weight W = 200 N; rope 1 at 30° to the ceiling, rope 2 at 60°.",req:"Tensions T₁ and T₂.",assume:"Weightless ropes; knot is a point; ceiling horizontal.",eq:"Lami: T₁/sin(∠ between T₂ and W) = T₂/sin(∠ between T₁ and W) = W/sin(∠ between T₁ and T₂)",

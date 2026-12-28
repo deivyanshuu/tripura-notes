@@ -61,7 +61,7 @@ theory:`<h4>Forces</h4>
 <h4>Failure modes</h4>
 <p>Overturning (FS about 1.5), sliding (factor μΣV/ΣH at least about 1, i.e. ΣH/ΣV kept below μ ≈ 0.65–0.75; or shear–friction factor (μΣV + qBc)/ΣH ≥ about 3–5), compression (crushing at the toe), tension (no tension at the heel: resultant in the middle third).</p>
 <h4>Elementary profile</h4>
-<div class="eq">No tension (with uplift c): B = H/√(S<sub>c</sub> − c) · sliding: B = H/[μ(S<sub>c</sub> − c)] · limiting height H = f/[γ<sub>w</sub>(S<sub>c</sub> + 1)]</div>
+<div class="eq">No tension (with uplift c): B = H/√(S<sub>c</sub> − c)<br>sliding: B = H/[μ(S<sub>c</sub> − c)]<br>limiting height H = f/[γ<sub>w</sub>(S<sub>c</sub> + 1)]</div>
 <p>Low dam: H below the limiting height (elementary profile governs); high dam: above it (the faces flare to keep stresses within the allowable). Practical profile adds a top width (≈ 14 % of H) and freeboard. Galleries for drainage, inspection and grouting; transverse contraction joints; ogee spillways shaped to the nappe, with stilling basins or buckets below (10.10).</p>
 <p class="trap"><b>Exam traps.</b> c = 1 for full uplift (B = H/√(S<sub>c</sub> − 1)); c = 0 without uplift. The sliding criterion usually needs a wider base than the no-tension one.</p>`,
 deriv:[{t:"Elementary profile base width",open:true,steps:["Triangle height H, base B, vertical upstream face: W = ½γ<sub>w</sub>S<sub>c</sub>BH at B/3 from the heel; water P = ½γ<sub>w</sub>H² at H/3; uplift U = ½cγ<sub>w</sub>HB at B/3 from the heel.","No tension at the heel: the resultant passes through the downstream middle-third point (B/3 from the toe).","Moments about that point: P·H/3 = (W − U)·B/3 → H² = B²(S<sub>c</sub> − c)."],res:"B = H/√(Sc − c)"}],

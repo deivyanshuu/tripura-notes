@@ -15,7 +15,7 @@ voice:{who:"The godown beam speaks",text:`<p>I was strong enough to carry the gr
 theory:`<h4>Laterally supported beams (cl. 8.2.1)</h4>
 <p>M<sub>d</sub> = β<sub>b</sub>Z<sub>p</sub>f<sub>y</sub>/γ<sub>m0</sub> (V ≤ 0.6V<sub>d</sub>); under high shear the moment capacity is reduced (cl. 9.2). Web checks: shear buckling when d/t<sub>w</sub> &gt; 67ε; web buckling and crippling under concentrated loads and at supports (bearing stiffeners where needed).</p>
 <h4>Laterally unsupported beams (cl. 8.2.2)</h4>
-<div class="eq">M<sub>d</sub> = β<sub>b</sub>Z<sub>p</sub>f<sub>bd</sub>, f<sub>bd</sub> = χ<sub>LT</sub>f<sub>y</sub>/γ<sub>m0</sub> · λ<sub>LT</sub> = √(β<sub>b</sub>Z<sub>p</sub>f<sub>y</sub>/M<sub>cr</sub>) · φ<sub>LT</sub> = 0.5[1 + α<sub>LT</sub>(λ<sub>LT</sub> − 0.2) + λ<sub>LT</sub>²]</div>
+<div class="eq">M<sub>d</sub> = β<sub>b</sub>Z<sub>p</sub>f<sub>bd</sub>, f<sub>bd</sub> = χ<sub>LT</sub>f<sub>y</sub>/γ<sub>m0</sub><br>λ<sub>LT</sub> = √(β<sub>b</sub>Z<sub>p</sub>f<sub>y</sub>/M<sub>cr</sub>)<br>φ<sub>LT</sub> = 0.5[1 + α<sub>LT</sub>(λ<sub>LT</sub> − 0.2) + λ<sub>LT</sub>²]</div>
 <p>α<sub>LT</sub> = 0.21 rolled, 0.49 welded. Elastic critical moment (simply supported, uniform moment, Annex E): M<sub>cr</sub> = √{(π²EI<sub>y</sub>/L<sub>LT</sub>²)[GI<sub>t</sub> + π²EI<sub>w</sub>/L<sub>LT</sub>²]}, with warping constant I<sub>w</sub> ≈ I<sub>y</sub>h<sub>f</sub>²/4.</p>
 <h4>Deflection and beam–columns</h4>
 <p>Deflection limits are in IS 800 Table 6 (typically span/300 for floor beams under imposed load, depending on the element). Beam–columns: section check by reduced plastic moment; member check (cl. 9.3.2.2) by P/P<sub>d</sub> + K<sub>y</sub>C<sub>my</sub>M<sub>y</sub>/M<sub>dy</sub> + K<sub>LT</sub>M<sub>z</sub>/M<sub>dz</sub> ≤ 1 (and the companion inequality).</p>
@@ -101,7 +101,7 @@ voice:{who:"The bottom chord speaks",text:`<p>I was a thin flat, made to be pull
 theory:`<h4>Trusses and loads</h4>
 <p>Types: Pratt, Howe, Fink, fan, north-light, quadrangular; pitch about 1/4 to 1/6 of span for sheeted roofs. Loads: dead (sheeting, purlins, self-weight), imposed (IS 875 Part 2, reduced on sloping roofs), wind (IS 875 Part 3).</p>
 <h4>Wind (IS 875 Part 3:2015)</h4>
-<div class="eq">V<sub>z</sub> = V<sub>b</sub>k<sub>1</sub>k<sub>2</sub>k<sub>3</sub>k<sub>4</sub> · p<sub>z</sub> = 0.6V<sub>z</sub>² · p<sub>d</sub> = K<sub>d</sub>K<sub>a</sub>K<sub>c</sub>p<sub>z</sub> ≥ 0.7p<sub>z</sub></div>
+<div class="eq">V<sub>z</sub> = V<sub>b</sub>k<sub>1</sub>k<sub>2</sub>k<sub>3</sub>k<sub>4</sub><br>p<sub>z</sub> = 0.6V<sub>z</sub>²<br>p<sub>d</sub> = K<sub>d</sub>K<sub>a</sub>K<sub>c</sub>p<sub>z</sub> ≥ 0.7p<sub>z</sub></div>
 <ul class="plain"><li>k<sub>1</sub> risk (life), k<sub>2</sub> terrain and height, k<sub>3</sub> topography, k<sub>4</sub> importance for cyclonic regions.</li>
 <li>K<sub>d</sub> = 0.90 for buildings (1.0 in cyclone regions and for local pressures); K<sub>a</sub> 1.0 (≤ 10 m²), 0.9 (25 m²), 0.8 (≥ 100 m²); K<sub>c</sub> = 0.90 for frames of clad buildings when roof and internal pressures act in opposite senses.</li>
 <li>Wind load F = (C<sub>pe</sub> − C<sub>pi</sub>)Ap<sub>d</sub>; C<sub>pi</sub> ±0.2 (few openings), ±0.5 (medium), up to ±0.7 for large openings.</li></ul>

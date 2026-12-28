@@ -108,7 +108,7 @@ voice:{who:"The misclosure speaks",text:`<p>I am the half-metre gap between wher
 theory:`<h4>Theodolite</h4>
 <p>Parts: vertical axis, horizontal (trunnion) axis, line of collimation, plate and altitude bubbles. Temporary adjustments: setting up, centring, levelling, eliminating parallax. Permanent adjustments: plate level, line of collimation perpendicular to the trunnion axis, trunnion axis perpendicular to the vertical axis, altitude level. Face left/face right observations cancel most instrumental errors. Repetition (accumulate an angle n times) and reiteration (several angles from one station).</p>
 <h4>Traverse computation</h4>
-<div class="eq">Latitude L = l cos θ; departure D = l sin θ · e = √[(ΣL)² + (ΣD)²]; precision = e/Σl · Bowditch: correction to a line's latitude = −ΣL × l/Σl (same for departure)</div>
+<div class="eq">Latitude L = l cos θ; departure D = l sin θ<br>e = √[(ΣL)² + (ΣD)²]; precision = e/Σl<br>Bowditch: correction to a line's latitude = −ΣL × l/Σl (same for departure)</div>
 <p>Transit rule: corrections proportional to |L| and |D| (when angles are more accurate than lengths). Angular check: sum of interior angles = (2n − 4) × 90°. Coordinates: consecutive and independent. Omitted measurements: one length and one bearing, or two lengths, etc., from closure conditions.</p>
 <p class="trap"><b>Exam traps.</b> Bowditch when lengths and angles are equally precise; transit when angles are more precise. A line in the NW quadrant has + latitude, − departure.</p>`,
 sim:{name:"traverse",title:"close the loop",cap:"A four-sided traverse with a deliberate misclosure. The Bowditch rule shares the error in proportion to line lengths; see the corrected figure close."},
@@ -192,7 +192,7 @@ talk:[
 feeling:`<p>Tacheometry measures distances optically. In the stadia method, two horizontal hairs in the telescope subtend a fixed angle; the length of staff between them grows in proportion to distance. On inclined sights, geometry gives the horizontal distance and the vertical component. Trigonometric levelling finds heights of distant or inaccessible points from vertical angles.</p>`,
 voice:{who:"The staff across the gully speaks",text:`<p>I stand where your feet cannot go. Read the space between your two hairs on me, and I will tell you how far I am, and how much higher.</p>`},
 theory:`<h4>Stadia</h4>
-<div class="eq">Horizontal sight: D = ks + C (k = f/i, usually 100; C = f + d, zero with an anallactic lens) · inclined: D = ks cos²θ + C cos θ; V = ks sin 2θ/2 + C sin θ</div>
+<div class="eq">Horizontal sight: D = ks + C (k = f/i, usually 100; C = f + d, zero with an anallactic lens)<br>inclined: D = ks cos²θ + C cos θ; V = ks sin 2θ/2 + C sin θ</div>
 <p>Tangential method (two vertical angles to targets a fixed distance apart on a staff); subtense bar (horizontal angle to a 2 m bar: D = (S/2) cot(α/2)).</p>
 <h4>Trigonometric levelling</h4>
 <p>Height = D tan α (+ curvature and refraction for long distances) + instrument height − target height; base accessible or inaccessible (from two stations).</p>

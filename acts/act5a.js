@@ -37,7 +37,7 @@ theory:`<h4>Stress and strain</h4>
 <p>High-strength deformed bars (HYSD, Fe 415/500) and many alloys have no clear yield point. Their "yield" is the <b>0.2 % proof stress</b>: draw a line parallel to the elastic part from ε = 0.002; where it cuts the curve is f<sub>y</sub>. Concrete in compression has a curved, rising-then-falling curve with no yield at all; plain concrete in tension cracks at a small fraction of its compressive strength.</p>
 <p><b>Ductility measures:</b> percentage elongation = (L<sub>f</sub> − L₀)/L₀ and percentage reduction of area = (A₀ − A<sub>f</sub>)/A₀. Ductile materials fail in tension by a cup-and-cone fracture at about 45° shear planes; brittle materials fail on a flat plane normal to the load. In torsion it is reversed: ductile shafts shear flat across the section; brittle ones break on a 45° helix.</p>
 <h4>The four elastic constants</h4>
-<div class="eq">E = 2G(1 + μ) = 3K(1 − 2μ) <span>·</span> E = 9KG/(3K + G) <span>·</span> μ = (3K − 2G)/(6K + 2G)</div>
+<div class="eq">E = 2G(1 + μ) = 3K(1 − 2μ)<br>E = 9KG/(3K + G)<br>μ = (3K − 2G)/(6K + 2G)</div>
 <p>Only two of E, G, K, μ are independent for an isotropic material. Bulk modulus K = (all-round stress)/(volumetric strain). μ = 0.5 makes K infinite: an incompressible material (rubber is close).</p>
 <h4>Generalised Hooke's law and volumetric strain</h4>
 <div class="eq">ε<sub>x</sub> = [σ<sub>x</sub> − μ(σ<sub>y</sub> + σ<sub>z</sub>)]/E <span>and cyclically</span></div>
@@ -128,7 +128,7 @@ theory:`<h4>Elongation of bars</h4>
 <ul class="plain"><li><b>Composite bar</b> (rod in a tube, loaded through rigid plates): equal strain. P<sub>1</sub> + P<sub>2</sub> = P and P<sub>1</sub>L/(A<sub>1</sub>E<sub>1</sub>) = P<sub>2</sub>L/(A<sub>2</sub>E<sub>2</sub>), so each part takes load in proportion to its axial stiffness AE, and σ<sub>1</sub>/σ<sub>2</sub> = E<sub>1</sub>/E<sub>2</sub>.</li>
 <li><b>Bar between rigid walls loaded at an interior point</b>: total change in length is zero, so the reactions share the load in inverse proportion to the segment lengths (for a uniform bar).</li></ul>
 <h4>Thermal stress</h4>
-<div class="eq">Free expansion δ<sub>t</sub> = αΔT L <span>·</span> fully restrained: σ = αΔT E <span>·</span> support yields by Δ: σ = E(αΔT L − Δ)/L</div>
+<div class="eq">Free expansion δ<sub>t</sub> = αΔT L<br>fully restrained: σ = αΔT E<br>support yields by Δ: σ = E(αΔT L − Δ)/L</div>
 <ul class="plain"><li>The stress does not depend on length or area (fully restrained case). Heating a restrained bar gives compression; cooling gives tension.</li>
 <li>A bar free to expand has <b>no</b> stress, however hot.</li>
 <li><b>Composite bar, two materials heated together</b> (α₁ &gt; α₂): the high-α bar is held back (compression) and the low-α bar is pulled along (tension). Equilibrium σ₁A₁ = σ₂A₂, compatibility σ₁/E₁ + σ₂/E₂ = (α₁ − α₂)ΔT.</li>

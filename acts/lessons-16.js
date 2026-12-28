@@ -47,7 +47,8 @@ NAGAR.lesson(16,1,[
 ["n",`The boy shakes his head.`],
 ["n",`Deivyanshuu sits down on the steps and says nothing for a while.`],
 ["d",`That was mine. The others wanted it larger. I said that for such a small lane, a 25-year flood is enough. It saved 80 000 rupees. I even calculated the risk.`],
-["b",`1 − 0.96¹⁰ = 33.5 % in ten years · with a 100-year flood: 1 − 0.99¹⁰ = 9.6 %`],
+["b",`1 − 0.96¹⁰ = 33.5 % in ten years
+with a 100-year flood: 1 − 0.99¹⁰ = 9.6 %`],
 ["g",FIG.risk16,`How likely it is that the design flood is exceeded at least once.`],
 ["d",`One in three. I'd written it down and I didn't see it. Children walk there every morning.`],
 ["v",`What do you want to do with it?`],

@@ -81,12 +81,19 @@ NAGAR.lesson(15,2,[
 ["h",`How does her application get here?`],
 ["v",`It's cut into small pieces, packets. Each one carries the address, like a postcard. They travel from one machine to the next, and here they're put together again.`],
 ["v",`So that all machines in the world understand each other, the work is divided into seven layers.`],
-["b",`cable and radio · neighbour to neighbour · finding the way · nothing gets lost · the conversation · the language · what you see`],
+["b",`cable and radio
+neighbour to neighbour
+finding the way
+nothing gets lost
+the conversation
+the language
+what you see`],
 ["d",`And if one of them gets better, for example from cable to radio, the others don't have to change!`],
 ["v",`That's the whole idea. In the books they're called physical, data link, network, transport, session, presentation and application. The machine that finds the way is the router. It works in the third layer.`],
 ["g",FIG.topo152,`Four ways to connect computers.`],
 ["t",`<table><caption>How far a net reaches</caption><thead><tr><th>Name</th><th>About</th></tr></thead><tbody><tr><td>PAN</td><td>around you, 10 m</td></tr><tr><td>LAN</td><td>a building</td></tr><tr><td>MAN</td><td>a town</td></tr><tr><td>WAN</td><td>countries. The largest is the internet</td></tr></tbody></table>`],
-["b",`every one joined to every other: n (n − 1)/2 cables · 6 computers: 15`],
+["b",`every one joined to every other: n (n − 1)/2 cables
+6 computers: 15`],
 ["t",`<table><caption>Boxes in the net</caption><thead><tr><th>Box</th><th>Layer</th><th>Does</th></tr></thead><tbody><tr><td>Repeater, hub</td><td>1</td><td>makes the signal fresh, sends it to all</td></tr><tr><td>Bridge, switch</td><td>2</td><td>knows the fixed number of each machine (MAC)</td></tr><tr><td>Router</td><td>3</td><td>finds the way by the address (IP)</td></tr><tr><td>Gateway</td><td>up to 7</td><td>translates between different nets</td></tr></tbody></table>`],
 ["v",`An address like 192.149.252.76 has four parts of 8 bits, so 32 in all. That gives about 4.3 billion, too few for the world. The new kind has 128 bits. And because nobody remembers numbers, a phone book changes names into addresses, the DNS.`],
 ["v",`Speed is given in bits, storage in bytes, and a byte is 8 bits. So at 40 megabits a second, you load 5 megabytes a second.`],
@@ -103,7 +110,9 @@ NAGAR.lesson(15,2,[
 ["v",`One part calculates, one part leads, together they're the processor. It fetches an order from the memory, understands it, does it, and writes the result back. The working memory, RAM, is fast and forgets everything when the power goes. ROM keeps what the machine needs to wake up. The disk is slow and remembers.`],
 ["h",`How can it be attacked?`],
 ["v",`Three things must hold. Nobody reads what they shouldn't. Nobody changes anything unnoticed. And it works when it's needed.`],
-["b",`confidentiality · integrity · availability`],
+["b",`confidentiality
+integrity
+availability`],
 ["d",`I'd be afraid of someone who breaks the code.`],
 ["v",`Hardly anyone does that. It's easier to call and say, "I'm from the bank, please tell me the number." Most locks are opened by the people who have the key.`],
 ["t",`<table><caption>What can happen</caption><thead><tr><th>Name</th><th>What it does</th></tr></thead><tbody><tr><td>Virus</td><td>hangs on to a program</td></tr><tr><td>Worm</td><td>spreads by itself</td></tr><tr><td>Trojan</td><td>looks useful</td></tr><tr><td>Ransomware</td><td>locks your data and wants money</td></tr><tr><td>Spyware, keylogger</td><td>watches what you type</td></tr><tr><td>Phishing</td><td>a false message asks for your password</td></tr><tr><td>Botnet</td><td>many captured computers obey one</td></tr><tr><td>Denial of service</td><td>so many requests that the page breaks down</td></tr></tbody></table>`],
@@ -178,22 +187,31 @@ NAGAR.lesson(15,4,[
 ["b",`table [2 1 ; 1 2]: λ² − 4λ + 3 = 0 → λ = 3 and λ = 1`],
 ["g",FIG.eigen,`What the table does to some arrows. Only two keep their direction.`],
 ["v",`And you can check it at once. The sum of both is the sum of the diagonal, 2 + 2. Their product is the determinant, 4 − 1.`],
-["b",`2 × 2: λ² − (sum of the diagonal) λ + det A = 0 · in general: det(A − λI) = 0`],
+["b",`2 × 2: λ² − (sum of the diagonal) λ + det A = 0
+in general: det(A − λI) = 0`],
 ["t",`<table><caption>From the eigenvalues of A you get those of</caption><thead><tr><th>Table</th><th>Eigenvalue</th></tr></thead><tbody><tr><td>Aᵐ</td><td>λᵐ</td></tr><tr><td>A⁻¹</td><td>1/λ</td></tr><tr><td>Aᵀ</td><td>λ</td></tr><tr><td>A² − 3A + 5I</td><td>λ² − 3λ + 5</td></tr><tr><td>triangular table</td><td>the numbers on its diagonal</td></tr></tbody></table>`],
 ["b",`from class: 3 × 3, one λ = 1, sum 13, det 32: the others add up to 12 and multiply to 32: 8 and 4. For A²: 1 + 64 + 16 = 81`],
 ["v",`Put A itself into its own equation, and it fits too. Arthur Cayley and William Hamilton found that. So you get the inverse without much work:`],
 ["b",`λ³ − 5λ² + 7λ − 3 = 0 → A³ − 5A² + 7A − 3I = 0 → A⁻¹ = (A² − 5A + 7I)/3`],
 ["v",`If a table n × n has n independent directions, you can write it as A = P D P⁻¹, with the eigenvalues in D and the directions in P. Then Aᵐ = P Dᵐ P⁻¹. For a repeated λ, the number of its directions is n − rank(A − λI).`],
 ["h",`And the rules for the tables themselves?`],
-["b",`A (m × n) times B (n × p) gives m × p, with m n p multiplications · AB is mostly not BA`],
-["b",`2 × 2: A⁻¹ = (1/det A) [d −b ; −c a] · det(AB) = det A × det B · det(kA) = kⁿ det A · det A⁻¹ = 1/det A`],
-["b",`(AB)ᵀ = Bᵀ Aᵀ · (AB)⁻¹ = B⁻¹ A⁻¹ · det(adj A) = (det A)ⁿ⁻¹`],
+["b",`A (m × n) times B (n × p) gives m × p, with m n p multiplications
+AB is mostly not BA`],
+["b",`2 × 2: A⁻¹ = (1/det A) [d −b ; −c a]
+det(AB) = det A × det B
+det(kA) = kⁿ det A
+det A⁻¹ = 1/det A`],
+["b",`(AB)ᵀ = Bᵀ Aᵀ
+(AB)⁻¹ = B⁻¹ A⁻¹
+det(adj A) = (det A)ⁿ⁻¹`],
 ["t",`<table><caption>Kinds of tables</caption><thead><tr><th>Name</th><th>Rule</th><th>Eigenvalues</th></tr></thead><tbody><tr><td>Symmetric</td><td>Aᵀ = A</td><td>real, directions at right angles</td></tr><tr><td>Skew</td><td>Aᵀ = −A</td><td>zero or imaginary. If n is odd, det = 0</td></tr><tr><td>Orthogonal</td><td>A Aᵀ = I</td><td>size 1, det = 1 or −1</td></tr><tr><td>Idempotent</td><td>A² = A</td><td>0 or 1</td></tr><tr><td>Involutory</td><td>A² = I</td><td>1 or −1</td></tr><tr><td>Nilpotent</td><td>Aᵏ = 0</td><td>all 0</td></tr></tbody></table>`],
 ["h",`When do equations have an answer?`],
 ["v",`The rank is the number of rows that really say something new. Make zeros below the diagonal and count the rows that are left. Compare the rank r of A with the rank of A with the right side added.`],
 ["t",`<table><caption>Answers of A x = b, with n unknowns</caption><thead><tr><th>Ranks</th><th>Answers</th></tr></thead><tbody><tr><td>different</td><td>none</td></tr><tr><td>same, r = n</td><td>exactly one</td></tr><tr><td>same, r less than n</td><td>endless many, n − r free choices</td></tr></tbody></table>`],
 ["b",`x + y + z = 6, x + 2y + 3z = 10, x + 2y + λz = μ: last row (λ − 3) z = μ − 10`],
-["b",`λ not 3: one · λ = 3, μ = 10: endless · λ = 3, μ not 10: none`],
+["b",`λ not 3: one
+λ = 3, μ = 10: endless
+λ = 3, μ not 10: none`],
 ["v",`If the right side is zero, x = 0 always fits. Something else fits only if det A = 0. To solve many equations quickly, split A into a lower and an upper table, A = L U.`],
 ["h",`How things change`],
 ["d",`When I know the bending moment and want to know how far the beam sinks, I have to add up twice. And if I know how deep it sinks and want the slope, I go the other way.`],
@@ -202,26 +220,43 @@ NAGAR.lesson(15,4,[
 ["t",`<table><caption>Slopes to know</caption><thead><tr><th>Function</th><th>Slope</th></tr></thead><tbody><tr><td>xⁿ</td><td>n xⁿ⁻¹</td></tr><tr><td>eˣ</td><td>eˣ</td></tr><tr><td>aˣ</td><td>aˣ ln a</td></tr><tr><td>ln x</td><td>1/x</td></tr><tr><td>sin x</td><td>cos x</td></tr><tr><td>cos x</td><td>−sin x</td></tr><tr><td>tan x</td><td>1/cos² x</td></tr><tr><td>u v</td><td>u′ v + u v′</td></tr><tr><td>u/v</td><td>(u′ v − u v′)/v²</td></tr><tr><td>xˣ</td><td>xˣ (1 + ln x)</td></tr></tbody></table>`],
 ["v",`A flat place is a top if the slope is falling there, f″ below 0, and a bottom if f″ is above 0. If f″ is 0 and changes its sign, the curve only changes the way it bends.`],
 ["g",FIG.turn154,`y = (x² − 4)². Three flat places, and two points where the bending changes.`],
-["b",`f = (x² − 4)²: f′ = 4x (x² − 4) = 0 at −2, 0, 2 · f″ = 12x² − 16 = 0 at ±1.155`],
+["b",`f = (x² − 4)²: f′ = 4x (x² − 4) = 0 at −2, 0, 2
+f″ = 12x² − 16 = 0 at ±1.155`],
 ["b",`between −3 and 4 the largest value is at the end: f(4) = 144. So always check the ends too`],
 ["v",`With two variables, both slopes must be zero. Then look at r = f_xx, s = f_xy, t = f_yy:`],
-["b",`r t − s² above 0: r above 0 bottom, r below 0 top · below 0: a saddle`],
-["b",`2x² + 2xy − y³: (0, 0) saddle · (1/6, −1/3): 4 × 2 − 4 = 4, a bottom, −1/54`],
+["b",`r t − s² above 0: r above 0 bottom, r below 0 top
+below 0: a saddle`],
+["b",`2x² + 2xy − y³: (0, 0) saddle
+(1/6, −1/3): 4 × 2 − 4 = 4, a bottom, −1/54`],
 ["h",`What if a value can't be calculated?`],
 ["v",`At 0/0, look closely at what it comes near to. That's the limit. L'Hôpital's rule: take the slope above and the slope below, and try again.`],
-["b",`sin x/x → 1 · (1 − cos x)/x² → 1/2 · (1 + 1/x)ˣ → e for large x · x³/eˣ → 0 for large x`],
+["b",`sin x/x → 1
+(1 − cos x)/x² → 1/2
+(1 + 1/x)ˣ → e for large x
+x³/eˣ → 0 for large x`],
 ["v",`A curve is continuous if it comes near to its own value from both sides. It has a slope only if there's no corner. |x| is continuous at 0, but it has a corner there.`],
 ["v",`Between two points of a smooth curve, somewhere the slope is the average slope: f′(c) = [f(b) − f(a)]/(b − a). And if you know all slopes at one place, you know the curve nearby. That's Taylor:`],
 ["b",`f(x) = f(a) + (x − a) f′(a) + (x − a)² f″(a)/2! + ...`],
-["b",`eˣ = 1 + x + x²/2! + ... · sin x = x − x³/3! + ... · cos x = 1 − x²/2! + ... · ln(1 + x) = x − x²/2 + x³/3 − ...`],
+["b",`eˣ = 1 + x + x²/2! + ...
+sin x = x − x³/3! + ...
+cos x = 1 − x²/2! + ...
+ln(1 + x) = x − x²/2 + x³/3 − ...`],
 ["h",`How do I add up?`],
 ["t",`<table><caption>Integrals to know</caption><thead><tr><th>Function</th><th>Integral</th></tr></thead><tbody><tr><td>xⁿ</td><td>xⁿ⁺¹/(n + 1)</td></tr><tr><td>1/x</td><td>ln x</td></tr><tr><td>eᵃˣ</td><td>eᵃˣ/a</td></tr><tr><td>ln x</td><td>x ln x − x</td></tr><tr><td>tan x</td><td>−ln cos x</td></tr><tr><td>1/(x² + a²)</td><td>(1/a) tan⁻¹(x/a)</td></tr><tr><td>1/√(a² − x²)</td><td>sin⁻¹(x/a)</td></tr></tbody></table>`],
 ["b",`product: ∫ u v′ dx = u v − ∫ u′ v dx`],
-["b",`from −a to a: zero if f(−x) = −f(x), twice the half if f(−x) = f(x) · from a to b you may put a + b − x for x`],
-["b",`∫ xⁿ e⁻ˣ from 0 to ∞ = n! · ∫ e^(−x²) from 0 to ∞ = √π/2 · ∫ sin x/x from 0 to ∞ = π/2`],
-["b",`area ∬ dx dy · volume ∭ dx dy dz · length ∫ √(1 + y′²) dx · turned about x: π ∫ y² dx`],
+["b",`from −a to a: zero if f(−x) = −f(x), twice the half if f(−x) = f(x)
+from a to b you may put a + b − x for x`],
+["b",`∫ xⁿ e⁻ˣ from 0 to ∞ = n!
+∫ e^(−x²) from 0 to ∞ = √π/2
+∫ sin x/x from 0 to ∞ = π/2`],
+["b",`area ∬ dx dy
+volume ∭ dx dy dz
+length ∫ √(1 + y′²) dx
+turned about x: π ∫ y² dx`],
 ["v",`If you go over to a circle, a small piece isn't dr dθ but r dr dθ. For a ball it's r² sin φ dr dφ dθ. And if you can't add up in one order, draw the area and take the other order.`],
-["b",`between y² = x and x² = y: 1/3 · in general y² = 4ax and x² = 4by: 16ab/3 · ellipse: πab`],
+["b",`between y² = x and x² = y: 1/3
+in general y² = 4ax and x² = 4by: 16ab/3
+ellipse: πab`],
 ["v",`And if a thing changes the faster the more there is of it?`],
 ["d",`Like the dirt in the river. The more there was, the more the bacteria ate. Then the e came in.`],
 ["b",`dL/dt = −kL → L = L₀ e^(−kt)`],
@@ -235,14 +270,17 @@ NAGAR.lesson(15,4,[
 ["v",`With x² y″ + a x y′ + b y = 0, put x = eᶻ. Then the numbers in front become constant.`],
 ["h",`Can I make it easier?`],
 ["v",`Pierre-Simon Laplace changed the whole equation into plain multiplication. You solve it there and go back.`],
-["b",`F(s) = ∫ e⁻ˢᵗ f(t) dt from 0 to ∞ · f′ becomes s F − f(0) · f″ becomes s² F − s f(0) − f′(0)`],
+["b",`F(s) = ∫ e⁻ˢᵗ f(t) dt from 0 to ∞
+f′ becomes s F − f(0)
+f″ becomes s² F − s f(0) − f′(0)`],
 ["t",`<table><caption>Laplace</caption><thead><tr><th>f(t)</th><th>F(s)</th></tr></thead><tbody><tr><td>1</td><td>1/s</td></tr><tr><td>tⁿ</td><td>n!/sⁿ⁺¹</td></tr><tr><td>eᵃᵗ</td><td>1/(s − a)</td></tr><tr><td>sin kt</td><td>k/(s² + k²)</td></tr><tr><td>cos kt</td><td>s/(s² + k²)</td></tr><tr><td>eᵃᵗ f(t)</td><td>F(s − a)</td></tr><tr><td>t f(t)</td><td>−F′(s)</td></tr><tr><td>f(t)/t</td><td>∫ F ds from s to ∞</td></tr><tr><td>0 until a, then 1</td><td>e⁻ᵃˢ/s</td></tr></tbody></table>`],
 ["b",`y″ + y = 0, y(0) = 0, y′(0) = 4: (s² + 1) F = 4 → y = 4 sin t`],
 ["v",`At the beginning f is s F for very large s, and at the end s F for s = 0, if it settles at all.`],
 ["h",`And something that repeats?`],
 ["v",`Joseph Fourier said: every repeating thing is a sum of sines and cosines, even one with corners.`],
 ["g",FIG.four154,`A square wave made of one, three and ten sines.`],
-["b",`f(x) = a₀/2 + Σ(aₙ cos nx + bₙ sin nx) · aₙ = (1/π) ∫ f cos nx dx, bₙ = (1/π) ∫ f sin nx dx, from −π to π`],
+["b",`f(x) = a₀/2 + Σ(aₙ cos nx + bₙ sin nx)
+aₙ = (1/π) ∫ f cos nx dx, bₙ = (1/π) ∫ f sin nx dx, from −π to π`],
 ["b",`−1, then +1: (4/π)(sin x + sin 3x/3 + sin 5x/5 + ...)`],
 ["v",`If f(−x) = f(x), only cosines are left, and if f(−x) = −f(x), only sines. At a jump the sum gives the middle.`],
 ["h",`If it depends on two things?`],
@@ -251,26 +289,37 @@ NAGAR.lesson(15,4,[
 ["v",`Try u = X(x) T(t). Then both sides fall apart into two easy ones.`],
 ["h",`And fields, like flowing water?`],
 ["t",`<table><caption>Three questions to a field</caption><thead><tr><th>Name</th><th>Asks</th><th>Formula</th></tr></thead><tbody><tr><td>Gradient</td><td>where does it climb most steeply?</td><td>(f_x, f_y, f_z)</td></tr><tr><td>Divergence</td><td>does something well up here?</td><td>F₁_x + F₂_y + F₃_z</td></tr><tr><td>Curl</td><td>does it turn? Twice the speed of turning</td><td>curl = 0: the way doesn't matter</td></tr></tbody></table>`],
-["b",`slope in the direction of a: gradient · a/size of a · x² + y² + 2z² at (2, −1, 3): (4, −2, 12), steepest √164`],
-["b",`Gauss: flow out through a closed skin = ∭ divergence dV · for (x, y, z): 3 × volume`],
-["b",`Stokes: sum around the edge = ∬ curl · dS · flat (Green): ∮ (P dx + Q dy) = ∬ (Q_x − P_y) dx dy`],
+["b",`slope in the direction of a: gradient
+a/size of a
+x² + y² + 2z² at (2, −1, 3): (4, −2, 12), steepest √164`],
+["b",`Gauss: flow out through a closed skin = ∭ divergence dV
+for (x, y, z): 3 × volume`],
+["b",`Stokes: sum around the edge = ∬ (curl)·dS
+flat (Green): ∮ (P dx + Q dy) = ∬ (Q_x − P_y) dx dy`],
 ["h",`What are complex numbers good for?`],
 ["v",`i is the number with i² = −1. It turns an arrow by 90°. Leonhard Euler joined it with sine and cosine:`],
-["b",`e^(iθ) = cos θ + i sin θ · z = x + iy = r e^(iθ), r = √(x² + y²) · (1 + i)⁸ = (√2)⁸ e^(2πi) = 16`],
+["b",`e^(iθ) = cos θ + i sin θ
+z = x + iy = r e^(iθ), r = √(x² + y²)
+(1 + i)⁸ = (√2)⁸ e^(2πi) = 16`],
 ["v",`A function u + iv has a true slope only if u_x = v_y and u_y = −v_x (Augustin-Louis Cauchy and Bernhard Riemann). Then u and v both fit Laplace's equation, and their lines cross at right angles. That's the flow net of Act 3.`],
-["b",`around a closed path: ∮ f dz = 0 if f is good everywhere inside · otherwise 2πi × sum of the residues inside`],
-["b",`residue at a simple bad point a: (z − a) f(z) at z = a · twice: the slope of (z − a)² f(z) there`],
+["b",`around a closed path: ∮ f dz = 0 if f is good everywhere inside
+otherwise 2πi × sum of the residues inside`],
+["b",`residue at a simple bad point a: (z − a) f(z) at z = a
+twice: the slope of (z − a)² f(z) there`],
 ["b",`(12z − 7)/[(z − 1)²(2z + 3)]: residues 2 at 1, and −2 at −3/2. Around both: 0`],
 ["h",`Chance`],
 ["d",`The hundred-year flood. The strength of the cubes. And how long the hall would take.`],
 ["v",`For the last two you used the bell curve. From the middle up to 1.65 times the spread, and everything below it: 95 %.`],
 ["d",`So the 1.65 in the concrete and the 1.67 for the hall are the same trick!`],
 ["v",`And when you only count how often something rare happens, such as floods or cars at a crossing, that's Poisson. There the mean and the variance are equal.`],
-["b",`Poisson: P(r) = e^(−λ) λʳ/r! · 240 cars an hour, none in 30 s: λ = 2, e^(−2) = 0.135`],
+["b",`Poisson: P(r) = e^(−λ) λʳ/r!
+240 cars an hour, none in 30 s: λ = 2, e^(−2) = 0.135`],
 ["t",`<table><caption>Which one do I take?</caption><thead><tr><th>Question</th><th>Name</th><th>Formula</th><th>Mean</th><th>Variance</th></tr></thead><tbody><tr><td>r good ones of n tries</td><td>binomial</td><td>nCr pʳ (1 − p)ⁿ⁻ʳ</td><td>n p</td><td>n p (1 − p)</td></tr><tr><td>how many in an hour</td><td>Poisson</td><td>e^(−λ) λʳ/r!</td><td>λ</td><td>λ</td></tr><tr><td>how long until the next</td><td>exponential</td><td>μ e^(−μt)</td><td>1/μ</td><td>1/μ²</td></tr><tr><td>which try is the first good one</td><td>geometric</td><td>(1 − p)ʳ⁻¹ p</td><td>1/p</td><td>(1 − p)/p²</td></tr><tr><td>anywhere between a and b</td><td>uniform</td><td>1/(b − a)</td><td>(a + b)/2</td><td>(b − a)²/12</td></tr><tr><td>many small causes</td><td>normal, the bell</td><td>z = (x − mean)/σ</td><td>mean</td><td>σ²</td></tr></tbody></table>`],
 ["b",`green 2 minutes, red 3: average wait = (1/5) ∫ (5 − x) dx from 2 to 5 = 0.9 minutes = 54 s`],
 ["h",`How do I calculate with chances?`],
-["b",`A or B: P(A) + P(B) − P(A and B) · at least one = 1 − none · independent: P(A and B) = P(A) P(B)`],
+["b",`A or B: P(A) + P(B) − P(A and B)
+at least one = 1 − none
+independent: P(A and B) = P(A) P(B)`],
 ["b",`A, if B is known: P(A and B)/P(B)`],
 ["v",`Now a question where nearly everyone is wrong. One in ten people is ill. A test finds 95 % of the ill, and is right for 89 % of the healthy. Yours is positive. How sure is it that you're ill?`],
 ["d",`95 %?`],
@@ -280,7 +329,9 @@ NAGAR.lesson(15,4,[
 ["d",`Only half! Because there are so many more healthy people.`],
 ["v",`Thomas Bayes wrote it down: P(cause, if you see it) = P(cause) × P(see it, if cause)/sum over all causes.`],
 ["h",`What does a heap of numbers say?`],
-["b",`mean = Σx/n · variance = mean of x² − (mean of x)² · spread σ = √variance`],
+["b",`mean = Σx/n
+variance = mean of x² − (mean of x)²
+spread σ = √variance`],
 ["v",`The median is the one in the middle, the mode the most frequent one. If you make all numbers a times as large and add b, the mean goes along, and σ becomes a times as large. b does nothing to it. If two things are independent, their variances add up, also when you subtract.`],
 ["b",`best line through points y = a + b x: Σy = n a + b Σx and Σxy = a Σx + b Σx²`],
 ["b",`1 to 5 and 3, 5, 7, 9, 11: 35 = 5a + 15b, 125 = 15a + 55b → y = 1 + 2x`],
@@ -292,24 +343,33 @@ NAGAR.lesson(15,4,[
 ["g",FIG.newton,`Newton's method: follow the tangent down to zero.`],
 ["d",`Two steps, and it's right to three places!`],
 ["v",`Each step doubles the number of correct places. But if the curve is nearly flat where you start, the tangent shoots off into nowhere.`],
-["b",`next = x − f(x)/f′(x) · √a: (x + a/x)/2 · 1/a: x (2 − a x)`],
+["b",`next = x − f(x)/f′(x)
+√a: (x + a/x)/2
+1/a: x (2 − a x)`],
 ["t",`<table><caption>Other ways</caption><thead><tr><th>Name</th><th>How</th><th>Speed</th></tr></thead><tbody><tr><td>Halving</td><td>f has different signs at a and b, so take the middle and keep the half where it changes. Always works</td><td>1, slow</td></tr><tr><td>False position</td><td>the straight line between the two points</td><td>1</td></tr><tr><td>Secant</td><td>the same with the last two, wherever they are</td><td>1.62</td></tr><tr><td>Newton</td><td>the tangent</td><td>2, but it can run away</td></tr></tbody></table>`],
-["b",`halving until the error is below ε: (b − a)/2ⁿ below ε · 1 to 2, 0.001: n = 10`],
+["b",`halving until the error is below ε: (b − a)/2ⁿ below ε
+1 to 2, 0.001: n = 10`],
 ["v",`Many equations at once: solve each for its own unknown and go round until nothing changes. If you always use the old values, that's Jacobi. If you use each new one at once, that's Gauss–Seidel, and it's faster. It's safe if in every row the number on the diagonal is larger than the others together.`],
 ["h",`How do I add up something that can't be added up?`],
 ["v",`Cut it into strips. If you give each strip a straight top, that's the trapezoidal rule. If you lay a parabola over two strips at a time, that's Simpson.`],
-["b",`∫ eˣ from 0 to 1, with two strips: (1 + 4 × 1.64872 + 2.71828)/6 = 1.71886 · exact 1.71828`],
+["b",`∫ eˣ from 0 to 1, with two strips: (1 + 4 × 1.64872 + 2.71828)/6 = 1.71886
+exact 1.71828`],
 ["d",`With only two strips! And that's why Simpson needs an even number. He always takes two at once.`],
-["b",`straight tops: (h/2)[y₀ + yₙ + 2 (all others)] · Simpson: (h/3)[y₀ + yₙ + 4 (odd ones) + 2 (even ones)]`],
+["b",`straight tops: (h/2)[y₀ + yₙ + 2 (all others)]
+Simpson: (h/3)[y₀ + yₙ + 4 (odd ones) + 2 (even ones)]`],
 ["b",`three strips at a time: (3h/8)[y₀ + yₙ + 3 (the others) + 2 (each third one)]`],
 ["v",`The straight tops are exact for straight lines, and the error falls with h². Simpson is exact up to x³, and the error falls with h⁴. Under a curve that bends upward, the straight tops always give too much.`],
-["b",`x⁴ + 10 from 0 to 4 with four strips: 245.33 · exact 244.80`],
+["b",`x⁴ + 10 from 0 to 4 with four strips: 245.33
+exact 244.80`],
 ["v",`And going forward step by step, as with the water behind the weir, has the same trick. If you look only at the beginning of the step, you go a little wrong each time. If you look four times within the step and take an average, you're almost exact.`],
 ["s",`arrowturn`,`The arrows, the straight line that finds zero, and the strips.`],
 ["y",`OgQNXe03lh4`,`Newton's method in motion (21 seconds).`],
 ["y",`PFDu9oVAE-g`,`A longer look at eigenvalues, with moving pictures (17 minutes).`],
-["b",`y′ = y, one step of 0.1: simple 1.1 · Runge-Kutta 1.10517 · exact 1.10517`],
-["b",`simple (Euler): y₁ = y₀ + h f(x₀, y₀) · backward: y₁ = y₀ + h f(x₁, y₁)`],
+["b",`y′ = y, one step of 0.1: simple 1.1
+Runge-Kutta 1.10517
+exact 1.10517`],
+["b",`simple (Euler): y₁ = y₀ + h f(x₀, y₀)
+backward: y₁ = y₀ + h f(x₁, y₁)`],
 ["b",`twice: k₁ = h f(x₀, y₀), k₂ = h f(x₀ + h, y₀ + k₁), y₁ = y₀ + (k₁ + k₂)/2`],
 ["b",`four times (Carl Runge, Wilhelm Kutta): k₂ and k₃ at the half step, k₄ at the end, y₁ = y₀ + (k₁ + 2k₂ + 2k₃ + k₄)/6`],
 ["b",`y′ = x + y, y(0) = 1, h = 0.2: k = 0.2, 0.24, 0.244, 0.2888: y = 1.2428`],

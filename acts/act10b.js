@@ -23,7 +23,7 @@ theory:`<h4>Laminar and turbulent flow</h4>
 <li>Maximum power transmission: h<sub>f</sub> = H/3, efficiency 66.7 %.</li>
 <li>Hardy Cross (loops): ΔQ = −Σr Q|Q|<sup>n−1</sup>/(nΣr|Q|<sup>n−1</sup>), n = 2 (Darcy) or 1.852 (Hazen–Williams).</li></ul>
 <h4>Water hammer and surge tanks</h4>
-<div class="eq">c = √[(K/ρ)/(1 + KD/(Et))] · Δp = ρcV for t<sub>c</sub> &lt; 2L/c (rapid closure) · gradual closure: Δp ≈ ρLV/t<sub>c</sub></div>
+<div class="eq">c = √[(K/ρ)/(1 + KD/(Et))]<br>Δp = ρcV for t<sub>c</sub> &lt; 2L/c (rapid closure)<br>gradual closure: Δp ≈ ρLV/t<sub>c</sub></div>
 <p>Protection: slow-closing valves, air vessels, surge tanks (penstocks, 10.13), pressure-relief valves, non-return valves with dashpots.</p>
 <p class="trap"><b>Exam traps.</b> Two "f" conventions differ by 4. Laminar: h<sub>f</sub> ∝ V; turbulent rough: ∝ V². Rapid closure: t<sub>c</sub> &lt; 2L/c.</p>`,
 deriv:[{t:"Hagen–Poiseuille",open:true,steps:["Force balance on a cylinder of radius r: Δp πr² = τ 2πrL → τ = Δp r/2L.","Newton: τ = −μ du/dr → u = (Δp/4μL)(R² − r²).","Integrate: Q = πΔpR⁴/(8μL); V = Q/πR² = ΔpD²/(32μL)."],res:"hf = 32μVL/(ρgD²)"},{t:"Joukowsky rise",open:false,steps:["A pressure wave moves upstream at c; behind it the water stops.","In time dt a length c dt of water, mass ρAc dt, loses velocity V.","Impulse: Δp A dt = ρAc dt V."],res:"Δp = ρcV"}],
@@ -105,12 +105,12 @@ talk:[
 feeling:`<p>In uniform flow the water slides down the slope with gravity balanced by friction, at a 'normal depth' set by discharge, slope, shape and roughness. Specific energy (depth plus velocity head) has a minimum at the critical depth: deeper, slower flow is subcritical (Fr &lt; 1, disturbances travel upstream), shallower, faster flow supercritical (Fr &gt; 1).</p>`,
 voice:{who:"The canal speaks",text:`<p>My bed was clean and my water ran quick and shallow. Then silt and weeds slowed me, and to carry the same water I had to rise. Clean me, and I will stay inside my banks.</p>`},
 theory:`<h4>Uniform flow</h4>
-<div class="eq">Chézy V = C√(RS) · Manning V = (1/n)R<sup>2/3</sup>S<sup>1/2</sup> (C = R<sup>1/6</sup>/n)</div>
+<div class="eq">Chézy V = C√(RS)<br>Manning V = (1/n)R<sup>2/3</sup>S<sup>1/2</sup> (C = R<sup>1/6</sup>/n)</div>
 <p>n: concrete 0.013–0.015, earth 0.020–0.025, weedy 0.03+. Velocity correction factors α (kinetic energy) ≥ 1, β (momentum) ≥ 1.</p>
 <h4>Most economical sections (maximum Q for given area)</h4>
 <p>Rectangle: b = 2y, R = y/2. Trapezoid: half a hexagon (sides at 60°), R = y/2; for a given side slope, the top width equals twice the sloping side length. Triangle: 90° vertex.</p>
 <h4>Specific energy</h4>
-<div class="eq">E = y + q²/(2gy²) · y<sub>c</sub> = (q²/g)<sup>1/3</sup>, E<sub>c</sub> = 1.5y<sub>c</sub> (rectangle) · Fr = V/√(gD)</div>
+<div class="eq">E = y + q²/(2gy²)<br>y<sub>c</sub> = (q²/g)<sup>1/3</sup>, E<sub>c</sub> = 1.5y<sub>c</sub> (rectangle)<br>Fr = V/√(gD)</div>
 <p>General critical condition Q²T/(gA³) = 1. Alternate depths share E. Specific force M = Q²/(gA) + A z̄ (sequent depths, 10.10). Transitions: a hump of height Δz lowers the water surface in subcritical flow; if Δz exceeds E − E<sub>c</sub>, the flow chokes and backs up. Contractions similarly.</p>
 <p class="trap"><b>Exam traps.</b> Critical depth depends only on q (rectangle), not on slope or roughness. In subcritical flow, the surface dips over a hump; in supercritical flow it rises.</p>`,
 deriv:[{t:"Critical depth",open:true,steps:["E = y + q²/(2gy²).","dE/dy = 1 − q²/(gy³) = 0.","So y<sub>c</sub>³ = q²/g; at y<sub>c</sub>, V²/2g = y<sub>c</sub>/2, so E<sub>c</sub> = 1.5y<sub>c</sub> and Fr = 1."],res:"yc = (q²/g)^1/3, Ec = 1.5yc"}],
@@ -192,7 +192,7 @@ talk:[
 feeling:`<p>A hydraulic jump is the abrupt change from supercritical to subcritical flow. Momentum is conserved across it (specific force equal), energy is not: the turbulent roller converts it to heat. The jump forms where the tailwater depth equals the sequent depth of the incoming flow; if the tailwater is lower, the jump moves downstream; if higher, it drowns.</p>`,
 voice:{who:"The jump speaks",text:`<p>I am the river losing its temper so that it can be calm. I belong on stone. In the great floods the tailwater was too low to hold me, and I ran off the apron and tore the bed.</p>`},
 theory:`<h4>Rectangular channel</h4>
-<div class="eq">y<sub>2</sub>/y<sub>1</sub> = ½[√(1 + 8Fr<sub>1</sub>²) − 1] · E<sub>L</sub> = (y<sub>2</sub> − y<sub>1</sub>)³/(4y<sub>1</sub>y<sub>2</sub>) · y<sub>1</sub>y<sub>2</sub>(y<sub>1</sub> + y<sub>2</sub>) = 2q²/g</div>
+<div class="eq">y<sub>2</sub>/y<sub>1</sub> = ½[√(1 + 8Fr<sub>1</sub>²) − 1]<br>E<sub>L</sub> = (y<sub>2</sub> − y<sub>1</sub>)³/(4y<sub>1</sub>y<sub>2</sub>)<br>y<sub>1</sub>y<sub>2</sub>(y<sub>1</sub> + y<sub>2</sub>) = 2q²/g</div>
 <p>Length about 5–7 y<sub>2</sub> (≈ 6.1y<sub>2</sub> for steady jumps). Types by Fr<sub>1</sub>: undular 1–1.7, weak 1.7–2.5, oscillating 2.5–4.5 (avoid: waves), steady 4.5–9 (best dissipation, 45–70 %), strong &gt; 9.</p>
 <h4>Controls and surges</h4>
 <ul class="plain"><li>Sluice gate: Q = C<sub>d</sub>ba√(2gy<sub>1</sub>); free or submerged flow.</li>

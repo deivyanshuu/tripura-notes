@@ -21,7 +21,9 @@ NAGAR.lesson(6,1,[
 ["v",`In a frame, the joints are stiff and can also pass on moments. So each member has three unknown forces, and each joint gives three equations.`],
 ["b",`Ds = 3m + r − 3j`],
 ["v",`There's a quicker way. Count the closed loops, with the ground as one side. Each loop gives 3, and each hinge takes away one.`],
-["b",`frame with both feet fixed: 1 loop → 3 · both feet hinged: 3 − 2 = 1 · two bays and two storeys: 4 loops → 12`],
+["b",`frame with both feet fixed: 1 loop → 3
+both feet hinged: 3 − 2 = 1
+two bays and two storeys: 4 loops → 12`],
 ["d",`So an ordinary building frame has dozens of spares. That's why a house often stays up when a lorry knocks away one column.`],
 ["h",`How do I count a complicated frame?`],
 ["d",`In class the frames had hinges inside, rollers and guided ends all mixed. I lost count every time.`],
@@ -33,7 +35,8 @@ NAGAR.lesson(6,1,[
 ["t",`<table><caption>Restraints to add in a flat frame</caption><thead><tr><th>Where</th><th>Add</th></tr></thead><tbody><tr><td>Foot on a hinge</td><td>1</td></tr><tr><td>Foot on a roller</td><td>2</td></tr><tr><td>Guided foot</td><td>1</td></tr><tr><td>Free end</td><td>none, a tree may have it</td></tr><tr><td>Hinge where 2 members meet</td><td>1</td></tr><tr><td>Hinge where n members meet</td><td>n − 1</td></tr><tr><td>Roller or slide inside a member</td><td>1</td></tr></tbody></table>`],
 ["t",`<table><caption>What a support gives and leaves</caption><thead><tr><th>Support, flat</th><th>Reactions</th><th>Can still move</th><th>In space: reactions</th></tr></thead><tbody><tr><td>Fixed</td><td>3</td><td>nothing</td><td>6</td></tr><tr><td>Hinge</td><td>2</td><td>turn</td><td>3</td></tr><tr><td>Roller</td><td>1</td><td>turn, slide</td><td>1</td></tr><tr><td>Guided roller</td><td>2</td><td>slide</td><td>5</td></tr><tr><td>Free</td><td>0</td><td>turn, 2 movements</td><td>0</td></tr></tbody></table>`],
 ["v",`In space each cut frees 6 forces, and a hinge where n members meet takes away 3(n − 1):`],
-["b",`space frame: D_s = 6 × cuts − restraints added · space truss: D_s = m + r − 3j`],
+["b",`space frame: D_s = 6 × cuts − restraints added
+space truss: D_s = m + r − 3j`],
 ["v",`And if a beam carries only upright loads, no force acts along it. Then a cut frees only 2. A beam fixed at both ends is 3 times indeterminate in general, but only 2 times for upright loads.`],
 ["h",`Is the count enough?`],
 ["d",`Suppose the count is zero. Is the structure safe from moving?`],
@@ -70,7 +73,8 @@ NAGAR.lesson(6,2,[
 ["v",`At a hinge the moment is zero. That gives you one more equation. Then ask which part rests on the other. Here AB is fixed in the wall and holds up BC. BC rests on it at B, and on a post at C.`],
 ["g",FIG.hingebeam,`Take the beam apart at the hinge. The right part sits on the tip of the left part.`],
 ["v",`So start with the part that only rests, BC. It's 4 m long with 10 kN on every metre.`],
-["b",`at B and C: 10 × 4/2 = 20 kN · largest moment: 10 × 4²/8 = 20 kN·m`],
+["b",`at B and C: 10 × 4/2 = 20 kN
+largest moment: 10 × 4²/8 = 20 kN·m`],
 ["d",`Then AB is a cantilever of 3 m, with the 20 kN from BC hanging at its tip.`],
 ["b",`MA = −20 × 3 = −60 kN·m`],
 ["d",`AB carries no load of its own, and still it has the largest moment, three times as much as the part that's loaded.`],
@@ -81,7 +85,9 @@ NAGAR.lesson(6,2,[
 ["v",`Find the reactions. Then take each member out, with the forces at its ends, and treat it as a beam. What leaves one member enters the next.`],
 ["v",`From class: hinged foot A, a post of 4 m, a beam BC of 3 m with 4 kN/m, a roller at C. In the middle of the post, 20 kN push sideways.`],
 ["b",`moments about A: 20 × 2 + 4 × 3 × 1.5 = 3 V_C, so V_C = 19.33 kN and V_A = 12 − 19.33 = −7.33 kN`],
-["b",`H_A = 20 kN · corner, from the post: 20 × 4 − 20 × 2 = 40 kN·m · from the beam: 19.33 × 3 − 4 × 3²/2 = 40 kN·m`],
+["b",`H_A = 20 kN
+corner, from the post: 20 × 4 − 20 × 2 = 40 kN·m
+from the beam: 19.33 × 3 − 4 × 3²/2 = 40 kN·m`],
 ["d",`The two sides of the corner agree. So that's my check!`],
 ["v",`Always do it. And A is pulled down with 7.33, so the foot must be anchored.`],
 ["t",`<table><caption>Signs we use</caption><thead><tr><th>Force</th><th>Plus</th><th>Minus</th></tr></thead><tbody><tr><td>Along the member</td><td>pull</td><td>push</td></tr><tr><td>Shear</td><td>the left part goes up, the right part down</td><td>the other way</td></tr><tr><td>Moment</td><td>sagging, the lower side is pulled</td><td>hogging</td></tr></tbody></table>`],
@@ -95,10 +101,12 @@ NAGAR.lesson(6,2,[
 ["d",`The new market shed has hinges at both feet and one at the top of the roof. Why three?`],
 ["v",`Two hinged feet give four reactions. Three equations aren't enough. The hinge at the top gives a fourth, because the moment is zero there.`],
 ["v",`The shed is 6 m wide and 4 m high, with 10 kN on every metre of the roof.`],
-["b",`V = 10 × 6/2 = 30 kN · H = w L²/(8h) = 10 × 6²/(8 × 4) = 11.25 kN`],
+["b",`V = 10 × 6/2 = 30 kN
+H = w L²/(8h) = 10 × 6²/(8 × 4) = 11.25 kN`],
 ["d",`There's a sideways force, though the load only presses down. Where does it come from?`],
 ["v",`Stand with your legs apart on a smooth floor. Your feet want to slide outward. The frame does the same. The ground has to hold its feet together, or a tie between them.`],
-["b",`at the corner: 11.25 × 4 = 45 kN·m · at the top: 10 × 6²/8 − 11.25 × 4 = 45 − 45 = 0`],
+["b",`at the corner: 11.25 × 4 = 45 kN·m
+at the top: 10 × 6²/8 − 11.25 × 4 = 45 − 45 = 0`],
 ["g",FIG.frame3,`Bending moments in the market shed, drawn on the side that is pulled.`],
 ["d",`A plain beam of 6 m would have 45 in the middle. Here it's zero in the middle and 45 at the corners. So the bending has only moved.`],
 ["v",`Right. It moved to where the columns can help. That's why the corners of such sheds are so thick.`],
@@ -107,7 +115,8 @@ NAGAR.lesson(6,2,[
 ["v",`One from class, where the legs aren't equal: the left one 8 m with 40 kN from the side in its middle, the right one 5 m, a beam of 8 m with 10 kN/m. The feet are hinged, and the third hinge is at the left corner B.`],
 ["b",`about B, left leg: 8 H_A = 40 × 4, so H_A = 20 and H_D = 40 − 20 = 20 kN`],
 ["b",`right corner: 20 × 5 = 100 kN·m, top pulled`],
-["b",`V_B = (10 × 8 × 4 − 100)/8 = 27.5 kN · V_D = 80 − 27.5 = 52.5 kN`],
+["b",`V_B = (10 × 8 × 4 − 100)/8 = 27.5 kN
+V_D = 80 − 27.5 = 52.5 kN`],
 ["b",`largest in the beam, where the shear is zero (2.75 m from B): 27.5²/(2 × 10) = 37.8 kN·m`],
 ["g",FIG.frame62,`Moments in this frame, on the side that's pulled.`]
 ]);
@@ -126,7 +135,8 @@ mistakes:[`You can't begin with AB. First find the force at the hinge from BC, a
 NAGAR.lesson(6,3,[
 ["h",`Where does the energy go?`],
 ["v",`When a load sinks, it does work. The work can't be lost, so it's stored in the members, as in a stretched rubber band. This is called strain energy.`],
-["b",`in a bar: U = N² L/(2 A E) · in a beam: U = ∫ M² dx/(2 E I)`],
+["b",`in a bar: U = N² L/(2 A E)
+in a beam: U = ∫ M² dx/(2 E I)`],
 ["h",`What is the trick?`],
 ["v",`You want to know how far one joint moves. Before the real load comes, put a tiny imaginary load of 1 N on that joint, in the direction that interests you. Now let the real load come. The joint moves by δ, and the 1 N rides along.`],
 ["d",`So it does work of 1 × δ. The work is the same number as the distance!`],
@@ -138,13 +148,15 @@ NAGAR.lesson(6,3,[
 ["h",`How does it look in numbers?`],
 ["g",FIG.kingpost,`Two bars with 100 kN at the top. Each bar gets shorter by 1.5 mm.`],
 ["v",`Two bars of 3 m rise at 30° and meet at the top. There are 100 kN on it. A is 1000 mm² and E is 200 000.`],
-["b",`N = 100/(2 sin 30°) = 100 kN · n = 1/(2 sin 30°) = 1`],
+["b",`N = 100/(2 sin 30°) = 100 kN
+n = 1/(2 sin 30°) = 1`],
 ["b",`δ = 2 × 100 000 × 1 × 3000/(1000 × 200 000) = 3.0 mm`],
 ["d",`Each bar is only 1.5 mm shorter, but the top goes down by 3 mm.`],
 ["v",`Because the bars are so flat. The flatter they are, the more the top sinks. For a footbridge, you do this for each member and add everything up. A table with five columns is enough.`],
 ["v",`Here's such a table, from class. A triangle: the tie AB is 6 m long, and AC and BC are 5 m, with the top C 4 m up. 80 kN push C sideways. AE = 60 000 kN. How far does C move sideways and down?`],
 ["t",`<table><caption>The table</caption><thead><tr><th>Member</th><th>L</th><th>N</th><th>n for 1 sideways</th><th>N n L</th><th>n for 1 down</th><th>N n L</th></tr></thead><tbody><tr><td>AB</td><td>6</td><td>40</td><td>0.5</td><td>120</td><td>0.375</td><td>90</td></tr><tr><td>AC</td><td>5</td><td>66.7</td><td>0.833</td><td>278</td><td>−0.625</td><td>−208</td></tr><tr><td>BC</td><td>5</td><td>−66.7</td><td>−0.833</td><td>278</td><td>−0.625</td><td>208</td></tr><tr><td>Sum</td><td>–</td><td>–</td><td>–</td><td>676</td><td>–</td><td>90</td></tr></tbody></table>`],
-["b",`sideways: 676/60 000 = 0.0113 m = 11.3 mm · down: 90/60 000 = 1.5 mm`],
+["b",`sideways: 676/60 000 = 0.0113 m = 11.3 mm
+down: 90/60 000 = 1.5 mm`],
 ["d",`And what if a member is hot, or was cut too short?`],
 ["v",`Then you don't need N at all. The member changes its length by itself, and n tells you how much of that arrives:`],
 ["b",`δ = Σ n × (change of length); from heat the change is α L ΔT`],
@@ -163,7 +175,8 @@ NAGAR.lesson(6,3,[
 ["h",`What is Castigliano's theorem?`],
 ["d",`In class we differentiated the energy instead of using a small load. Is it the same thing?`],
 ["v",`The same. Carlo Alberto Castigliano said: differentiate the energy with respect to a force, and you get the movement at that force, in its direction. With respect to a moment, you get the angle.`],
-["b",`δ = ∂U/∂P = ∫ M (∂M/∂P) dx/(E I) · θ = ∂U/∂M₀ = ∫ M (∂M/∂M₀) dx/(E I)`],
+["b",`δ = ∂U/∂P = ∫ M (∂M/∂P) dx/(E I)
+θ = ∂U/∂M₀ = ∫ M (∂M/∂M₀) dx/(E I)`],
 ["v",`Where there's no load, put one there, call it P′, differentiate, and then set it to zero. ∂M/∂P is exactly the small m from before.`],
 ["t",`<table><caption>Energy in a bar</caption><thead><tr><th>From</th><th>Energy</th></tr></thead><tbody><tr><td>Pull or push N</td><td>∫ N² dx/(2 A E)</td></tr><tr><td>Bending M</td><td>∫ M² dx/(2 E I)</td></tr><tr><td>Shear V</td><td>∫ k V² dx/(2 A G)</td></tr><tr><td>Twist T</td><td>∫ T² dx/(2 G J)</td></tr></tbody></table>`],
 ["v",`It works for curved pieces too. A quarter circle of radius R stands on the ground, and P presses down on its free top end. At the angle θ from the top, M = P R sin θ.`],
@@ -172,7 +185,8 @@ NAGAR.lesson(6,3,[
 ["h",`Is there a way to check?`],
 ["d",`With so many terms, it's easy to make a mistake.`],
 ["v",`There is a law you can use. Put 10 kN on a beam at point 1 and measure at point 2. Then put it at 2 and measure at 1.`],
-["b",`10 kN at 4 m, measured at 2 m: 1.556 mm · 10 kN at 2 m, measured at 4 m: 1.556 mm`],
+["b",`10 kN at 4 m, measured at 2 m: 1.556 mm
+10 kN at 2 m, measured at 4 m: 1.556 mm`],
 ["d",`The same! Even though the two situations look completely different.`],
 ["v",`James Clerk Maxwell found this. It's true for every structure that behaves elastically. And it's useful. If you can't get under the middle of a bridge, put the load there and measure at a place you can reach. Or the other way round.`],
 ["v",`Enrico Betti made it wider. Take two different loadings, P and Q. The work of P along the movements that Q causes is equal to the work of Q along the movements that P causes.`],
@@ -205,14 +219,16 @@ NAGAR.lesson(6,4,[
 ["t",`<table><caption>Two families of methods</caption><thead><tr><th>Question</th><th>Force methods</th><th>Displacement methods</th></tr></thead><tbody><tr><td>Unknown</td><td>the extra forces, D_s of them</td><td>the movements of the joints, D_k of them</td></tr><tr><td>You write</td><td>the pieces must fit</td><td>the joints must balance</td></tr><tr><td>Good when</td><td>D_s is smaller</td><td>D_k is smaller</td></tr><tr><td>Members of the family</td><td>consistent deformation, least work, three moments, flexibility matrix</td><td>slope–deflection, moment distribution, stiffness matrix</td></tr></tbody></table>`],
 ["v",`The simplest case is a beam that's fixed at one end and propped at the other, with w on every metre. Take the prop away: the end sags wL⁴/8EI. Push it back:`],
 ["b",`R L³/(3 E I) = w L⁴/(8 E I), so R = 3 w L/8`],
-["b",`at the wall: M = 3wL²/8 − wL²/2 = −w L²/8 · largest sagging moment 9 w L²/128, at 3L/8 from the prop`],
+["b",`at the wall: M = 3wL²/8 − wL²/2 = −w L²/8
+largest sagging moment 9 w L²/128, at 3L/8 from the prop`],
 ["v",`You could also have taken away the fixing at the wall. Then the condition is that the end doesn't turn: wL³/24EI = ML/3EI, and again M = wL²/8. You may take away anything, as long as what's left can still stand.`],
 ["d",`What if the prop itself gives way, like a spring?`],
 ["v",`Then the gap isn't closed completely. Add the spring's own movement:`],
 ["b",`R = δ₀/[L³/(3 E I) + 1/k]`],
 ["b",`W at the tip, k = 6EI/L³: R = (W L³/3 E I)/(L³/3 E I + L³/6 E I) = 2W/3`],
 ["v",`Or if the prop sinks by a known amount. From class: a prop at 4 m, 8 kN at the tip 3 m further, EI = 1000 kN·m², and the prop sinks by 80 mm.`],
-["b",`without the prop: 1088/(3 × 1000) = 0.363 m · with it: 0.363 − 64 R/3000 = 0.080, so R = 13.25 kN`],
+["b",`without the prop: 1088/(3 × 1000) = 0.363 m
+with it: 0.363 − 64 R/3000 = 0.080, so R = 13.25 kN`],
 ["v",`When two beams cross or are joined by a hinge, the same idea holds: both move by the same amount at that point. Two beams with the spans L and 2L that cross in the middle share a load as 8 to 1, because stiffness goes with 1/L³.`],
 ["h",`Is there another way to say the same?`],
 ["v",`Yes, with energy. The right value of the extra force is the one for which the energy is the smallest. This is called least work.`],
@@ -229,7 +245,8 @@ NAGAR.lesson(6,4,[
 ["b",`MB = −w L²/8 = −15 × 4²/8 = −30 kN·m`],
 ["d",`It's negative, so the top is pulled above the column. And that's exactly where the crack is!`],
 ["v",`The builder put in steel only at the bottom, as if there were two separate beams. Now the reactions.`],
-["b",`RA = RC = 3 w L/8 = 22.5 kN · RB = 10 w L/8 = 75 kN`],
+["b",`RA = RC = 3 w L/8 = 22.5 kN
+RB = 10 w L/8 = 75 kN`],
 ["d",`With two separate beams, I'd have said 30, 60, 30. The middle column really carries 75, a quarter more.`],
 ["v",`And many middle columns have been made too thin because of that. Keep it in mind when you estimate loads.`],
 ["v",`The full equation of three moments, for any two spans and any loads:`],
@@ -248,10 +265,12 @@ NAGAR.lesson(6,4,[
 ["h",`What are fixed-end moments?`],
 ["d",`In my book there's a whole table of them. What are they for?`],
 ["v",`They're the moments at the ends of a beam that is held so firmly that its ends can't turn. They're the starting point for the next chapter. Learn these three.`],
-["b",`load on every metre: w L²/12 · load in the middle: W L/8`],
+["b",`load on every metre: w L²/12
+load in the middle: W L/8`],
 ["b",`load at a from the left and b from the right: at the left W a b²/L², at the right W a² b/L²`],
 ["v",`For 60 kN on a 6 m beam, 2 m from the left:`],
-["b",`left: 60 × 2 × 4²/6² = 53.3 kN·m · right: 60 × 2² × 4/6² = 26.7 kN·m`],
+["b",`left: 60 × 2 × 4²/6² = 53.3 kN·m
+right: 60 × 2² × 4/6² = 26.7 kN·m`],
 ["d",`The end that's nearer to the load gets more. That's a good way to check that I haven't mixed up a and b.`],
 ["v",`And if one end can turn, that end has zero, and the fixed end gets half of it on top. The same beam with a hinge at the right:`],
 ["b",`53.3 + 26.7/2 = 66.7 kN·m`],
@@ -276,19 +295,26 @@ mistakes:[`Don't treat it as two separate beams. The middle column carries 75 kN
 NAGAR.lesson(6,5,[
 ["h",`What happens at the joint?`],
 ["v",`Imagine that you hold the joint at B with a giant clamp, so that it can't turn. Now each span is held at both ends, and you know the moments from the table.`],
-["b",`AB: 20 × 6²/12 = 60 kN·m · BC, with C free to turn: 3 × 40 × 4/16 = 30 kN·m`],
+["b",`AB: 20 × 6²/12 = 60 kN·m
+BC, with C free to turn: 3 × 40 × 4/16 = 30 kN·m`],
 ["g",FIG.mdist,`The joint over the column, first held, then let go.`],
 ["d",`From one side 60 comes to the joint and from the other side 30. So the clamp has to hold the difference, 30.`],
 ["v",`Now open the clamp. What does the joint do?`],
 ["d",`It turns, until both sides are equal. So the 30 is shared between the two spans. But how? Half each?`],
 ["v",`No. The stiffer one takes more. How stiff a beam is at its end depends on its length and on how the far end is held.`],
-["b",`far end fixed: 4 E I/L · far end hinged: 3 E I/L`],
-["b",`AB: 4/6 = 0.667 · BC: 3/4 = 0.750 → shares 0.47 and 0.53`],
+["b",`far end fixed: 4 E I/L
+far end hinged: 3 E I/L`],
+["b",`AB: 4/6 = 0.667
+BC: 3/4 = 0.750
+share of AB: 0.667/1.417 = 0.47
+share of BC: 0.750/1.417 = 0.53`],
 ["d",`BC is shorter, so it takes more, even though its far end can turn.`],
-["b",`AB takes 30 × 0.47 = 14.1 · BC takes 30 × 0.53 = 15.9`],
+["b",`AB takes 30 × 0.47 = 14.1
+BC takes 30 × 0.53 = 15.9`],
 ["v",`And one last thing. If you turn one end of a beam and the other end is fixed, the fixed end feels half of it. This is called the carry-over.`],
 ["b",`to A: 14.1/2 = 7.1`],
-["b",`MB = 60 − 14.1 = 45.9 · MA = 60 + 7.1 = 67.1 kN·m`],
+["b",`MB = 60 − 14.1 = 45.9
+MA = 60 + 7.1 = 67.1 kN·m`],
 ["d",`So over the column there are 45.9 kN·m with the top pulled, and the builder put no steel there. Now I understand the crack.`],
 ["s",`clamp`,`The whole calculation as a movement. The bars show the moments.`],
 ["h",`What if there are many joints?`],
@@ -306,7 +332,8 @@ NAGAR.lesson(6,5,[
 ["v",`And when the middle of the structure cuts through a span, calculate only half, with a new stiffness for the span that you've cut:`],
 ["t",`<table><caption>Stiffness of a span L at the joint</caption><thead><tr><th>The far end</th><th>Stiffness</th><th>Carry over</th></tr></thead><tbody><tr><td>is fixed</td><td>4 E I/L</td><td>half</td></tr><tr><td>is hinged</td><td>3 E I/L</td><td>nothing</td></tr><tr><td>turns the same amount the other way (symmetric)</td><td>2 E I/L</td><td>nothing</td></tr><tr><td>turns the same amount the same way (antisymmetric)</td><td>6 E I/L</td><td>nothing</td></tr></tbody></table>`],
 ["v",`From class: three spans of 8, 4 and 8 m, the outer ends fixed, 12 kN/m on the two outer spans. At B, 4/8 meets 2/4. The shares are equal.`],
-["b",`fixed-end 64, share 32: M_B = 64 − 32 = 32 kN·m · M_A = 64 + 32/2 = 80 kN·m`],
+["b",`fixed-end 64, share 32: M_B = 64 − 32 = 32 kN·m
+M_A = 64 + 32/2 = 80 kN·m`],
 ["d",`Three spans, and only one line of work!`],
 ["v",`A box, like a culvert, can be cut the same way. A square box of 4 m, pressed by 10 kN from above and below in the middle: fixed-end 5, so 2.5 in all four corners, and 10 − 2.5 = 7.5 kN·m under the load.`],
 ["h",`What if the frame leans?`],
@@ -318,24 +345,35 @@ NAGAR.lesson(6,5,[
 ["v",`Step one, held. The distribution gives 20.8 at the left foot, 78.4 at the left corner, 41.6 at the right one. From these the legs carry 12.8 and 6.9 sideways. So the holding force is 40 − 12.8 − 6.9 = 20.3 kN.`],
 ["v",`Step two, shifted. Each leg gets moments from the shift alone, 6EIΔ/8² at both ends of the left one and 3EIΔ/6² at the top of the right one. That's 9 to 8. So start with 90 and 80 and distribute them: 71.3, 52.7 and 49.3. For that you need 23.7 kN.`],
 ["b",`factor = 20.3/23.7 = 0.86`],
-["b",`left foot: 20.8 + 0.86 × 71.3 = 82 · left corner: 78.4 − 0.86 × 52.7 = 33 · right corner: 41.6 + 0.86 × 49.3 = 84 kN·m`],
+["b",`left foot: 20.8 + 0.86 × 71.3 = 82
+left corner: 78.4 − 0.86 × 52.7 = 33
+right corner: 41.6 + 0.86 × 49.3 = 84 kN·m`],
 ["d",`The left corner loses more than half, and the foot gets four times as much. So I can't just ignore the sway.`],
 ["v",`You can also write all of this as equations, one for each end of a member. This is the slope–deflection method:`],
 ["b",`MAB = FEM + (2 E I/L)(2θA + θB − 3Δ/L)`],
 ["d",`I can see the 4EI/L and the half in it. 2 × 2 is 4, for its own end, and 2 for the far end.`],
 ["v",`Do one with me, from class. A and C are fixed, both spans are 10 m. There's 80 kN in the middle of AB and 6 kN/m on BC. Only θB is unknown. The fixed-end moments are 100 and 50.`],
-["b",`M_AB = −100 + 0.2 E I θB · M_BA = 100 + 0.4 E I θB`],
-["b",`M_BC = −50 + 0.4 E I θB · M_CB = 50 + 0.2 E I θB`],
+["b",`M_AB = −100 + 0.2 E I θB
+M_BA = 100 + 0.4 E I θB`],
+["b",`M_BC = −50 + 0.4 E I θB
+M_CB = 50 + 0.2 E I θB`],
 ["b",`at B: M_BA + M_BC = 0, so 50 + 0.8 E I θB = 0 and θB = −62.5/(E I)`],
-["b",`M_AB = −112.5 · M_BA = 75 · M_BC = −75 · M_CB = 37.5 kN·m`],
+["b",`M_AB = −112.5
+M_BA = 75
+M_BC = −75
+M_CB = 37.5 kN·m`],
 ["v",`For the diagram, draw a straight line between the end moments, and hang the simple beam's moments on it:`],
-["b",`middle of AB: 80 × 10/4 − (112.5 + 75)/2 = 106 kN·m · middle of BC: 6 × 10²/8 − (75 + 37.5)/2 = 18.8 kN·m`],
+["b",`middle of AB: 80 × 10/4 − (112.5 + 75)/2 = 106 kN·m
+middle of BC: 6 × 10²/8 − (75 + 37.5)/2 = 18.8 kN·m`],
 ["v",`If the far end is hinged, use the shorter form, and forget that end. FEM′ is from the last column of the table:`],
 ["b",`M_AB = FEM′ + (3 E I/L)(θA − Δ/L)`],
 ["v",`And with sway you need one more equation: the legs together must hold the push from the side. A frame with fixed feet, all members of length L, with P at the top:`],
-["b",`corner B: 4 θB + θC = 3Δ/L · corner C: θB + 4 θC = 3Δ/L, so both are 3Δ/(5L)`],
+["b",`corner B: 4 θB + θC = 3Δ/L
+corner C: θB + 4 θC = 3Δ/L, so both are 3Δ/(5L)`],
 ["b",`legs: M_AB + M_BA + M_CD + M_DC = −P L`],
-["b",`Δ = 5 P L³/(84 E I) · feet: 2 P L/7 · corners: 3 P L/14`],
+["b",`Δ = 5 P L³/(84 E I)
+feet: 2 P L/7
+corners: 3 P L/14`],
 ["g",FIG.sway65,`A frame pushed at the top. In each leg the moment changes its side.`],
 ["d",`4/14 at the feet and 3/14 at the corners. In between it must be zero somewhere.`],
 ["v",`Yes, a little above the middle of the leg.`],
@@ -365,7 +403,8 @@ NAGAR.lesson(6,6,[
 ["v",`So it isn't a new theory. For the panchayat beam, B and C can turn. The table has two rows.`],
 ["b",`at B: (4/6 + 4/4) θB + (2/4) θC = −40/EI`],
 ["b",`at C: (2/4) θB + (4/4) θC = −20/EI`],
-["b",`θB = −21.18/EI · θC = −9.41/EI`],
+["b",`θB = −21.18/EI
+θC = −9.41/EI`],
 ["b",`MA = −60 + (2/6)(−21.18) = −67.06 kN·m`],
 ["d",`The same 67.06 as by hand. And where C was free to turn, I had to think about 3EI/L. The computer just took it as one more unknown.`],
 ["v",`Yes. It's less clever, but it works for ten thousand joints.`],
@@ -374,14 +413,24 @@ NAGAR.lesson(6,6,[
 ["v",`One asks: what movement does a force of 1 cause? The other: what force does a movement of 1 need? So one is the inverse of the other.`],
 ["t",`<table><caption>Two matrices</caption><thead><tr><th>Question</th><th>Flexibility f</th><th>Stiffness k</th></tr></thead><tbody><tr><td>Method</td><td>force method</td><td>displacement method</td></tr><tr><td>One number f_ij or k_ij</td><td>movement at i from a force 1 at j</td><td>force at i for a movement 1 at j, all others held</td></tr><tr><td>Size</td><td>as many as extra forces, D_s</td><td>as many as unknown movements, D_k</td></tr><tr><td>Both</td><td>symmetric (Maxwell), the diagonal always positive, f × k = 1</td><td>exists only if the structure can't move freely</td></tr></tbody></table>`],
 ["v",`Take a cantilever. At its tip, 1 is a pull along it, 2 a force up, 3 a moment clockwise.`],
-["b",`f₁₁ = L/(AE) · f₂₂ = L³/(3EI) · f₃₃ = L/(EI) · f₂₃ = f₃₂ = −L²/(2EI) · the others 0`],
-["b",`k₁₁ = AE/L · k₂₂ = 12EI/L³ · k₃₃ = 4EI/L · k₂₃ = k₃₂ = 6EI/L² · the others 0`],
+["b",`f₁₁ = L/(AE)
+f₂₂ = L³/(3EI)
+f₃₃ = L/(EI)
+f₂₃ = f₃₂ = −L²/(2EI)
+the others 0`],
+["b",`k₁₁ = AE/L
+k₂₂ = 12EI/L³
+k₃₃ = 4EI/L
+k₂₃ = k₃₂ = 6EI/L²
+the others 0`],
 ["b",`check, second row times second column: (L³/3EI)(12EI/L³) − (L²/2EI)(6EI/L²) = 4 − 3 = 1`],
 ["d",`Why is k₂₂ equal to 12 and not to 3?`],
 ["v",`Because for k you hold everything else. The tip goes up but may not turn. For 3EI/L³ it turns freely.`],
 ["v",`The force method with a matrix, from class: A fixed, 80 kN at 3 m, B at 6 m sinks by 60 mm, C at 12 m. EI = 1000. Take away B and C. The load moves these points by 1.8 and 3.96 m (a very soft beam!).`],
-["b",`−1.8 + 0.072 R_B + 0.18 R_C = −0.06 · −3.96 + 0.18 R_B + 0.576 R_C = 0`],
-["b",`R_B = 31.9 kN · R_C = −3.1 kN`],
+["b",`−1.8 + 0.072 R_B + 0.18 R_C = −0.06
+−3.96 + 0.18 R_B + 0.576 R_C = 0`],
+["b",`R_B = 31.9 kN
+R_C = −3.1 kN`],
 ["d",`C is pulled down. The beam would lift off there.`],
 ["v",`Yes, so it has to be tied. The matrix can't know whether the support can hold it down.`],
 ["s",`becomputer`,`Find the two angles yourself. The computer does the same.`],
@@ -451,14 +500,16 @@ NAGAR.lesson(6,7,[
 ["v",`For a lorry with several axles, there's a nice rule. The largest moment is always under one of the axles. Put that axle and the centre of the whole lorry at equal distances on both sides of the middle of the bridge.`],
 ["g",FIG.lorry,`Two axles on a bridge of 10 m in the worst position.`],
 ["v",`The axles have 100 and 60 kN and are 2 m apart. The centre of the load is 0.75 m from the heavy one.`],
-["b",`heavy axle at 5 − 0.375 = 4.625 m · RA = 160 × 4.625/10 = 74 kN`],
+["b",`heavy axle at 5 − 0.375 = 4.625 m
+RA = 160 × 4.625/10 = 74 kN`],
 ["b",`M = 74 × 4.625 = 342.25 kN·m`],
 ["d",`If I'd simply put the heavy axle in the middle, I'd have got 100 × 5/2 + 60 × 3/2 = 340. That's nearly the same.`],
 ["v",`Yes. For a quick check the middle is good enough. And this lorry carried three times what it was allowed to. So here there would have been about 1000.`],
 ["v",`With three axles you may have to try two of them, the ones on either side of the centre of the load. From class: 40, 25 and 20 kN, 4 m and 1.5 m apart, on 12 m. The centre is 2.47 m behind the 40.`],
 ["b",`25 kN axle 1.53 m from the centre: put it at 6 + 0.765 = 6.765 m`],
 ["b",`the centre of the load is then at 6 − 0.765 = 5.235 m, so R_A = 85 × (12 − 5.235)/12 = 47.9 kN`],
-["b",`M = 47.9 × 6.765 − 40 × 4 = 164 kN·m · under the 40 it would be 161`],
+["b",`M = 47.9 × 6.765 − 40 × 4 = 164 kN·m
+under the 40 it would be 161`],
 ["h",`And in a truss?`],
 ["v",`The load travels on the deck and reaches the truss only at its joints. So calculate the member for a load of 1 at each joint, and join the points by straight lines.`],
 ["g",FIG.ildt67,`Three members of a truss with square panels, while 1 kN walks along the bottom.`],
@@ -501,7 +552,9 @@ NAGAR.lesson(6,8,[
 ["h",`What if the load isn't even?`],
 ["d",`A lorry is one heavy load in one place. The arch can't change its shape like a chain. What happens then?`],
 ["v",`Then it has to bend. Take an arch with three hinges, 8 m wide and 4 m high, with 10 kN at 2 m from the left.`],
-["b",`VA = 7.5 kN · VB = 2.5 kN · H = 2.5 × 4/4 = 2.5 kN`],
+["b",`VA = 7.5 kN
+VB = 2.5 kN
+H = 2.5 × 4/4 = 2.5 kN`],
 ["b",`moment under the load = 7.5 × 2 − 2.5 × 3 = 7.5 kN·m`],
 ["d",`In a plain beam it would be 7.5 × 2 = 15. So the push H takes away half.`],
 ["v",`Yes. And a heavy stone arch has another advantage. Its own weight is so large that a cart hardly changes the line of the push. As long as that line stays inside the stones, nothing opens.`],
@@ -509,12 +562,14 @@ NAGAR.lesson(6,8,[
 ["v",`Take the moment of a plain beam and subtract what the push does. For a parabola you know the height y at every x:`],
 ["b",`M = M₀ − H y, with y = 4 h x (L − x)/L²`],
 ["v",`From class: span 25 m, rise 5 m, three hinges, 12 kN/m only on the left half.`],
-["b",`V_B = 37.5 kN, V_A = 112.5 kN · H = 37.5 × 12.5/5 = 93.75 kN`],
+["b",`V_B = 37.5 kN, V_A = 112.5 kN
+H = 37.5 × 12.5/5 = 93.75 kN`],
 ["b",`6 m from B: y = 4 × 5 × 6 × 19/625 = 3.65 m, M = 37.5 × 6 − 93.75 × 3.65 = −117 kN·m`],
 ["d",`Negative, so the empty side bends upward.`],
 ["v",`Yes, the loaded half goes down and pushes the other half up. With the load on the whole span, M is zero everywhere in a parabola.`],
 ["v",`Along the arch there's a push N, and across it a shear S. The arch slopes at θ there, and V is the shear a plain beam would have:`],
-["b",`N = V sin θ + H cos θ · S = V cos θ − H sin θ, with tan θ = 4 h (L − 2x)/L²`],
+["b",`N = V sin θ + H cos θ
+S = V cos θ − H sin θ, with tan θ = 4 h (L − 2x)/L²`],
 ["b",`20 m span, 5 m rise, 10 kN at 5 m: V_A = 7.5, H = 5, θ = 26.6°: S just left of the load = 7.5 × 0.894 − 5 × 0.447 = 4.47 kN`],
 ["v",`If the arch is part of a circle, find the radius first:`],
 ["b",`R = (L²/4 + h²)/(2h) = (156.25 + 25)/10 = 18.1 m`],
@@ -532,21 +587,25 @@ NAGAR.lesson(6,8,[
 ["h",`How do I design the cable of a bridge?`],
 ["d",`The school needs a bridge over the wide part of the river, 60 m. An arch isn't possible there. Could I use a cable?`],
 ["v",`Yes. A cable is an arch turned over. The deck, the people and the cables weigh 8 kN on each metre. Let the cable sag by 6 m.`],
-["b",`H = 8 × 60²/(8 × 6) = 600 kN · V = 8 × 60/2 = 240 kN`],
+["b",`H = 8 × 60²/(8 × 6) = 600 kN
+V = 8 × 60/2 = 240 kN`],
 ["b",`largest pull = √(600² + 240²) = 646 kN, shared by two cables`],
 ["g",FIG.cable,`The pull is smallest at the lowest point and largest at the towers.`],
 ["d",`If I let it sag only 3 m, H would be 1200 kN. And with 12 m, it's 300. So why not let it sag a lot?`],
 ["v",`Then the towers get higher and the cable longer, and the bridge swings more. About a tenth of the span is a good choice. And the same rule as with your clothes line: a cable can never be pulled completely straight.`],
 ["v",`We assume that the cable carries only pull, doesn't stretch, bends freely, and weighs little compared with its load. So at any point the moment is zero. That's the equation you use.`],
 ["v",`For one load on a cable: 100 kN, 7 m from A and 3 m from B, and the cable sags 4 m there.`],
-["b",`V_B = 70, V_A = 30 kN · H = 70 × 3/4 = 52.5 kN`],
-["b",`pull on the short side: √(70² + 52.5²) = 87.5 kN · on the long side: √(30² + 52.5²) = 60.5 kN`],
+["b",`V_B = 70, V_A = 30 kN
+H = 70 × 3/4 = 52.5 kN`],
+["b",`pull on the short side: √(70² + 52.5²) = 87.5 kN
+on the long side: √(30² + 52.5²) = 60.5 kN`],
 ["d",`So the shorter, steeper side is pulled more. H is the same in both.`],
 ["v",`H is the same everywhere in a cable, as long as the loads are upright.`],
 ["v",`And if one tower is higher? From class: 20 m apart, 10 kN/m, the lowest point 4 m below the left tower and 2 m below the right one.`],
 ["g",FIG.uneven68,`The lowest point lies nearer to the lower tower.`],
 ["b",`x/(20 − x) = √(4/2) = 1.414, so x = 11.7 m from the higher one`],
-["b",`H = w x²/(2 × 4) = 10 × 11.7²/8 = 171.6 kN · V = 10 × 11.7 = 117 kN`],
+["b",`H = w x²/(2 × 4) = 10 × 11.7²/8 = 171.6 kN
+V = 10 × 11.7 = 117 kN`],
 ["b",`largest pull = √(171.6² + 117.2²) = 208 kN, at the higher tower`],
 ["v",`What you're planning is a suspension bridge: the main cable hangs from tower to tower, and thin ones carry the deck from it. In a cable-stayed bridge, straight cables go directly from the tower to the deck. There's no main cable and no big anchor in the ground, but the cables press the deck together.`],
 ["d",`How long must the cable be?`],
@@ -582,15 +641,22 @@ NAGAR.lesson(6,9,[
 ["h",`How do I calculate such a rhythm?`],
 ["d",`You said that the floor swings 22 times a second. If I can't jump on it, can I work it out?`],
 ["v",`You need two things: how stiff it is, k, and how heavy, m.`],
-["b",`ω = √(k/m) · f = ω/(2π) · T = 1/f`],
+["b",`ω = √(k/m)
+f = ω/(2π)
+T = 1/f`],
 ["v",`k is the force that moves it by 1. For a cantilever it's 3EI/L³, for a beam on two supports, in the middle, 48EI/L³. From class: a cantilever of 3 m, EI = 1150 kN·m², with 250 kg at its tip.`],
-["b",`k = 3 × 1150/27 = 127.8 kN/m · ω = √(127 800/250) = 22.6 per second · f = 3.6 Hz`],
+["b",`k = 3 × 1150/27 = 127.8 kN/m
+ω = √(127 800/250) = 22.6 per second
+f = 3.6 Hz`],
 ["v",`Two springs side by side add up. Two springs one after the other are softer than either:`],
-["b",`side by side: k = k₁ + k₂ · one after the other: k = k₁ k₂/(k₁ + k₂)`],
+["b",`side by side: k = k₁ + k₂
+one after the other: k = k₁ k₂/(k₁ + k₂)`],
 ["v",`From class: the same two springs swing a block in 5 s one after the other, and in 2 s side by side. T² goes with 1/k, so:`],
 ["b",`k₁ k₂/(k₁ + k₂)² = (2/5)² = 0.16, so k₁/k₂ = 4`],
 ["v",`If you hit it once, it goes out and back like this, x_m being the largest movement:`],
-["b",`x = x_m sin(ωt) · largest speed = ω x_m · largest acceleration = ω² x_m`],
+["b",`x = x_m sin(ωt)
+largest speed = ω x_m
+largest acceleration = ω² x_m`],
 ["b",`32 kg on 12 kN/m, struck to 250 mm/s: ω = √(12 000/32) = 19.4, x_m = 250/19.4 = 12.9 mm, acceleration = 19.4² × 0.0129 = 4.84 m/s²`],
 ["h",`How can it be cured?`],
 ["d",`The owner wants to make the slab thicker. Would that help?`],
@@ -611,10 +677,12 @@ NAGAR.lesson(6,9,[
 ["h",`And a whole building?`],
 ["d",`A building has several floors. Does it have several rhythms?`],
 ["v",`As many as it has floors. With two equal floors there are two.`],
-["b",`ω₁ = 0.618 √(k/m) · ω₂ = 1.618 √(k/m)`],
+["b",`ω₁ = 0.618 √(k/m)
+ω₂ = 1.618 √(k/m)`],
 ["g",FIG.modes,`The two ways in which a building with two floors can swing.`],
 ["v",`In the slow one, both floors move to the same side. In the fast one, they move against each other. Every movement of the building is a mixture of these two.`],
-["b",`k = 8000 kN/m, m = 20 t: T₁ = 0.51 s · T₂ = 0.19 s`],
+["b",`k = 8000 kN/m, m = 20 t: T₁ = 0.51 s
+T₂ = 0.19 s`],
 ["s",`shake`,`The huller at any speed, first on the bare floor and then on springs. Then the two ways a house can swing.`],
 ["y",`uFlIbujTuIY`,`Three model buildings of different height, each with its own rhythm (2 minutes).`],
 ["d",`Then in an earthquake, I have to ask which of these rhythms the ground is shaking in.`],

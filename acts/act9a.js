@@ -67,7 +67,7 @@ talk:[
 feeling:`<p>A bolted joint passes force from plate to plate through the bolts in shear, or in friction-grip (HSFG) joints through the clamping friction itself. Each bolt's capacity is the lesser of its shear strength and the bearing strength of the thinnest plate around it. When the load is off-centre, the bolt group also twists, and the bolt farthest from the centroid carries the most. Welds join by fusion; a fillet weld is checked on its throat.</p>`,
 voice:{who:"A bus-stand bolt speaks",text:`<p>We were meant to be four. Two of us held a roof meant for four, through every monsoon wind, until the plate around me stretched and I bent. Count us before you hang a roof on us.</p>`},
 theory:`<h4>Bolts in shear (IS 800 cl. 10.3)</h4>
-<div class="eq">V<sub>dsb</sub> = f<sub>ub</sub>(n<sub>n</sub>A<sub>nb</sub> + n<sub>s</sub>A<sub>sb</sub>)/(√3 γ<sub>mb</sub>) · V<sub>dpb</sub> = 2.5k<sub>b</sub>dtf<sub>u</sub>/γ<sub>mb</sub></div>
+<div class="eq">V<sub>dsb</sub> = f<sub>ub</sub>(n<sub>n</sub>A<sub>nb</sub> + n<sub>s</sub>A<sub>sb</sub>)/(√3 γ<sub>mb</sub>)<br>V<sub>dpb</sub> = 2.5k<sub>b</sub>dtf<sub>u</sub>/γ<sub>mb</sub></div>
 <ul class="plain"><li>n<sub>n</sub>, n<sub>s</sub>: shear planes through threads / shank. A<sub>nb</sub> ≈ tensile stress area (e.g. 245 mm² for M20).</li>
 <li>k<sub>b</sub> = smaller of e/3d<sub>0</sub>, p/3d<sub>0</sub> − 0.25, f<sub>ub</sub>/f<sub>u</sub>, 1.0.</li>
 <li>Reductions: long joints (l<sub>j</sub> &gt; 15d: β<sub>lj</sub> = 1.075 − l<sub>j</sub>/200d), large grip (β<sub>lg</sub>), packing over 6 mm (β<sub>pk</sub>).</li>
@@ -162,7 +162,7 @@ talk:[
 feeling:`<p>Real columns have initial crookedness, residual stresses from rolling and welding, and accidental eccentricity, so they begin to bend from the start and fail below the Euler load. IS 800 groups sections into buckling classes a to d according to how sensitive they are, each with an imperfection factor α, and gives the design stress as a smooth curve between squash (short columns) and Euler buckling (long ones).</p>`,
 voice:{who:"The water-tower leg speaks",text:`<p>With my brace I was a short, stiff column. When it rusted away, I was twice as long and a quarter as strong. I bowed as gently as I could. Brace me again.</p>`},
 theory:`<h4>Design compressive stress (IS 800 cl. 7.1.2)</h4>
-<div class="eq">f<sub>cd</sub> = (f<sub>y</sub>/γ<sub>m0</sub>)/[φ + √(φ² − λ²)] ≤ f<sub>y</sub>/γ<sub>m0</sub> · φ = 0.5[1 + α(λ − 0.2) + λ²] · λ = √(f<sub>y</sub>/f<sub>cc</sub>), f<sub>cc</sub> = π²E/(KL/r)²</div>
+<div class="eq">f<sub>cd</sub> = (f<sub>y</sub>/γ<sub>m0</sub>)/[φ + √(φ² − λ²)] ≤ f<sub>y</sub>/γ<sub>m0</sub><br>φ = 0.5[1 + α(λ − 0.2) + λ²]<br>λ = √(f<sub>y</sub>/f<sub>cc</sub>), f<sub>cc</sub> = π²E/(KL/r)²</div>
 <ul class="plain"><li>α (Table 7): a 0.21, b 0.34, c 0.49, d 0.76.</li>
 <li>Buckling class (Table 10): rolled I with h/b<sub>f</sub> &gt; 1.2, t<sub>f</sub> ≤ 40: z-z a, y-y b; h/b<sub>f</sub> ≤ 1.2: z-z b, y-y c; welded I (t<sub>f</sub> ≤ 40): b, c; hot-rolled hollow a; channels, angles, T, solid and built-up members c.</li>
 <li>Effective length from end conditions (0.65L, 0.8L, 1.0L, 1.2L, 2.0L for idealised cases); slenderness limit 180 for members carrying dead and imposed compression.</li></ul>

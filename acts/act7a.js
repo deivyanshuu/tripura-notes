@@ -21,7 +21,7 @@ feeling:`<p>Soil behind a wall wants to slump. If the wall gives way a little, t
 <p>Water changes everything: below the water table the soil grains weigh less (buoyancy), but the water itself pushes sideways with its full hydrostatic pressure: about one and a half times the push of the same depth of drained sand, and nearly three times that of the submerged soil it surrounds.</p>`,
 voice:{who:"The retaining wall speaks",text:`<p>I held back the hill for twenty-five years. They blessed me and gave the rain no way out. The water behind me pushed harder than the soil ever did, and still I only leaned. Give me weep holes and a filter, and I will stand straight for another hundred.</p>`},
 theory:`<h4>Earth pressure coefficients (Rankine: smooth vertical wall, horizontal backfill)</h4>
-<div class="eq">K<sub>a</sub> = (1 − sin φ)/(1 + sin φ) = tan²(45° − φ/2) · K<sub>p</sub> = 1/K<sub>a</sub> · K₀ ≈ 1 − sin φ′ (Jaky)</div>
+<div class="eq">K<sub>a</sub> = (1 − sin φ)/(1 + sin φ) = tan²(45° − φ/2)<br>K<sub>p</sub> = 1/K<sub>a</sub><br>K₀ ≈ 1 − sin φ′ (Jaky)</div>
 <ul class="plain"><li>Active pressure at depth z: p<sub>a</sub> = K<sub>a</sub>γz − 2c√K<sub>a</sub>; thrust P<sub>a</sub> = ½K<sub>a</sub>γH² (c = 0) at H/3 above the base.</li>
 <li>Surcharge q adds K<sub>a</sub>q uniformly (thrust K<sub>a</sub>qH at H/2).</li>
 <li>Submerged backfill: use γ′ for the soil part and add the full water pressure γ<sub>w</sub>h.</li>

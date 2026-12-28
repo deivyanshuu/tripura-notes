@@ -93,7 +93,7 @@ theory:`<h4>Method of sections</h4>
 </tbody></table></div>
 <p>Calculating from the left: V = Σ(upward forces to the left). M = Σ(clockwise moments of left-hand forces about the section). From the right, the signs reverse. The answer must be the same either way, which is a free check.</p>
 <h4>Load, shear and moment</h4>
-<div class="eq"><div>dV/dx = −w <span>·</span> dM/dx = V <span>w = downward load intensity</span></div><div>ΔV across a point load = −P <span>·</span> ΔM across an applied clockwise couple = +M₀</div></div>
+<div class="eq"><div>dV/dx = −w<br>dM/dx = V <span>w = downward load intensity</span></div><div>ΔV across a point load = −P<br>ΔM across an applied clockwise couple = +M₀</div></div>
 <p>So M is extreme where V = 0 or changes sign, the change in M between two sections equals the area of the SFD between them, and the change in V equals minus the load between them.</p>
 <div class="tbl"><table><thead><tr><th>Load on a stretch</th><th>SFD</th><th>BMD</th></tr></thead><tbody>
 <tr><td>No load</td><td>Constant</td><td>Straight line</td></tr>
@@ -116,7 +116,7 @@ theory:`<h4>Method of sections</h4>
 deriv:[
 {t:"dV/dx = −w and dM/dx = V",open:true,
  pre:"Take a small element of length dx carrying a downward load w dx. On its left face act V and M; on its right face V + dV and M + dM.",
- steps:["Vertical equilibrium: V − w dx − (V + dV) = 0, so dV/dx = −w.","Moments about the right face: M + V dx − w dx (dx/2) − (M + dM) = 0.","Neglect the second-order term w dx²/2: dM/dx = V."],res:"dV/dx = −w · dM/dx = V",check:"V/x: kN/m = w ✓; M/x: kN·m/m = kN = V ✓."},
+ steps:["Vertical equilibrium: V − w dx − (V + dV) = 0, so dV/dx = −w.","Moments about the right face: M + V dx − w dx (dx/2) − (M + dM) = 0.","Neglect the second-order term w dx²/2: dM/dx = V."],res:"dV/dx = −w<br>dM/dx = V",check:"V/x: kN/m = w ✓; M/x: kN·m/m = kN = V ✓."},
 {t:"Simply supported UDL: M = wL²/8",
  steps:["Reactions wL/2 each (symmetry).","At x from A: M(x) = (wL/2)x − w x²/2.","dM/dx = wL/2 − wx = 0 at x = L/2.","M(L/2) = wL²/4 − wL²/8 = wL²/8."],res:"M_max = wL²/8 at midspan"}],
 sim:{name:"beam",title:"walk across the plank",cap:"Move the load along the plank. The moment under the load is Wab/L, greatest when the load is in the middle."},
@@ -167,7 +167,7 @@ theory:`<h4>Assumptions of an ideal truss</h4>
 <ul class="plain"><li>Straight members joined at their ends by frictionless pins.</li><li>Loads and reactions act only at the joints.</li><li>Self-weight is neglected or lumped at the joints.</li></ul>
 <p>So every member is a two-force member (1.3), carrying only axial force: tension pulls away from the joints, compression pushes towards them. PW's convention, followed here: assume every unknown member force is tensile; a negative answer means compression.</p>
 <h4>Determinacy and stability</h4>
-<div class="eq"><div>m = 2j − 3 <span>perfect (just rigid, internally determinate)</span></div><div>m &lt; 2j − 3 <span>deficient (a mechanism)</span> <span>·</span> m &gt; 2j − 3 <span>redundant</span></div><div>With r reaction components: static indeterminacy = (m + r) − 2j</div></div>
+<div class="eq"><div>m = 2j − 3 <span>perfect (just rigid, internally determinate)</span></div><div>m &lt; 2j − 3 <span>deficient (a mechanism)</span><br>m &gt; 2j − 3 <span>redundant</span></div><div>With r reaction components: static indeterminacy = (m + r) − 2j</div></div>
 <p>The count is necessary but not sufficient: members can be arranged badly (for example, all reactions parallel), so geometry must also be checked.</p>
 <h4>Method of joints</h4>
 <p>Each joint is a concurrent system with two equations. Start where at most two member forces are unknown (often a support) and proceed joint by joint.</p>

@@ -92,7 +92,7 @@ theory:`<h4>Torsion of circular shafts</h4>
 <h4>Non-circular and thin-walled sections</h4>
 <p>Plane sections warp, so T/J = τ/r no longer holds. For a closed thin-walled tube (Bredt–Batho): shear flow q = τt = T/(2A<sub>m</sub>), with A<sub>m</sub> the area enclosed by the wall's centre line; twist θ/L = T ∮ds/t /(4A<sub>m</sub>²G). Open thin sections (channels, angles) are very weak in torsion: J ≈ Σbt³/3.</p>
 <h4>Close-coiled helical springs</h4>
-<div class="eq">τ = 8WD/(πd³) <span>·</span> δ = 8WD³n/(Gd⁴) <span>·</span> k = Gd⁴/(8D³n)</div>
+<div class="eq">τ = 8WD/(πd³)<br>δ = 8WD³n/(Gd⁴)<br>k = Gd⁴/(8D³n)</div>
 <p>D = mean coil diameter, d = wire diameter, n = active turns. Including direct shear, τ = (8WD/πd³)(1 + d/2D); the Wahl factor further corrects for curvature. Springs in series: 1/k = Σ1/k<sub>i</sub>; in parallel: k = Σk<sub>i</sub> (as in 1.9). Cutting a spring in half doubles each half's stiffness.</p>
 <p class="trap"><b>Exam traps.</b> Use the radius in τ = Tr/J. Power in kW needs T in kN·m. Doubling d multiplies strength by 8 and stiffness by 16. For a spring, D is the mean coil diameter and k ∝ d⁴/(D³n).</p>`,
 deriv:[

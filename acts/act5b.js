@@ -16,7 +16,7 @@ voice:{who:"The lintel speaks",text:`<p>My ends rest easy; the walls take what I
 theory:`<h4>Sign convention (used in all of Tripura)</h4>
 <p>Shear force V at a section is positive when the left part tends to move up relative to the right. Bending moment M is positive when it causes <b>sagging</b> (concave up, bottom in tension). Loads w are positive downward.</p>
 <h4>The relations</h4>
-<div class="eq">dV/dx = −w <span>·</span> dM/dx = V <span>·</span> d²M/dx² = −w</div>
+<div class="eq">dV/dx = −w<br>dM/dx = V<br>d²M/dx² = −w</div>
 <ul class="plain"><li>The change in V between two sections equals minus the load between them; the change in M equals the area of the SFD between them.</li>
 <li>M is maximum or minimum where V = 0 or changes sign.</li>
 <li>A point load makes a jump in V and a kink in M. A couple (applied moment) makes a jump in M and nothing in V.</li>
@@ -93,7 +93,7 @@ voice:{who:"The bottom fibre speaks",text:`<p>I am the farthest from the quiet l
 theory:`<h4>Assumptions of simple bending (Euler–Bernoulli)</h4>
 <ul class="plain"><li>Plane sections remain plane after bending (so strain varies linearly with depth).</li><li>The material is homogeneous, isotropic and linearly elastic, with the same E in tension and compression.</li><li>The beam is initially straight and bends in a plane of symmetry; the radius of curvature is large compared with the depth.</li><li>Pure bending: no shear and no axial force (results are used with shear present, with small error).</li></ul>
 <h4>The flexure formula</h4>
-<div class="eq">M/I = σ/y = E/R <span>·</span> σ<sub>max</sub> = M/Z, Z = I/y<sub>max</sub></div>
+<div class="eq">M/I = σ/y = E/R<br>σ<sub>max</sub> = M/Z, Z = I/y<sub>max</sub></div>
 <ul class="plain"><li>The neutral axis passes through the centroid of the section (for pure bending).</li>
 <li>Bending stress varies linearly from zero at the NA to maximum at the extreme fibres. In an unsymmetrical section (T, L) the extreme fibre farther from the NA has the larger stress.</li>
 <li><b>Moment of resistance</b> M<sub>r</sub> = σ<sub>perm</sub> Z: strength in bending depends on Z, not on area.</li></ul>

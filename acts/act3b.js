@@ -111,9 +111,9 @@ theory:`<h4>Compressibility</h4>
 <ul class="plain"><li>Coefficient of compressibility a<sub>v</sub> = −Δe/Δσ′; volume compressibility m<sub>v</sub> = a<sub>v</sub>/(1 + e₀).</li>
 <li>Compression index C<sub>c</sub> = −Δe/Δlog σ′ (virgin line); recompression or swelling index C<sub>r</sub> (C<sub>s</sub>) for unloading/reloading. Skempton: C<sub>c</sub> ≈ 0.009(w<sub>L</sub> − 10) for undisturbed clays.</li>
 <li><b>Normally consolidated</b> (NC): never carried more than today's stress; <b>overconsolidated</b> (OC): σ′<sub>p</sub> &gt; σ′₀; OCR = σ′<sub>p</sub>/σ′₀. σ′<sub>p</sub> from Casagrande's construction.</li></ul>
-<div class="eq">NC: S = H C<sub>c</sub>/(1 + e₀) log(σ′₁/σ′₀) <span>·</span> OC, σ′₁ &gt; σ′<sub>p</sub>: S = H/(1 + e₀)[C<sub>r</sub> log(σ′<sub>p</sub>/σ′₀) + C<sub>c</sub> log(σ′₁/σ′<sub>p</sub>)] <span>·</span> S = m<sub>v</sub>Δσ′H</div>
+<div class="eq">NC: S = H C<sub>c</sub>/(1 + e₀) log(σ′₁/σ′₀)<br>OC, σ′₁ &gt; σ′<sub>p</sub>: S = H/(1 + e₀)[C<sub>r</sub> log(σ′<sub>p</sub>/σ′₀) + C<sub>c</sub> log(σ′₁/σ′<sub>p</sub>)]<br>S = m<sub>v</sub>Δσ′H</div>
 <h4>Terzaghi's one-dimensional consolidation</h4>
-<div class="eq">∂u/∂t = c<sub>v</sub> ∂²u/∂z² · c<sub>v</sub> = k/(m<sub>v</sub>γ<sub>w</sub>) · T<sub>v</sub> = c<sub>v</sub>t/d²</div>
+<div class="eq">∂u/∂t = c<sub>v</sub> ∂²u/∂z²<br>c<sub>v</sub> = k/(m<sub>v</sub>γ<sub>w</sub>)<br>T<sub>v</sub> = c<sub>v</sub>t/d²</div>
 <p>d: drainage path (half the thickness if drained at both faces, the full thickness if at one). Average degree of consolidation: T<sub>v</sub> = (π/4)U² for U ≤ 60 %; T<sub>v</sub> = −0.933 log(1 − U) − 0.085 for U &gt; 60 %. T<sub>50</sub> = 0.197, T<sub>90</sub> = 0.848.</p>
 <p>c<sub>v</sub> from the oedometer: Taylor's √t method (t<sub>90</sub>) or Casagrande's log t method (t<sub>50</sub>).</p>
 <p>Total settlement = immediate (elastic) + primary consolidation + secondary compression (creep, C<sub>α</sub> per log cycle of time).</p>

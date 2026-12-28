@@ -6,19 +6,27 @@ NAGAR.lesson(2,1,[
 ["b",`true length = measured length × (actual chain length/marked length)`],
 ["d",`Then a short chain makes land look larger than it is. Someone selling land might like that.`],
 ["v",`For areas the ratio counts twice, and for volumes three times.`],
-["b",`true area = measured area × (actual/marked)² · true volume = measured volume × (actual/marked)³`],
+["b",`true area = measured area × (actual/marked)²
+true volume = measured volume × (actual/marked)³`],
 ["b",`embankment of 486.95 m³, 20 m chain 10 cm too long: 486.95 × (20.1/20)³ = 494.3 m³`],
 ["v",`It has been done. This is why a chain is checked against a standard before and after the work. If a 20 m tape gives 200.80 m for a line that is really 200 m, its true length is:`],
 ["b",`20 × 200/200.80 = 19.92 m`],
 ["h",`What changes the length of a good tape?`],
 ["v",`Four things. Heat makes it longer. Pulling harder makes it longer. If it hangs between two hands it sags, and then the straight distance between its ends is less than the tape. And on a slope, it measures the slope and not the flat distance.`],
 ["g",FIG.tapesag,`Why sag and slope always make the true flat distance smaller than the tape says.`],
-["b",`heat: Ct = α L (T − T₀) · pull: Cp = (P − P₀) L/(A E) · sag: Cs = −w² L³/(24 P²) · slope: Ch = −h²/(2L)`],
-["b",`height above the sea: −h L/R, R = 6370 km · 1000 m of line at 300 m: −0.047 m`],
-["b",`off the straight line by d in the middle: −d²/(2L₁) − d²/(2L₂) · 60 m, 1 m off: −0.033 m`],
-["b",`n equal spans: the sag is divided by n² · slope by its angle: −L (1 − cos θ)`],
+["b",`heat: Ct = α L (T − T₀)
+pull: Cp = (P − P₀) L/(A E)
+sag: Cs = −w² L³/(24 P²)
+slope: Ch = −h²/(2L)`],
+["b",`height above the sea: −h L/R, R = 6370 km
+1000 m of line at 300 m: −0.047 m`],
+["b",`off the straight line by d in the middle: −d²/(2L₁) − d²/(2L₂)
+60 m, 1 m off: −0.033 m`],
+["b",`n equal spans: the sag is divided by n²
+slope by its angle: −L (1 − cos θ)`],
 ["v",`If you want to step up a slope and still have full lengths on the map, make each one longer:`],
-["b",`extra on the slope = L (sec θ − 1) · 30 m, 10°: 0.46 m`],
+["b",`extra on the slope = L (sec θ − 1)
+30 m, 10°: 0.46 m`],
 ["v",`This 30 m tape was made to be right at 20 °C and a pull of 100 N. It was used at 35 °C with a pull of 150 N, hanging freely.`],
 ["b",`+5.2 mm for heat, +1.25 mm for pull, −3.1 mm for sag: together +3.3 mm in each 30 m`],
 ["d",`That's one part in nine thousand. It can't explain a metre.`],
@@ -34,15 +42,23 @@ NAGAR.lesson(2,1,[
 ["h",`What about errors I can't explain?`],
 ["d",`If I measure the same line ten times with every correction, I still get ten slightly different answers.`],
 ["v",`Those are accidental errors. Your hand, your eye, a gust of wind. Sometimes they are plus and sometimes minus, so they partly cancel. They don't grow in step with the length, but only with its square root. The other kind, like a stretched chain, always goes the same way and grows with the length.`],
-["b",`same-direction errors grow with L · accidental errors grow with √L`],
+["b",`same-direction errors grow with L
+accidental errors grow with √L`],
 ["s",`tapes`,`A chain that has changed, our tape under different pulls, and the two kinds of errors over 100 tape lengths.`],
 ["d",`Then which of my ten answers is right?`],
 ["v",`None of them exactly. The average is the best estimate. If some readings were taken more carefully than others, give them more weight. The weight is one divided by the square of the standard deviation.`],
-["b",`average with weights = Σ(w x)/Σw · 40°20′ (2), 40°30′ (3), 40°45′ (4): 40° + (40 + 90 + 180)/9′ = 40°34.4′`],
-["b",`σ = √[Σv²/(n − 1)], v = reading − average · of the average: σ/√n · probable error: 0.6745 σ · largest: 3.29 σ`],
+["b",`average with weights = Σ(w x)/Σw
+40°20′ (2), 40°30′ (3), 40°45′ (4): 40° + (40 + 90 + 180)/9′ = 40°34.4′`],
+["b",`σ = √[Σv²/(n − 1)], v = reading − average
+of the average: σ/√n
+probable error: 0.6745 σ
+largest: 3.29 σ`],
 ["v",`Half of all errors are smaller than the probable error. And if one is larger than 3.29 σ, treat it as a mistake.`],
 ["v",`And if you calculate something from measured values, their errors come along:`],
-["b",`sum: e = √(e₁² + e₂²) · 10″ and 20″: 22.4″ · product a b: e = √[(b e_a)² + (a e_b)²] · power k xⁿ: e = n k xⁿ⁻¹ e_x`],
+["b",`sum: e = √(e₁² + e₂²)
+10″ and 20″: 22.4″
+product a b: e = √[(b e_a)² + (a e_b)²]
+power k xⁿ: e = n k xⁿ⁻¹ e_x`],
 ["b",`10 ± 0.02 m by 15 ± 0.01 m: 150 ± 0.32 m²`],
 ["t",`<table><caption>What happens to the weight</caption><thead><tr><th>You do this</th><th>New weight</th></tr></thead><tbody><tr><td>Average of n equal readings</td><td>n</td></tr><tr><td>Add or subtract</td><td>1/(1/w₁ + 1/w₂)</td></tr><tr><td>Multiply by k</td><td>w/k²</td></tr><tr><td>Divide by k</td><td>w k²</td></tr><tr><td>Add a fixed number</td><td>stays w</td></tr></tbody></table>`],
 ["v",`And if you've measured P, 3P and 4P? Multiply each line by its own number, and add:`],
@@ -65,13 +81,16 @@ NAGAR.lesson(2,1,[
 ["h",`What does a scale tell me?`],
 ["v",`1 : 1000 means that 1 cm on paper is 1000 cm outside. The larger the second number, the smaller the scale. Plans have a large scale, maps a small one.`],
 ["v",`Paper shrinks. If 10 cm have become 9.5 cm, every length you read is too small:`],
-["b",`true length = length read/0.95 · area/0.95² · 100 m → 105.3 m, 100 m² → 110.8 m²`],
+["b",`true length = length read/0.95
+area/0.95²
+100 m → 105.3 m, 100 m² → 110.8 m²`],
 ["b",`read with the wrong ruler, 1 : 50 instead of 1 : 100: 50 m → 50 × 100/50 = 100 m`],
 ["v",`A line drawn on the map with its metres shrinks with it. So that one is always right.`],
 ["h",`How do you read between two marks?`],
 ["v",`With a second small scale beside the first, a vernier. Its 10 parts are as long as 9 on the main scale. So each is a tenth shorter. Look which of its marks meets a mark of the main scale.`],
 ["g",FIG.vernier21,`The zero stands between 5.4 and 5.5. The fifth mark meets. So it's 5.45.`],
-["b",`smallest reading = s/n · theodolite: s = 20′, n = 60: 20″`],
+["b",`smallest reading = s/n
+theodolite: s = 20′, n = 60: 20″`],
 ["v",`There are others. With 11 parts instead of 9, it's numbered backwards. A double one goes both ways, on theodolites. A folded one is half as long, on sextants.`],
 ["v",`On an extended vernier the parts are nearly twice as long: n of them cover 2n − 1 main divisions. They're easier to read, and the smallest reading is still s/n. For 10″ on a circle divided into 10′: 60 parts cover 119.`],
 ["v",`The sextant itself measures an angle between two far points with two mirrors. Turn a mirror by 40° and the ray turns by 80°, so the scale is numbered double.`]
@@ -110,7 +129,10 @@ NAGAR.lesson(2,2,[
 ["v",`Look at the other lines that meet at A and at B. If all the lines at A differ by 180° with their other ends, except this one, then A is fine and B is the bad station. This pulling by nearby iron is called local attraction.`],
 ["d",`Must I throw away everything that was measured at the bad station?`],
 ["v",`No. The iron turns the needle by the same amount for every line you read from that spot. So if you know the error from one line, you can correct them all. And the angle between two lines at that station is right even without a correction.`],
-["b",`AB 80°45′, 260°00′ · BC 130°30′, 311°35′ · CD 240°15′, 60°15′ · DA 290°30′, 110°10′`],
+["b",`AB 80°45′, 260°00′
+BC 130°30′, 311°35′
+CD 240°15′, 60°15′
+DA 290°30′, 110°10′`],
 ["v",`Only CD differs by exactly 180°. So C and D are clean. DA was read at D, so 290°30′ is right, and at A you should read 110°30′. You read 110°10′. So add 20′ to everything from A: AB is 81°05′. Then B needs 261°05′ and got 260°00′. Add 1°05′ there.`],
 ["b",`BC: 130°30′ + 1°05′ = 131°35′, and back 311°35′. It fits`],
 ["s",`compass`,`The line AB from the old field book. And before that, one line written in both ways.`],
@@ -126,7 +148,9 @@ NAGAR.lesson(2,2,[
 ["v",`Then draw it every time. Draw true north straight up, the needle to its side, and the line. You'll see whether to add or to subtract.`],
 ["d",`I found a map from 1950 with magnetic bearings. Can I use it to find an old boundary?`],
 ["v",`Not directly. The declination changes slowly with the years. First turn the old bearings into true bearings, using the declination of 1950. Then turn them into magnetic ones with today's declination.`],
-["b",`44°30′ in 1910, declination 4°30′ W, moving 6′ to the east each year. 1990: true 40° · declination 3°30′ E · needle 36°30′`],
+["b",`44°30′ in 1910, declination 4°30′ W, moving 6′ to the east each year. 1990: true 40°
+declination 3°30′ E
+needle 36°30′`],
 ["t",`<table><caption>Why the needle moves</caption><thead><tr><th>Over</th><th>Cause</th></tr></thead><tbody><tr><td>300 years</td><td>slow, like a wave</td></tr><tr><td>A year</td><td>the way around the sun</td></tr><tr><td>A day</td><td>the turning of the earth, more in summer and near the poles</td></tr><tr><td>Suddenly</td><td>magnetic storms</td></tr></tbody></table>`],
 ["t",`<table><caption>Lines on a map of the needle</caption><thead><tr><th>Name</th><th>Joins places with</th></tr></thead><tbody><tr><td>Isogonic</td><td>the same declination</td></tr><tr><td>Agonic</td><td>no declination</td></tr><tr><td>Isoclinic</td><td>the same dip</td></tr><tr><td>Aclinic</td><td>no dip</td></tr></tbody></table>`],
 ["v",`You can also measure from grid north. India uses the line 82.5° E for that, and for its clock: the earth turns 15° in an hour, so 82.5/15 = 5.5 hours ahead of Greenwich.`],
@@ -149,12 +173,15 @@ why:[`The back bearing is 180° more or less. 120° + 180° = 300°.`,`The prism
 NAGAR.lesson(2,3,[
 ["h",`How do I find the gap by calculation?`],
 ["v",`A chain of lines like this is called a traverse. For each line you know its length and its bearing. Split it into two parts: how far it goes north, and how far it goes east. The first is called the latitude and the second the departure.`],
-["b",`latitude = l cos θ · departure = l sin θ`],
+["b",`latitude = l cos θ
+departure = l sin θ`],
 ["g",FIG.traverse,`Going round the block. The small red gap is drawn much larger than it really was.`],
 ["d",`South and west would then be negative?`],
 ["v",`Yes. Cosine and sine give you the sign by themselves if you use the whole circle bearing.`],
 ["v",`Add them up from a point with known coordinates, and you have the coordinates of each corner. The other way round, from two corners you get the line between them:`],
-["b",`length = √(ΔN² + ΔE²) · tan θ = ΔE/ΔN · ΔN = 135.65, ΔE = −75.65: 360° − 29.1° = 330.9°`],
+["b",`length = √(ΔN² + ΔE²)
+tan θ = ΔE/ΔN
+ΔN = 135.65, ΔE = −75.65: 360° − 29.1° = 330.9°`],
 ["v",`A traverse may also run between two known points. Then the sums must equal the difference between those two. If it ends in the open, nothing tells you about a mistake. Avoid that, or check it with the stars.`],
 ["d",`And if I come back to the starting point, I've gone as far north as south, and as far east as west. So both sums must be zero.`],
 ["v",`That's the whole test. Here the sums were +0.4 m and −0.3 m.`],
@@ -167,9 +194,11 @@ NAGAR.lesson(2,3,[
 ["h",`How do I share out the error?`],
 ["d",`Suppose it is small enough. Who gets how much of it?`],
 ["v",`Long lines had more chance to go wrong, so they get more. This is Bowditch's rule: each line is corrected in proportion to its length. For the line of 250 m, which is a quarter of the total:`],
-["b",`latitude: −0.4 × 250/1000 = −0.10 m · departure: +0.3 × 250/1000 = +0.075 m`],
+["b",`latitude: −0.4 × 250/1000 = −0.10 m
+departure: +0.3 × 250/1000 = +0.075 m`],
 ["t",`<table><caption>From class: 90, 150 and 152 m, together 392</caption><thead><tr><th>Line and bearing</th><th>North</th><th>East</th><th>North, corrected</th><th>East, corrected</th></tr></thead><tbody><tr><td>AB 45°</td><td>+63.64</td><td>+63.64</td><td>+63.18</td><td>+63.56</td></tr><tr><td>BC 300°</td><td>+75.00</td><td>−129.90</td><td>+74.23</td><td>−130.05</td></tr><tr><td>CA 154°</td><td>−136.62</td><td>+66.63</td><td>−137.40</td><td>+66.49</td></tr><tr><td>Sum</td><td>+2.02</td><td>+0.37</td><td>0</td><td>0</td></tr></tbody></table>`],
-["b",`gap 2.06 m, bearing tan⁻¹(0.37/2.02) = 10.3° · 1 in 190. For a compass, that's poor`],
+["b",`gap 2.06 m, bearing tan⁻¹(0.37/2.02) = 10.3°
+compared with the length of the whole way: 1 in 190. For a compass, that's poor`],
 ["d",`The signs are the opposite of the error. If we went 0.4 m too far north, every line gives back a little.`],
 ["v",`Yes. When you have corrected all of them, add up again. Both sums must now be exactly zero.`],
 ["s",`closing`,`A block of 1000 m in five lines (example) with our gap of 0.4 m and 0.3 m.`],
@@ -179,7 +208,8 @@ NAGAR.lesson(2,3,[
 ["h",`Can I check the angles alone?`],
 ["v",`Yes, and you should do that first. The inside angles of a closed figure with n sides must add up to a fixed number.`],
 ["b",`(2n − 4) × 90° → for 5 sides, 540°`],
-["b",`outside angles: (2n + 4) × 90° · allowed error: 20″ × √n`],
+["b",`outside angles: (2n + 4) × 90°
+allowed error: 20″ × √n`],
 ["v",`Or note by how much you turn at each corner, right plus and left minus. That's the deflection angle. Once round is one full turn, so they add up to 360°. With a compass, 15′ × √n is allowed.`],
 ["v",`And if the traverse ends in the open? Then measure a direct line between two far stations now and then, a cut-off line, and compare it with the calculated one.`],
 ["t",`<table><caption>The order in the table (Gale)</caption><thead><tr><th>Step</th><th>What</th></tr></thead><tbody><tr><td>1</td><td>angles, corrected to the right sum</td></tr><tr><td>2</td><td>bearings from the angles</td></tr><tr><td>3</td><td>latitude and departure of each line, and their sums</td></tr><tr><td>4</td><td>share out the error</td></tr><tr><td>5</td><td>coordinates of each station</td></tr></tbody></table>`],
@@ -198,7 +228,8 @@ NAGAR.lesson(2,3,[
 ["v",`Remember that. You'll see it again with the level, and in many other places.`],
 ["d",`One side of the block is now behind a locked gate. Can I find its length without going in?`],
 ["v",`Yes, if all the others are known. The sums must be zero, so whatever is missing to make them zero is the missing line.`],
-["b",`1000 steps S 67° W, 512 N 10° E, 1504 S 65° E, and back home: north −(−390.7 + 504.2 − 635.6) = 522.1 · east −(−920.5 + 88.9 + 1363.1) = −531.5`],
+["b",`1000 steps S 67° W, 512 N 10° E, 1504 S 65° E, and back home: north −(−390.7 + 504.2 − 635.6) = 522.1
+east −(−920.5 + 88.9 + 1363.1) = −531.5`],
 ["b",`745 steps, N 45.5° W`]
 ]);
 NAGAR.scene(2,3,{
@@ -231,7 +262,8 @@ NAGAR.lesson(2,4,[
 ["t",`<table><caption>The level book: 0.780, 1.535, 1.955, 2.985, 3.480 and then 1.155, 2.365, 3.640</caption><thead><tr><th>Point</th><th>Back</th><th>Between</th><th>Fore</th><th>Line of sight</th><th>Height</th></tr></thead><tbody><tr><td>A</td><td>0.780</td><td>–</td><td>–</td><td>100.780</td><td>100.000</td></tr><tr><td>B</td><td>–</td><td>1.535</td><td>–</td><td>–</td><td>99.245</td></tr><tr><td>C</td><td>–</td><td>1.955</td><td>–</td><td>–</td><td>98.825</td></tr><tr><td>D</td><td>–</td><td>2.985</td><td>–</td><td>–</td><td>97.795</td></tr><tr><td>E</td><td>1.155</td><td>–</td><td>3.480</td><td>98.455</td><td>97.300</td></tr><tr><td>F</td><td>–</td><td>2.365</td><td>–</td><td>–</td><td>96.090</td></tr><tr><td>G</td><td>–</td><td>–</td><td>3.640</td><td>–</td><td>94.815</td></tr></tbody></table>`],
 ["v",`How do you see where the level was moved? The readings grow downhill. If one is suddenly small, it was moved.`],
 ["v",`The other way of writing is rise and fall: subtract each reading from the one before. It's more work, but it also checks the points in between.`],
-["b",`0.780 − 1.535 = −0.755, a fall · all rises − all falls = ΣBS − ΣFS`],
+["b",`0.780 − 1.535 = −0.755, a fall
+all rises − all falls = ΣBS − ΣFS`],
 ["v",`To find the height of a ceiling, hold the staff upside down and write the reading as negative: 102 − (−3) = 105 m.`],
 ["d",`After twenty such steps, how do I know that I didn't make a mistake in adding?`],
 ["v",`Add all the back sights and subtract all the fore sights. That must be equal to the last height minus the first. But this checks only your arithmetic. To check the readings, level back to where you began.`],
@@ -241,7 +273,9 @@ NAGAR.lesson(2,4,[
 ["v",`Suppose the telescope points slightly upward. Then every reading is a bit too high, and the error grows with the distance. If both distances are the same, the error is the same in both, and it goes away when you subtract.`],
 ["d",`The same trick as with the theodolite. We let the fault cancel itself.`],
 ["v",`The same. And it also removes the curve of the earth. Over 1 km the earth falls away by 7.85 cm, and the air bends the light down by a little. Together they make 6.73 cm.`],
-["b",`curve: −0.0785 d² · bending of light, a seventh of it: +0.0112 d² · together −0.0673 d²`],
+["b",`curve: −0.0785 d²
+bending of light, a seventh of it: +0.0112 d²
+together −0.0673 d²`],
 ["b",`how far you can see from the height h: d = 3.855 √h, in km and m`],
 ["b",`eye at 8 m, lighthouse 40 m: 3.855 (√8 + √40) = 35.3 km`],
 ["h",`How do I test the level?`],
@@ -251,7 +285,8 @@ NAGAR.lesson(2,4,[
 ["h",`How sensitive is the bubble?`],
 ["v",`The glass tube is part of a very large circle. The larger it is, the further the bubble runs when you tilt it.`],
 ["b",`angle for one mark = d/R = S/(n D), × 206 265 for seconds`],
-["b",`6 marks of 2 mm move the reading by 0.086 m at 100 m: 29.6″ · R = 0.002 × 206 265/29.6 = 14 m`],
+["b",`6 marks of 2 mm move the reading by 0.086 m at 100 m: 29.6″
+R = 0.002 × 206 265/29.6 = 14 m`],
 ["t",`<table><caption>Kinds of levelling</caption><thead><tr><th>Name</th><th>For</th></tr></thead><tbody><tr><td>Fly levelling</td><td>quick, over a long way, only back and fore sights</td></tr><tr><td>Profile</td><td>along the middle of a road</td></tr><tr><td>Cross-section</td><td>at right angles to it</td></tr><tr><td>Check</td><td>back to the start in the evening</td></tr><tr><td>Reciprocal</td><td>across a river</td></tr><tr><td>By air pressure, by boiling water</td><td>rough heights in mountains</td></tr></tbody></table>`],
 ["b",`correction = 0.0673 d², with d in km`],
 ["d",`But across the river I can't stand in the middle.`],
@@ -266,7 +301,8 @@ NAGAR.lesson(2,4,[
 ["d",`Where they're close together the ground is steep, and where they're far apart it's flat. Can two of them ever cross?`],
 ["v",`No, because a point can't have two heights. The only exception is an overhanging cliff. When they bend into a V, look at which way it points. Uphill means a valley, and downhill means a ridge.`],
 ["v",`Three more things. High numbers inside mean a hill, low ones a hollow. Every contour closes somewhere, on this map or on the next. And the step between two contours is always the same. Choose it small for flat land and large for mountains.`],
-["b",`usual step in metres = 25/(cm on the map for 1 km) · 1 : 50 000 has 2 cm for 1 km: about 12 m, so 10 m`],
+["b",`usual step in metres = 25/(cm on the map for 1 km)
+1 : 50 000 has 2 cm for 1 km: about 12 m, so 10 m`],
 ["d",`So before the colony was built, someone with a contour map could have seen where the water would go.`],
 ["v",`Yes. Water runs straight down, at right angles to the contours. Draw those lines, and you have the drains of the town.`],
 ["h",`How much earth do we need to raise the colony?`],
@@ -291,7 +327,8 @@ NAGAR.lesson(2,4,[
 ["b",`V = (area of a triangle/3)(Σh₁ + 2 Σh₂ + 3 Σh₃ + ... + 6 Σh₆)`],
 ["d",`The new road runs along the hillside. One half of it is cut into the hill, the other half lies on a bank.`],
 ["g",FIG.hillside24,`A road on a hillside. What is dug out on the right is filled in on the left.`],
-["b",`bank = (b − a r)²/[2 (r − s)] · hill 1 : r, bank s : 1, half road b, ground at the middle a above the road`],
+["b",`bank = (b − a r)²/[2 (r − s)]
+hill 1 : r, bank s : 1, half road b, ground at the middle a above the road`],
 ["b",`r = 10, s = 2, b = 5 m, a = 0.2 m: (5 − 2)²/(2 × 8) = 0.56 m²`],
 ["h",`How does a sewer get the right slope?`],
 ["v",`The trench is deep, so nobody levels at its bottom. Set a board across the trench at each end, the sight rail, exactly 3 m above where the bottom of the pipe shall be. A worker in the trench holds a rod of 3 m, the boning rod, upright. When its top is in line with the two boards, the bottom is right.`],
@@ -317,7 +354,9 @@ NAGAR.lesson(2,5,[
 ["g",FIG.stadia,`The two lines of sight open like a pair of scissors. The distance grows in step with the part of the staff between them.`],
 ["b",`D = k s + C`],
 ["v",`s is the length of staff between the two hairs, called the intercept. The maker chooses the lens so that k is 100. C is the small distance inside the instrument, and with an extra lens, called anallactic, it is zero.`],
-["b",`k = f/i · C = f + distance from the lens to the middle · f = 200, i = 4 mm: k = 50`],
+["b",`k = f/i
+C = f + distance from the lens to the middle
+f = 200, i = 4 mm: k = 50`],
 ["v",`To check k and C, measure two known distances: 30 m gives 0.298 m of staff and 60 m gives 0.599. So k = 30/0.301 = 99.7 and C = 0.3 m.`],
 ["d",`So I multiply by 100. If I read 1.104 m, the staff is 110.4 m away.`],
 ["v",`Yes, if the telescope is level.`],
@@ -327,14 +366,16 @@ NAGAR.lesson(2,5,[
 ["b",`D = k s cos² θ = 110.4 × cos² 5° = 109.6 m`],
 ["b",`V = ½ k s sin 2θ = ½ × 110.4 × sin 10° = 9.59 m`],
 ["d",`And V is the difference in height? So one look gives the distance and the height together.`],
-["b",`with C: D = k s cos² θ + C cos θ · V = ½ k s sin 2θ + C sin θ`],
+["b",`with C: D = k s cos² θ + C cos θ
+V = ½ k s sin 2θ + C sin θ`],
 ["d",`If the slope is small, can I forget the cosine?`],
 ["v",`Up to 3°18′ the distance is then wrong by less than 1 in 300.`],
 ["b",`1/cos² θ = 301/300 → θ = 3°18′`],
 ["b",`height of the far point = height here + instrument + V − middle reading, if you look up`],
 ["b",`R at 1020.60, instrument 1.50, 8°9′, readings 1.10, 1.85, 2.60: D = 147.0 m, V = 21.05 m, height 1041.30 m`],
 ["v",`If the staff leans so that it's at a right angle to your sight, it's D = k s cos θ ± h sin θ and V = k s sin θ. Without any stadia hairs, read two angles to two marks on the staff:`],
-["b",`D = s/(tan θ₂ − tan θ₁) · or a bar of length s lying flat, seen under the angle β: D = s/[2 tan(β/2)]`],
+["b",`D = s/(tan θ₂ − tan θ₁)
+or a bar of length s lying flat, seen under the angle β: D = s/[2 tan(β/2)]`],
 ["v",`That's the beauty of this method. It is called tacheometry, which means measuring quickly. One person at the instrument and one with a staff can survey a whole hillside in a day.`],
 ["h",`How exact is it?`],
 ["d",`If it is so quick, why does anyone still use a tape?`],
@@ -349,12 +390,16 @@ NAGAR.lesson(2,5,[
 ["d",`And if I don't know how far away it is?`],
 ["v",`Then look from two places in one line with the hill, d apart.`],
 ["g",FIG.trig25,`The same point from two stations in one line.`],
-["b",`same height of the instrument: D = d tan θ₂/(tan θ₁ − tan θ₂) · h = D tan θ₁`],
+["b",`same height of the instrument: D = d tan θ₂/(tan θ₁ − tan θ₂)
+h = D tan θ₁`],
 ["v",`If the instruments stand at different heights, write the height of the top twice, once from each place, and set them equal:`],
-["b",`from class: A at 136.25 m, instrument 1.856, 36°20′ · B 125 m behind, line of sight 101.565, 22°28′`],
+["b",`from class: A at 136.25 m, instrument 1.856, 36°20′
+B 125 m behind, line of sight 101.565, 22°28′`],
 ["b",`138.105 + D tan 36°20′ = 101.565 + (D + 125) tan 22°28′ → D = 47.1 m, top 172.7 m`],
 ["v",`If you can't stand in line, measure the two angles on the ground as well, and use the sine rule.`],
-["b",`75 m, 62°18′ and 72°42′, so 45° at the chimney: 75 sin 72°42′/sin 45° = 101.27 m · 400 + 2.24 + 101.27 tan 20°12′ = 439.50 m`],
+["b",`75 m, 62°18′ and 72°42′, so 45° at the chimney
+distance: 75 sin 72°42′/sin 45° = 101.27 m
+height of the top: 400 + 2.24 + 101.27 tan 20°12′ = 439.50 m`],
 ["v",`The first part uses D in metres. The second is for the curve of the earth and the bending of light. It uses D in kilometres, and it gives metres.`],
 ["d",`For 3 km, the second part is 0.0673 × 9 = 0.61 m. If I forgot it, I'd think the hill was 60 cm lower than it is.`],
 ["v",`Yes. It's nothing at 100 m and important at 3 km. It grows with the square of the distance.`]
@@ -423,17 +468,22 @@ NAGAR.lesson(2,7,[
 ["b",`S = f/(H − h) = 0.2/(1500 − 500) = 1/5000`],
 ["d",`So 1 cm on the photograph is 50 m on the ground. But the hills are higher than the fields. Then they're closer to the camera.`],
 ["v",`And so they are shown at a larger scale. One photograph has many scales. If you're only told one, it is the scale for an average height.`],
-["b",`11 cm on the photograph, 3 cm on a map 1 : 45 000: 1350 m · f = 21.5 cm, ground at 350 m: H = 350 + 0.215 × 1350/0.11 = 2989 m`],
-["b",`where a point really lies: X = x (H − h)/f · Y = y (H − h)/f`],
+["b",`11 cm on the photograph, 3 cm on a map 1 : 45 000: 1350 m
+f = 21.5 cm, ground at 350 m: H = 350 + 0.215 × 1350/0.11 = 2989 m`],
+["b",`where a point really lies: X = x (H − h)/f
+Y = y (H − h)/f`],
 ["v",`The camera is never perfectly upright. Up to 3° it's called tilted, more is oblique. The middle of the photograph is the principal point. The point exactly below the lens is the nadir. Halfway in angle lies the isocentre.`],
-["b",`from the middle to the isocentre: f tan(t/2) · to the nadir: f tan t`],
+["b",`from the middle to the isocentre: f tan(t/2)
+to the nadir: f tan t`],
 ["v",`Tilt shifts the points too: outward on the side that points down, inward on the other. Measure the distance y from the isocentre along the slope:`],
-["b",`d = y² sin t/(f − y sin t) · f = 200, t = 1.5°, y = 72.6 mm: 0.70 mm`],
+["b",`d = y² sin t/(f − y sin t)
+f = 200, t = 1.5°, y = 72.6 mm: 0.70 mm`],
 ["h",`Why do tall things lean?`],
 ["d",`In photographs taken from above, I've seen towers that all lean outward, as if they were falling away from the middle. Is that the same thing?`],
 ["v",`It is. The top of the tower is closer to the camera than its foot, so it's shown further from the centre. The foot and the top, which are above each other, are now at two different places. This is called relief displacement.`],
 ["b",`d = r h/H`],
-["b",`if the foot stands at h₁: d = r h/(H − h₁) · 80 m tower on ground at 1150 m, H = 3000, r = 72.5 mm: 3.1 mm`],
+["b",`if the foot stands at h₁: d = r h/(H − h₁)
+80 m tower on ground at 1150 m, H = 3000, r = 72.5 mm: 3.1 mm`],
 ["v",`r is how far the top is from the centre of the photograph. In a photograph taken from 4000 m, for a hill 500 m high, at 96 mm from the centre:`],
 ["b",`d = 96 × 500/4000 = 12 mm`],
 ["d",`And exactly in the centre it's zero, because there you look straight down on it. Then can I turn this round? If I measure how much a tower leans, I'd know how tall it is.`],
@@ -441,7 +491,8 @@ NAGAR.lesson(2,7,[
 ["h",`How do we see heights in flat pictures?`],
 ["d",`My two eyes see a tree from two slightly different places, and so I know how far away it is. Could the aeroplane do that?`],
 ["v",`Hold up a finger and close one eye, then the other. The finger jumps. A near finger jumps further than a far tree. This jump is the parallax. In two photographs the top of a tower jumps further than its foot, by Δp:`],
-["b",`height difference = H Δp/(b + Δp) · H above the ground, b = distance of the two centres on the photograph`],
+["b",`height difference = H Δp/(b + Δp)
+H above the ground, b = distance of the two centres on the photograph`],
 ["b",`H = 4000 m, b = 88.2 mm, Δp = 1.8 mm: 4000 × 1.8/90 = 80 m`],
 ["v",`That is exactly what it does. It takes the next photograph before it has left the area of the last one. Every place is then in two photographs, seen from two positions. They overlap by about 60 % along the flight and by about 30 % between one strip and the next.`],
 ["v",`So each new photograph adds only 40 % of its length and 70 % of its width. To cover 150 km² with photographs of 23 cm × 23 cm at a scale of 1 in 10 000, each one covers 2.3 km × 2.3 km.`],
@@ -450,9 +501,14 @@ NAGAR.lesson(2,7,[
 ["b",`150/1.48 = 101 photographs`],
 ["d",`And a few extra ones for the edges. What about satellites? They're hundreds of kilometres away.`],
 ["v",`If you know the length and the width, count them properly:`],
-["b",`in a strip: L/[(1 − 0.6) l/S] + 1 · strips: W/[(1 − 0.3) w/S] + 1, each rounded up`],
-["b",`25 × 20 km, 1 : 10 000, 23 cm: 28.2 → 29 · 13.4 → 14 · 406 photographs`],
-["b",`time between two = (1 − 0.6) l/(S × speed) · 20 cm, 1 : 15 000, 200 km/h: 1200 m, 21.6 s`],
+["b",`in a strip: L/[(1 − 0.6) l/S] + 1
+strips: W/[(1 − 0.3) w/S] + 1, each rounded up`],
+["b",`25 × 20 km, 1 : 10 000, pictures of 23 cm
+in each strip: 28.2, so 29
+strips: 13.4, so 14
+in all 29 × 14 = 406 photographs`],
+["b",`time between two = (1 − 0.6) l/(S × speed)
+20 cm, 1 : 15 000, 200 km/h: 1200 m, 21.6 s`],
 ["g",FIG.crab27,`Wind from the side: the photographs drift, or they stand crooked.`],
 ["v",`If the wind pushes the plane off its line, that's drift. If the pilot turns the nose against it and leaves the camera as it is, the pictures stand crooked, and that's crab.`],
 ["h",`What can a satellite see?`],
@@ -490,16 +546,22 @@ NAGAR.lesson(2,8,[
 ["g",FIG.curve,`The parts of a circular curve.`],
 ["b",`tangent length: T = R tan(Δ/2) = 600 × tan 20° = 218.4 m`],
 ["b",`length of the curve: L = R Δ π/180 = 600 × 40 × π/180 = 418.9 m`],
-["b",`chord from end to end: 2R sin(Δ/2) = 410.4 m · middle of the chord to the curve: R (1 − cos(Δ/2)) = 36.2 m · from the corner to the curve: R (sec(Δ/2) − 1) = 38.5 m`],
+["b",`chord from end to end: 2R sin(Δ/2) = 410.4 m
+middle of the chord to the curve: R (1 − cos(Δ/2)) = 36.2 m
+from the corner to the curve: R (sec(Δ/2) − 1) = 38.5 m`],
 ["v",`Some people give the degree of a curve instead of the radius. That's the angle for 30 m of it, or for 20 m:`],
-["b",`D = 1719/R for 30 m · D = 1146/R for 20 m · R = 500 m: 3.44°`],
+["b",`D = 1719/R for 30 m
+D = 1146/R for 20 m
+R = 500 m: 3.44°`],
 ["h",`Where does the curve begin?`],
 ["v",`Along a road, every point has a chainage, its distance from the start. The point of intersection is at 1585.60 m. Go back by the tangent length.`],
 ["d",`And if the corner lies in a pond?`],
 ["v",`Then join the two straights by a line PQ on dry land, and measure it and the angles at P and Q. That gives you a triangle, and the triangle gives you the corner.`],
-["b",`PQ = 265.45 m, inside angles 44°24′ and 35°36′: Δ = 80° · P to the corner = 265.45 sin 35°36′/sin 80° = 156.9 m`],
+["b",`PQ = 265.45 m, inside angles 44°24′ and 35°36′: Δ = 80°
+P to the corner = 265.45 sin 35°36′/sin 80° = 156.9 m`],
 ["b",`R = 382 m: T = 320.5 m, so the curve begins 320.5 − 156.9 = 163.6 m before P`],
-["b",`start: 1585.60 − 218.38 = 1367.22 m · end: 1367.22 + 418.88 = 1786.10 m`],
+["b",`start: 1585.60 − 218.38 = 1367.22 m
+end: 1367.22 + 418.88 = 1786.10 m`],
 ["d",`Why not add the tangent length again to find the end?`],
 ["v",`Because nobody drives to the point of intersection. The road follows the curve, and that's shorter than the two tangents.`],
 ["h",`How do I put the pegs?`],
@@ -508,7 +570,10 @@ NAGAR.lesson(2,8,[
 ["d",`How does the circle come out of that?`],
 ["v",`From a rule that you learned at school. The angle between a tangent and a chord is half of the angle at the centre. For equal chords, the angle grows by the same amount each time. William Rankine used this for railways.`],
 ["v",`The pegs should stand at round numbers. So the first piece and the last are shorter:`],
-["b",`start 3333.42, end 3551.59: 6.58 m to 3340, ten of 20 m, 11.59 m · R = 250 m: 0°45′, ten times 2°17.5′, 1°19.7′ · together 25°, half of 50°`],
+["b",`start 3333.42, end 3551.59
+pieces: 6.58 m to 3340, ten of 20 m, 11.59 m
+their angles, with R = 250 m: 0°45′, ten times 2°17.5′, 1°19.7′
+together 25°, half of 50°`],
 ["d",`And without a theodolite?`],
 ["t",`<table><caption>Pegs with a tape alone</caption><thead><tr><th>From</th><th>Offset at the distance x</th></tr></thead><tbody><tr><td>The tangent, straight across</td><td>R − √(R² − x²), about x²/2R</td></tr><tr><td>The tangent, towards the centre</td><td>√(R² + x²) − R, about x²/2R</td></tr><tr><td>The long chord, x from its middle</td><td>√(R² − x²) − R cos(Δ/2)</td></tr><tr><td>The last chord, made longer</td><td>c_n (c_n + c_{n−1})/2R</td></tr></tbody></table>`],
 ["v",`On rough ground, take two theodolites, one at each end. Then nobody has to measure a length at all.`],
@@ -518,11 +583,14 @@ NAGAR.lesson(2,8,[
 ["d",`A driver on the straight road has the steering wheel in the middle. At the first peg of the circle, they'd have to turn it at once.`],
 ["v",`And the passengers would be thrown to the side. So between the straight and the circle there's a curve that gets tighter little by little, a transition. To make room for it, the circle moves inward a bit.`],
 ["b",`shift = L²/(24 R) = 100²/(24 × 600) = 0.69 m`],
-["b",`angle turned at its end = L/(2R), in radians · 7° with R = 400 m: L = 97.7 m`],
+["b",`angle turned at its end = L/(2R), in radians
+7° with R = 400 m: L = 97.7 m`],
 ["b",`whole tangent = (R + shift) tan(Δ/2) + L/2`],
 ["v",`Another curve does the job from end to end, the lemniscate, a loop like a lying 8. There the road turns three times as fast as your view from the start. So its top is seen at a sixth of the whole deflection.`],
-["b",`true spiral: length × radius = the same everywhere · for small angles: y = l³/(6 R L)`],
-["b",`length for comfort: L = v³/(a R) · v = 17.2 m/s, R = 300 m, a = 0.3 m/s³: 56 m`],
+["b",`true spiral: length × radius = the same everywhere
+for small angles: y = l³/(6 R L)`],
+["b",`length for comfort: L = v³/(a R)
+v = 17.2 m/s, R = 300 m, a = 0.3 m/s³: 56 m`],
 ["d",`Only 69 cm, for a transition of 100 m. And the road can be tilted along the same length.`],
 ["s",`pegs`,`Our curve, peg by peg. Then a car at 60 km/h, first without and then with the transition.`],
 ["v",`Exactly. So it has three jobs: the steering, the tilt and the widening all grow together.`],
@@ -531,7 +599,8 @@ NAGAR.lesson(2,8,[
 ["d",`In an S the road would have to tilt to the left and then at once to the right.`],
 ["v",`That's why you don't use it where people drive fast, unless there's a straight piece in between. And where a road goes over a hill, you need a curve standing upright. That's a parabola, because then the slope changes by the same amount on every metre.`],
 ["v",`If the road bends downward it's a summit curve, if it bends upward a valley curve. A rise that only gets gentler is also a summit.`],
-["b",`length = change of the slope/what's allowed for each metre · +3 % to +1 %, 0.1 % in 30 m: 2/0.1 × 30 = 600 m`],
+["b",`length = change of the slope/what's allowed for each metre
++3 % to +1 %, 0.1 % in 30 m: 2/0.1 × 30 = 600 m`],
 ["b",`corner at 60 m, +2 % and −3 %, 1 % in 100 m: 500 m long, begins at 60 − 0.02 × 250 = 55 m`],
 ["b",`below the tangent: y = (g₁ − g₂) x²/(2L)`]
 ]);

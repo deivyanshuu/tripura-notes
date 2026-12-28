@@ -150,7 +150,7 @@ voice:{who:"The cracked slab speaks",text:`<p>They gave me too much water to mak
 theory:`<h4>Fresh concrete</h4>
 <p>Workability tests: slump (true, shear, collapse), compaction factor (0.78–0.95 range as taught for low to high workability), Vee-Bee consistometer (stiff mixes), flow table. Segregation, bleeding, laitance.</p>
 <h4>Strength</h4>
-<div class="eq">Abrams: f<sub>c</sub> = A/B<sup>w/c</sup> · Powers: f<sub>c</sub> = 240x³ MPa, gel–space ratio x = 0.657cα/(0.319cα + w)</div>
+<div class="eq">Abrams: f<sub>c</sub> = A/B<sup>w/c</sup><br>Powers: f<sub>c</sub> = 240x³ MPa, gel–space ratio x = 0.657cα/(0.319cα + w)</div>
 <p>Cube (150 mm) characteristic strength defines grade (IS 456 Table 2); flexural f<sub>cr</sub> = 0.7√f<sub>ck</sub>; split tensile 2P/(πDL); modulus E<sub>c</sub> = 5000√f<sub>ck</sub> (±20 %).</p>
 <h4>Deformation and durability</h4>
 <p>Shrinkage (plastic, drying, autogenous; design value 0.0003 without data); creep (coefficient 2.2, 1.6, 1.1 for loading at 7 days, 28 days, 1 year: IS 456 cl. 6.2.5.1); thermal expansion. Durability: exposure classes, w/c and cement limits, cover (IS 456 Tables 3–5, 16; 8.1); sulphate, chloride, carbonation, freeze–thaw, AAR. Curing: water (ponding, wet coverings), membranes, steam.</p>

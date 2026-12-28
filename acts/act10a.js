@@ -65,7 +65,7 @@ voice:{who:"The sluice gate speaks",text:`<p>I was made for three metres of wate
 theory:`<h4>Pressure</h4>
 <p>Pascal: equal in all directions at a point. Hydrostatic: dp/dz = −ρg → p = ρgh below a free surface. Absolute = gauge + atmospheric (101.3 kPa, 10.33 m of water). Manometers: piezometer, U-tube, differential, inclined, micromanometer; work from one end to the other adding ρgh going down and subtracting going up.</p>
 <h4>Forces on surfaces</h4>
-<div class="eq">F = ρgA h̄ · h<sub>cp</sub> = h̄ + I<sub>G</sub> sin²θ/(A h̄) (vertical: h̄ + I<sub>G</sub>/(A h̄))</div>
+<div class="eq">F = ρgA h̄<br>h<sub>cp</sub> = h̄ + I<sub>G</sub> sin²θ/(A h̄) (vertical: h̄ + I<sub>G</sub>/(A h̄))</div>
 <p>Curved surfaces: horizontal component = force on the vertical projection; vertical component = weight of water above (real or imaginary) the surface; resultant through the centre for circular surfaces.</p>
 <h4>Buoyancy and stability</h4>
 <p>Buoyant force = weight of displaced fluid, acting at the centre of buoyancy B. Floating body: metacentric height GM = I/V − BG (I the waterplane's second moment about the tilt axis): stable if GM &gt; 0. Period of rolling T = 2π√(k²/(g·GM)).</p>
@@ -111,7 +111,7 @@ voice:{who:"The pier speaks",text:`<p>The river parts at my nose and some of it 
 theory:`<h4>Types of flow</h4>
 <p>Steady/unsteady (∂/∂t), uniform/non-uniform (∂/∂s), laminar/turbulent, compressible/incompressible, rotational/irrotational, one-, two-, three-dimensional.</p>
 <h4>Continuity and acceleration</h4>
-<div class="eq">∂ρ/∂t + ∇·(ρV) = 0 → incompressible: ∂u/∂x + ∂v/∂y + ∂w/∂z = 0 · a<sub>x</sub> = ∂u/∂t + u∂u/∂x + v∂u/∂y + w∂u/∂z</div>
+<div class="eq">∂ρ/∂t + ∇·(ρV) = 0 → incompressible: ∂u/∂x + ∂v/∂y + ∂w/∂z = 0<br>a<sub>x</sub> = ∂u/∂t + u∂u/∂x + v∂u/∂y + w∂u/∂z</div>
 <p>Local acceleration (∂/∂t) and convective acceleration (the rest).</p>
 <h4>Rotation, potential, stream function</h4>
 <ul class="plain"><li>ω<sub>z</sub> = ½(∂v/∂x − ∂u/∂y); vorticity = 2ω; circulation Γ = ∮V·ds = ∬vorticity dA.</li>
@@ -152,7 +152,7 @@ talk:[
 feeling:`<p>Along a streamline in steady flow of an ideal fluid, pressure head, velocity head and elevation add to a constant: water trades pressure for speed and height. Real pipes lose head to friction, so the energy line slopes down along the flow. The hydraulic grade line lies one velocity head below it; where a pipe rises above the HGL, the pressure is below atmospheric (and at the top of a siphon, near cavitation).</p>`,
 voice:{who:"The hill tap speaks",text:`<p>I was fixed above the line of the water's strength. When the town below drew its water, the line sank further, and nothing reached me but air. Lift the tank or widen the main.</p>`},
 theory:`<h4>Bernoulli and its uses</h4>
-<div class="eq">p/ρg + V²/2g + z = constant (steady, incompressible, inviscid, along a streamline) · with losses: H<sub>1</sub> = H<sub>2</sub> + h<sub>L</sub></div>
+<div class="eq">p/ρg + V²/2g + z = constant (steady, incompressible, inviscid, along a streamline)<br>with losses: H<sub>1</sub> = H<sub>2</sub> + h<sub>L</sub></div>
 <ul class="plain"><li>Energy grade line (EGL) = total head; HGL = EGL − V²/2g.</li>
 <li>Momentum equation: ΣF = ρQ(V<sub>out</sub> − V<sub>in</sub>) (vector): forces on bends, nozzles, reducers.</li>
 <li>Kinetic energy and momentum correction factors α, β for non-uniform velocity (laminar pipe α = 2, β = 4/3).</li></ul>

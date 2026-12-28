@@ -24,23 +24,29 @@ NAGAR.lesson(1,1,[
 ["h",`What if there are many forces?`],
 ["d",`At a junction I can count five wires on one pole. Do I draw parallelograms again and again?`],
 ["v",`You could, but there's an easier way. Choose two directions at right angles, say east and north. Split each force into an east part and a north part. Add all the east parts, then all the north parts. Now you have just two forces at a right angle.`],
-["b",`Fx = F cos θ · Fy = F sin θ`],
-["b",`R = √((ΣFx)² + (ΣFy)²) · tan θR = ΣFy/ΣFx`],
+["b",`Fx = F cos θ
+Fy = F sin θ`],
+["b",`R = √((ΣFx)² + (ΣFy)²)
+tan θR = ΣFy/ΣFx`],
 ["d",`Suppose ΣFx comes out negative. My calculator gives the same tangent for two opposite directions. How do I know which one is right?`],
 ["v",`Look at the signs, not at the calculator. If the east part is negative and the north part is positive, the force points north-west. Draw a small sketch each time, and you'll never get this wrong.`],
 ["v",`With the two parts, you can write a force in one line. i means one step to the east and j one step to the north:`],
-["b",`A = 3i + 4j: size √(3² + 4²) = 5, angle tan⁻¹(4/3) = 53.1° · B = −4i + 3j · A + B = −i + 7j: size 7.07`],
+["b",`A = 3i + 4j: size √(3² + 4²) = 5, angle tan⁻¹(4/3) = 53.1°
+B = −4i + 3j
+A + B = −i + 7j: size 7.07`],
 ["v",`Two equal forces P with the angle θ between them give 2P cos(θ/2), in the middle. For their difference, turn one of them round:`],
-["b",`5 and 5 at 60°: sum 2 × 5 × cos 30° = 8.66 · difference: 5`],
+["b",`5 and 5 at 60°: sum 2 × 5 × cos 30° = 8.66
+difference: 5`],
 ["d",`In class there were six forces along the sides of a hexagon, 1 to 6 N, one after the other. Do I have to add all six?`],
 ["v",`Opposite sides are parallel. 4 against 1, 5 against 2, 6 against 3: three forces of 3 N remain, 60° apart. They make 6 N.`],
 ["h",`What can I multiply two arrows for?`],
 ["v",`There are two ways. The first asks how much of one arrow lies along the other. That's how you get the part of a force in any direction, or the work it does:`],
-["b",`A · B = A B cos θ = a_x b_x + a_y b_y + a_z b_z`],
+["b",`A·B = A B cos θ = a_x b_x + a_y b_y + a_z b_z`],
 ["b",`part of 3i + 4j along −i + 4j: (−3 + 16)/√17 = 3.15`],
 ["b",`work: 12 N up, but the body moves 2 m down: −24 N·m`],
 ["v",`The second asks how much one arrow turns around the other. It's the area between them, and it's the moment of a force:`],
-["b",`size of A × B = A B sin θ · 5, 6 and 15: sin θ = 0.5, so 30°`],
+["b",`size of A × B = A B sin θ
+5, 6 and 15: sin θ = 0.5, so 30°`],
 ["b",`A × B = (a_y b_z − a_z b_y) i + (a_z b_x − a_x b_z) j + (a_x b_y − a_y b_x) k`],
 ["v",`The answer is an arrow too, at a right angle to both. If it's zero, the two are parallel.`],
 ["h",`Does it matter where along the wire I measure?`],
@@ -116,7 +122,9 @@ mistakes:[`Measure both distances from the same end. If you take the bag's dista
 NAGAR.lesson(1,3,[
 ["h",`What does it mean to be in balance?`],
 ["v",`Two things. The body doesn't start moving, so all the forces must add up to zero. And it doesn't start turning, so all the moments must add up to zero too. In a flat drawing, that gives three equations.`],
-["b",`ΣFx = 0 · ΣFy = 0 · ΣM = 0`],
+["b",`ΣFx = 0
+ΣFy = 0
+ΣM = 0`],
 ["d",`If I have only three equations, can I find only three unknowns?`],
 ["v",`With these alone, yes. If a structure has more unknown reactions than that, you also have to look at how it bends and stretches. We'll come to that in Act 6.`],
 ["h",`How do I start a problem like this?`],
@@ -129,7 +137,8 @@ NAGAR.lesson(1,3,[
 ["b",`T₁ cos 30° = T₂ cos 60°`],
 ["v",`Then up and down. Both ropes together have to hold the bell.`],
 ["b",`T₁ sin 30° + T₂ sin 60° = 200`],
-["b",`T₁ = 100 N · T₂ = 173.2 N`],
+["b",`T₁ = 100 N
+T₂ = 173.2 N`],
 ["d",`The steep rope carries more. I'd have guessed that the flat one works harder, because it looks more stretched.`],
 ["v",`Many people think so. The steep rope points almost straight up, so most of the bell hangs on it. But you are right about one thing. If you make both ropes flat, both get into trouble.`],
 ["g",FIG.ropeflat,`The pull in each of two equal ropes holding a 200 N bell, as they get flatter.`],
@@ -138,13 +147,16 @@ NAGAR.lesson(1,3,[
 ["h",`Is there a quicker way for three forces?`],
 ["v",`When exactly three forces meet at a point and balance, there is a short rule called Lami's theorem. Divide each force by the sine of the angle between the other two. All three answers are equal.`],
 ["b",`P/sin α = Q/sin β = R/sin γ`],
-["b",`T₁ = 200 sin 150°/sin 90° = 100 N · T₂ = 200 sin 120°/sin 90° = 173.2 N`],
+["b",`T₁ = 200 sin 150°/sin 90° = 100 N
+T₂ = 200 sin 120°/sin 90° = 173.2 N`],
 ["d",`Do three forces always have to meet at a point?`],
 ["v",`If they balance and aren't parallel, yes. Suppose two of them cross at a point and the third misses it. Then the third has a turning effect about that point and nothing to stop it. So it has to pass through.`],
 ["v",`Try it with two rollers of 445 N each on a slope of 30°, the lower one against a wall. All surfaces are smooth. Start with the upper one, because only two unknown forces act on it.`],
 ["g",FIG.rollers13,`Two rollers on a slope, and the upper one drawn alone.`],
-["b",`upper: slope 445 cos 30° = 385.4 N · from the other roller 445 sin 30° = 222.5 N`],
-["b",`lower: slope (445 + 222.5 × 0.5)/cos 30° = 642.3 N · wall 222.5 cos 30° + 642.3 sin 30° = 513.8 N`],
+["b",`upper: slope 445 cos 30° = 385.4 N
+from the other roller 445 sin 30° = 222.5 N`],
+["b",`lower: slope (445 + 222.5 × 0.5)/cos 30° = 642.3 N
+wall 222.5 cos 30° + 642.3 sin 30° = 513.8 N`],
 ["d",`Can I check that?`],
 ["v",`Take both together. They weigh 890 N. The wall must push with 890 × tan 30° = 513.8. If you've guessed an arrow the wrong way round, the answer comes out negative. Then just turn it.`],
 ["h",`What do supports do?`],
@@ -163,7 +175,8 @@ NAGAR.lesson(1,3,[
 ["d",`My weight is 588.6 N, and the floor pushes with 708.6 N. So that is why I feel heavier.`],
 ["d",`And two buckets on one rope over a pulley, 12 kg and 10 kg?`],
 ["v",`The rope pulls both with the same force. The difference of the weights moves both masses together:`],
-["b",`a = (12 − 10) × 9.81/(12 + 10) = 0.89 m/s² · after 3 s: a t = 2.67 m/s, a t²/2 = 4.0 m`],
+["b",`a = (12 − 10) × 9.81/(12 + 10) = 0.89 m/s²
+after 3 s: a t = 2.67 m/s, a t²/2 = 4.0 m`],
 ["v",`For a row of carts on a string, find a for the whole row first. Then each string pulls everything behind it.`],
 ["b",`7 kg and 2 kg, pulled with 27 N: a = 27/9 = 3 m/s², string 2 × 3 = 6 N`]
 ]);
@@ -203,7 +216,10 @@ NAGAR.lesson(1,4,[
 ["v",`Because friction always acts against the movement. When the crate wants to slide down, friction helps you hold it. When you push it up, friction acts downward, against you.`],
 ["g",FIG.ramp,`Friction changes direction, depending on which way the crate is about to move.`],
 ["v",`From two such pushes, you can find both the slope and μ. In class: 500 N, 200 hold it, 300 just push it up.`],
-["b",`sin α − μ cos α = 0.4 · sin α + μ cos α = 0.6 → sin α = 0.5, α = 30° · μ = 0.1/0.866 = 0.115`],
+["b",`sin α − μ cos α = 0.4
+sin α + μ cos α = 0.6
+added: 2 sin α = 1.0, so α = 30°
+subtracted: 2 μ cos α = 0.2, so μ = 0.1/0.866 = 0.115`],
 ["v",`Put N and the greatest friction together into one force. It leans by the angle φ from the normal, with tan φ = μ. That's the angle of friction, and it's as large as the angle of repose.`],
 ["h",`What if two blocks lie on each other?`],
 ["v",`Draw each one alone. A of 1000 N lies on B of 2000 N and is tied to the wall. μ is 0.25 between them and 1/3 below. How hard must you pull B?`],
@@ -211,11 +227,13 @@ NAGAR.lesson(1,4,[
 ["v",`If you pull upward at 30°, you also lift B a little, and there's less friction below:`],
 ["b",`P cos 30° = 250 + (1/3)(3000 − P sin 30°) → P = 1250/1.0327 = 1210 N`],
 ["v",`And if it moves, use the friction of sliding, μk. What's left of the force makes it faster:`],
-["b",`down a slope: a = g (sin α − μk cos α) · 30°, a = g/4: μk = 0.25/0.866 = 0.289`],
+["b",`down a slope: a = g (sin α − μk cos α)
+30°, a = g/4: μk = 0.25/0.866 = 0.289`],
 ["b",`two blocks on smooth ice, pulled below: they stay together up to F = μ (M + m) g`],
 ["h",`What can a wedge do?`],
 ["g",FIG.wedge14,`A wedge pushed under a load. The two forces of the slope lean by φ.`],
-["b",`P = Q tan(α + φ) · 30°, μ = 0.2: φ = 11.3°: P = 0.88 Q`],
+["b",`P = Q tan(α + φ)
+30°, μ = 0.2: φ = 11.3°: P = 0.88 Q`],
 ["v",`That's for friction on the slope only. The flatter the wedge, the smaller P gets. And if α is smaller than φ, it doesn't slide back out by itself.`],
 ["h",`How steep must a ladder stand?`],
 ["d",`The painters leaned that ladder quite flat, because it felt safer. Were they wrong?`],
@@ -264,13 +282,16 @@ NAGAR.lesson(1,5,[
 ["v",`The first three you can solve with the three equations. The others have too many reactions. They wait for Act 6.`],
 ["v",`For V, add up all the forces on the left of the cut, with up as positive. For M, add up their turning effects about the cut. Let's do it for a real beam: 10 m long, with 20 kN at 3 m and 10 kN at 8 m from the left end.`],
 ["v",`First the reactions. Take moments about the right end.`],
-["b",`RA × 10 = 20 × 7 + 10 × 2 → RA = 16 kN · RC = 30 − 16 = 14 kN`],
+["b",`RA × 10 = 20 × 7 + 10 × 2 → RA = 16 kN
+RC = 30 − 16 = 14 kN`],
 ["v",`Now walk from left to right. Up to 3 m, only the 16 kN is on your left, so V is +16. At 3 m you pass the 20 kN load and V drops to −4. At 8 m it drops again, to −14. Then the right support pushes up and brings it back to zero.`],
 ["g",FIG.sfdbmd,`The same beam, with its shear force and bending moment drawn below it.`],
-["b",`M at 3 m = 16 × 3 = 48 kN·m · M at 8 m = 14 × 2 = 28 kN·m`],
+["b",`M at 3 m = 16 × 3 = 48 kN·m
+M at 8 m = 14 × 2 = 28 kN·m`],
 ["d",`The largest moment is exactly where V crosses zero. Is that a coincidence?`],
 ["v",`No. Each metre that you walk, M changes by the value of V. As long as V is positive, M grows. When V turns negative, M begins to fall. So the highest point of M is where V passes through zero.`],
-["b",`dM/dx = V · dV/dx = −w`],
+["b",`dM/dx = V
+dV/dx = −w`],
 ["d",`So I can find the dangerous place just by looking for zero in the first diagram.`],
 ["v",`Yes, and that will save you a lot of time. w is the load on each metre of the beam.`],
 ["h",`Why does it split at the bottom?`],
@@ -385,13 +406,21 @@ NAGAR.lesson(1,7,[
 ["h",`Which shapes should I remember?`],
 ["d",`And if the edge is a curve? I can't cut that into rectangles.`],
 ["v",`You can, if they're thin enough. Make strips of the width dx and add them all up. That's an integral. Take the area below y = k x², up to x = b, where it's h high:`],
-["b",`A = ∫ k x² dx = b h/3 · x̄ = ∫ x y dx/A = 3b/4 · ȳ = ∫ (y²/2) dx/A = 3h/10`],
+["b",`A = ∫ k x² dx = b h/3
+x̄ = ∫ x y dx/A = 3b/4
+ȳ = ∫ (y²/2) dx/A = 3h/10`],
 ["g",FIG.spandrel17,`The area below a curve and the area above it.`],
-["b",`below y = k xⁿ: area b h/(n + 1), b/(n + 2) from the high side · n = 0: rectangle, 1: triangle, 2: b/4, 3: b/5`],
+["b",`below y = k xⁿ: area b h/(n + 1), b/(n + 2) from the high side
+n = 0: rectangle, 1: triangle, 2: b/4, 3: b/5`],
 ["b",`the rest above it, for n = 2: 2bh/3, and 5b/8 from the high side`],
 ["v",`You'll need these areas for deflections in Act 5. And for a hole in a disc: if a small disc of half the radius is cut out so that it touches the edge, the point moves away by R/6.`],
-["b",`triangle: h/3 from the base · half circle (area): 4r/3π · half circle (wire): 2r/π`],
-["b",`solid hemisphere: 3r/8 · hollow hemisphere: r/2 · solid cone: h/4 · hollow cone: h/3`],
+["b",`triangle: h/3 from the base
+half circle (area): 4r/3π
+half circle (wire): 2r/π`],
+["b",`solid hemisphere: 3r/8
+hollow hemisphere: r/2
+solid cone: h/4
+hollow cone: h/3`],
 ["d",`Why is it different for a wire and an area? Both are half circles.`],
 ["v",`In the area, much of the material is close to the straight edge, so the point lies lower. In the wire, everything is at the far rim, so it lies higher. Think about where the material is, and you won't mix them up.`],
 ["h",`Is there any other use for it?`],
@@ -429,8 +458,12 @@ NAGAR.lesson(1,8,[
 ["t",`<table><caption>Second moment of area to remember</caption><thead><tr><th>Shape</th><th>About its centroid</th><th>About the base</th></tr></thead><tbody><tr><td>Rectangle b × d</td><td>b d³/12</td><td>b d³/3</td></tr><tr><td>Triangle, base b, height h</td><td>b h³/36</td><td>b h³/12</td></tr><tr><td>Triangle, about a line through the top</td><td>–</td><td>b h³/4</td></tr><tr><td>Triangle, about its upright middle line</td><td>h b³/48</td><td>–</td></tr><tr><td>Circle</td><td>π d⁴/64</td><td>–</td></tr></tbody></table>`],
 ["v",`They come from the same strips: ∫ b y² dy, from −d/2 to d/2, is b d³/12.`],
 ["v",`And if the shape is twisted, it turns about a line that sticks out of the paper. For that you just add the two others, because by Pythagoras r² = x² + y².`],
-["b",`J = I_x + I_y · rectangle: b d (b² + d²)/12 · circle: π d⁴/32`],
-["b",`from class: 8 × 4 m plate: 42.7 + 170.7 = 213.3 m⁴ · a 2 × 2 m square with its corner at the centre is cut out: 2.67 + 4 × 2 = 10.67 · 202.7 m⁴`],
+["b",`J = I_x + I_y
+rectangle: b d (b² + d²)/12
+circle: π d⁴/32`],
+["b",`from class: 8 × 4 m plate: 42.7 + 170.7 = 213.3 m⁴
+a 2 × 2 m square with its corner at the centre is cut out: 2.67 + 4 × 2 = 10.67 m⁴
+what's left: 213.3 − 10.67 = 202.7 m⁴`],
 ["d",`If depth is so good, why not make a beam very deep and very thin, like a sheet of paper on its edge?`],
 ["v",`Try it with paper. It bends out sideways before it carries anything. So you need a web to keep it upright, and thick plates at the top and bottom, where they do the most work. That's the I-shape.`],
 ["s",`bendy`,`The slat with sand hanging from it (example), and two plates that move apart.`],
@@ -475,7 +508,8 @@ NAGAR.lesson(1,9,[
 ["v",`Push the tank to one side and let go. The legs are bent, and they push it back, like a spring. But when it reaches the middle it's moving fast, so it goes past, and the legs slow it down on the other side. Then it all starts again.`],
 ["d",`So a heavy tank swings slowly, and stiff legs make it quick?`],
 ["v",`Yes. Stiffness k means how much force you need to push it 1 m to the side. With mass m, Newton's law gives:`],
-["b",`ωn = √(k/m) · T = 2π √(m/k)`],
+["b",`ωn = √(k/m)
+T = 2π √(m/k)`],
 ["v",`T is the natural period, the time for one full swing. The tank with its water is 20 tonnes, which is 20 000 kg, and k is 2 000 000 N/m.`],
 ["b",`ωn = √(2 000 000/20 000) = 10 rad/s → T = 2π/10 = 0.628 s`],
 ["d",`How would I find k for a real tank? I can't push it 1 m to the side.`],
@@ -485,18 +519,26 @@ NAGAR.lesson(1,9,[
 ["h",`Why does it stop?`],
 ["v",`What does the movement look like? The pull back grows with the distance x, so:`],
 ["b",`d²x/dt² + ω² x = 0 → x = A sin(ω t + φ)`],
-["b",`greatest speed A ω · greatest acceleration A ω² · f = 1/T = ω/2π`],
+["b",`greatest speed A ω
+greatest acceleration A ω²
+f = 1/T = ω/2π`],
 ["b",`2 d²x/dt² + 50π² x = 0: ω² = 25π², ω = 5π, f = 2.5 Hz`],
 ["b",`from class: greatest speed 10 cm/s, acceleration 30 cm/s²: ω = 3 rad/s, A = 3.33 cm`],
 ["v",`Often you don't know k, but you know how far the thing sinks under its own weight, Δ. Then:`],
-["b",`ωn = √(g/Δ) · pendulum of length l: ωn = √(g/l) · 2.5 m: 2 rad/s with g = 10`],
+["b",`ωn = √(g/Δ)
+pendulum of length l: ωn = √(g/l)
+2.5 m: 2 rad/s with g = 10`],
 ["h",`What if there are several springs?`],
 ["g",FIG.springs19,`Side by side they share the load. One after the other, each carries all of it.`],
-["b",`side by side: k = k₁ + k₂ · one after the other: 1/k = 1/k₁ + 1/k₂`],
+["b",`side by side: k = k₁ + k₂
+one after the other: 1/k = 1/k₁ + 1/k₂`],
 ["d",`And a mass between two springs, one above and one below?`],
 ["v",`Side by side! Both move by the same distance. Ask that, and don't look at the drawing. And a beam is a spring too:`],
-["b",`balcony, mass at the end: k = 3EI/L³ · on two supports, in the middle: 48EI/L³ · column fixed at both ends, pushed sideways: 12EI/L³`],
-["b",`EI = 4000 N·m², L = 1.5 m: k = 3556 N/m · below it a spring of 500 and 10 kg: k = 438 N/m, T = 2π √(10/438) = 0.95 s`],
+["b",`balcony, mass at the end: k = 3EI/L³
+on two supports, in the middle: 48EI/L³
+column fixed at both ends, pushed sideways: 12EI/L³`],
+["b",`EI = 4000 N·m², L = 1.5 m: k = 3556 N/m
+below it a spring of 500 and 10 kg: k = 438 N/m, T = 2π √(10/438) = 0.95 s`],
 ["b",`12 tonnes on four columns, 0.3 × 0.3 m, 3 m high, E = 25 000 N/mm²: k = 4 × 7500 = 30 000 N/mm, T = 0.126 s`],
 ["v",`Cut a spring in two, and each piece is stiffer than the whole, because it's shorter. 900 N/m cut 3 : 2 gives 1500 and 2250.`],
 ["v",`And a stiff arm, hinged at one end, held by a spring at b from the hinge, with the mass at its end, at a? The mass moves further than the spring and pulls with a longer arm. Both count, so it sinks by (a/b)² as much:`],

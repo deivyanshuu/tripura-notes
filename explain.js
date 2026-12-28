@@ -12,7 +12,7 @@ window.NAGAR_SYM.split("\n").forEach(l=>{
 });
 const pretty=k=>{const i=k.indexOf("_");return i<0||/[/(]/.test(k)?esc(k):esc(k.slice(0,i))+"<sub>"+esc(k.slice(i+1))+"</sub>"};
 const UNIT="(?:mm|cm|km|m|kN|MN|N|kPa|MPa|GPa|Pa|kg|g|mg|ML|L|s|h|min|t|kW|MW|MWh|W|V|Hz|rad|dB|J|kJ|ha|lakh|bars?|days?|years?|weeks?)";
-const MASK=new RegExp("([\\d½⅓⅔¼¾%⁰¹²³⁴⁵⁶⁷⁸⁹]\\s?)"+UNIT+"(?:[²³⁴]?[·/]"+UNIT+")*(?![\\p{L}₀-₉_])","gu");
+const MASK=new RegExp("([\\d½⅓⅔¼¾%⁰¹²³⁴⁵⁶⁷⁸⁹][ \u00a0]?)"+UNIT+"(?:[²³⁴]?[·/]"+UNIT+")*(?![\\p{L}₀-₉_])","gu");
 const RUN=/(?!ⁿ)[\p{L}](?:(?!ⁿ)[\p{L}\p{M}′₀-₉0-9_])*(?:,(?:lim|max|min|safe)\b)?/gu;
 const WORD=new Set("at of to in is up so by on or as no be an if and the for per sin cos tan log ln exp min max atan dx dy dz dA dV dM dt".split(" "));
 function lookup(T,r){return T[r]||TAB["*"][r]||null}
@@ -37,16 +37,19 @@ function find(k,text){
 function where(list){const by=new Map();list.forEach(s=>by.has(s.m)?by.get(s.m).push(s.k):by.set(s.m,[s.k]));return list.length?`<dl class="where">${[...by].map(([m,ks])=>({m,ks})).map(s=>`<div><dt>${s.ks.map(pretty).join(", ")}</dt><dd>${esc(s.m)}</dd></div>`).join("")}</dl>`:""}
 function symbols(note,k){
  const block=(els,wrap)=>{const seen=new Set();els.forEach(el=>{
-  const text=wrap?el.textContent:el.innerText,{hits}=find(k,text),fresh=[];
-  hits.forEach(h=>{if(!seen.has(h[2].k)){seen.add(h[2].k);fresh.push(h[2])}});
-  if(wrap&&el.children.length===0){let out="",i=0;hits.forEach(([a,b,s])=>{if(a<i)return;const raw=text.slice(a,b),u=s.k.indexOf("_"),sub=u>0&&raw===s.k.replace("_","");out+=esc(text.slice(i,a))+`<span class="sy" title="${esc(s.m)}">${sub?pretty(s.k):esc(raw)}</span>`;i=b});el.innerHTML=out+esc(text.slice(i))}
+  const fresh=[],bl=wrap?[...el.querySelectorAll(".bl")]:[];
+  (bl.length?bl:[el]).forEach(e=>{/* a box may have several lines */
+   const text=wrap?e.textContent:e.innerText,{hits}=find(k,text);
+   hits.forEach(h=>{if(!seen.has(h[2].k)){seen.add(h[2].k);fresh.push(h[2])}});
+   if(wrap&&e.children.length===0){let out="",i=0;hits.forEach(([a,b,s])=>{if(a<i)return;const raw=text.slice(a,b),u=s.k.indexOf("_"),sub=u>0&&raw===s.k.replace("_","");out+=esc(text.slice(i,a))+`<span class="sy" title="${esc(s.m)}">${sub?pretty(s.k):esc(raw)}</span>`;i=b});e.innerHTML=out+esc(text.slice(i))}
+  });
   if(fresh.length){el.classList.add("haswhere");el.insertAdjacentHTML("afterend",where(fresh))}
  })};
  block(note.querySelectorAll(".lesson .board"),true);
  block([...note.querySelectorAll(".part .eq:not([data-own])")],false);
 }
 /* for checking: formulas whose letters nobody has explained */
-N.unexplained=()=>{const out={};for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),d=document.createElement("div");d.innerHTML=q.theory||"";const t=[...(N.lessons[k]||[]).filter(l=>l[0]==="b").map(l=>l[1]),...[...d.querySelectorAll(".eq")].map(e=>e.innerHTML.replace(/<\/(div|span)>/g," ").replace(/<[^>]+>/g,""))];const m=new Set(t.flatMap(x=>find(k,x).miss));if(m.size)out[k]=[...m]});return out};
+N.unexplained=()=>{const out={};for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),d=document.createElement("div");d.innerHTML=q.theory||"";const t=[...(N.lessons[k]||[]).filter(l=>l[0]==="b").map(l=>l[1]),...[...d.querySelectorAll(".eq")].map(e=>e.innerHTML.replace(/<\/(div|span)>|<br>/g," ").replace(/<[^>]+>/g,""))];const m=new Set(t.flatMap(x=>find(k,x).miss));if(m.size)out[k]=[...m]});return out};
 
 /* ---------- words ---------- */
 const DEF={},forms=[];

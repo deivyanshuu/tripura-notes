@@ -73,7 +73,7 @@ talk:[
 feeling:`<p>A slope stands while the soil's shear strength along any possible slip surface exceeds the pull of gravity along it. Water does two harmful things: it adds weight and, through pore pressure, takes away friction. A dry sand slope is safe up to its friction angle; with water seeping parallel to its face, it is safe only to roughly half that slope.</p>`,
 voice:{who:"The canal bank speaks",text:`<p>They built me steeper than I could stand and never rolled my soil. I held through dry years. The rain filled me; then they let the canal down overnight, and the water that had been leaning on my face to help me was gone. I turned on my curve, and I slid.</p>`},
 theory:`<h4>Infinite slope (slip surface parallel to the surface)</h4>
-<div class="eq">c = 0, dry: F = tan φ/tan β · seepage parallel to the surface (water table at the surface): F = (γ′/γ<sub>sat</sub>) tan φ/tan β</div>
+<div class="eq">c = 0, dry: F = tan φ/tan β<br>seepage parallel to the surface (water table at the surface): F = (γ′/γ<sub>sat</sub>) tan φ/tan β</div>
 <p>General: F = [c + (γz cos²β − u) tan φ]/(γz sin β cos β). For c–φ soil, a critical depth exists where F = 1.</p>
 <h4>Finite slopes</h4>
 <ul class="plain"><li><b>Swedish circle, φ = 0 (total stress):</b> F = c<sub>u</sub>L<sub>a</sub>R/(Wd), where L<sub>a</sub> = Rθ is the arc length and Wd is the driving moment of the sliding mass.</li>
@@ -134,10 +134,10 @@ theory:`<h4>Soil investigation</h4>
 <li><b>Piles or wells</b>: the good stratum is deep, the ground is expansive or will be scoured, or uplift and lateral loads are large.</li></ul>
 <h4>Permissible settlement (IS 1904:2021 Table 1)</h4>
 <div class="tblw"><table class="t"><thead><tr><th>Structure (shallow)</th><th>Isolated, sand</th><th>Isolated, plastic clay</th><th>Raft, sand</th><th>Raft, plastic clay</th></tr></thead><tbody>
-<tr><td>Steel structure</td><td>50 mm · 1/300</td><td>50 mm · 1/300</td><td>75 mm · 1/300</td><td>100 mm · 1/300</td></tr>
-<tr><td>RC structures</td><td>50 mm · 1/666</td><td>75 mm · 1/666</td><td>75 mm · 1/500</td><td>125 mm · 1/500</td></tr>
-<tr><td>Multi-storey RC or steel frame with panel walls</td><td>60 mm · 1/500</td><td>75 mm · 1/500</td><td>75 mm · 1/400</td><td>125 mm · 1/300</td></tr>
-<tr><td>Water towers and silos</td><td>50 mm · 1/666</td><td>75 mm · 1/666</td><td>100 mm · 1/400</td><td>125 mm · 1/400</td></tr></tbody></table></div>
+<tr><td>Steel structure</td><td>50 mm, 1/300</td><td>50 mm, 1/300</td><td>75 mm, 1/300</td><td>100 mm, 1/300</td></tr>
+<tr><td>RC structures</td><td>50 mm, 1/666</td><td>75 mm, 1/666</td><td>75 mm, 1/500</td><td>125 mm, 1/500</td></tr>
+<tr><td>Multi-storey RC or steel frame with panel walls</td><td>60 mm, 1/500</td><td>75 mm, 1/500</td><td>75 mm, 1/400</td><td>125 mm, 1/300</td></tr>
+<tr><td>Water towers and silos</td><td>50 mm, 1/666</td><td>75 mm, 1/666</td><td>100 mm, 1/400</td><td>125 mm, 1/400</td></tr></tbody></table></div>
 <p class="small">Maximum settlement · angular distortion. "Sand" is the code's "sand and hard clay". Load-bearing walls are also tabulated (60 mm; 1/5000 at L/H = 2, 1/2500 at L/H = 7; rafts "not likely to be encountered").</p>
 <h4>Proportioning for equal settlement (IS 1904 cl. 16.3.3)</h4>
 <p>Size the column with the largest imposed-to-dead load ratio for dead + imposed load at the allowable pressure; compute its pressure under the service load, q<sub>d</sub>; size every other footing for its service load at q<sub>d</sub>. Footings then press with equal service pressure and settle more evenly.</p>

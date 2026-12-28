@@ -32,8 +32,9 @@ function textMap(root){
  while(n=w.nextNode()){if(n.parentElement.closest(SKIP))continue;nodes.push({n,s:flat.length});flat+=n.data}
  return{nodes,flat};
 }
-const squash=s=>s.replace(/\s+/g,"");
-function squeeze(flat){let s="";const at=[];for(let i=0;i<flat.length;i++)if(!/\s/.test(flat[i])){s+=flat[i];at.push(i)}return{s,at}}
+/* dots that used to stand between formulas are ignored, so older highlights are still found */
+const squash=s=>s.replace(/[\s·]+/g,"");
+function squeeze(flat){let s="";const at=[];for(let i=0;i<flat.length;i++)if(!/[\s·]/.test(flat[i])){s+=flat[i];at.push(i)}return{s,at}}
 /* exact place first; if the page text has changed, the occurrence whose surroundings match best */
 function locate(m,flat,sq){
  if(m.s!=null&&flat.startsWith(m.t,m.s))return[m.s,m.s+m.t.length];
