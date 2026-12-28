@@ -154,12 +154,12 @@ const lvl=l=>l?`<span class="lvl lvl-${l}">${LVL[l]||l}</span>`:"";
 function quizHTML(list,k){const res=LS.get("nagar-quiz",{});
  return list.map((x,i)=>{const id=k+"."+i,r=res[id];return `<div class="q${r!=null?" done":""}" data-id="${id}" data-a="${x.a}"><p><span class="num">Q${i+1}</span>${lvl(x.level==="main"?"hard":x.level)}${x.ar?`<span class="lvl">Assertion–reason</span>`:""}${x.q}${x.src?`<span class="src">${x.src}</span>`:""}</p><div class="opts${x.o.some(o=>o.length>60)?" long":""}">${x.o.map((o,j)=>`<button type="button" data-o="${j}" class="${r!=null&&j===x.a?"ok":""}${r!=null&&r===j&&j!==x.a?"no":""}"><span>${"abcd"[j]}</span>${o}</button>`).join("")}</div>${r==null?`<p class="qs"><button type="button" class="btn alt" data-show>I don't know, show the solution</button></p>`:""}<p class="why">${r===-1?`<b>Answer: ${"abcd"[x.a]}.</b> `:""}${x.w}</p></div>`}).join("")}
 /* worked examples: new structured form (req present) or the older rows form */
-function solvedHTML(list){return list.map((s,i)=>{
+function solvedHTML(list,k){return list.map((s,i)=>{
  const head=`<h4>${list.length>1?`Example ${i+1}. `:""}${s.t}${lvl(s.level)}</h4>`;
  const nl=x=>x.replace(/(?<!&\w{2,4}); (?![^(\[]*[)\]])/g,"<br>");
  const table=`<div class="tbl steps"><table><thead><tr><th>Step</th><th>Working</th><th class="r">Result</th></tr></thead><tbody>${s.rows.map(r=>`<tr><td>${r[0]}</td><td class="f">${nl(r[1])}</td><td class="r">${nl(r[2])}</td></tr>`).join("")}</tbody></table></div>`;
- if(!s.req)return head+(s.given?`<p class="given">${s.given}</p>`:"")+table+(s.after?`<p>${s.after}</p>`:"");
- return `<div class="ex">${head}<dl class="exmeta"><div><dt>Given</dt><dd>${s.given}</dd></div><div><dt>Required</dt><dd>${s.req}</dd></div>${s.assume?`<div><dt>Assumptions</dt><dd>${s.assume}</dd></div>`:""}${s.eq?`<div><dt>Governing equations</dt><dd class="f">${s.eq}</dd></div>`:""}</dl>${table}
+ if(!s.req)return head+(s.given?`<p class="given">${s.given}</p>`:"")+N.exFold(k,s)+table+(s.after?`<p>${s.after}</p>`:"");
+ return `<div class="ex">${head}<dl class="exmeta"><div><dt>Given</dt><dd>${s.given}</dd></div><div><dt>Required</dt><dd>${s.req}</dd></div>${s.assume?`<div><dt>Assumptions</dt><dd>${s.assume}</dd></div>`:""}${s.eq?`<div><dt>Governing equations</dt><dd class="f">${s.eq}</dd></div>`:""}</dl>${N.exFold(k,s)}${table}
 <p class="ans"><b>Answer.</b> ${s.answer}</p>${s.meaning?`<p><b>What it means.</b> ${s.meaning}</p>`:""}${s.mistakes?`<p class="trap"><b>Common mistakes.</b> ${s.mistakes}</p>`:""}</div>`;}).join("")}
 function derivHTML(list){return list.map(d=>`<details class="deriv"${d.open?" open":""}><summary>${N.nice("",d.t)}</summary>${d.pre?`<p>${d.pre}</p>`:""}<ol>${d.steps.map(x=>`<li>${x}</li>`).join("")}</ol>${d.res?`<div class="eq">${N.nice("",d.res)}</div>`:""}${d.check?`<p class="small">Dimensional check: ${d.check}</p>`:""}</details>`).join("")}
 const KIND={mandatory:"Code requires",advisory:"Code permits / recommends",summary:"Companion summary, not code text",unavailable:"Code text not available on disk"};
@@ -200,14 +200,14 @@ ${part("In short",(Q.feeling||"")+voice)}
 ${part("The theory",Q.theory&&`<div data-theory>${Q.theory}</div>`)}
 ${part("Derivations",Q.deriv&&derivHTML(Q.deriv))}
 ${part(Q.sim?("Try it: "+Q.sim.title):"",sim)}
-${part("Worked examples",Q.solved&&solvedHTML(Q.solved))}
+${part("Worked examples",Q.solved&&solvedHTML(Q.solved,n+"."+qi))}
 ${part("In Tripura: engineering practice",Q.apply)}
 ${part("The code says",code)}
 ${part("What is really happening",Q.stops&&`<p class="aside">${Q.stops}</p>`)}
 ${part("Practice",Q.practice&&`<p class="small">Levels: Basic, ESE Prelims, ESE Mains. These are written for practice; real exam questions follow below where there are any.</p><div class="quiz">${quizHTML(Q.practice,k)}</div>`)}
 ${part("Class questions and DPPs",N.cls&&N.cls(k))}
 ${part("Past exam questions",N.past&&N.past(k))}
-${part("Remember",Q.remember&&`<ul class="remember">${Q.remember.map(r=>`<li>${N.nice(n+"."+qi,r)}</li>`).join("")}</ul>`)}
+${part("Remember",Q.remember&&`<ul class="remember">${Q.remember.map(r=>`<li>${N.nice(n+"."+qi,r)}</li>`).join("")}</ul>${N.sheetFold(n+"."+qi,Q)}`)}
 ${part("In the town",ending+devAt(`Act ${n}.${qi}:`))}
 ${part("Sources",Q.sources&&`<ul class="srcs">${Q.sources.map(r=>`<li>${r}</li>`).join("")}</ul>`)}
 <div class="done-row"><button class="btn" type="button" id="donebtn" aria-pressed="${!!d[k]}">${d[k]?"Understood ✓":"Mark as understood"}</button><span class="small">Select any words to highlight them or add a note. Everything you save is on <a href="#marks">My notes</a>.</span></div>
@@ -243,7 +243,7 @@ const CONST=[["g","9.81 m/s²"],["Unit weight of water γw","9.81 kN/m³ (often 
 function sheetPage(){setNav("sheet");
  const acts=Object.keys(N.acts).map(Number).sort((a,b)=>a-b);
  view().innerHTML=`<section style="border:0"><div class="shell row"><div class="margin"><h2>Formula sheet</h2><p class="small" style="margin-top:8px">Every formula links back to the question where it is explained. Print this page for the night before.</p></div><div class="main sheet">
-${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}">Act ${a}.${i+1}: ${Q.t}</a></h3><div class="tbl"><table><tbody>${Q.formulas.map(f=>`<tr><td>${f[0]}</td><td class="f">${N.nice(a+"."+(i+1),f[1])}</td></tr>`).join("")}</tbody></table></div>`:"").join("")).join("")}
+${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}">Act ${a}.${i+1}: ${Q.t}</a></h3><div class="tbl"><table><tbody>${Q.formulas.map(f=>`<tr><td>${f[0]}</td><td class="f">${N.nice(a+"."+(i+1),f[1])}</td></tr>`).join("")}</tbody></table></div>${N.sheetFold(a+"."+(i+1),Q)}`:"").join("")).join("")}
 <h3 id="constants">Constants and conversions</h3><div class="tbl"><table><tbody>${CONST.map(c=>`<tr><td>${c[0]}</td><td class="f">${c[1]}</td></tr>`).join("")}</tbody></table></div>
 </div></div></section>`;scrollTo(0,0);}
 

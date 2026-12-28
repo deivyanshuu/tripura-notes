@@ -6,9 +6,10 @@ const SUB="₀₁₂₃₄₅₆₇₈₉";
 const canon=s=>s.normalize("NFC").replace(/[₀-₉]/g,c=>SUB.indexOf(c)).replace(/ᵢ/g,"i").replace(/_/g,"");
 /* ---------- symbols ---------- */
 /* "## 10.6@some words of the box" holds meanings for the boxes with those words only; several places are parted by " @@ " */
-const TAB={},NUM={},IGN={},BOX={};let at=null,ch="";
+const TAB={},NUM={},IGN={},BOX={},HIDE={};let at=null,ch="";
 window.NAGAR_SYM.split("\n").forEach(l=>{
- l=l.trim();if(!l)return;if(l.startsWith("## ")){ch=l.slice(3);const w=ch.indexOf("@");if(w>0){at={};(BOX[ch.slice(0,w)]=BOX[ch.slice(0,w)]||[]).push({s:ch.slice(w+1).split(" @@ "),t:at});return}at=TAB[ch]=TAB[ch]||{};return}
+ l=l.trim();if(!l)return;if(l.startsWith("## ")){ch=l.slice(3);const w=ch.indexOf("@");if(w>0){at={};(BOX[ch.slice(0,w)]=BOX[ch.slice(0,w)]||[]).push({s:ch.slice(w+1).split(" @@ "),t:at,hide:HIDE[ch]=[]});return}at=TAB[ch]=TAB[ch]||{};return}
+ if(l.startsWith("! ")&&HIDE[ch]){HIDE[ch].push(...l.slice(2).split(" "));return}
  if(l.startsWith("! ")){(IGN[ch]=IGN[ch]||new Set());l.slice(2).split(" ").forEach(x=>IGN[ch].add(x));return}
  if(l.startsWith("# ")){const i=l.indexOf(" = ");l.slice(2,i).split(" | ").forEach(k=>(NUM[ch]=NUM[ch]||{})[k]={k,m:l.slice(i+3)});return}
  const i=l.indexOf(" = ");l.slice(0,i).split(" | ").forEach(k=>at[canon(k.trim())]={k:k.trim(),m:l.slice(i+3)});
@@ -19,11 +20,13 @@ const MASK=new RegExp("((?:[\\d½⅓⅔¼¾%]|[\\d][⁰¹²³⁴⁵⁶⁷⁸⁹�
 /* "2 N n L" and "0.9 W μ" are products, not newtons and watts: one letter, then another letter or √ or a bracket */
 const PRODUCT=/^[²³⁴]? ?(?:[\p{L}√∛](?![\p{L}])[^,.;:)]|[\p{L}][_₀-₉]|\((?=[^)]*[\p{L}√]))|^[²³⁴]?\/\(|^²\/\(/u;
 /* units without a number before them, initials, short forms and code annexes are no symbols */
-const PLAIN=[/(?<=\bin )(?:mm|cm|km|m|kN|MN|N|kPa|MPa|kg|g|mg|L|s|h|min|t|kW|W|V|J|ha)[²³⁴]?(?:[·/](?:mm|cm|km|m|kN|N|kg|g|L|s|h|J|day)[²³⁴]?)*(?![\p{L}₀-₉_·/²³⁴]| [=<>≤≥])/gu,/(?<=\bper )(?:mm|cm|km|m|kg|s|h)[²³]?(?!\p{L})/gu,/MJ\/m³/g,/i\.e\.|e\.g\./g,/(?<!\p{L})D['’](?=[A-Z])/gu,/[µμ]m(?!\p{L})/gu,/(?<![\p{L}\d])(?:mm|cm|km|kN|kg|mg|µS|µg|m[²³])[²³⁴]?[·/](?:mm|cm|km|kg|h|s|L|m|day)[²³⁴]?(?![\p{L}₀-₉_])/gu,/(?<=(?:million|thousand|cubic) )m[²³]?(?!\p{L})/gu,/°[CF](?:·h)?/g,/(?<=\p{L})['’](?:s|t|re|ll|d|m|ve)(?!\p{L})/gu,/o['’]clock/g,/(?<!\p{L})(?:[A-Z]\. )+(?=[A-Z][a-z])/gu,/Annex [A-Z]/g,/PM(?:2\.5|10)/g,/U-tube|S-curve/g];
+const PLAIN=[/(?<=\bin )(?:mm|cm|km|m|kN|MN|N|kPa|MPa|kg|g|mg|L|s|h|min|t|kW|W|V|J|ha)[²³⁴]?(?:[·/](?:mm|cm|km|m|kN|N|kg|g|L|s|h|J|day)[²³⁴]?)*(?![\p{L}₀-₉_·/²³⁴]| [=<>≤≥])/gu,/(?<=\bper )(?:mm|cm|km|m|kg|s|h)[²³]?(?!\p{L})/gu,/MJ\/m³/g,/i\.e\.|e\.g\./g,/(?<!\p{L})D['’](?=[A-Z])/gu,/[µμ]m(?!\p{L})/gu,/(?<![\p{L}\d])(?:mm|cm|km|kN|kg|mg|µS|µg|m[²³])[²³⁴]?[·/](?:mm|cm|km|kg|h|s|L|m|day)[²³⁴]?(?![\p{L}₀-₉_])/gu,/(?<=(?:million|thousand|cubic) )m[²³]?(?!\p{L})/gu,/°[CF](?:·h)?/g,/(?<=\p{L})['’](?:s|t|re|ll|d|m|ve)(?!\p{L})/gu,/o['’]clock/g,/(?<!\p{L})(?:[A-Z]\. )+(?=[A-Z][a-z])/gu,/Annex [A-Z]/g,/PM(?:2\.5|10)/g,/(?<![\p{L}\d])(?:m|meq|mol|t|g)\/[sLh²](?!\p{L})/gu,/U-tube|S-curve/g,/\bcl\. ?(?=\d)/g];
+/* in the worked examples: (a), (b) …, answer letters, "class b", the article A, sections by shape */
+const LABELS=[/\([a-h]\)|\([A-DT](?:, ?[A-D])*\)/g,/\b(?:keys?|option)(?: for)? [a-dA-D](?:(?:, ?|–)[a-dA-D])*\b/g,/\bclass [a-d]\b/g,/(?:^|(?<=[.\n:] ))A(?= (?:[\p{L}\d]{2,}|\d))/gu,/\b[TILV]-(?:section|beam|shaped|frame|notch)s?/g,/\d+V ?: ?\d+H/g,/veh\/h/g,/(?<=\^\([−-]?\d+\) )(?:N|kg|kN|m|mm)[²³⁴]?(?:\/(?:mm|cm|m)[²³]?)?(?!\p{L})/gu,/(?<=(?:kN·m|mm²|kN|°)\/)m(?!\p{L})/gu,/(?<=\d )A\/m(?!\p{L})/gu,/\bUp(?= to)/g,/\bDPP Q\d+/g];
 const plain=t=>PLAIN.reduce((t,r)=>t.replace(r,m=>" ".repeat(m.length)),t);
 const UP={"ⁿ":"n","ᵃ":"a","ᵇ":"b","ᶜ":"c","ᵏ":"k","ᵐ":"m","ˣ":"x","ᵗ":"t","ˢ":"s"};
 const RUN=/(?![ⁿᵃᵇᶜᵏᵐˣᵗʰᴸˢ])[\p{L}](?:(?![ⁿᵃᵇᶜᵏᵐˣᵗʰᴸˢ])[\p{L}\p{M}′₀-₉0-9_])*(?:,(?:lim|max|min|safe)\b)?/gu;
-const WORD=new Set("at of to in is up so by on or as no be an if and the for per sin cos tan log ln exp min max atan dx dy dz dA dV dM dt dp du dh dE dL dv It So If In At By No As Or To On An Of We Is St log₁₀".split(" "));
+const WORD=new Set("at of to in is up so by on or as no be an if and the for per sin cos tan log ln exp min max atan dx dy dz dA dV dM dt dp du dh dE dL dv it its he we me my he us am ESE PERT GATE It So If In At By No As Or To On An Of We Is St log₁₀".split(" "));
 function lookup(T,r){return T[r]||TAB["*"][r]||null}
 function split(T,run){/* "wL" → w, L: longest known pieces that cover the whole run */
  const c=canon(run);if(lookup(T,c))return[[0,run.length,lookup(T,c)]];
@@ -32,23 +35,28 @@ function split(T,run){/* "wL" → w, L: longest known pieces that cover the whol
  return go(0);
 }
 /* in derivations: dx, dA, dθ */
-const TINY={k:"d",m:"in front of another letter: a very small piece of it"};
+const TINY={k:"d",m:"in front of another letter: a very small change or piece of it"};
+/* the d of dC/dt, d²y/dx² and of an integral is no letter of its own */
+const DIFF=/(?<!\p{L})d(?=[²³⁴]?[\p{L}][\p{L}\p{M}₀-₉′_]{0,3} ?\/ ?d[\p{L}][\p{M}₀-₉²³⁴]*(?!\p{L}))|(?<=\/ ?)d(?=[\p{L}][\p{M}₀-₉]?[²³⁴]?(?!\p{L}))|(?<=[∫∬∮][^∫]*[ )])d(?=[xyztsrθτφAVST](?![\p{L}₀-₉_]))/gu;
 function find(k,text,whole){
- const dv=k.endsWith("~"),k0=k.replace(/[~^&]$/,""),own=(BOX[k]||[]).filter(b=>b.s.some(x=>(whole||text).includes(x))),T=k!==k0||own.length?Object.assign({},TAB[k0],k.endsWith("&")?TAB[k0+"^"]:null,TAB[k],...own.map(b=>b.t)):TAB[k]||{},skip=r=>[IGN["*"],IGN[k0],IGN[k]].some(g=>g&&g.has(r)),hits=[],miss=[],used=[];
+ const dv=k.endsWith("~"),k0=k.replace(/[~^&%$]$/,""),own=(BOX[k]||[]).filter(b=>b.s.some(x=>(whole||text).includes(x))),T=k!==k0||own.length?Object.assign({},TAB[k0],...("&%$".includes(k.slice(-1))?[TAB[k0+"^"]]:[]),...("%$".includes(k.slice(-1))?[TAB[k0+"&"]]:[]),...(k.endsWith("$")?[TAB[k0+"%"]]:[]),TAB[k],...own.map(b=>b.t)):TAB[k]||{},label=new Set([...own.flatMap(b=>b.hide),...(k!==k0&&IGN[k]||[])]),skip=r=>label.has(r)||[IGN["*"],IGN[k0],IGN[k]].some(g=>g&&g.has(r)),hits=[],miss=[],used=[];
  Object.values({...TAB["*"],...T}).filter(s=>/[/({[⁺⁻]/.test(s.k)).forEach(s=>{let i=-1;while((i=text.indexOf(s.k,i+1))>=0){hits.push([i,i+s.k.length,s]);used.push([i,i+s.k.length])}});
- const masked=plain(text).replace(MASK,(m,a,o,all)=>m.length-a.length===1&&(PRODUCT.test(all.slice(o+m.length))||/[NVWJ]/.test(m.at(-1))&&/^\)/.test(all.slice(o+m.length)))&&!/^[²³⁴]? a /.test(all.slice(o+m.length))?m:a+" ".repeat(m.length-a.length));
+ const ex=k.endsWith("$"),masked=plain(ex?LABELS.reduce((t,r)=>t.replace(r,m=>" ".repeat(m.length)),text):text).replace(MASK,(m,a,o,all)=>!(ex&&/ /.test(a)&&/[a-zN]/.test(m.at(-1)))&&m.length-a.length===1&&((k.endsWith("%")||ex&&/[A-Z]/.test(m.at(-1)))&&!/ /.test(a)||/^\^/.test(all.slice(o+m.length))||PRODUCT.test(all.slice(o+m.length))||/[NVWJ]/.test(m.at(-1))&&/^\)/.test(all.slice(o+m.length)))&&!/^[²³⁴]? a /.test(all.slice(o+m.length))?m:a+" ".repeat(m.length-a.length));
+ const diff=new Set([...text.matchAll(DIFF)].map(m=>m.index)),tiny=T.d&&/very small/.test(T.d.m)?T.d:TINY;
  for(const m of masked.matchAll(RUN)){
-  const a=m.index,r=m[0];if(used.some(u=>a<u[1]&&a+r.length>u[0]))continue;
-  if(r==="a"&&/^ (?:(?!(?:sin|cos|tan|and|for)\b)[a-z]{3}|\d|T\b)/.test(masked.slice(a+1))||r==="A"&&/^ [a-z]{4}/.test(masked.slice(a+1)))continue;
+  let a=m.index,r=m[0];if(label.has(r)||IGN["*"].has(r)&&!lookup(T,canon(r))||WORD.has(r)&&/^(?!d)[a-z]{2,}$|^(?:ESE|PERT|GATE)$/.test(r))continue;if(used.some(u=>a<u[1]&&a+r.length>u[0]))continue;
+  if(diff.has(a)&&!(r!=="d"&&lookup(T,canon(r)))){hits.push([a,a+1,tiny]);if(r==="d")continue;a++;r=r.slice(1);const s=lookup(T,canon(r));if(s)hits.push([a,a+r.length,s]);else{const p=split(T,r);p?p.forEach(([i,j,s])=>hits.push([a+i,a+j,s])):/^[xyzt]$/.test(r)||skip(r)||miss.push(r)}continue}
+ if(used.some(u=>a<u[1]&&a+r.length>u[0]))continue;
+  if(r==="a"&&/^ (?:(?!(?:sin|cos|tan|and|for)\b)[a-z]{3}|\d|T\b|[A-Z][a-z]{2})/.test(masked.slice(a+1))||r==="A"&&/^ [a-z]{4}/.test(masked.slice(a+1)))continue;
   const p=split(T,r);if(p)p.forEach(([i,j,s])=>hits.push([a+i,a+j,s]));
-  else if(!WORD.has(r)&&!/^[a-zA-Z]?[a-z]{2,}$/.test(r)&&!/^[π∞]$/.test(r)&&!skip(r)){const q=r[0]==="d"&&split(T,r.slice(1));if(q){q.forEach(([i,j,s])=>hits.push([a+1+i,a+1+j,s]));hits.push([a,a+1,TINY])}else miss.push(r)}
+  else if(!WORD.has(r)&&!/^[a-zA-Z]?[a-z]{2,}$/.test(r)&&!/^[π∞]$/.test(r)&&!skip(r)){const q=r[0]==="d"&&r.length>1&&split(T,r.slice(1));if(q){q.forEach(([i,j,s])=>hits.push([a+1+i,a+1+j,s]));hits.push([a,a+1,TINY])}else miss.push(r)}
   if(dv&&/^d[xyzAVMtpuhE]$/.test(r))hits.push([a,a+1,TINY]);
  }
  for(const m of masked.matchAll(/[ⁿᵃᵇᶜᵏᵐˣᵗˢ]/g)){if(used.some(u=>m.index<u[1]&&m.index>=u[0]))continue;const s=lookup(T,UP[m[0]]);s?hits.push([m.index,m.index+1,s]):miss.push(m[0])}
  return{hits:hits.sort((x,y)=>x[0]-y[0]),miss};
 }
 /* fixed numbers (127, 0.87 …) in the theory boxes and derivations */
-function numbers(k,text){const T={...NUM["*"],...NUM[k.replace(/[~^&]$/,"")],...NUM[k]},o=[];for(const m of text.matchAll(/(?<![\d.₀-₉_\p{L}])\d[\d.]*(?: \d{3})*(?!\d)/gu)){const n=T[m[0].replace(/\.$/,"")];if(n&&!o.includes(n))o.push(n)}return o}
+function numbers(k,text){const T={...NUM["*"],...NUM[k.replace(/[~^&%$]$/,"")],...NUM[k]},o=[];for(const m of text.matchAll(/(?<![\d.₀-₉_\p{L}])\d[\d.]*(?: \d{3})*(?!\d)/gu)){const n=T[m[0].replace(/\.$/,"")];if(n&&!o.includes(n))o.push(n)}return o}
 function where(list){const by=new Map();list.forEach(s=>by.has(s.m)?by.get(s.m).push(s.k):by.set(s.m,[s.k]));return list.length?`<dl class="where">${[...by].map(([m,ks])=>({m,ks})).map(s=>`<div><dt>${s.ks.map(pretty).join(", ")}</dt><dd>${esc(s.m)}</dd></div>`).join("")}</dl>`:""}
 /* the text of a box, with raised parts written as ^(…) so that they are not taken for subscripts */
 const boxText=h=>{const e=document.createElement("div");e.innerHTML=h.replace(/<sup[^>]*>(.*?)<\/sup>/g,(m,a)=>a.replace(/<[^>]+>/g,"")==="−"?"⁻":"^("+a+")").replace(/<\/(div|span|p|li)>|<br\/?>/g,"\n");return e.textContent};
@@ -91,13 +99,25 @@ const textRows=root=>[...root.querySelectorAll("li,td,p")].filter(e=>!e.querySel
 /* one fold-out list for the running text of the theory */
 const textHits=(k,root)=>{const m=new Map();textRows(root).forEach(x=>find(k+"&",x).hits.forEach(h=>{if(h[2]!==TINY)m.set(canon(h[2].k),h[2])}));return[...m.values()]};
 N.textMeanings=()=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),d=document.createElement("div");d.innerHTML=q.theory||"";const h=textHits(k,d);if(h.length)out.push([k,h.map(s=>[s.k,s.m])])});return out};
+/* the formula sheet and "Remember" share one list (suffix %), each worked example has its own (suffix $) */
+const fold=h=>h.length?`<details class="symlist"><summary>What the letters mean</summary>${where(h)}</details>`:"";
+const listOf=(k,texts,nums)=>{const skipFirst=k.endsWith("$")?1:0;const m=new Map(),miss=new Map(),whole=texts.join("\n");texts.slice(skipFirst).forEach(x=>{const f=find(k,x,whole);f.hits.forEach(h=>m.set(h[2]===TINY?"d…":canon(h[2].k),h[2]));f.miss.forEach(r=>miss.has(r)||miss.set(r,x))});if(nums)numbers(k,whole).forEach(n=>m.set("#"+n.k,n));return{hits:[...m.values()],miss:[...miss]}};
+const sheetText=q=>[...(q.formulas||[]).map(f=>boxText(f[1])),...(q.remember||[]).map(boxText)].filter(t=>FORMULA.test(t));
+const exText=s=>[s.t,s.given,s.req,s.assume,s.eq,...s.rows.flat(),s.answer].filter(Boolean).map(boxText);
+N.sheetFold=(k,q)=>fold(listOf(k+"%",sheetText(q),1).hits);
+N.exFold=(k,s)=>fold(listOf(k+"$",exText(s)).hits);
+const every=f=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>f(a+"."+(i+1),q,out));return out};
+N.sheetMiss=()=>every((k,q,o)=>{const l=listOf(k+"%",sheetText(q));if(l.miss.length)o.push([k,l.miss])});
+N.exMiss=()=>every((k,q,o)=>(q.solved||[]).forEach(s=>{const l=listOf(k+"$",exText(s));if(l.miss.length)o.push([k,s.t,l.miss])}));
+N.sheetMeanings=()=>every((k,q,o)=>{const x=sheetText(q);if(x.length)o.push([k,x,listOf(k+"%",x,1).hits.map(s=>[s.k,s.m])])});
+N.exMeanings=()=>every((k,q,o)=>(q.solved||[]).forEach(s=>o.push([k,s.t,exText(s),listOf(k+"$",exText(s)).hits.map(h=>[h.k,h.m])])));
 N.textMiss=()=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),d=document.createElement("div"),m=new Map();d.innerHTML=q.theory||"";textRows(d).forEach(x=>find(k+"&",x).miss.forEach(r=>{if(!m.has(r))m.set(r,x)}));if(m.size)out.push([k,[...m]])});return out};
 N.unexplained=ctx=>{const out={};for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),m=new Map();boxes(k,q).forEach(([w,x])=>find(k+({dv:"~",eq:"^"}[w]||""),x).miss.forEach(r=>{if(!m.has(r))m.set(r,w+": "+x)}));if(m.size)out[k]=ctx?Object.fromEntries(m):[...m.keys()]});return out};
 /* places named in symbols.js that no lesson box has */
-N.lostBoxes=()=>Object.entries(BOX).flatMap(([k,l])=>l.flatMap(b=>b.s.filter(x=>!(N.lessons[k]||[]).some(y=>y[0]==="b"&&boxText(y[1].split(" || ").join("\n")).includes(x))).map(x=>k+"@"+x)));
+N.lostBoxes=()=>Object.entries(BOX).flatMap(([k,l])=>k.endsWith("$")?l.flatMap(b=>b.s.filter(x=>!(N.acts[k.split(".")[0]].qs[parseInt(k.split(".")[1])-1].solved||[]).some(e=>exText(e).join("\n").includes(x))).map(x=>k+"@"+x)):l.flatMap(b=>b.s.filter(x=>!(N.lessons[k]||[]).some(y=>y[0]==="b"&&boxText(y[1].split(" || ").join("\n")).includes(x))).map(x=>k+"@"+x)));
 /* fixed numbers in the theory boxes and derivations that nobody has explained; and, for reading, what each box says about its letters */
 N.unexplainedNumbers=()=>{const out={};for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),m=new Map();boxes(k,q).filter(b=>b[0]!=="b").forEach(([w,x])=>{const have=numbers(k+({dv:"~",eq:"^"}[w]||""),x).map(n=>n.k);x=x.replace(/\((?:as in )?\d+\.\d+\)|Chapter \d+\.\d+|law, \d\.\d|\d+°/g,m=>" ".repeat(m.length));for(const r of x.matchAll(/(?<![\d.₀-₉_\p{L}–])\d[\d.]*(?: \d{3})*/gu)){const n=r[0].replace(/\.$/,"");if((/\./.test(n)||w!=="dv"&&+n.replace(/ /g,"")>12)&&!have.includes(n)&&!m.has(n))m.set(n,w+": "+x.slice(Math.max(0,r.index-45),r.index+35))}});if(m.size)out[k]=Object.fromEntries(m)});return out};
-N.meanings=()=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1);boxes(k,q).forEach(([w,x])=>out.push([k,w,x,[...new Set([...find(k+({dv:"~",eq:"^"}[w]||""),x).hits.map(h=>h[2]),...numbers(k+({dv:"~",eq:"^"}[w]||""),x)])].map(s=>[s.k,s.m])]))});return out};
+N.meanings=()=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1);boxes(k,q).forEach(([w,x])=>out.push([k,w,x,[...new Set([...find(k+({dv:"~",eq:"^"}[w]||""),x).hits.map(h=>h[2]),...(w==="b"?[]:numbers(k+({dv:"~",eq:"^"}[w]||""),x))])].map(s=>[s.k,s.m])]))});return out};
 
 /* ---------- words ---------- */
 const DEF={},forms=[];
