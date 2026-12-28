@@ -32,15 +32,15 @@ N.sim("stressblock",el=>N.mkSim(el,{cap:"300 × 550 beam, d = 500 mm, M25, Fe500
  const up=xu<=xm;g+=L(R,(up?yn-8:yn+20),"x_u = "+f(xu,0),"end","var(--red)",16,700)+L(R,(up?ym+20:ym-8),"x_u,max = 228","end","var(--ink)",14,600);
  s.svg.innerHTML=g;}));
 /* 8.5 P-M interaction */
-N.sim("pmcurve",el=>N.mkSim(el,{cap:"400 × 400 column, M25, Fe500, 4 bars of 20 mm on each of two faces (d′ = 50 mm); strain compatibility with the IS 456 stress block",
- ctl:[{id:"P",l:"P<sub>u</sub> (kN)",min:0,max:3000,step:50,v:1200},{id:"M",l:"M<sub>u</sub> (kN·m)",min:0,max:350,step:5,v:150}],
+N.sim("pmcurve",el=>N.mkSim(el,{cap:"400 × 400 column, M25, Fe500, 8 bars of 20 mm in rows of 3, 2 and 3 (58 mm from the edge); strain compatibility with the IS 456 stress block",
+ ctl:[{id:"P",l:"P<sub>u</sub> (kN)",min:0,max:3000,step:50,v:1200},{id:"M",l:"M<sub>u</sub> (kN·m)",min:0,max:350,step:5,v:100}],
  read:[{id:"cap",l:"Capacity M at this P"},{id:"Puz",l:"P<sub>uz</sub>"},{id:"bal",l:"Balanced point"}]}).run((s,W,H)=>{
- const b=400,D=400,fck=25,fy=500,Af=1257,dp=50;
+ const b=400,D=400,fck=25,fy=500,A1=314.16,rows=[[58,3*A1],[200,2*A1],[342,3*A1]],As=8*A1,dl=342;
  const pt=xu=>{let C,yc;if(xu<=D){C=0.36*fck*b*xu;yc=0.42*xu}else{const k=xu/D,g=16/((7*k-3)**2);C=0.446*fck*b*D*(1-4*g/21);yc=(0.5-8*g/49)*D/(1-4*g/21)}
   const eps=y=>xu<=D?0.0035*(xu-y)/xu:0.002*(xu-y)/(xu-3*D/7);
-  let P=C,M=C*(D/2-yc);for(const y of[dp,D-dp]){const e=eps(y),fsv=fsOf(e,fy),fc=(e>0&&y<Math.min(xu,D))?(e>=0.002?0.446*fck:0.446*fck*(2*e/0.002-(e/0.002)**2)):0;const F=(fsv-fc)*Af;P+=F;M+=F*(D/2-y)}return[P/1e3,M/1e6]};
- const curve=[];for(let i=1;i<=200;i++){curve.push(pt(D*0.05+i*D*4/200))}const Puz=(0.45*fck*(b*D-2*Af)+0.75*fy*2*Af)/1e3;curve.push([Puz,0]);
- const xb=0.0035/(0.0055+0.87*fy/Es)*(D-dp),Pb=pt(xb);
+  let P=C,M=C*(D/2-yc);for(const[y,Ar]of rows){const e=eps(y),fsv=fsOf(e,fy),fc=(e>0&&y<Math.min(xu,D))?(e>=0.002?0.446*fck:0.446*fck*(2*e/0.002-(e/0.002)**2)):0;const F=(fsv-fc)*Ar;P+=F;M+=F*(D/2-y)}return[P/1e3,M/1e6]};
+ const curve=[];for(let i=1;i<=200;i++){curve.push(pt(D*0.05+i*D*4/200))}const Puz=(0.45*fck*(b*D-As)+0.75*fy*As)/1e3;curve.push([Puz,0]);
+ const xb=0.0035/(0.0055+0.87*fy/Es)*dl,Pb=pt(xb);
  const {P,M}=s.V;let cap=0;for(let i=1;i<curve.length;i++){const[p1,m1]=curve[i-1],[p2,m2]=curve[i];if((p1-P)*(p2-P)<=0&&p1!==p2){cap=Math.max(cap,m1+(m2-m1)*(P-p1)/(p2-p1))}}
  s.out("P",P);s.out("M",M);s.set("cap",P>Puz?"none (P > P<sub>uz</sub>)":f(cap,0)+" kN·m");s.set("Puz",f(Puz,0)+" kN");s.set("bal","P "+f(Pb[0],0)+" kN, M "+f(Pb[1],0)+" kN·m");
  s.mood(M<=cap&&P<=Puz?"calm":"hurt",M<=cap&&P<=Puz?"Inside the curve: the column carries this combination.":"Outside the curve: the column fails under this combination.");
