@@ -161,7 +161,7 @@ theory:`<h4>Bernoulli and its uses</h4>
 <li>Pitot tube: V = C√(2gh).</li>
 <li>Orifices: C<sub>c</sub> (about 0.64), C<sub>v</sub> (about 0.97), C<sub>d</sub> = C<sub>c</sub>C<sub>v</sub>; mouthpieces (external C<sub>d</sub> 0.855, Borda re-entrant 0.5 running free).</li>
 <li>Time to empty a tank of area A from H<sub>1</sub> to H<sub>2</sub> through an orifice a: T = 2A(√H<sub>1</sub> − √H<sub>2</sub>)/(C<sub>d</sub>a√2g).</li>
-<li>Rectangular weir Q = (2/3)C<sub>d</sub>L√(2g)H<sup>3/2</sup> (Francis end contractions: L − 0.1nH); V-notch Q = (8/15)C<sub>d</sub>tan(θ/2)√(2g)H<sup>5/2</sup>; Cipolletti (trapezoidal, sides 1H:4V) compensates end contractions; broad-crested weir Q = 1.705C<sub>d</sub>LH<sup>3/2</sup>.</li></ul>
+<li>Rectangular weir Q = (2/3)C<sub>d</sub>L√(2g)H<sup>3/2</sup> (Francis end contractions: L − 0.1nH); V-notch Q = (8/15)C<sub>d</sub> tan(θ/2)√(2g)H<sup>5/2</sup>; Cipolletti (trapezoidal, sides 1H:4V) compensates end contractions; broad-crested weir Q = 1.705C<sub>d</sub>LH<sup>3/2</sup>.</li></ul>
 <p class="trap"><b>Exam traps.</b> In a differential manometer reading x of mercury under water, h = 12.6x. A V-notch is more accurate at low flows (H<sup>5/2</sup>). Bernoulli is along a streamline (or everywhere in irrotational flow).</p>`,
 deriv:[{t:"Venturimeter discharge",open:true,steps:["Bernoulli between inlet and throat (same level): p<sub>1</sub>/ρg − p<sub>2</sub>/ρg = (V<sub>2</sub>² − V<sub>1</sub>²)/2g = h.","Continuity: V<sub>1</sub> = V<sub>2</sub>a<sub>2</sub>/a<sub>1</sub>.","So V<sub>2</sub> = a<sub>1</sub>√(2gh)/√(a<sub>1</sub>² − a<sub>2</sub>²); multiply by a<sub>2</sub> and C<sub>d</sub>."],res:"Q = C_d a_1 a_2√(2gh)/√(a_1² − a_2²)"}],
 sim:{name:"egl",title:"where the water stops",cap:"A main from the hill tank (water level 60 m) down and up through the town. Change the flow and the pipe diameter; taps above the hydraulic grade line run dry."},
@@ -177,7 +177,7 @@ stops:`Water does not "refuse" to rise; at the tap its pressure head is negative
 practice:[
 {level:"basic",q:"The hydraulic grade line lies below the energy line by:",o:["Pressure head","Velocity head","Datum head","Friction loss"],a:1,w:"HGL = EGL − V²/2g."},
 {level:"basic",q:"C<sub>d</sub> of a Venturimeter is typically:",o:["0.6","0.64","0.97","1.2"],a:2,w:"Gradual convergence."},
-{level:"pre",q:"Discharge over a V-notch is proportional to:",o:["H<sup>1/2</sup>","H<sup>3/2</sup>","H<sup>5/2</sup>","H²"],a:2,w:"(8/15)C<sub>d</sub>tan(θ/2)√(2g)H<sup>5/2</sup>."},
+{level:"pre",q:"Discharge over a V-notch is proportional to:",o:["H<sup>1/2</sup>","H<sup>3/2</sup>","H<sup>5/2</sup>","H²"],a:2,w:"(8/15)C<sub>d</sub> tan(θ/2)√(2g)H<sup>5/2</sup>."},
 {level:"pre",q:"A mercury–water differential manometer reads 100 mm. The head difference in water is:",o:["0.1 m","1.26 m","1.36 m","13.6 m"],a:1,w:"0.1 × 12.6."},
 {level:"pre",q:"Coefficient of discharge of an orifice equals:",o:["C<sub>c</sub> + C<sub>v</sub>","C<sub>c</sub>/C<sub>v</sub>","C<sub>c</sub>C<sub>v</sub>","C<sub>v</sub>²"],a:2,w:"Area × velocity factors."},
 {level:"main",ar:true,q:"Assertion (A): A pipe rising above the hydraulic grade line has sub-atmospheric pressure there. Reason (R): Pressure head is the vertical distance from the pipe to the HGL.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Siphons and dry taps."}],

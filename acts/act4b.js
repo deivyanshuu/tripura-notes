@@ -177,7 +177,7 @@ theory:`<h4>Conductors</h4>
 <div class="eq">B = μ<sub>0</sub>(H + M)<br>M = χ<sub>m</sub>H<br>μ<sub>r</sub> = 1 + χ<sub>m</sub></div>
 <p>Diamagnetic: χ<sub>m</sub> small and negative. Paramagnetic: small and positive. Ferromagnetic: very large, with hysteresis, up to the Curie temperature (iron 1043 K).</p>
 <h4>Semiconductors</h4>
-<div class="eq">σ = e(nμ<sub>n</sub> + pμ<sub>p</sub>)<br>np = n<sub>i</sub>²<br>V<sub>H</sub> = BI/(new)<br>R<sub>H</sub> = 1/(ne)<br>μ = σR<sub>H</sub></div>
+<div class="eq">σ = e(nμ<sub>n</sub> + pμ<sub>p</sub>)<br>np = n<sub>i</sub>²<br>V<sub>H</sub> = BI/(n e w)<br>R<sub>H</sub> = 1/(ne)<br>μ = σR<sub>H</sub></div>
 <p class="trap"><b>Exam traps.</b> A metal conducts worse when it's hot, a pure semiconductor better. A doped semiconductor is still neutral as a whole. All ferroelectric materials are pyroelectric, and all pyroelectric ones piezoelectric, but not the other way round.</p>`,
 solved:[
 {t:"Magnetic field in a material",level:"main",given:"Magnetisation M = 3300 A/m, flux density B = 0.0044 Wb/m².",req:"Field intensity H and relative permeability.",assume:"M parallel to H.",eq:"B = μ₀(H + M)",rows:[["H","0.0044/(4π × 10⁻⁷) − 3300","201 A/m"],["μr","1 + 3300/201.4","17.4"]],answer:"H = 201 A/m; relative permeability 17.4.",meaning:"Most of the field comes from the material itself.",mistakes:"Forgetting to subtract M."}],

@@ -101,7 +101,7 @@ voice:{who:"The bottom chord speaks",text:`<p>I was a thin flat, made to be pull
 theory:`<h4>Trusses and loads</h4>
 <p>Types: Pratt, Howe, Fink, fan, north-light, quadrangular; pitch about 1/4 to 1/6 of span for sheeted roofs. Loads: dead (sheeting, purlins, self-weight), imposed (IS 875 Part 2, reduced on sloping roofs), wind (IS 875 Part 3).</p>
 <h4>Wind (IS 875 Part 3:2015)</h4>
-<div class="eq">V<sub>z</sub> = V<sub>b</sub>k<sub>1</sub>k<sub>2</sub>k<sub>3</sub>k<sub>4</sub><br>p<sub>z</sub> = 0.6V<sub>z</sub>²<br>p<sub>d</sub> = K<sub>d</sub>K<sub>a</sub>K<sub>c</sub>p<sub>z</sub> ≥ 0.7p<sub>z</sub></div>
+<div class="eq">V<sub>z</sub> = V<sub>b</sub> × k<sub>1</sub> × k<sub>2</sub> × k<sub>3</sub> × k<sub>4</sub><br>p<sub>z</sub> = 0.6V<sub>z</sub>²<br>p<sub>d</sub> = K<sub>d</sub>K<sub>a</sub>K<sub>c</sub>p<sub>z</sub> ≥ 0.7p<sub>z</sub></div>
 <ul class="plain"><li>k<sub>1</sub> risk (life), k<sub>2</sub> terrain and height, k<sub>3</sub> topography, k<sub>4</sub> importance for cyclonic regions.</li>
 <li>K<sub>d</sub> = 0.90 for buildings (1.0 in cyclone regions and for local pressures); K<sub>a</sub> 1.0 (≤ 10 m²), 0.9 (25 m²), 0.8 (≥ 100 m²); K<sub>c</sub> = 0.90 for frames of clad buildings when roof and internal pressures act in opposite senses.</li>
 <li>Wind load F = (C<sub>pe</sub> − C<sub>pi</sub>)Ap<sub>d</sub>; C<sub>pi</sub> ±0.2 (few openings), ±0.5 (medium), up to ±0.7 for large openings.</li></ul>

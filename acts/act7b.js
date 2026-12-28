@@ -18,7 +18,7 @@ theory:`<h4>Classification</h4>
 <h4>Static capacity of a single pile</h4>
 <div class="eq">Q<sub>u</sub> = Q<sub>b</sub> + Q<sub>s</sub> = q<sub>b</sub>A<sub>b</sub> + Σ f<sub>s</sub>A<sub>s</sub></div>
 <ul class="plain"><li>Clay (total stress, α method): q<sub>b</sub> = 9c<sub>u</sub> at the tip; f<sub>s</sub> = αc̄<sub>u</sub> with adhesion factor α about 1 for soft clay, falling to about 0.3–0.5 for stiff clay. IS 2911 (Part 1/Sec 1:2010, Fig. 2) takes α = 1 below 40 kN/m², about 0.45 at 100 and 0.3 from about 150.</li>
-<li>Sand (effective stress): q<sub>b</sub> = σ′<sub>v</sub>N<sub>q</sub>; f<sub>s</sub> = Kσ′<sub>v</sub>tan δ (β method: f<sub>s</sub> = βσ′<sub>v</sub>). σ′<sub>v</sub> stops growing below a critical depth: 15 diameters for φ ≤ 30°, rising to 20 for φ ≥ 40° (IS 2911 Annex B).</li>
+<li>Sand (effective stress): q<sub>b</sub> = σ′<sub>v</sub>N<sub>q</sub>; f<sub>s</sub> = Kσ′<sub>v</sub> tan δ (β method: f<sub>s</sub> = βσ′<sub>v</sub>). σ′<sub>v</sub> stops growing below a critical depth: 15 diameters for φ ≤ 30°, rising to 20 for φ ≥ 40° (IS 2911 Annex B).</li>
 <li>Safe load = Q<sub>u</sub>/FS, at least 2.5 with a static formula (IS 2911 cl. 6.8.2).</li>
 <li>Negative skin friction on the length within settling fill: subtracted from capacity (and added to load).</li></ul>
 <h4>Pile groups</h4>
