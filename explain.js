@@ -5,18 +5,21 @@ const N=window.NAGAR,esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&l
 const SUB="₀₁₂₃₄₅₆₇₈₉";
 const canon=s=>s.normalize("NFC").replace(/[₀-₉]/g,c=>SUB.indexOf(c)).replace(/ᵢ/g,"i").replace(/_/g,"");
 /* ---------- symbols ---------- */
-const TAB={},NUM={},IGN={};let at=null,ch="";
+/* "## 10.6@some words of the box" holds meanings for the boxes with those words only; several places are parted by " @@ " */
+const TAB={},NUM={},IGN={},BOX={};let at=null,ch="";
 window.NAGAR_SYM.split("\n").forEach(l=>{
- l=l.trim();if(!l)return;if(l.startsWith("## ")){ch=l.slice(3);at=TAB[ch]=TAB[ch]||{};return}
+ l=l.trim();if(!l)return;if(l.startsWith("## ")){ch=l.slice(3);const w=ch.indexOf("@");if(w>0){at={};(BOX[ch.slice(0,w)]=BOX[ch.slice(0,w)]||[]).push({s:ch.slice(w+1).split(" @@ "),t:at});return}at=TAB[ch]=TAB[ch]||{};return}
  if(l.startsWith("! ")){(IGN[ch]=IGN[ch]||new Set());l.slice(2).split(" ").forEach(x=>IGN[ch].add(x));return}
  if(l.startsWith("# ")){const i=l.indexOf(" = ");l.slice(2,i).split(" | ").forEach(k=>(NUM[ch]=NUM[ch]||{})[k]={k,m:l.slice(i+3)});return}
  const i=l.indexOf(" = ");l.slice(0,i).split(" | ").forEach(k=>at[canon(k.trim())]={k:k.trim(),m:l.slice(i+3)});
 });
 const pretty=k=>{const i=k.indexOf("_");return i<0||/[/(]/.test(k)?esc(k):esc(k.slice(0,i))+"<sub>"+esc(k.slice(i+1).replace(/[{}]/g,""))+"</sub>"};
-const UNIT="(?:mm|cm|km|m|kN|MN|N|kPa|MPa|GPa|Pa|kg|g|mg|ML|L|s|h|min|t|kW|MW|MWh|W|V|Hz|rad|dB|J|kJ|ha|lakh|bars?|days?|years?|weeks?)";
-const MASK=new RegExp("([\\d½⅓⅔¼¾%⁰¹²³⁴⁵⁶⁷⁸⁹][ \u00a0]?)"+UNIT+"(?:[²³⁴]?[·/]"+UNIT+")*(?![\\p{L}₀-₉_])","gu");
+const UNIT="(?:mL|mm|cm|km|m|kN|MN|N|kPa|MPa|GPa|Pa|kg|g|mg|ML|L|s|h|min|t|kW|MW|MWh|W|V|Hz|rad|dB|J|kJ|ha|lakh|bars?|days?|years?|weeks?)";
+const MASK=new RegExp("((?:[\\d½⅓⅔¼¾%]|[\\d][⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+)[ \u00a0]?)"+UNIT+"(?:[²³⁴]?[·/]"+UNIT+")*(?![\\p{L}₀-₉_])","gu");
+/* "2 N n L" and "0.9 W μ" are products, not newtons and watts: one letter, then another letter or √ or a bracket */
+const PRODUCT=/^[²³⁴]? ?(?:[\p{L}√∛](?![\p{L}])[^,.;:)]|[\p{L}][_₀-₉]|\((?=[^)]*[\p{L}√]))|^[²³⁴]?\/\(|^²\/\(/u;
 /* units without a number before them, initials, short forms and code annexes are no symbols */
-const PLAIN=[/(?<=\bin )(?:mm|cm|km|m|kN|MN|N|kPa|MPa|kg|g|mg|L|s|h|min|t|kW|W|V|J|ha)[²³⁴]?(?:[·/](?:mm|cm|km|m|kN|N|kg|g|L|s|h|J|day)[²³⁴]?)*(?![\p{L}₀-₉_·/²³⁴]| [=<>≤≥])/gu,/(?<=\bper )(?:mm|cm|km|m|kg|s|h)[²³]?(?!\p{L})/gu,/MJ\/m³/g,/i\.e\.|e\.g\./g,/(?<!\p{L})D['’](?=[A-Z])/gu,/[µμ]m(?!\p{L})/gu,/(?<![\p{L}\d])(?:mm|cm|km|kN|kg|mg|µS|µg|m[²³])[²³⁴]?[·/](?:mm|cm|km|kg|h|s|L|m|day)[²³⁴]?(?![\p{L}₀-₉_])/gu,/(?<=(?:million|thousand|cubic) )m[²³]?(?!\p{L})/gu,/°[CF](?:·h)?/g,/(?<=\p{L})['’](?:s|t|re|ll|d|m|ve)(?!\p{L})/gu,/o['’]clock/g,/(?<!\p{L})(?:[A-Z]\. )+(?=[A-Z][a-z])/gu,/Annex [A-Z]/g,/PM(?:2\.5|10)/g,/U-tube/g];
+const PLAIN=[/(?<=\bin )(?:mm|cm|km|m|kN|MN|N|kPa|MPa|kg|g|mg|L|s|h|min|t|kW|W|V|J|ha)[²³⁴]?(?:[·/](?:mm|cm|km|m|kN|N|kg|g|L|s|h|J|day)[²³⁴]?)*(?![\p{L}₀-₉_·/²³⁴]| [=<>≤≥])/gu,/(?<=\bper )(?:mm|cm|km|m|kg|s|h)[²³]?(?!\p{L})/gu,/MJ\/m³/g,/i\.e\.|e\.g\./g,/(?<!\p{L})D['’](?=[A-Z])/gu,/[µμ]m(?!\p{L})/gu,/(?<![\p{L}\d])(?:mm|cm|km|kN|kg|mg|µS|µg|m[²³])[²³⁴]?[·/](?:mm|cm|km|kg|h|s|L|m|day)[²³⁴]?(?![\p{L}₀-₉_])/gu,/(?<=(?:million|thousand|cubic) )m[²³]?(?!\p{L})/gu,/°[CF](?:·h)?/g,/(?<=\p{L})['’](?:s|t|re|ll|d|m|ve)(?!\p{L})/gu,/o['’]clock/g,/(?<!\p{L})(?:[A-Z]\. )+(?=[A-Z][a-z])/gu,/Annex [A-Z]/g,/PM(?:2\.5|10)/g,/U-tube|S-curve/g];
 const plain=t=>PLAIN.reduce((t,r)=>t.replace(r,m=>" ".repeat(m.length)),t);
 const UP={"ⁿ":"n","ᵃ":"a","ᵇ":"b","ᶜ":"c","ᵏ":"k","ᵐ":"m","ˣ":"x","ᵗ":"t","ˢ":"s"};
 const RUN=/(?![ⁿᵃᵇᶜᵏᵐˣᵗʰᴸˢ])[\p{L}](?:(?![ⁿᵃᵇᶜᵏᵐˣᵗʰᴸˢ])[\p{L}\p{M}′₀-₉0-9_])*(?:,(?:lim|max|min|safe)\b)?/gu;
@@ -30,40 +33,43 @@ function split(T,run){/* "wL" → w, L: longest known pieces that cover the whol
 }
 /* in derivations: dx, dA, dθ */
 const TINY={k:"d",m:"in front of another letter: a very small piece of it"};
-function find(k,text){
- const dv=k.endsWith("~"),k0=k.replace(/[~^]$/,""),T=k!==k0?{...TAB[k0],...TAB[k]}:TAB[k]||{},skip=r=>[IGN["*"],IGN[k0],IGN[k]].some(g=>g&&g.has(r)),hits=[],miss=[],used=[];
+function find(k,text,whole){
+ const dv=k.endsWith("~"),k0=k.replace(/[~^&]$/,""),own=(BOX[k]||[]).filter(b=>b.s.some(x=>(whole||text).includes(x))),T=k!==k0||own.length?Object.assign({},TAB[k0],k.endsWith("&")?TAB[k0+"^"]:null,TAB[k],...own.map(b=>b.t)):TAB[k]||{},skip=r=>[IGN["*"],IGN[k0],IGN[k]].some(g=>g&&g.has(r)),hits=[],miss=[],used=[];
  Object.values({...TAB["*"],...T}).filter(s=>/[/({[⁺⁻]/.test(s.k)).forEach(s=>{let i=-1;while((i=text.indexOf(s.k,i+1))>=0){hits.push([i,i+s.k.length,s]);used.push([i,i+s.k.length])}});
- const masked=plain(text).replace(MASK,(m,a)=>a+" ".repeat(m.length-a.length));
+ const masked=plain(text).replace(MASK,(m,a,o,all)=>m.length-a.length===1&&(PRODUCT.test(all.slice(o+m.length))||/[NVWJ]/.test(m.at(-1))&&/^\)/.test(all.slice(o+m.length)))&&!/^[²³⁴]? a /.test(all.slice(o+m.length))?m:a+" ".repeat(m.length-a.length));
  for(const m of masked.matchAll(RUN)){
   const a=m.index,r=m[0];if(used.some(u=>a<u[1]&&a+r.length>u[0]))continue;
   if(r==="a"&&/^ (?:(?!(?:sin|cos|tan|and|for)\b)[a-z]{3}|\d|T\b)/.test(masked.slice(a+1))||r==="A"&&/^ [a-z]{4}/.test(masked.slice(a+1)))continue;
   const p=split(T,r);if(p)p.forEach(([i,j,s])=>hits.push([a+i,a+j,s]));
-  else if(!WORD.has(r)&&!/^[a-zA-Z]?[a-z]{2,}$/.test(r)&&!/^[πδ∞]$/.test(r)&&!skip(r)){const q=r[0]==="d"&&split(T,r.slice(1));if(q){q.forEach(([i,j,s])=>hits.push([a+1+i,a+1+j,s]));hits.push([a,a+1,TINY])}else miss.push(r)}
+  else if(!WORD.has(r)&&!/^[a-zA-Z]?[a-z]{2,}$/.test(r)&&!/^[π∞]$/.test(r)&&!skip(r)){const q=r[0]==="d"&&split(T,r.slice(1));if(q){q.forEach(([i,j,s])=>hits.push([a+1+i,a+1+j,s]));hits.push([a,a+1,TINY])}else miss.push(r)}
   if(dv&&/^d[xyzAVMtpuhE]$/.test(r))hits.push([a,a+1,TINY]);
  }
  for(const m of masked.matchAll(/[ⁿᵃᵇᶜᵏᵐˣᵗˢ]/g)){if(used.some(u=>m.index<u[1]&&m.index>=u[0]))continue;const s=lookup(T,UP[m[0]]);s?hits.push([m.index,m.index+1,s]):miss.push(m[0])}
  return{hits:hits.sort((x,y)=>x[0]-y[0]),miss};
 }
 /* fixed numbers (127, 0.87 …) in the theory boxes and derivations */
-function numbers(k,text){const T={...NUM["*"],...NUM[k.replace(/[~^]$/,"")],...NUM[k]},o=[];for(const m of text.matchAll(/(?<![\d.₀-₉_\p{L}])\d[\d.]*(?: \d{3})*(?!\d)/gu)){const n=T[m[0].replace(/\.$/,"")];if(n&&!o.includes(n))o.push(n)}return o}
+function numbers(k,text){const T={...NUM["*"],...NUM[k.replace(/[~^&]$/,"")],...NUM[k]},o=[];for(const m of text.matchAll(/(?<![\d.₀-₉_\p{L}])\d[\d.]*(?: \d{3})*(?!\d)/gu)){const n=T[m[0].replace(/\.$/,"")];if(n&&!o.includes(n))o.push(n)}return o}
 function where(list){const by=new Map();list.forEach(s=>by.has(s.m)?by.get(s.m).push(s.k):by.set(s.m,[s.k]));return list.length?`<dl class="where">${[...by].map(([m,ks])=>({m,ks})).map(s=>`<div><dt>${s.ks.map(pretty).join(", ")}</dt><dd>${esc(s.m)}</dd></div>`).join("")}</dl>`:""}
 /* the text of a box, with raised parts written as ^(…) so that they are not taken for subscripts */
 const boxText=h=>{const e=document.createElement("div");e.innerHTML=h.replace(/<sup[^>]*>(.*?)<\/sup>/g,(m,a)=>a.replace(/<[^>]+>/g,"")==="−"?"⁻":"^("+a+")").replace(/<\/(div|span|p|li)>|<br\/?>/g,"\n");return e.textContent};
 const derivText=d=>[...d.querySelectorAll(":scope>p:not(.small),li,.eq")].map(e=>boxText(e.innerHTML)).join("\n");
 const derivHits=(k,d)=>{const t=derivText(d);k+="~";return[...find(k,t).hits.map(h=>h[2]),...numbers(k,t)]};
 function symbols(note,k){
- const block=(els,wrap)=>{const seen=new Set();els.forEach(el=>{
+ const block=(els,wrap)=>{const seen=new Map();els.forEach(el=>{
   const fresh=[],bl=wrap?[...el.querySelectorAll(".bl")]:[];
+  const whole=wrap?el.textContent:"";
   (bl.length?bl:[el]).forEach(e=>{/* a box may have several lines */
-   const text=wrap?e.textContent:boxText(e.innerHTML),{hits}=find(wrap?k:k+"^",text);
-   hits.forEach(h=>{if(!seen.has(h[2].k)){seen.add(h[2].k);fresh.push(h[2])}});
+   const text=wrap?e.textContent:boxText(e.innerHTML),{hits}=find(wrap?k:k+"^",text,whole);
+   /* shown at its first use, and again when it means something else than before */
+   hits.forEach(h=>{const c=canon(h[2].k);if(seen.get(c)!==h[2].m){seen.set(c,h[2].m);if(!fresh.includes(h[2]))fresh.push(h[2])}});
    if(wrap&&e.children.length===0){let out="",i=0;hits.forEach(([a,b,s])=>{if(a<i)return;const raw=text.slice(a,b),u=s.k.indexOf("_"),sub=u>0&&raw===s.k.replace("_","");out+=esc(text.slice(i,a))+`<span class="sy" title="${esc(s.m)}">${sub?pretty(s.k):esc(raw)}</span>`;i=b});e.innerHTML=(out+esc(text.slice(i))).replace(RAISE,"<sup>$1$2</sup>").replace(/\^(<span[^>]*>(?:[^<]|<sub>[^<]*<\/sub>)*<\/span>)/g,"<sup>$1</sup>")}
   });
-  if(!wrap)numbers(k,boxText(el.innerHTML)).forEach(n=>{if(!seen.has("#"+n.k)){seen.add("#"+n.k);fresh.push(n)}});
+  if(!wrap)numbers(k,boxText(el.innerHTML)).forEach(n=>{if(!seen.has("#"+n.k)){seen.set("#"+n.k,1);fresh.push(n)}});
   if(fresh.length){el.classList.add("haswhere");el.insertAdjacentHTML("afterend",where(fresh))}
  })};
  block(note.querySelectorAll(".lesson .board"),true);
  block([...note.querySelectorAll(".part .eq:not([data-own])")].filter(e=>!e.closest(".deriv")),false);
+ const th=note.querySelector("[data-theory]");if(th){const h=textHits(k,th);if(h.length)th.insertAdjacentHTML("beforebegin",`<details class="symlist"><summary>What the letters in this part mean</summary>${where(h)}</details>`)}
  /* each derivation says first what its letters mean */
  note.querySelectorAll(".deriv").forEach(d=>{const l=d.querySelector("ol"),h=[...new Set(derivHits(k,d))];if(l&&h.length)l.insertAdjacentHTML("beforebegin",where(h))});
 }
@@ -79,10 +85,19 @@ N.niceMiss=()=>{const out={};for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{
 /* for checking: formulas whose letters nobody has explained */
 const boxes=(k,q)=>{const d=document.createElement("div"),txt=boxText;d.innerHTML=q.theory||"";
  return[...(N.lessons[k]||[]).filter(l=>l[0]==="b").map(l=>["b",l[1]]),...[...d.querySelectorAll(".eq:not([data-own])")].map(e=>["eq",txt(e.innerHTML)]),...(q.deriv||[]).map(v=>["dv",txt([v.pre||"",...v.steps,v.res||""].join("\n"))])]};
+/* formulas in the running text of the theory: list items, table cells and paragraphs */
+const FORMULA=/[=∝≤≥≈<>]/;
+const textRows=root=>[...root.querySelectorAll("li,td,p")].filter(e=>!e.querySelector("li")&&!e.closest(".where,.eq,.deriv,.fig,.symlist")).map(e=>boxText(e.innerHTML)).flatMap(t=>t.split(/(?<=[^A-Z][.;:]) |\n/)).filter(t=>FORMULA.test(t));
+/* one fold-out list for the running text of the theory */
+const textHits=(k,root)=>{const m=new Map();textRows(root).forEach(x=>find(k+"&",x).hits.forEach(h=>{if(h[2]!==TINY)m.set(canon(h[2].k),h[2])}));return[...m.values()]};
+N.textMeanings=()=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),d=document.createElement("div");d.innerHTML=q.theory||"";const h=textHits(k,d);if(h.length)out.push([k,h.map(s=>[s.k,s.m])])});return out};
+N.textMiss=()=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),d=document.createElement("div"),m=new Map();d.innerHTML=q.theory||"";textRows(d).forEach(x=>find(k+"&",x).miss.forEach(r=>{if(!m.has(r))m.set(r,x)}));if(m.size)out.push([k,[...m]])});return out};
 N.unexplained=ctx=>{const out={};for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),m=new Map();boxes(k,q).forEach(([w,x])=>find(k+({dv:"~",eq:"^"}[w]||""),x).miss.forEach(r=>{if(!m.has(r))m.set(r,w+": "+x)}));if(m.size)out[k]=ctx?Object.fromEntries(m):[...m.keys()]});return out};
+/* places named in symbols.js that no lesson box has */
+N.lostBoxes=()=>Object.entries(BOX).flatMap(([k,l])=>l.flatMap(b=>b.s.filter(x=>!(N.lessons[k]||[]).some(y=>y[0]==="b"&&boxText(y[1].split(" || ").join("\n")).includes(x))).map(x=>k+"@"+x)));
 /* fixed numbers in the theory boxes and derivations that nobody has explained; and, for reading, what each box says about its letters */
 N.unexplainedNumbers=()=>{const out={};for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),m=new Map();boxes(k,q).filter(b=>b[0]!=="b").forEach(([w,x])=>{const have=numbers(k+({dv:"~",eq:"^"}[w]||""),x).map(n=>n.k);x=x.replace(/\((?:as in )?\d+\.\d+\)|Chapter \d+\.\d+|law, \d\.\d|\d+°/g,m=>" ".repeat(m.length));for(const r of x.matchAll(/(?<![\d.₀-₉_\p{L}–])\d[\d.]*(?: \d{3})*/gu)){const n=r[0].replace(/\.$/,"");if((/\./.test(n)||w!=="dv"&&+n.replace(/ /g,"")>12)&&!have.includes(n)&&!m.has(n))m.set(n,w+": "+x.slice(Math.max(0,r.index-45),r.index+35))}});if(m.size)out[k]=Object.fromEntries(m)});return out};
-N.meanings=()=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1);boxes(k,q).filter(b=>b[0]!=="b").forEach(([w,x])=>out.push([k,w,x,[...new Set([...find(k+({dv:"~",eq:"^"}[w]||""),x).hits.map(h=>h[2]),...numbers(k+({dv:"~",eq:"^"}[w]||""),x)])].map(s=>[s.k,s.m])]))});return out};
+N.meanings=()=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1);boxes(k,q).forEach(([w,x])=>out.push([k,w,x,[...new Set([...find(k+({dv:"~",eq:"^"}[w]||""),x).hits.map(h=>h[2]),...numbers(k+({dv:"~",eq:"^"}[w]||""),x)])].map(s=>[s.k,s.m])]))});return out};
 
 /* ---------- words ---------- */
 const DEF={},forms=[];

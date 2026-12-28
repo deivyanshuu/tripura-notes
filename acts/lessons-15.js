@@ -769,7 +769,7 @@ empties in 16 h: −1
 tank = 16 → 16/5 = 3.2 h`],
 ["v",`And here's one where you learn how big the tank is. A leak alone empties it in 8 hours. If a tap brings 6 litres a minute, it takes 12 hours.`],
 ["b",`tank of 24 parts: leak 3 a hour, together 2 a hour → tap 1 part an hour
-1 part = 6 × 60 = 360 l → 24 × 360 = 8640 l`],
+1 part = 6 × 60 = 360 litres → 24 × 360 = 8640 litres`],
 ["h",`Same road, two speeds`],
 ["v",`Before anything else, bring the units together.`],
 ["b",`km/h × 5/18 = m/s

@@ -14,7 +14,7 @@ feeling:`<p>A pile is a long column pushed into the ground. In soft clay it hang
 <p>When soft ground around a pile settles (fresh fill, a lowered water table), it drags the pile down instead of holding it up: negative skin friction.</p>`,
 voice:{who:"A jetty pile speaks",text:`<p>I was driven to the depth they paid for. The river took three metres of my grip in one monsoon, then two more the next. I am still standing; I have not stopped holding. But I am holding with half my length.</p>`},
 theory:`<h4>Classification</h4>
-<p>By load transfer: end-bearing, friction, combined. By method: driven (displacement: precast, steel, timber), bored cast-in-situ (replacement), driven cast-in-situ. By function: compression, tension (uplift), laterally loaded, batter, sheet piles, compaction piles. Under-reamed piles (bored with one or more bulbs) anchor buildings in expansive clays (3.4): the bulbs sit below the zone of seasonal swelling.</p>
+<p>By load transfer: end-bearing, friction, combined. By method: driven (displacement: precast, steel, timber), bored cast-in-situ (replacement), driven cast-in-situ. By function: compression, tension (uplift), laterally loaded, batter, sheet piles, compaction piles. Under-reamed piles (bored with one or more bulbs) anchor buildings in expansive clays (3.10): the bulbs sit below the zone of seasonal swelling.</p>
 <h4>Static capacity of a single pile</h4>
 <div class="eq">Q<sub>u</sub> = Q<sub>b</sub> + Q<sub>s</sub> = q<sub>b</sub>A<sub>b</sub> + Σ f<sub>s</sub>A<sub>s</sub></div>
 <ul class="plain"><li>Clay (total stress, α method): q<sub>b</sub> = 9c<sub>u</sub> at the tip; f<sub>s</sub> = αc̄<sub>u</sub> with adhesion factor α about 1 for soft clay, falling to about 0.3–0.5 for stiff clay. IS 2911 (Part 1/Sec 1:2010, Fig. 2) takes α = 1 below 40 kN/m², about 0.45 at 100 and 0.3 from about 150.</li>
@@ -142,7 +142,7 @@ theory:`<h4>Soil investigation</h4>
 <h4>Proportioning for equal settlement (IS 1904 cl. 16.3.3)</h4>
 <p>Size the column with the largest imposed-to-dead load ratio for dead + imposed load at the allowable pressure; compute its pressure under the service load, q<sub>d</sub>; size every other footing for its service load at q<sub>d</sub>. Footings then press with equal service pressure and settle more evenly.</p>
 <h4>Problem soils</h4>
-<p>Expansive clay: under-reamed piles, a CNS cushion, or a moisture barrier (3.4). Collapsible and loose sands: densify (vibroflotation, dynamic compaction). Soft clay: preload with drains (3.7), or piles. Liquefiable sand under earthquakes: densify, or carry the building below.</p>
+<p>Expansive clay: under-reamed piles, a CNS cushion, or a moisture barrier (3.10). Collapsible and loose sands: densify (vibroflotation, dynamic compaction). Soft clay: preload with drains (3.7), or piles. Liquefiable sand under earthquakes: densify, or carry the building below.</p>
 <p class="trap"><b>Exam traps.</b> Angular distortion limits, not total settlement, usually govern frames. The combined footing's centroid must coincide with the load resultant. In clay, rafts allow more total settlement than isolated footings because they settle more evenly.</p>`,
 deriv:[{t:"Combined footing for uniform pressure",open:true,steps:["Columns P₁ and P₂ at spacing s: the resultant P₁ + P₂ lies x̄ = P₂s/(P₁ + P₂) from column 1.","For uniform soil pressure the footing's centroid must sit at the resultant: with projection a beyond column 1, the length is L = 2(a + x̄).","Width B = (P₁ + P₂)/(L q<sub>a</sub>)."],res:"L = 2(a + x̄)<br>B = ΣP/(L qa)"}],
 solved:[

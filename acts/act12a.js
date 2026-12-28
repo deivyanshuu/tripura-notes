@@ -179,7 +179,7 @@ theory:`<p>This part is for looking things up. The lesson above shows where each
 <ul class="plain"><li>1 mg of alum uses 0.45 mg of alkalinity (as CaCO₃), and forms 0.234 mg of Al(OH)₃ and 0.40 mg of CO₂.</li>
 <li>Paddles: P = C<sub>D</sub>A<sub>p</sub>ρV<sub>r</sub>³/2, C<sub>D</sub> = 1.8, V<sub>r</sub> = about 0.75 of the paddle's speed.</li></ul>
 <h4>Filters</h4>
-<ul class="plain"><li>Carman–Kozeny: h<sub>f</sub> = f z V²(1 − n)/(g φ d n³), f = 150(1 − n)/Re + 1.75, Re = φρVd/μ. Some solutions, also in the PW notes, leave out φ in the first formula and get a smaller value.</li>
+<ul class="plain"><li>Carman–Kozeny: h<sub>f</sub> = f z v²(1 − n)/(g φ d n³), f = 150(1 − n)/Re + 1.75, Re = φρvd/μ. Some solutions, also in the PW notes, leave out φ in the first formula and get a smaller value.</li>
 <li>Pipes under a rapid filter: holes together 0.2 to 0.3 % of the sand area, side pipes 2 to 4 times the area of their holes, main pipe twice all side pipes, side pipe length less than 60 diameters.</li>
 <li>Depth and turbidity: C = C<sub>0</sub>e<sup>−λz</sup>.</li>
 <li>A deeper bed: breakthrough comes later, but the head loss limit comes sooner. A higher rate: both come sooner.</li></ul>

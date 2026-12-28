@@ -507,3 +507,4 @@ footer{padding-bottom:calc(var(--s7) + 56px)}
 .pq .lfig.fit svg{min-width:0;max-width:560px}
 /* worked examples on a phone: step, working and result below each other */
 @media (max-width:640px){.steps table,.steps tbody,.steps tr,.steps td{display:block;width:auto}.steps table{min-width:0}.steps thead{display:none}.steps tr{padding:10px 0;border-bottom:1px solid var(--rule)}.steps td{padding:2px 0;border:0;text-align:left;white-space:normal;overflow-wrap:anywhere}.steps td.r{font-weight:600}}
+.symlist{margin:0 0 var(--s4)}.symlist summary{cursor:pointer;color:var(--ink2)}.symlist .where{margin-top:var(--s2)}

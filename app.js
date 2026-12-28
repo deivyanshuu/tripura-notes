@@ -197,7 +197,7 @@ ${walk}
 ${talk}
 ${part("Bhagavān Śrī Viśvakarmā teaches",lesson)}
 ${part("In short",(Q.feeling||"")+voice)}
-${part("The theory",Q.theory)}
+${part("The theory",Q.theory&&`<div data-theory>${Q.theory}</div>`)}
 ${part("Derivations",Q.deriv&&derivHTML(Q.deriv))}
 ${part(Q.sim?("Try it: "+Q.sim.title):"",sim)}
 ${part("Worked examples",Q.solved&&solvedHTML(Q.solved))}

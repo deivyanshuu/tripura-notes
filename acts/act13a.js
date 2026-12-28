@@ -66,7 +66,7 @@ theory:`<h4>Sight distances (IRC values as in PW notes)</h4>
 <div class="eq">e + f = v²/(gR) = V²/(127R)<br>design: e = V²/(225R) (75 % speed, no friction), limited to e<sub>max</sub> (7 % plain and rolling, 10 % hills as in PW notes), then check f ≤ 0.15<br>else restrict speed</div>
 <ul class="plain"><li>Extra widening W<sub>e</sub> = nl²/(2R) + V/(9.5√R) (mechanical + psychological).</li>
 <li>Transition length: L = v³/(CR), C = 80/(75 + V) (0.5–0.8 m/s³); also by rate of introducing superelevation and by IRC empirical formula; adopt the largest.</li>
-<li>Set-back distance m = R − (R − d)cos(S/2(R − d)) radians (S < L<sub>c</sub>).</li></ul>
+<li>Set-back distance m = R − (R − d)cos(S/[2(R − d)]), the angle in radians (S < L<sub>c</sub>).</li></ul>
 <h4>Vertical curves</h4>
 <p>Summit (L &gt; S): L = NS²/[2(√H + √h)²] (= NS²/4.4 for SSD with H = 1.2 m, h = 0.15 m); valley: headlight sight distance L = NS²/(1.5 + 0.035S) (L &gt; S) and comfort L = 2√(Nv³/C); deviation angle N = algebraic difference of grades.</p>
 <p class="trap"><b>Exam traps.</b> Use (f − 0.01n) for descending grades. e = V²/225R is a design step, not a law. Mechanical widening uses wheelbase l and number of lanes n.</p>`,
@@ -194,7 +194,7 @@ theory:`<h4>Stiffness</h4>
 <p>Corner: σ<sub>c</sub> = (3P/h²)[1 − (a√2/l)<sup>0.6</sup>] (modified by Kelley; edge and interior formulas give lower stresses for the same load). Equivalent radius of resisting section b for small a.</p>
 <h4>Temperature and friction</h4>
 <ul class="plain"><li>Warping: interior σ = (EαΔT/2)[(C<sub>x</sub> + μC<sub>y</sub>)/(1 − μ²)]; edge CEαΔT/2; corner (EαΔT/[3(1 − μ)])√(a/l) (Bradbury C from L/l).</li>
-<li>Frictional (seasonal contraction): σ = γhLf/2/h = γLf/2 (per unit area at mid-slab, L slab length).</li>
+<li>Frictional (seasonal contraction): friction on half the slab, γhLf/2 for each metre of width, divided by the thickness h: σ = γLf/2 (at mid-slab, L slab length).</li>
 <li>Critical combinations: summer midday (edge: load + warping − friction), winter (edge: load + warping + friction), night (corner: load + warping).</li></ul>
 <h4>Joints</h4>
 <p>Expansion (with dowels, filler), contraction (sawn, every 4.5 m or so), construction, longitudinal (tie bars), warping joints. Dowel bars transfer load in shear across transverse joints; tie bars hold longitudinal joints closed.</p>

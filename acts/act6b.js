@@ -22,7 +22,7 @@ theory:`<h4>Consistent deformation (the flexibility method)</h4>
 <p>A, x̄: area of each span's free (simply supported) BMD and its centroid's distance from the outer support. For UDLs, 6Ax̄/L = wL³/4. With settlements, add 6EI(δ terms) on the right.</p>
 <h4>Least work</h4>
 <p>For redundants, ∂U/∂R = 0 (Castigliano applied to a point that does not move).</p>
-<h4>Fixed-end moments (FEM), clockwise positive at the left end negative</h4>
+<h4>Fixed-end moments (FEM). Clockwise is positive, so the one at the left end is negative</h4>
 <div class="tbl"><table><thead><tr><th>Load on a fixed–fixed span L</th><th>FEM at each end</th></tr></thead><tbody>
 <tr><td>UDL w</td><td class="f">wL²/12 each</td></tr>
 <tr><td>Central point load W</td><td class="f">WL/8 each</td></tr>
