@@ -12,7 +12,7 @@ const SH=[
  {n:"Square on its diagonal",H:1,b:y=>1-2*Math.abs(y-.5)},
  {n:"I-section",H:1,b:y=>(y<.0667||y>.9333)?.5:.0333}];
 N.sim("shear",el=>N.mkSim(el,{cap:"Shear stress distribution over the depth of a section",
- ctl:[{id:"s",l:"Section (1 rectangle · 2 circle · 3 triangle · 4 diamond · 5 I)",min:1,max:5,step:1,v:1}],
+ ctl:[{id:"s",l:"Section (1 rectangle, 2 circle, 3 triangle, 4 diamond, 5 I)",min:1,max:5,step:1,v:1}],
  read:[{id:"mx",l:"τ<sub>max</sub>/τ<sub>avg</sub>"},{id:"at",l:"Maximum at (from bottom)"},{id:"na",l:"Neutral axis (from bottom)"}]}).run((a,W,H)=>{
  const S=SH[a.V.s-1],n=600,dy=1/n,ys=[],bs=[];a.out("s",S.n);
  for(let i=0;i<n;i++){const y=(i+.5)*dy;ys.push(y);bs.push(S.b(y))}

@@ -1,8 +1,8 @@
-/* Act 14 · chapters 14.7–14.12. Numbers: _build/curriculum/qa/act14_checks.py */
+/* Act 14: chapters 14.7–14.12. Numbers: _build/curriculum/qa/act14_checks.py */
 NAGAR.q(14,{
 t:"How do we know every cube and every bag is good?",short:"Quality control, standards and inventory",
-sub:"Quality concepts and costs · TQM · ISO 9000 · statistical quality control: control charts, acceptance sampling · six sigma · inventory: EOQ · maintenance and reliability · site quality control",
-builds:`<a href="#act4-q5">4.5 Cubes</a> · 15.4 Statistics`,leads:`<a href="#act14-q8">14.8 Economy</a>`,
+sub:"Quality concepts and costs; TQM; ISO 9000; statistical quality control: control charts, acceptance sampling; six sigma; inventory: EOQ; maintenance and reliability; site quality control",
+builds:`<a href="#act4-q5">4.5 Cubes</a>, 15.4 Statistics`,leads:`<a href="#act14-q8">14.8 Economy</a>`,
 walk:{place:"The site laboratory",sk:"honeycomb",why:["corruption","poor engineering"],sees:"In the site laboratory, cube moulds lie unused; the hall's honeycombed columns show that concrete was never sampled. The cement store either overflowed or ran out; there was no ordering plan."},
 talk:[
 ["n","An empty site lab, its cube moulds rusted shut."],
@@ -23,7 +23,7 @@ theory:`<h4>Quality systems</h4>
 <p>Concrete sampling and acceptance (IS 456 cl. 15–16, named), slump checks, compaction tests (3.3), steel certificates (4.8), inspection and test plans, non-conformance reports.</p>
 <p class="trap"><b>Exam traps.</b> Points within limits can still show a trend (run rules). EOQ minimises total ordering plus holding cost; at EOQ they are equal.</p>`,
 solved:[
-{t:"Charting cubes and ordering cement",level:"main",given:"(a) Cube samples of 5: grand mean 25.3 N/mm², mean range 4.0; A<sub>2</sub> = 0.577 for n = 5. (b) Annual cement demand 12 000 bags; Rs 500 per order; holding Rs 20 per bag per year. (c) A mixer ran 4000 hours with 5 failures.",req:"(a) x̄-chart limits; (b) EOQ; (c) MTBF.",assume:"Standard formulas.",eq:"x̿ ± A<sub>2</sub>R̄; √(2DS/H)",rows:[["(a)","25.3 ± 0.577 × 4","22.99 to 27.61 N/mm²"],["(b)","√(2 × 12 000 × 500/20)","775 bags per order"],["(c)","4000/5","800 hours"]],answer:"Control limits 23.0–27.6; order about 775 bags at a time (about 15 orders a year); MTBF 800 hours.",meaning:"A batch mean below 23 signals a problem to investigate before it reaches a column.",mistakes:"Using the standard deviation of individual cubes for the x̄-chart."}],
+{t:"Charting cubes and ordering cement",level:"main",given:"(a) Cube samples of 5: grand mean 25.3 N/mm², mean range 4.0; A<sub>2</sub> = 0.577 for n = 5. (b) Annual cement demand 12 000 bags; Rs 500 per order; holding Rs 20 per bag per year. (c) A mixer ran 4000 hours with 5 failures.",req:"(a) x̄-chart limits; (b) EOQ; (c) MTBF.",assume:"Standard formulas.",eq:"limits = x̿ ± A<sub>2</sub> R̄, A<sub>2</sub> = 0.577 for groups of five<br>EOQ = √(2 D S/H), D: need of a year, S: cost of one order, H: storing one for a year<br>MTBF = running time/breakdowns",rows:[["(a)","25.3 ± 0.577 × 4","22.99 to 27.61 N/mm²"],["(b)","√(2 × 12 000 × 500/20)","775 bags per order"],["(c)","4000/5","800 hours"]],answer:"Control limits 23.0–27.6; order about 775 bags at a time (about 15 orders a year); MTBF 800 hours.",meaning:"A batch mean below 23 signals a problem to investigate before it reaches a column.",mistakes:"Using the standard deviation of individual cubes for the x̄-chart."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Quality assurance plan for every project; third-party testing; cube registers charted, not only filed.</p>
 <p><span class="tag acad">Academic simplification</span>Normality and independence of samples assumed.</p></div>`,
@@ -36,14 +36,14 @@ practice:[
 {level:"pre",q:"The bathtub curve's flat middle portion represents:",o:["Infant mortality","Useful life with constant failure rate","Wear-out","Repair"],a:1,w:"Random failures."},
 {level:"pre",q:"In acceptance sampling, the producer's risk is:",o:["Accepting a bad lot","Rejecting a good lot","No risk","Measurement error"],a:1,w:"α."},
 {level:"main",ar:true,q:"Assertion (A): At the economic order quantity, annual ordering cost equals annual holding cost. Reason (R): Total cost is minimised where the two opposing costs are equal for this model.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"EOQ property."}],
-remember:["PDCA, TQM, ISO 9000, six sigma.","x̄: x̿ ± A2R̄; R: D3R̄–D4R̄; p, c charts.","OC curve; α, β; AQL, LTPD.","EOQ = √(2DS/H).","MTBF; bathtub curve."],
-formulas:[["EOQ","√(2DS/H)"],["x̄ chart","x̿ ± A2R̄"],["p chart","p̄ ± 3√[p̄(1 − p̄)/n]"]],
-sources:["PW · Standards and Quality (class notes)","Numbers in qa/act14_checks.py"]
+remember:["PDCA, TQM, ISO 9000, six sigma.","x̄: x̿ ± A_2 R̄; R: D_3 R̄–D_4 R̄; p, c charts.","OC curve; α, β; AQL, LTPD.","EOQ = √(2DS/H).","MTBF; bathtub curve."],
+formulas:[["EOQ","√(2DS/H)"],["x̄ chart","x̿ ± A_2 R̄"],["p chart","p̄ ± 3√[p̄(1 − p̄)/n]"]],
+sources:["PW; Standards and Quality (class notes)","Numbers in qa/act14_checks.py"]
 });
 
 NAGAR.q(14,{
 t:"Is the hall worth what it costs?",short:"Engineering economy",
-sub:"Time value of money · interest factors · cash flow diagrams · present and annual worth · capitalised cost · rate of return · benefit–cost ratio · break-even · depreciation · replacement",
+sub:"Time value of money; interest factors; cash flow diagrams; present and annual worth; capitalised cost; rate of return; benefit–cost ratio; break-even; depreciation; replacement",
 builds:`<a href="#act14-q4">14.4 Equipment costs</a>`,leads:`<a href="#act14-q12">14.12 Project management</a>`,
 walk:{place:"The panchayat meeting room",sk:"map",why:["poor planning"],sees:"In the panchayat room, two proposals for the hall's roof lie side by side: a cheap sheet roof that needs replacing every fifteen years, and a costlier concrete roof that lasts sixty. The decision was once made on first cost alone."},
 talk:[
@@ -63,7 +63,7 @@ theory:`<h4>Interest factors</h4>
 <p>Straight line D = (C − S)/n; declining balance (rate r = 1 − (S/C)<sup>1/n</sup>); sum-of-years'-digits D<sub>t</sub> = (C − S)(n − t + 1)/[n(n + 1)/2]; sinking fund. Replacement analysis: compare the defender's and challenger's equivalent annual costs.</p>
 <p class="trap"><b>Exam traps.</b> Use the same interest rate and time basis for alternatives. SOYD gives larger early depreciation; declining balance never reaches zero.</p>`,
 solved:[
-{t:"Money across time",level:"main",given:"(a) Rs 10 lakh needed in 10 years at 8 %. (b) Rs 50 lakh loan for the hall at 10 % over 10 years. (c) A shrine costs Rs 100 lakh and Rs 5 lakh a year maintenance forever at 8 %. (d) Equipment Rs 10 lakh, salvage Rs 1 lakh, 5 years. (e) Benefits 150, costs 120 (present worth). (f) Fixed cost Rs 2 lakh, price Rs 500, variable cost Rs 300 per unit.",req:"(a) Present worth; (b) annual payment; (c) capitalised cost; (d) SOYD years 1–2 and declining-balance rate; (e) B/C; (f) break-even.",assume:"End-of-year payments.",eq:"See theory",rows:[["(a)","10/1.08¹⁰","Rs 4.63 lakh"],["(b) CRF","0.1 × 1.1¹⁰/(1.1¹⁰ − 1)","0.1627 → Rs 8.14 lakh/year"],["(c)","100 + 5/0.08","Rs 162.5 lakh"],["(d) SOYD","9 × 5/15; 9 × 4/15","Rs 3.0, 2.4 lakh"],["(d) DB rate","1 − (1/10)<sup>1/5</sup>","36.9 % per year"],["(e)","150/120","1.25 ✓"],["(f)","200 000/(500 − 300)","1000 units"]],answer:"4.63 lakh; 8.14 lakh/year; 162.5 lakh; 3.0 and 2.4 lakh, 36.9 %; B/C 1.25; 1000 units.",meaning:"For the roofs: convert both to equivalent annual cost over their lives and choose the lower.",mistakes:"(c) forgetting the initial cost."}],
+{t:"Money across time",level:"main",given:"(a) Rs 10 lakh needed in 10 years at 8 %. (b) Rs 50 lakh loan for the hall at 10 % over 10 years. (c) A shrine costs Rs 100 lakh and Rs 5 lakh a year maintenance forever at 8 %. (d) Equipment Rs 10 lakh, salvage Rs 1 lakh, 5 years. (e) Benefits 150, costs 120 (present worth). (f) Fixed cost Rs 2 lakh, price Rs 500, variable cost Rs 300 per unit.",req:"(a) Present worth; (b) annual payment; (c) capitalised cost; (d) SOYD years 1–2 and declining-balance rate; (e) B/C; (f) break-even.",assume:"End-of-year payments.",eq:"(a) P = F/(1 + i)<sup>n</sup><br>(b) A = P i (1 + i)<sup>n</sup>/[(1 + i)<sup>n</sup> − 1]<br>(c) capitalised cost = P + A/i<br>(d) sum of years: D = (years left/sum of the years)(P − S)<br>declining balance: rate = 1 − (S/P)<sup>(1/n)</sup><br>(e) B/C = benefit/cost<br>(f) break-even: Q = F/(s − c)",rows:[["(a)","10/1.08¹⁰","Rs 4.63 lakh"],["(b) CRF","0.1 × 1.1¹⁰/(1.1¹⁰ − 1)","0.1627 → Rs 8.14 lakh/year"],["(c)","100 + 5/0.08","Rs 162.5 lakh"],["(d) SOYD","9 × 5/15; 9 × 4/15","Rs 3.0, 2.4 lakh"],["(d) DB rate","1 − (1/10)<sup>1/5</sup>","36.9 % per year"],["(e)","150/120","1.25 ✓"],["(f)","200 000/(500 − 300)","1000 units"]],answer:"4.63 lakh; 8.14 lakh/year; 162.5 lakh; 3.0 and 2.4 lakh, 36.9 %; B/C 1.25; 1000 units.",meaning:"For the roofs: convert both to equivalent annual cost over their lives and choose the lower.",mistakes:"(c) forgetting the initial cost."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Life-cycle cost comparison for public works; sensitivity to interest rate and life assumptions.</p>
 <p><span class="tag acad">Academic simplification</span>Constant interest rate and no inflation unless stated.</p></div>`,
@@ -77,13 +77,13 @@ practice:[
 {level:"pre",q:"The internal rate of return is the rate at which:",o:["Benefits are maximum","Present worth is zero","Costs are minimum","Depreciation is zero"],a:1,w:"Definition."},
 {level:"main",ar:true,q:"Assertion (A): A cheaper option can be more expensive over its life. Reason (R): Repeated replacement and maintenance costs, discounted, may exceed the higher first cost of a durable option.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Life-cycle cost."}],
 remember:["F = P(1 + i)^n; CRF = i(1 + i)^n/((1 + i)^n − 1); SFF = i/((1 + i)^n − 1).","Capitalised cost = P + A/i.","PW, AW, IRR, B/C, payback, break-even.","SL, DB (r = 1 − (S/C)^1/n), SOYD, sinking fund.","Replacement: compare equivalent annual costs."],
-formulas:[["Compound amount","F = P(1 + i)^n"],["Capital recovery","A = P i(1 + i)^n/[(1 + i)^n − 1]"],["Capitalised cost","P + A/i"],["SOYD","Dt = (C − S)(n − t + 1)/[n(n + 1)/2]"]],
-sources:["PW · CPM · Engineering Economy 01–04 (class notes)","Numbers in qa/act14_checks.py"]
+formulas:[["Compound amount","F = P(1 + i)^n"],["Capital recovery","A = P i(1 + i)^n/[(1 + i)^n − 1]"],["Capitalised cost","P + A/i"],["SOYD","D_t = (C − S)(n − t + 1)/[n(n + 1)/2]"]],
+sources:["PW; CPM; Engineering Economy 01–04 (class notes)","Numbers in qa/act14_checks.py"]
 });
 
 NAGAR.q(14,{
 t:"Whose fields does the link road cross?",short:"Land acquisition",
-sub:"Need and process · the governing law (named) · social impact assessment · compensation · rehabilitation and resettlement · ethics of displacement",
+sub:"Need and process; the governing law (named); social impact assessment; compensation; rehabilitation and resettlement; ethics of displacement",
 builds:`<a href="#act13-q1">13.1 Alignment</a>`,leads:`15 Ethics`,
 walk:{place:"Fields along the link road",sk:"ghat",why:["poor planning"],sees:"Along the planned link road's new raised alignment (13.1), survey pegs stand in three families' fields. Years ago, another road took land here without consultation; the families still remember."},
 talk:[
@@ -123,7 +123,7 @@ sources:["No PW source; statute named only (text not on disk)"]
 
 NAGAR.q(14,{
 t:"Why did the scaffold give way?",short:"Labour safety and welfare",
-sub:"Hazards on construction sites · safety management and PPE · scaffolding, excavation, electrical and machinery safety · demolition safety (IS 4130) · welfare · accident investigation",
+sub:"Hazards on construction sites; safety management and PPE; scaffolding, excavation, electrical and machinery safety; demolition safety (IS 4130); welfare; accident investigation",
 builds:`<a href="#act14-q1">14.1 Temporary works</a>`,leads:`<a href="#act14-q11">14.11 Design and safety</a>`,
 walk:{place:"The hall's east wall",sk:"scaffold",why:["poor engineering","corruption"],sees:"Beside the hall's east wall, a bamboo scaffold lies collapsed, its lashings rotten, its base on loose fill. A mason fell three metres; there was no guardrail, no helmet, and no one had inspected the scaffold since it was put up."},
 talk:[
@@ -150,7 +150,7 @@ apply:`<div class="apply">
 <p><span class="tag mand">Code requires</span>IS 4130:1991 for demolition (quoted below); building and other construction workers' legislation (named only).</p>
 <p><span class="tag rec">Good practice</span>Daily toolbox talks; permit-to-work for high-risk tasks; scaffold tags; competent supervisors with authority to stop work.</p>
 <p><span class="tag acad">Academic simplification</span>Thin PW coverage; principles from safety management practice.</p></div>`,
-code:[{cite:"IS 4130:1991 · cl. 4.1, 4.2 (text on disk)",kind:"mandatory",text:`<p>4.1: "On every demolition job, danger signs shall be conspicuously posted all around the structure and all doors and openings giving access to the structure shall be kept barricaded or manned except during the actual passage of workmen or equipment. However, provision shall be made for at least two independent exits for escape of workmen during any emergency." 4.2: "During nights, red lights shall be placed on or about all the barricades."</p>`}],
+code:[{cite:"IS 4130:1991, cl. 4.1, 4.2 (text on disk)",kind:"mandatory",text:`<p>4.1: "On every demolition job, danger signs shall be conspicuously posted all around the structure and all doors and openings giving access to the structure shall be kept barricaded or manned except during the actual passage of workmen or equipment. However, provision shall be made for at least two independent exits for escape of workmen during any emergency." 4.2: "During nights, red lights shall be placed on or about all the barricades."</p>`}],
 stops:`The scaffold did not "let go"; its lashings and base failed under load because neither was designed nor inspected.`,
 practice:[
 {level:"basic",q:"The last line of defence in the hierarchy of controls:",o:["Elimination","Engineering controls","PPE","Substitution"],a:2,w:"After other measures."},
@@ -161,12 +161,12 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Near misses should be reported and investigated. Reason (R): They reveal hazards before they cause injury.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Heinrich's pyramid."}],
 remember:["Hierarchy: eliminate → substitute → engineer → administer → PPE.","Falls: guardrails, toe boards, harnesses, nets.","Excavations: shore or batter; spoil back from edges.","IS 4130: barricades, signs, two exits, top-down.","Welfare and accident investigation."],
 formulas:[],
-sources:["PW · Design, Drawing and Safety · Safety 01–03 (class notes)","IS 4130:1991 (text on disk)"]
+sources:["PW; Design, Drawing and Safety; Safety 01–03 (class notes)","IS 4130:1991 (text on disk)"]
 });
 
 NAGAR.q(14,{
 t:"How does an idea become a drawing a mason can build?",short:"Design, drawing and safety principles",
-sub:"The engineering design process · drawing conventions, scales, projections (orthographic, isometric), sections, development of surfaces · CAD and BIM · safety by design",
+sub:"The engineering design process; drawing conventions, scales, projections (orthographic, isometric), sections, development of surfaces; CAD and BIM; safety by design",
 builds:`<a href="#act2-q6">2.6 Maps</a>`,leads:`<a href="#act14-q12">14.12</a>`,
 walk:{place:"The hall's drawing set",sk:"map",why:["poor engineering"],sees:"The hall's original drawings were a single plan with no sections, no dimensions to the steel, and two contradictory elevations. Each mason built from a different sheet."},
 talk:[
@@ -199,13 +199,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Hazards are best removed at the design stage. Reason (R): Changes on paper cost far less than changes on site and can eliminate the hazard entirely.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Safety in design."}],
 remember:["Design: need → concept → analysis → detail → document → review.","First-angle: top view below front.","Isometric 0.816.","Development of surfaces.","CAD/BIM; safety in design."],
 formulas:[],
-sources:["PW · Design, Drawing and Safety · Engineering Design 01–02 (class notes)"]
+sources:["PW; Design, Drawing and Safety; Engineering Design 01–02 (class notes)"]
 });
 
 NAGAR.q(14,{
 t:"How do we finish the hall, on time and honestly?",short:"Project management",
-sub:"Project phases · scope, time, cost, quality, risk and procurement management · stakeholders · financing · earned value",
-builds:`<a href="#act14-q2">14.2</a> · <a href="#act14-q8">14.8</a>`,leads:`15 Citizenship`,
+sub:"Project phases; scope, time, cost, quality, risk and procurement management; stakeholders; financing; earned value",
+builds:`<a href="#act14-q2">14.2</a>, <a href="#act14-q8">14.8</a>`,leads:`15 Citizenship`,
 walk:{place:"The finished hall",sk:"hospital",why:["poor planning"],sees:"The hall, at last, has its roof. On the office wall hang the network, the cost curve, the quality charts and the safety register: the first project in Tripura that kept them all."},
 talk:[
 ["n","The hall's office: charts on every wall."],
@@ -218,12 +218,12 @@ voice:{who:"The finished hall speaks",text:`<p>I took twice as long as I should 
 theory:`<h4>Knowledge areas</h4>
 <p>Integration, scope (WBS), schedule (networks, 14.2), cost (estimates, budgets), quality (14.7), resources, communications, risk (identify, analyse, respond: avoid, transfer, mitigate, accept), procurement (14.6), stakeholders. Phases: initiating, planning, executing, monitoring and controlling, closing.</p>
 <h4>Earned value</h4>
-<div class="eq">SV = EV − PV; CV = EV − AC; SPI = EV/PV; CPI = EV/AC; EAC = BAC/CPI (if trends continue)</div>
+<div class="eq">SV = EV − PV<br>CV = EV − AC<br>SPI = EV/PV<br>CPI = EV/AC<br>EAC = BAC/CPI (if trends continue)</div>
 <h4>Financing</h4>
 <p>Budgetary support, loans, bonds, public–private partnerships (14.6), viability gap funding; project appraisal (14.8).</p>
 <p class="trap"><b>Exam traps.</b> SPI or CPI below 1 means behind schedule or over budget. EV is the budgeted cost of work performed, not the amount spent.</p>`,
 solved:[
-{t:"The hall's earned value at month 6",level:"main",given:"Budget at completion BAC = Rs 100 lakh; planned value at month 6 PV = 50; earned value EV = 40; actual cost AC = 45.",req:"SPI, CPI, estimate at completion.",assume:"Current cost performance continues.",eq:"SPI = EV/PV; CPI = EV/AC; EAC = BAC/CPI",rows:[["SPI","40/50","0.80 (behind schedule)"],["CPI","40/45","0.89 (over budget)"],["EAC","100/0.889","Rs 112.5 lakh"]],answer:"20 % behind schedule, 11 % over budget; heading for Rs 112.5 lakh unless corrected.",meaning:"Found at month 6, this can still be fixed; found at the end, it is history.",mistakes:"Comparing AC with PV directly."}],
+{t:"The hall's earned value at month 6",level:"main",given:"Budget at completion BAC = Rs 100 lakh; planned value at month 6 PV = 50; earned value EV = 40; actual cost AC = 45.",req:"SPI, CPI, estimate at completion.",assume:"Current cost performance continues.",eq:"SPI = EV/PV<br>CPI = EV/AC<br>EAC = BAC/CPI",rows:[["SPI","40/50","0.80 (behind schedule)"],["CPI","40/45","0.89 (over budget)"],["EAC","100/0.889","Rs 112.5 lakh"]],answer:"20 % behind schedule, 11 % over budget; heading for Rs 112.5 lakh unless corrected.",meaning:"Found at month 6, this can still be fixed; found at the end, it is history.",mistakes:"Comparing AC with PV directly."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Monthly earned-value reports; risk registers; stakeholder communication; lessons-learned at closure.</p>
 <p><span class="tag acad">Academic simplification</span>Assumes reliable measurement of percent complete.</p></div>`,
@@ -240,5 +240,5 @@ remember:["Phases: initiate, plan, execute, monitor & control, close.","Knowledg
 formulas:[["SPI","EV/PV"],["CPI","EV/AC"],["EAC","BAC/CPI"]],
 relief:"The hall stands finished: its site was laid out, its network kept, its cubes charted, its bills measured, its scaffold railed, its contract honest, its land fairly taken. On opening day, without a word, the mason who fell walks in on his own feet, looks up at the roof he helped build, and sits in the front row.",
 blessing:"Kubera, keeper of wealth, and Gaṇeśa, remover of obstacles: what is honestly accounted is completed.",
-sources:["PW · Project Management (GS) (class notes, practice sheet)","Numbers in qa/act14_checks.py"]
+sources:["PW; Project Management (GS) (class notes, practice sheet)","Numbers in qa/act14_checks.py"]
 });

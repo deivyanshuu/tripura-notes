@@ -40,7 +40,7 @@ NAGAR.lesson(4,1,[
 ["d",`The town needs bricks for a path of 10 m². How many is that?`],
 ["v",`A standard brick is 190 × 90 × 90 mm. Laid flat with mortar joints of 12 mm between them, each one covers 0.212 × 0.112 m, taking the older size of 200 × 100.`],
 ["b",`bricks = 10 m²/area of one with its joint = 10/(0.212 × 0.112) = 421 bricks, and with 1 % for breakage about 425`],
-["b",`in a wall: 1 m³ needs 1/(0.2 × 0.1 × 0.1) = 500 bricks, and if a fifth is mortar 0.8/(0.19 × 0.09 × 0.09) = 520`],
+["b",`in a wall: 1 m³ needs 1/(0.2 × 0.1 × 0.1) = 500 bricks, and if a fifth is mortar, 0.8 m³ is real brick: 0.8/(0.19 × 0.09 × 0.09) = 520`],
 ["v",`The hollow on the top is called the frog, 10 × 4 × 1 cm. The mortar fills it and holds the next brick. So lay it upwards.`],
 ["h",`And stone?`],
 ["v",`Choose it by its job. For steps, use granite, because feet wear it down very slowly. For a carved front, choose a fine sandstone or marble. Laterite is soft when it's cut and gets harder in the air, so it suits simple walls. And always lay a stone the way it lay in the ground, with its layers flat.`],
@@ -79,11 +79,12 @@ NAGAR.lesson(4,2,[
 ["d",`As an engineer I buy a bag. Do I need to know what's in it?`],
 ["v",`You do, because each of them does something different, and by changing their shares you get cement for different jobs.`],
 ["g",FIG.bogue,`Strength–age curves of the Bogue compounds. How fast each compound gives strength.`],
+["v",`These are strength–age curves. The age in days runs sideways and the strength upwards. C₃S gives the early strength, C₂S the late one.`],
 ["v",`C₃S works fast. It gives nearly all the strength of the first weeks, and much heat. C₂S is slow and gives strength over months. C₃A reacts almost at once, with a lot of heat, and later it can be attacked by sulphates. C₄AF does very little.`],
 ["t",`<table><caption>The four compounds</caption><thead><tr><th>Name</th><th>Share</th><th>Heat</th><th>Gives</th></tr></thead><tbody><tr><td>C₃S, alite</td><td>25 to 50 %</td><td>500 J/g</td><td>strength in the first weeks</td></tr><tr><td>C₂S, belite</td><td>25 to 40 %</td><td>260 J/g</td><td>strength after months, stands chemicals better</td></tr><tr><td>C₃A, celite</td><td>5 to 11 %</td><td>865 J/g</td><td>sets first, weak against sulphates</td></tr><tr><td>C₄AF, felite</td><td>8 to 14 %</td><td>420 J/g</td><td>little strength</td></tr></tbody></table>`],
 ["t",`<table><caption>What's in the powder</caption><thead><tr><th>Part</th><th>Share</th><th>If there's too much</th></tr></thead><tbody><tr><td>Lime CaO</td><td>60 to 65 %</td><td>swells later</td></tr><tr><td>Silica</td><td>17 to 25 %</td><td>sets slowly</td></tr><tr><td>Alumina</td><td>3 to 8 %</td><td>sets fast, weaker</td></tr><tr><td>Iron oxide</td><td>0.5 to 6 %</td><td>gives the grey</td></tr><tr><td>Magnesia</td><td>0.5 to 4 %, never above 6</td><td>swells after years</td></tr><tr><td>Alkalis</td><td>0.5 to 1 %</td><td>white powder, swelling stones</td></tr><tr><td>Sulphur SO₃</td><td>1 to 2 %</td><td>swells</td></tr></tbody></table>`],
-["b",`alkalis together: Na₂O + 0.658 K₂O
-1.0 % and 0.5 %: 1.33 %`],
+["b",`alkalis together: Na₂O + 0.658 K₂O, where 0.658 = 62/94.2 turns K₂O into the same number of molecules of Na₂O
+1.0 % and 0.5 %: 1.0 + 0.658 × 0.5 = 1.33 %`],
 ["b",`2 C₃S + 6 H → C₃S₂H₃ + 3 Ca(OH)₂
 2 C₂S + 4 H → C₃S₂H₃ + Ca(OH)₂`],
 ["v",`You see that C₂S gives more jelly and less of the lime that washes out. That's why old concrete goes on getting better.`],
@@ -144,20 +145,21 @@ NAGAR.lesson(4,3,[
 ["d",`Less? I would have thought that the water fills the gaps!`],
 ["v",`With a lot of water, yes. But with a little, each grain gets a thin film of water, and the films push the grains apart. The heap grows. This is called bulking.`],
 ["g",FIG.bulking,`Bulking curve of sand. Damp sand takes up more room than dry sand or fully wet sand.`],
+["v",`This is the bulking curve. The moisture runs sideways, the increase in volume upwards. The peak lies at about 4 to 6 % of water.`],
 ["v",`At about 5 % moisture, sand can take up 25 % more room. If the mix needs 0.5 m³ of dry sand, you need this much of the damp sand:`],
-["b",`0.5 × 1.25 = 0.625 m³`],
+["b",`damp volume = dry volume × (1 + bulking) = 0.5 × 1.25 = 0.625 m³`],
 ["d",`And the workers took 0.5 m³. So they put in only 0.4 m³ of real sand, and the mix was too rich in cement and short of filling.`],
 ["v",`And short of sand means gaps between the stones, and that's what you see in those columns: honeycombing. Weigh your sand, and the problem disappears. If you can't, measure the bulking every morning.`],
 ["p",`a4-honeycomb`,`Honeycombing: gaps between the stones that the mortar didn't fill.`],
 ["h",`Which sizes should the sand have?`],
 ["v",`A mixture, as with soil. The small grains fill the gaps between the large ones, so less cement paste is needed. To describe it with one number, shake the sand through six standard sieves and add up the percentages that stay on them and above.`],
-["b",`FM = (2 + 10 + 28 + 55 + 80 + 96)/100 = 2.71`],
+["b",`FM = sum of the percentages kept/100 = (2 + 10 + 28 + 55 + 80 + 96)/100 = 2.71`],
 ["d",`And what does 2.71 tell me?`],
 ["v",`It's called the fineness modulus. The larger it is, the coarser the sand. Fine sand has about 2.2 to 2.6, medium 2.6 to 2.9, and coarse 2.9 to 3.2. Very fine sand needs more water, and more water makes concrete weaker.`],
 ["d",`Can I mix two bad sands and get a good one?`],
 ["v",`Yes, that's often done. Say the stone has a fineness modulus of 7.82, the sand 2.78, and you want 6.14.`],
 ["s",`bulk`,`Our sand with more and more water. Then stones of one size, and stones with sand in the gaps.`],
-["b",`sand/stone = (7.82 − 6.14)/(6.14 − 2.78) = 1.68/3.36 = 0.5`],
+["b",`sand/stone = (FM of the stone − FM wanted)/(FM wanted − FM of the sand) = (7.82 − 6.14)/(6.14 − 2.78) = 1.68/3.36 = 0.5`],
 ["v",`The number also tells you the average size. Count the sieves from the finest, 150 micron. A mix with 6.4 lies between the sixth and the seventh, so between 4.75 and 10 mm.`],
 ["v",`And the finer the sand, the more it bulks. Damp coarse sand takes up 10 to 15 % more room, fine sand up to 40 %.`],
 ["d",`So one part of sand for two parts of stone.`],
@@ -195,13 +197,17 @@ NAGAR.lesson(4,4,[
 ["d",`And these people used 0.6 or more. What happens to the rest?`],
 ["v",`It doesn't react with anything. It stays between the grains, and later it dries out. Each drop leaves a tiny hole. The more holes, the weaker the concrete. Duff Abrams showed this in 1918.`],
 ["g",FIG.abrams,`Abrams' law (strength–water/cement ratio curve). Strength falls as the water–cement ratio rises. This curve is an example; every cement has its own.`],
-["b",`w/c = 0.5: 37.8 N/mm²
-w/c = 0.6: 31.1 N/mm²`],
+["v",`This is Abrams' curve. The water–cement ratio runs sideways, the strength upwards.`],
+["b",`Abrams: S = A/B^(w/c), A and B come from tests with your cement
+this curve has A = 100 N/mm² and B = 7
+w/c = 0.5: 100/7^0.5 = 37.8 N/mm²
+w/c = 0.6: 100/7^0.6 = 31.1 N/mm²`],
 ["v",`T. C. Powers looked closer. What counts is how much of the space is filled with the jelly:`],
-["b",`x = 0.657 C/(0.319 C + W₀)
-strength about 240 x³`],
-["b",`500 g cement, 300 g water: x = 328.5/459.5 = 0.715
-240 × 0.365 = 88 N/mm², if all the cement has reacted`],
+["b",`x = volume of jelly/(volume of the cement + water) = 0.657 C/(0.319 C + W₀)
+C cement in g, W₀ water in g, 1 g of cement fills 0.319 cm³ and becomes 2.06 times as much jelly: 0.657 cm³
+strength about 240 x³, where 240 N/mm² would be the jelly without any gaps (Powers)`],
+["b",`500 g cement, 300 g water: x = 0.657 × 500/(0.319 × 500 + 300) = 328.5/459.5 = 0.715
+240 × 0.715³ = 240 × 0.365 = 88 N/mm², if all the cement has reacted`],
 ["v",`And it needs time and warmth. Multiply the two, counted from −11 °C, and you have the maturity. 28 days at 18 °C:`],
 ["b",`maturity = hours × (temperature + 11) = 28 × 24 × (18 + 11) = 19 488 °C·h`],
 ["d",`One tenth more water, and 18 % of the strength is gone. And nobody can see it from outside.`],
@@ -214,7 +220,7 @@ strength about 240 x³`],
 ["v",`The cone is 10 cm wide at the top and 20 at the bottom. If the concrete just sinks, that's a true slump. If one half slides off, there's too little sand. If it collapses, there's too much water.`],
 ["t",`<table><caption>Four ways to measure how easy it is to place</caption><thead><tr><th>How easy</th><th>Slump</th><th>Compacting factor</th><th>Vee-Bee</th><th>For</th></tr></thead><tbody><tr><td>Very stiff</td><td>0 to 25 mm</td><td>0.78</td><td>10 to 5 s</td><td>roads, with machines</td></tr><tr><td>Stiff</td><td>25 to 75 mm</td><td>0.85</td><td>5 to 3 s</td><td>foundations with little steel</td></tr><tr><td>Medium</td><td>50 to 100 mm</td><td>0.92</td><td>3 to 0 s</td><td>beams and slabs</td></tr><tr><td>Soft</td><td>100 to 150 mm</td><td>0.95</td><td>–</td><td>much steel, pumping</td></tr></tbody></table>`],
 ["v",`For the compacting factor, let the concrete fall from two funnels into a cylinder and weigh it. Then divide by the weight when it's fully pressed. For Vee-Bee, you shake the cone and count the seconds until it's flat. For very soft concrete you measure how far it spreads.`],
-["b",`flow = (width − 25)/25 × 100, in cm`],
+["b",`flow in % = (width − 25)/25 × 100, where 25 cm is the width at the start`],
 ["v",`For a road you need very little, about 25 mm. For a normal slab 75 to 100, and for a column full of steel 100 to 150. It takes five minutes, and you should do it with every truck.`],
 ["d",`So if the third truck suddenly gives 180, I know someone has added water.`],
 ["s",`slump`,`Three things to try: the slump test, the pores that extra water leaves, and curing. The slump values are examples.`],
@@ -231,20 +237,24 @@ strength about 240 x³`],
 ["v",`Cast it in the evening. Cover it with plastic sheets at once. And as soon as it could be touched, cover it with wet cloth or a layer of water. The first hours are the most important, because then it's still too weak to resist.`],
 ["h",`Does concrete keep moving after it's hard?`],
 ["v",`In three ways. Under load it gets shorter at once, like everything else. How much depends on its modulus of elasticity.`],
-["b",`Ec = 5000 √fck = 5000 × √25 = 25 000 N/mm²`],
+["b",`E_c = 5000 √f_ck, both in N/mm² (IS 456, cl. 6.2.3.1)
+M25: 5000 × √25 = 25 000 N/mm²`],
 ["h",`And how strong is it in pulling?`],
 ["g",FIG.conctests44,`Two tests for the pull: bend a beam, or split a cylinder.`],
 ["b",`bending: f = P L/(b d²) if it breaks within the middle third or not far from it
 3 P a/(b d²) if the crack is a = 170 to 200 mm from the support
 below that, throw the result away`],
 ["b",`splitting: f = 2P/(π D L)
-100 kN on 150 × 300 mm: 1.41 N/mm²`],
-["b",`IS 456: f_cr = 0.7 √fck = 3.5 N/mm² for M25`],
+100 kN on a cylinder of 150 × 300 mm: 2 × 100 000/(π × 150 × 300) = 1.41 N/mm²`],
+["b",`IS 456, cl. 6.2.2: f_cr = 0.7 √f_ck
+M25: 0.7 × √25 = 3.5 N/mm²`],
 ["v",`Pulled straight it's weakest, then splitting, then bending, and by far the strongest is pressing. And a cube gives more than a cylinder, because the steel plates hold it at both ends, and in a cube that reaches everywhere.`],
 ["b",`cylinder = 0.8 × cube
 test cubes 150 mm, three for a sample, 140 kg/cm² each minute`],
 ["v",`If the load stays, it keeps getting shorter slowly, for years. This is called creep. Loaded at 28 days, creep adds 1.6 times the first shortening.`],
-["b",`creep strain = 1.6 × 8/25 000 = 0.00051`],
+["b",`creep strain = creep coefficient × stress/E_c
+loaded after 28 days the coefficient is 1.6 (IS 456, cl. 6.2.5.1)
+at 8 N/mm²: 1.6 × 8/25 000 = 0.00051`],
 ["d",`So a beam that bends by 5 mm when the props are removed could bend by 13 mm in the end.`],
 ["v",`Roughly, yes. And if you remove the props too early, it creeps much more. The third movement is drying shrinkage. It goes on for months, even without a load. That's why long walls and floors need joints.`],
 ["d",`You used one value for Young's modulus. But the curve of concrete is bent. Where do you take the slope?`],
@@ -289,6 +299,7 @@ NAGAR.lesson(4,5,[
 ["h",`How high do I have to aim?`],
 ["v",`No two batches are the same. The sand is a bit wetter, or the mixing is shorter. If you plot many results, they form a bell shape around the average.`],
 ["g",FIG.bell,`Normal distribution curve (Gaussian curve). To have only 5 % of the cubes below 25, the average must be 31.6.`],
+["v",`This is the normal distribution curve. The strength runs sideways, and the height tells how often it comes. The middle is the average. f_ck lies 1.65 s below it.`],
 ["v",`The code accepts that 5 % of the results fall below fck. For a bell curve, that point lies 1.65 standard deviations below the average.`],
 ["b",`target = fck + 1.65 s = 25 + 1.65 × 4 = 31.6 N/mm²`],
 ["d",`s tells how much the results scatter. If my work is more careful, s is smaller, and I can aim lower. So good control saves cement!`],
@@ -299,29 +310,40 @@ NAGAR.lesson(4,5,[
 ["v",`Yes. Near the sea it's often the other way round. There, durability decides, and the concrete becomes stronger than you need.`],
 ["h",`How much of everything?`],
 ["v",`First the water. For stone of 20 mm and a slump of 100 mm, 186 kg for a cubic metre is usual. Then the cement follows.`],
-["b",`cement = 186/0.45 = 413 kg`],
+["b",`cement = water/(w/c) = 186/0.45 = 413 kg`],
 ["v",`Check it against the least amount for durability, 300 kg. It's more, so it's fine.`],
 ["d",`Now I need the sand and the stone. How do I know how much fits in?`],
 ["v",`Think of one cubic metre as a box. Put in the air that always stays, about 1 %. Put in the cement and the water. What's left must be sand and stone. The weight divided by the density gives the room that something takes.`],
-["b",`aggregate = 1 − air − cement/3150 − water/1000 = 1 − 0.01 − 413/3150 − 186/1000 = 0.673 m³`],
+["b",`densities in kg/m³: cement 3150, water 1000
+aggregate = 1 − air − cement/3150 − water/1000 = 1 − 0.01 − 413/3150 − 186/1000 = 0.673 m³`],
 ["g",FIG.mixbox,`One cubic metre of the mix by volume.`],
 ["v",`Let 35 % of this be sand and the rest stone.`],
-["b",`sand = 0.673 × 0.35 × 2600 = 612 kg
+["b",`weight = volume × share × density, sand 2600 and stone 2700 kg/m³
+sand = 0.673 × 0.35 × 2600 = 612 kg
 stone = 0.673 × 0.65 × 2700 = 1181 kg`],
 ["d",`So for each kg of cement, 1.48 kg of sand and 2.86 kg of stone.`],
 ["s",`cubes`,`200 cube results falling into place around our target. And our mix, filling one cubic metre.`],
 ["v",`And 0.45 kg of water. But don't use it yet. This is a good guess, not a result. Make a trial mix, check the slump, cast cubes, and change it if you need to.`],
+["d",`On the site nobody weighs a cubic metre. They open one bag.`],
+["b",`for a bag of 50 kg: sand 50 × 1.48 = 74 kg
+stone 50 × 2.86 = 143 kg
+water 50 × 0.45 = 22.5 kg`],
 ["h",`And a stronger one, near the sea?`],
 ["v",`M40, severe exposure, 20 mm stone, slump 100 mm, coarse sand of zone I, with a plasticiser:`],
-["b",`target: the larger of 40 + 1.65 × 5 = 48.25 and 40 + 6.5 = 46.5
-w/c = 0.40, allowed 0.45`],
-["b",`water: 186 for a slump of 50 mm, 3 % more for each 25 mm: 197
-14 % less with the plasticiser: 170 kg`],
-["b",`cement 170/0.40 = 425 kg, at least 320
+["b",`target: the larger of f_ck + 1.65 s = 40 + 1.65 × 5 = 48.25 and f_ck + X = 40 + 6.5 = 46.5 N/mm²
+s = 5 and X = 6.5 for M40 are from the tables of IS 10262
+48.25 is larger, so it counts
+w/c = 0.40 from the curve for this strength, durability allows 0.45, so 0.40`],
+["b",`water: 186 for a slump of 50 mm, 3 % more for each 25 mm: 186 × 1.06 = 197
+14 % less with the plasticiser: 197 × 0.86 = 170 kg`],
+["b",`cement = water/(w/c) = 170/0.40 = 425 kg, at least 320
 plasticiser 1 % = 4.25 kg`],
-["b",`share of the stone 0.60 for w/c 0.5, 0.01 more for each 0.05 less: 0.62`],
-["b",`1 − 0.015 − 425/3150 − 0.170 − 4.25/1145 = 0.676 m³`],
-["b",`stone 0.676 × 0.62 × 2740 = 1149 kg
+["b",`share of the stone 0.60 for w/c 0.5, 0.01 more for each 0.05 less
+w/c = 0.40 is 2 × 0.05 less: 0.60 + 2 × 0.01 = 0.62`],
+["b",`sand and stone = 1 m³ − air 1.5 % − cement − water − plasticiser (1145 kg/m³)
+1 − 0.015 − 425/3150 − 0.170 − 4.25/1145 = 0.676 m³`],
+["b",`both weigh 2740 kg/m³
+stone 0.676 × 0.62 × 2740 = 1149 kg
 sand 0.676 × 0.38 × 2740 = 704 kg
 cement : sand : stone : water = 1 : 1.66 : 2.70 : 0.40`],
 ["t",`<table><caption>How rough is the place? (IS 456, with steel)</caption><thead><tr><th>Exposure</th><th>Example</th><th>w/c at most</th><th>Cement at least</th><th>Grade</th></tr></thead><tbody><tr><td>Mild</td><td>dry inside</td><td>0.55</td><td>300 kg</td><td>M20</td></tr><tr><td>Moderate</td><td>always under water, normal soil</td><td>0.50</td><td>300 kg</td><td>M25</td></tr><tr><td>Severe</td><td>wet and dry, coast, in sea water</td><td>0.45</td><td>320 kg</td><td>M30</td></tr><tr><td>Very severe</td><td>sea spray, bad ground water</td><td>0.45</td><td>340 kg</td><td>M35</td></tr><tr><td>Extreme</td><td>between the tides, chemicals</td><td>0.40</td><td>360 kg</td><td>M40</td></tr></tbody></table>`],
@@ -436,8 +458,9 @@ NAGAR.lesson(4,7,[
 ["t",`<table><caption>Faults in wood</caption><thead><tr><th>You see</th><th>Name</th></tr></thead><tbody><tr><td>Cracks along the rings</td><td>cup shake, all the way round: ring shake</td></tr><tr><td>Cracks wide in the middle</td><td>heart shake</td></tr><tr><td>Cracks wide at the bark</td><td>star shake</td></tr><tr><td>A hard dark spot where a branch was</td><td>knot</td></tr><tr><td>Fibres that turn like a rope</td><td>twisted by the wind</td></tr><tr><td>Swelling where a branch was cut badly</td><td>rind gall</td></tr><tr><td>Crushed fibres</td><td>upset</td></tr><tr><td>Red or yellow stain near the middle</td><td>foxiness</td></tr><tr><td>Curved along, or across</td><td>bow, or cup</td></tr></tbody></table>`],
 ["d",`The carpenter says that wood must "rest" before you use it. Is that superstition?`],
 ["v",`No, it's experience. A fresh tree can hold its own weight in water. We measure it against the dry weight, as we did with soil.`],
-["b",`moisture = (120 − 100)/100 = 0.20 = 20 %`],
+["b",`moisture = (wet − dry)/dry = (120 − 100)/100 = 0.20 = 20 %`],
 ["g",FIG.woodmc,`Shrinkage curve of timber, with the fibre saturation point. What happens to wood as it dries.`],
+["v",`This is the shrinkage curve of timber. The moisture runs sideways and the size upwards. The corner, at about 28 %, is the fibre saturation point.`],
 ["v",`First the water in the hollow cells leaves. Nothing changes in size. Below about 25 to 30 %, the water in the cell walls starts to leave, and now the wood shrinks and becomes stronger. That point is called the fibre saturation point.`],
 ["d",`So if I make a door from wood with 20 % moisture, it will go on shrinking in my house.`],
 ["v",`Yes. In a dry room, wood settles at about 10 to 12 %. So dry it to that first, and then cut it. This is called seasoning. In the open air under a roof it takes months. In a warm chamber with controlled air it takes a week or two.`],
@@ -498,6 +521,7 @@ NAGAR.lesson(4,8,[
 ["h",`What do the marks on a bar mean?`],
 ["v",`Fe500 means that it begins to yield at 500 N/mm². Every good bar has its maker and its grade rolled into it, about once every metre. And with every load there's a certificate from the mill.`],
 ["g",FIG.steelgrades,`Stress–strain curves of steel. How the bars behave when they are pulled. The strong ones stretch less before they break.`],
+["v",`These are stress–strain curves. The strain ε runs sideways and the stress σ upwards. The first slope is the same for all: it's E.`],
 ["d",`The higher the grade, the less steel I need. Why not always take the strongest?`],
 ["v",`Because it stretches less before it breaks. In an earthquake you want steel that stretches and gives a warning. So there are bars marked D, for ductile, such as Fe500D. And with high-strength steel the cracks in the concrete are wider, because the steel is stretched more.`],
 ["d",`What does TMT mean? It's painted on every shop.`],
@@ -507,7 +531,8 @@ NAGAR.lesson(4,8,[
 ["h",`What do I do with the bars in the yard?`],
 ["d",`They've been paid for. Can we still use them?`],
 ["v",`Brush off the loose rust, and measure and weigh them. A 12 mm bar should weigh 0.888 kg a metre. If it's more than a few per cent less, too much has gone. Then send a few pieces to be pulled in a machine. If the results are good, use them. If they aren't, they go back.`],
-["b",`weight in kg per metre = d²/162 = 144/162 = 0.889`],
+["b",`weight of 1 m = area × density = (π d²/4) mm² × 7850 kg/m³ = d²/162 in kg, with d in mm
+12 mm bar: 144/162 = 0.889 kg`],
 ["d",`That's a useful formula. I can check a bar with a tape and a scale.`],
 ["v",`And store the next ones on blocks, under a cover, sorted by size.`],
 ["h",`What other metals do we use?`],
@@ -602,7 +627,8 @@ cuts at 1, ½, ∞: (1 2 0)`],
 ["v",`Yes, millions of them. They're called dislocations, places where the layers don't quite fit. When you pull, they move through the crystal, one row of atoms after another. A metal in which they move easily is ductile. It bends.`],
 ["v",`There are two kinds. An edge dislocation is a half layer that ends in the middle. It moves the way the crystal slides, at right angles to its own line. A screw dislocation is like a spiral staircase. The step by which the crystal shifts is called the Burgers vector. For the edge it's at right angles to the line, for the screw it's along it.`],
 ["b",`energy of a dislocation for each metre = G b²/2`],
-["b",`from class, iron: b = (√3/2) × 2.87 = 2.486 × 10⁻¹⁰ m, G = 80.2 × 10⁹ N/m²: 2.48 × 10⁻⁹ J/m`],
+["b",`from class, iron, BCC with a = 2.87 × 10⁻¹⁰ m: b = half the diagonal of the cube = (√3/2) × 2.87 = 2.486 × 10⁻¹⁰ m
+G = 80.2 × 10⁹ N/m²: 80.2 × 10⁹ × (2.486 × 10⁻¹⁰)²/2 = 2.48 × 10⁻⁹ J/m`],
 ["t",`<table><caption>Faults in a crystal</caption><thead><tr><th>Kind</th><th>Examples</th></tr></thead><tbody><tr><td>Point</td><td>a missing atom (vacancy), a foreign one in its place, a small one squeezed in between. In salts: a missing pair (Schottky), an atom moved to a wrong place (Frenkel)</td></tr><tr><td>Line</td><td>dislocations</td></tr><tr><td>Surface</td><td>borders between grains, mirror layers (twins), a wrong layer (stacking fault)</td></tr></tbody></table>`],
 ["v",`A plane with a direction in it is a slip system. FCC has 12 easy ones, so it bends in any direction. HCP has only 3, so zinc is rather brittle.`],
 ["d",`So a perfect metal without faults would be much harder to bend?`],
@@ -612,6 +638,7 @@ cuts at 1, ½, ∞: (1 2 0)`],
 ["d",`Cold? The temperature changes how steel breaks?`],
 ["v",`In BCC metals it does. Below a certain temperature, the same steel that bends in summer breaks in winter. Ships have broken in two for this reason. The Charpy test finds that temperature. A hammer swings against a notched piece, and you see how much energy it takes to break it.`],
 ["g",FIG.charpy,`Charpy impact transition curve. The energy needed to break a steel bar at different temperatures. This is a typical shape, not data for one steel.`],
+["v",`This is the impact transition curve. The temperature runs sideways, the energy to break the bar upwards. Where it falls steeply lies the transition temperature. Below it, steel is brittle.`],
 ["d",`And aluminium?`],
 ["v",`FCC metals have more directions in which the layers can slide, so they stay tough in the cold. That's why tanks for liquid gas are made of them.`],
 ["t",`<table><caption>Three ways to break</caption><thead><tr><th>Way</th><th>What you see</th></tr></thead><tbody><tr><td>Ductile</td><td>it gets thin, then breaks like a cup and a cone, dull</td></tr><tr><td>Brittle</td><td>flat and glittering, along planes, no warning</td></tr><tr><td>Fatigue</td><td>lines like on a shell, where the crack grew a little with each load</td></tr></tbody></table>`],
@@ -641,6 +668,7 @@ for the ears: (R₀ − 2 R₄₅ + R₉₀)/2`],
 ["d",`But a good chisel is hard and doesn't break.`],
 ["v",`That's why the smith warms it up again, until it's straw-coloured. A little carbon comes out, and it becomes tough again. This is tempering. Slow cooling in the oven makes steel soft, which is annealing. Cooling it in still air gives fine grains, which is normalising.`],
 ["g",FIG.ironcarbon,`Iron–carbon equilibrium diagram (phase diagram). The part of the iron–carbon diagram that matters for steel.`],
+["v",`This is the iron–carbon diagram, a phase diagram. The carbon runs sideways and the temperature upwards. The low corner at 0.8 % and 727 °C is the eutectoid point.`],
 ["b",`eutectoid point: about 0.8 % carbon at 727 °C`],
 ["h",`Why does metal go back to rust?`],
 ["v",`Because that's its natural state. Iron was an ore in the ground, and we forced it into metal. Wherever there's water and air, small currents flow on its surface, and the iron dissolves at one place while another is protected.`],
@@ -671,7 +699,9 @@ for each area and each metre: J = σ E, with σ = 1/ρ`],
 ["b",`100 m of copper, 2.5 mm²: 1.72 × 10⁻⁸ × 100/(2.5 × 10⁻⁶) = 0.69 ohm`],
 ["d",`How fast does it drift? At the speed of light?`],
 ["b",`J = n e v_d
-10 A in 2.5 mm², n = 8.5 × 10²⁸: v_d = 0.29 mm in a second`],
+10 A in 2.5 mm²: J = 10/(2.5 × 10⁻⁶) = 4 × 10⁶ A/m²
+n = 8.5 × 10²⁸ electrons in a cubic metre, each with e = 1.6 × 10⁻¹⁹ C
+v_d = 4 × 10⁶/(8.5 × 10²⁸ × 1.6 × 10⁻¹⁹) = 0.00029 m/s = 0.29 mm in a second`],
 ["d",`That's slower than a snail! But the lamp goes on at once.`],
 ["v",`Because the swarm fills the whole wire already. When you open a tap, water comes at once, too, though it wasn't the water from the tank.`],
 ["v",`The electrons keep bumping into the atoms. The time between two bumps decides.`],
@@ -680,7 +710,7 @@ for each area and each metre: J = σ E, with σ = 1/ρ`],
 ["h",`Why does a hot wire conduct worse?`],
 ["v",`The hotter, the more the atoms shake, and the more often something bumps into them.`],
 ["b",`ρ₂ = ρ₁ (1 + α ΔT)
-copper, α = 0.0039, from 20 to 70 °C: 19.5 % more`],
+copper, α = 0.0039 for each degree, from 20 to 70 °C: 0.0039 × 50 = 0.195, so 19.5 % more`],
 ["v",`And every foreign atom and every fault is in the way as well, also in the cold. So an alloy always conducts worse than its pure metals. What comes from the heat and what comes from the faults you simply add (Augustus Matthiessen).`],
 ["v",`Join two different metals and heat one joint, and a voltage appears. Thomas Seebeck found this, and it's used to measure the heat of furnaces. Send a current through instead, and one joint gets cold and the other hot, which is the effect of Jean Peltier.`],
 ["h",`Can the resistance disappear?`],
@@ -706,7 +736,8 @@ so (ε_r − 1)/(ε_r + 2) = N α/(3 ε₀) (Clausius and Mossotti)`],
 ["b",`ε_r = ε′ − j ε″
 tan δ = ε″/ε′
 heat in each cubic metre = ω ε₀ ε′ tan δ × E²`],
-["b",`from class: 50 Hz, ε′ = 4.2, tan δ = 0.001, 50 kV/cm: 292 W/m³ = 0.29 mW/cm³`],
+["b",`from class: ω = 2π × 50 = 314, ε₀ = 8.854 × 10⁻¹², ε′ = 4.2, tan δ = 0.001, E = 50 kV/cm = 5 × 10⁶ V/m
+314 × 8.854 × 10⁻¹² × 4.2 × 0.001 × (5 × 10⁶)² = 292 W/m³ = 0.29 mW/cm³`],
 ["t",`<table><caption>Special ones</caption><thead><tr><th>Name</th><th>What it does</th><th>Example</th></tr></thead><tbody><tr><td>Piezoelectric</td><td>press it, and a voltage appears. And the other way round</td><td>quartz in a watch, microphone, lighter</td></tr><tr><td>Pyroelectric</td><td>the voltage appears when it gets warmer</td><td>motion sensors</td></tr><tr><td>Ferroelectric</td><td>stays polarised, and can be turned round by a field</td><td>barium titanate, Rochelle salt</td></tr></tbody></table>`],
 ["v",`Every ferroelectric one is also pyroelectric, and every pyroelectric one is also piezoelectric. Above a certain temperature, the Curie temperature, the order is lost.`],
 ["b",`above it: χ = C/(T − θ) (Curie and Weiss)`],
@@ -714,26 +745,30 @@ heat in each cubic metre = ω ε₀ ε′ tan δ × E²`],
 ["v",`Every electron spins, and that makes it a tiny magnet. In most atoms they stand in pairs, and cancel each other. In iron, four of them stand alone.`],
 ["b",`B = μ₀ (H + M) = μ₀ μ_r H
 M = χ_m H, with χ_m = μ_r − 1`],
-["b",`from class: M = 3300 A/m, B = 0.0044 T: H = 0.0044/(4π × 10⁻⁷) − 3300 = 201 A/m, μ_r = 17.4`],
+["b",`from class: M = 3300 A/m, B = 0.0044 T, and always μ₀ = 4π × 10⁻⁷
+H = B/μ₀ − M = 0.0044/(4π × 10⁻⁷) − 3300 = 201 A/m
+μ_r = 1 + M/H = 1 + 3300/201 = 17.4`],
 ["t",`<table><caption>Five kinds</caption><thead><tr><th>Name</th><th>The small magnets</th><th>χ_m</th><th>Example</th></tr></thead><tbody><tr><td>Diamagnetic</td><td>none, it's pushed away a little</td><td>small, below 0</td><td>copper, gold, water</td></tr><tr><td>Paramagnetic</td><td>there, but in disorder</td><td>small, above 0</td><td>aluminium, oxygen</td></tr><tr><td>Ferromagnetic</td><td>all parallel</td><td>very large</td><td>iron, cobalt, nickel</td></tr><tr><td>Antiferromagnetic</td><td>up and down, equally strong</td><td>small</td><td>manganese oxide</td></tr><tr><td>Ferrimagnetic</td><td>up and down, one side stronger</td><td>large</td><td>ferrites</td></tr></tbody></table>`],
 ["b",`paramagnetic: χ_m = C/T
 ferromagnetic, above θ: χ_m = C/(T − θ)`],
 ["v",`Heat iron above 770 °C, and it's only paramagnetic. Then the shaking is stronger than the order.`],
 ["g",FIG.loop410,`Hysteresis loop (B–H curve). How iron follows a field, there and back.`],
+["v",`This is the hysteresis loop, or B–H curve. The field H runs sideways and the flux density B upwards. What stays at H = 0 is the remanence, and the field that brings B back to zero is the coercive field.`],
 ["d",`The way back isn't the way there!`],
 ["v",`That's hysteresis. When the outer field is gone, something stays, the remanence. To get rid of it, you need a field the other way, the coercive field. The area of the loop is lost as heat each time.`],
 ["d",`Then for the pump's motor I want a thin loop, and for a door magnet a fat one.`],
 ["v",`You've got it. Soft: thin loop, silicon steel, for transformers. Hard: fat loop, for permanent magnets. In thick iron, a changing field also drives currents in circles. So the core is made of thin sheets with varnish between them. Ferrites, which are ceramics of iron oxide, hardly conduct at all, so they're used at high frequency.`],
 ["h",`And the panel up there?`],
 ["v",`Silicon is in between. Every electron is tied, but only loosely. Think of two floors in a house. Downstairs they're tied, upstairs they run free. In metals both floors run into each other. In an insulator the stairs are much too high. In silicon it's one step of 1.1 electron volts, and warmth or light can lift some.`],
-["g",FIG.bands410,`How far an electron has to jump before it can run.`],
+["g",FIG.bands410,`Energy band diagram. How far an electron has to jump before it can run.`],
+["v",`This is an energy band diagram. The energy runs upwards. The lower floor is the valence band, the upper one the conduction band, and the gap between them is E_g.`],
 ["d",`And when one has gone up, there's a hole downstairs.`],
 ["v",`And a neighbour can fall into the hole. Then the hole has moved. So the hole runs too, like something positive. In pure silicon there are always as many electrons as holes. The warmer, the more. So it conducts better when it's hot, just the opposite of copper.`],
 ["b",`σ = e (n μ_n + p μ_p)`],
 ["v",`Now add one foreign atom to a million others. Phosphorus has five outer electrons, and one is left over: n-type. Boron has only three, and there's a hole: p-type.`],
 ["b",`n p = n_i², always
 n-type: n = N_D, so p = n_i²/N_D`],
-["b",`silicon, n_i = 1.5 × 10¹⁶, N_D = 10²¹ in a cubic metre: p = 2.25 × 10¹¹`],
+["b",`silicon, n_i = 1.5 × 10¹⁶, N_D = 10²¹ in a cubic metre: p = (1.5 × 10¹⁶)²/10²¹ = 2.25 × 10¹¹`],
 ["v",`Put p and n together. Where they touch, a field appears. If light lifts an electron there, it's pushed to one side and the hole to the other, and a current flows. That's your panel. The other way round, a current makes light. That's your lamp.`],
 ["t",`<table><caption>What for</caption><thead><tr><th>Material</th><th>Use</th></tr></thead><tbody><tr><td>Silicon</td><td>chips, solar cells</td></tr><tr><td>Gallium arsenide, gallium phosphide</td><td>lamps (LED), fast chips</td></tr><tr><td>Cadmium sulphide</td><td>light sensors</td></tr><tr><td>Lead sulphide</td><td>sees infrared</td></tr></tbody></table>`],
 ["h",`How do you find out which type it is?`],

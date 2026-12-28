@@ -12,8 +12,9 @@ total = 5 gauges`],
 ["d",`So five gauges would satisfy the code. But how do I know that five is enough for this particular catchment? Another catchment of the same size could have much more uneven rain.`],
 ["v",`That is why the code gives a second check. You look at how much the readings of your present gauges differ from each other. The more they differ, the more gauges you need before you can trust their average.`],
 ["v",`Four gauges already stand in this catchment. Their yearly rainfall is 640, 780, 950 and 1230 mm, and the average is 900 mm. First find the standard deviation, σ, which tells you how far the readings typically are from that average. Then write it as a percentage of the average. This percentage is called the coefficient of variation, Cv.`],
-["b",`σ = √[(260² + 120² + 50² + 330²)/(4 − 1)] = 254 mm`],
-["b",`Cv = 100 × 254/900 = 28.2 %`],
+["b",`σ = √[Σ(reading − average)²/(n − 1)], n is the number of gauges
+σ = √[(260² + 120² + 50² + 330²)/(4 − 1)] = 254 mm`],
+["b",`C_v = 100 × σ/average = 100 × 254/900 = 28.2 %`],
 ["v",`Then you choose how much error you will accept in the average. The code asks for 10 % or less. Call it ε. The number of gauges needed is:`],
 ["b",`N = (Cv/ε)²`],
 ["b",`N = (28.2/10)² = 7.96 → 8 gauges`],
@@ -61,13 +62,13 @@ hills 8 × 300/1200 = 2`],
 ["d",`The irrigation office has twenty years of readings from a gauge near the canal. A tree has grown beside it since then. How can I tell whether the readings went wrong, and from which year?`],
 ["v",`You can't tell by reading down the list, because rain goes up and down every year anyway. You have to compare the gauge with its neighbours. The tree affects only this gauge, but a dry year affects all of them.`],
 ["v",`Make two running totals. For the gauge you are checking, add up its rain year after year: 1000 mm after the first year, about 2000 after the second, and so on. Do the same with the average of a group of good gauges around it. Then plot one total against the other, with one dot for each year. This is the double mass curve. "Mass" is an old word for a running total, and there are two of them.`],
-["g",FIG.dmc,`A made-up example with about 1000 mm of rain a year. Twenty years of it add up to about 20,000 mm, which is why both scales run to 20,000.`],
+["g",FIG.dmc,`Double mass curve. A made-up example with about 1000 mm of rain a year. Twenty years of it add up to about 20,000 mm, which is why both scales run to 20,000.`],
 ["d",`The scales go up to 20,000 mm. That looks far too much for rain. Is it right?`],
 ["v",`It's right, because these are totals and not one year's rain. A place with 1000 mm a year collects 20,000 mm in twenty years. The numbers on the scales depend on how wet the place is and how many years you plot. What matters is the slope.`],
 ["v",`Up to 2005, both totals grow together and the slope is 1.0. After 2005, for every 1000 mm at the neighbours, this gauge catches only 800. The slope is 0.8. So something happened to this gauge in 2005.`],
 ["d",`Is it always two straight lines like this? What else can it look like?`],
 ["v",`No. The shape tells you what went wrong. These are the ones you will meet:`],
-["g",FIG.dmcases,`Scales in thousands of mm. The dashed line is what you would get if nothing had changed. Red dots are the years when something was wrong.`],
+["g",FIG.dmcases,`Typical shapes of a double mass curve. Scales in thousands of mm. The dashed line is what you would get if nothing had changed. Red dots are the years when something was wrong.`],
 ["d",`The third one surprises me. There were ten dry years and the line didn't change at all.`],
 ["v",`Yes, and that is why this method works. When it is dry everywhere, both totals grow slowly. The dots come closer together, but they stay on the same line. Only a problem at this one gauge can change the slope.`],
 ["d",`What if the dots just wander a little? How much change should worry me?`],
@@ -87,7 +88,7 @@ hills 8 × 300/1200 = 2`],
 ["v",`Take any point on that cutting line and measure its distance to the two gauges. The two distances are always equal. So the line is the border. Step off it to one side and you are nearer to A, step off to the other side and you are nearer to B.`],
 ["g",FIG.thwhy,`Gauges A and B are 30 km apart. The point shown on the cutting line is 17 km from each of them.`],
 ["v",`Now measure the area of each polygon. On paper you count squares, and on a computer it is one click. Write each area as a fraction of the whole catchment. Multiply each gauge's rain by its fraction, and add.`],
-["g",FIG.thiessen,`The finished polygons for one storm. The four fractions add up to 1.`],
+["g",FIG.thiessen,`Thiessen polygons. The finished polygons for one storm. The four fractions add up to 1.`],
 ["b",`P̄ = Σ(Ai/A) Pi`],
 ["b",`P̄ = 0.30 × 85 + 0.25 × 92 + 0.20 × 77 + 0.25 × 105 = 90.15 mm`],
 ["d",`The plain average of 85, 92, 77 and 105 is 89.75. That's almost the same. Was all that drawing worth it?`],
@@ -96,7 +97,7 @@ hills 8 × 300/1200 = 2`],
 ["v",`Yes. If some land inside the catchment is nearer to that gauge than to any other, it gets a polygon too. Count only the part of its polygon that lies inside. And if a gauge is added or closed, draw the polygons again, because the land gets shared differently.`],
 ["d",`Then what is the weakness of this method?`],
 ["v",`It looks only at distance. A village at the foot of a hill is given the same rain as the gauge on top, if that is the nearest one. In hills, draw isohyets for the storm instead. Find the area between each pair of lines and multiply it by the rain midway between them.`],
-["b",`P̄ = (300 × 70 + 420 × 90 + 320 × 110 + 160 × 130)/1200 = 95.7 mm`],
+["b",`P̄ = Σ(area × rain midway)/Σ area = (300 × 70 + 420 × 90 + 320 × 110 + 160 × 130)/1200 = 95.7 mm`],
 ["v",`In that example the isohyets were 60, 80, 100, 120 and 140 mm, and the areas between them were 300, 420, 320 and 160 km². It takes more judgement, because someone has to draw the lines well, but in hills it is the best of the three.`],
 ["d",`So now I know how much rain fell on the whole catchment. But the river won't get all of it. Some will soak into the ground.`],
 ["v",`Yes. How much is lost on the way is the next thing to work out.`],
@@ -138,18 +139,20 @@ NAGAR.lesson(11,2,[
 ["b",`f = fc + (f₀ − fc) e^(−kt)`],
 ["v",`f₀ is the rate at the start, when the soil is dry. fc is the steady rate at the end. k tells you how quickly it drops from one to the other.`],
 ["g",FIG.horton,`Infiltration capacity curve (Horton). The bazaar's soil before it was paved. It took in water at 10 mm per hour when dry, and at only 1.2 mm per hour once it was wet.`],
+["v",`This is Horton's infiltration curve. The time t runs sideways, the infiltration rate f upwards. It starts at f₀ and settles at f_c.`],
 ["d",`The equation gives the rate at one moment. How do I get the total water that went in?`],
 ["v",`The total is the area under the curve. Once the soil has reached its steady rate, that area is a rectangle for the steady part, plus the extra that went in at the beginning.`],
 ["b",`F = fc t + (f₀ − fc)/k`],
 ["v",`This is how we find k from a field test. Here 33 mm soaked in over 10 hours. The steady part is 1.2 × 10 = 12 mm, so the extra is 21 mm.`],
-["b",`21 = (10 − 1.2)/k → k = 8.8/21 = 0.419 per hour`],
+["b",`extra = (f₀ − f_c)/k
+21 = (10 − 1.2)/k → k = 8.8/21 = 0.419 per hour`],
 ["v",`This short form is only right after a long time. For a short one you have to integrate properly:`],
 ["b",`F = f_c t + (f₀ − f_c)(1 − e^(−kt))/k`],
-["b",`GATE 2018: f = 30 + 10 e^(−2t) in mm/h, from 10 to 30 minutes: 30 × ⅓ + 5 × (e^(−1/3) − e^(−1)) = 11.7 mm`],
+["b",`GATE 2018: f = 30 + 10 e^(−2t) in mm/h, from 10 to 30 minutes, so t = 1/6 to 1/2 hour: 30 × ⅓ + 5 × (e^(−1/3) − e^(−1)) = 11.7 mm`],
 ["d",`And if it rains more gently than the soil could drink?`],
 ["v",`Then only what falls goes in, and nothing runs off. The real rate is always the smaller of the two, the rain or f. GATE 2006 is a good test: f = 6.8 + 8.7 e^(−t), three hours with 10, 20 and 10 mm.`],
 ["b",`at the start f is 15.5, more than 10. It falls to 10 after one hour. So in the first hour all 10 mm go in`],
-["b",`then: 6.8 × 2 + 8.7 × (e⁻¹ − e⁻³) = 16.4 mm
+["b",`then, from hour 1 to hour 3: f_c t + (f₀ − f_c)(e⁻¹ − e⁻³) = 6.8 × 2 + 8.7 × (e⁻¹ − e⁻³) = 16.4 mm
 runoff = 40 − 10 − 16.4 = 13.6 mm`],
 ["t",`<table><caption>What lets water in, and what keeps it out</caption><thead><tr><th>More goes in</th><th>Less goes in</th></tr></thead><tbody><tr><td>sand, loose soil</td><td>clay, trodden or rolled soil</td></tr><tr><td>grass and forest: leaves break the drops</td><td>bare ground: drops seal the pores</td></tr><tr><td>warm water, it's thinner</td><td>cold water, frost</td></tr><tr><td>dry soil</td><td>soil that's already wet</td></tr></tbody></table>`],
 ["s",`infil`,`Ten hours of rain on the bazaar. Choose how hard it rains, then pave the ground.`],
@@ -161,6 +164,7 @@ runoff = 40 − 10 − 16.4 = 13.6 mm`],
 ["d",`A catchment has many soils. I can't use Horton's curve for each one. What do engineers do in practice?`],
 ["v",`They use one average loss rate for the whole storm, called the φ-index. When rain falls faster than φ, the part above φ runs off. When it falls slower than φ, all of it is lost.`],
 ["g",FIG.phi,`Hyetograph with the φ-index. A storm measured every 20 minutes. The loss rate φ is 3 mm per hour. Only the blue part runs off.`],
+["v",`The bars of rain are called a hyetograph. The time runs sideways and the intensity i upwards. The level line is the φ-index.`],
 ["v",`Take each 20-minute block, subtract 3, and add what is left. Each block is a third of an hour, so multiply by 1/3 at the end.`],
 ["b",`excess = Σ(rain − φ) × time = (3 + 3 + 15 + 10 + 9) × 1/3 = 13.3 mm`],
 ["d",`Two blocks had only 2 mm/h. Shouldn't I subtract 1 for each of them?`],
@@ -181,14 +185,18 @@ runoff = 40 − 10 − 16.4 = 13.6 mm`],
 ["b",`lake loss = 0.7 × 8 = 5.6 mm per day`],
 ["t",`<table><caption>Pan coefficients</caption><thead><tr><th>Pan</th><th>Coefficient</th></tr></thead><tbody><tr><td>US Class A, 1.22 m wide, on wooden beams</td><td>0.70</td></tr><tr><td>Indian Standard pan, with a wire net</td><td>0.80</td></tr><tr><td>Colorado, sunk into the ground</td><td>0.78</td></tr><tr><td>Floating pan</td><td>0.80</td></tr></tbody></table>`],
 ["v",`If it rains, count that too. The pan got the rain and what you poured in.`],
-["b",`10.8 litres added to a 1.22 m pan = 9.24 mm, rain 3.6 mm: evaporated 12.84 mm`],
+["b",`area of a pan of 1.22 m: π × 1.22²/4 = 1.169 m²
+10.8 litres on it = 10.8/1.169 = 9.24 mm
+evaporated = added + rain = 9.24 + 3.6 = 12.84 mm`],
 ["h",`Can I find it without a pan?`],
 ["v",`Keep an account of the lake, like of money. What comes in, less what goes out, is the change in level.`],
 ["b",`rain + inflow − outflow − seepage − evaporation = rise of the level`],
-["b",`from class: a lake of 5000 ha, 30 days: rain 145, inflow of 6 m³/s = 311, outflow of 6.5 = 337, rise 58 mm`],
+["b",`flow as a depth = flow × seconds/area
+from class: a lake of 5000 ha = 5 × 10⁷ m², 30 days: rain 145, inflow of 6 m³/s: 6 × 30 × 86 400/(5 × 10⁷) = 0.311 m = 311, outflow of 6.5 = 337, rise 58 mm`],
 ["b",`evaporation = 145 + 311 − 337 − 58 = 61 mm`],
 ["v",`Or ask the sun. To turn 1 kg of water into vapour takes about 2441 kJ. If all the heat goes into that:`],
-["b",`E = R/(ρ L) = 200/(997 × 2 441 000) = 8.2 × 10⁻⁸ m/s = 7.1 mm per day, for 200 W/m²`],
+["b",`E = R/(ρ L), R the heat in W/m², ρ the density of water, L the heat for 1 kg of vapour in J
+R = 200: 200/(997 × 2 441 000) = 8.2 × 10⁻⁸ m/s = 7.1 mm per day`],
 ["v",`H. L. Penman joined this with the wind. His method is the best one when you have the data.`],
 ["d",`What makes evaporation faster?`],
 ["v",`Dry air, wind and heat. Dry air has room for more vapour. Wind carries away the damp air lying on the water. John Dalton put these into one law: evaporation grows with the difference between the vapour pressure at the water surface and in the air, and with wind speed.`],
@@ -224,13 +232,14 @@ mistakes:[`Many students forget the steady part, fc × t. Subtract those 12 mm f
 NAGAR.lesson(11,3,[
 ["h",`What does a flood look like on a graph?`],
 ["v",`A graph of the river's flow against time is called a hydrograph. The flow is in cubic metres per second. It rises while more and more of the catchment is sending water, reaches a peak, and then falls slowly as the last water drains in.`],
-["g",FIG.hydroparts,`One storm as the river sees it.`],
+["g",FIG.hydroparts,`Hydrograph with its parts. One storm as the river sees it.`],
+["v",`This is a hydrograph. The time t runs sideways and the flow Q upwards. It has a rising limb, a peak, a falling limb called recession, and the base flow below.`],
 ["d",`The river was already flowing before the rain. Where did that water come from?`],
 ["v",`From groundwater seeping into the river bed. It is called base flow, and it is there even in dry months. To study the storm you first take the base flow away. What is left is the direct runoff.`],
 ["t",`<table><caption>Three kinds of streams</caption><thead><tr><th>Stream</th><th>Base flow</th></tr></thead><tbody><tr><td>Perennial</td><td>all year</td></tr><tr><td>Intermittent</td><td>only in the wet season, when the ground water is high</td></tr><tr><td>Ephemeral</td><td>never, it runs only after rain</td></tr></tbody></table>`],
 ["v",`The direct runoff has three parts: water that ran over the ground, water that ran just below the surface and came out quickly, and rain that fell right on the river.`],
 ["h",`Why does the same rain make a sharp flood here and a flat one there?`],
-["g",FIG.shape113,`The same rain on two catchments of the same size.`],
+["g",FIG.shape113,`Hydrographs of a round and a long catchment. The same rain on two catchments of the same size.`],
 ["t",`<table><caption>What makes the peak high and early</caption><thead><tr><th>High and early</th><th>Low and late</th></tr></thead><tbody><tr><td>short, heavy storm</td><td>long, gentle rain</td></tr><tr><td>round catchment, like a fan: all water arrives together</td><td>long one, like a fern leaf</td></tr><tr><td>steep slopes</td><td>flat land</td></tr><tr><td>many streams</td><td>few streams</td></tr><tr><td>paved town</td><td>forest, ponds</td></tr></tbody></table>`],
 ["v",`The rising side depends on the storm and on the land. The falling side depends only on the land, because then it has stopped raining.`],
 ["d",`How do I know where to draw that line on a real graph?`],
@@ -248,14 +257,15 @@ NAGAR.lesson(11,3,[
 ["b",`from hour 2 (× 3, one hour later): 0, 0, 30, 90, 60, 30, 0`],
 ["b",`together: 0, 20, 90, 130, 80, 30, 0 m³/s`],
 ["g",FIG.conv,`Direct runoff hydrograph by superposition. The flood in the lane is the sum of the two dashed lines. It peaks at 130 m³/s, three hours after the rain began.`],
+["v",`Each of these is a direct runoff hydrograph, the flow without the base flow. Adding them with a delay is called superposition.`],
 ["d",`The second hour had more rain than the first. If the two hours had come the other way round, would the peak be the same?`],
 ["v",`Work it out. Three times the pattern gives 0, 30, 90, 60, 30, 0, 0. Twice the pattern, an hour later, gives 0, 0, 20, 60, 40, 20, 0. Add them and the highest value is 120. So the order matters, and here the storm that gets heavier towards the end gives the higher peak.`],
 ["h",`Where do I get a unit hydrograph from?`],
 ["v",`From one measured flood. Take away the base flow. The area under the rest is the volume of the runoff. Divide it by the area of the catchment, and you know how many centimetres ran off. Divide the whole graph by this number.`],
 ["b",`from class: 6, 18, 30, 24, 12, 8, 6 m³/s every 6 hours, base flow 6, area 50 km², a storm of 4 hours`],
 ["b",`without base flow: 0, 12, 24, 18, 6, 2, 0, sum 62
-runoff = 62 × 6 × 3600/(50 × 10⁶) = 0.0268 m = 2.68 cm`],
-["b",`4-hour unit hydrograph: 0, 4.5, 9.0, 6.7, 2.2, 0.7, 0 m³/s`],
+runoff = Σ flow × time step/area = 62 × 6 × 3600/(50 × 10⁶) = 0.0268 m = 2.68 cm`],
+["b",`4-hour unit hydrograph = each flow/2.68: 0, 4.5, 9.0, 6.7, 2.2, 0.7, 0 m³/s`],
 ["v",`If it's a triangle, one line is enough. ½ × base × peak = area × 1 cm:`],
 ["b",`72 hours, 500 km²: peak = 2 × 500 × 10⁶ × 0.01/(72 × 3600) = 38.6 m³/s`],
 ["b",`with 6 cm of rain in 4 hours, φ = 0.3 cm/h, base flow 10: 38.6 × (6 − 1.2) + 10 = 195 m³/s`],
@@ -266,8 +276,10 @@ runoff = 62 × 6 × 3600/(50 × 10⁶) = 0.0268 m = 2.68 cm`],
 ["d",`That works for 4 or 6 hours. What about a 3-hour storm?`],
 ["v",`Then you imagine rain that never stops. Keep adding the 2-hour pattern to itself, shifted each time, and the flow climbs until it stays constant. This is the S-curve. Shift the S-curve by 3 hours, subtract it from the original, and multiply the result by 2/3. Now you can have any duration you like.`],
 ["v",`The height at which the S-curve levels off is easy to check. All the rain that falls is now running out: 1 cm every D hours over an area A in km².`],
-["b",`Qe = 2.778 A/D`],
+["b",`Q_e = 2.778 A/D in m³/s, A in km², D in hours
+the number comes from the units: 1 cm on 1 km² = 10 000 m³, and 10 000/3600 = 2.778`],
 ["g",FIG.scurve113,`S-curve hydrograph. From a 2-hour unit hydrograph, and the same curve 3 hours later. The gap between them gives the 3-hour one.`],
+["v",`This is the S-curve. The time runs sideways and the flow Q upwards. It climbs to a constant flow, because the rain never ends.`],
 ["b",`from class, 2-hour: 0, 3, 8, 6, 3, 2, 0
 S-curve: 0, 3, 8, 9, 11, 11, 11
 level: 22 × 1/2 = 11 m³/s`],
@@ -283,11 +295,17 @@ Q_p = 2.78 C_p A/t_p`],
 ["h",`Do I need all this for one small drain?`],
 ["d",`The lane's own drain serves only 2 km². Is there a quicker way?`],
 ["v",`Yes, the rational method. For a small area, the worst storm is one that lasts just long enough for water from the farthest corner to arrive. This travel time is called the time of concentration. Take the rain intensity for that duration, and:`],
-["b",`Q = C I A/3.6 = 0.6 × 50 × 2/3.6 = 16.7 m³/s`],
+["b",`Q = C I A/3.6, because 1 mm per hour on 1 km² = 1000 m³ in 3600 s = 1/3.6 m³/s
+Q = 0.6 × 50 × 2/3.6 = 16.7 m³/s`],
 ["v",`C is the share of the rain that runs off. Here it is 0.6. I is in mm per hour and A in km².`],
+["d",`And now I can say how large the drain must be. With Manning, from Act 10. The lane falls 1 m in 1000, and the drain is lined, so n is 0.015.`],
+["v",`Do it. Take the best rectangle, twice as wide as deep. Then A = 2y² and R = y/2.`],
+["b",`Q = (1/n) A R^(2/3) √S
+16.7 = (1/0.015) × 2y² × (y/2)^(2/3) × √0.001 = 2.66 y^(8/3)
+y = (16.7/2.66)^(3/8) = 1.99 m, so 2 m deep and 4 m wide`],
 ["b",`with A in hectares: Q = C I A/360
 mixed surfaces: C = (C₁A₁ + C₂A₂ + ...)/A`],
-["b",`30 % with 0.4 and 70 % with 0.6: C = 0.54`],
+["b",`30 % with 0.4 and 70 % with 0.6: C = 0.3 × 0.4 + 0.7 × 0.6 = 0.54`],
 ["v",`For the time of concentration, Z. P. Kirpich gave a formula, with the longest way L in metres and its slope S:`],
 ["b",`t_c = 0.0195 L^0.77/S^0.385 minutes
 2000 m at 1 in 100: 40 minutes`],
@@ -320,6 +338,7 @@ NAGAR.lesson(11,4,[
 ["b",`R = 1 − (1 − 1/T)ⁿ = 1 − 0.99⁵⁰ = 0.395`],
 ["d",`Forty per cent! That is nearly as bad as tossing a coin.`],
 ["g",FIG.risk,`Hydrologic risk curve. The longer you watch the river, the likelier the flood becomes. But it never becomes certain.`],
+["v",`This is the hydrologic risk curve. The number of years n runs sideways and the risk R upwards.`],
 ["v",`Yes. And most people don't realise this. If you want only a 10 % risk over those 50 years, you have to design for a much rarer flood.`],
 ["b",`T = 1/[1 − (1 − R)^(1/n)] = 1/[1 − 0.9^(1/50)] = 475 years`],
 ["v",`You can also ask for the chance that it comes exactly r times. With p = 1/T and q = 1 − p:`],
@@ -336,9 +355,10 @@ at least once: 33 %`],
 ["v",`You take the biggest flood of each year and look at how those numbers are spread. Such yearly maximums usually follow a pattern that E. J. Gumbel worked out. Then you extend the pattern to rarer floods.`],
 ["b",`xT = x̄ + K σ`],
 ["v",`x̄ is the average of the yearly peaks, σ is their standard deviation, and K says how many standard deviations above average you have to go. For a long record it depends only on T, and for 100 years it is 3.137. For a short record you take a slightly larger K from a table.`],
-["b",`K = (y − 0.577)/1.2825, with y = −ln[ln(T/(T − 1))]`],
+["b",`K = (y − 0.577)/1.2825, with y = −ln[ln(T/(T − 1))]
+0.577 is the average and 1.2825 the standard deviation of y in Gumbel's curve, for a very long record`],
 ["b",`T = 500, average 940, σ = 203: y = 6.214, K = 4.395, flood = 940 + 4.395 × 203 = 1832 m³/s`],
-["b",`Q₁₀₀ = 1200 + 3.137 × 400 = 2455 m³/s`],
+["b",`our river, average 1200 and σ = 400: Q₁₀₀ = 1200 + 3.137 × 400 = 2455 m³/s`],
 ["d",`How far can I trust that? We are guessing beyond anything anyone has measured.`],
 ["v",`That's the right worry. With a short record, the true figure can be a good deal higher or lower. So you add extra height, called freeboard, and you compare the answer with old marks like these on the steps. The method also assumes that the future will be like the past. If the rains are getting heavier, it will give you too small a flood.`],
 ["h",`How is the river's flow measured at all?`],
@@ -361,11 +381,16 @@ C₂ = (K − K x − Δt/2)/N`],
 ["v",`It comes from one simple rule: what flows in, less what flows out, is stored: I − O = dS/dt. And the storage has two parts. A prism, as if the water were level with the bed, and a wedge on top while the flood is rising:`],
 ["b",`S = K [x I + (1 − x) O]`],
 ["v",`I is the flow coming in, O is the flow going out, 1 is the start of the time step and 2 is the end. The three C's come from K, x and the time step, and they always add up to 1. With K = 12 hours, x = 0.2 and steps of 6 hours:`],
-["b",`O₂ = 0.048 × 60 + 0.429 × 20 + 0.524 × 20 = 21.9 m³/s`],
+["b",`N = 12 − 2.4 + 3 = 12.6
+C₀ = (3 − 2.4)/12.6 = 0.048
+C₁ = (3 + 2.4)/12.6 = 0.429
+C₂ = (12 − 2.4 − 3)/12.6 = 0.524
+O₂ = 0.048 × 60 + 0.429 × 20 + 0.524 × 20 = 21.9 m³/s`],
 ["d",`The inflow has gone from 20 to 60, but the outflow has hardly moved.`],
 ["v",`The water is filling the river reach first. Repeat this step by step and you get the whole picture.`],
 ["v",`The loss of height is called attenuation, the delay is the lag. In a lake without gates, the highest outflow comes exactly when the falling inflow is just as large as the outflow, because then the lake is fullest.`],
 ["g",FIG.route,`Flood routing: inflow and outflow hydrographs. The same reach with a larger flood. The peak comes out lower and later.`],
+["v",`These are the inflow and the outflow hydrograph. The peak gets lower, which is called attenuation, and later, which is called lag.`],
 ["d",`So when a town builds on its floodplain, it takes away that storage, and the people downstream get a higher flood.`],
 ["v",`Yes. That is why one of the best flood protections is to keep the floodplain empty. Walls, dams and channels help, but so do zoning and early warning, and those cost much less.`]
 ]);
@@ -391,25 +416,30 @@ NAGAR.lesson(11,5,[
 ["t",`<table><caption>Four words for layers</caption><thead><tr><th>Layer</th><th>Holds water?</th><th>Lets it through?</th><th>Example</th></tr></thead><tbody><tr><td>Aquifer</td><td>yes</td><td>yes</td><td>sand, gravel</td></tr><tr><td>Aquitard</td><td>yes</td><td>very slowly</td><td>sandy clay</td></tr><tr><td>Aquiclude</td><td>yes</td><td>no</td><td>clay</td></tr><tr><td>Aquifuge</td><td>no</td><td>no</td><td>solid granite</td></tr></tbody></table>`],
 ["v",`Sometimes a lens of clay hangs above the real water table and holds its own small pool. That's perched water. A well there soon runs dry. And if the clay above a confined aquifer lets a little through, the aquifer is called leaky.`],
 ["b",`how fast? v = K i, and between the grains v/n`],
-["b",`two wells 1500 m apart, levels 50 and 25 m, K = 30 m/day, n = 0.25: v = 0.5, real speed 2 m/day, so 750 days`],
+["b",`two wells 1500 m apart, levels 50 and 25 m, K = 30 m/day, n = 0.25
+i = 25/1500 = 1/60, v = 30/60 = 0.5 m/day
+real speed 0.5/0.25 = 2 m/day, so 1500/2 = 750 days`],
 ["v",`If the top of the water is free, the aquifer is unconfined, and that top is the water table. If the aquifer is trapped under a layer of clay, it is confined, and its water is under pressure. Drill into it and the water rises in the well, above the top of the aquifer.`],
 ["d",`How much of that water can we actually take out?`],
 ["v",`Not all of it. Some clings to the grains and never drains. The part that drains out is called the specific yield, and the part that stays is the specific retention. The two add up to the porosity.`],
-["b",`from class: 150 hectares, the level fell by 3 m, porosity 0.40, retention 0.15: 150 × 3 × 0.25 = 112.5 hectare-metres were taken out`],
+["b",`specific yield = porosity − retention
+from class: 150 hectares, the level fell by 3 m, porosity 0.40, retention 0.15, so yield 0.25
+water taken = area × fall × yield = 150 × 3 × 0.25 = 112.5 hectare-metres were taken out`],
 ["v",`In a confined aquifer nothing drains. When the pressure falls, the water expands a little and the sand is squeezed. What comes out of a column of 1 m² for 1 m less pressure is the storativity. It's tiny, 0.00005 to 0.005.`],
 ["b",`S = γ b (α + n β), α for the squeezing of the sand, β for the water`],
 ["h",`What happens when you pump?`],
 ["v",`The level in the well drops, and water flows in from all sides. As it comes closer, it has to pass through smaller and smaller circles around the well. The same water through a smaller area has to move faster, and to move faster it needs a steeper slope. So the water table bends down more and more near the well.`],
-["g",FIG.cone,`The shape is called a cone of depression. The drawdown at any point is how far the water table there has dropped, measured down from where it was before pumping.`],
+["g",FIG.cone,`Cone of depression. The shape is called a cone of depression. The drawdown at any point is how far the water table there has dropped, measured down from where it was before pumping.`],
 ["s",`cone`,`The wells of the colony. The sand is the one that we calculate below. Let one well pump, then three.`],
 ["y",`T8HZvfKgZOg`,`A tank of sand and coloured water shows how groundwater moves towards wells (2 minutes).`],
 ["d",`If I measure the drop at two places, can I work out how easily water moves through the sand?`],
 ["v",`Yes, and that is how it is done. You pump at a steady rate until the levels stop changing, and you read the levels in two observation wells. For an unconfined aquifer, Dupuit's formula connects them.`],
 ["b",`Q = πK(h₂² − h₁²)/ln(r₂/r₁)`],
 ["v",`Dupuit had to assume a few things: steady pumping, a well that goes down to the clay, the same soil everywhere, water that flows level, and a slope that's the same over the whole depth. Close to the well that isn't quite true.`],
-["b",`GATE 2024: 20 m of water, K = 10 m/day, 5 m less at 10 m and 1 m less at 100 m: Q = π × 10 × (19² − 15²)/ln 10 = 1856 m³ per day`],
+["b",`GATE 2024: 20 m of water, K = 10 m/day, 5 m less at 10 m and 1 m less at 100 m: h₁ = 15, h₂ = 19 m
+Q = π × 10 × (19² − 15²)/ln 10 = 1856 m³ per day`],
 ["v",`h is the height of the water above the clay, not the drop. Here the water was 12.3 m deep before pumping. At 16 m from the well it fell by 2.45 m and at 34 m by 1.20 m, so h₁ = 9.85 m and h₂ = 11.10 m. The pump was taking 925 litres a minute, which is 0.01542 m³/s.`],
-["b",`K = 0.01542 × ln(34/16)/[π × (11.10² − 9.85²)] = 1.41 × 10⁻⁴ m/s = 12.2 m/day`],
+["b",`K = Q ln(r₂/r₁)/[π (h₂² − h₁²)] = 0.01542 × ln(34/16)/[π × (11.10² − 9.85²)] = 1.41 × 10⁻⁴ m/s = 12.2 m/day`],
 ["d",`Why is h squared?`],
 ["v",`Because in an unconfined aquifer two things change near the well. The slope changes, and the wet thickness that the water flows through gets smaller too. Both depend on h. A confined aquifer is a layer of sand between two layers of clay. Its thickness b, from the lower clay up to the upper clay, is always full of water. So b is constant and there is no square. That is Thiem's formula.`],
 ["b",`Q = 2πKb(h₂ − h₁)/ln(r₂/r₁)`],
@@ -423,7 +453,9 @@ NAGAR.lesson(11,5,[
 ["h",`What if I can't wait for the levels to settle?`],
 ["d",`You said to pump until nothing changes. That could take weeks.`],
 ["v",`You don't have to wait. C. V. Theis worked out how the cone grows with time. After some time his formula becomes a simple one, found by C. E. Jacob. The drawdown increases by the same amount each time the pumping time becomes ten times longer. Plot it on a log scale and you get a straight line. Its slope gives T, how well the aquifer carries water. The point where it meets zero gives S, how much water the aquifer releases from storage.`],
-["b",`s = (2.303 Q/4πT) log(2.25 T t/(r² S))`],
+["b",`s = (2.303 Q/4πT) log(2.25 T t/(r² S))
+Q: flow of the pump, T = K b, t: time since the start, r: distance from the well
+2.303 = ln 10 turns ln into log, 2.25 comes from the series that C. V. Theis found`],
 ["d",`Can I use this right after the pump starts?`],
 ["v",`Not yet. Theis put distance and time together into one number without a unit, called u:`],
 ["b",`u = r² S/(4 T t)`],
@@ -443,8 +475,8 @@ NAGAR.lesson(11,5,[
 ["b",`with 0.1 m: ln(300/0.1) = 8.006, so Q = 0.0314/8.006 = 0.00392 m³/s = 235 litres per minute, which is wrong`],
 ["d",`The formula before had h₂ − h₁. Where have the heads gone?`],
 ["v",`They're still in it. If the pressure level at the edge is 10 m above any mark you like, it's 9 m at the well, and h₂ − h₁ = 1 m is the drawdown. In a confined aquifer only this difference counts. In an unconfined aquifer h is squared, so there you must measure it from the clay below.`],
-["b",`ln(300/0.3) = ln 1000 = 6.908`],
-["b",`Q = 2π × 0.0005 × 10 × 1.0/6.908 = 0.00455 m³/s`],
+["b",`R/r<sub>w</sub> = 300/0.3 = 1000: ln 1000 = 6.908`],
+["b",`Q = 2πKb s/ln(R/r<sub>w</sub>) = 2π × 0.0005 × 10 × 1.0/6.908 = 0.00455 m³/s`],
 ["b",`0.00455 m³/s × 1000 × 60 = 273 litres per minute`],
 ["d",`And if R is only an estimate, how wrong can my answer be?`],
 ["v",`Less than you'd expect, because R is inside a logarithm. Here is the same well with three values of R.`],
@@ -463,7 +495,8 @@ NAGAR.lesson(11,5,[
 ["v",`Bring s to one side and add up all the short times, from the drawdown s₁ at the start to s₂ after the time t:`],
 ["b",`K/A = (1/t) ln(s₁/s₂) = (2.303/t) log(s₁/s₂)`],
 ["v",`Now the numbers of the temple well. The level was pulled down by 2.5 m. In 80 minutes, which is 1.333 hours, it came back by 1.8 m. So the drawdown that was left is 2.5 − 1.8 = 0.7 m.`],
-["b",`K/A = (2.303/1.333) log(2.5/0.7) = 0.955 per hour`],
+["b",`the time is 80 minutes = 1.333 hours
+K/A = (2.303/1.333) log(2.5/0.7) = 0.955 per hour`],
 ["v",`This is called the specific yield of the well. It isn't the same as the specific yield of a soil. The well is 4 m wide, so its area is π × 4²/4 = 12.57 m².`],
 ["b",`K = 0.955 × 12.57 = 12.0 m³ per hour for each metre of drawdown`],
 ["d",`So the yield isn't one fixed number. The lower I keep the water, the more flows in.`],
@@ -497,19 +530,21 @@ NAGAR.lesson(11,6,[
 ["d",`The town needs 50 million m³ a month, so 600 in a year. The river brings 600 in a year too. Why do we need to store anything at all?`],
 ["v",`Because the river doesn't bring the water in the months when the town needs it. Look at it month by month.`],
 ["g",FIG.deficit,`Demand and supply curve of a reservoir. The red line is what the town uses. Yellow is what is missing in the dry months. Dark blue is the extra in the wet months.`],
+["v",`These are the supply and the demand curve. The months run sideways, the volume of each month upwards. The area where demand lies above supply is the storage you need.`],
 ["v",`From month 2 to month 7 the river gives less than 50. Each month, the reservoir has to make up the difference. Add up those differences and you have the storage you need.`],
-["b",`10 + 20 + 30 + 40 + 40 + 30 = 170 million m³`],
+["b",`storage = Σ(demand − supply) of the dry months = 10 + 20 + 30 + 40 + 40 + 30 = 170 million m³`],
 ["s",`resyear`,`The same year, month by month.`],
 ["d",`And does it fill up again before the next dry season?`],
 ["v",`Check it. The extra in months 8 to 12 is 10 + 70 + 50 + 30 + 10, which is also 170. So it just fills. One weak monsoon and it won't.`],
 ["d",`What if there are two dry spells in a year, with a little rain between them?`],
 ["v",`Then you keep a running total. Each month, add what the town takes and subtract what the river brings. If the total goes below zero, set it back to zero, because a full reservoir can't store more. The highest value it ever reaches is the storage you need. This is called the sequent peak method, and you run it over two years so that no dry spell is cut in half.`],
-["b",`Kt = max(0, Kt−1 + D − Q)`],
+["b",`K_t = K_{t−1} + D − Q, but never less than 0
+K_t: water missing after month t, D: what the town takes in that month, Q: what the river brings`],
 ["v",`The older way is to draw it. You plot the total inflow against time, which is called a mass curve. From each point where the river's supply starts to fall short, you draw a line with the slope of the demand. The largest gap between that line and the curve is the storage. Both methods give the same answer.`],
 ["h",`What are the parts of a reservoir?`],
 ["d",`Can the town use all the water behind the dam?`],
 ["v",`No. A reservoir is divided by level.`],
-["g",FIG.zones,`From the bottom up: dead, live and flood storage. Above the highest flood level there is still some dry height, called freeboard, for waves.`],
+["g",FIG.zones,`Storage zones of a reservoir. From the bottom up: dead, live and flood storage. Above the highest flood level there is still some dry height, called freeboard, for waves.`],
 ["v",`Below the lowest outlet, water can't flow out. That is dead storage, and it is left there partly for silt. Between that and the full level is live storage. This is the 170 we calculated. Above it, a space is kept for floods.`],
 ["d",`If the same reservoir is meant for both floods and water supply, don't the two fight each other? One wants it empty and the other wants it full.`],
 ["v",`They do, and that makes a dam hard to run. So there is a rule curve, which says how full it should be in each month. It is kept low before the monsoon to leave room, and filled towards the end of it.`],
@@ -518,7 +553,7 @@ NAGAR.lesson(11,6,[
 ["v",`That share is called the trap efficiency. The longer the water stands, the more silt settles. A big reservoir on a small river can trap over 90 %. Brune's curve gives it from the ratio of the reservoir's capacity to the yearly inflow.`],
 ["v",`Say the capacity is 100 million m³, the river brings 0.5 million m³ of silt each year, and 90 % of it stays.`],
 ["b",`trapped each year = 0.9 × 0.5 = 0.45 million m³`],
-["b",`years to lose half = 50/0.45 = 111 years`],
+["b",`years to lose half = half of the storage/trapped each year = 50/0.45 = 111 years`],
 ["s",`silting`,`The reservoir over 150 years. Move the slider to what bare hills send down.`],
 ["d",`But this one filled much sooner. Was the calculation wrong?`],
 ["v",`The calculation used the silt of forested hills. Then the trees were cut, and the hills now lose far more soil. The method was fine, but the figure put into it was no longer true.`],
@@ -569,8 +604,11 @@ NAGAR.lesson(11,7,[
 ["v",`For a border strip you can calculate the time. While the water moves on, a part of it soaks in behind it:`],
 ["b",`t = (y/f) ln[Q/(Q − f A)]
 largest area: A = Q/f`],
-["b",`from class: a tube well of 0.02 m³/s, 0.04 ha, 10 cm deep, 5 cm/h soaks in: t = 2 × ln[0.02/(0.02 − 0.00556)] = 0.65 hours`],
-["b",`largest area: 0.02 × 3600/0.05 = 1440 m²`],
+["b",`from class: a tube well of 0.02 m³/s, 0.04 ha = 400 m², 10 cm deep, 5 cm/h soaks in
+y/f = 0.10/0.05 = 2 hours
+f A = 0.05 × 400/3600 = 0.00556 m³/s
+t = 2 × ln[0.02/(0.02 − 0.00556)] = 0.65 hours`],
+["b",`largest area: A = Q/f = 0.02 × 3600/0.05 = 1440 m²`],
 ["d",`If the strip is larger than that, the water never reaches the end?`],
 ["v",`Never. All of it sinks in on the way.`],
 ["t",`<table><caption>Good and bad about sprinklers</caption><thead><tr><th>For</th><th>Against</th></tr></thead><tbody><tr><td>even, no levelling needed</td><td>costly, needs power</td></tr><tr><td>no banks and ditches, so 15 to 20 % more land</td><td>wind blows the water away, more dries up</td></tr><tr><td>fertiliser can go into the water</td><td>sand blocks the nozzles, and rice can't be grown</td></tr></tbody></table>`],
@@ -586,7 +624,7 @@ Mg = 18/12 = 1.5
 SAR = 15/√2.25 = 10`],
 ["t",`<table><caption>Sodium classes</caption><thead><tr><th>SAR</th><th>up to 10</th><th>10 to 18</th><th>18 to 26</th><th>above 26</th></tr></thead><tbody><tr><td>Water</td><td>S1, good</td><td>S2, only for coarse soil</td><td>S3, with gypsum and drains</td><td>S4, not usable</td></tr></tbody></table>`],
 ["v",`Bicarbonate makes it worse, because it takes the calcium out of the water. A little boron, 0.3 mg/L, is needed. 2 mg/L harms some plants, 3 all of them.`],
-["b",`72.8/5 = 14.6 days → water every 14 days`],
+["b",`days = allowed depth/daily use = 72.8/5 = 14.6 days → water every 14 days`],
 ["d",`The farmer was flooding it every week. So each time, the soil was still more than half full.`],
 ["v",`Yes, and everything beyond what the soil could hold went down past the roots.`],
 ["s",`field`,`Six weeks of one wheat field. First water it only when half is used, then flood it every week. Watch the water table.`],
@@ -607,7 +645,8 @@ SAR = 15/√2.25 = 10`],
 ["b",`a = 7.5, b = 8 m
 q = 0.008 × S/86 400
 S² = 4 × 10⁻⁵ × 7.75 × 86 400/0.008, S = 58 m`],
-["b",`size, 6 ha, 1 cm a day, slope 0.3 %, n = 0.01: Q = 0.0069 m³/s, D = 12.7 cm`],
+["b",`size, 6 ha, 1 cm a day, slope 0.3 %, n = 0.01: Q = 60 000 × 0.01/86 400 = 0.0069 m³/s
+full round pipe in Manning's formula, R = D/4: Q = (0.312/n) D^(8/3) √S, so D = 0.127 m = 12.7 cm`],
 ["d",`The board says 13.1 for that.`],
 ["v",`Manning's formula gives 12.7. You'd buy a 15 cm pipe in both cases.`],
 ["t",`<table><caption>Waterlogging</caption><thead><tr><th>Causes</th><th>What it does</th><th>How to prevent it</th></tr></thead><tbody><tr><td>too much water, canals that leak</td><td>no air at the roots, less harvest</td><td>line the canals, water less, change crops</td></tr><tr><td>flat land without a way out</td><td>salt comes up</td><td>drains</td></tr><tr><td>heavy rain</td><td>weeds, mosquitoes</td><td>pump ground water and use canal water together (conjunctive use)</td></tr></tbody></table>`],
@@ -626,14 +665,15 @@ S² = 4 × 10⁻⁵ × 7.75 × 86 400/0.008, S = 58 m`],
 ["t",`<table><caption>Words for the plan</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>Gross command area</td><td>all land that the canal could reach</td></tr><tr><td>Culturable command area</td><td>the part that can be farmed, about 80 %</td></tr><tr><td>Intensity of irrigation</td><td>share of it that's watered in a season. All seasons added can be more than 100 %</td></tr><tr><td>Base period</td><td>from the first watering to the last</td></tr><tr><td>Crop period</td><td>from sowing to harvest, a little longer</td></tr><tr><td>Paleo watering</td><td>before sowing, to make the soil soft</td></tr><tr><td>Kor watering</td><td>the first after the plants are a few cm high, the largest one</td></tr><tr><td>Time factor</td><td>days that the canal runs/days of the season</td></tr><tr><td>Capacity factor</td><td>average flow/flow it's built for</td></tr></tbody></table>`],
 ["d",`Is the duty the same everywhere along the canal?`],
 ["v",`No. Some water is lost on the way. So 1 m³/s measured at the field serves more land than 1 m³/s measured at the head of the canal, because at the head it still has losses ahead of it. Always ask where a duty was measured. If 25,000 hectares need water, the duty at the field is 1000 and 10 % is lost on the way:`],
-["b",`Q = (25 000/1000)/0.9 = 27.78 m³/s`],
+["b",`Q = (area/duty)/(1 − loss) = (25 000/1000)/0.9 = 27.78 m³/s`],
 ["d",`Why divide by 0.9 and not multiply?`],
 ["v",`Because the canal has to start with more than the field needs. If you multiply, you get less at the head than at the field, and that can't be right.`],
 ["t",`<table><caption>Where does the water go?</caption><thead><tr><th>Efficiency</th><th>Compares</th><th>Lost</th></tr></thead><tbody><tr><td>Conveyance</td><td>water at the field/water let into the canal</td><td>seepage, evaporation</td></tr><tr><td>Application</td><td>water stored at the roots/water at the field</td><td>runs off the field, sinks too deep</td></tr><tr><td>Storage</td><td>water stored/water that was needed there</td><td>–</td></tr><tr><td>Distribution</td><td>1 − average deviation/average depth</td><td>uneven watering</td></tr><tr><td>Use</td><td>water that helped, also for washing out salt/water at the field</td><td>–</td></tr></tbody></table>`],
-["b",`from class: 150 litres per second leave, 110 arrive: 73 %
-in 8 hours that's 3168 m³, 445 run off: (3168 − 445)/3168 = 86 %`],
-["b",`needed: 2.2 ha × 1.5 m of roots × 200 mm per m × 50 % = 3300 m³, stored 2723: 82.5 %`],
-["b",`1.5 m deep at the head and 1.1 at the end: average 1.3, deviation 0.2: 1 − 0.2/1.3 = 85 %`],
+["b",`from class: 150 litres per second leave, 110 arrive: conveyance 110/150 = 73 %
+in 8 hours 0.110 × 8 × 3600 = 3168 m³, 445 run off: application (3168 − 445)/3168 = 86 %`],
+["b",`needed: 2.2 ha × 1.5 m of roots × 200 mm per m × 50 % = 3300 m³, stored 2723: storage 2723/3300 = 82.5 %`],
+["b",`distribution = 1 − average deviation/average depth
+1.5 m deep at the head and 1.1 at the end: average 1.3, deviation 0.2: 1 − 0.2/1.3 = 85 %`],
 ["v",`And from the plant back to the canal, step by step:`],
 ["b",`CIR = consumptive use − useful rain
 NIR = CIR + washing out + before sowing`],
@@ -644,15 +684,18 @@ FIR = 13.9/0.65 = 21.4
 GIR = 21.4/0.70 = 30.5 cm`],
 ["d",`And should the canal be sized for the average day?`],
 ["v",`For the busiest days. The first watering after sowing is the critical one, called the kor watering, and every farmer needs it in the same few weeks.`],
-["b",`gram: 600 ha × 0.12 m in 18 days = 0.463 m³/s
+["b",`Q = area × depth/time
+gram: 600 ha × 0.12 m in 18 days = 6 000 000 × 0.12/(18 × 86 400) = 0.463 m³/s
 wheat: 1000 ha × 0.15 m in 18 days = 0.965 m³/s
 total 1.428 m³/s`],
 ["v",`Add only the crops that stand in the field at the same time. And if the canal rests on some days, it must carry more on the others:`],
-["b",`from class: sugar cane 900/580 = 1.55, wheat 750/1600 = 0.47, bajra 600/2000 = 0.30 m³/s`],
+["b",`Q = area/duty
+from class: sugar cane 900/580 = 1.55, wheat 750/1600 = 0.47, bajra 600/2000 = 0.30 m³/s`],
 ["b",`winter: 1.55 + 0.47 = 2.02
 summer: 1.55 + 0.30 = 1.85
-time factor 12/20: 2.02/0.6 = 3.37
-capacity factor 0.8: 4.2 m³/s`],
+the larger one counts, 2.02
+the canal runs only 12 of 20 days: 2.02/0.6 = 3.37
+and on average only 0.8 full: 3.37/0.8 = 4.2 m³/s`],
 ["b",`a reservoir for 40 000 ha: water at the fields 30 170 ha·m, 20 % lost in the canal, 10 % in the lake: 30 170/(0.8 × 0.9) = 41 900 ha·m`],
 ["h",`How does the soil stay good?`],
 ["v",`Don't grow the same crop every year. Peas and gram bring nitrogen into the soil, deep roots and shallow roots take from different depths. That's crop rotation. Mixed cropping is something else: two crops at the same time on one field. Farmers do it when the rain isn't sure, so that one of the two survives.`]
@@ -677,11 +720,13 @@ NAGAR.lesson(11,8,[
 ["v",`You can dig it as you like, but it won't stay that way. The river water carries silt. If the water is too slow, the silt drops and the canal fills up. If it is too fast, it cuts the bed and the banks. Somewhere between, it does neither.`],
 ["d",`How do I find that speed?`],
 ["v",`R. G. Kennedy measured canals in Punjab that had stayed the same for many years. He found that the right speed depends mostly on the depth.`],
-["b",`V₀ = 0.55 m D^0.64 = 0.55 × 1.0 × 2^0.64 = 0.86 m/s`],
+["b",`V₀ = 0.55 m D^0.64, V₀ in m/s and D in metres; 0.55 and 0.64 come from Kennedy's measurements
+V₀ = 0.55 × 1.0 × 2^0.64 = 0.86 m/s`],
 ["v",`D is the depth in metres. m is about 1 for the silt of those canals. It is a little more for coarser silt and a little less for finer silt.`],
 ["v",`Whirls that rise from the bed keep the silt floating. The deeper the water, the more speed you need for that. Here's how you design with it: guess the depth, get V₀, the area Q/V₀ and the width. Then calculate the speed that the slope really gives, by Kutter's or Manning's formula. If the two differ, change the depth.`],
 ["b",`from class: 50 m³/s, 1 in 4000, m = 1.1, sides ½ to 1, n = 0.023`],
-["b",`y = 2.5 m: V₀ = 1.09, B = 17.1 m, speed from the slope 1.11
+["b",`y = 2.5 m: V₀ = 0.55 × 1.1 × 2.5^0.64 = 1.09, A = 50/1.09 = 45.9 = B y + 0.5 y², so B = 17.1 m
+R = A/P = 45.9/(17.1 + 2.236 × 2.5) = 2.02, so the slope gives (1/0.023) × 2.02^(2/3) × √(1/4000) = 1.10 m/s
 y = 2.7 m: V₀ = 1.142, B = 14.9 m, speed 1.136 m/s. Good enough`],
 ["s",`silt`,`A canal 2 m deep. Choose a speed below, at and above 0.86 m/s.`],
 ["d",`That gives the speed, but it says nothing about how wide the canal should be.`],
@@ -690,18 +735,24 @@ y = 2.7 m: V₀ = 1.142, B = 14.9 m, speed 1.136 m/s. Good enough`],
 ["v",`Take our main canal. It carries 30 m³/s, and the silt grains are 0.32 mm across. First find the silt factor f. Note that the grain size goes in millimetres.`],
 ["b",`f = 1.76 √d = 1.76 × √0.32 = 0.996`],
 ["v",`Then the speed, and from the speed the area.`],
-["b",`V = (Q f²/140)^(1/6) = 0.773 m/s → A = Q/V = 38.8 m²`],
+["b",`V = (Q f²/140)^(1/6), Lacey's number from his canals, for Q in m³/s and V in m/s
+Q = 30: (30 × 0.996²/140)^(1/6) = 0.773 m/s → A = Q/V = 38.8 m²`],
 ["v",`Then the wetted perimeter, which is the length of bed and sides that touches the water, and the hydraulic mean depth, which is the area divided by that perimeter.`],
-["b",`P = 4.75 √Q = 26.0 m
-R = 2.5 V²/f = 1.50 m`],
+["b",`P = 4.75 √Q = 4.75 × √30 = 26.0 m
+R = 2.5 V²/f = 2.5 × 0.773²/0.996 = 1.50 m`],
 ["v",`And the slope.`],
 ["b",`S = f^(5/3)/(3340 Q^(1/6)) = 1 in 5930`],
 ["g",FIG.lacey,`Lacey's wetted perimeter curve. To carry four times the water, a regime canal becomes only twice as wide.`],
+["v",`This is Lacey's perimeter curve. The flow Q runs sideways and the wetted perimeter P upwards. It rises with √Q.`],
 ["d",`A fall of 1 m in almost 6 km! How can anyone build so gentle a slope?`],
 ["v",`With careful levelling. This is why canals follow the ridges and curve with the land. And it shows why a small mistake in levels can ruin a canal.`],
 ["d",`How do I know the calculation is right?`],
 ["v",`Check R in two ways. The area divided by the perimeter is 38.8/26.0 = 1.49 m, and the formula gave 1.50 m. They agree.`],
 ["b",`to get bed width and depth, with sides ½ to 1: P = B + 2.236 y, A = (B + 0.5 y) y`],
+["d",`For our canal I have A = 38.8 and P = 26.0. Two equations, two unknowns.`],
+["b",`B = 26.0 − 2.236 y, put into A: 26.0 y − 1.736 y² = 38.8
+y = 1.68 m
+B = 26.0 − 2.236 × 1.68 = 22.2 m`],
 ["b",`from class: 35 m³/s, f = 0.9: V = 0.766, A = 45.7, P = 28.1, y = 1.83 m, B = 24.0 m, S = 1 in 7200`],
 ["b",`Lacey's own flow formula: V = 10.8 R^(2/3) S^(1/3)`],
 ["t",`<table><caption>Lacey's three kinds of regime</caption><thead><tr><th>Kind</th><th>Meaning</th></tr></thead><tbody><tr><td>True regime</td><td>steady flow, steady silt, the canal runs in the same loose sand that it carries. Hardly ever quite true</td></tr><tr><td>Initial regime</td><td>only the slope has adjusted, stiff banks hold the width. The formulas don't fit</td></tr><tr><td>Final regime</td><td>width, depth and slope have all adjusted. Half an ellipse, flat for coarse silt, narrow for fine</td></tr></tbody></table>`],
@@ -712,12 +763,14 @@ R = 2.5 V²/f = 1.50 m`],
 ["v",`The drag on the bed is γ R S. For sand and gravel the ratio 0.056 gives a handy rule for grains above 6 mm: d = 11 R S. On the sides the drag is only three quarters as large, but the grains there also want to roll down:`],
 ["b",`resistance on a side slope θ: τ_c √(1 − sin²θ/sin²φ)`],
 ["b",`from class: 6 mm grains, φ = 40°, sides 1.5 to 1 (33.7°), S = 1 in 5000`],
-["b",`bed: R = 0.006 × 5000/11 = 2.73 m
-sides: 2.73 × 0.505/0.75 = 1.84 m. The sides decide`],
+["b",`a grain of d stays if d is at least 11 R S (Shields), so R = d/(11 S)
+bed: 0.006 × 5000/11 = 2.73 m
+sides: they bear √(1 − sin² 33.7°/sin² 40°) = 0.505 of it, and get 0.75 of the pull: 2.73 × 0.505/0.75 = 1.84 m. The sides decide`],
 ["b",`B = 5 m: y = 3.07 m, n = 0.025: V = 0.85 m/s, Q = 25.1 m³/s`],
 ["v",`The sand travels in two ways. Bed load rolls and hops along the bottom. Suspended load floats. And as the water gets faster, the bed changes its face:`],
-["g",FIG.bed118,`The bed of a sandy canal while the water gets faster.`],
-["b",`τ₀/[(γs − γ) d] ≈ 0.056`],
+["g",FIG.bed118,`Bed forms (ripples, dunes, plane bed, antidunes). The bed of a sandy canal while the water gets faster.`],
+["b",`τ₀/[(γ_s − γ) d] ≈ 0.056
+pull of the water on 1 m² divided by the weight of a grain layer under water. Above 0.056 the grains begin to roll (Shields, for rough beds)`],
 ["h",`How do we stop the leak?`],
 ["g",FIG.seepcanal,`Water leaks down from the bed until the water table has risen to the fields.`],
 ["d",`Would it be enough to line the canal?`],
@@ -732,14 +785,17 @@ sides: 2.73 × 0.505/0.75 = 1.84 m. The sides decide`],
 ["b",`triangle: A = y² (θ + cot θ), P = 2y (θ + cot θ), so R = y/2`],
 ["b",`trapezium: A = B y + y² (θ + cot θ), P = B + 2y (θ + cot θ)`],
 ["b",`from class: 15 m³/s, 1 in 9000, n = 0.015, sides 1.5 to 1: θ = 0.588, θ + cot θ = 2.088`],
-["b",`15 = (1/0.015) × 2.088 y² × (y/2)^(2/3) × (1/9000)^½, so y = 2.84 m, and with 0.75 m of freeboard 3.6 m`],
+["b",`Q = (1/n) A R^(2/3) S^½ with A = 2.088 y², R = y/2
+15 = (1/0.015) × 2.088 y² × (y/2)^(2/3) × (1/9000)^½, so y = 2.84 m, and with 0.75 m of freeboard 3.6 m`],
 ["t",`<table><caption>Fastest water a lining bears</caption><thead><tr><th>Concrete</th><th>Burnt clay tiles</th><th>Boulders</th></tr></thead><tbody><tr><td>2.0 to 2.5 m/s</td><td>1.8 m/s</td><td>1.5 m/s</td></tr></tbody></table>`],
 ["t",`<table><caption>Freeboard</caption><thead><tr><th>Flow in m³/s</th><th>above 10</th><th>5 to 10</th><th>1 to 5</th><th>below 1</th></tr></thead><tbody><tr><td>Freeboard</td><td>0.75 m</td><td>0.60 m</td><td>0.50 m</td><td>0.30 m</td></tr></tbody></table>`],
 ["v",`And is it worth it? Compare the money for one year:`],
 ["b",`gain = water saved × its price + repairs saved
 cost = C/n + (C/2) × interest`],
-["b",`from class, 1 km: leak 3.3 falls to 0.01 m³/s for each million m², the wet edge from 18.8 to 18.5 m, 350 000 rupees for 1 m³/s: 21 650 + 752 saved on repairs = 22 400`],
-["b",`lining 333 000 rupees, 40 years, 8 %: 8325 + 13 320 = 21 645
+["b",`from class, 1 km: leak 3.3 falls to 0.01 m³/s for each million m², the wet edge from 18.8 to 18.5 m, 350 000 rupees for 1 m³/s
+saved: (3.3 × 18.8 − 0.01 × 18.5) × 1000/10⁶ = 0.0619 m³/s, worth 21 650
+with 752 saved on repairs: 22 400`],
+["b",`lining 333 000 rupees, 40 years, 8 %: 333 000/40 + (333 000/2) × 0.08 = 8325 + 13 320 = 21 645
 gain/cost = 1.03, just worth it`],
 ["h",`What does a canal meet on its way?`],
 ["v",`It meets land that falls faster than it does, farmers who want water, and rivers that cross its path. For each there's a structure.`],
@@ -770,7 +826,7 @@ mistakes:[`In f = 1.76 √d, the grain size is in millimetres. If you put it in 
 NAGAR.lesson(11,9,[
 ["h",`What does the water do under the weir?`],
 ["v",`A weir is a low wall across the river that raises the water so that it can flow into a canal. Behind it there is a floor, because the falling water would otherwise dig a hole.`],
-["g",FIG.weirseep,`Water enters the sand on the left, passes under the floor, and comes out on the right.`],
+["g",FIG.weirseep,`Seepage path under a weir floor. Water enters the sand on the left, passes under the floor, and comes out on the right.`],
 ["v",`As it moves through the sand it loses push bit by bit. Two things can go wrong. Where it comes out, it can lift the sand grains and carry them away. This is called piping, because a tunnel grows backwards under the weir. And under the floor, the push that is still left presses the floor upward. This is uplift.`],
 ["d",`Which of the two broke this one?`],
 ["v",`Both. The bubbling sand is piping, and the lifted slab is uplift.`],
@@ -782,9 +838,11 @@ NAGAR.lesson(11,9,[
 ["b",`L = C H = 12 × 4 = 48 m`],
 ["v",`C is 12 for coarse sand and 18 for fine sand. H is the difference in water level, 4 m. This floor is 30 m long, with a 3 m deep cut-off wall at the far end. The water goes down one side of it and up the other.`],
 ["t",`<table><caption>Creep numbers</caption><thead><tr><th>Soil</th><th>Bligh</th><th>Lane</th></tr></thead><tbody><tr><td>Fine sand</td><td>15 to 18</td><td>7 to 8.5</td></tr><tr><td>Coarse sand</td><td>12</td><td>5</td></tr><tr><td>Gravel and sand</td><td>5 to 9</td><td>3 to 3.5</td></tr></tbody></table>`],
-["b",`path available = 30 + 2 × 3 = 36 m, less than 48 m → not safe`],
+["b",`path available = floor + 2 × cut-off = 30 + 2 × 3 = 36 m, less than 48 m → not safe`],
 ["d",`Why do we count the cut-off twice?`],
 ["v",`Because the water travels down one face and up the other, 3 m each.`],
+["d",`Then I can repair it. Twelve metres are missing. A second cut-off wall of 6 m at the front end would bring them.`],
+["b",`path = floor + 2 × each cut-off = 30 + 2 × 3 + 2 × 6 = 48 m, just enough after Bligh`],
 ["d",`A path down is surely harder for water than one along the floor. Concrete can settle and leave a gap under it, but a wall driven into the ground is held tight on both sides.`],
 ["v",`You are right, and that is what E. W. Lane argued. He counted the horizontal path at only one third. But both of them are rules of thumb. A. N. Khosla worked out the actual flow.`],
 ["h",`What did Khosla find?`],
@@ -792,9 +850,10 @@ NAGAR.lesson(11,9,[
 ["b",`GE = (H/d) × 1/(π√λ)
 λ = [1 + √(1 + α²)]/2
 α = b/d`],
-["b",`α = 30/3 = 10
-λ = 5.525
-GE = (4/3)/(π × 2.351) = 0.181`],
+["b",`H = 4 m, d = 3 m, b = 30 m
+α = 30/3 = 10
+λ = [1 + √101]/2 = 5.525
+G_E = (4/3)/(π × 2.351) = 0.181`],
 ["d",`What should it be?`],
 ["v",`Sand starts to float when the gradient is about 1. But nobody goes near that, because ground is never uniform and failure is sudden. For coarse sand we stay below 1/5 to 1/6. Taking 1/6, which is 0.167, this weir fails.`],
 ["v",`Khosla also calculated how much push is left at the corners of the floor. With the last cut-off, E is where the floor meets it, D its lower tip, C the outside:`],
@@ -844,7 +903,7 @@ mistakes:[`Don't rely on a long floor alone. Without a cut-off at the downstream
 });
 NAGAR.lesson(11,10,[
 ["h",`What forces act on the dam?`],
-["g",FIG.damforces,`The three main forces. Waves, silt and earthquakes add to them.`],
+["g",FIG.damforces,`Free body diagram of a gravity dam. The three main forces. Waves, silt and earthquakes add to them.`],
 ["v",`The deeper you go, the harder the water pushes. At the surface it is zero, and at depth H it is γw × H. The total for each metre of the dam's length is the area of that triangle, and it acts at a third of the height from the bottom.`],
 ["b",`P = ½ γw H² = ½ × 9.81 × 60² = 17 658 kN for each metre`],
 ["d",`Does it matter how long the lake is behind the dam? A lake of 10 km must push harder than one of 100 m.`],
@@ -883,8 +942,9 @@ heel: −49 kN/m², a small pull`],
 ["h",`How wide must the base be?`],
 ["v",`Take the simplest shape, a triangle with its upright side facing the water. Let Sc be how many times heavier the masonry is than water, and c the share of the uplift that acts: 1 if the drains don't work at all, 0 if there is no uplift. Setting the force exactly at the edge of the middle third gives:`],
 ["b",`B = H/√(Sc − c)`],
-["b",`no uplift: 60/√2.4 = 38.7 m
-full uplift: 60/√1.4 = 50.7 m`],
+["b",`H = 60 m, S_c = 2.4
+no uplift, c = 0: 60/√2.4 = 38.7 m
+full uplift, c = 1: 60/√(2.4 − 1) = 50.7 m`],
 ["d",`So with blocked drains, the same dam needs 12 m more at its base.`],
 ["v",`Yes. And this dam can't grow. If it was built for working drains, it has been less safe than its designers intended ever since they were blocked.`],
 ["d",`And sliding?`],
@@ -895,7 +955,8 @@ full uplift: 60/√1.4 = 50.7 m`],
 ["h",`How high can such a dam be?`],
 ["d",`Could I build the same triangle 200 m high?`],
 ["v",`Not with the same stone. At the toe the stress grows with the height, and at some point the stone would be crushed. For this shape the limit is:`],
-["b",`H = f/[γw(Sc + 1)] = 3000/(9.81 × 3.4) = 89.9 m`],
+["b",`H = f/[γ_w (S_c + 1)], f is the stress that the stone may have, here 3000 kN/m²
+3000/(9.81 × 3.4) = 89.9 m`],
 ["v",`f is the stress you allow, here 3000 kN/m². A dam lower than this is called a low dam, and the simple triangle is enough. A higher one has to be made wider near the bottom than the triangle would be.`],
 ["b",`largest stress in the triangle: γ_w H (S_c − c + 1)
 shear at the toe: γ_w H √(S_c − c)`],
@@ -963,12 +1024,15 @@ NAGAR.lesson(11,11,[
 ["v",`So a 260 m opening is enough for a flood of 3000 m³/s. You then build curved banks of earth on both sides, called guide banks, which lead the river straight through the opening.`],
 ["d",`And if I made the bridge shorter to save money?`],
 ["v",`Then the same flood has to pass through a narrower gap. It speeds up and digs deeper, and it may reach below the foundations. So find out how deep it digs. In a normal straight stretch:`],
-["b",`R = 0.473 (Q/f)^(1/3) = 0.473 × (3000/1.0)^(1/3) = 6.82 m below the highest flood level`],
+["b",`R = 0.473 (Q/f)^(1/3), another of Lacey's measured rules, R in metres and Q in m³/s
+R = 0.473 × (3000/1.0)^(1/3) = 6.82 m below the highest flood level`],
 ["v",`That's for a river with its natural width. If the bridge makes it narrower, use the flow q on each metre: R = 1.35 (q²/f)^(1/3).`],
 ["v",`f is the silt factor from the last chapter. It is 1.0 here. Near the nose of a pier or in a sharp bend, the water swirls and digs about twice as deep.`],
-["b",`2 × 6.82 = 13.6 m below the highest flood level`],
+["b",`depth at the pier = 2 R = 2 × 6.82 = 13.6 m below the highest flood level`],
 ["d",`So the foundation goes down to 13.6 m?`],
 ["v",`Deeper. At 13.6 m there is no soil left around it during the flood. It needs a good length below that to hold on to, which is called the grip length.`],
+["b",`usual rule: grip = a third of the scour depth
+13.6 + 13.6/3 = 18.2 m below the highest flood level`],
 ["d",`When the flood goes down, I'd find the bed at its normal level again. How would anyone know that it had been so deep?`],
 ["v",`They often don't. The river digs the hole at the height of the flood and fills it with loose sand as the water falls. That's why bridges that look fine have failed in the next flood. You have to calculate it, and measure during the flood if you can.`],
 ["s",`scour`,`One flood at a bridge pier, with the numbers that we've just calculated.`],

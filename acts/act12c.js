@@ -1,8 +1,8 @@
-/* Act 12 · chapters 12.9–12.11. Numbers: _build/curriculum/qa/act12_checks.py */
+/* Act 12: chapters 12.9–12.11. Numbers: _build/curriculum/qa/act12_checks.py */
 NAGAR.q(12,{
 t:"Why does the dump at the edge of town keep burning?",short:"Solid waste management",
-sub:"How much and what is in it · density, water, energy · bins, trucks and transfer stations · sorting · compost · burning, gasification, pyrolysis · landfill: size, liner, leachate, gas · hazardous, medical and other waste",
-builds:`<a href="#act12-q8">12.8 Wastes</a>`,leads:`<a href="#act12-q10">12.10 Air</a> · 13 Roads (plastics, fly ash)`,
+sub:"How much and what is in it; density, water, energy; bins, trucks and transfer stations; sorting; compost; burning, gasification, pyrolysis; landfill: size, liner, leachate, gas; hazardous, medical and other waste",
+builds:`<a href="#act12-q8">12.8 Wastes</a>`,leads:`<a href="#act12-q10">12.10 Air</a>, 13 Roads (plastics, fly ash)`,
 walk:{photo:"a12-dump",place:"The open dump by the highway",sk:"dump",why:["poor planning","corruption"],sees:"At the edge of the town there's a hill of mixed rubbish that burns in many places, day and night. Rain runs through it and comes out as a black pool. Nothing was ever sorted, covered or sealed off from the ground."},
 talk:[
 ["n","The dump. Smoke curls from a dozen places; a dog picks through bags."],
@@ -73,7 +73,7 @@ sources:["PW class notes: Environment, Solid Waste Management lectures 1 to 3 an
 
 NAGAR.q(12,{
 t:"Why does the smoke hug the ground in the mornings?",short:"Air and noise pollution",
-sub:"Pollutants and limits · AQI · lapse rate, stability, inversion · mixing height · plume shapes · chimney height, plume rise, Gaussian plume · cyclone, bag filter, precipitator, scrubber · decibels, distance, L_eq, limits for noise",
+sub:"Pollutants and limits; AQI; lapse rate, stability, inversion; mixing height; plume shapes; chimney height, plume rise, Gaussian plume; cyclone, bag filter, precipitator, scrubber; decibels, distance, L_eq, limits for noise",
 builds:`<a href="#act12-q9">12.9 Waste burning</a>`,leads:`<a href="#act12-q11">12.11 Climate</a>`,
 walk:{photo:"a12-smog",place:"The brick kilns and the highway",sk:"lorry",why:["poor planning","climate change"],sees:"On winter mornings the smoke of the brick kilns and of the burning dump lies over the town. By noon it's gone, and in the evening it comes back. The horns of the lorries can be heard from the highway all day."},
 talk:[
@@ -146,8 +146,8 @@ sources:["PW class notes: Environment, Air Pollution lectures 1 to 3, Noise Poll
 
 NAGAR.q(12,{
 t:"Why are the hills bare and the summers hotter?",short:"Ecology, energy and climate",
-sub:"Ecosystem, food chain, energy pyramid · cycles of carbon, nitrogen and phosphorus · eutrophication · biodiversity · greenhouse effect and warming potential · agreements · energy sources · environmental impact assessment",
-builds:`<a href="#act12-q10">12.10 Air</a> · <a href="#act11-q2">11.2 Abstractions</a>`,leads:`14 Planning · Finale`,
+sub:"Ecosystem, food chain, energy pyramid; cycles of carbon, nitrogen and phosphorus; eutrophication; biodiversity; greenhouse effect and warming potential; agreements; energy sources; environmental impact assessment",
+builds:`<a href="#act12-q10">12.10 Air</a>, <a href="#act11-q2">11.2 Abstractions</a>`,leads:`14 Planning, Finale`,
 walk:{photo:"a12-gully",place:"The hills above the town",sk:"ghat",why:["climate change","poor planning"],sees:"The hills above the town were once covered with forest. Now they're bare, with deep gullies. The springs have dried up, and old people say that the summers are hotter and the rain is heavier and shorter than it used to be."},
 talk:[
 ["n","A bare hilltop at noon. Below, the town shimmers in the heat."],
@@ -213,7 +213,7 @@ sources:["PW class notes: Environment, Air Pollution lecture 3 (greenhouse gases
 
 NAGAR.q(12,{
 t:"What stood between the village and the storm?",short:"Living things, conventions, clean energy",
-sub:"Ecotones, niches, population interactions, biomes · kinds of biodiversity, Red List, protected areas, Indian laws · conventions on species, poisons, climate · renewable energy, biofuels, hydrogen, national missions · waste rules",
+sub:"Ecotones, niches, population interactions, biomes; kinds of biodiversity, Red List, protected areas, Indian laws; conventions on species, poisons, climate; renewable energy, biofuels, hydrogen, national missions; waste rules",
 builds:`<a href="#act12-q11">12.11 Ecology and climate</a>`,leads:`<a href="#act15-q3">15.3 Current issues</a>`,
 walk:{place:"The mangrove belt behind the harbour",plain:true,why:["poor planning","climate change"],sees:"Stakes with red ribbons stand in the mud between the mangrove roots. A truck park is planned here. The village behind these trees came through the last cyclone unharmed. The one next to it, without trees, lost forty houses."},
 theory:`<p>This part is for looking things up. Figures are as of December 2026 and change: check them before the exam.</p>
@@ -244,5 +244,5 @@ remember:["Ecotone: border strip, rich in life. Niche: profession, habitat: addr
 formulas:[["Net primary production","all that plants make − what they breathe away"]],
 relief:"The stakes with the red ribbons are gone from the mangrove belt. The trucks stand on a dry field two kilometres inland, and children count herons from the harbour wall.",
 blessing:"Varuṇa, keeper of the waters: may the shore stay whole.",
-sources:["PW · Energy and Environment (class notes, practice sheet)","Checked in December 2026: PIB, MNRE, NTCA, pmindia.gov.in, UNFCCC, UNESCO reports"]
+sources:["PW; Energy and Environment (class notes, practice sheet)","Checked in December 2026: PIB, MNRE, NTCA, pmindia.gov.in, UNFCCC, UNESCO reports"]
 });

@@ -1,8 +1,8 @@
-/* Act 4 · chapters 4.6–4.9. Numbers: _build/curriculum/qa/act4_checks.py */
+/* Act 4: chapters 4.6–4.9. Numbers: _build/curriculum/qa/act4_checks.py */
 NAGAR.q(4,{
 t:"Why do the wall's joints wash out?",short:"Mortars and masonry bonds",
-sub:"Lime, cement and composite mortars · proportions and uses · tests · brick masonry bonds: English, Flemish and others · defects and their prevention",
-builds:`<a href="#act4-q1">4.1 Bricks</a> · <a href="#act4-q2">4.2 Cement</a>`,leads:`<a href="#act8-q9">8.9 Masonry design</a>`,
+sub:"Lime, cement and composite mortars; proportions and uses; tests; brick masonry bonds: English, Flemish and others; defects and their prevention",
+builds:`<a href="#act4-q1">4.1 Bricks</a>, <a href="#act4-q2">4.2 Cement</a>`,leads:`<a href="#act8-q9">8.9 Masonry design</a>`,
 walk:{place:"The boundary wall by the school",sk:"boundary",why:["bad materials","poor engineering"],sees:"The school's boundary wall has joints that rake out with a finger; one stretch has a long vertical crack running straight up through the courses. The mortar was mostly dirty sand with too little cement, and the bricks were laid with their vertical joints in line."},
 talk:[
 ["n","A boundary wall, its joints sandy and hollow, a crack running straight up."],
@@ -37,12 +37,12 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): English bond is stronger than Flemish bond for the same wall thickness. Reason (R): English bond has no continuous vertical joints inside the wall.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Flemish has some internal straight joints."}],
 remember:["Mortar functions: bed, bond, seal, finish.","Cement mortar 1:3–1:6; composite cement–lime.","English: alternate header and stretcher courses; queen closer.","Flemish: alternate headers and stretchers in each course.","No continuous vertical joints."],
 formulas:[],
-sources:["PW · BMC · Brick Masonry & Mortar (class notes, DPP)"]
+sources:["PW; BMC; Brick Masonry & Mortar (class notes, DPP)"]
 });
 
 NAGAR.q(4,{
 t:"What ate the temple doors from inside?",short:"Timber",
-sub:"Structure of a tree · classification · properties · defects · seasoning · decay and preservation · fire resistance · wood-based products",
+sub:"Structure of a tree; classification; properties; defects; seasoning; decay and preservation; fire resistance; wood-based products",
 builds:`<a href="#act4-q1">4.1</a>`,leads:`<a href="#act4-q8">4.8 Other materials</a>`,
 walk:{photo:"a4-termite",place:"The temple doors",sk:"termite",why:["bad materials","poor engineering"],sees:"The temple's carved doors look whole, but a knock sounds hollow: termites have eaten the sapwood from inside, leaving a paper-thin shell. The timber was unseasoned, untreated sapwood, set straight on a damp floor."},
 talk:[
@@ -76,15 +76,15 @@ practice:[
 {level:"pre",q:"Plywood is made with an odd number of veneers to:",o:["Save glue","Balance stresses and avoid warping","Reduce weight","Increase thickness only"],a:1,w:"Symmetry."},
 {level:"pre",q:"A crack running from the pith outward is a:",o:["Cup shake","Heart shake","Ring shake","Knot"],a:1,w:"Radial from centre."},
 {level:"main",ar:true,q:"Assertion (A): Seasoning increases the strength and durability of timber. Reason (R): Removing water below the fibre saturation point stiffens the fibres and deprives fungi of moisture.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Why season."}],
-remember:["Heartwood durable; sapwood perishable.","MC = (W − Wd)/Wd; FSP ≈ 25–30 %.","Defects: knots, shakes, checks; decay; insects.","Seasoning: air, kiln, water, chemical; preservatives: creosote, CCA; pressure methods.","Plywood: odd number of crossed plies."],
-formulas:[["Moisture content","(W − Wd)/Wd × 100"]],
-sources:["PW · BMC · Timber 01–03 (class notes, DPP)","Numbers in qa/act4_checks.py"]
+remember:["Heartwood durable; sapwood perishable.","MC = (W − W_d)/W_d; FSP ≈ 25–30 %.","Defects: knots, shakes, checks; decay; insects.","Seasoning: air, kiln, water, chemical; preservatives: creosote, CCA; pressure methods.","Plywood: odd number of crossed plies."],
+formulas:[["Moisture content","(W − W_d)/W_d × 100"]],
+sources:["PW; BMC; Timber 01–03 (class notes, DPP)","Numbers in qa/act4_checks.py"]
 });
 
 NAGAR.q(4,{
 t:"Why had the steel rusted before it was laid?",short:"Steel, aluminium, glass, plastics, FRP and paints",
-sub:"Iron and steel making · structural steel and reinforcing bars · alloying elements · aluminium · glass · polymers · fibre-reinforced polymers · paints, varnishes and distempers",
-builds:`<a href="#act4-q1">4.1</a>`,leads:`<a href="#act9-q1">9.1 Steel design</a> · <a href="#act4-q9">4.9 Material science</a>`,
+sub:"Iron and steel making; structural steel and reinforcing bars; alloying elements; aluminium; glass; polymers; fibre-reinforced polymers; paints, varnishes and distempers",
+builds:`<a href="#act4-q1">4.1</a>`,leads:`<a href="#act9-q1">9.1 Steel design</a>, <a href="#act4-q9">4.9 Material science</a>`,
 walk:{photo:"a4-rebar",place:"The steel yard behind the market",sk:"rail",why:["bad materials","poor planning"],sees:"Behind the market, bundles of reinforcing bars lie on bare earth in the rain, scaled with flaking rust; some carry no grade markings at all. Their mill certificates are missing."},
 talk:[
 ["n","Rust-red bundles in the mud, flakes falling when lifted."],
@@ -116,13 +116,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Reinforcement with loose, flaky rust should be cleaned before use. Reason (R): Loose scale reduces bond with concrete.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Tight thin rust is acceptable."}],
 remember:["Cast iron 2–4.5 % C; steel < 2 %; structural ~0.2–0.3 %.","Cr, Ni: stainless; Mn: strength.","Fe250/415/500/550; TMT.","Thermoplastic vs thermoset; FRP.","Paint: base, vehicle, pigment, solvent, drier, extender."],
 formulas:[],
-sources:["PW · BMC · Steel and Aluminium, Glass & FRP, Plastics, Paints and Varnishes (class notes, DPP)"]
+sources:["PW; BMC; Steel and Aluminium, Glass & FRP, Plastics, Paints and Varnishes (class notes, DPP)"]
 });
 
 NAGAR.q(4,{
 t:"Why does one steel bend and another shatter?",short:"Material science",
-sub:"Atomic structure and bonding · crystal structures, packing, Miller indices · defects · phase diagrams and the iron–carbon system · heat treatment · mechanical properties and testing · corrosion · electrical and magnetic materials · composites, ceramics, polymers, nanomaterials",
-builds:`<a href="#act5-q1">5.1 Stress–strain</a> · <a href="#act4-q8">4.8</a>`,leads:`<a href="#act9-q1">9.1</a>`,
+sub:"Atomic structure and bonding; crystal structures, packing, Miller indices; defects; phase diagrams and the iron–carbon system; heat treatment; mechanical properties and testing; corrosion; electrical and magnetic materials; composites, ceramics, polymers, nanomaterials",
+builds:`<a href="#act5-q1">5.1 Stress–strain</a>, <a href="#act4-q8">4.8</a>`,leads:`<a href="#act9-q1">9.1</a>`,
 walk:{place:"The broken railing (9.1) again",sk:"railing",why:["bad materials"],sees:"Back at the canal bridge, the snapped railing post (9.1) lies beside a good steel post that was bent by the same cart but held. Under a lens, the broken face is granular and bright; the bent post's metal is stretched and smooth."},
 talk:[
 ["n","Two posts side by side: one snapped, one bent."],
@@ -156,28 +156,28 @@ practice:[
 {level:"pre",q:"Cathodic protection makes the protected structure the:",o:["Anode","Cathode","Electrolyte","Insulator"],a:1,w:"Sacrificial anode or impressed current."},
 {level:"main",ar:true,q:"Assertion (A): Fine-grained steel is both stronger and tougher than coarse-grained steel. Reason (R): Grain boundaries obstruct dislocation motion and crack propagation.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Hall–Petch."}],
 remember:["Bonds: ionic, covalent, metallic, secondary.","APF: SC 0.52, BCC 0.68, FCC/HCP 0.74.","Defects: point, line (dislocations), planar.","Fe–C: eutectoid ~0.8 % C at 727 °C; eutectic 4.3 % C.","Anneal, normalise, quench, temper; Charpy for toughness."],
-formulas:[["Packing factor","APF = n(4/3)πr³/a³"],["Hall–Petch","σy = σ0 + kd^(−1/2)"]],
+formulas:[["Packing factor","APF = n(4/3)πr³/a³"],["Hall–Petch","σ_y = σ_0 + kd^(−1/2)"]],
 relief:"The kiln burns its bricks fully and the salt-free earth is chosen; the godown's cement stands on platforms and is used in order; the sand is washed and weighed; the hall's slab is cured under wet sacking; the cube register shows its results above the line; new doors of seasoned, treated heartwood hang in the temple; the steel lies covered, with its certificates. On a clear morning, without a word, a potter at the kiln lifts a brick from the stack, taps it, and smiles at the ring.",
 blessing:"Agni, who tempers clay and steel: what has passed through the fire well endures.",
-sources:["PW · Mechanical Materials, Electrical Materials (class notes)","Numbers in qa/act4_checks.py"]
+sources:["PW; Mechanical Materials, Electrical Materials (class notes)","Numbers in qa/act4_checks.py"]
 });
 
 NAGAR.q(4,{
 t:"Why did the lamp at the jetty go out?",short:"Wires, insulators, magnets, chips",
-sub:"Conductors, resistivity and temperature · thermoelectric effects · superconductors · dielectrics, polarisation and losses · piezo-, pyro- and ferroelectric materials · magnetic materials, hysteresis, ferrites · semiconductors, doping, Hall effect",
+sub:"Conductors, resistivity and temperature; thermoelectric effects; superconductors; dielectrics, polarisation and losses; piezo-, pyro- and ferroelectric materials; magnetic materials, hysteresis, ferrites; semiconductors, doping, Hall effect",
 builds:`<a href="#act4-q9">4.9 Material science</a>`,leads:`<a href="#act5-q1">5.1 Stress and strain</a>`,
 walk:{place:"The jetty after sunset",plain:true,why:["poor engineering"],sees:"A new solar lamp on the jetty has gone dark. In its open box, a copper wire is twisted together with an aluminium one, and the joint has turned to green and white powder in the salt air."},
 theory:`<h4>Conductors</h4>
-<div class="eq">J = σE, σ = ne²τ/m = neμ<br>ρ₂ = ρ₁(1 + αΔT)<br>alloy: ρ = ρ<sub>thermal</sub> + ρ<sub>residual</sub></div>
+<div class="eq">J = σE<br>σ = ne²τ/m = neμ<br>ρ₂ = ρ₁(1 + αΔT)<br>alloy: ρ = ρ<sub>thermal</sub> + ρ<sub>residual</sub></div>
 <p>Superconductors lose all resistance below T<sub>c</sub> and push the magnetic field out (Meissner effect). H<sub>c</sub> = H<sub>0</sub>[1 − (T/T<sub>c</sub>)²].</p>
 <h4>Dielectrics</h4>
 <div class="eq">D = ε<sub>0</sub>E + P = ε<sub>0</sub>ε<sub>r</sub>E<br>P = ε<sub>0</sub>(ε<sub>r</sub> − 1)E = NαE<br>tan δ = ε″/ε′<br>loss for each volume = ωε<sub>0</sub>ε′ tan δ E²</div>
 <p>Electronic and ionic polarisation don't depend on temperature. Orientational polarisation goes with 1/T.</p>
 <h4>Magnetic materials</h4>
-<div class="eq">B = μ<sub>0</sub>(H + M)<br>M = χ<sub>m</sub>H, μ<sub>r</sub> = 1 + χ<sub>m</sub></div>
+<div class="eq">B = μ<sub>0</sub>(H + M)<br>M = χ<sub>m</sub>H<br>μ<sub>r</sub> = 1 + χ<sub>m</sub></div>
 <p>Diamagnetic: χ<sub>m</sub> small and negative. Paramagnetic: small and positive. Ferromagnetic: very large, with hysteresis, up to the Curie temperature (iron 1043 K).</p>
 <h4>Semiconductors</h4>
-<div class="eq">σ = e(nμ<sub>n</sub> + pμ<sub>p</sub>)<br>np = n<sub>i</sub>²<br>V<sub>H</sub> = BI/(new), R<sub>H</sub> = 1/(ne), μ = σR<sub>H</sub></div>
+<div class="eq">σ = e(nμ<sub>n</sub> + pμ<sub>p</sub>)<br>np = n<sub>i</sub>²<br>V<sub>H</sub> = BI/(new)<br>R<sub>H</sub> = 1/(ne)<br>μ = σR<sub>H</sub></div>
 <p class="trap"><b>Exam traps.</b> A metal conducts worse when it's hot, a pure semiconductor better. A doped semiconductor is still neutral as a whole. All ferroelectric materials are pyroelectric, and all pyroelectric ones piezoelectric, but not the other way round.</p>`,
 solved:[
 {t:"Magnetic field in a material",level:"main",given:"Magnetisation M = 3300 A/m, flux density B = 0.0044 Wb/m².",req:"Field intensity H and relative permeability.",assume:"M parallel to H.",eq:"B = μ₀(H + M)",rows:[["H","0.0044/(4π × 10⁻⁷) − 3300","201 A/m"],["μr","1 + 3300/201.4","17.4"]],answer:"H = 201 A/m; relative permeability 17.4.",meaning:"Most of the field comes from the material itself.",mistakes:"Forgetting to subtract M."}],
@@ -192,9 +192,9 @@ practice:[
 {level:"pre",q:"For the core of a transformer you want",o:["a fat hysteresis loop","a thin hysteresis loop","a diamagnetic material","a superconductor"],a:1,w:"The area of the loop is lost as heat."},
 {level:"pre",q:"In a superconductor below its critical temperature, the magnetic susceptibility is",o:["0","+1","−1","very large"],a:2,w:"B = 0, so M = −H."},
 {level:"pre",q:"Which polarisation gets weaker with heat?",o:["electronic","ionic","orientational","none"],a:2,w:"Heat shakes the dipoles out of line: 1/T."}],
-remember:["σ = neμ; hot metal conducts worse, hot silicon better.","Superconductor: R = 0 and B = 0.","P = ε₀(εr − 1)E; loss with tan δ.","B = μ₀(H + M); loop area = heat.","np = ni²; Hall effect gives type, number and mobility."],
-formulas:[["Resistance and temperature","ρ₂ = ρ₁(1 + αΔT)"],["Polarisation","P = ε₀(εr − 1)E"],["Flux density","B = μ₀(H + M)"],["Mass action","np = ni²"],["Hall coefficient","R_H = 1/(ne)"]],
+remember:["σ = neμ; hot metal conducts worse, hot silicon better.","Superconductor: R = 0 and B = 0.","P = ε₀(ε_r − 1)E; loss with tan δ.","B = μ₀(H + M); loop area = heat.","np = ni²; Hall effect gives type, number and mobility."],
+formulas:[["Resistance and temperature","ρ₂ = ρ₁(1 + αΔT)"],["Polarisation","P = ε₀(ε_r − 1)E"],["Flux density","B = μ₀(H + M)"],["Mass action","np = ni²"],["Hall coefficient","R_H = 1/(ne)"]],
 relief:"The jetty lamp burns through the night. Every joint on the shore now sits in a sealed box, with the right clamp, and the boatmen come home by its light.",
 blessing:"Agni, lightning in the cloud and lamp in the hand: may your light find a clean path.",
-sources:["PW · Electrical Materials (class notes, practice sheet)"]
+sources:["PW; Electrical Materials (class notes, practice sheet)"]
 });

@@ -46,7 +46,7 @@ N.sim("consol",el=>N.mkSim(el,{cap:"Settlement of a 4 m clay layer against time 
  s.svg.innerHTML=g;}));
 /* 3.8 Mohr–Coulomb triaxial */
 N.sim("mcoul",el=>N.mkSim(el,{cap:"Triaxial test: Mohr circle growing to the Mohr–Coulomb failure line",
- ctl:[{id:"s3",l:"Cell pressure σ′₃ (kPa)",min:0,max:300,step:10,v:100},{id:"c",l:"Cohesion c′ (kPa)",min:0,max:50,step:1,v:0},{id:"phi",l:"Friction angle φ′ (°)",min:0,max:45,step:1,v:30},{id:"q",l:"Deviator applied (% of failure)",min:10,max:100,step:1,v:80}],
+ ctl:[{id:"s3",l:"Cell pressure σ′₃ (kPa)",min:0,max:300,step:10,v:280},{id:"c",l:"Cohesion c′ (kPa)",min:0,max:50,step:1,v:0},{id:"phi",l:"Friction angle φ′ (°)",min:0,max:45,step:1,v:30},{id:"q",l:"Deviator applied (% of failure)",min:10,max:100,step:1,v:80}],
  read:[{id:"df",l:"Deviator at failure"},{id:"s1",l:"σ′₁ at failure"},{id:"pl",l:"Failure plane to major principal plane"}]}).run((s,W,H)=>{
  const {s3,c,phi,q}=s.V,r=phi*Math.PI/180,Kp=Math.tan(Math.PI/4+r/2)**2,s1f=s3*Kp+2*c*Math.sqrt(Kp),df=s1f-s3,dev=df*q/100,s1=s3+dev;
  s.out("s3",s3);s.out("c",c);s.out("phi",phi);s.out("q",q);s.set("df",f(df,1)+" kPa");s.set("s1",f(s1f,1)+" kPa");s.set("pl",f(45+phi/2,1)+"°");

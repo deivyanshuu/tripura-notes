@@ -12,7 +12,7 @@ N.sim("traverse",el=>N.mkSim(el,{cap:"Four lines (WCB 0°, 90°, 180°, 270°) w
  s.out("e1",f(e1,1));s.out("e2",e2);s.set("cl",f(e,3)+" m");s.set("pr",e>0?"1 in "+f(per/e,0):"perfect");s.mood(per/e<2000?"hurt":per/e<5000?"tense":"calm",per/e<2000?"Too coarse even for rough work: re-measure.":per/e<5000?"Acceptable for small surveys, not for boundaries.":"Good closure.");
  const sc=(Math.min(W,H)-60)/300,ox=W/2-125*sc,oy=H-30,X=p=>ox+p[0]*sc,Y=p=>oy-p[1]*sc;
  let o=`<path d="M${P.map(p=>X(p)+" "+Y(p)).join(" L")}" fill="none" stroke="var(--red)" stroke-width="2" stroke-dasharray="5 3"/><path d="M${Q.map(p=>X(p)+" "+Y(p)).join(" L")}" fill="none" stroke="var(--ink)" stroke-width="2"/>`;
- o+=TR(X(P[4])+6,Y(P[4]),"misclosure")+T(10,16,"dashed: as measured · solid: Bowditch-adjusted");s.svg.innerHTML=o;}));
+ o+=TR(X(P[4])+6,Y(P[4]),"misclosure")+T(10,16,"dashed: as measured, solid: Bowditch-adjusted");s.svg.innerHTML=o;}));
 /* 2.4 field book */
 N.sim("fieldbook",el=>N.mkSim(el,{cap:"HI method from BM (RL 100.000 m): BS on BM, FS to a change point, BS again, FS to the plinth",
  ctl:[{id:"b1",l:"BS on BM (m)",min:.5,max:3.5,step:.005,v:1.250},{id:"f1",l:"FS on CP (m)",min:.5,max:3.5,step:.005,v:2.640},{id:"b2",l:"BS on CP (m)",min:.5,max:3.5,step:.005,v:1.115},{id:"f2",l:"FS on plinth (m)",min:.2,max:3.5,step:.005,v:0.380}],

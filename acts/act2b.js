@@ -1,7 +1,7 @@
-/* Act 2 · chapters 2.6–2.10. Numbers: _build/curriculum/qa/act2_checks.py */
+/* Act 2: chapters 2.6–2.10. Numbers: _build/curriculum/qa/act2_checks.py */
 NAGAR.q(2,{
 t:"How do we draw Tripura's first honest map?",short:"Plane table surveying and map making",
-sub:"Plane table and accessories · setting up and orientation · radiation, intersection, traversing, resection · two- and three-point problems · errors · maps, scales and toposheets",
+sub:"Plane table and accessories; setting up and orientation; radiation, intersection, traversing, resection; two- and three-point problems; errors; maps, scales and toposheets",
 builds:`<a href="#act2-q3">2.3</a>`,leads:`<a href="#act2-q7">2.7 Photogrammetry</a>`,
 walk:{place:"The ghat, with a drawing board",sk:"map",why:["poor planning"],sees:"On the ghat, Deivyanshuu sets up a drawing board on a tripod. The town's three old maps disagree about where the lanes run; one even shows a pond that was filled thirty years ago."},
 talk:[
@@ -35,13 +35,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Plane tabling reduces the chance of omitting details. Reason (R): The map is plotted in the field while the ground is in view.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Advantage."}],
 remember:["Level, centre, orient.","Radiation, intersection, traversing, resection.","Three-point: mechanical, Bessel, Lehmann.","Two-point problem.","Toposheets 1:250 000, 1:50 000, 1:25 000."],
 formulas:[],
-sources:["PW · Surveying · Plane Table (class notes, DPP)"]
+sources:["PW; Surveying; Plane Table (class notes, DPP)"]
 });
 
 NAGAR.q(2,{
 t:"What does the town look like from the sky?",short:"Photogrammetry, remote sensing, GNSS and field astronomy",
-sub:"Aerial and terrestrial photogrammetry · scale of a vertical photograph · relief displacement · flight planning and overlaps · stereoscopy and parallax · remote sensing: spectrum, platforms, resolution · GNSS: principles, segments, DGPS, RTK · field astronomy",
-builds:`<a href="#act2-q6">2.6</a>`,leads:`11 Catchments · 13 Alignment`,
+sub:"Aerial and terrestrial photogrammetry; scale of a vertical photograph; relief displacement; flight planning and overlaps; stereoscopy and parallax; remote sensing: spectrum, platforms, resolution; GNSS: principles, segments, DGPS, RTK; field astronomy",
+builds:`<a href="#act2-q6">2.6</a>`,leads:`11 Catchments, 13 Alignment`,
 walk:{place:"The hill temple's roof",sk:"hospital",why:["poor planning"],sees:"From the hill temple's roof, the whole town lies below: the dry river channels, the encroached ponds, the bare hills. A satellite image of thirty years ago shows a green, wetter town."},
 talk:[
 ["n","The temple roof at dawn, the town spread out below."],
@@ -60,7 +60,7 @@ theory:`<h4>Photogrammetry</h4>
 <p>GPS, GLONASS, Galileo, NavIC; space, control and user segments; pseudo-range positioning (four satellites for 3-D plus clock); errors (ionosphere, troposphere, multipath, geometry: DOP); DGPS and RTK for centimetre accuracy. Field astronomy: celestial sphere, coordinate systems, determination of azimuth and latitude by star or sun observations (thin PW coverage: standard concepts).</p>
 <p class="trap"><b>Exam traps.</b> Relief displacement is radially outward for objects above the datum and zero at the principal point. Higher flying height gives a smaller scale.</p>`,
 solved:[
-{t:"Photo scale, relief and flight planning (PW sheet)",level:"main",given:"(a) Altitude 1500 m above MSL, f = 20 cm, terrain at 500 m. (b) Image of a hilltop 96 mm from the principal point; hill 500 m high; flying height 4000 m. (c) Exposures 20 s apart, 1000 m apart on the ground. (d) Scale 1 cm = 100 m, photo 23 × 23 cm, 150 km², overlaps 60 % and 30 %.",req:"(a) Scale; (b) relief displacement; (c) ground speed; (d) photographs.",assume:"Vertical photographs.",eq:"S = f/(H − h); d = rh/H",rows:[["(a)","0.2/1000","1 : 5000"],["(b)","96 × 500/4000","12 mm"],["(c)","1000/20 m/s","180 km/h"],["(d) ground per photo","2300 × 0.4 by 2300 × 0.7","920 m × 1610 m"],["(d) number","150 × 10⁶/(920 × 1610)","101"]],answer:"1:5000; 12 mm; 180 km/h; about 101 photographs (PW keys for a, c, d).",meaning:"The town's old and new photographs, rectified, are the first evidence for flood and planning maps.",mistakes:"(a) using height above MSL instead of above the terrain."}],
+{t:"Photo scale, relief and flight planning (PW sheet)",level:"main",given:"(a) Altitude 1500 m above MSL, f = 20 cm, terrain at 500 m. (b) Image of a hilltop 96 mm from the principal point; hill 500 m high; flying height 4000 m. (c) Exposures 20 s apart, 1000 m apart on the ground. (d) Scale 1 cm = 100 m, photo 23 × 23 cm, 150 km², overlaps 60 % and 30 %.",req:"(a) Scale; (b) relief displacement; (c) ground speed; (d) photographs.",assume:"Vertical photographs.",eq:"S = f/(H − h)<br>d = rh/H",rows:[["(a)","0.2/1000","1 : 5000"],["(b)","96 × 500/4000","12 mm"],["(c)","1000/20 m/s","180 km/h"],["(d) ground per photo","2300 × 0.4 by 2300 × 0.7","920 m × 1610 m"],["(d) number","150 × 10⁶/(920 × 1610)","101"]],answer:"1:5000; 12 mm; 180 km/h; about 101 photographs (PW keys for a, c, d).",meaning:"The town's old and new photographs, rectified, are the first evidence for flood and planning maps.",mistakes:"(a) using height above MSL instead of above the terrain."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Drone surveys with ground control points; satellite images for change detection; RTK GNSS for control, checked against traditional traverses.</p>
 <p><span class="tag acad">Academic simplification</span>Vertical photographs assumed; real ones are slightly tilted and need rectification.</p></div>`,
@@ -74,14 +74,14 @@ practice:[
 {level:"pre",q:"LiDAR is an example of:",o:["Passive remote sensing","Active remote sensing","Field astronomy","Plane tabling"],a:1,w:"Emits laser pulses."},
 {level:"main",ar:true,q:"Assertion (A): Higher flying height reduces relief displacement for the same object. Reason (R): Relief displacement is inversely proportional to flying height.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"d = rh/H."}],
 remember:["S = f/(H − h).","d = rh/H (radial, outward).","Overlaps ~60 % / 30 %.","Remote sensing: passive vs active; four resolutions.","GNSS: 4 satellites; DGPS, RTK."],
-formulas:[["Photo scale","S = f/(H − h)"],["Relief displacement","d = rh/H"],["Photos","N ≈ A/[L(1 − pl) W(1 − pw)]"]],
-sources:["PW · Surveying · Photogrammetry DPP Q5, Q8, Q13, Q16 (typed keys); remote sensing, GNSS and field astronomy thin in PW: standard concepts","Numbers in qa/act2_checks.py"]
+formulas:[["Photo scale","S = f/(H − h)"],["Relief displacement","d = rh/H"],["Photos","N ≈ A/[L(1 − p_l) W(1 − p_w)]"]],
+sources:["PW; Surveying; Photogrammetry DPP Q5, Q8, Q13, Q16 (typed keys); remote sensing, GNSS and field astronomy thin in PW: standard concepts","Numbers in qa/act2_checks.py"]
 });
 
 NAGAR.q(2,{
 t:"How do we peg the sharp curve so the road bends gently?",short:"Curves",
-sub:"Simple circular curves: elements, degree of curve · setting out by offsets and by deflection angles (Rankine) · compound and reverse curves · transition curves: length, shift · vertical curves",
-builds:`<a href="#act2-q3">2.3 Theodolite</a>`,leads:`<a href="#act13-q2">13.2 Geometric design</a> · <a href="#act13-q8">13.8 Railway curves</a>`,
+sub:"Simple circular curves: elements, degree of curve; setting out by offsets and by deflection angles (Rankine); compound and reverse curves; transition curves: length, shift; vertical curves",
+builds:`<a href="#act2-q3">2.3 Theodolite</a>`,leads:`<a href="#act13-q2">13.2 Geometric design</a>, <a href="#act13-q8">13.8 Railway curves</a>`,
 walk:{place:"The sharp curve (13.2)",sk:"bend",why:["poor engineering"],sees:"The sharp curve where the bus left the road was pegged by eye years ago: its radius varies along the bend, tightening suddenly near the rock."},
 talk:[
 ["n","The sharp curve again, now with a theodolite set at the point where the curve begins."],
@@ -101,8 +101,8 @@ theory:`<h4>Simple curve elements</h4>
 <p class="trap"><b>Exam traps.</b> Δ is the deflection angle, 180° minus the angle of intersection. Rankine's δ is in minutes. Shift = L²/24R.</p>`,
 sim:{name:"curveset",title:"peg the curve",cap:"Simple circular curve set out by Rankine's deflection angles from the tangent point: change R, Δ and the chord, and see the pegs and the angles."},
 solved:[
-{t:"Setting out the new curve",level:"main",given:"Point of intersection at chainage 1585.60 m; angle of intersection 140° (so Δ = 40°); R = 600 m; 20 m chords; transition 100 m long.",req:"T, L, chainages of PC and PT, deflection angle for a full chord, shift.",assume:"Simple curve with transitions computed separately.",eq:"T = R tan(Δ/2); δ = 1718.9c/R",rows:[["T","600 tan 20°","218.38 m"],["L","600 × 40π/180","418.88 m"],["PC","1585.60 − 218.38","1367.22 m"],["PT","1367.22 + 418.88","1786.10 m"],["δ (20 m chord)","1718.9 × 20/600","57.3′"],["Shift","100²/(24 × 600)","0.69 m"]],answer:"Pegs every 20 m at cumulative deflections of 57.3′; the transition shifts the circle 0.69 m inward.",meaning:"A true 600 m circle lets buses keep 80 km/h with light banking: e + f = 80²/(127 × 600) = 0.084 (13.2).",mistakes:"Using 140° as Δ."},
-{t:"Long chord and mid-ordinate (PW sheet)",level:"pre",given:"Two straights meet at 120° (deflection 60°); R = 600 m.",req:"Long chord and mid-ordinate.",assume:"Δ = 60°.",eq:"LC = 2R sin(Δ/2); M = R(1 − cos(Δ/2))",rows:[["LC","2 × 600 × sin 30°","600 m"],["M","600(1 − cos 30°)","80.4 m"]],answer:"600 m and 80.4 m (PW key).",meaning:"Quick checks on a set-out curve.",mistakes:"Mixing the two answers' order."}],
+{t:"Setting out the new curve",level:"main",given:"Point of intersection at chainage 1585.60 m; angle of intersection 140° (so Δ = 40°); R = 600 m; 20 m chords; transition 100 m long.",req:"T, L, chainages of PC and PT, deflection angle for a full chord, shift.",assume:"Simple curve with transitions computed separately.",eq:"T = R tan(Δ/2)<br>δ = 1718.9c/R",rows:[["T","600 tan 20°","218.38 m"],["L","600 × 40π/180","418.88 m"],["PC","1585.60 − 218.38","1367.22 m"],["PT","1367.22 + 418.88","1786.10 m"],["δ (20 m chord)","1718.9 × 20/600","57.3′"],["Shift","100²/(24 × 600)","0.69 m"]],answer:"Pegs every 20 m at cumulative deflections of 57.3′; the transition shifts the circle 0.69 m inward.",meaning:"A true 600 m circle lets buses keep 80 km/h with light banking: e + f = 80²/(127 × 600) = 0.084 (13.2).",mistakes:"Using 140° as Δ."},
+{t:"Long chord and mid-ordinate (PW sheet)",level:"pre",given:"Two straights meet at 120° (deflection 60°); R = 600 m.",req:"Long chord and mid-ordinate.",assume:"Δ = 60°.",eq:"LC = 2R sin(Δ/2)<br>M = R(1 − cos(Δ/2))",rows:[["LC","2 × 600 × sin 30°","600 m"],["M","600(1 − cos 30°)","80.4 m"]],answer:"600 m and 80.4 m (PW key).",meaning:"Quick checks on a set-out curve.",mistakes:"Mixing the two answers' order."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Set curves with theodolite or total station from computed coordinates; check by the external and mid-ordinates; peg transitions before circular arcs.</p>
 <p><span class="tag acad">Academic simplification</span>Arc ≈ chord for short chords; for sharp curves use sub-chords.</p></div>`,
@@ -117,13 +117,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Reverse curves are avoided on high-speed roads and railways. Reason (R): The sudden change of direction of centrifugal force makes superelevation impossible to provide properly at the reversal point.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Need a straight between."}],
 remember:["T = R tan(Δ/2); L = πRΔ/180; LC = 2R sin(Δ/2); M = R(1 − cos(Δ/2)); E = R(sec(Δ/2) − 1).","R ≈ 1719/D (30 m).","δ = 1718.9c/R minutes.","Shift = L²/24R.","Δ = 180° − angle of intersection."],
 formulas:[["Tangent length","T = R tan(Δ/2)"],["Curve length","L = πRΔ/180"],["Deflection angle","δ = 1718.9c/R (min)"],["Shift","S = L²/(24R)"]],
-sources:["PW · Surveying · Curve DPP Q9, Q10 (typed keys)","Numbers in qa/act2_checks.py"]
+sources:["PW; Surveying; Curve DPP Q9, Q10 (typed keys)","Numbers in qa/act2_checks.py"]
 });
 
 NAGAR.q(2,{
 t:"Why was the new clinic built a metre off its plan?",short:"Setting out works",
-sub:"Building layout: centre-line method, profiles, batter boards · culverts · canal and road centre-lines · bridge layout by triangulation · checking",
-builds:`<a href="#act2-q3">2.3</a> · <a href="#act2-q4">2.4</a> · <a href="#act2-q8">2.8</a>`,leads:`14 Construction`,
+sub:"Building layout: centre-line method, profiles, batter boards; culverts; canal and road centre-lines; bridge layout by triangulation; checking",
+builds:`<a href="#act2-q3">2.3</a>, <a href="#act2-q4">2.4</a>, <a href="#act2-q8">2.8</a>`,leads:`14 Construction`,
 walk:{place:"The new clinic site",sk:"school",why:["poor engineering"],sees:"The new clinic's foundations were dug a metre off the approved plan and slightly out of square: the mason measured from a crooked compound wall instead of from fixed reference pegs, and nobody checked the diagonals."},
 talk:[
 ["n","A foundation trench, its corners not quite square, a metre from the pegs on the drawing."],
@@ -158,8 +158,8 @@ sources:["No PW source; methods from 2.1–2.8"]
 
 NAGAR.q(2,{
 t:"What lies under the new tank site?",short:"Engineering geology",
-sub:"Minerals and rocks: igneous, sedimentary, metamorphic · engineering properties · weathering · structures: folds, faults, joints · effects on dams, tunnels, foundations · groundwater geology · site investigation · earthquakes",
-builds:`<a href="#act3-q1">3.1 Soil origin</a>`,leads:`<a href="#act7-q5">7.5 Foundations</a> · 11.10 Dams · 13.9 Tunnels`,
+sub:"Minerals and rocks: igneous, sedimentary, metamorphic; engineering properties; weathering; structures: folds, faults, joints; effects on dams, tunnels, foundations; groundwater geology; site investigation; earthquakes",
+builds:`<a href="#act3-q1">3.1 Soil origin</a>`,leads:`<a href="#act7-q5">7.5 Foundations</a>, 11.10 Dams, 13.9 Tunnels`,
 walk:{place:"The hill above the new tank site",sk:"tanksway",why:["poor planning"],sees:"On the hill where the new water tank will stand, a road cutting exposes rock in tilted layers, cut by open joints that dip towards the valley. The old tank nearby cracked when a block slid along one of these joints."},
 talk:[
 ["n","A road cutting: grey rock in tilted slabs, cracks running through it."],
@@ -198,5 +198,5 @@ remember:["Igneous, sedimentary, metamorphic.","Folds, faults, joints; dip and s
 formulas:[],
 relief:"The two walls are rebuilt on one surveyed line; the market block's traverse closes to 1 in 10 000; the colony's plinths are raised to levels carried from the ghat bench mark; the sharp curve is pegged on a true radius; the clinic is set out again from control; the new tank stands where the rock dips into the hill. At sunrise, without a word, a child traces the new town map pinned up at the ghat with a finger, from home to school.",
 blessing:"Sūrya, who sees all and measures the day: what is truly measured stands true.",
-sources:["PW · BMC (stones); Geotechnical · Origin of Soil; IS 1892 on disk (named); thin PW coverage otherwise"]
+sources:["PW; BMC (stones); Geotechnical; Origin of Soil; IS 1892 on disk (named); thin PW coverage otherwise"]
 });

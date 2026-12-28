@@ -1,4 +1,4 @@
-/* Act 13 · Roads, rails, ports and runways · chapters 13.1–13.6
+/* Act 13: Roads, rails, ports and runways: chapters 13.1–13.6
    Numbers: _build/curriculum/qa/act13_checks.py; QA: _build/curriculum/qa/act13.md */
 NAGAR.add(13,{
 prologue:`<p>A town lives by its connections. Tripura's link road washed out every monsoon; the hill road took a bus over its edge; the highway's trucks broke the pavement into potholes; the junction jammed; the market siding's rails buckled in the heat. People stopped coming, and goods stopped leaving.</p>
@@ -8,8 +8,8 @@ prologue:`<p>A town lives by its connections. Tripura's link road washed out eve
 
 NAGAR.q(13,{
 t:"Why did the link road wash out every monsoon?",short:"Highway planning and alignment",
-sub:"Road development in India · classification and patterns · planning surveys · alignment: requirements and controls · engineering surveys · highway drainage",
-builds:`2 Surveying · <a href="#act11-q3">11.3 Runoff</a>`,leads:`<a href="#act13-q2">13.2 Geometric design</a>`,
+sub:"Road development in India; classification and patterns; planning surveys; alignment: requirements and controls; engineering surveys; highway drainage",
+builds:`2 Surveying, <a href="#act11-q3">11.3 Runoff</a>`,leads:`<a href="#act13-q2">13.2 Geometric design</a>`,
 walk:{photo:"a13-washout",place:"The low stretch of the link road",sk:"map",why:["poor planning","climate change"],sees:"Where the link road to the highway crosses the low fields, its surface has been washed away again, leaving a gravel scar. It was aligned straight across the flood plain to save length, with one small pipe culvert under it."},
 talk:[
 ["n","The link road, broken where it dips across the fields."],
@@ -42,13 +42,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): A road alignment should be kept above the highest flood level where possible. Reason (R): Saturated subgrades and overtopping cause rapid pavement failure.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Drainage."}],
 remember:["Plans: Jayakar 1927, Nagpur 1943, Bombay 1961, Lucknow 1981.","Short, easy, safe, economical.","Controls: obligatory points, traffic, geometrics, economics, terrain, drainage.","Surveys: map, reconnaissance, preliminary, final location.","Water: camber, side drains, culverts, subsurface drains."],
 formulas:[["Hill road length","L ≥ rise × (1/ruling gradient)"]],
-sources:["PW · Highway · Highway Development and Construction (class notes, DPP)","Numbers in qa/act13_checks.py"]
+sources:["PW; Highway; Highway Development and Construction (class notes, DPP)","Numbers in qa/act13_checks.py"]
 });
 
 NAGAR.q(13,{
 t:"Why did the bus leave the hill road at that curve?",short:"Geometric design",
-sub:"Cross-section elements · sight distances: SSD, OSD, ISD · horizontal curves: superelevation, friction, maximum speed · extra widening · transition curves · set-back · vertical curves: summit and valley",
-builds:`<a href="#act1-q4">1.4 Friction</a> · 2 Curves`,leads:`<a href="#act13-q6">13.6 Traffic</a>`,
+sub:"Cross-section elements; sight distances: SSD, OSD, ISD; horizontal curves: superelevation, friction, maximum speed; extra widening; transition curves; set-back; vertical curves: summit and valley",
+builds:`<a href="#act1-q4">1.4 Friction</a>, 2 Curves`,leads:`<a href="#act13-q6">13.6 Traffic</a>`,
 walk:{photo:"a13-hairpin",place:"The sharp curve above the ghat",sk:"bend",why:["poor engineering"],sees:"On the hill road above the ghat, a crushed railing marks where a bus left the road. The curve is sharp and flat (no superelevation), hidden behind a rock cutting, and comes after a long straight where drivers speed."},
 talk:[
 ["n","The sharp curve, a broken railing and a drop to the trees below."],
@@ -63,7 +63,7 @@ theory:`<h4>Sight distances (IRC values as in PW notes)</h4>
 <li>OSD (two-way) = d<sub>1</sub> + d<sub>2</sub> + d<sub>3</sub> = v<sub>b</sub>t + (v<sub>b</sub>T + 2s) + vT, s = 0.7v<sub>b</sub> + 6 m, T = √(4s/a).</li>
 <li>ISD (intermediate) = 2 × SSD.</li></ul>
 <h4>Horizontal curves</h4>
-<div class="eq">e + f = v²/(gR) = V²/(127R)<br>design: e = V²/(225R) (75 % speed, no friction), limited to e<sub>max</sub> (7 % plain and rolling, 10 % hills as in PW notes), then check f ≤ 0.15; else restrict speed</div>
+<div class="eq">e + f = v²/(gR) = V²/(127R)<br>design: e = V²/(225R) (75 % speed, no friction), limited to e<sub>max</sub> (7 % plain and rolling, 10 % hills as in PW notes), then check f ≤ 0.15<br>else restrict speed</div>
 <ul class="plain"><li>Extra widening W<sub>e</sub> = nl²/(2R) + V/(9.5√R) (mechanical + psychological).</li>
 <li>Transition length: L = v³/(CR), C = 80/(75 + V) (0.5–0.8 m/s³); also by rate of introducing superelevation and by IRC empirical formula; adopt the largest.</li>
 <li>Set-back distance m = R − (R − d)cos(S/2(R − d)) radians (S < L<sub>c</sub>).</li></ul>
@@ -73,7 +73,7 @@ theory:`<h4>Sight distances (IRC values as in PW notes)</h4>
 deriv:[{t:"Superelevation and friction",open:true,steps:["On a banked curve, resolve forces along the bank: centrifugal mv²/R cos θ balanced by W sin θ plus friction f(W cos θ + mv²/R sin θ).","For small θ, tan θ = e, and neglecting small products: v²/(gR) = (e + f)/(1 − ef) ≈ e + f.","In km/h: V²/(127R) = e + f."],res:"e + f = V²/(127R)"}],
 sim:{name:"curve",title:"bank the curve",cap:"Superelevation and friction on a horizontal curve: design speed, radius and superelevation limit. See whether friction demand exceeds 0.15 and the speed that must be posted."},
 solved:[
-{t:"What the curve needed",level:"main",given:"Design speed 80 km/h; radius 200 m; e<sub>max</sub> 0.07; f ≤ 0.15; two-lane road, wheelbase 6 m.",req:"Superelevation, friction demand, safe speed, extra widening.",assume:"IRC design steps (PW notes).",eq:"e = V²/225R; f = V²/127R − e",rows:[["e (75 % speed)","80²/(225 × 200)","0.142 > 0.07 → use 0.07"],["f required","80²/(127 × 200) − 0.07","0.182 > 0.15 ✗"],["Allowable speed","√(127 × 200 × 0.22)","74.8 km/h: post 70–75 km/h"],["Extra widening","2 × 6²/(2 × 200) + 80/(9.5√200)","0.18 + 0.60 = 0.78 m"]],answer:"Bank at 7 %, widen by about 0.8 m, and limit speed to about 75 km/h with signs well before the curve.",meaning:"The flat, unsigned curve demanded friction no tyre could reliably give.",mistakes:"Using e = 0.142 beyond the maximum."},
+{t:"What the curve needed",level:"main",given:"Design speed 80 km/h; radius 200 m; e<sub>max</sub> 0.07; f ≤ 0.15; two-lane road, wheelbase 6 m.",req:"Superelevation, friction demand, safe speed, extra widening.",assume:"IRC design steps (PW notes).",eq:"e = V²/225R<br>f = V²/127R − e",rows:[["e (75 % speed)","80²/(225 × 200)","0.142 > 0.07 → use 0.07"],["f required","80²/(127 × 200) − 0.07","0.182 > 0.15 ✗"],["Allowable speed","√(127 × 200 × 0.22)","74.8 km/h: post 70–75 km/h"],["Extra widening","2 × 6²/(2 × 200) + 80/(9.5√200)","0.18 + 0.60 = 0.78 m"]],answer:"Bank at 7 %, widen by about 0.8 m, and limit speed to about 75 km/h with signs well before the curve.",meaning:"The flat, unsigned curve demanded friction no tyre could reliably give.",mistakes:"Using e = 0.142 beyond the maximum."},
 {t:"PW sight-distance and transition numbers",level:"pre",given:"(a) 120 km/h, f 0.37, 5 % up gradient, t 2.5 s. (b) Vehicle stops in 3 s leaving 11.2 m of skid. (c) Spot speeds 60–70 (12), 70–80 (18), 80–90 (30), 90–100 (10); design for the mode, f 0.35, t 2.4 s. (d) Transition for 82 km/h, R 200 m (centrifugal criterion).",req:"(a) SSD; (b) f; (c) SSD; (d) length.",assume:"Uniform deceleration.",eq:"SSD = vt + v²/2g(f + 0.01n)",rows:[["(a)","33.33 × 2.5 + 33.33²/(2g × 0.42)","218.3 m"],["(b) v, f","2 × 11.2/3 = 7.47 m/s; (7.47/3)/g","0.254"],["(c) mode","80 + 12/32 × 10","83.75 km/h"],["(c) SSD","0.278 × 83.75 × 2.4 + 83.75²/(254 × 0.35)","134.7 m"],["(d) C, L","80/157 = 0.51; 22.78³/(0.51 × 200)","115.9 → 120 m"]],answer:"218.3 m; 0.254; 134.7 m; 120 m (PW keys).",meaning:"Upgrades help braking; downgrades hurt.",mistakes:"(b) taking v = s/t (that is the average speed)."},
 {t:"A crest on the hill road (PW sheet)",level:"pre",given:"+3 % meets −2.5 %; VPI at chainage 1000 m, level 100 m; SSD 180 m.",req:"Length and the VPC and VPT.",assume:"L > S; IRC heights (NS²/4.4).",eq:"L = NS²/4.4",rows:[["N","0.03 + 0.025","0.055"],["L","0.055 × 180²/4.4","405 m (> 180 ✓)"],["VPC","1000 − 202.5; 100 − 0.03 × 202.5","(797.5 m, 93.925 m)"],["VPT","1000 + 202.5; 100 − 0.025 × 202.5","(1202.5 m, 94.94 m)"]],answer:"405 m; VPC (797.5, 93.925), VPT (1202.5, 94.94) (PW key).",meaning:"A short crest hides the road beyond from a driver's eye.",mistakes:"Using L < S formula without checking."}],
 apply:`<div class="apply">
@@ -88,15 +88,15 @@ practice:[
 {level:"pre",q:"Psychological widening on a curve is:",o:["nl²/2R","V/(9.5√R)","l²/R","V²/R"],a:1,w:"Drivers keep a clearance."},
 {level:"pre",q:"The length of a summit curve for SSD (L > S) with IRC heights:",o:["NS²/4.4","NS²/9.6","2√(Nv³/C)","NS/2"],a:0,w:"H 1.2 m, h 0.15 m."},
 {level:"main",ar:true,q:"Assertion (A): Transition curves are provided between straights and circular curves. Reason (R): They introduce centrifugal force and superelevation gradually.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Comfort and safety."}],
-remember:["SSD = vt + v²/2g(f ± 0.01n); t 2.5 s.","OSD = vbt + (vbT + 2s) + vT; s = 0.7vb + 6; T = √(4s/a).","e + f = V²/127R; e = V²/225R ≤ emax; f ≤ 0.15.","We = nl²/2R + V/9.5√R.","Ls = v³/CR, C = 80/(75 + V); summit NS²/4.4."],
-formulas:[["SSD","vt + v²/[2g(f ± 0.01n)]"],["Superelevation","e + f = V²/(127R)"],["Transition","Ls = v³/(CR)"],["Summit curve","L = NS²/4.4"]],
-sources:["PW · Highway · Sight Distance DPP Q12, Q15, Q26(i); Horizontal and Vertical Curves DPP Q9, Q24 (typed keys); IRC values as given in PW","Numbers in qa/act13_checks.py"]
+remember:["SSD = vt + v²/2g(f ± 0.01n); t 2.5 s.","OSD = v_b t + (v_b T + 2s) + vT; s = 0.7 v_b + 6; T = √(4s/a).","e + f = V²/127R; e = V²/225R ≤ e_max; f ≤ 0.15.","W_e = n l²/2R + V/9.5√R.","L_s = v³/(C R), C = 80/(75 + V); summit NS²/4.4."],
+formulas:[["SSD","vt + v²/[2g(f ± 0.01n)]"],["Superelevation","e + f = V²/(127R)"],["Transition","L_s = v³/(CR)"],["Summit curve","L = NS²/4.4"]],
+sources:["PW; Highway; Sight Distance DPP Q12, Q15, Q26(i); Horizontal and Vertical Curves DPP Q9, Q24 (typed keys); IRC values as given in PW","Numbers in qa/act13_checks.py"]
 });
 
 NAGAR.q(13,{
 t:"Why does the highway surface bleed black in summer?",short:"Highway materials",
-sub:"Subgrade soil and CBR · aggregates and their tests · bitumen, tar, emulsions, cutbacks and their tests · bituminous mix design (Marshall) · modified binders and waste materials",
-builds:`<a href="#act3-q3">3.3 Compaction</a> · 4 Aggregates`,leads:`<a href="#act13-q4">13.4 Flexible pavements</a>`,
+sub:"Subgrade soil and CBR; aggregates and their tests; bitumen, tar, emulsions, cutbacks and their tests; bituminous mix design (Marshall); modified binders and waste materials",
+builds:`<a href="#act3-q3">3.3 Compaction</a>, 4 Aggregates`,leads:`<a href="#act13-q4">13.4 Flexible pavements</a>`,
 walk:{place:"The highway in May",sk:"dip",why:["bad materials","corruption"],sees:"On the highway in May, the wheel paths shine black and sticky; tyres leave tracks. The bituminous mix was made with too much soft binder and too little stone, and nobody checked it."},
 talk:[
 ["n","The highway at noon, black ribbons in the wheel paths, the smell of tar."],
@@ -115,7 +115,7 @@ theory:`<h4>Subgrade and aggregates</h4>
 <p>Optimum binder content from stability, flow, density and air voids (typically about 4 % voids).</p>
 <p class="trap"><b>Exam traps.</b> Penetration measures hardness (higher = softer). Ductility measures adhesion and elongation. Rapid-setting emulsions for surface dressing; slow-setting for mixes with fines.</p>`,
 solved:[
-{t:"The mix that bled",level:"main",given:"Marshall specimen: G<sub>mb</sub> 2.35, G<sub>mm</sub> 2.45; aggregate bulk specific gravity 2.65; binder 5.5 % by mix.",req:"Air voids, VMA, VFB.",assume:"P<sub>s</sub> = 94.5 % aggregate.",eq:"See theory",rows:[["V<sub>a</sub>","(2.45 − 2.35)/2.45 × 100","4.1 %"],["VMA","100 − 2.35 × 94.5/2.65","16.2 %"],["VFB","(16.2 − 4.1)/16.2 × 100","74.8 %"]],answer:"Va 4.1 %, VMA 16.2 %, VFB 75 %: a sound mix. The bleeding road's mix, with more binder, had voids near zero and VFB near 100 %.",meaning:"Air voids are the mix's room to breathe in the heat.",mistakes:"Using G<sub>mm</sub> in the VMA formula."},
+{t:"The mix that bled",level:"main",given:"Marshall specimen: G<sub>mb</sub> 2.35, G<sub>mm</sub> 2.45; aggregate bulk specific gravity 2.65; binder 5.5 % by mix.",req:"Air voids, VMA, VFB.",assume:"P<sub>s</sub> = 94.5 % aggregate.",eq:"air voids = (G<sub>mm</sub> − G<sub>mb</sub>)/G<sub>mm</sub> × 100<br>VMA = 100 − G<sub>mb</sub> P<sub>s</sub>/G<sub>sb</sub><br>VFB = (VMA − air voids)/VMA × 100",rows:[["V<sub>a</sub>","(2.45 − 2.35)/2.45 × 100","4.1 %"],["VMA","100 − 2.35 × 94.5/2.65","16.2 %"],["VFB","(16.2 − 4.1)/16.2 × 100","74.8 %"]],answer:"Va 4.1 %, VMA 16.2 %, VFB 75 %: a sound mix. The bleeding road's mix, with more binder, had voids near zero and VFB near 100 %.",meaning:"Air voids are the mix's room to breathe in the heat.",mistakes:"Using G<sub>mm</sub> in the VMA formula."},
 {t:"Subgrade strength (PW sheet)",level:"pre",given:"Loads 79 kg at 2.5 mm and 113 kg at 5 mm penetration.",req:"CBR.",assume:"Standard loads 1370 and 2055 kg.",eq:"CBR = test/standard × 100",rows:[["2.5 mm","79/1370","5.77 %"],["5 mm","113/2055","5.50 %"],["CBR","higher (2.5 mm value)","5.77 %"]],answer:"5.77 % (PW key).",meaning:"A weak subgrade: the pavement above must be thick (13.4).",mistakes:"Taking the 5 mm value without repeating the test."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Job-mix formula from Marshall design; plant calibration; binder content checked by extraction tests; viscosity-grade bitumen chosen for the climate (IS 73, not on disk).</p>
@@ -129,15 +129,15 @@ practice:[
 {level:"pre",q:"Bleeding of bituminous surfaces is caused mainly by:",o:["Too little binder","Excess binder or low voids","High aggregate strength","Cold weather"],a:1,w:"Voids filled."},
 {level:"pre",q:"Emulsions for surface dressing should be:",o:["Slow setting","Medium setting","Rapid setting","Cutback"],a:2,w:"Break quickly on stone."},
 {level:"main",ar:true,q:"Assertion (A): A bituminous mix is designed with a few per cent of air voids. Reason (R): Voids allow for further compaction by traffic and expansion of binder without bleeding.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"About 4 %."}],
-remember:["CBR standards 1370 kg (2.5 mm), 2055 kg (5 mm).","Aggregate tests: crushing, LA abrasion, impact, shape, soundness, stripping.","Binder tests: penetration, ductility, softening point, flash/fire, viscosity.","Va = (Gmm − Gmb)/Gmm; VMA = 100 − GmbPs/Gsb; VFB = (VMA − Va)/VMA.","Optimum binder at ~4 % voids."],
-formulas:[["Air voids","Va = (Gmm − Gmb)/Gmm × 100"],["VMA","100 − GmbPs/Gsb"],["VFB","(VMA − Va)/VMA × 100"],["CBR","test load/standard load × 100"]],
-sources:["PW · Highway · Highway Materials (class notes, DPP); Pavement DPP Q7 (typed key)","Numbers in qa/act13_checks.py"]
+remember:["CBR standards 1370 kg (2.5 mm), 2055 kg (5 mm).","Aggregate tests: crushing, LA abrasion, impact, shape, soundness, stripping.","Binder tests: penetration, ductility, softening point, flash/fire, viscosity.","V_a = (G_mm − G_mb)/G_mm; VMA = 100 − G_mb P_s/G_sb; VFB = (VMA − V_a)/VMA.","Optimum binder at ~4 % voids."],
+formulas:[["Air voids","V_a = (G_mm − G_mb)/G_mm × 100"],["VMA","100 − G_mb P_s/G_sb"],["VFB","(VMA − V_a)/VMA × 100"],["CBR","test load/standard load × 100"]],
+sources:["PW; Highway; Highway Materials (class notes, DPP); Pavement DPP Q7 (typed key)","Numbers in qa/act13_checks.py"]
 });
 
 NAGAR.q(13,{
 t:"Why did the trucks break the highway into potholes?",short:"Flexible pavement design",
-sub:"Layers and functions · stresses and ESWL · design traffic: axle load surveys, VDF, LDF, cumulative standard axles · the fourth-power law · IRC 37 approach: CBR, fatigue and rutting criteria",
-builds:`<a href="#act13-q3">13.3 Materials</a> · <a href="#act3-q6">3.6 Stress distribution</a>`,leads:`<a href="#act13-q5">13.5 Rigid pavements</a>`,
+sub:"Layers and functions; stresses and ESWL; design traffic: axle load surveys, VDF, LDF, cumulative standard axles; the fourth-power law; IRC 37 approach: CBR, fatigue and rutting criteria",
+builds:`<a href="#act13-q3">13.3 Materials</a>, <a href="#act3-q6">3.6 Stress distribution</a>`,leads:`<a href="#act13-q5">13.5 Rigid pavements</a>`,
 walk:{photo:"a13-pothole",place:"The highway past the quarry",sk:"pothole",why:["corruption","poor engineering"],sees:"Past the stone quarry, the highway is a field of potholes and deep ruts in the wheel paths. Overloaded trucks carry nearly double the legal axle load; the pavement was designed for normal trucks and a fraction of today's traffic."},
 talk:[
 ["n","The quarry road, trucks lurching through water-filled potholes."],
@@ -169,15 +169,15 @@ practice:[
 {level:"pre",q:"VDF is obtained from:",o:["Traffic volume count","Axle load survey","CBR test","Benkelman beam"],a:1,w:"Weighing axles."},
 {level:"pre",q:"ESWL for dual wheels at depth greater than 2S equals:",o:["One wheel load","Twice the wheel load","Half","Zero"],a:1,w:"Acts as one combined load."},
 {level:"main",ar:true,q:"Assertion (A): Overloaded trucks greatly shorten pavement life. Reason (R): Pavement damage increases roughly with the fourth power of axle load.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"AASHO."}],
-remember:["N = 365A[(1 + r)^n − 1]/r × D × F.","EALF = (W/80)⁴.","VDF from axle load survey; LDF two-lane 0.5.","IRC 37: fatigue (εt) and rutting (εv).","ESWL: P at d/2, 2P at 2S."],
+remember:["N = 365A[(1 + r)^n − 1]/r × D × F.","EALF = (W/80)⁴.","VDF from axle load survey; LDF two-lane 0.5.","IRC 37: fatigue (ε_t) and rutting (ε_v).","ESWL: P at d/2, 2P at 2S."],
 formulas:[["Cumulative axles","N = 365A[(1 + r)^n − 1]D F/r"],["Equivalence","EALF = (W/Ws)⁴"]],
-sources:["PW · Highway · Flexible Pavement (class notes); Pavement DPP Q6 (typed key); IRC 37 as given in PW","Numbers in qa/act13_checks.py"]
+sources:["PW; Highway; Flexible Pavement (class notes); Pavement DPP Q6 (typed key); IRC 37 as given in PW","Numbers in qa/act13_checks.py"]
 });
 
 NAGAR.q(13,{
 t:"Why did the concrete road crack at its corners?",short:"Rigid pavement design",
-sub:"Modulus of subgrade reaction · radius of relative stiffness · Westergaard load stresses (corner, edge, interior) · warping stresses · frictional stresses · critical combinations · joints, dowel and tie bars",
-builds:`<a href="#act5-q2">5.2 Thermal stress</a> · <a href="#act13-q4">13.4</a>`,leads:`<a href="#act13-q7">13.7 Construction</a>`,
+sub:"Modulus of subgrade reaction; radius of relative stiffness; Westergaard load stresses (corner, edge, interior); warping stresses; frictional stresses; critical combinations; joints, dowel and tie bars",
+builds:`<a href="#act5-q2">5.2 Thermal stress</a>, <a href="#act13-q4">13.4</a>`,leads:`<a href="#act13-q7">13.7 Construction</a>`,
 walk:{photo:"a13-slabs",place:"The concrete bypass",sk:"slab",why:["poor engineering","climate change"],sees:"On the concrete bypass, many slabs have cracked diagonally across their corners, and some joints step down where one slab has sunk. The slabs had no dowel bars; the subgrade beneath the joints was washed out by water entering through unsealed joints."},
 talk:[
 ["n","The concrete bypass, its grid of slabs broken at the corners like biscuits."],
@@ -215,14 +215,14 @@ practice:[
 {level:"pre",q:"Night-time critical stress combination is at:",o:["Edge with friction","Corner with warping","Interior","Joint only"],a:1,w:"Curl down at corners."},
 {level:"main",ar:true,q:"Assertion (A): Contraction joints are cut in plain concrete pavements. Reason (R): They control the location of shrinkage and thermal cracks.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Planned weakness."}],
 remember:["l = [Eh³/12(1 − μ²)k]^1/4.","Corner load: 3P/h²[1 − (a√2/l)^0.6].","Corner warping: EαΔT√(a/l)/[3(1 − μ)].","Friction: γLf/2.","Dowels transverse; tie bars longitudinal."],
-formulas:[["Relative stiffness","l = [Eh³/(12(1 − μ²)k)]^0.25"],["Corner load stress","σc = (3P/h²)[1 − (a√2/l)^0.6]"],["Corner warping","σ = EαΔT√(a/l)/[3(1 − μ)]"],["Friction","σ = γLf/2"]],
-sources:["PW · Highway · Rigid Pavement (class notes); Pavement DPP Q12 (typed key)","Numbers in qa/act13_checks.py"]
+formulas:[["Relative stiffness","l = [Eh³/(12(1 − μ²)k)]^0.25"],["Corner load stress","σ_c = (3P/h²)[1 − (a√2/l)^0.6]"],["Corner warping","σ = EαΔT√(a/l)/[3(1 − μ)]"],["Friction","σ = γLf/2"]],
+sources:["PW; Highway; Rigid Pavement (class notes); Pavement DPP Q12 (typed key)","Numbers in qa/act13_checks.py"]
 });
 
 NAGAR.q(13,{
 t:"Why does the junction jam every evening?",short:"Traffic surveys, flow and control",
-sub:"Road user and vehicle characteristics · surveys: volume, speed, O–D, parking, accidents · speed–flow–density · capacity, LOS, PCU · arrivals and headways · intersections: conflicts, channelisation, rotaries · signals (Webster) · road safety · ITS",
-builds:`15.4 Probability`,leads:`<a href="#act13-q7">13.7 Construction</a> · 14 Planning`,
+sub:"Road user and vehicle characteristics; surveys: volume, speed, O–D, parking, accidents; speed–flow–density; capacity, LOS, PCU; arrivals and headways; intersections: conflicts, channelisation, rotaries; signals (Webster); road safety; ITS",
+builds:`15.4 Probability`,leads:`<a href="#act13-q7">13.7 Construction</a>, 14 Planning`,
 walk:{photo:"a13-traffic",place:"The bus-stand junction",sk:"lorry",why:["poor planning"],sees:"At the bus-stand junction, buses, trucks, rickshaws and pedestrians lock together every evening. A policeman waves his arms; the signal heads above him have been dark for years."},
 talk:[
 ["n","Evening at the junction. Horns, dust, a policeman in the middle of it all."],
@@ -240,7 +240,7 @@ theory:`<h4>Traffic studies</h4>
 <h4>Intersections and signals</h4>
 <p>Conflict points: a 4-arm, two-way junction has 32 (16 crossing, 8 merging, 8 diverging). Channelisation; rotaries (Wardrop's capacity formula; weaving sections). Webster optimum cycle C<sub>0</sub> = (1.5L + 5)/(1 − Y), Y = Σy<sub>i</sub> (critical flow ratios q/s), effective green split in proportion to y<sub>i</sub>. Pedestrian crossing time; warrants for signals. Road safety: 4 E's (engineering, enforcement, education, emergency care); signs (regulatory, warning, informatory) and markings; ITS.</p>
 <p class="trap"><b>Exam traps.</b> Space-mean speed ≤ time-mean speed. q<sub>max</sub> at half the jam density. Webster's L is total lost time per cycle.</p>`,
-deriv:[{t:"Maximum flow (Greenshields)",open:true,steps:["q = kv = v<sub>f</sub>(k − k²/k<sub>j</sub>).","dq/dk = v<sub>f</sub>(1 − 2k/k<sub>j</sub>) = 0 → k = k<sub>j</sub>/2.","q<sub>max</sub> = v<sub>f</sub>(k<sub>j</sub>/2)(1/2)."],res:"qmax = vf kj/4"}],
+deriv:[{t:"Maximum flow (Greenshields)",open:true,steps:["q = kv = v<sub>f</sub>(k − k²/k<sub>j</sub>).","dq/dk = v<sub>f</sub>(1 − 2k/k<sub>j</sub>) = 0 → k = k<sub>j</sub>/2.","q<sub>max</sub> = v<sub>f</sub>(k<sub>j</sub>/2)(1/2)."],res:"q_max = v_f k_j/4"}],
 sim:{name:"webster",title:"time the junction",cap:"Webster's optimum cycle for a two-phase signal: change the critical flow ratios and the lost time. Watch the cycle explode as Y approaches 1."},
 solved:[
 {t:"Signals for the bus-stand junction",level:"main",given:"Two phases; critical flow ratios 0.35 (main road) and 0.25 (cross road); total lost time 8 s per cycle. Road's free speed 80 km/h, jam density 120 veh/km.",req:"Optimum cycle, green times; road capacity (Greenshields).",assume:"Webster; Greenshields.",eq:"C<sub>0</sub> = (1.5L + 5)/(1 − Y)",rows:[["Y","0.35 + 0.25","0.60"],["C<sub>0</sub>","(1.5 × 8 + 5)/0.4","42.5 s → 43 s"],["Effective green","42.5 − 8","34.5 s"],["g<sub>1</sub>, g<sub>2</sub>","34.5 × 0.35/0.6; × 0.25/0.6","20.1 s, 14.4 s"],["q<sub>max</sub>","80 × 120/4","2400 veh/h at 40 km/h"]],answer:"A 43 s cycle with about 20 s and 14 s of effective green; the approach roads carry up to 2400 veh/h each.",meaning:"As Y nears 1 (demand near capacity), the cycle grows without limit: then the junction needs more lanes or a flyover.",mistakes:"Using actual green instead of effective green."},
@@ -257,7 +257,7 @@ practice:[
 {level:"pre",q:"Webster's optimum cycle for L = 10 s and Y = 0.5:",o:["20 s","40 s","50 s","60 s"],a:1,w:"(15 + 5)/0.5."},
 {level:"pre",q:"Speed limits are usually set at the:",o:["15th percentile","50th percentile","85th percentile","98th percentile"],a:2,w:"Most drivers comply."},
 {level:"main",ar:true,q:"Assertion (A): Space-mean speed is less than or equal to time-mean speed. Reason (R): Time-mean speed weights faster vehicles more, since more of them pass a point in a given time.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"vt = vs + σ²/vs."}],
-remember:["q = kv; v = vf(1 − k/kj); qmax = vf kj/4.","Poisson arrivals; P(h ≥ t) = e^−λt.","32 conflict points (4-arm).","C0 = (1.5L + 5)/(1 − Y); green ∝ yi.","Speeds: 15th, 85th, 98th percentiles."],
-formulas:[["Flow","q = kv"],["Greenshields capacity","qmax = vf kj/4"],["Webster","C0 = (1.5L + 5)/(1 − Y)"],["Headway","P(h ≥ t) = e^(−λt)"]],
-sources:["PW · Highway · Traffic Flow Characteristics, Traffic Signal Design and Traffic Engineering (class notes, DPP)","Numbers in qa/act13_checks.py"]
+remember:["q = k v; v = v_f(1 − k/k_j); q_max = v_f k_j/4.","Poisson arrivals; P(h ≥ t) = e^(−λ t).","32 conflict points (4-arm).","C_0 = (1.5L + 5)/(1 − Y); green ∝ y_i.","Speeds: 15th, 85th, 98th percentiles."],
+formulas:[["Flow","q = k v"],["Greenshields capacity","q_max = v_f k_j/4"],["Webster","C_0 = (1.5L + 5)/(1 − Y)"],["Headway","P(h ≥ t) = e^(−λt)"]],
+sources:["PW; Highway; Traffic Flow Characteristics, Traffic Signal Design and Traffic Engineering (class notes, DPP)","Numbers in qa/act13_checks.py"]
 });

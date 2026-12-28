@@ -1,4 +1,4 @@
-/* Finale · The river rises again. Numbers: _build/curriculum/qa/finale_checks.py; QA: _build/curriculum/qa/finale.md */
+/* Finale: The river rises again. Numbers: _build/curriculum/qa/finale_checks.py; QA: _build/curriculum/qa/finale.md */
 NAGAR.add(16,{
 prologue:`<p>Ten monsoons after Deivyanshuu first sat on the ghat of an empty town, the river rises higher than either of the painted flood marks. This time Tripura is full of people, and everything that was rebuilt is tested at once.</p>
 <p>The Finale walks the flood hour by hour. Each hour draws on the acts before it; every number is one already checked in its chapter. One thing fails, and Deivyanshuu owns it.</p>`
@@ -6,7 +6,7 @@ prologue:`<p>Ten monsoons after Deivyanshuu first sat on the ghat of an empty to
 
 NAGAR.q(16,{
 t:"Will Tripura hold?",short:"The river rises again",
-sub:"A storm larger than the design flood, walked hour by hour through rain, runoff, the dam, the river, the levee, the soil, the walls, the drains, the roads and the people · the one failure · the audit",
+sub:"A storm larger than the design flood, walked hour by hour through rain, runoff, the dam, the river, the levee, the soil, the walls, the drains, the roads and the people; the one failure; the audit",
 builds:`All acts`,leads:`Revision`,
 walk:{photo:"a16-flood",place:"The ghat, at the first rain",sk:"flood",why:["climate change"],sees:"Black clouds over the hills; the river already brown and fast at the ghat steps. The radio warns of the heaviest rain in the town's records."},
 talk:[
@@ -54,7 +54,7 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Drainage behind retaining walls and levees is as important as their strength. Reason (R): Water pressure and seepage can more than double the loads and halve the factor of safety.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"7.1, 7.4."},
 {level:"main",ar:true,q:"Assertion (A): Engineers should state the risk implied by a chosen design return period. Reason (R): The public and decision-makers can then judge whether the risk is acceptable for the use.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"15.1."}],
 remember:["Rain → runoff → routing → stage → scour → foundations.","Seepage → exit gradient → piping; drainage.","Water table → effective stress → bearing.","Risk = 1 − (1 − 1/T)^n, chosen at design.","Own failures; audit; improve."],
-formulas:[["Risk","R = 1 − (1 − 1/T)^n"],["Gumbel","xT = x̄ + Kσ"],["Muskingum","O2 = C0I2 + C1I1 + C2O1"]],
+formulas:[["Risk","R = 1 − (1 − 1/T)^n"],["Gumbel","x_T = x̄ + K σ"],["Muskingum","O_2 = C_0 I_2 + C_1 I_1 + C_2 O_1"]],
 relief:"The flood recedes. Mud is swept from the bazaar; the school opens on the third day; the culvert under the school lane is rebuilt wider and higher; new flood marks are painted on the ghat steps with the date. In the evening, without a word, people of every lane come down to the ghat with lamps, and set them on the water.",
 blessing:"Bhagavān Viśvakarmā, maker of all, who sees on every side: may what we build shelter those who come after.",
 sources:["All acts; numbers in qa/finale_checks.py reuse each chapter's verified results"]

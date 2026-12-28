@@ -55,11 +55,11 @@ function home(){
 <p class="lede">Tripura is empty, worn down by corruption, careless engineering, poor planning, bad materials and a changing climate. Deivyanshuu M Singh, a young monk who serves wherever people suffer, sits in tapasya on its river ghat, and Bhagavān Viśvakarmā, the maker of the worlds, comes as teacher, guide and friend. Together they walk the town. Every broken wall, beam, pipe and road tells its story; every question opens a chapter with the exact theory, the IS code, worked numericals and practice; and every repair brings someone back.</p>
 ${last?`<a class="go" href="#act${last.a}-q${last.q}">Continue: Act ${last.a}, question ${last.q}</a>`:`<a class="go" href="#act1">Begin with Act 1</a>`}
 </div>
-<dl class="tblock" aria-label="Title block"><div><dt>Project</dt><dd>Tripura notes</dd></div><div><dt>Written</dt><dd>${total} questions</dd></div><div><dt>Understood</dt><dd>${dn} of ${total}</dd></div><div><dt>Scope</dt><dd>15 acts · Finale · 146 chapters</dd></div><div><dt>Sheets</dt><dd><a href="#sheet">Formulas</a> · <a href="#marks">Highlights</a></dd></div></dl>
+<dl class="tblock" aria-label="Title block"><div><dt>Project</dt><dd>Tripura notes</dd></div><div><dt>Written</dt><dd>${total} questions</dd></div><div><dt>Understood</dt><dd>${dn} of ${total}</dd></div><div><dt>Scope</dt><dd>15 acts and a finale, 154 chapters</dd></div><div><dt>Sheets</dt><dd><a href="#sheet">Formulas</a>, <a href="#marks">Highlights</a></dd></div></dl>
 </div></div></div>
 ${devAt("Home:",{note:DEV_NOTE})}
 <div class="shell drawing"><div class="stage"><div class="fig"><svg id="citysvg" role="img" aria-label="Section drawing through the city, from the rock below to the people above. Each numbered callout opens the act that explains it."></svg></div><ol class="key" id="key" aria-label="Key to the drawing"></ol></div>
-<div class="figcap"><p class="small">Section through Tripura, from the rock up to the people. Each callout is one act of the story; select one to open it. By the last act you will have built the whole city in your head.</p><p class="small num">Section A–A · not to scale</p></div></div>
+<div class="figcap"><p class="small">Section through Tripura, from the rock up to the people. Each callout is one act of the story; select one to open it. By the last act you will have built the whole city in your head.</p><p class="small num">Section A–A, not to scale</p></div></div>
 <section id="acts"><div class="shell"><div class="row"><div class="margin"><h2>Fifteen acts, from an empty plot to a living city</h2></div><div class="main"><p class="intro">The acts follow the real order of building: know the land, know the ground, choose materials, understand load and pain, design the frame, then bring in water, health, roads and the people who keep it running.</p>
 <div class="legend small"><span><i class="st d"></i>Written, open to read</span><span><i class="st w"></i>Being written</span></div></div></div>
 ${ACTS.map((a,i)=>{const n=i+1,ready=N.acts[n]&&N.acts[n].qs.length,[w1,...rest]=a.f.split(". ");
@@ -118,7 +118,7 @@ const TRS=t=>/Rigveda/.test(t)?"tr. Griffith (1896)":/Atharvaveda/.test(t)?"tr. 
 const ARCH=`<svg class="arch" viewBox="0 0 160 28" aria-hidden="true"><path d="M8 27V17 Q8 9 18 9 Q24 9 26 4 Q28 9 34 9 Q44 9 50 5 Q62 -1 80 1 Q98 -1 110 5 Q116 9 126 9 Q132 9 134 4 Q136 9 142 9 Q152 9 152 17V27" fill="none" stroke="currentColor" stroke-width="1"/><path d="M0 27H160" stroke="currentColor" stroke-width="1"/></svg>`;
 function verse(id,minor){const D=window.NAGAR_DEV,v=D&&D.items[id];if(!v)return"";const br=s=>esc(s).replace(/\n/g,"<br>");
  return `<figure class="dev-v${minor?" minor":""}"><p class="sa" lang="sa"><span class="acc">${br(v.sa)}</span><span class="pl">${br(v.sa_plain)}</span></p><p class="ia" lang="sa-Latn">${br(v.iast)}</p><p class="en">${br(v.en)}</p>
-<figcaption>${esc(v.ref)} · ${esc(v.deity)} · ${TRS(v.translator)}<details><summary>About this verse</summary><p>${esc(v.cls)}. Sanskrit: <a href="${encodeURI(v.src_sa)}">Wikisource</a>. Translation: ${esc(v.translator)}${v.src_en?` (<a href="${v.src_en}">online copy</a>)`:""}.${v.notes?" "+esc(v.notes):""}</p></details></figcaption></figure>`;}
+<figcaption>${esc(v.ref)}, ${esc(v.deity)}, ${TRS(v.translator)}<details><summary>About this verse</summary><p>${esc(v.cls)}. Sanskrit: <a href="${encodeURI(v.src_sa)}">Wikisource</a>. Translation: ${esc(v.translator)}${v.src_en?` (<a href="${v.src_en}">online copy</a>)`:""}.${v.notes?" "+esc(v.notes):""}</p></details></figcaption></figure>`;}
 function devAt(prefix,{note,minorFrom=1}={}){const D=window.NAGAR_DEV;if(!D)return"";const keys=Object.keys(D.place).filter(k=>k.startsWith(prefix));if(!keys.length)return"";
  const ids=keys.flatMap(k=>D.place[k]);
  return `<aside class="dev" aria-label="Verse">${ARCH}${ids.map((id,i)=>verse(id,i>=minorFrom)).join("")}${note?`<p class="dev-note">${note}</p>`:""}<button class="dev-acc" type="button" aria-pressed="false">Hide Vedic accent marks</button></aside>`;}
@@ -127,7 +127,7 @@ const DEV_NOTE="These verses express reverence for knowledge, craft and the peop
 
 /* ---------- act page ---------- */
 const actName=m=>m===16?"Finale":"Act "+m;
-function actPager(n){const p=ACTS[n-2],x=ACTS[n];return `<nav class="pager" aria-label="Acts">${p?`<a href="#act${n-1}"><small>Previous · ${actName(n-1)}</small><span>${p.t}</span></a>`:""}${x?`<a class="nx" href="#act${n+1}"><small>Next · ${actName(n+1)}</small><span>${x.t}</span></a>`:""}</nav>`}
+function actPager(n){const p=ACTS[n-2],x=ACTS[n];return `<nav class="pager" aria-label="Acts">${p?`<a href="#act${n-1}"><small>Previous: ${actName(n-1)}</small><span>${p.t}</span></a>`:""}${x?`<a class="nx" href="#act${n+1}"><small>Next: ${actName(n+1)}</small><span>${x.t}</span></a>`:""}</nav>`}
 function actStrip(n){return `<nav class="actstrip" aria-label="All acts">${ACTS.map((a,i)=>`<a href="#act${i+1}"${i+1===n?' aria-current="page"':""} title="${actName(i+1)}: ${a.t}">${i===15?"F":i+1}</a>`).join("")}</nav>`}
 function actPage(n){
  setNav("act");
@@ -136,7 +136,7 @@ function actPage(n){
  const ready=data&&data.qs.length;
  const toc=ready?data.qs.map((q,i)=>`<li><a href="#act${n}-q${i+1}"><span><b>${q.t}</b><small>${q.sub}</small></span><span class="tick${d[qkey(n,i)]?" on":""}">${d[qkey(n,i)]?"Understood":""}</span></a></li>`).join("")+(data.soon||[]).map(t=>`<li class="soon"><a tabindex="-1" aria-disabled="true"><span><b>${t}</b><small>Being written</small></span><span class="tick"></span></a></li>`).join("")
   :A.qs.map(t=>`<li class="soon"><a tabindex="-1" aria-disabled="true"><span><b>${t}</b><small>Being written</small></span><span class="tick"></span></a></li>`).join("");
- view().innerHTML=`<div class="shell acthead"><div class="row"><div class="margin"><span class="n">${n}</span><p class="small">${n===16?"Finale":"Act "+n+" of 15"}<br>${A.s.map(s=>s[0]).join(" · ")}</p></div><div class="main">${actStrip(n)}<h1>${A.t}</h1><p class="lede">“${A.q}”</p></div></div></div>
+ view().innerHTML=`<div class="shell acthead"><div class="row"><div class="margin"><span class="n">${n}</span><p class="small">${n===16?"Finale":"Act "+n+" of 15"}<br>${A.s.map(s=>s[0]).join(", ")}</p></div><div class="main">${actStrip(n)}<h1>${A.t}</h1><p class="lede">“${A.q}”</p></div></div></div>
 ${devAt(`Act ${n} opener`)}
 <section><div class="shell row"><div class="margin"><h2>${ready?"Before the first question":"This act is being written"}</h2></div><div class="main"><div class="prologue">${ready&&data.prologue?data.prologue:`<p>${A.f}</p>`}</div></div></div></section>
 ${n===1?devAt("Prologue"):""}
@@ -160,7 +160,7 @@ function solvedHTML(list){return list.map((s,i)=>{
  if(!s.req)return head+(s.given?`<p class="given">${s.given}</p>`:"")+table+(s.after?`<p>${s.after}</p>`:"");
  return `<div class="ex">${head}<dl class="exmeta"><div><dt>Given</dt><dd>${s.given}</dd></div><div><dt>Required</dt><dd>${s.req}</dd></div>${s.assume?`<div><dt>Assumptions</dt><dd>${s.assume}</dd></div>`:""}${s.eq?`<div><dt>Governing equations</dt><dd class="f">${s.eq}</dd></div>`:""}</dl>${table}
 <p class="ans"><b>Answer.</b> ${s.answer}</p>${s.meaning?`<p><b>What it means.</b> ${s.meaning}</p>`:""}${s.mistakes?`<p class="trap"><b>Common mistakes.</b> ${s.mistakes}</p>`:""}</div>`;}).join("")}
-function derivHTML(list){return list.map(d=>`<details class="deriv"${d.open?" open":""}><summary>${d.t}</summary>${d.pre?`<p>${d.pre}</p>`:""}<ol>${d.steps.map(x=>`<li>${x}</li>`).join("")}</ol>${d.res?`<div class="eq">${d.res}</div>`:""}${d.check?`<p class="small">Dimensional check: ${d.check}</p>`:""}</details>`).join("")}
+function derivHTML(list){return list.map(d=>`<details class="deriv"${d.open?" open":""}><summary>${N.nice("",d.t)}</summary>${d.pre?`<p>${d.pre}</p>`:""}<ol>${d.steps.map(x=>`<li>${x}</li>`).join("")}</ol>${d.res?`<div class="eq">${N.nice("",d.res)}</div>`:""}${d.check?`<p class="small">Dimensional check: ${d.check}</p>`:""}</details>`).join("")}
 const KIND={mandatory:"Code requires",advisory:"Code permits / recommends",summary:"Companion summary, not code text",unavailable:"Code text not available on disk"};
 function qPage(n,qi){
  const data=N.acts[n];if(!data||!data.qs[qi-1])return actPage(n);
@@ -169,7 +169,7 @@ function qPage(n,qi){
  LS.set("nagar-last",{a:n,q:qi});
  const PH=Q.walk&&Q.walk.photo&&window.NAGAR_PHOTOS?NAGAR_PHOTOS[Q.walk.photo]:null;
  const PL=!PH&&Q.walk&&Q.walk.plain,DD=!PH&&!PL&&window.DIA?DIA[`${n}.${qi}`]:null;
- const walk=Q.walk?`<figure class="walk${PH?" hasphoto":PL?" plain":DD?" hasdia":""}">${PL?"":`<div class="wfig">`}${PH?`<img src="${PH.src}" alt="${esc(PH.shows)}" loading="lazy">`:DD?DG.svg(DD.svg):PL?"":(window.SKETCH?SKETCH(Q.walk.sk):"")}${PL?"":"</div>"}<figcaption><span class="wk">On the walk · ${Q.walk.place}</span><span>${Q.walk.sees}</span>${Q.walk.why&&Q.walk.why.length?`<span class="whyt">Why it failed: ${Q.walk.why.map(w=>`<b>${WHYL[w]||w}</b>`).join(" ")}</span>`:""}${PH?`<span class="pnote"><b>Real example:</b> ${PH.shows} ${credit(PH)}</span>`:DD?`<span class="pnote"><b>Diagram:</b> ${DD.cap}</span>`:PL?"":`<span class="pnote">Drawing for now; a photograph of a real failure of this kind will replace it.</span>`}</figcaption></figure>`:"";
+ const walk=Q.walk?`<figure class="walk${PH?" hasphoto":PL?" plain":DD?" hasdia":""}">${PL?"":`<div class="wfig">`}${PH?`<img src="${PH.src}" alt="${esc(PH.shows)}" loading="lazy">`:DD?DG.svg(DD.svg):PL?"":(window.SKETCH?SKETCH(Q.walk.sk):"")}${PL?"":"</div>"}<figcaption><span class="wk">On the walk: ${Q.walk.place}</span><span>${Q.walk.sees}</span>${Q.walk.why&&Q.walk.why.length?`<span class="whyt">Why it failed: ${Q.walk.why.map(w=>`<b>${WHYL[w]||w}</b>`).join(" ")}</span>`:""}${PH?`<span class="pnote"><b>Real example:</b> ${PH.shows} ${credit(PH)}</span>`:DD?`<span class="pnote"><b>Diagram:</b> ${DD.cap}</span>`:PL?"":`<span class="pnote">Drawing for now; a photograph of a real failure of this kind will replace it.</span>`}</figcaption></figure>`:"";
  const ending=(Q.relief||Q.blessing)?`<div class="ending">${Q.relief?`<p><span class="tag rel">Relief</span>${Q.relief}</p>`:""}${Q.blessing?`<p><span class="tag bless">Blessing</span>${Q.blessing}</p>`:""}</div>`:"";
  /* a YouTube video is loaded only after a click; inside claude.ai, where players are blocked, there is only the link */
  const video=(id,cap)=>`<figure class="yt" data-yt="${id}"><div class="ytbox">${/claude|anthropic/.test(location.hostname+document.referrer)&&!/github\.io$/.test(location.hostname)?"":`<button type="button" class="btn">Play the video here</button>`}<a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Open it on YouTube</a></div>${cap?`<figcaption>${cap}</figcaption>`:""}</figure>`;
@@ -180,11 +180,11 @@ function qPage(n,qi){
  const LL=N.lessons[n+"."+qi];
  const lesson=LL?`<div class="lesson">${script(LL)}</div>`:"";
  const voice=Q.voice?`<figure class="voice"><figcaption>${Q.voice.who}</figcaption><blockquote>${Q.voice.text}</blockquote></figure>`:"";
- const code=Q.code&&Q.code.length?Q.code.map(c=>`<div class="clause"><cite>${c.cite}${c.kind?` · <span class="kind">${KIND[c.kind]||c.kind}</span>`:""}</cite>${c.text}</div>`).join("")+(Q.codeNote?`<p>${Q.codeNote}</p>`:""):"";
+ const code=Q.code&&Q.code.length?Q.code.map(c=>`<div class="clause"><cite>${c.cite}${c.kind?` (<span class="kind">${KIND[c.kind]||c.kind}</span>)`:""}</cite>${c.text}</div>`).join("")+(Q.codeNote?`<p>${Q.codeNote}</p>`:""):"";
  const sim=Q.sim?`<div class="sim" data-sim="${Q.sim.name}"></div>${Q.sim.cap?`<p class="small">${Q.sim.cap}</p>`:""}`:"";
  const prev=qi>1?data.qs[qi-2]:null,next=data.qs[qi]||null;
  view().innerHTML=`<div class="shell qpage"><div class="row"><div class="margin"><dl class="meta">
-<div><dt>${n===16?"Finale":"Act "+n} · ${A.t}</dt><dd>Question ${qi} of ${data.qs.length}</dd></div>
+<div><dt>${n===16?"Finale":"Act "+n}: ${A.t}</dt><dd>Question ${qi} of ${data.qs.length}</dd></div>
 ${Q.builds?`<div><dt>Builds on</dt><dd>${Q.builds}</dd></div>`:""}
 ${Q.leads?`<div><dt>Leads to</dt><dd>${Q.leads}</dd></div>`:""}
 <div class="tocwrap"><dt>In this act</dt><dd><ol>${data.qs.map((q,i)=>`<li><a href="#act${n}-q${i+1}"${i===qi-1?' aria-current="page"':""} class="${d[qkey(n,i)]?"on":""}"><span class="num">${String(i+1).padStart(2,"0")}</span>${q.short||q.t}</a></li>`).join("")}</ol></dd></div>
@@ -203,14 +203,14 @@ ${part("Worked examples",Q.solved&&solvedHTML(Q.solved))}
 ${part("In Tripura: engineering practice",Q.apply)}
 ${part("The code says",code)}
 ${part("What is really happening",Q.stops&&`<p class="aside">${Q.stops}</p>`)}
-${part("Practice",Q.practice&&`<p class="small">Levels: Basic · ESE Prelims · ESE Mains. These are written for practice; real exam questions follow below where there are any.</p><div class="quiz">${quizHTML(Q.practice,k)}</div>`)}
+${part("Practice",Q.practice&&`<p class="small">Levels: Basic, ESE Prelims, ESE Mains. These are written for practice; real exam questions follow below where there are any.</p><div class="quiz">${quizHTML(Q.practice,k)}</div>`)}
 ${part("Class questions and DPPs",N.cls&&N.cls(k))}
 ${part("Past exam questions",N.past&&N.past(k))}
-${part("Remember",Q.remember&&`<ul class="remember">${Q.remember.map(r=>`<li>${r}</li>`).join("")}</ul>`)}
+${part("Remember",Q.remember&&`<ul class="remember">${Q.remember.map(r=>`<li>${N.nice(n+"."+qi,r)}</li>`).join("")}</ul>`)}
 ${part("In the town",ending+devAt(`Act ${n}.${qi}:`))}
 ${part("Sources",Q.sources&&`<ul class="srcs">${Q.sources.map(r=>`<li>${r}</li>`).join("")}</ul>`)}
 <div class="done-row"><button class="btn" type="button" id="donebtn" aria-pressed="${!!d[k]}">${d[k]?"Understood ✓":"Mark as understood"}</button><span class="small">Select any words to highlight them or add a note. Everything you save is on <a href="#marks">My notes</a>.</span></div>
-<nav class="pager" aria-label="Questions">${prev?`<a href="#act${n}-q${qi-1}"><small>Previous</small><span>${prev.t}</span></a>`:""}${next?`<a class="nx" href="#act${n}-q${qi+1}"><small>Next</small><span>${next.t}</span></a>`:ACTS[n]?`<a class="nx" href="#act${n+1}"><small>Next · ${actName(n+1)}</small><span>${ACTS[n].t}</span></a>`:`<a class="nx" href="#act${n}"><small>End of the notes</small><span>Back to the ${actName(n)}</span></a>`}</nav>
+<nav class="pager" aria-label="Questions">${prev?`<a href="#act${n}-q${qi-1}"><small>Previous</small><span>${prev.t}</span></a>`:""}${next?`<a class="nx" href="#act${n}-q${qi+1}"><small>Next</small><span>${next.t}</span></a>`:ACTS[n]?`<a class="nx" href="#act${n+1}"><small>Next: ${actName(n+1)}</small><span>${ACTS[n].t}</span></a>`:`<a class="nx" href="#act${n}"><small>End of the notes</small><span>Back to the ${actName(n)}</span></a>`}</nav>
 </article></div></div>`;
  view().querySelectorAll("[data-sim]").forEach(el=>{const f=N.sims[el.dataset.sim];if(f)f(el)});
  {const m=document.querySelector(".meta"),c=m&&m.querySelector("a[aria-current]");if(c&&m.scrollHeight>m.clientHeight)m.scrollTop=c.getBoundingClientRect().top-m.getBoundingClientRect().top-m.clientHeight/2}
@@ -242,14 +242,14 @@ const CONST=[["g","9.81 m/s²"],["Unit weight of water γw","9.81 kN/m³ (often 
 function sheetPage(){setNav("sheet");
  const acts=Object.keys(N.acts).map(Number).sort((a,b)=>a-b);
  view().innerHTML=`<section style="border:0"><div class="shell row"><div class="margin"><h2>Formula sheet</h2><p class="small" style="margin-top:8px">Every formula links back to the question where it is explained. Print this page for the night before.</p></div><div class="main sheet">
-${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}">Act ${a}.${i+1} · ${Q.t}</a></h3><div class="tbl"><table><tbody>${Q.formulas.map(f=>`<tr><td>${f[0]}</td><td class="f">${f[1]}</td></tr>`).join("")}</tbody></table></div>`:"").join("")).join("")}
+${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}">Act ${a}.${i+1}: ${Q.t}</a></h3><div class="tbl"><table><tbody>${Q.formulas.map(f=>`<tr><td>${f[0]}</td><td class="f">${N.nice(a+"."+(i+1),f[1])}</td></tr>`).join("")}</tbody></table></div>`:"").join("")).join("")}
 <h3 id="constants">Constants and conversions</h3><div class="tbl"><table><tbody>${CONST.map(c=>`<tr><td>${c[0]}</td><td class="f">${c[1]}</td></tr>`).join("")}</tbody></table></div>
 </div></div></section>`;scrollTo(0,0);}
 
 /* ---------- router ---------- */
 function route(){const h=location.hash.slice(1),m=/^act(\d+)(?:-q(\d+))?$/.exec(h),c=/^class(?:(\d+)-q(\d+))?$/.exec(h);
  if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(c||h==="past"){setNav(c?"class":"past");const f=c?N.clsPage:N.pastPage;if(f)f(ACTS.map(a=>a.t),c&&c[1]&&c[1]+"."+c[2]);else view().innerHTML=`<div class="shell" style="padding-block:var(--s7)"><p>A part of the notes did not load. Reload the page to see the questions.</p></div>`}else if(h==="marks")marksPage();else home();
- const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" · ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.subsLive(view());N.notes.page()}
+ const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" | ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.subsLive(view());N.notes.page()}
 N.boot=()=>{if(LS.get("nagar-noacc",false))document.documentElement.classList.add("noacc");addEventListener("hashchange",route);route();
  const tb=$("theme");const th=LS.get("nagar-theme",null);if(th)document.documentElement.dataset.theme=th;
  tb.addEventListener("click",()=>{const cur=document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),nx=cur==="dark"?"light":"dark";document.documentElement.dataset.theme=nx;LS.set("nagar-theme",nx)});};

@@ -1,8 +1,8 @@
-/* Act 12 · chapters 12.5–12.8. Numbers: _build/curriculum/qa/act12_checks.py */
+/* Act 12: chapters 12.5–12.8. Numbers: _build/curriculum/qa/act12_checks.py */
 NAGAR.q(12,{
 t:"Why does the manhole overflow every evening?",short:"Sewerage and plumbing",
-sub:"Amount of sewage · Manning · self-cleansing velocity · partly filled pipes · size of a sewer · rain water and the rational formula · manholes and other parts · laying and testing · traps and house drains",
-builds:`<a href="#act10-q8">10.8 Manning</a> · <a href="#act11-q3">11.3 Rational method</a>`,leads:`<a href="#act12-q6">12.6 Sewage</a>`,
+sub:"Amount of sewage; Manning; self-cleansing velocity; partly filled pipes; size of a sewer; rain water and the rational formula; manholes and other parts; laying and testing; traps and house drains",
+builds:`<a href="#act10-q8">10.8 Manning</a>, <a href="#act11-q3">11.3 Rational method</a>`,leads:`<a href="#act12-q6">12.6 Sewage</a>`,
 walk:{photo:"a12-manhole",place:"The main road manhole",sk:"pothole",why:["poor engineering","poor planning"],sees:"On the main road, the lid of a manhole lifts every evening, and sewage runs over the street. The sewer below it was laid too flat. Sand has settled in it, and more houses were connected than it can carry."},
 talk:[
 ["n","Evening on the main road. A manhole cover rattles; grey water seeps around it."],
@@ -65,7 +65,7 @@ sources:["PW class notes: Environment, Introduction to Sanitary Engineering and 
 
 NAGAR.q(12,{
 t:"How strong is the black drain?",short:"Sewage characteristics",
-sub:"What sewage is made of · BOD test and dilution · ultimate BOD and the rate k · temperature · COD, TOC and theoretical demand · grab and composite samples · relative stability · limits for discharge",
+sub:"What sewage is made of; BOD test and dilution; ultimate BOD and the rate k; temperature; COD, TOC and theoretical demand; grab and composite samples; relative stability; limits for discharge",
 builds:`<a href="#act12-q5">12.5 Sewers</a>`,leads:`<a href="#act12-q7">12.7 Treatment</a>`,
 walk:{place:"The black drain at the river",sk:"drainback",why:["poor planning","corruption"],plain:1,sees:"Where the main drain of the town meets the river, the water is black and smells of rotten eggs. Bubbles rise from the mud. The sewage treatment plant exists only in the files. It was never switched on."},
 talk:[
@@ -119,14 +119,14 @@ practice:[
 {level:"pre",q:"Which sample do you need to design a treatment plant?",o:["One bottle at noon","Bottles over 24 hours, mixed in proportion to the flow","One bottle at 3 at night","Bottles over 24 hours, the same amount from each"],a:1,w:"The mass counts. Hours with more water must have more weight. Some answer keys mark the grab sample here, but it shows only one moment."},
 {level:"pre",q:"In a BOD bottle that stands for 20 days, the oxygen use suddenly rises again after about 8 days. Why?",o:["Algae start growing","The temperature rises","Nitrifying bacteria begin to turn ammonia into nitrate","The bottle leaks"],a:2,w:"These bacteria grow slowly, so they need about a week until there are enough of them. This is the second stage. Algae would make oxygen, and only in light."},
 {level:"main",ar:true,q:"Assertion (A): BOD₅ at 30 °C is higher than at 20 °C. Reason (R): Warm water contains more organic matter that bacteria can eat.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:2,w:"The amount of food, L₀, doesn't depend on the temperature. The bacteria are faster, so in five days they get further."}],
-remember:["BOD₅ = (start − end) × dilution factor, 5 days at 20 °C in the dark.","y = L₀(1 − e^(−kt)). For sewage k = 0.23 (base e) = 0.10 (base 10), and BOD₅ = 0.68 L₀.","k grows by 4.7 % per degree. L₀ doesn't change.","COD ≥ BOD. A low BOD/COD means hard to treat, or poison.","Nitrogen uses oxygen after about 8 days.","Mass = concentration × flow. A person adds 40 to 80 g of BOD₅ a day.","Composite sample: weighted by the flow."],
-formulas:[["BOD from the test","(DO₁ − DO₂) × V_bottle/V_sample"],["BOD used after t days","y_t = L₀(1 − e^(−kt))"],["BOD left","L_t = L₀ e^(−kt)"],["Temperature","k_T = k₂₀ × 1.047^(T − 20)"],["Change of base","k (e) = 2.303 k (10)"],["Relative stability","S = 100(1 − 0.794^t)"],["Population equivalent","kg BOD per day/kg per person and day"]],
+remember:["BOD₅ = (start − end) × dilution factor, 5 days at 20 °C in the dark.","y = L₀(1 − e^(−k t)). For sewage k = 0.23 (base e) = 0.10 (base 10), and BOD₅ = 0.68 L₀.","k grows by 4.7 % per degree. L₀ doesn't change.","COD ≥ BOD. A low BOD/COD means hard to treat, or poison.","Nitrogen uses oxygen after about 8 days.","Mass = concentration × flow. A person adds 40 to 80 g of BOD₅ a day.","Composite sample: weighted by the flow."],
+formulas:[["BOD from the test","(DO₁ − DO₂) × V_bottle/V_sample"],["BOD used after t days","y_t = L₀(1 − e^(−k t))"],["BOD left","L_t = L₀ e^(−k t)"],["Temperature","k_T = k₂₀ × 1.047^(T − 20)"],["Change of base","k (e) = 2.303 k (10)"],["Relative stability","S = 100(1 − 0.794^t)"],["Population equivalent","kg BOD per day/kg per person and day"]],
 sources:["PW class notes: Environment, Characteristics of Sewage, and Sewage Treatment lecture 1","Numbers checked in tools/check_12.py"]
 });
 
 NAGAR.q(12,{
 t:"Why did the fish die below the outfall?",short:"Sewage treatment, sludge and disposal",
-sub:"Oxygen in a river below a drain · screens, grit, primary settling · activated sludge: design, air, return sludge · trickling filter, ponds, UASB · septic tank · sludge, digester and gas · disposal",
+sub:"Oxygen in a river below a drain; screens, grit, primary settling; activated sludge: design, air, return sludge; trickling filter, ponds, UASB; septic tank; sludge, digester and gas; disposal",
 builds:`<a href="#act12-q6">12.6 BOD</a>`,leads:`<a href="#act12-q8">12.8 Industrial waste</a>`,
 walk:{photo:"a12-fishkill",place:"Far below the outfall",sk:"siltline",why:["poor planning","corruption"],sees:"Dead fish lie along the river, about three days downstream of the drain. Just below the drain the fish were still alive. The oxygen fell slowly on the way and was lowest here."},
 talk:[
@@ -203,7 +203,7 @@ sources:["PW class notes: Environment, Sewage Treatment lectures 1 to 5, Air Pol
 
 NAGAR.q(12,{
 t:"What is the dyeing unit pouring into the drain?",short:"Industrial wastewater and effluent treatment",
-sub:"What different factories send out · using less water · equalisation tank · neutralisation · colour and activated carbon · chromium, cyanide and other poisons · strong waste and methane · reverse osmosis · common treatment plants",
+sub:"What different factories send out; using less water; equalisation tank; neutralisation; colour and activated carbon; chromium, cyanide and other poisons; strong waste and methane; reverse osmosis; common treatment plants",
 builds:`<a href="#act12-q7">12.7 Treatment</a>`,leads:`<a href="#act12-q9">12.9 Solid waste</a>`,
 walk:{place:"The dyeing unit's back wall",sk:"salt",why:["corruption","poor planning"],plain:1,sees:"Behind the dyeing works, a pipe sticks out of the wall. Bright blue, hot and alkaline water runs from it into the town's drain. The works has a treatment plant of its own, but it stands still, because running it costs money and nobody checked."},
 talk:[

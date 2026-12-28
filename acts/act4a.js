@@ -1,4 +1,4 @@
-/* Act 4 · What to build with · chapters 4.1–4.5
+/* Act 4: What to build with: chapters 4.1–4.5
    Numbers: _build/curriculum/qa/act4_checks.py; QA: _build/curriculum/qa/act4.md */
 NAGAR.add(4,{
 prologue:`<p>Half of Tripura's failures began before any design: bricks that crumbled, cement that had set in its bags, sand full of silt, concrete never cured, timber eaten from within, steel rusted before it was laid. A town is only as good as what it is made of.</p>
@@ -8,8 +8,8 @@ prologue:`<p>Half of Tripura's failures began before any design: bricks that cru
 
 NAGAR.q(4,{
 t:"Why do the old bricks crumble and bloom with salt?",short:"Stone, bricks and ceramics",
-sub:"Building stones: classification, quarrying, dressing, tests, selection · bricks: earth, manufacture, burning, classification, tests, defects · special and fly-ash bricks · tiles and ceramics",
-builds:`<a href="#act2-q10">2.10 Rocks</a>`,leads:`<a href="#act4-q6">4.6 Masonry</a> · <a href="#act8-q9">8.9 Masonry design</a>`,
+sub:"Building stones: classification, quarrying, dressing, tests, selection; bricks: earth, manufacture, burning, classification, tests, defects; special and fly-ash bricks; tiles and ceramics",
+builds:`<a href="#act2-q10">2.10 Rocks</a>`,leads:`<a href="#act4-q6">4.6 Masonry</a>, <a href="#act8-q9">8.9 Masonry design</a>`,
 walk:{photo:"a4-efflor",place:"The row houses' outer walls",sk:"efflor",why:["bad materials"],sees:"The row houses' brick walls are flaking: soft, pale bricks crumble at a touch, and white salt crusts bloom across them after every rain. They were under-burnt bricks from a cheap kiln, moulded from earth full of salts."},
 talk:[
 ["n","A row-house wall. Deivyanshuu scrapes a brick with a thumbnail; it powders."],
@@ -45,13 +45,13 @@ practice:[
 {level:"pre",q:"Marble is suited to:",o:["Foundations in water","Decorative flooring and facing","Road aggregate","Fire bricks"],a:1,w:"Appearance."},
 {level:"main",ar:true,q:"Assertion (A): Well-burnt bricks give a metallic ringing sound when struck together. Reason (R): Proper burning vitrifies the clay, making the brick dense and hard.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Field test."}],
 remember:["Brick earth: alumina 20–30 %, silica 50–60 %, lime < 10 %.","Modular 190 × 90 × 90 mm.","Tests: compressive strength, absorption (< 20 % first class), efflorescence.","Kilns: clamp (intermittent); Hoffman, Bull's trench (continuous).","Stone tests: crushing, absorption, hardness, toughness, attrition, acid, crystallisation."],
-formulas:[["Water absorption","(W2 − W1)/W1 × 100"]],
-sources:["PW · BMC · Stone, Brick 01–03, Ceramics (class notes); Brick Masonry DPP Q1 (typed key)","Numbers in qa/act4_checks.py"]
+formulas:[["Water absorption","(W_2 − W_1)/W_1 × 100"]],
+sources:["PW; BMC; Stone, Brick 01–03, Ceramics (class notes); Brick Masonry DPP Q1 (typed key)","Numbers in qa/act4_checks.py"]
 });
 
 NAGAR.q(4,{
 t:"Why had the cement in the godown turned to stone?",short:"Lime and cement",
-sub:"Lime: types, slaking, hardening · cement manufacture · Bogue compounds and their roles · hydration and heat · setting and hardening · types of cement · tests: fineness, consistency, setting times, soundness, strength",
+sub:"Lime: types, slaking, hardening; cement manufacture; Bogue compounds and their roles; hydration and heat; setting and hardening; types of cement; tests: fineness, consistency, setting times, soundness, strength",
 builds:`<a href="#act4-q1">4.1</a>`,leads:`<a href="#act4-q4">4.4 Concrete</a>`,
 walk:{place:"The municipal cement godown",sk:"dip",why:["bad materials","poor planning"],sees:"In the municipal godown, cement bags stacked on the bare floor against a damp wall have set into hard lumps; some bags are months past their date. They were bought in bulk to save money and stored badly."},
 talk:[
@@ -86,15 +86,15 @@ practice:[
 {level:"pre",q:"Sulphate-resisting cement has low:",o:["C₃S","C₂S","C₃A","C₄AF"],a:2,w:"Ettringite formation."},
 {level:"pre",q:"Initial setting time of OPC is not less than:",o:["10 min","30 min","60 min","600 min"],a:1,w:"As taught."},
 {level:"main",ar:true,q:"Assertion (A): PPC gives better long-term durability than OPC. Reason (R): Pozzolana reacts with calcium hydroxide to form additional C–S–H.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Pozzolanic reaction."}],
-remember:["Bogue: C3S (early strength, heat), C2S (later), C3A (flash set), C4AF.","Gypsum controls C3A.","IST ≥ 30 min, FST ≤ 600 min (OPC).","Le Chatelier ≤ 10 mm.","PPC, PSC, SRC (low C3A), LHC, RHC."],
-formulas:[["Bogue C3S","4.07C − 7.60S − 6.72A − 1.43F − 2.85S̄"],["Bogue C2S","2.87S − 0.754C3S"],["Bogue C3A","2.65A − 1.69F"],["C4AF","3.04F"]],
-sources:["PW · BMC · Cement 01–05 (class notes, DPP)","Numbers in qa/act4_checks.py"]
+remember:["Bogue: C₃S (early strength, heat), C₂S (later), C3A (flash set), C4AF.","Gypsum controls C3A.","IST ≥ 30 min, FST ≤ 600 min (OPC).","Le Chatelier ≤ 10 mm.","PPC, PSC, SRC (low C3A), LHC, RHC."],
+formulas:[["Bogue C₃S","4.07C − 7.60S − 6.72A − 1.43F − 2.85S̄"],["Bogue C₂S","2.87S − 0.754C₃S"],["Bogue C3A","2.65A − 1.69F"],["C4AF","3.04F"]],
+sources:["PW; BMC; Cement 01–05 (class notes, DPP)","Numbers in qa/act4_checks.py"]
 });
 
 NAGAR.q(4,{
 t:"Why was the river sand making weak concrete?",short:"Aggregates, admixtures and fly ash",
-sub:"Classification · size, shape, texture · grading and fineness modulus · bulking of sand · deleterious materials · tests · alkali–aggregate reaction · chemical and mineral admixtures · fly ash",
-builds:`<a href="#act4-q2">4.2</a>`,leads:`<a href="#act4-q4">4.4</a> · <a href="#act13-q3">13.3 Road aggregates</a>`,
+sub:"Classification; size, shape, texture; grading and fineness modulus; bulking of sand; deleterious materials; tests; alkali–aggregate reaction; chemical and mineral admixtures; fly ash",
+builds:`<a href="#act4-q2">4.2</a>`,leads:`<a href="#act4-q4">4.4</a>, <a href="#act13-q3">13.3 Road aggregates</a>`,
 walk:{photo:"a4-honeycomb",place:"The river sand pit",sk:"honeycomb",why:["bad materials","poor engineering"],sees:"At the river sand pit, the sand is fine, muddy and full of shell and leaf; mixes made with it were porous and honeycombed. The masons also measured it by volume while wet, so the mixes were short of sand."},
 talk:[
 ["n","The sand pit. Deivyanshuu rubs a handful of it between both palms; it leaves a brown stain."],
@@ -115,7 +115,7 @@ theory:`<h4>Aggregates</h4>
 <p>Chemical: accelerators (calcium chloride, not with steel), retarders, plasticisers and superplasticisers (water reducers), air-entraining agents (freeze–thaw), waterproofers. Mineral: fly ash (class F low-lime, class C high-lime), GGBS, silica fume, metakaolin, rice husk ash: pozzolanic, reduce heat and permeability.</p>
 <p class="trap"><b>Exam traps.</b> Bulking increases volume of moist sand; batch by mass or correct for bulking. Saturated sand shows no bulking. Calcium chloride corrodes reinforcement.</p>`,
 solved:[
-{t:"Grading the pit sand and blending it",level:"main",given:"(a) Cumulative % retained on 4.75, 2.36, 1.18, 0.6, 0.3, 0.15 mm sieves: 2, 10, 28, 55, 80, 96. (b) FM fine 2.78, coarse 7.82, target 6.14 (PW sheet). (c) 0.5 m³ of dry sand needed; moist sand bulks 25 %.",req:"(a) FM; (b) fine aggregate per part of coarse; (c) volume of moist sand to measure.",assume:"Standard sieves.",eq:"FM = Σ/100; (FM<sub>c</sub> − FM)/(FM − FM<sub>f</sub>)",rows:[["(a) FM","271/100","2.71: medium sand"],["(b)","(7.82 − 6.14)/(6.14 − 2.78)","0.5 part (50 %) (PW key)"],["(c)","0.5 × 1.25","0.625 m³ of moist sand"]],answer:"FM 2.71; 1 : 0.5 coarse to fine; measure 0.625 m³ of the moist sand.",meaning:"The masons measured 0.5 m³ of moist sand: 20 % short.",mistakes:"(c) dividing by 1.25 instead of multiplying."}],
+{t:"Grading the pit sand and blending it",level:"main",given:"(a) Cumulative % retained on 4.75, 2.36, 1.18, 0.6, 0.3, 0.15 mm sieves: 2, 10, 28, 55, 80, 96. (b) FM fine 2.78, coarse 7.82, target 6.14 (PW sheet). (c) 0.5 m³ of dry sand needed; moist sand bulks 25 %.",req:"(a) FM; (b) fine aggregate per part of coarse; (c) volume of moist sand to measure.",assume:"Standard sieves.",eq:"FM = Σ(% kept)/100<br>fine : coarse = (FM<sub>c</sub> − FM)/(FM − FM<sub>f</sub>)<br>damp volume = dry volume × (1 + bulking)",rows:[["(a) FM","271/100","2.71: medium sand"],["(b)","(7.82 − 6.14)/(6.14 − 2.78)","0.5 part (50 %) (PW key)"],["(c)","0.5 × 1.25","0.625 m³ of moist sand"]],answer:"FM 2.71; 1 : 0.5 coarse to fine; measure 0.625 m³ of the moist sand.",meaning:"The masons measured 0.5 m³ of moist sand: 20 % short.",mistakes:"(c) dividing by 1.25 instead of multiplying."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Wash silty sand; test silt content (field settling test); batch by mass; use manufactured sand where river sand is poor; fly ash in PPC or as a mineral admixture.</p>
 <p><span class="tag mand">Code requires</span>IS 456 cl. 8.2.5.4: precautions against alkali–aggregate reaction where aggregates are unfamiliar (page image, p. 20).</p>
@@ -131,13 +131,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Calcium chloride is not used as an accelerator in reinforced concrete. Reason (R): Chlorides promote corrosion of the reinforcement.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Durability."}],
 remember:["FM = Σ cumulative % retained/100.","Blending: (FMc − FM)/(FM − FMf).","Bulking up to 20–30 % at 4–6 % moisture; none when saturated.","Deleterious: silt, clay, organics, mica, salts; AAR.","Admixtures: accelerators, retarders, (super)plasticisers, AEA; fly ash, GGBS, silica fume."],
 formulas:[["Fineness modulus","Σ cumulative % retained/100"],["Blending","(FMc − FM)/(FM − FMf)"]],
-sources:["PW · BMC · Aggregates, Fly Ash (class notes); Aggregates DPP Q2 (typed key)","IS 456:2000 cl. 8.2.5.4 (page image)","Numbers in qa/act4_checks.py"]
+sources:["PW; BMC; Aggregates, Fly Ash (class notes); Aggregates DPP Q2 (typed key)","IS 456:2000 cl. 8.2.5.4 (page image)","Numbers in qa/act4_checks.py"]
 });
 
 NAGAR.q(4,{
 t:"Why is the new slab cracked like a dry field?",short:"Concrete: properties and tests",
-sub:"Fresh concrete: workability and its tests, segregation, bleeding · water–cement ratio, Abrams' law, gel–space ratio · strength, modulus, creep, shrinkage · durability · curing · non-destructive tests · special concretes",
-builds:`<a href="#act4-q3">4.3</a>`,leads:`<a href="#act4-q5">4.5 Mix design</a> · <a href="#act8-q1">8.1</a>`,
+sub:"Fresh concrete: workability and its tests, segregation, bleeding; water–cement ratio, Abrams' law, gel–space ratio; strength, modulus, creep, shrinkage; durability; curing; non-destructive tests; special concretes",
+builds:`<a href="#act4-q3">4.3</a>`,leads:`<a href="#act4-q5">4.5 Mix design</a>, <a href="#act8-q1">8.1</a>`,
 walk:{place:"The new community hall's roof slab",sk:"slab",why:["poor engineering","climate change"],sees:"The community hall's new roof slab is covered in a network of fine cracks. It was cast in May sun, with extra water added to make it flow, and left uncovered with no curing."},
 talk:[
 ["n","The roof of the new hall, crazed like a dried pond bed."],
@@ -158,12 +158,12 @@ theory:`<h4>Fresh concrete</h4>
 <p>NDT: rebound hammer (surface hardness), ultrasonic pulse velocity (homogeneity); cores. Special: high-strength, self-compacting, fibre-reinforced, lightweight, ready-mixed, high-performance, shotcrete.</p>
 <p class="trap"><b>Exam traps.</b> Compaction factor 0.95 = high workability. Creep coefficient falls with age at loading. Slump is unsuitable for very stiff or very wet mixes.</p>`,
 solved:[
-{t:"Strength, stiffness and water",level:"main",given:"(a) Split cylinder 150 × 300 mm fails at 100 kN (PW sheet). (b) M25 concrete. (c) Abrams constants A = 100 MPa, B = 7 (illustrative): w/c 0.5 vs 0.6. (d) Powers: c with α = 0.7, w/c 0.5. (e) Sustained stress 8 N/mm² applied at 28 days on M25.",req:"(a) Split strength; (b) E<sub>c</sub>, f<sub>cr</sub>; (c) strength change; (d) strength; (e) creep strain.",assume:"IS 456 cl. 6.2.2, 6.2.3.1, 6.2.5.1.",eq:"See theory",rows:[["(a)","2 × 100 000/(π × 150 × 300)","1.41 N/mm²"],["(b)","5000√25; 0.7√25","25 000; 3.5 N/mm²"],["(c)","100/7<sup>0.5</sup>; 100/7<sup>0.6</sup>","37.8 → 31.1 MPa (−18 %)"],["(d) x","0.657 × 0.7/(0.319 × 0.7 + 0.5)","0.636 → 240x³ = 61.7 MPa (ideal)"],["(e)","1.6 × 8/25 000","5.1 × 10⁻⁴"]],answer:"1.41 N/mm²; E 25 000 N/mm², f<sub>cr</sub> 3.5 N/mm²; extra water (0.5 → 0.6) costs about 18 % of strength; creep strain 0.00051.",meaning:"The hall's extra water cost strength; no curing cost the rest.",mistakes:"(a) using the cube formula for a cylinder split test."}],
+{t:"Strength, stiffness and water",level:"main",given:"(a) Split cylinder 150 × 300 mm fails at 100 kN (PW sheet). (b) M25 concrete. (c) Abrams constants A = 100 MPa, B = 7 (illustrative): w/c 0.5 vs 0.6. (d) Powers: c with α = 0.7, w/c 0.5. (e) Sustained stress 8 N/mm² applied at 28 days on M25.",req:"(a) Split strength; (b) E<sub>c</sub>, f<sub>cr</sub>; (c) strength change; (d) strength; (e) creep strain.",assume:"IS 456 cl. 6.2.2, 6.2.3.1, 6.2.5.1.",eq:"split strength f = 2P/(π D L)<br>E<sub>c</sub> = 5000 √f<sub>ck</sub>, f<sub>cr</sub> = 0.7 √f<sub>ck</sub> (IS 456)<br>Abrams: S = A/B<sup>(w/c)</sup><br>creep strain = θ × stress/E<sub>c</sub>",rows:[["(a)","2 × 100 000/(π × 150 × 300)","1.41 N/mm²"],["(b)","5000√25; 0.7√25","25 000; 3.5 N/mm²"],["(c)","100/7<sup>0.5</sup>; 100/7<sup>0.6</sup>","37.8 → 31.1 MPa (−18 %)"],["(d) x","0.657 × 0.7/(0.319 × 0.7 + 0.5)","0.636 → 240x³ = 61.7 MPa (ideal)"],["(e)","1.6 × 8/25 000","5.1 × 10⁻⁴"]],answer:"1.41 N/mm²; E 25 000 N/mm², f<sub>cr</sub> 3.5 N/mm²; extra water (0.5 → 0.6) costs about 18 % of strength; creep strain 0.00051.",meaning:"The hall's extra water cost strength; no curing cost the rest.",mistakes:"(a) using the cube formula for a cylinder split test."}],
 apply:`<div class="apply">
 <p><span class="tag mand">Code requires</span>IS 456 cl. 6.2.2 (f<sub>cr</sub>), 6.2.3.1 (E<sub>c</sub>), 6.2.4.1 (shrinkage 0.0003), 6.2.5.1 (creep coefficients) (quoted below); curing per cl. 13.5 (named).</p>
 <p><span class="tag rec">Good practice</span>Control water on site (no water added after batching); cure for at least seven days (longer with blended cements and hot weather); protect from sun and wind.</p>
 <p><span class="tag acad">Academic simplification</span>Abrams' constants depend on materials and age; illustrative values here.</p></div>`,
-code:[{cite:"IS 456:2000 · cl. 6.2.2, 6.2.3.1, 6.2.4.1, 6.2.5.1 (page image, p. 16)",kind:"mandatory",text:`<p>6.2.2: "Flexural strength, f<sub>cr</sub> = 0.7 √f<sub>ck</sub> N/mm²." 6.2.3.1: "E<sub>c</sub> = 5 000 √f<sub>ck</sub> … Actual measured values may differ by ± 20 percent." 6.2.4.1: "In the absence of test data, the approximate value of the total shrinkage strain for design may be taken as 0.000 3." 6.2.5.1: creep coefficient 2.2 (7 days), 1.6 (28 days), 1.1 (1 year).</p>`}],
+code:[{cite:"IS 456:2000, cl. 6.2.2, 6.2.3.1, 6.2.4.1, 6.2.5.1 (page image, p. 16)",kind:"mandatory",text:`<p>6.2.2: "Flexural strength, f<sub>cr</sub> = 0.7 √f<sub>ck</sub> N/mm²." 6.2.3.1: "E<sub>c</sub> = 5 000 √f<sub>ck</sub> … Actual measured values may differ by ± 20 percent." 6.2.4.1: "In the absence of test data, the approximate value of the total shrinkage strain for design may be taken as 0.000 3." 6.2.5.1: creep coefficient 2.2 (7 days), 1.6 (28 days), 1.1 (1 year).</p>`}],
 stops:`The slab did not "split from the sun's thirst" alone; drying shrinkage strain restrained by the concrete beneath exceeded the young concrete's tensile strain capacity.`,
 practice:[
 {level:"basic",q:"Strength of concrete depends mainly on:",o:["Aggregate size","Water–cement ratio","Mixing time","Colour"],a:1,w:"Abrams."},
@@ -172,15 +172,15 @@ practice:[
 {level:"pre",q:"Ultrasonic pulse velocity tests:",o:["Surface hardness","Homogeneity and cracks","Slump","Setting time"],a:1,w:"Wave speed."},
 {level:"pre",q:"A compaction factor of 0.95 indicates:",o:["Very low workability","Low","Medium","High workability"],a:3,w:"As taught."},
 {level:"main",ar:true,q:"Assertion (A): Adding water at site to improve workability reduces the strength of concrete. Reason (R): Extra water increases the water–cement ratio and capillary porosity.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The hall."}],
-remember:["Workability: slump, CF, Vee-Bee, flow.","Abrams fc = A/B^(w/c); Powers 240x³.","fcr = 0.7√fck; Ec = 5000√fck; split 2P/πDL.","Shrinkage 0.0003; creep 2.2/1.6/1.1.","Cure ≥ 7 days; NDT: rebound, UPV."],
-formulas:[["Abrams","fc = A/B^(w/c)"],["Gel–space","fc = 240x³"],["Split tensile","2P/(πDL)"],["IS 456","Ec = 5000√fck; fcr = 0.7√fck"]],
-sources:["PW · BMC · Concrete 01–05 (class notes); Concrete DPP Q1 (typed key)","IS 456:2000 cl. 6.2 (page image)","Numbers in qa/act4_checks.py"]
+remember:["Workability: slump, CF, Vee-Bee, flow.","Abrams f_c = A/B^(w/c); Powers 240x³.","f_cr = 0.7√f_ck; E_c = 5000√f_ck; split 2P/πDL.","Shrinkage 0.0003; creep 2.2/1.6/1.1.","Cure ≥ 7 days; NDT: rebound, UPV."],
+formulas:[["Abrams","f_c = A/B^(w/c)"],["Gel–space","f_c = 240x³"],["Split tensile","2P/(πDL)"],["IS 456","E_c = 5000√f_ck; f_cr = 0.7√f_ck"]],
+sources:["PW; BMC; Concrete 01–05 (class notes); Concrete DPP Q1 (typed key)","IS 456:2000 cl. 6.2 (page image)","Numbers in qa/act4_checks.py"]
 });
 
 NAGAR.q(4,{
 t:"How do we design Tripura's M25 concrete?",short:"Concrete mix design",
-sub:"Target mean strength · statistical basis · selecting water–cement ratio and water content · cement content and durability limits · proportioning aggregates by absolute volume · trial mixes · nominal mixes",
-builds:`<a href="#act4-q4">4.4</a> · 15.4 Normal distribution`,leads:`<a href="#act8-q1">Act 8</a> · 14 Quality control`,
+sub:"Target mean strength; statistical basis; selecting water–cement ratio and water content; cement content and durability limits; proportioning aggregates by absolute volume; trial mixes; nominal mixes",
+builds:`<a href="#act4-q4">4.4</a>, 15.4 Normal distribution`,leads:`<a href="#act8-q1">Act 8</a>, 14 Quality control`,
 walk:{place:"The batching yard",sk:"register",why:["poor engineering","corruption"],sees:"At the batching yard, the register of cube tests shows half the 28-day results below 25 N/mm². The mix had been 'designed' by copying a recipe from another job with different materials, and nobody adjusted it after the first weak results."},
 talk:[
 ["n","The cube register, red ink beside half the entries."],
@@ -191,20 +191,20 @@ talk:[
 feeling:`<p>Concrete strength varies from batch to batch roughly normally. To make sure no more than 5 % of results fall below the characteristic strength f<sub>ck</sub>, the mix is designed for a target mean f<sub>ck</sub> + 1.65s. The water–cement ratio is chosen for that strength and limited by durability; water content by workability; cement follows; aggregates fill the remaining volume.</p>`,
 voice:{who:"The 28-day cube speaks",text:`<p>I am the mix's report card. Half of my brothers failed because the recipe aimed at the pass mark. Aim higher than you need, and we will all pass.</p>`},
 theory:`<h4>Basis (IS 456 cl. 9.2)</h4>
-<div class="eq">f′<sub>ck</sub> = f<sub>ck</sub> + 1.65s (5 % defectives); assumed s (Table 8): M10–M15 3.5, M20–M25 4.0, M30–M50 5.0 N/mm²</div>
+<div class="eq">f′<sub>ck</sub> = f<sub>ck</sub> + 1.65s (5 % defectives)<br>assumed s (Table 8): M10–M15 3.5, M20–M25 4.0, M30–M50 5.0 N/mm²</div>
 <h4>Steps (IS 10262 method as in PW notes; code not on disk)</h4>
 <ol><li>Target mean strength.</li><li>Water–cement ratio from strength relations, not more than the durability limit (IS 456 Table 5).</li><li>Water content for the slump and aggregate size (adjust for admixtures).</li><li>Cement = water/(w/c), not less than the durability minimum (Table 5).</li><li>Aggregate volume = 1 − air − cement/(1000G<sub>c</sub>) − water/1000; split coarse and fine by grading and zone.</li><li>Masses from volumes and specific gravities; adjust for absorption and moisture; trial mixes.</li></ol>
 <p>Nominal mixes (Table 9) for M20 and below. ACI method outline: similar logic with different tables.</p>
 <p class="trap"><b>Exam traps.</b> 1.65 corresponds to 5 % below f<sub>ck</sub>. Durability limits can govern over strength. Absorbed water must be added to the mixing water.</p>`,
-deriv:[{t:"Why 1.65s",open:true,steps:["Strength ~ normal(μ, s).","Require P(f < f<sub>ck</sub>) = 5 %.","The standard normal value with 5 % below it is −1.645: f<sub>ck</sub> = μ − 1.65s."],res:"f′ck = fck + 1.65s"}],
+deriv:[{t:"Why 1.65s",open:true,steps:["Strength ~ normal(μ, s).","Require P(f < f<sub>ck</sub>) = 5 %.","The standard normal value with 5 % below it is −1.645: f<sub>ck</sub> = μ − 1.65s."],res:"f′_ck = f_ck + 1.65s"}],
 sim:{name:"mixdesign",title:"aim above the mark",cap:"Normal distribution of cube strengths for a mix with target mean f′ and standard deviation s; the shaded tail is the fraction below f<sub>ck</sub>."},
 solved:[
-{t:"Tripura's M25 for moderate exposure",level:"main",given:"M25 RCC, moderate exposure; s = 4.0 N/mm²; w/c 0.45 from the trial strength curve; water 186 kg/m³ for the slump; air 1 %; cement G 3.15; fine aggregate 35 % of total aggregate by volume, G 2.60; coarse G 2.70.",req:"Target mean; check durability; mix quantities per m³.",assume:"Saturated surface-dry aggregates.",eq:"f′ = f<sub>ck</sub> + 1.65s; absolute volume",rows:[["Target mean","25 + 1.65 × 4","31.6 N/mm²"],["Durability (Table 5, moderate RCC)","w/c ≤ 0.50; cement ≥ 300 kg/m³; ≥ M25","0.45 ✓"],["Cement","186/0.45","413 kg/m³ ✓"],["Aggregate volume","1 − 0.01 − 0.131 − 0.186","0.673 m³"],["Fine aggregate","0.673 × 0.35 × 2600","612 kg"],["Coarse aggregate","0.673 × 0.65 × 2700","1181 kg"]],answer:"Per m³: cement 413 kg, water 186 kg, sand 612 kg, stone 1181 kg (about 1 : 1.48 : 2.86 by mass); confirm by trial cubes.",meaning:"Designed for 31.6 mean, only about 5 % of cubes should fall below 25.",mistakes:"Forgetting the 1 % air in the volume."}],
+{t:"Tripura's M25 for moderate exposure",level:"main",given:"M25 RCC, moderate exposure; s = 4.0 N/mm²; w/c 0.45 from the trial strength curve; water 186 kg/m³ for the slump; air 1 %; cement G 3.15; fine aggregate 35 % of total aggregate by volume, G 2.60; coarse G 2.70.",req:"Target mean; check durability; mix quantities per m³.",assume:"Saturated surface-dry aggregates.",eq:"target: f′ = f<sub>ck</sub> + 1.65 s<br>cement = water/(w/c)<br>1 m³ = air + cement/3150 + water/1000 + sand and stone",rows:[["Target mean","25 + 1.65 × 4","31.6 N/mm²"],["Durability (Table 5, moderate RCC)","w/c ≤ 0.50; cement ≥ 300 kg/m³; ≥ M25","0.45 ✓"],["Cement","186/0.45","413 kg/m³ ✓"],["Aggregate volume","1 − 0.01 − 0.131 − 0.186","0.673 m³"],["Fine aggregate","0.673 × 0.35 × 2600","612 kg"],["Coarse aggregate","0.673 × 0.65 × 2700","1181 kg"]],answer:"Per m³: cement 413 kg, water 186 kg, sand 612 kg, stone 1181 kg (about 1 : 1.48 : 2.86 by mass); confirm by trial cubes.",meaning:"Designed for 31.6 mean, only about 5 % of cubes should fall below 25.",mistakes:"Forgetting the 1 % air in the volume."}],
 apply:`<div class="apply">
 <p><span class="tag mand">Code requires</span>IS 456 cl. 9.2.2 (target mean), Table 8 (assumed s), Table 5 (durability limits), quoted below.</p>
 <p><span class="tag rec">Good practice</span>Trial mixes with the actual materials; update s from site data (at least 30 results); acceptance criteria (IS 456 cl. 16) for cube results.</p>
 <p><span class="tag acad">Academic simplification</span>IS 10262 tables are not on disk; the w/c and water values here are stated as chosen from trial data.</p></div>`,
-code:[{cite:"IS 456:2000 · cl. 9.2.2, Table 8, Table 5 (page images, pp. 20, 22–23)",kind:"mandatory",text:`<p>9.2.2: "The target mean strength of concrete mix should be equal to the characteristic strength plus 1.65 times the standard deviation." Table 8 (assumed standard deviation): M10–M15 3.5; M20–M25 4.0; M30–M50 5.0 N/mm². Table 5, reinforced concrete, moderate exposure: minimum cement 300 kg/m³, maximum free water–cement ratio 0.50, minimum grade M25.</p>`}],
+code:[{cite:"IS 456:2000, cl. 9.2.2, Table 8, Table 5 (page images, pp. 20, 22–23)",kind:"mandatory",text:`<p>9.2.2: "The target mean strength of concrete mix should be equal to the characteristic strength plus 1.65 times the standard deviation." Table 8 (assumed standard deviation): M10–M15 3.5; M20–M25 4.0; M30–M50 5.0 N/mm². Table 5, reinforced concrete, moderate exposure: minimum cement 300 kg/m³, maximum free water–cement ratio 0.50, minimum grade M25.</p>`}],
 stops:`The cube does not "pass" or "fail" by luck alone; its strength is one draw from a distribution whose mean and spread the mix design controls.`,
 practice:[
 {level:"basic",q:"Target mean strength for M20 with s = 4:",o:["20","24.0","26.6","28.0 N/mm²"],a:2,w:"20 + 6.6."},
@@ -213,7 +213,7 @@ practice:[
 {level:"pre",q:"Nominal mixes are permitted up to:",o:["M15","M20","M25","M30"],a:1,w:"cl. 9.3."},
 {level:"pre",q:"The factor 1.65 corresponds to the percentage of results allowed below f<sub>ck</sub>:",o:["1 %","5 %","10 %","50 %"],a:1,w:"Normal distribution."},
 {level:"main",ar:true,q:"Assertion (A): The cement content of a mix may be governed by durability rather than strength. Reason (R): IS 456 sets minimum cement contents for each exposure condition.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Table 5."}],
-remember:["f′ck = fck + 1.65s; s = 3.5/4.0/5.0.","w/c: strength curve, ≤ Table 5 limit.","Cement = water/(w/c) ≥ Table 5 minimum.","Aggregate volume = 1 − air − cement/ρc − water.","Nominal mixes only up to M20 (Table 9)."],
-formulas:[["Target mean","f′ck = fck + 1.65s"],["Aggregate volume","Va = 1 − air − C/(1000Gc) − W/1000"]],
-sources:["IS 456:2000 cl. 9.2, 9.3, Tables 5, 8, 9 (page images)","PW · BMC · Concrete (mix design) (class notes); IS 10262 not on disk","Numbers in qa/act4_checks.py"]
+remember:["f′_ck = f_ck + 1.65s; s = 3.5/4.0/5.0.","w/c: strength curve, ≤ Table 5 limit.","Cement = water/(w/c) ≥ Table 5 minimum.","Aggregate volume = 1 − air − cement/ρ_c − water.","Nominal mixes only up to M20 (Table 9)."],
+formulas:[["Target mean","f′_ck = f_ck + 1.65s"],["Aggregate volume","V_a = 1 − air − C/(1000 G_c) − W/1000"]],
+sources:["IS 456:2000 cl. 9.2, 9.3, Tables 5, 8, 9 (page images)","PW; BMC; Concrete (mix design) (class notes); IS 10262 not on disk","Numbers in qa/act4_checks.py"]
 });

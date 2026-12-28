@@ -1,8 +1,8 @@
-/* Act 13 · chapters 13.7–13.11. Numbers: _build/curriculum/qa/act13_checks.py */
+/* Act 13: chapters 13.7–13.11. Numbers: _build/curriculum/qa/act13_checks.py */
 NAGAR.q(13,{
 t:"Why did the new bypass sink within a year?",short:"Highway construction and maintenance",
-sub:"Earthwork, embankments and cuts · granular layers (GSB, WMM, WBM) · bituminous layers: prime, tack, BM, DBM, BC · concrete pavements · quality control · maintenance and evaluation",
-builds:`<a href="#act7-q4">7.4 Embankments</a> · <a href="#act3-q3">3.3 Compaction</a>`,leads:`14 Equipment and quality`,
+sub:"Earthwork, embankments and cuts; granular layers (GSB, WMM, WBM); bituminous layers: prime, tack, BM, DBM, BC; concrete pavements; quality control; maintenance and evaluation",
+builds:`<a href="#act7-q4">7.4 Embankments</a>, <a href="#act3-q3">3.3 Compaction</a>`,leads:`14 Equipment and quality`,
 walk:{photo:"a13-subsid",place:"The new embankment section",sk:"slip",why:["corruption","poor engineering"],sees:"A section of the new bypass on a high embankment has sunk in a long dip, with longitudinal cracks along its shoulders. The fill was dumped in thick, uncompacted layers of whatever soil was nearest."},
 talk:[
 ["n","A dip in a brand-new road, cracks along the edge."],
@@ -37,13 +37,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Embankments are built in thin layers. Reason (R): Compaction equipment can densify only a limited depth effectively.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Lift thickness."}],
 remember:["Thin lifts at OMC; test density.","GSB, WMM/WBM, prime, BM/DBM, tack, BC.","Prime on granular; tack between bituminous.","Benkelman: mean + 2σ deflection.","Roughness IRI; skid resistance."],
 formulas:[["Characteristic deflection","D = mean + 2σ"]],
-sources:["PW · Highway · Highway Development and Construction (class notes); maintenance evaluation thin","Numbers in qa/act13_checks.py"]
+sources:["PW; Highway; Highway Development and Construction (class notes); maintenance evaluation thin","Numbers in qa/act13_checks.py"]
 });
 
 NAGAR.q(13,{
 t:"Why did the market siding's rails buckle?",short:"Railways",
-sub:"Gauges · permanent way: rails, sleepers, ballast, fastenings · coning of wheels · resistances and hauling capacity · geometric design: gradients, curves, cant and its limits · points and crossings · stations and yards · signalling and interlocking · maintenance · modernisation",
-builds:`<a href="#act5-q2">5.2 Thermal stress</a> · <a href="#act5-q11">5.11 Buckling</a>`,leads:`<a href="#act13-q9">13.9 Tunnels</a>`,
+sub:"Gauges; permanent way: rails, sleepers, ballast, fastenings; coning of wheels; resistances and hauling capacity; geometric design: gradients, curves, cant and its limits; points and crossings; stations and yards; signalling and interlocking; maintenance; modernisation",
+builds:`<a href="#act5-q2">5.2 Thermal stress</a>, <a href="#act5-q11">5.11 Buckling</a>`,leads:`<a href="#act13-q9">13.9 Tunnels</a>`,
 walk:{photo:"a13-rail-buckle",place:"The market siding",sk:"rail",why:["climate change","poor engineering"],sees:"On the market siding, the track has kinked sideways in the afternoon heat into a sharp S-bend. Its ballast shoulders were thin and its fastenings loose; the hottest days are hotter than when the track was laid."},
 talk:[
 ["n","The siding at three in the afternoon. The rails curve away in a snake where they should run straight."],
@@ -68,8 +68,8 @@ theory:`<h4>Track</h4>
 <p>Turnout: switches (tongue and stock rails), crossing (nose, wing rails), check rails, lead; crossing number N (1 in N; angle by right-angle method tan α = 1/N). Crossovers, diamonds, scissors. Stations and yards (marshalling yards: flat, gravity, hump). Signalling and interlocking (prevent conflicting routes). Maintenance (mechanised tamping, track recording). Modernisation: LWR/CWR, concrete sleepers, high-speed corridors, dedicated freight corridors, Kavach (dated facts: check official sources; no PW source).</p>
 <p class="trap"><b>Exam traps.</b> Cant uses gauge G between rail centres (≈ 1750 mm for BG). Creep and buckling are different: creep is longitudinal movement; buckling is lateral instability under compression.</p>`,
 solved:[
-{t:"Cant and speed on the siding's curve",level:"main",given:"BG (G ≈ 1750 mm); radius 875 m; equilibrium speed 80 km/h; cant deficiency limit 75 mm.",req:"Degree of curve, equilibrium cant, maximum speed.",assume:"Formulas as in PW notes.",eq:"e = GV²/127R; V<sub>max</sub> = √[127R(e + C<sub>d</sub>)/G]",rows:[["D","1750/875","2°"],["e","1750 × 80²/(127 × 875)","100.8 mm"],["V<sub>max</sub>","√[127 × 875 × 175.8/1750]","105.7 km/h"]],answer:"2° curve, 101 mm cant, maximum speed about 105 km/h.",meaning:"Slow goods trains on this curve run with cant excess, wearing the inner rail.",mistakes:"Using the gauge 1676 mm instead of the rail-centre distance."},
-{t:"Hauling, turnouts and sleepers",level:"basic",given:"(a) Locomotive with 6 driving axles of 22 t, μ = 0.2. (b) Crossing number 12. (c) 13 m rails, sleeper density M + 7.",req:"(a) Tractive effort; (b) crossing angle; (c) sleepers per rail.",assume:"Right-angle method in (b).",eq:"T = μW; tan α = 1/N",rows:[["(a)","0.2 × 132","26.4 t"],["(b)","tan⁻¹(1/12)","4.76°"],["(c)","13 + 7","20 sleepers per rail length"]],answer:"26.4 t; 4.76°; 20.",meaning:"Adhesion limits what a locomotive can pull up a gradient.",mistakes:"Using total locomotive weight instead of driving-axle weight."}],
+{t:"Cant and speed on the siding's curve",level:"main",given:"BG (G ≈ 1750 mm); radius 875 m; equilibrium speed 80 km/h; cant deficiency limit 75 mm.",req:"Degree of curve, equilibrium cant, maximum speed.",assume:"Formulas as in PW notes.",eq:"e = GV²/127R<br>V<sub>max</sub> = √[127R(e + C<sub>d</sub>)/G]",rows:[["D","1750/875","2°"],["e","1750 × 80²/(127 × 875)","100.8 mm"],["V<sub>max</sub>","√[127 × 875 × 175.8/1750]","105.7 km/h"]],answer:"2° curve, 101 mm cant, maximum speed about 105 km/h.",meaning:"Slow goods trains on this curve run with cant excess, wearing the inner rail.",mistakes:"Using the gauge 1676 mm instead of the rail-centre distance."},
+{t:"Hauling, turnouts and sleepers",level:"basic",given:"(a) Locomotive with 6 driving axles of 22 t, μ = 0.2. (b) Crossing number 12. (c) 13 m rails, sleeper density M + 7.",req:"(a) Tractive effort; (b) crossing angle; (c) sleepers per rail.",assume:"Right-angle method in (b).",eq:"T = μW<br>tan α = 1/N",rows:[["(a)","0.2 × 132","26.4 t"],["(b)","tan⁻¹(1/12)","4.76°"],["(c)","13 + 7","20 sleepers per rail length"]],answer:"26.4 t; 4.76°; 20.",meaning:"Adhesion limits what a locomotive can pull up a gradient.",mistakes:"Using total locomotive weight instead of driving-axle weight."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Indian Railways permanent way and LWR manuals (not on disk): stress-free (destressing) temperature, ballast shoulders, hot-weather patrolling; elastic fastenings; regular tamping.</p>
 <p><span class="tag acad">Academic simplification</span>Cant formulas assume steady speed and ignore track irregularities.</p></div>`,
@@ -83,14 +83,14 @@ practice:[
 {level:"pre",q:"Interlocking ensures:",o:["Rails are welded","Signals and points cannot set conflicting routes","Sleepers are spaced","Trains are cleaned"],a:1,w:"Safety."},
 {level:"main",ar:true,q:"Assertion (A): Long welded rails need adequate ballast shoulders. Reason (R): The ballast provides the lateral resistance against buckling under thermal compression.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The siding."}],
 remember:["Gauges: BG 1676, MG 1000, NG 762/610, SG 1435 mm.","Sleeper density M + x.","Cant e = GV²/127R; D ≈ 1750/R (BG).","Tractive effort = μ × driving-axle weight.","Crossing: tan α = 1/N (right-angle)."],
-formulas:[["Cant","e = GV²/(127R)"],["Maximum speed","V = √[127R(e + Cd)/G]"],["Degree of curve (BG)","D ≈ 1750/R"],["Hauling","T = μW"]],
-sources:["PW · Non-Highway Transport · Railway Track, Points and Crossings (class notes, DPP); modernisation: no PW source, dated facts flagged","Photo: rail buckling (Wikimedia Commons; credit in the photo caption)","Numbers in qa/act13_checks.py"]
+formulas:[["Cant","e = GV²/(127R)"],["Maximum speed","V = √[127R(e + C_d)/G]"],["Degree of curve (BG)","D ≈ 1750/R"],["Hauling","T = μW"]],
+sources:["PW; Non-Highway Transport; Railway Track, Points and Crossings (class notes, DPP); modernisation: no PW source, dated facts flagged","Photo: rail buckling (Wikimedia Commons; credit in the photo caption)","Numbers in qa/act13_checks.py"]
 });
 
 NAGAR.q(13,{
 t:"How is a hill crossed from inside?",short:"Tunnels",
-sub:"Types and shapes · alignment and levels underground · geological investigation · methods in soft ground and rock: drill and blast, NATM, TBM, cut and cover, shield · lining · muck disposal · drainage, lighting, ventilation",
-builds:`2 Surveying · <a href="#act7-q1">7.1 Earth pressure</a>`,leads:`<a href="#act13-q10">13.10 Harbours</a>`,
+sub:"Types and shapes; alignment and levels underground; geological investigation; methods in soft ground and rock: drill and blast, NATM, TBM, cut and cover, shield; lining; muck disposal; drainage, lighting, ventilation",
+builds:`2 Surveying, <a href="#act7-q1">7.1 Earth pressure</a>`,leads:`<a href="#act13-q10">13.10 Harbours</a>`,
 walk:{photo:"a13-tunnel",place:"The old canal tunnel",sk:"cut",why:["poor engineering"],sees:"The old canal tunnel under the ridge has a collapsed section near its middle, where the rock changes to a shattered fault zone. It was driven without a geological survey and lined only in the portals."},
 talk:[
 ["n","The tunnel's mouth, dark and dripping; deep inside, a heap of fallen rock blocks the way."],
@@ -126,13 +126,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Geological investigation is essential before tunnelling. Reason (R): Rock conditions govern the method, support and cost of a tunnel.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The canal tunnel."}],
 remember:["Shapes: circular, horseshoe, D, egg, rectangular.","Rock: drill & blast, TBM; soft: shield, forepoling, cut & cover.","NATM: shotcrete + bolts + monitoring.","Transfer alignment via shafts.","Ventilation: natural (short), mechanical (long)."],
 formulas:[],
-sources:["PW · Non-Highway Transport · Tunnel Engineering (thin; one class file)"]
+sources:["PW; Non-Highway Transport; Tunnel Engineering (thin; one class file)"]
 });
 
 NAGAR.q(13,{
 t:"Why can't boats reach the old jetty any more?",short:"Harbours",
-sub:"Terminology · classification · site selection · layout: breakwaters, wharves, jetties, piers, quays, dolphins, fenders, docks · tides, waves and littoral drift · navigational aids · dredging",
-builds:`<a href="#act11-q11">11.11 River sediment</a> · <a href="#act7-q3">7.3 Piles</a>`,leads:`<a href="#act13-q11">13.11 Airports</a>`,
+sub:"Terminology; classification; site selection; layout: breakwaters, wharves, jetties, piers, quays, dolphins, fenders, docks; tides, waves and littoral drift; navigational aids; dredging",
+builds:`<a href="#act11-q11">11.11 River sediment</a>, <a href="#act7-q3">7.3 Piles</a>`,leads:`<a href="#act13-q11">13.11 Airports</a>`,
 walk:{place:"The river jetty at low water",sk:"siltline",why:["poor planning","climate change"],sees:"The old river jetty (7.3) now stands beside a mudbank: silt brought down by floods from the bare hills has filled the berth, and boats cannot come alongside except at high water."},
 talk:[
 ["n","The jetty's end sits on dry mud at low water; a boat waits out in the channel."],
@@ -167,12 +167,12 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): A groyne on a coast causes accretion on one side and erosion on the other. Reason (R): It interrupts littoral drift.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Updrift and downdrift."}],
 remember:["Natural, semi-natural, artificial harbours.","Breakwaters: rubble mound, vertical, composite.","Quay/wharf along shore; pier/jetty projecting; dolphins; fenders.","Wet, dry, floating docks.","Dredging: capital and maintenance."],
 formulas:[],
-sources:["PW · Non-Highway Transport · Port, Harbour and Docks (class notes)"]
+sources:["PW; Non-Highway Transport; Port, Harbour and Docks (class notes)"]
 });
 
 NAGAR.q(13,{
 t:"Can Tripura have an airstrip?",short:"Airports",
-sub:"Planning and site selection · aircraft characteristics · runway orientation and wind rose · basic runway length and corrections for elevation, temperature and gradient · runway and taxiway geometry · terminal area, aprons, hangars · visual aids",
+sub:"Planning and site selection; aircraft characteristics; runway orientation and wind rose; basic runway length and corrections for elevation, temperature and gradient; runway and taxiway geometry; terminal area, aprons, hangars; visual aids",
 builds:`<a href="#act13-q2">13.2 Geometric design</a>`,leads:`14 Planning`,
 walk:{photo:"a13-airstrip",place:"The old airstrip on the plateau",sk:"map",why:["poor planning"],sees:"On the plateau above the town, an old airstrip lies cracked and overgrown. It was laid across the prevailing wind and too short for the hot summers, so aircraft could use it only on cool, calm mornings."},
 talk:[
@@ -195,7 +195,7 @@ theory:`<h4>Planning and orientation</h4>
 <p class="trap"><b>Exam traps.</b> Apply corrections in order: elevation, then temperature on the corrected length, then gradient. ART uses one-third of the difference.</p>`,
 sim:{name:"runway",title:"lengthen for the heat",cap:"ICAO runway length corrections: basic length, elevation, monthly mean and maximum temperatures of the hottest month, and effective gradient."},
 solved:[
-{t:"Runway for the plateau (PW sheet)",level:"main",given:"Basic runway length 2000 m; elevation 270 m; hottest month: mean of daily mean 31 °C, mean of daily maximum 46 °C; effective gradient 0.25 %.",req:"Corrected runway length.",assume:"ICAO corrections in sequence.",eq:"See theory",rows:[["Elevation","7 % × 270/300 = 6.3 %","2000 → 2126 m"],["Standard temperature","15 − 0.0065 × 270","13.245 °C"],["ART","31 + (46 − 31)/3","36 °C"],["Temperature correction","(36 − 13.245) % of 2126","+483.8 m → 2609.8 m"],["Combined check","6.3 + 22.76","29.1 % < 35 % ✓"],["Gradient","20 % × 0.25 = 5 % of 2609.8","+130.5 m → 2740.3 m"]],answer:"About 2740 m (PW key 2740.27 m).",meaning:"Summer heat added more length than the plateau's height.",mistakes:"Applying all percentages to the basic length."}],
+{t:"Runway for the plateau (PW sheet)",level:"main",given:"Basic runway length 2000 m; elevation 270 m; hottest month: mean of daily mean 31 °C, mean of daily maximum 46 °C; effective gradient 0.25 %.",req:"Corrected runway length.",assume:"ICAO corrections in sequence.",eq:"height: + 7 % for each 300 m<br>ART = T<sub>a</sub> + (T<sub>m</sub> − T<sub>a</sub>)/3<br>standard temperature = 15 − 0.0065 × height<br>heat: + 1 % for each °C above it<br>slope: + 20 % for each 1 % of effective gradient",rows:[["Elevation","7 % × 270/300 = 6.3 %","2000 → 2126 m"],["Standard temperature","15 − 0.0065 × 270","13.245 °C"],["ART","31 + (46 − 31)/3","36 °C"],["Temperature correction","(36 − 13.245) % of 2126","+483.8 m → 2609.8 m"],["Combined check","6.3 + 22.76","29.1 % < 35 % ✓"],["Gradient","20 % × 0.25 = 5 % of 2609.8","+130.5 m → 2740.3 m"]],answer:"About 2740 m (PW key 2740.27 m).",meaning:"Summer heat added more length than the plateau's height.",mistakes:"Applying all percentages to the basic length."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>ICAO Annex 14 and DGCA requirements (not on disk); obstacle limitation surfaces; wildlife hazard control; noise contours in land-use planning.</p>
 <p><span class="tag acad">Academic simplification</span>Basic length is aircraft-specific; corrections are for planning, not for operational performance.</p></div>`,
@@ -208,9 +208,9 @@ practice:[
 {level:"pre",q:"Standard temperature at 1000 m elevation:",o:["15 °C","8.5 °C","21.5 °C","0 °C"],a:1,w:"15 − 6.5."},
 {level:"pre",q:"Gradient correction:",o:["7 % per 1 %","20 % per 1 % effective gradient","1 % per 1 %","35 %"],a:1,w:"Applied last."},
 {level:"main",ar:true,q:"Assertion (A): Airports at high elevation need longer runways. Reason (R): Lower air density reduces lift and engine thrust.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Elevation correction."}],
-remember:["Elevation +7 %/300 m; temperature +1 %/°C over standard; gradient +20 %/1 %.","Standard T = 15 − 0.0065h.","ART = Ta + (Tm − Ta)/3.","Elevation + temperature ≤ 35 %.","Wind coverage 95 %."],
-formulas:[["Standard temperature","T = 15 − 0.0065h"],["ART","Ta + (Tm − Ta)/3"],["Gradient correction","20 % per 1 %"]],
+remember:["Elevation +7 %/300 m; temperature +1 %/°C over standard; gradient +20 %/1 %.","Standard T = 15 − 0.0065h.","ART = T_a + (T_m − T_a)/3.","Elevation + temperature ≤ 35 %.","Wind coverage 95 %."],
+formulas:[["Standard temperature","T = 15 − 0.0065h"],["ART","T_a + (T_m − T_a)/3"],["Gradient correction","20 % per 1 %"]],
 relief:"The link road stands on a raised bank with culverts; the sharp curve above the ghat is banked, signed and fenced; the quarry trucks cross a weighbridge; the bypass slabs are doweled and sealed; the junction's lights turn green on time; the siding is relaid and ballasted; the jetty's berth is dredged. On the first market day, without a word, a bus pulls into the stand and children step down with their satchels.",
 blessing:"Pūṣan, guardian of paths and travellers: what is well made leads safely home.",
-sources:["PW · Non-Highway Transport · Airport Runway and Taxiway Design DPP Q9 (typed key)","Numbers in qa/act13_checks.py"]
+sources:["PW; Non-Highway Transport; Airport Runway and Taxiway Design DPP Q9 (typed key)","Numbers in qa/act13_checks.py"]
 });

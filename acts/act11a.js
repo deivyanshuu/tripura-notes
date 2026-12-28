@@ -1,4 +1,4 @@
-/* Act 11 · The river and the rain · chapters 11.1–11.4
+/* Act 11: The river and the rain: chapters 11.1–11.4
    Numbers: _build/curriculum/qa/act11_checks.py; QA: _build/curriculum/qa/act11.md */
 NAGAR.add(11,{
 prologue:`<p>The river made Tripura and the river emptied it. Twice in a generation a flood called "once in a hundred years" came through the lanes. The rains are heavier now and less regular; the hills above are bare; the fields drink too much in one season and too little in the next.</p>
@@ -8,8 +8,8 @@ prologue:`<p>The river made Tripura and the river emptied it. Twice in a generat
 
 NAGAR.q(11,{
 t:"How much rain really fell on the catchment?",short:"Hydrologic cycle and precipitation",
-sub:"Hydrologic cycle and water budget · forms and types of precipitation · rain gauges and network density · missing data · consistency (double mass curve) · mean areal rainfall · DAD and IDF curves · PMP",
-builds:`2 Surveying (maps)`,leads:`<a href="#act11-q3">11.3 Runoff</a> · <a href="#act11-q4">11.4 Floods</a>`,
+sub:"Hydrologic cycle and water budget; forms and types of precipitation; rain gauges and network density; missing data; consistency (double mass curve); mean areal rainfall; DAD and IDF curves; PMP",
+builds:`2 Surveying (maps)`,leads:`<a href="#act11-q3">11.3 Runoff</a>, <a href="#act11-q4">11.4 Floods</a>`,
 walk:{photo:"a11-raingauge",place:"The old rain gauge on the school roof",sk:"register",why:["poor planning"],sees:"On the school roof, the old rain gauge's funnel is cracked and full of leaves; the register beside it has years of blank pages. The town has no record of the storms that flooded it."},
 talk:[
 ["n","They are on the roof of the school. The old rain gauge is cracked, and the register beside it has been blank for years."],
@@ -70,15 +70,15 @@ practice:[
 {level:"pre",q:"The coefficient of variation is 40 % and the acceptable error is 10 %. How many gauges are needed?",o:["4","8","16","40"],a:2,w:"N = (40/10)² = 16."},
 {level:"pre",q:"The normal ratio method is used when the neighbours' normal rainfall differs from the missing gauge's by more than:",o:["5 %","10 %","25 %","50 %"],a:1,w:"Within 10 %, a simple average is good enough."},
 {level:"main",ar:true,q:"Assertion (A): In hilly catchments, the isohyetal method gives the most accurate average rainfall. Reason (R): Isohyets can be drawn to allow for the effect of hills on rain.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The person drawing the lines can take the hills into account. The Thiessen method can't."}],
-remember:["Water budget: rain, minus everything that leaves the catchment, equals the change in the water stored there.","Number of gauges: N = (Cv/ε)². Cv is how much the readings vary and ε is the error you accept.","Missing reading: use a simple average if the normals are within 10 %. Otherwise use the normal ratio method.","Double mass curve: a change in slope means something changed at the gauge. Correct the later readings by the old slope divided by the new slope.","Average over an area: simple average if the gauges are evenly spread, Thiessen on flat land, isohyets in hills."],
-formulas:[["Gauges","N = (Cv/ε)²"],["Normal ratio","Px = (Nx/n)Σ(Pi/Ni)"],["Thiessen","P̄ = Σ(Ai/A)Pi"],["IDF","i = KT^x/(t + a)^n"]],
-sources:["PW · Hydrology · Precipitation (class notes, extra question sheet)","Numbers in qa/act11_checks.py"]
+remember:["Water budget: rain, minus everything that leaves the catchment, equals the change in the water stored there.","Number of gauges: N = (C_v/ε)². C_v is how much the readings vary and ε is the error you accept.","Missing reading: use a simple average if the normals are within 10 %. Otherwise use the normal ratio method.","Double mass curve: a change in slope means something changed at the gauge. Correct the later readings by the old slope divided by the new slope.","Average over an area: simple average if the gauges are evenly spread, Thiessen on flat land, isohyets in hills."],
+formulas:[["Gauges","N = (C_v/ε)²"],["Normal ratio","P_x = (N_x/n)Σ(P_i/N_i)"],["Thiessen","P̄ = Σ(A_i/A) P_i"],["IDF","i = K T^x/(t + a)^n"]],
+sources:["PW; Hydrology; Precipitation (class notes, extra question sheet)","Numbers in qa/act11_checks.py"]
 });
 
 NAGAR.q(11,{
 t:"Where did the rain go before it reached the lanes?",short:"Abstractions: evaporation and infiltration",
-sub:"Evaporation: factors, Dalton's law, pans and pan coefficients, reduction · evapotranspiration · interception and depression storage · infiltration capacity, Horton's equation, infiltrometers · φ-index and W-index",
-builds:`<a href="#act11-q1">11.1 Rainfall</a> · <a href="#act3-q4">3.4 Permeability</a>`,leads:`<a href="#act11-q3">11.3 Runoff</a> · <a href="#act11-q7">11.7 Crop water</a>`,
+sub:"Evaporation: factors, Dalton's law, pans and pan coefficients, reduction; evapotranspiration; interception and depression storage; infiltration capacity, Horton's equation, infiltrometers; φ-index and W-index",
+builds:`<a href="#act11-q1">11.1 Rainfall</a>, <a href="#act3-q4">3.4 Permeability</a>`,leads:`<a href="#act11-q3">11.3 Runoff</a>, <a href="#act11-q7">11.7 Crop water</a>`,
 walk:{place:"The paved bazaar",sk:"drainback",why:["poor planning","climate change"],sees:"Where the bazaar's ponds and gardens once were, everything is now paved. In the last storm, water ran off the paving almost as fast as it fell and poured into the lanes; the old ponds that soaked it up are gone."},
 talk:[
 ["n","The bazaar, paved from wall to wall, its gutters stained by the last flood."],
@@ -94,12 +94,12 @@ theory:`<h4>Evaporation and evapotranspiration</h4>
 <li>Reduction: monomolecular films (cetyl alcohol), shading, reducing exposed area.</li>
 <li>PET (ample water) and AET; Penman's equation, Blaney–Criddle (11.7); lysimeters.</li></ul>
 <h4>Infiltration</h4>
-<div class="eq">Horton: f = f<sub>c</sub> + (f<sub>0</sub> − f<sub>c</sub>)e<sup>−kt</sup>; F(t) = f<sub>c</sub>t + (f<sub>0</sub> − f<sub>c</sub>)(1 − e<sup>−kt</sup>)/k</div>
+<div class="eq">Horton: f = f<sub>c</sub> + (f<sub>0</sub> − f<sub>c</sub>)e<sup>−kt</sup><br>F(t) = f<sub>c</sub>t + (f<sub>0</sub> − f<sub>c</sub>)(1 − e<sup>−kt</sup>)/k</div>
 <p>Measured by single- and double-ring infiltrometers (the outer ring limits lateral spread) and rainfall simulators. Factors: soil texture, moisture, vegetation, compaction, temperature.</p>
 <h4>Indices</h4>
 <p>φ-index: the constant loss rate above which all rainfall becomes runoff (found by trial: intervals with intensity below φ contribute nothing). W-index: average infiltration over the period of rain exceeding it, excluding initial losses (W ≤ φ).</p>
 <p class="trap"><b>Exam traps.</b> When finding φ, drop intervals whose rainfall is less than φ and recompute. Paving reduces infiltration, raising runoff volume and peak.</p>`,
-deriv:[{t:"Cumulative Horton infiltration",open:true,steps:["F(t) = ∫<sub>0</sub><sup>t</sup>[f<sub>c</sub> + (f<sub>0</sub> − f<sub>c</sub>)e<sup>−kτ</sup>]dτ.","= f<sub>c</sub>t + (f<sub>0</sub> − f<sub>c</sub>)(1 − e<sup>−kt</sup>)/k.","For large kt, F ≈ f<sub>c</sub>t + (f<sub>0</sub> − f<sub>c</sub>)/k."],res:"F(t) = fct + (f0 − fc)(1 − e^−kt)/k"}],
+deriv:[{t:"Cumulative Horton infiltration",open:true,steps:["F(t) = ∫<sub>0</sub><sup>t</sup>[f<sub>c</sub> + (f<sub>0</sub> − f<sub>c</sub>)e<sup>−kτ</sup>]dτ.","= f<sub>c</sub>t + (f<sub>0</sub> − f<sub>c</sub>)(1 − e<sup>−kt</sup>)/k.","For large kt, F ≈ f<sub>c</sub>t + (f<sub>0</sub> − f<sub>c</sub>)/k."],res:"F(t) = f_c t + (f_0 − f_c)(1 − e^(−k t))/k"}],
 solved:[
 {t:"How fast the bazaar's soil drank (PW sheet)",level:"main",given:"f<sub>0</sub> = 10 mm/h, f<sub>c</sub> = 1.2 mm/h; 33 mm infiltrated in 10 hours; steady state reached within 10 h.",req:"Horton's k.",assume:"e<sup>−10k</sup> ≈ 0.",eq:"F = f<sub>c</sub>t + (f<sub>0</sub> − f<sub>c</sub>)/k",rows:[["f<sub>c</sub>t","1.2 × 10","12 mm"],["(f<sub>0</sub> − f<sub>c</sub>)/k","33 − 12","21 mm"],["k","8.8/21","0.419 per hour"]],answer:"k = 0.419 h⁻¹ (PW key).",meaning:"Paved, the same ground infiltrates almost nothing.",mistakes:"Forgetting the steady f<sub>c</sub>t part."},
 {t:"Rainfall excess and φ-index (PW sheet)",level:"pre",given:"(a) 140-minute storm in 20-minute intervals: 6, 6, 18, 13, 2, 2, 12 mm/h; φ = 3 mm/h. (b) Storm mass curve with half-hour increments 0.25, 0.25, 0.6, 0.5, 1.0, 0.9, 2.2, 0.8, 0.8, 0.4 cm; direct runoff 3.5 cm.",req:"(a) Excess; (b) φ.",assume:"Constant loss rate.",eq:"Excess = Σ(i − φ)Δt for i > φ",rows:[["(a)","(3 + 3 + 15 + 10 + 9) × 1/3","13.3 mm"],["(b) trial: 7 intervals above φΔt","(6.8 − 3.5)/7","0.471 cm per half hour"],["(b) φ","0.471 × 2","0.943 cm/h (the 0.25 cm and 0.4 cm intervals lie below it ✓)"]],answer:"13.3 mm; 0.943 cm/h (PW keys).",meaning:"The φ-index lumps every loss into one number per storm.",mistakes:"Including intervals below φ in the count."}],
@@ -115,15 +115,15 @@ practice:[
 {level:"pre",q:"Relation between W-index and φ-index:",o:["W > φ","W ≤ φ","W = 2φ","Unrelated"],a:1,w:"W excludes initial losses from the infiltration."},
 {level:"pre",q:"Monomolecular films reduce:",o:["Infiltration","Evaporation from reservoirs","Interception","Runoff"],a:1,w:"Cetyl alcohol."},
 {level:"main",ar:true,q:"Assertion (A): Urbanisation increases flood peaks. Reason (R): Impervious surfaces reduce infiltration and depression storage and speed up runoff.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The bazaar."}],
-remember:["E = K(ew − ea)f(u).","Pan coefficient: Class A ≈ 0.7.","Horton f = fc + (f0 − fc)e^−kt; F = fct + (f0 − fc)(1 − e^−kt)/k.","φ-index by trial; W ≤ φ.","Paving ↑ runoff."],
-formulas:[["Horton","f = fc + (f0 − fc)e^−kt"],["Cumulative","F = fct + (f0 − fc)(1 − e^−kt)/k"],["Dalton","E = K(ew − ea)f(u)"]],
-sources:["PW · Hydrology · Evaporation & Transpiration, Infiltration & Runoff (class notes); Infiltration HW Q1, Q3, Q6 (typed key)","Numbers in qa/act11_checks.py"]
+remember:["E = K(e_w − e_a)f(u).","Pan coefficient: Class A ≈ 0.7.","Horton f = f_c + (f_0 − f_c)e^(−k t); F = f_c t + (f_0 − f_c)(1 − e^(−k t))/k.","φ-index by trial; W ≤ φ.","Paving ↑ runoff."],
+formulas:[["Horton","f = f_c + (f_0 − f_c)e^(−k t)"],["Cumulative","F = f_c t + (f_0 − f_c)(1 − e^(−k t))/k"],["Dalton","E = K(e_w − e_a)f(u)"]],
+sources:["PW; Hydrology; Evaporation & Transpiration, Infiltration & Runoff (class notes); Infiltration HW Q1, Q3, Q6 (typed key)","Numbers in qa/act11_checks.py"]
 });
 
 NAGAR.q(11,{
 t:"Why did the lane flood within an hour of the storm?",short:"Runoff and hydrographs",
-sub:"Runoff components · catchment characteristics · hydrograph components and base flow separation · unit hydrograph: assumptions, derivation, convolution · S-curve and change of duration · synthetic unit hydrographs · rational method",
-builds:`<a href="#act11-q2">11.2 Abstractions</a>`,leads:`<a href="#act11-q4">11.4 Floods</a> · 12.5 Storm drains`,
+sub:"Runoff components; catchment characteristics; hydrograph components and base flow separation; unit hydrograph: assumptions, derivation, convolution; S-curve and change of duration; synthetic unit hydrographs; rational method",
+builds:`<a href="#act11-q2">11.2 Abstractions</a>`,leads:`<a href="#act11-q4">11.4 Floods</a>, 12.5 Storm drains`,
 walk:{place:"The lower lane",sk:"flood",why:["poor planning","climate change"],sees:"A tide-mark of mud on the lower lane's walls, knee-high. The storm lasted two hours; the lane was under water within one, and drained by the next morning."},
 talk:[
 ["n","The lower lane. A brown line on the whitewash, the height of a child."],
@@ -145,7 +145,7 @@ theory:`<h4>Hydrographs</h4>
 <h4>Rational method (small catchments, urban drains)</h4>
 <div class="eq">Q<sub>p</sub> = CIA/3.6 (Q m³/s, I mm/h for duration = time of concentration, A km²)</div>
 <p class="trap"><b>Exam traps.</b> A UH is for 1 cm of excess, not 1 cm of rain. Lagging works only for integer multiples. S-curve equilibrium 2.778A/D.</p>`,
-deriv:[{t:"S-curve equilibrium discharge",open:true,steps:["An S-curve results from continuous excess at 1 cm per D hours, i.e. intensity 1/D cm/h.","At equilibrium, outflow = inflow: Q = (0.01/D m/h)(A × 10⁶ m²)/3600.","= 2.778A/D m³/s."],res:"Qe = 2.778A/D"}],
+deriv:[{t:"S-curve equilibrium discharge",open:true,steps:["An S-curve results from continuous excess at 1 cm per D hours, i.e. intensity 1/D cm/h.","At equilibrium, outflow = inflow: Q = (0.01/D m/h)(A × 10⁶ m²)/3600.","= 2.778A/D m³/s."],res:"Q_e = 2.778A/D"}],
 sim:{name:"uhconv",title:"build the flood from the storm",cap:"Convolution: a 1-h unit hydrograph (0, 10, 30, 20, 10, 0 m³/s) and a storm of up to three hours of excess. Each hour's runoff is the UH scaled and shifted; the flood is their sum."},
 solved:[
 {t:"Building a flood from a two-hour storm",level:"main",given:"1-h UH ordinates 0, 10, 30, 20, 10, 0 m³/s at hourly intervals; storm excess 2 cm in the first hour, 3 cm in the second.",req:"Direct runoff hydrograph and peak.",assume:"Linearity, superposition.",eq:"Q<sub>n</sub> = Σ P<sub>m</sub>U<sub>n−m+1</sub>",rows:[["From hour 1 (× 2)","0, 20, 60, 40, 20, 0",""],["From hour 2 (× 3, lagged 1 h)","0, 0, 30, 90, 60, 30, 0",""],["Sum","0, 20, 90, 130, 80, 30, 0","peak 130 m³/s at 3 h"]],answer:"Peak 130 m³/s, three hours after the storm began.",meaning:"Paving (11.2) raises the excess, and the peak scales with it.",mistakes:"Adding without lagging."},
@@ -163,15 +163,15 @@ practice:[
 {level:"pre",q:"A 6-h UH can be converted to a 12-h UH by:",o:["Doubling ordinates","Averaging the UH and the UH lagged by 6 h","S-curve only","Halving the base"],a:1,w:"Integer multiple."},
 {level:"pre",q:"Which assumption allows a 3 cm storm's DRH to be 3 × the UH?",o:["Time invariance","Linearity (proportionality)","Uniform rainfall","Base flow constancy"],a:1,w:"Proportionality."},
 {level:"main",ar:true,q:"Assertion (A): Unit hydrograph theory is not used for very large catchments. Reason (R): Rainfall is rarely uniform over very large areas.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Subdivide (a few thousand km²)."}],
-remember:["UH: 1 cm excess, duration D.","Convolution Qn = ΣPmUn−m+1.","Lagging (integer); S-curve Qe = 2.778A/D.","N = 0.83A^0.2 days.","Rational Q = CIA/3.6."],
-formulas:[["Convolution","Qn = Σ Pm Un−m+1"],["S-curve","Qe = 2.778A/D"],["Rational","Q = CIA/3.6"]],
-sources:["PW · Hydrology · Hydrographs (class notes); HW-01 Q1, Q6, Q7, Q8 (typed key)","Numbers in qa/act11_checks.py"]
+remember:["UH: 1 cm excess, duration D.","Convolution Q_n = ΣP_m U_{n−m+1}.","Lagging (integer); S-curve Q_e = 2.778A/D.","N = 0.83A^0.2 days.","Rational Q = CIA/3.6."],
+formulas:[["Convolution","Q_n = Σ P_m U_{n−m+1}"],["S-curve","Q_e = 2.778A/D"],["Rational","Q = CIA/3.6"]],
+sources:["PW; Hydrology; Hydrographs (class notes); HW-01 Q1, Q6, Q7, Q8 (typed key)","Numbers in qa/act11_checks.py"]
 });
 
 NAGAR.q(11,{
 t:"Can a hundred-year flood come twice in twenty years?",short:"Streams, floods and drought",
-sub:"Stream gauging and rating curves · flood estimation: empirical, rational, unit hydrograph, frequency analysis (Gumbel, log-Pearson III) · return period, risk and reliability · flood routing (reservoir, Muskingum) · flood management · drought",
-builds:`<a href="#act11-q3">11.3 Hydrographs</a> · 15.4 Probability`,leads:`<a href="#act11-q6">11.6 Reservoirs</a> · Finale`,
+sub:"Stream gauging and rating curves; flood estimation: empirical, rational, unit hydrograph, frequency analysis (Gumbel, log-Pearson III); return period, risk and reliability; flood routing (reservoir, Muskingum); flood management; drought",
+builds:`<a href="#act11-q3">11.3 Hydrographs</a>, 15.4 Probability`,leads:`<a href="#act11-q6">11.6 Reservoirs</a>, Finale`,
 walk:{photo:"a11-floodmarks",place:"The flood marks on the ghat steps",sk:"siltline",why:["climate change","poor planning"],sees:"On the ghat's old stone steps, two painted flood marks, twenty years apart, sit at almost the same height. Each was called a once-in-a-century flood."},
 talk:[
 ["n","The ghat steps. Two painted lines, two dates, almost touching."],
@@ -189,7 +189,7 @@ theory:`<h4>Stream gauging</h4>
 <li>Gumbel: x<sub>T</sub> = x̄ + Kσ, K = −(√6/π)[0.5772 + ln ln(T/(T − 1))] (infinite sample; finite samples use y<sub>n</sub>, S<sub>n</sub> tables). Log-Pearson III (used in the USA and often in India).</li>
 <li>Plotting position: Weibull P = m/(N + 1).</li></ul>
 <h4>Risk and design floods</h4>
-<div class="eq">Risk R = 1 − (1 − 1/T)<sup>n</sup>; reliability = 1 − R</div>
+<div class="eq">Risk R = 1 − (1 − 1/T)<sup>n</sup><br>reliability = 1 − R</div>
 <p>Spillways of large dams: PMF; barrages and bridges: about 50–100 years plus checks; urban drains: 2–10 years.</p>
 <h4>Routing</h4>
 <ul class="plain"><li>Reservoir (level-pool, modified Puls): (I<sub>1</sub> + I<sub>2</sub>)Δt/2 + (S<sub>1</sub> − O<sub>1</sub>Δt/2) = S<sub>2</sub> + O<sub>2</sub>Δt/2.</li>
@@ -200,7 +200,7 @@ theory:`<h4>Stream gauging</h4>
 deriv:[{t:"Risk over a design life",open:true,steps:["Probability of no exceedance in one year: 1 − 1/T.","Independent years: no exceedance in n years: (1 − 1/T)<sup>n</sup>.","At least one exceedance: 1 − (1 − 1/T)<sup>n</sup>."],res:"R = 1 − (1 − 1/T)^n"}],
 sim:{name:"muskingum",title:"route the flood",cap:"Muskingum routing of an inflow flood through a river reach. Change K and x and watch the outflow peak fall and shift later."},
 solved:[
-{t:"The design flood at the ghat",level:"main",given:"Annual peak floods: mean 1200 m³/s, standard deviation 400 m³/s (long record).",req:"100-year flood by Gumbel; risk over 50 years; the return period for 10 % risk in 50 years.",assume:"Infinite-sample Gumbel.",eq:"x<sub>T</sub> = x̄ + Kσ; R = 1 − (1 − 1/T)<sup>n</sup>",rows:[["K<sub>100</sub>","−0.7797 × [0.5772 + ln ln(100/99)]","3.137"],["Q<sub>100</sub>","1200 + 3.137 × 400","2455 m³/s"],["Risk, 50 years","1 − 0.99<sup>50</sup>","39.5 %"],["T for 10 % risk","1/[1 − 0.9<sup>1/50</sup>]","475 years"]],answer:"Q<sub>100</sub> ≈ 2455 m³/s; a 40 % chance of exceedance in 50 years; for only 10 % risk, design for about 475 years.",meaning:"Two '100-year' floods in 20 years is unlucky but entirely possible (and climate change may make it likelier).",mistakes:"Treating return period as a schedule."},
+{t:"The design flood at the ghat",level:"main",given:"Annual peak floods: mean 1200 m³/s, standard deviation 400 m³/s (long record).",req:"100-year flood by Gumbel; risk over 50 years; the return period for 10 % risk in 50 years.",assume:"Infinite-sample Gumbel.",eq:"x<sub>T</sub> = x̄ + Kσ<br>R = 1 − (1 − 1/T)<sup>n</sup>",rows:[["K<sub>100</sub>","−0.7797 × [0.5772 + ln ln(100/99)]","3.137"],["Q<sub>100</sub>","1200 + 3.137 × 400","2455 m³/s"],["Risk, 50 years","1 − 0.99<sup>50</sup>","39.5 %"],["T for 10 % risk","1/[1 − 0.9<sup>1/50</sup>]","475 years"]],answer:"Q<sub>100</sub> ≈ 2455 m³/s; a 40 % chance of exceedance in 50 years; for only 10 % risk, design for about 475 years.",meaning:"Two '100-year' floods in 20 years is unlucky but entirely possible (and climate change may make it likelier).",mistakes:"Treating return period as a schedule."},
 {t:"Routing the flood through the reach",level:"pre",given:"Muskingum K = 12 h, x = 0.2, Δt = 6 h; I<sub>1</sub> = 20, I<sub>2</sub> = 60, O<sub>1</sub> = 20 m³/s.",req:"Coefficients and O<sub>2</sub>.",assume:"Standard Muskingum.",eq:"D = K − Kx + 0.5Δt",rows:[["D","12 − 2.4 + 3","12.6"],["C<sub>0</sub>, C<sub>1</sub>, C<sub>2</sub>","0.6/12.6; 5.4/12.6; 6.6/12.6","0.048, 0.429, 0.524 (sum 1)"],["O<sub>2</sub>","0.048 × 60 + 0.429 × 20 + 0.524 × 20","21.9 m³/s"]],answer:"O<sub>2</sub> ≈ 21.9 m³/s: the outflow lags the rising inflow.",meaning:"Storage in the reach attenuates and delays the peak; floodplain storage does the same, which is why floodplains should stay open.",mistakes:"Coefficients that do not sum to 1."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Design floods from the CWC and IMD regional studies where records are short; flood plain zoning by flood frequency (homes and critical buildings kept out of the frequently flooded zones); forecasting and warning networks.</p>
@@ -214,7 +214,7 @@ practice:[
 {level:"pre",q:"In Muskingum routing, x = 0 corresponds to:",o:["Pure translation","Reservoir (level-pool) storage","No storage","Infinite K"],a:1,w:"Storage depends on outflow only."},
 {level:"pre",q:"Weibull plotting position:",o:["m/N","m/(N + 1)","(m − 0.5)/N","N/m"],a:1,w:"Return period (N + 1)/m."},
 {level:"main",ar:true,q:"Assertion (A): Floodplain storage reduces flood peaks downstream. Reason (R): Water stored temporarily on the floodplain is released later, attenuating and delaying the peak.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Routing."}],
-remember:["Area–velocity: 0.6 depth or (0.2 + 0.8)/2.","Dickens CA^3/4, Ryves CA^2/3.","Gumbel xT = x̄ + Kσ; K = −(√6/π)[0.5772 + ln ln(T/(T − 1))].","Risk = 1 − (1 − 1/T)^n.","Muskingum O2 = C0I2 + C1I1 + C2O1."],
-formulas:[["Gumbel","xT = x̄ + Kσ"],["Risk","R = 1 − (1 − 1/T)^n"],["Muskingum","O2 = C0I2 + C1I1 + C2O1"],["Rating curve","Q = C(G − a)^β"]],
-sources:["PW · Hydrology · Miscellaneous Topics (gauging, routing) (class notes); drought: thin PW coverage, standard concepts","Numbers in qa/act11_checks.py"]
+remember:["Area–velocity: 0.6 depth or (0.2 + 0.8)/2.","Dickens CA^3/4, Ryves CA^2/3.","Gumbel x_T = x̄ + Kσ; K = −(√6/π)[0.5772 + ln ln(T/(T − 1))].","Risk = 1 − (1 − 1/T)^n.","Muskingum O_2 = C_0 I_2 + C_1 I_1 + C_2 O_1."],
+formulas:[["Gumbel","x_T = x̄ + Kσ"],["Risk","R = 1 − (1 − 1/T)^n"],["Muskingum","O_2 = C_0 I_2 + C_1 I_1 + C_2 O_1"],["Rating curve","Q = C(G − a)^β"]],
+sources:["PW; Hydrology; Miscellaneous Topics (gauging, routing) (class notes); drought: thin PW coverage, standard concepts","Numbers in qa/act11_checks.py"]
 });

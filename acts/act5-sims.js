@@ -11,7 +11,7 @@ const curves={
  cc:{n:"Concrete M25, compression",E:25000,pts:e=>{if(e>.0035)return null;if(e<=.002)return 25*(2*e/.002-Math.pow(e/.002,2));return 25-3*((e-.002)/.0015)},fu:25,ef:.0035}};
 N.sim("ssc",el=>{
  const s=N.mkSim(el,{cap:"Stress–strain curves of mild steel, HYSD steel and concrete",
-  ctl:[{id:"m",l:"Material (1 mild steel · 2 HYSD · 3 concrete)",min:1,max:3,step:1,v:1},{id:"p",l:"Strain applied, % of fracture strain",min:0,max:100,step:1,v:30}],
+  ctl:[{id:"m",l:"Material (1 mild steel, 2 HYSD, 3 concrete)",min:1,max:3,step:1,v:1},{id:"p",l:"Strain applied, % of fracture strain",min:0,max:100,step:1,v:30}],
   read:[{id:"e",l:"Strain ε"},{id:"sg",l:"Stress σ"},{id:"st",l:"State"}]});
  s.run((a,W,H)=>{
   const key=["ms","hy","cc"][a.V.m-1],C=curves[key],e=C.ef*Math.min(a.V.p,99.9)/100,sg=C.pts(e)??0;
@@ -37,7 +37,7 @@ N.sim("ssc",el=>{
 
 /* 5.2 restrained railing */
 N.sim("rail",el=>N.mkSim(el,{cap:"A steel railing between two posts, with a gap at one end",
- ctl:[{id:"dT",l:"Temperature rise ΔT",min:0,max:60,step:1,v:35},{id:"gap",l:"Gap left at the post",min:0,max:3,step:.1,v:.5}],
+ ctl:[{id:"dT",l:"Temperature rise ΔT",min:0,max:60,step:1,v:40},{id:"gap",l:"Gap left at the post",min:0,max:3,step:.1,v:0}],
  read:[{id:"fr",l:"Free growth αΔTL"},{id:"pr",l:"Prevented"},{id:"sg",l:"Stress"}]}).run((a,W,H)=>{
  const {dT,gap}=a.V,L=3000,al=12e-6,E=200000,fr=al*dT*L,pr=Math.max(0,fr-gap),sg=E*pr/L;
  a.out("dT",dT+" °C");a.out("gap",f(gap,1)+" mm");a.set("fr",f(fr,2)+" mm");a.set("pr",f(pr,2)+" mm");a.set("sg",pr?f(sg,1)+" MPa (C)":"0, free");

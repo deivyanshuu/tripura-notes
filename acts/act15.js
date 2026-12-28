@@ -1,4 +1,4 @@
-/* Act 15 · The engineer as a citizen · chapters 15.1–15.5
+/* Act 15: The engineer as a citizen: chapters 15.1–15.5
    Numbers: _build/curriculum/qa/act15_checks.py; QA: _build/curriculum/qa/act15.md */
 NAGAR.add(15,{
 prologue:`<p>Tripura is rising again. Its walls are drained, its water clean, its roads safe, its hall finished honestly. What remains is the engineer: the judgement that refuses a bribe, the knowledge that keeps up with new tools and new facts, the mathematics under every calculation, and the clear reasoning the public service examination asks for.</p>
@@ -8,8 +8,8 @@ prologue:`<p>Tripura is rising again. Its walls are drained, its water clean, it
 
 NAGAR.q(15,{
 t:"What does an engineer owe the town?",short:"Ethics and values",
-sub:"Ethics, morals and values · ethical theories: consequentialist, duty-based, virtue, rights · professional codes · responsibilities: safety, honesty, conflicts of interest, whistle-blowing · case studies · thinkers · contemporary issues",
-builds:`<a href="#act14-q6">14.6 Contracts</a> · <a href="#act14-q9">14.9 Land</a>`,leads:`Finale`,
+sub:"Ethics, morals and values; ethical theories: consequentialist, duty-based, virtue, rights; professional codes; responsibilities: safety, honesty, conflicts of interest, whistle-blowing; case studies; thinkers; contemporary issues",
+builds:`<a href="#act14-q6">14.6 Contracts</a>, <a href="#act14-q9">14.9 Land</a>`,leads:`Finale`,
 walk:{place:"The site office at dusk",sk:"register",why:["corruption"],sees:"On the site office table, an unaddressed envelope sits on top of a delivery challan for a batch of steel that failed its test. Everyone in the town knows what it is for."},
 talk:[
 ["n","An envelope on a desk, a failed test certificate beneath it."],
@@ -47,13 +47,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Accepting a gift from a contractor whose work one certifies is unethical even if no favour follows. Reason (R): It creates a conflict of interest that undermines trust in the engineer's judgement.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Appearance matters."}],
 remember:["Public safety paramount.","Utilitarian, deontological, rights, virtue; Indian: dharma, niṣkāma karma, Gandhi.","Honesty, competence, conflicts, confidentiality.","Whistle-blowing: internal first, documented, serious harm.","Failures as case studies."],
 formulas:[],
-sources:["PW · Engineering Ethics (class notes, practice sheet)"]
+sources:["PW; Engineering Ethics (class notes, practice sheet)"]
 });
 
 NAGAR.q(15,{
 t:"How can a building permit take a day instead of a year?",short:"Information and communication technology",
-sub:"Networks and the internet · wireless and cellular · computing: cloud, big data, IoT, AI · cyber security · e-governance and Digital India · ICT in education · ICT in construction: BIM, GIS, sensors",
-builds:`<a href="#act2-q7">2.7 GIS, GNSS</a> · <a href="#act14-q11">14.11 BIM</a>`,leads:`Finale`,
+sub:"Networks and the internet; wireless and cellular; computing: cloud, big data, IoT, AI; cyber security; e-governance and Digital India; ICT in education; ICT in construction: BIM, GIS, sensors",
+builds:`<a href="#act2-q7">2.7 GIS, GNSS</a>, <a href="#act14-q11">14.11 BIM</a>`,leads:`Finale`,
 walk:{place:"The municipal permit office",sk:"register",why:["corruption","poor planning"],sees:"In the municipal office, building-permit files stand in towers; applicants wait for months and pay 'speed money'. A new online portal on the wall poster promises approvals with fixed timelines and tracking."},
 talk:[
 ["n","Files to the ceiling; a poster of a phone with a tick on it."],
@@ -87,13 +87,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Online building permission systems reduce opportunities for corruption. Reason (R): They time-stamp applications and make processing steps visible.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Transparency."}],
 remember:["OSI 7 layers; TCP/IP.","Cloud: IaaS, PaaS, SaaS.","IoT, big data, AI (concepts).","Security: CIA triad.","E-governance G2C/G2B/G2G; BIM, GIS, sensors."],
 formulas:[],
-sources:["PW · ICT (practice sheet, class notes); scheme details dated"]
+sources:["PW; ICT (practice sheet, class notes); scheme details dated"]
 });
 
 NAGAR.q(15,{
 t:"What is happening beyond Tripura?",short:"Current issues of national and international importance",
-sub:"Social, economic and industrial development · infrastructure programmes · environment, energy and climate reports · science and technology · how to study and verify current affairs",
-builds:`<a href="#act12-q11">12.11 Climate</a> · <a href="#act13-q1">13.1 Road programmes</a>`,leads:`<a href="#act15-q10">15.10 Current affairs, cards</a>`,
+sub:"Social, economic and industrial development; infrastructure programmes; environment, energy and climate reports; science and technology; how to study and verify current affairs",
+builds:`<a href="#act12-q11">12.11 Climate</a>, <a href="#act13-q1">13.1 Road programmes</a>`,leads:`<a href="#act15-q10">15.10 Current affairs, cards</a>`,
 walk:{place:"The reading room at the ghat",sk:"ghat",why:["poor planning"],sees:"In the little reading room at the ghat, newspapers lie unread in a pile. The town once lost a grant because nobody knew a national scheme had opened for exactly its kind of drainage project."},
 talk:[
 ["n","A pile of newspapers, yellowing."],
@@ -123,12 +123,12 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Current-affairs notes should record the date of each figure. Reason (R): Targets and achievements of programmes are revised frequently.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Facts age."}],
 remember:["Structure each issue: objective, ministry, funding, targets, date.","Official sources: PIB, ministries, Economic Survey, Budget.","International: IPCC, UNEP.","Themes: infrastructure, water, sanitation, energy, climate, digital.","Verify every dated fact before the exam."],
 formulas:[],
-sources:["PW · Current Affairs practice sheets (dated; verify)"]
+sources:["PW; Current Affairs practice sheets (dated; verify)"]
 });
 
 NAGAR.q(15,{
 t:"What mathematics was under every calculation?",short:"Engineering mathematics and numerical methods",
-sub:"Linear algebra · calculus · vector calculus · differential equations · complex analysis · Laplace transforms and Fourier series · probability and statistics · numerical methods: roots, linear systems, integration, ODEs",
+sub:"Linear algebra; calculus; vector calculus; differential equations; complex analysis; Laplace transforms and Fourier series; probability and statistics; numerical methods: roots, linear systems, integration, ODEs",
 builds:`Every act`,leads:`Finale`,
 walk:{place:"The ghat steps, a slate in hand",sk:"ghat",why:["poor engineering"],sees:"On the ghat steps, Deivyanshuu reviews the act notes and finds the same mathematics everywhere: equilibrium as linear equations (Act 1), deflection as integration (5.10), stiffness as matrices (6.6), vibration as differential equations (1.9), flood frequency as probability (11.4), and backwater as numerical steps (10.9)."},
 talk:[
@@ -151,7 +151,7 @@ theory:`<h4>Linear algebra</h4>
 <p>Roots: bisection, regula falsi, Newton–Raphson (x<sub>n+1</sub> = x<sub>n</sub> − f/f′; quadratic convergence); linear systems: Gauss elimination, Jacobi, Gauss–Seidel; integration: trapezoidal (error O(h²)), Simpson's 1/3 (O(h⁴)); ODEs: Euler, modified Euler, Runge–Kutta (4th order).</p>
 <p class="trap"><b>Exam traps.</b> Simpson's 1/3 rule needs an even number of intervals. Newton–Raphson can fail where f′ ≈ 0. Gauss–Seidel converges for diagonally dominant systems.</p>`,
 solved:[
-{t:"Six tools, one example each",level:"main",given:"(a) Eigenvalues of [[2, 1], [1, 2]]. (b) Root of x³ − 2x − 5 = 0 from x<sub>0</sub> = 2 (Newton–Raphson). (c) ∫<sub>0</sub>¹ eˣ dx by Simpson with two intervals. (d) y′ = y, y(0) = 1: one step h = 0.1 by Euler and RK4. (e) 4x + y = 9, x + 3y = 7 by Gauss–Seidel from (0, 0), two iterations. (f) Probability of exactly 2 defectives in 10 when p = 0.1; Poisson P(0) for λ = 2; Φ(1.65).",req:"As stated.",assume:"Standard methods.",eq:"See theory",rows:[["(a)","λ² − 4λ + 3 = 0","3 and 1"],["(b)","x<sub>1</sub> = 2.1; x<sub>2</sub> = 2.0946","root ≈ 2.0946"],["(c)","(0.5/3)(1 + 4e<sup>0.5</sup> + e)","1.71886 (exact 1.71828)"],["(d)","Euler 1.1; RK4 1.105171","exact 1.105171"],["(e)","(2.25, 1.583) → (1.854, 1.715)","exact (1.818, 1.727)"],["(f)","45 × 0.01 × 0.9⁸; e<sup>−2</sup>; Φ(1.65)","0.194; 0.135; 0.950"]],answer:"As tabulated.",meaning:"RK4 matches the exact answer to six figures in one step; Euler is off in the third.",mistakes:"(c) using an odd number of intervals with Simpson."}],
+{t:"Six tools, one example each",level:"main",given:"(a) Eigenvalues of [[2, 1], [1, 2]]. (b) Root of x³ − 2x − 5 = 0 from x<sub>0</sub> = 2 (Newton–Raphson). (c) ∫<sub>0</sub>¹ eˣ dx by Simpson with two intervals. (d) y′ = y, y(0) = 1: one step h = 0.1 by Euler and RK4. (e) 4x + y = 9, x + 3y = 7 by Gauss–Seidel from (0, 0), two iterations. (f) Probability of exactly 2 defectives in 10 when p = 0.1; Poisson P(0) for λ = 2; Φ(1.65).",req:"As stated.",assume:"Standard methods.",eq:"(a) det(A − λI) = 0<br>(b) x<sub>n+1</sub> = x<sub>n</sub> − f(x<sub>n</sub>)/f′(x<sub>n</sub>)<br>(c) Simpson: (h/3)(y<sub>0</sub> + 4y<sub>1</sub> + y<sub>2</sub>), h = 0.5<br>(d) Euler: y + h f(x, y); RK4: y + (k<sub>1</sub> + 2k<sub>2</sub> + 2k<sub>3</sub> + k<sub>4</sub>)/6<br>(e) x = (9 − y)/4, y = (7 − x)/3, always with the newest values<br>(f) binomial <sup>n</sup>C<sub>r</sub> p<sup>r</sup>(1 − p)<sup>n − r</sup>, Poisson e<sup>−λ</sup>λ<sup>r</sup>/r!",rows:[["(a)","λ² − 4λ + 3 = 0","3 and 1"],["(b)","x<sub>1</sub> = 2.1; x<sub>2</sub> = 2.0946","root ≈ 2.0946"],["(c)","(0.5/3)(1 + 4e<sup>0.5</sup> + e)","1.71886 (exact 1.71828)"],["(d)","Euler 1.1; RK4 1.105171","exact 1.105171"],["(e)","(2.25, 1.583) → (1.854, 1.715)","exact (1.818, 1.727)"],["(f)","45 × 0.01 × 0.9⁸; e<sup>−2</sup>; Φ(1.65)","0.194; 0.135; 0.950"]],answer:"As tabulated.",meaning:"RK4 matches the exact answer to six figures in one step; Euler is off in the third.",mistakes:"(c) using an odd number of intervals with Simpson."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Check numerical results by a second method or by refining the step; know each method's error order.</p>
 <p><span class="tag acad">Academic simplification</span>Examples are small enough to do by hand.</p></div>`,
@@ -165,13 +165,13 @@ practice:[
 {level:"pre",q:"For a Poisson distribution, mean and variance are:",o:["Equal","Mean > variance","Mean < variance","Unrelated"],a:0,w:"Both λ."},
 {level:"main",ar:true,q:"Assertion (A): Gauss–Seidel iteration converges for the system 4x + y = 9, x + 3y = 7. Reason (R): The coefficient matrix is diagonally dominant.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Sufficient condition."}],
 remember:["Σλ = trace, Πλ = det; Cayley–Hamilton.","Green, Stokes, Gauss.","L{e^at} = 1/(s − a).","Binomial, Poisson (mean = variance = λ), normal.","NR quadratic; Simpson needs even n; RK4."],
-formulas:[["Newton–Raphson","xn+1 = xn − f(xn)/f′(xn)"],["Simpson 1/3","(h/3)[y0 + 4Σodd + 2Σeven + yn]"],["RK4","y + (h/6)(k1 + 2k2 + 2k3 + k4)"],["Binomial","nCr p^r q^(n−r)"]],
-sources:["PW · Engineering Mathematics (class notes, DPP)","Numbers in qa/act15_checks.py"]
+formulas:[["Newton–Raphson","x_{n+1} = x_n − f(x_n)/f′(x_n)"],["Simpson 1/3","(h/3)[y_0 + 4Σ odd + 2Σ even + y_n]"],["RK4","y + (h/6)(k_1 + 2 k_2 + 2 k_3 + k_4)"],["Binomial","nCr p^r q^(n−r)"]],
+sources:["PW; Engineering Mathematics (class notes, DPP)","Numbers in qa/act15_checks.py"]
 });
 
 NAGAR.q(15,{
 t:"How clearly can you think under the clock?",short:"Reasoning and aptitude",
-sub:"Analytical reasoning: arrangements, relations, coding, directions, Venn diagrams · quantitative aptitude: percentages, ratios, time and work, speed and distance, number systems, counting, data interpretation · spatial aptitude · verbal ability",
+sub:"Analytical reasoning: arrangements, relations, coding, directions, Venn diagrams; quantitative aptitude: percentages, ratios, time and work, speed and distance, number systems, counting, data interpretation; spatial aptitude; verbal ability",
 builds:`<a href="#act15-q4">15.4</a>`,leads:`<a href="#act15-q6">15.6 Everyday numbers</a>`,
 walk:{place:"The examination hall",sk:"school",why:["poor planning"],sees:"In the school's examination hall, desks stand in rows for the coming public service examination. Deivyanshuu sits at one, a watch beside the paper."},
 talk:[
@@ -193,7 +193,7 @@ theory:`<h4>Quantitative</h4>
 <p>Grammar (agreement, tenses, articles, prepositions), vocabulary (synonyms, antonyms, idioms), sentence completion, reading comprehension.</p>
 <p class="trap"><b>Exam traps.</b> Average speed is not the arithmetic mean of speeds. +20 % then −20 % is a 4 % loss, not zero.</p>`,
 solved:[
-{t:"Five quick problems",level:"main",given:"(a) A finishes a job in 10 days, B in 15. (b) A 150 m train at 54 km/h passes a pole. (c) A price rises 20 % then falls 20 %. (d) Equal distances at 40 and 60 km/h. (e) Arrangements of 5 people in a row; committees of 3 from 7.",req:"(a) Days together; (b) time; (c) net change; (d) average speed; (e) counts.",assume:"Standard.",eq:"Rates add; 2xy/(x + y); n!, ⁿCᵣ",rows:[["(a)","1/(1/10 + 1/15)","6 days"],["(b)","150/15 m/s","10 s"],["(c)","1.2 × 0.8 − 1","−4 %"],["(d)","2 × 40 × 60/100","48 km/h"],["(e)","5!; ⁷C₃","120; 35"]],answer:"6 days; 10 s; −4 %; 48 km/h; 120 and 35.",meaning:"Each has a one-line method; the trap is a careless average.",mistakes:"(d) answering 50 km/h."}],
+{t:"Five quick problems",level:"main",given:"(a) A finishes a job in 10 days, B in 15. (b) A 150 m train at 54 km/h passes a pole. (c) A price rises 20 % then falls 20 %. (d) Equal distances at 40 and 60 km/h. (e) Arrangements of 5 people in a row; committees of 3 from 7.",req:"(a) Days together; (b) time; (c) net change; (d) average speed; (e) counts.",assume:"Standard.",eq:"(a) work of one day adds: 1/a + 1/b<br>(b) time = distance/speed<br>(c) factors multiply<br>(d) same distance: average speed = 2xy/(x + y)<br>(e) order: n!, choice: nCr = n!/[r!(n − r)!]",rows:[["(a)","1/(1/10 + 1/15)","6 days"],["(b)","150/15 m/s","10 s"],["(c)","1.2 × 0.8 − 1","−4 %"],["(d)","2 × 40 × 60/100","48 km/h"],["(e)","5!; ⁷C₃","120; 35"]],answer:"6 days; 10 s; −4 %; 48 km/h; 120 and 35.",meaning:"Each has a one-line method; the trap is a careless average.",mistakes:"(d) answering 50 km/h."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Timed practice sets; an error log of traps you fall into; reading habit for verbal ability.</p>
 <p><span class="tag acad">Academic simplification</span>Exam-level problems; the reasoning habits are those of engineering.</p></div>`,
@@ -209,12 +209,12 @@ practice:[
 remember:["Successive %: a + b + ab/100.","Work rates add.","Equal-distance average: 2xy/(x + y).","Trains: own length (pole), sum of lengths (platform).","n!, nCr; read carefully."],
 formulas:[["Successive change","a + b + ab/100"],["Average speed","2xy/(x + y)"],["Combinations","nCr = n!/[r!(n − r)!]"]],
 relief:"The hall is empty again. On the last desk lies the sheet with the trial exam, and beside the wrong answers stands, in small writing, what was read over.",
-sources:["PW · General Aptitude, Verbal Aptitude (class notes, DPP)","Numbers in qa/act15_checks.py"]
+sources:["PW; General Aptitude, Verbal Aptitude (class notes, DPP)","Numbers in qa/act15_checks.py"]
 });
 
 NAGAR.q(15,{
 t:"How much, how many, what day?",short:"Everyday numbers",
-sub:"Calendars and clocks · averages · percentages · profit and loss · mixtures · number system and remainders",
+sub:"Calendars and clocks; averages; percentages; profit and loss; mixtures; number system and remainders",
 builds:`<a href="#act15-q5">15.5 Reasoning and aptitude</a>`,leads:`<a href="#act15-q7">15.7 Work, travel, charts</a>`,
 walk:{place:"The market",plain:true,why:["corruption"],sees:"Between the stalls hangs a clock that's always wrong. The cloth dealer's metre is a little short, and the milk is a little thin. The buyers feel it, but nobody can say by how much."},
 theory:`<p>This part is for looking things up.</p>
@@ -247,12 +247,12 @@ practice:[
 remember:["Odd days: year 1, leap year 2; centuries 5, 3, 1, 0.","Angle = 30H − 5.5M.","Average → sum. Per cent → factor.","Label × (1 − discount) = cost × (1 + profit).","Mix crosswise.","Last digits: circle of four. Zeros of n!: count the fives.","\"To be sure\": the worst luck, plus one."],
 formulas:[["Two changes in a row","a + b + ab/100"],["Clock","30H − 5.5M"],["Mixture","cheap : dear = (dear − mean) : (mean − cheap)"],["Label and cost","label = cost × (1 + profit)/(1 − discount)"]],
 relief:"A tested metre and a set of stamped weights hang at the entrance of the market. Anybody may check. The clock is still wrong.",
-sources:["PW · General Aptitude (class notes, DPP 1 to 5)","All results recalculated in tools/build_cls.py"]
+sources:["PW; General Aptitude (class notes, DPP 1 to 5)","All results recalculated in tools/build_cls.py"]
 });
 
 NAGAR.q(15,{
 t:"When will they meet?",short:"Work, travel, charts",
-sub:"Time and work · pipes · speed and distance · trains, boats, races · counting · areas and volumes · data interpretation",
+sub:"Time and work; pipes; speed and distance; trains, boats, races; counting; areas and volumes; data interpretation",
 builds:`<a href="#act15-q6">15.6 Everyday numbers</a>`,leads:`<a href="#act15-q8">15.8 Order, cubes, pictures</a>`,
 walk:{place:"The ferry landing",plain:true,why:["poor planning"],sees:"Two boats wait for each other because nobody worked out the timetable. The crew with the bricks has too many people in the morning and too few in the afternoon."},
 theory:`<p>This part is for looking things up.</p>
@@ -285,12 +285,12 @@ practice:[
 remember:["Work = LCM. A leak counts as minus.","km/h × 5/18 = m/s.","Towards each other: add. Behind each other: subtract.","Still water = half of (down + up).","Races: ask where the loser stands.","Pick the picky box first."],
 formulas:[["Together","ab/(a + b)"],["There and back","2xy/(x + y)"],["Meeting on a round track","L/(u ± v)"],["Parcel","(n − k + 1)! × k!"]],
 relief:"A timetable is nailed to the landing. The two boats now meet in the middle of the river and greet each other with their horns.",
-sources:["PW · General Aptitude (class notes, DPP 6 to 10)","All results recalculated in tools/build_cls.py"]
+sources:["PW; General Aptitude (class notes, DPP 6 to 10)","All results recalculated in tools/build_cls.py"]
 });
 
 NAGAR.q(15,{
 t:"Who sits beside whom?",short:"Order, cubes, pictures",
-sub:"Blood relations · coding · directions · ranking and seating · puzzles · painted cubes and dice · Venn diagrams, conclusions · mirror images, folding and cutting, odd one out",
+sub:"Blood relations; coding; directions; ranking and seating; puzzles; painted cubes and dice; Venn diagrams, conclusions; mirror images, folding and cutting, odd one out",
 builds:`<a href="#act15-q7">15.7 Work, travel, charts</a>`,leads:`<a href="#act15-q9">15.9 English</a>`,
 walk:{place:"The wedding behind the school",plain:true,why:["poor planning"],sees:"Sixty chairs stand in rows and nobody sits. Three aunts explain at the same time who's related to whom, and children play with a big die between the chairs."},
 theory:`<p>This part is for looking things up.</p>
@@ -321,12 +321,12 @@ practice:[
 remember:["Draw. Always.","Who's speaking?","Left + right − 1.","Cube: 8, 12(n − 2), 6(n − 2)², (n − 2)³.","Dice: go round from the common number.","\"Only\" decides in circles.","Unfold backwards, each fold is a mirror."],
 formulas:[["Row","all = left + right − 1"],["Two groups","A + B − both + neither"],["Three groups","A + B + C − (AB + BC + CA) + ABC + none"]],
 relief:"All sit. The two families have found out that they're a little related anyway, and the die has turned up under the cake.",
-sources:["PW · General Aptitude, analytical and spatial (class notes, DPP)","Pictures drawn anew by tools/figs_cls15.py, all answers worked out again"]
+sources:["PW; General Aptitude, analytical and spatial (class notes, DPP)","Pictures drawn anew by tools/figs_cls15.py, all answers worked out again"]
 });
 
 NAGAR.q(15,{
 t:"Which word belongs here?",short:"English",
-sub:"Parts of speech · one or many · pronouns, comparisons, adverbs, prepositions · conditionals · word list · reading comprehension, sentence order, gaps",
+sub:"Parts of speech; one or many; pronouns, comparisons, adverbs, prepositions; conditionals; word list; reading comprehension, sentence order, gaps",
 builds:`<a href="#act15-q8">15.8 Order, cubes, pictures</a>`,leads:`<a href="#act15-q10">15.10 What changed in the world</a>`,
 walk:{place:"The office of the town newspaper",plain:true,why:["poor planning"],sees:"The front page about the new bridge hangs on the wall to dry. Five mistakes are in it. Tomorrow three thousand people will read it."},
 theory:`<p>This part is for looking things up. Some school rules are stricter than today's usage. In the exam follow the rule.</p>
@@ -359,12 +359,12 @@ practice:[
 remember:["Cover what stands between subject and verb.","Only: right before its word.","No will or would after if.","Senior to, prefer to.","No sooner ... than, hardly ... when.","Ten words a day, each in a sentence of your own."],
 formulas:[],
 relief:"The front page has five red hooks and no mistakes. In the morning it hangs at every corner, and an old man reads it aloud to the others.",
-sources:["PW · Verbal Aptitude (class notes, DPP)"]
+sources:["PW; Verbal Aptitude (class notes, DPP)"]
 });
 
 NAGAR.q(15,{
 t:"What's in the eight boxes?",short:"Current affairs, cards",
-sub:"Nature and climate reports · government programmes by ministry · constitution and law · clubs of countries, treaties, places · space · science and prizes · protected names",
+sub:"Nature and climate reports; government programmes by ministry; constitution and law; clubs of countries, treaties, places; space; science and prizes; protected names",
 builds:`<a href="#act15-q3">15.3 Current issues</a>, <a href="#act12-q12">12.12 Living things, conventions, clean energy</a>`,leads:`Finale`,
 walk:{place:"The reading room at the ghat",sk:"school",plain:true,why:["poor planning"],sees:"Eight shoeboxes stand on the table, full of cards. Two years ago money for the drains was lost here because nobody read the newspaper. Now every programme has its card, and on each stands a date."},
 theory:`<p>This part is for looking things up. Checked in December 2026. The class notes are from April and May 2025.</p>
@@ -399,5 +399,5 @@ remember:["What for, who, since when, for whom, who pays, date.","Central sector
 formulas:[["Share of the country","area/3 287 263 km²"]],
 relief:"The envelope goes back unopened, with a note in the register; permits move online; the reading room is busy in the evenings; the school's exam hall fills with candidates. At dawn, without a word, a young woman with a borrowed textbook sits on the ghat steps beside Deivyanshuu, opens it to Act 1, and begins.",
 blessing:"Sarasvatī, giver of knowledge: what is learned with a clear mind serves well.",
-sources:["PW · Annual Current Affairs, lectures 1 to 15, practice sheets 1 and 2","Checked in December 2026: PIB, News on AIR, IQAir, WMO, WHO, UNEP, nobelprize.org, abelprize.no, pmindia.gov.in, Permanent Court of Arbitration, press reports"]
+sources:["PW; Annual Current Affairs, lectures 1 to 15, practice sheets 1 and 2","Checked in December 2026: PIB, News on AIR, IQAir, WMO, WHO, UNEP, nobelprize.org, abelprize.no, pmindia.gov.in, Permanent Court of Arbitration, press reports"]
 });

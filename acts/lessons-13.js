@@ -7,7 +7,7 @@ NAGAR.lesson(13,1,[
 ["v",`Yes. A good place for a bridge, a pass in the hills, a village that needs it. And there are places to avoid: swamps, sliding slopes, temples, graveyards, the best fields. Mark both on the map first. Then the line almost draws itself.`],
 ["h",`How long must a road be that climbs?`],
 ["v",`The temple on the ridge is 120 m above the plain. In the mountains, a lorry can go up 1 m in every 20.`],
-["b",`120 × 20 = 2400 m at least`],
+["b",`length = height × 20 = 120 × 20 = 2400 m at least`],
 ["d",`So even if it's only 600 m away in a straight line, the road has to be four times as long.`],
 ["v",`And in a bend, the engine already works harder. So there you make the slope a little gentler. And place the sharp hairpin bends where the hill is flat and firm.`],
 ["b",`take away (30 + R)/R %, but not more than 75/R %, with R in metres`],
@@ -58,9 +58,11 @@ NAGAR.lesson(13,2,[
 ["d",`When I sit in a bus, I'm pushed outward. What force is that?`],
 ["v",`None. You want to go on straight ahead, and the bus turns away under you. To go round a bend, something must pull the car inward. On a flat road that's only the friction of the tyres.`],
 ["d",`And on a wet road there's little of it. So can't we tilt the road, so that the car leans into the bend?`],
-["g",FIG.bank,`What holds a car on a flat curve and on a tilted one.`],
+["g",FIG.bank,`Free body diagram on a curve. What holds a car on a flat curve and on a tilted one.`],
 ["v",`Yes. Then a part of its weight pulls it inward. This is called superelevation.`],
-["b",`e + f = V²/(127 R)`],
+["b",`e + f = V²/(127 R)
+e: tilt of the road, f: friction to the side, V in km/h, R in metres
+from v²/(g R): 9.81 × 3.6² = 127, because V is in km/h`],
 ["v",`e is the tilt, f the friction, V the speed in km/h and R the radius in metres. The 127 comes from 9.81 and from changing km/h into m/s.`],
 ["v",`Not everybody drives at the design speed. A slow cart on a steep tilt slides inward. So for mixed traffic the code chooses the tilt for only 75 % of the speed, and leaves the friction out:`],
 ["b",`e = (0.75 V)²/(127 R) = V²/(225 R), but not more than the limit`],
@@ -68,7 +70,7 @@ NAGAR.lesson(13,2,[
 ["v",`If the tilt comes out smaller than the normal camber, you don't need any extra tilt:`],
 ["b",`camber 3 %, 80 km/h: R = 6400/(225 × 0.03) = 948 m. From there on, the curve needs nothing`],
 ["b",`smallest radius: R = V²/[127 (e_max + f)]
-80 km/h, 1 in 18, f = 0.13: 272 m`],
+80 km/h, 1 in 18, f = 0.13: 80²/[127 × (0.0556 + 0.13)] = 272 m`],
 ["b",`a car that has stopped on the curve stays only if e is not more than f`],
 ["h",`What does this curve need?`],
 ["v",`The road is meant for 80 km/h, and the radius is 200 m.`],
@@ -86,13 +88,15 @@ flat: V = √(127 × 200 × 0.15) = 62 km/h`],
 ["v",`On the board there's 109 for the last one, with h taken twice. The formula above gives 154. In any case it slides first, unless b/(2h) is smaller than f.`],
 ["h",`How far must the driver see?`],
 ["v",`You see something. A moment passes before you brake, about 2.5 seconds. Then the car needs a distance to stop.`],
-["b",`SSD = v t + v²/(2 g f)`],
+["b",`SSD = v t + v²/(2 g f)
+v in m/s, t = 2.5 s to react, f: friction of the tyres along the road`],
 ["g",FIG.stopping,`How far a car goes before it stops.`],
 ["b",`at 80 km/h (22.2 m/s), f = 0.35: 55.6 + 71.9 = 127 m`],
 ["v",`The table in the road code, IRC 73, gives a rounded 120 m for this speed. It's the same sum.`],
 ["d",`The distance for braking grows with the square. At 120 km/h it's more than twice as long.`],
 ["v",`Uphill it's shorter, and downhill it's longer.`],
-["b",`SSD = v t + (V² − U²)/[254 (f ± n/100)], + uphill, U = speed you want to come down to`],
+["b",`SSD = v t + (V² − U²)/[254 (f ± n/100)], + uphill, U = speed you want to come down to
+V and U in km/h, so 2 × 127 = 254 takes the place of 2g`],
 ["v",`On a road with only one lane for both directions, two cars must stop in front of each other. So there you need it twice.`],
 ["b",`from class: 90 km/h, down to 30 in a village, 3 % downhill, f = 0.35: 62.5 + 7200/(254 × 0.32) = 151 m`],
 ["b",`a driver reads the sign from 32 m, so it must stand 151 − 32 = 119 m before the village`],
@@ -111,7 +115,7 @@ d₃ = v T`],
 ["b",`s = 0.7 v_B + 6 m is the gap between the cars, a the acceleration. If you don't know v_B, take 16 km/h less than the design speed`],
 ["b",`from class: 90 km/h, a = 0.833 m/s²: v_B = 20.6, d₁ = 41 m, s = 20.8 m, T = 10 s`],
 ["b",`d₂ = 206 + 42 = 247 m
-d₃ = 250 m
+d₃ = v T = 25 × 10 = 250 m
 together 538 m`],
 ["v",`On a one-way or divided road nobody comes towards you, so d₁ + d₂ = 288 m is enough. If you can't give this distance everywhere, build stretches for overtaking, at least 3 times and better 5 times as long.`],
 ["v",`Real cars don't speed up evenly. The faster they go, the less they gain: a = α − β V. Then:`],
@@ -128,7 +132,8 @@ top speed α/β`],
 ["s",`stopcar`,`Set the speed and see where the car stops. The second drawing shows the bend, flat and tilted.`],
 ["h",`Why is the road wider in a bend?`],
 ["v",`The rear wheels of a long bus don't follow the front ones. They cut the corner. And people drive less exactly in a bend.`],
-["b",`n L²/(2R) + V/(9.5 √R) = 2 × 6²/(2 × 200) + 80/(9.5 × √200) = 0.18 + 0.60 = 0.78 m`],
+["b",`extra width W_e = n L²/(2R) + V/(9.5 √R), n lanes, L = 6 m between the axles, V in km/h; the 9.5 comes from observation
+W_e = 2 × 6²/(2 × 200) + 80/(9.5 × √200) = 0.18 + 0.60 = 0.78 m`],
 ["h",`Why not go straight into the bend?`],
 ["d",`You told me about that at the pegs. Between the straight and the circle there's a curve that gets tighter little by little.`],
 ["v",`And the tilt is built up along it. For this bend it should be at least about 100 to 120 m long.`],
@@ -149,8 +154,10 @@ take the largest: 112 m`],
 ["v",`N is the change of the slope: 1 in 25 up and 1 in 40 down is 0.04 + 0.025 = 0.065. S is the sight distance.`],
 ["t",`<table><caption>Length L of a vertical curve</caption><thead><tr><th>Curve</th><th>L longer than S</th><th>L shorter than S</th></tr></thead><tbody><tr><td>Summit, to stop (eye 1.2 m, object 0.15 m)</td><td>N S²/4.4</td><td>2S − 4.4/N</td></tr><tr><td>Summit, to overtake (both 1.2 m)</td><td>N S²/9.6</td><td>2S − 9.6/N</td></tr><tr><td>Dip, headlights 0.75 m high, 1° up</td><td>N S²/(1.5 + 0.035 S)</td><td>2S − (1.5 + 0.035 S)/N</td></tr><tr><td>Dip, for comfort</td><td>2 √(N v³/C)</td><td>–</td></tr></tbody></table>`],
 ["b",`other heights: N S²/(√(2H) + √(2h))²`],
-["b",`summit: N = 0.065, S = 120 m: L = 0.065 × 14 400/4.4 = 213 m, longer than 120, fine`],
-["b",`dip: 1 in 30 down, 1 in 25 up, 100 km/h: N = 0.0733, S = 182 m: L = 309 m
+["b",`4.4 = (√(2 × 1.2) + √(2 × 0.15))², the eye 1.2 m and the obstacle 0.15 m above the road
+summit: N = 0.065, S = 120 m: L = N S²/4.4 = 0.065 × 14 400/4.4 = 213 m, longer than 120, fine`],
+["b",`dip: 1 in 30 down, 1 in 25 up, 100 km/h: N = 1/30 + 1/25 = 0.0733, S = 182 m
+L = N S²/(1.5 + 0.035 S) = 0.0733 × 182²/7.87 = 309 m, for lamps 0.75 m high that shine 1° upward
 comfort: 102 m
 take the larger: 309 m`],
 ["v",`Begin with the first column. If the answer isn't longer than S, take the second.`],
@@ -186,21 +193,23 @@ NAGAR.lesson(13,3,[
 ["d",`In summer it expands, and there's no room left. So it's pressed out at the top!`],
 ["v",`That's what you see. It's called bleeding. In the rain such a place is as slippery as soap. And the stones are swimming, so the wheels press ruts into it.`],
 ["g",FIG.marshall,`Marshall curves: stability, flow, air voids. How strength and air gaps change with the amount of bitumen. Typical curves.`],
+["v",`These are the Marshall curves. The bitumen content runs sideways in all of them. The stability has a peak, the flow rises and the air voids fall.`],
 ["d",`And with too little, the stones don't stick, and they come out one by one.`],
 ["s",`bitumen`,`A wheel rolls over the road again and again. Change the amount of bitumen.`],
 ["y",`HcOZmbPcAAQ`,`The Marshall test in a laboratory, from mixing to crushing the sample (5 minutes).`],
 ["v",`So you need about 4 % of air. You make small samples with different amounts and measure them. Bruce Marshall worked out this method.`],
-["b",`air: (2.45 − 2.35)/2.45 = 4.1 %`],
-["b",`room between the stones: 100 − 2.35 × 94.5/2.65 = 16.2 %`],
-["b",`how much of it is filled: (16.2 − 4.1)/16.2 = 75 %`],
+["b",`G_mm = 2.45: density without any air, G_mb = 2.35: density of the sample
+air: (G_mm − G_mb)/G_mm = (2.45 − 2.35)/2.45 = 4.1 %`],
+["b",`room between the stones: 100 − G_mb × share of stones in %/G of the stones = 100 − 2.35 × 94.5/2.65 = 16.2 %`],
+["b",`how much of it is filled: (room − air)/room = (16.2 − 4.1)/16.2 = 75 %`],
 ["v",`Where does the 2.45 come from? It's the density that the mix would have without any air. Weigh each part and divide by its own density:`],
 ["b",`G_mm = total mass/[M₁/G₁ + M₂/G₂ + ... + M_b/G_b]`],
 ["b",`from class: 900 g of 2.74, 680 of 2.68, 300 of 2.62, 120 g bitumen of 1.04: 2000/812 = 2.463`],
-["b",`a sample of 640 g has 268 cm³: G_mb = 2.388
-air 3.05 %`],
+["b",`a sample of 640 g has 268 cm³: G_mb = 640/268 = 2.388
+air (2.463 − 2.388)/2.463 = 3.05 %`],
 ["b",`bitumen by volume: (120/2000) × 2.388/1.04 = 13.8 %
 room between the stones 3.05 + 13.8 = 16.8 %
-filled 82 %`],
+filled 13.8/16.8 = 82 %`],
 ["t",`<table><caption>More bitumen, and what happens</caption><thead><tr><th>Strength (stability)</th><th>Sinks in (flow)</th><th>Air</th><th>Room filled</th></tr></thead><tbody><tr><td>grows, then falls</td><td>grows</td><td>falls</td><td>grows</td></tr></tbody></table>`],
 ["v",`You take the average of three amounts: the one with the greatest strength, the one with the greatest density, and the one with 4 % air. That's the best amount.`],
 ["d",`So a quarter of the room stays empty, on purpose.`],
@@ -211,7 +220,8 @@ filled 82 %`],
 ["t",`<table><caption>Shape</caption><thead><tr><th>Name</th><th>Meaning</th></tr></thead><tbody><tr><td>Flaky</td><td>thinner than 0.6 of its average size</td></tr><tr><td>Long</td><td>longer than 1.8 times its average size</td></tr><tr><td>Angularity number</td><td>67 − share of solid stone in %. 0 for round pebbles, up to 11 for broken stone</td></tr></tbody></table>`],
 ["b",`flaky first, then the long ones from what's left: 500 g, 40 flaky, 60 long: 8 % + 60/460 = 13 %
 together 21 %`],
-["b",`5.19 kg of stones (G = 2.7) in a pot that holds 3 kg of water: 67 − 100 × 5.19/(2.7 × 3) = 3`],
+["b",`angularity number = 67 − 100 W/(C G), where 67 is the share in % that round stones fill
+5.19 kg of stones (G = 2.7) in a pot that holds 3 kg of water: 67 − 100 × 5.19/(2.7 × 3) = 3`],
 ["d",`And does bitumen stick to every stone?`],
 ["v",`You've asked something that many forget. Put coated stones in warm water for a day. If the bitumen comes off, the rain will do it on the road too. Then you add a little lime.`],
 ["h",`Is all bitumen the same?`],
@@ -224,7 +234,8 @@ together 21 %`],
 ["h",`What lies under all that?`],
 ["d",`The stones carry the load. And who carries the stones?`],
 ["v",`The soil. To find out how strong it is, press a steel piston into it and compare with crushed stone.`],
-["b",`CBR = 79/1370 = 5.8 %`],
+["b",`CBR = load on this soil/load on crushed stone, both at 2.5 mm. For crushed stone it's always 1370 kg
+79/1370 = 5.8 %`],
 ["t",`<table><caption>The standard for the piston of 50 mm</caption><thead><tr><th>Pressed in by</th><th>Load</th><th>Pressure</th></tr></thead><tbody><tr><td>2.5 mm</td><td>1370 kg</td><td>70 kg/cm² = 6.9 N/mm²</td></tr><tr><td>5.0 mm</td><td>2055 kg</td><td>105 kg/cm² = 10.3 N/mm²</td></tr></tbody></table>`],
 ["v",`Usually the value at 2.5 mm is the larger one. If the one at 5 mm is larger, repeat the test. If it happens again, take the one at 5 mm.`],
 ["d",`Only 6 % as strong as stone?`],
@@ -251,18 +262,20 @@ why:[`The deeper the needle goes, the softer the bitumen.`,`It's the load that c
 NAGAR.lesson(13,4,[
 ["h",`How much damage does a heavy lorry do?`],
 ["v",`Around 1960, in Illinois, they built test roads and let lorries drive in circles for two years, day and night. The result surprised everyone. The damage grows with about the fourth power of the load on an axle.`],
-["b",`twice the load: 2⁴ = 16 times the damage`],
+["b",`damage = (axle load/standard axle load)⁴
+twice the load: 2⁴ = 16 times the damage`],
 ["d",`Sixteen! So one such lorry wears out the road like sixteen normal ones!`],
 ["g",FIG.fourth,`Fourth power law (axle damage curve). Damage done by one axle, compared with the standard axle of 80 kN.`],
+["v",`This is the fourth power law drawn as a curve. The axle load runs sideways, the damage upwards.`],
 ["v",`And a car? Its axle has about 8 kN, a tenth of the standard.`],
-["b",`(8/80)⁴ = 1/10 000`],
+["b",`car against standard axle: (8/80)⁴ = 1/10 000`],
 ["d",`So ten thousand cars do as much as one lorry axle. Then I can leave out all the cars.`],
 ["v",`When you design the thickness, yes.`],
 ["t",`<table><caption>The standard axle depends on the wheels (IRC 37)</caption><thead><tr><th>Axle</th><th>Standard load</th></tr></thead><tbody><tr><td>Single, one wheel on each side</td><td>65 kN</td></tr><tr><td>Single, two wheels on each side</td><td>80 kN</td></tr><tr><td>Tandem, two axles close together</td><td>148 kN</td></tr><tr><td>Tridem, three</td><td>224 kN</td></tr></tbody></table>`],
 ["b",`a lorry with 180 kN on a single and 392 kN on a tandem axle: (180/80)⁴ + (392/148)⁴ = 25.6 + 49.2 = 75 standard axles`],
 ["h",`How do I count the traffic, then?`],
 ["v",`Turn every axle into standard axles of 80 kN. Weigh some lorries. Suppose 30 % of the axles have half the standard load, 35 % just the standard, 25 % one and a half times, and 10 % twice.`],
-["b",`0.30 × 0.5⁴ + 0.35 × 1⁴ + 0.25 × 1.5⁴ + 0.10 × 2⁴ = 0.02 + 0.35 + 1.27 + 1.60 = 3.2`],
+["b",`F = Σ(share × (load/standard)⁴) = 0.30 × 0.5⁴ + 0.35 × 1⁴ + 0.25 × 1.5⁴ + 0.10 × 2⁴ = 0.02 + 0.35 + 1.27 + 1.60 = 3.2`],
 ["d",`The 10 % that are overloaded do half of the damage!`],
 ["v",`This number for one lorry is called the vehicle damage factor. If every lorry has two axles, divide the sum by half the number of axles. You have to weigh at least 20 % of the lorries if there are up to 3000 a day, 15 % up to 6000, and 10 % above.`],
 ["t",`<table><caption>If you can't weigh them (IRC 37)</caption><thead><tr><th>Lorries a day</th><th>Plains</th><th>Hills</th></tr></thead><tbody><tr><td>up to 150</td><td>1.7</td><td>0.6</td></tr><tr><td>150 to 1500</td><td>3.9</td><td>1.7</td></tr><tr><td>above 1500</td><td>5.0</td><td>2.8</td></tr></tbody></table>`],
@@ -270,7 +283,8 @@ NAGAR.lesson(13,4,[
 ["b",`N = 365 A [(1 + r)ⁿ − 1]/r × D × F, with A = P (1 + r)^x for the x years until it opens`],
 ["b",`from class: 1200 lorries, 12 % growth, 5 years to build, 15 to use, F = 3, two lanes: A = 2115, N = 365 × 2115 × 37.28 × 0.5 × 3 = 43 million`],
 ["v",`Now look at the whole life. 2000 lorries a day, 5 % more each year, 15 years, and half of them on the busier side.`],
-["b",`365 × 2000 × 21.6 × 0.5 × 3.23 = 25.4 million standard axles`],
+["b",`[(1.05)¹⁵ − 1]/0.05 = 21.6
+N = 365 × A × 21.6 × D × F = 365 × 2000 × 21.6 × 0.5 × 3.23 = 25.4 million standard axles`],
 ["d",`And what was it designed for?`],
 ["v",`For normal lorries, about 5 million. After four years that was used up. The road did its work honestly. It was just given five times as much.`],
 ["h",`Why does a road have layers?`],
@@ -288,7 +302,8 @@ NAGAR.lesson(13,4,[
 ["v",`With the traffic and the CBR of the soil, you read the layers from the charts of IRC 37. For CBR 8 % and 30 million axles, that's about 200 mm of gravel, 250 mm of crushed stone, and 145 mm of black layers.`],
 ["h",`What do two wheels side by side do?`],
 ["v",`Near the surface each one works alone. Deep down, their loads have run together and it feels like one wheel with both loads.`],
-["g",FIG.eswl134,`Two wheels, and the single wheel that would press just as hard at each depth.`],
+["g",FIG.eswl134,`Equivalent single wheel load (ESWL). Two wheels, and the single wheel that would press just as hard at each depth.`],
+["v",`The load of that single wheel is called the equivalent single wheel load, ESWL. Down to the depth d/2 it's P, below 2S it's 2P.`],
 ["b",`down to half the gap d: one wheel, P
 below twice the distance S: 2P
 between: a straight line on log paper`],
@@ -317,7 +332,8 @@ NAGAR.lesson(13,5,[
 ["v",`At the corner, the slab sticks out like a small balcony. H. M. Westergaard calculated it in 1926.`],
 ["b",`σ = (3P/h²) × [1 − (a√2/l)^0.6]`],
 ["v",`P is the wheel, h the thickness, a the size of the area where the tyre touches. And l tells you how far the slab spreads the load. It's larger for a thick slab on soft ground.`],
-["b",`l = [E h³/(12 (1 − μ²) k)]^(1/4) = 101.5 cm`],
+["b",`l = [E h³/(12 (1 − μ²) k)]^(1/4) = 101.5 cm
+E: stiffness of the concrete, h: thickness of the slab, μ = 0.15, k: how hard the ground resists, in kg/cm² for each cm of sinking`],
 ["v",`k is the spring of the soil. You press a plate of 75 cm until it sinks 1.25 mm, and divide the pressure by that. With a smaller plate you must correct:`],
 ["b",`k = p/0.125 in kg/cm³
 k₁ d₁ = k₂ d₂: 8 with a 30 cm plate is 8 × 30/75 = 3.2`],
@@ -327,14 +343,18 @@ k₁ d₁ = k₂ d₂: 8 with a 30 cm plate is 8 × 30/75 = 3.2`],
 ["b",`b = √(1.6 a² + h²) − 0.675 h, if a is less than 1.724 h; otherwise b = a`],
 ["b",`middle: 0.316 (P/h²)[4 log(l/b) + 1.069]
 edge: 0.572 (P/h²)[4 log(l/b) + 0.359]`],
-["b",`from class: 5100 kg, h = 18, k = 6, a = 15 cm: l = 70.6, b = 14.0 cm`],
-["b",`middle: 19.3
-edge: 28.5
-corner: 24.3 kg/cm²`],
+["b",`from class: 5100 kg, h = 18, k = 6, a = 15 cm, E = 3 × 10⁵ kg/cm², μ = 0.15
+l = [3 × 10⁵ × 18³/(12 × 0.9775 × 6)]^(1/4) = 70.6 cm
+b = √(1.6 × 15² + 18²) − 0.675 × 18 = 14.0 cm`],
+["b",`P/h² = 5100/18² = 15.7, 4 log(70.6/14.0) = 2.81
+middle: 0.316 × 15.7 × (2.81 + 1.069) = 19.3
+edge: 0.572 × 15.7 × (2.81 + 0.359) = 28.5
+corner: 3 × 15.7 × [1 − (21.2/70.6)^0.6] = 24.3 kg/cm²`],
 ["v",`L. W. Teller and E. C. Sutherland measured real slabs and changed two of them. IRC 58 used these:`],
 ["b",`edge: 0.529 (P/h²)(1 + 0.54 μ)[4 log(l/b) + log b − 0.4048] = 32.0
 corner: (3P/h²)[1 − (a√2/l)^1.2] = 36.1`],
-["b",`σ = (3 × 5100/30²) × [1 − (22.6/101.5)^0.6] = 10.1 kg/cm²`],
+["b",`P = 5100 kg, h = 30 cm, a = 16 cm, so a√2 = 22.6 cm
+σ = (3 × 5100/30²) × [1 − (22.6/101.5)^0.6] = 10.1 kg/cm²`],
 ["h",`What does the night do?`],
 ["d",`You said that one reason comes at night.`],
 ["v",`In the afternoon, the sun heats the top of the slab. The bottom stays cool. What does the slab do?`],
@@ -377,7 +397,8 @@ corner 27 + 6 = 33. The edge in summer decides`],
 ["b",`distance between contraction joints: L = 2 σ/(γ f), for plain concrete, at most 4.5 m`],
 ["b",`0.8 kg/cm², 2400 kg/m³, f = 1.5: L = 2 × 8000/(2400 × 1.5) = 4.44 m`],
 ["b",`with steel bars in the slab: L = 2 σ_s A_s/(γ f B h), at most 14 m`],
-["b",`1 cm bars every 30 cm, 1400 kg/cm², h = 25 cm: 8.15 m`],
+["b",`1 cm bars every 30 cm: A_s = 0.785/0.30 = 2.62 cm² for each metre
+1400 kg/cm², h = 25 cm: L = 2 × 1400 × 2.62/(2400 × 1.5 × 0.25) = 8.15 m`],
 ["v",`And for the heat there are expansion joints with something soft in them. It may be squeezed to half:`],
 ["b",`α ΔT L = gap/2
 2.2 cm, 26 °C: L = 0.011/(0.00026) = 42 m, never more than 140 m`],
@@ -386,7 +407,7 @@ corner 27 + 6 = 33. The edge in summer decides`],
 ["g",FIG.joints135,`A concrete road from above. The arrows show the traffic.`],
 ["b",`steel for each metre: A_s = f γ B h/σ_s
 3.5 m wide, 33 cm: 1.5 × 2400 × 3.5 × 0.33/2000 = 2.08 cm²`],
-["b",`12 mm bars, 1.13 cm²: one every 54 cm
+["b",`12 mm bars, 1.13 cm²: one every 1.13/2.08 = 0.54 m = 54 cm
 length: 2 × d σ_s/(4 τ) + gap = 2 × 1.2 × 2000/(4 × 24.6) + 2.5 = 51 cm`],
 ["h",`Is concrete better than bitumen?`],
 ["v",`It costs more at first and lasts 30 years or longer. It doesn't mind heat, and it's good where lorries stand and where there's water. But if it's badly made, it's very hard to repair.`],
@@ -413,7 +434,10 @@ NAGAR.lesson(13,6,[
 ["v",`Bruce Greenshields measured it in 1934. The more cars on a kilometre, the slower they go, in a straight line.`],
 ["b",`flow = density × speed`],
 ["g",FIG.green,`Flow–density curve (Greenshields model, fundamental diagram). The flow on one lane, depending on how close together the cars are.`],
-["b",`most: 80 × 120/4 = 2400 vehicles an hour, at 40 km/h and 60 vehicles on a kilometre`],
+["v",`This is the flow–density curve, also called the fundamental diagram of traffic. The density k runs sideways and the flow q upwards. The top is the capacity, at k_j/2.`],
+["b",`the most passes at half of both: (V_f/2) × (k_j/2) = V_f k_j/4
+V_f: speed on the empty road, k_j: density in a jam
+most: 80 × 120/4 = 2400 vehicles an hour, at 40 km/h and 60 vehicles on a kilometre`],
 ["b",`V = V_f (1 − k/k_j)
 q = k V
 most: q = V_f k_j/4`],
@@ -424,19 +448,22 @@ most: q = V_f k_j/4`],
 ["v",`You can also get it from the distance S between two cars, front to front, or from the time between them:`],
 ["b",`k = 1000/S
 q = 1000 V/S = 3600/(seconds between two cars)`],
-["b",`S = 0.7 v + length: 40 km/h and 6.1 m: S = 13.9 m, q = 2880 vehicles an hour in one lane`],
+["b",`S = 0.7 v + length, 0.7 s to react
+40 km/h = 11.1 m/s and 6.1 m: S = 7.8 + 6.1 = 13.9 m
+q = 1000 × 40/13.9 = 2880 vehicles an hour in one lane`],
 ["d",`Not at 80 but at 40! And if more push in after that, fewer get through. So that's how a jam grows out of nothing.`],
 ["v",`Yes. And that's why on some motorways the speed is lowered when it gets full. More people arrive.`],
 ["h",`Why does a jam move backwards?`],
 ["v",`Where a thin stream meets a thick one, there's an edge. That edge moves along the road. On the curve, its speed is the slope of the line between the two points.`],
 ["b",`speed of the edge = (q₂ − q₁)/(k₂ − k₁)`],
-["b",`V = 90 − 0.9 k. From 40 to 70 vehicles a km: q = 2160 and 1890: −270/30 = −9 km/h`],
-["g",FIG.shock136,`The line between two states of the road. If it falls, the edge moves backwards.`],
+["b",`V = 90 − 0.9 k. From 40 to 70 vehicles a km: q = k V = 40 × 54 = 2160 and 70 × 27 = 1890: −270/30 = −9 km/h`],
+["g",FIG.shock136,`Shock wave on the flow–density curve. The line between two states of the road. If it falls, the edge moves backwards.`],
 ["d",`So the cars all drive forwards, and the jam itself walks backwards at 9 km/h.`],
 ["v",`With Greenshields's straight line, it stands still if the two densities add up to k_j.`],
 ["h",`How do you count and measure?`],
 ["t",`<table><caption>What is counted</caption><thead><tr><th>Name</th><th>Meaning</th></tr></thead><tbody><tr><td>AADT</td><td>vehicles a day, averaged over the whole year</td></tr><tr><td>ADT</td><td>the same over 3 to 7 days</td></tr><tr><td>Design hour</td><td>the 30th busiest of the 8760 hours of a year. Only 29 are fuller</td></tr><tr><td>Peak hour factor</td><td>vehicles in the fullest hour/(4 × the fullest quarter of an hour)</td></tr></tbody></table>`],
-["b",`900 + 1250 + 1100 + 750 = 4000 in an hour: 4000/(4 × 1250) = 0.80`],
+["b",`peak hour factor = traffic of the hour/(4 × the fullest quarter)
+900 + 1250 + 1100 + 750 = 4000 in an hour: 4000/(4 × 1250) = 0.80`],
 ["v",`1 means that they come evenly, 0.25 that they all come in the same quarter. The fullest quarter can begin at any minute, not only at the full hour.`],
 ["v",`Speeds have two averages. Stand at one place and take the average of the speeds. Or take the average time over a stretch and get the speed from that.`],
 ["b",`at a place: ΣV/n
@@ -468,45 +495,52 @@ against it at 20: 160/10 min = 960 an hour`],
 ["b",`Q = 280 w (1 + e/w)(1 − p/3)/(1 + w/l)`],
 ["v",`w is the width between two arms and l the length of that piece, e the average width of the entry. p is the share that must cross over to the other side. a leaves at the next arm, b comes in and goes further, c comes from elsewhere and goes out, d just drives past.`],
 ["b",`p = (b + c)/(a + b + c + d)`],
-["b",`from class: 180, 720, 450, 240: p = 0.736
-w = 14, e = 10, l = 60 m: Q = 4110 vehicles an hour`],
+["b",`from class: 180, 720, 450, 240: p = (720 + 450)/1590 = 0.736
+w = 14, e = 10, l = 60 m: Q = 280 × 14 × (1 + 10/14) × (1 − 0.736/3)/(1 + 14/60) = 4110 vehicles an hour`],
 ["v",`w should be 6 to 18 m, 3.5 m wider than the entry, and l at least 4 w. The island in the middle gets 1.33 times the radius of the entry. It's good when more than 30 % turn right, the ground is flat and few people walk.`],
 ["h",`How long should the light be green?`],
 ["d",`Here there isn't room for a roundabout. So a traffic light. How do I set it?`],
 ["v",`Each change costs time, when nobody drives. If you change too often, you lose a lot. If you change too seldom, the queues get long. F. V. Webster found the best in between.`],
 ["b",`C = (1.5 L + 5)/(1 − Y)`],
 ["v",`L is the time lost in one round, 8 seconds here. Y tells you how full the junction is: for each direction, take the traffic that comes divided by what could pass, and add. Main road 0.35, side road 0.25.`],
-["b",`C = (1.5 L + 5)/(1 − Y) = (1.5 × 8 + 5)/(1 − 0.60) = 42.5 s → 43 seconds`],
-["b",`green: main road 34.5 × 0.35/0.60 = 20 s
+["b",`Y = 0.35 + 0.25 = 0.60, L = 8 s
+C = (1.5 L + 5)/(1 − Y) = (1.5 × 8 + 5)/(1 − 0.60) = 42.5 s → 43 seconds`],
+["b",`green = (C − L) × share of the road, C − L = 42.5 − 8 = 34.5 s
+main road 34.5 × 0.35/0.60 = 20 s
 side road 34.5 × 0.25/0.60 = 14 s`],
 ["v",`If all lights are red once for the people on foot, that time belongs to L as well.`],
 ["b",`from class: 480 of 1200 and 250 of 1000: Y = 0.40 + 0.25
 L = phases × loss in each + all-red time = 2 × 2 + 12 = 16 s`],
-["b",`C = 29/0.35 = 82.9 s
-green 41.1 and 25.7 s`],
+["b",`C = (1.5 × 16 + 5)/(1 − 0.65) = 29/0.35 = 82.9 s
+green (82.9 − 16) × 0.40/0.65 = 41.1 and 66.9 × 0.25/0.65 = 25.7 s`],
 ["b",`what can pass in an hour of green = 3600/(seconds between two cars that start)
-2.5 s: 1440`],
+2.5 s: 3600/2.5 = 1440`],
 ["h",`And how long do I have to wait?`],
 ["v",`Draw how many have come, and how many have gone. The first line starts at once, the second when it turns green. Between them, across, is the waiting time. Upwards, it's the queue.`],
-["g",FIG.delay136,`Cars coming and cars leaving at a red light. The area between is all the waiting together.`],
+["g",FIG.delay136,`Cumulative arrival and departure curves. Cars coming and cars leaving at a red light. The area between is all the waiting together.`],
+["v",`These are cumulative curves. The time runs sideways and the number of cars upwards. The gap up and down is the queue, the gap sideways the waiting time of one car.`],
 ["b",`the queue is gone after t = s R/(s − v)
 longest queue: v R`],
 ["b",`average waiting: (C/2)(1 − g/C)²/(1 − v/s)`],
-["b",`60 s, 30 of them red, 1 car a second comes, 3 can go: t = 45 s, longest 30 cars, average 11.25 s`],
+["b",`C = 60 s, red R = 30, v = 1 car a second comes, s = 3 can go
+t = 3 × 30/(3 − 1) = 45 s
+longest 1 × 30 = 30 cars
+average 30 × (1 − 0.5)²/(1 − 1/3) = 11.25 s`],
 ["v",`If the queue only just disappears when it turns red again, it's half the red time.`],
 ["d",`And if Y gets close to 1?`],
 ["v",`Then you divide by nearly zero, and the round gets endless. The junction is full. No traffic light in the world can help, only more lanes or fewer cars.`],
 ["h",`And how do people get across?`],
 ["d",`The old woman over there has been waiting for ten minutes.`],
 ["v",`She needs a gap of 10 seconds. At 360 vehicles an hour, one comes every 10 seconds on average. How often is a gap long enough?`],
-["b",`share of gaps over 10 s: e^(−360 × 10/3600) = e^(−1) = 37 %`],
+["b",`share of gaps longer than t = e^(−λt), λ = cars per second
+360 an hour, 10 s: e^(−360 × 10/3600) = e^(−1) = 37 %`],
 ["v",`That's how things come that don't know about each other. S. D. Poisson worked it out: how likely is it that exactly n come in the time t, if λ come each second?`],
 ["b",`P(n) = (λt)ⁿ e^(−λt)/n!
 none at all: e^(−λt)`],
 ["b",`240 an hour, exactly one in 30 s: λt = 2: 2 × e^(−2) = 0.27`],
 ["b",`gap between 6 and 10 s, 360 an hour: e^(−0.6) − e^(−1) = 0.18`],
 ["d",`That's every third. But here there are four times as many.`],
-["b",`e^(−4) = 1.8 %`],
+["b",`four times as many: λt = 4, e^(−4) = 1.8 %`],
 ["d",`One in fifty! She has no chance. She needs her own green light.`],
 ["v",`And an island in the middle, so that she only has to watch one side at a time. Remember that when you plan. Most people in this town are on foot.`],
 ["s",`ringcars`,`Add cars and see how many pass. Then wait at the kerb for a gap of 10 seconds.`],
@@ -551,7 +585,7 @@ NAGAR.lesson(13,7,[
 ["v",`In layers of 20 to 25 cm. With the right moisture. Rolled until it has 95 to 97 % of the density from the laboratory. And each layer is checked before the next one comes.`],
 ["d",`For six metres that's 25 to 30 layers. How is each one checked?`],
 ["v",`Dig a small hole and weigh the earth that comes out. Then fill the hole with dry sand that you know the weight of. So you know how large it was.`],
-["b",`density = weight of the earth/volume of the hole`],
+["b",`density = mass of the earth/volume of the hole`],
 ["d",`And if one layer isn't good enough?`],
 ["v",`Roll it again, or take it out. Nobody likes to hear that at five in the evening. That's when it's decided what kind of engineer you are.`],
 ["h",`What are the layers above for?`],
@@ -589,7 +623,8 @@ why:[`It glues two black layers together, so that they work as one.`,`The more t
 NAGAR.lesson(13,8,[
 ["h",`How hard does a rail press?`],
 ["v",`Such long welded rails are fixed when they're neither too hot nor too cold, here at about 40 °C. Today the steel has 65.`],
-["b",`stress = E α ΔT = 200 000 × 0.0000115 × 25 = 57.5 N/mm² → on 7686 mm²: 442 kN in each rail`],
+["b",`stress = E α ΔT = 200 000 × 0.0000115 × 25 = 57.5 N/mm²
+on 7686 mm²: 57.5 × 7686 = 442 000 N = 442 kN in each rail`],
 ["d",`That's 45 tonnes, as much as two or three loaded lorries. In each rail!`],
 ["v",`And what does something long and thin do when it's pressed?`],
 ["d",`It bends out sideways. Every rail is a column lying down.`],
@@ -608,7 +643,8 @@ NAGAR.lesson(13,8,[
 ["t",`<table><caption>The two common rails on broad gauge</caption><thead><tr><th>Rail</th><th>52 kg/m</th><th>60 kg/m</th></tr></thead><tbody><tr><td>Area</td><td>66.15 cm²</td><td>76.86 cm²</td></tr><tr><td>Height, foot, head</td><td>156, 136, 67 mm</td><td>172, 150, 73 mm</td></tr><tr><td>Up to</td><td>130 km/h</td><td>160 km/h</td></tr></tbody></table>`],
 ["v",`Rule of thumb: the axle load in kg divided by 510 gives the kg per metre. 25 t needs 49, so take the 52. The steel has much carbon (0.6 to 0.8 %) and manganese (0.8 to 1.3 %), so that it wears slowly, and a strength of at least 880 N/mm².`],
 ["v",`Rails come 13 m long. Sleepers are counted as M + x: M is the length of the rail in metres.`],
-["b",`M + 7 on 1024 m: 1024 × 20/13 = 1576 sleepers`],
+["b",`M = 13: a rail of 13 m lies on 13 + 7 = 20 sleepers
+on 1024 m: 1024 × 20/13 = 1576 sleepers`],
 ["t",`<table><caption>What goes wrong with rails</caption><thead><tr><th>Name</th><th>What you see</th></tr></thead><tbody><tr><td>Hogged</td><td>the ends are beaten down at the joint</td></tr><tr><td>Corrugated</td><td>small waves, they roar</td></tr><tr><td>Creep</td><td>the rail wanders with the traffic</td></tr><tr><td>Buckled</td><td>bent sideways by heat</td></tr><tr><td>Worn</td><td>the head gets thin, most on bends</td></tr></tbody></table>`],
 ["t",`<table><caption>Sleepers</caption><thead><tr><th>Of</th><th>Good</th><th>Bad</th></tr></thead><tbody><tr><td>Wood</td><td>easy to work, soft ride</td><td>10 to 15 years, rots, burns</td></tr><tr><td>Cast iron, steel</td><td>long life</td><td>rust, hard to insulate, light</td></tr><tr><td>Prestressed concrete</td><td>40 to 60 years, 270 kg, holds welded rails, no theft</td><td>too heavy for hands, breaks when a train derails</td></tr></tbody></table>`],
 ["v",`On concrete, a steel spring clip presses the rail down with a rubber pad below. It doesn't shake loose like a nail.`],
@@ -627,14 +663,15 @@ NAGAR.lesson(13,8,[
 ["v",`G is the distance between the middles of the two rails, 1750 mm on broad gauge. But on this track there are fast trains and slow ones.`],
 ["d",`If I tilt it for the fast one, the slow one presses on the inner rail. If I tilt it for the slow one, the fast one presses outward.`],
 ["v",`So you choose a speed in between, and allow the fast one a certain lack, 75 mm.`],
-["b",`Vmax = √[127 × 875 × (100.8 + 75)/1750] = 106 km/h`],
+["b",`V_max = √[127 R (e + 75)/G] = √[127 × 875 × (100.8 + 75)/1750] = 106 km/h`],
 ["b",`short: V = 0.27 √[R (e + 75)], R in m, e in mm`],
 ["v",`On a railway, a bend is given in degrees: the angle for 30.5 m of track. 2° means 875 m. How do you measure it? Stretch a string along the rail and measure the gap in the middle:`],
 ["b",`R = 1750/D
 gap in mm = 125 c²/R
-8 m string, 200 m radius: 40 mm`],
+8 m string, 200 m radius: 125 × 8²/200 = 40 mm`],
 ["v",`And the speed in between is the average of all trains:`],
-["b",`22 trains at 60, 16 at 70, 12 at 80, 18 at 90: 5020/68 = 73.8 km/h, 2° bend: e = 85.8 mm`],
+["b",`22 trains at 60, 16 at 70, 12 at 80, 18 at 90: 5020/68 = 73.8 km/h
+2° bend, R = 1750/2 = 875 m: e = 1750 × 73.8²/(127 × 875) = 85.8 mm`],
 ["v",`Faster trains then lack some tilt, that's the deficiency. Slower ones have too much, that's the excess.`],
 ["b",`lack = needed − given
 too much = given − needed
@@ -646,12 +683,13 @@ the three lengths: 46.8, 45.0 and 46.8 m. Take 47 m
 its shape: y = x³/(6 R L)`],
 ["d",`And if a branch turns off to the other side? Then its outer rail is the lower one!`],
 ["v",`Yes. For the branch the tilt is negative. So the main line gets only as little as it can bear, and the branch must go slowly.`],
-["b",`main line 5°, 50 km/h: 98.4 − 75 = 23.4 mm
-branch 8°: −23.4 + 75 = 51.6 mm: V = 28.6 km/h`],
+["b",`main line 5°, R = 350 m, 50 km/h needs 1750 × 50²/(127 × 350) = 98.4 mm, less the lack of 75: it gets 23.4 mm
+for the branch that's the wrong way: −23.4 + 75 = 51.6 mm
+branch 8°, R = 219 m: V = √(127 × 219 × 51.6/1750) = 28.6 km/h`],
 ["h",`How many wagons can an engine pull?`],
 ["d",`A lorry has rubber tyres and gets stuck on a wet hill. Here it's steel on steel, which must be even more slippery.`],
 ["v",`It is. The engine can't pull harder than its wheels hold on, about a fifth of the weight on them.`],
-["b",`0.2 × 132 tonnes = 26 tonnes of pull`],
+["b",`pull = μ × weight on the driving wheels = 0.2 × 132 tonnes = 26 tonnes`],
 ["v",`But steel on steel also rolls so easily that 26 tonnes are enough for a train of 3000 tonnes on level ground. Only not uphill. A slope of 1 in 100 needs 30 tonnes for that train.`],
 ["d",`So for a railway, a slope that I wouldn't even notice on a bicycle is a mountain.`],
 ["v",`Here's the whole sum, with W the weight of the train:`],
@@ -687,11 +725,11 @@ so the lead is 28.5 − 7.7 = 20.8 m`],
 ["g",FIG.cross138,`A crossover between two tracks, distance D from middle to middle.`],
 ["b",`straight piece = (D − 2G) N
 whole length = (D + 2G) N
-D = 5 m, 1 in 8.5: 14 m and 71 m`],
+D = 5 m, 1 in 8.5: (5 − 3.35) × 8.5 = 14 m and (5 + 3.35) × 8.5 = 71 m`],
 ["b",`without a straight piece: √[D (4R − D)], R = G (1 + 2N²)
-D = 8 m, 1 in 12: 124 m`],
+D = 8 m, 1 in 12: R = 1.676 × 289 = 484 m, √[8 × (1936 − 8)] = 124 m`],
 ["v",`If two tracks only cross, that's a diamond. Its sides are G/sin α long, its diagonals G/sin(α/2) and G/cos(α/2).`],
-["b",`at 10°: 9.65 m, 19.2 m and 1.68 m`],
+["b",`at 10°: 1.676/sin 10° = 9.65 m, 1.676/sin 5° = 19.2 m and 1.676/cos 5° = 1.68 m`],
 ["d",`And if someone moves the tongues while a train is coming?`],
 ["v",`That must not be possible. The lever of the signal and the lever of the points are locked to each other. The signal turns green only if the way is set, and then the points can't be moved. This is called interlocking. It's not trust. It's iron.`],
 ["h",`What do we do here?`],
@@ -743,7 +781,7 @@ NAGAR.lesson(13,9,[
 ["h",`How do two teams meet in the middle?`],
 ["d",`They start from both sides, in the dark, a kilometre apart. How can they not miss each other?`],
 ["v",`By surveying. What happens if the direction is wrong by only one minute?`],
-["b",`1000 m × tan(1′) = 0.29 m`],
+["b",`shift = length × tan(error) = 1000 m × tan(1′) = 0.29 m`],
 ["d",`29 cm for a kilometre. So the angles have to be right to a few seconds.`],
 ["v",`You carry the direction in from the outside, with very long sights. If you go down a shaft, hang two heavy weights on wires into it. The line between the two wires is your direction. And the heights come from bench marks on both sides.`],
 ["d",`So Act 2 decides whether they meet at all.`],
@@ -795,7 +833,7 @@ NAGAR.lesson(13,10,[
 ["v",`If the wall runs along the shore, it's called a wharf or a quay. If it sticks out into the water, it's a pier or a jetty. In front of it hang fenders of rubber.`],
 ["d",`Why? The ship comes in very slowly.`],
 ["v",`A ship of 10 000 tonnes that moves 20 cm in a second. How much energy does that have?`],
-["b",`½ × 10 000 000 × 0.2² = 200 000 J`],
+["b",`energy = ½ m v² = ½ × 10 000 000 kg × 0.2² = 200 000 J`],
 ["d",`That's like a car at 70 km/h! And the wall has to take it at every landing.`],
 ["v",`So it needs something that gives.`],
 ["h",`What is a dock?`],
@@ -832,15 +870,15 @@ NAGAR.lesson(13,11,[
 ["v",`The makers give a length for the best conditions: at sea level, at 15 °C, on level ground, without wind. Say it's 2000 m. Now make it longer, step by step. First for the height: 7 % for every 300 m.`],
 ["b",`extra = length × 0.07 × height/300 = 2000 × 0.07 × 270/300 = 126 → 2126 m`],
 ["v",`Then for the heat. Take the hottest month. The average is 31 °C, and the average of the daily highest is 46.`],
-["b",`31 + (46 − 31)/3 = 36 °C`],
+["b",`planning temperature = T_a + (T_m − T_a)/3 = 31 + (46 − 31)/3 = 36 °C`],
 ["d",`Why not the 46?`],
 ["v",`At the very hottest hour you could simply wait. 36 is a fair value for planning. Now compare it with what's normal at this height.`],
-["b",`normal: 15 − 0.0065 × 270 = 13.2 °C
+["b",`normal: 15 °C at sea level, 0.0065 less for each metre: 15 − 0.0065 × 270 = 13.2 °C
 difference: 22.8 °C → 22.8 % more`],
-["b",`2126 × 1.228 = 2610 m`],
+["b",`1 % more for each degree: 2126 × 1.228 = 2610 m`],
 ["d",`The heat does much more than the height! So on a winter morning at 13 °C, 2126 m are nearly enough, and at noon in May 2610 are needed. The old men were right!`],
 ["v",`Old men often are, if you ask for the reason. Last, the slope. For each per cent, add 20 %. Here it's a quarter of a per cent.`],
-["b",`2610 × 1.05 = 2740 m`],
+["b",`¼ × 20 % = 5 % more: 2610 × 1.05 = 2740 m`],
 ["v",`How do you get this quarter of a per cent? Not from the steepest piece. Take the highest point minus the lowest, and divide by the length.`],
 ["b",`pieces of 200, 400, 600, 400, 400 m with +1, −1, +0.8, +0.2, −0.5 %: heights 2, −2, 2.8, 3.6, 1.6: (3.6 + 2)/2000 = 0.28 %`],
 ["v",`And height and heat together shouldn't add more than 35 %. Here it's 30.5. If it's more, test it with a model.`],
@@ -854,18 +892,20 @@ runway = TOD − clearway`],
 ["b",`an engine fails, and the plane goes on: TOD = D₃₅
 clearway at most 0.5 (TOD − LOD)`],
 ["v",`LOD is where it lifts off, and D₃₅ is where it's 35 feet high, 10.5 m. If the engine fails early, below the critical speed, the pilot brakes. Then there must be room to stop. The end piece for that is the stopway.`],
-["b",`from class: stops in 1524 m: 2540 m`],
-["b",`D₃₅ = 2438, LOD = 2134: TOD = 2804, clearway 175: 2629 m`],
-["b",`engine fails, D₃₅ = 2774, LOD = 2500: clearway 137: 2637 m`],
+["b",`from class: stops in 1524 m: 1524/0.6 = 2540 m, the 0.6 keeps 40 % in reserve`],
+["b",`D₃₅ = 2438, LOD = 2134: TOD = 1.15 × 2438 = 2804, clearway 0.5 × (2804 − 1.15 × 2134) = 175
+runway 2804 − 175 = 2629 m`],
+["b",`engine fails, D₃₅ = 2774, LOD = 2500: clearway 0.5 × (2774 − 2500) = 137
+runway 2774 − 137 = 2637 m`],
 ["v",`So 2637 m of runway. The clearway has to suit every case, so it's 137 m.`],
-["g",FIG.runway,`The runway gets longer with height, heat and slope.`],
+["g",FIG.runway,`Runway length correction graph. The runway gets longer with height, heat and slope.`],
 ["h",`Which way should it point?`],
 ["d",`It lies from north to south. Does that matter?`],
 ["v",`In which direction would you fly a kite?`],
 ["d",`Against the wind! Then it rises by itself.`],
 ["v",`A plane is the same. With 10 m/s from the front, it already has that much before it starts to roll. But from the side, the wind pushes it off the strip.`],
 ["v",`So people note the wind for at least five years, direction and strength, and draw it like a flower.`],
-["g",FIG.windrose,`A wind rose. The longer an arm, the more often the wind comes from there.`],
+["g",FIG.windrose,`Wind rose diagram. A wind rose. The longer an arm, the more often the wind comes from there.`],
 ["d",`Here it nearly always comes from the west. And the strip goes from north to south. So they built it exactly across the wind!`],
 ["s",`takeoff`,`Choose the heat and the wind for a take-off. Then try to land with wind from the side.`],
 ["y",`t9KVlmqqbBA`,`How pilots land when the wind comes from the side (6 minutes).`],
@@ -877,7 +917,7 @@ clearway at most 0.5 (TOD − LOD)`],
 ["d",`And beside the strip?`],
 ["v",`A second road for planes, so that one that has landed leaves quickly. It's called a taxiway. A place where they stand. And lights, so that a pilot can find the strip in the rain. The number painted at its end is its direction, divided by ten. 27 means 270°, so you fly towards the west.`],
 ["b",`its bend: R = V²/(125 f), f = 0.13
-55 km/h: 186 m`],
+55 km/h: 55²/(125 × 0.13) = 186 m`],
 ["b",`for the long body (R. Horonjeff): R = 0.388 W²/(T/2 − S)
 S = 6 + half the distance of the main wheels`],
 ["b",`W = 26 m between front and main wheels, T = 22.5 m wide, S = 9 m: 0.388 × 676/2.25 = 117 m`],

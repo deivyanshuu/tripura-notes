@@ -7,7 +7,7 @@ NAGAR.lesson(16,1,[
 ["d",`So that I know how much water lies on the hills and will come down to us.`],
 ["h",`Hour 3: how high will it get?`],
 ["d",`With the unit hydrograph I can turn the rain into a flow. It'll be 2800 m³/s, up at the dam. And we planned for 2455.`],
-["b",`K = (2800 − 1200)/400 = 4.0 → about once in 300 years`],
+["b",`K = (flood − average)/σ = (2800 − 1200)/400 = 4.0 → about once in 300 years`],
 ["v",`And what does that mean for tonight?`],
 ["d",`Nothing that helps me. It's here. But the low colony must be empty before it gets dark. I've already sent the message.`],
 ["h",`Hour 6: what does the dam do?`],
@@ -19,7 +19,8 @@ NAGAR.lesson(16,1,[
 ["v",`It lay down in the fields and got tired. And you've won half a day.`],
 ["h",`Hour 9: does the bridge stand?`],
 ["d",`The water is digging around the piers. I can't see it, but I've calculated it. To be safe I did so without the fields, with the full 2800.`],
-["b",`depth = 2 × 0.473 × ∛2800 = 13.3 m below the water level`],
+["b",`Lacey, twice as deep at a pier: depth = 2 × 0.473 × (Q/f)^(1/3), f = 1
+2 × 0.473 × ∛2800 = 13.3 m below the water level`],
 ["v",`And how deep do your foundations go?`],
 ["d",`Deeper than that, by the length they need to hold on. The old jetty would be standing in the air now.`],
 ["h",`Hour 12: do the banks hold?`],
@@ -47,7 +48,8 @@ NAGAR.lesson(16,1,[
 ["n",`The boy shakes his head.`],
 ["n",`Deivyanshuu sits down on the steps and says nothing for a while.`],
 ["d",`That was mine. The others wanted it larger. I said that for such a small lane, a 25-year flood is enough. It saved 80 000 rupees. I even calculated the risk.`],
-["b",`1 − 0.96¹⁰ = 33.5 % in ten years
+["b",`risk = 1 − (1 − 1/T)ⁿ
+T = 25: 1 − 0.96¹⁰ = 33.5 % in ten years
 with a 100-year flood: 1 − 0.99¹⁰ = 9.6 %`],
 ["g",FIG.risk16,`Hydrologic risk curve. How likely it is that the design flood is exceeded at least once.`],
 ["d",`One in three. I'd written it down and I didn't see it. Children walk there every morning.`],

@@ -1,4 +1,4 @@
-/* Act 14 · Making it happen · chapters 14.1–14.6
+/* Act 14: Making it happen: chapters 14.1–14.6
    Numbers: _build/curriculum/qa/act14_checks.py; QA: _build/curriculum/qa/act14.md */
 NAGAR.add(14,{
 prologue:`<p>Good design is not enough. Tripura's half-built community hall stood for years: started without a plan, stalled when money ran out, padded with false extras, built with unchecked concrete, and closed after a worker fell from a rotten scaffold. Every engineering failure in this town had a management failure beside it.</p>
@@ -8,7 +8,7 @@ prologue:`<p>Good design is not enough. Tripura's half-built community hall stoo
 
 NAGAR.q(14,{
 t:"Why did the hall's site become a muddle?",short:"Construction planning and site organisation",
-sub:"Project life cycle · feasibility · planning tools: bar charts, milestones and their limits · work breakdown structure · site investigation for construction · site layout and temporary works",
+sub:"Project life cycle; feasibility; planning tools: bar charts, milestones and their limits; work breakdown structure; site investigation for construction; site layout and temporary works",
 builds:`<a href="#act3-q9">3.9 Soil exploration</a>`,leads:`<a href="#act14-q2">14.2 Networks</a>`,
 walk:{place:"The community hall site",sk:"scaffold",why:["poor planning"],sees:"At the hall site, cement bags lie in the rain beside the gate, the sand heap blocks the access road, the mixer stands far from the water tank, and the excavated soil was dumped exactly where the next footing must go."},
 talk:[
@@ -41,13 +41,13 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Site layout planning improves productivity and safety. Reason (R): It minimises material handling and conflicts between movements.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Flow."}],
 remember:["Life cycle: feasibility → design → procurement → construction → handover.","WBS → work packages.","Bar chart: no dependencies; networks show logic.","Milestones; line of balance.","Design temporary works; plan the site layout."],
 formulas:[],
-sources:["PW · CPM · Project Management (class notes, DPP); Project Management (GS)"]
+sources:["PW; CPM; Project Management (class notes, DPP); Project Management (GS)"]
 });
 
 NAGAR.q(14,{
 t:"Which work decides when the hall is finished?",short:"Networks: CPM and PERT",
-sub:"Activities, events, dummies · network rules · activity-on-arrow and activity-on-node · CPM: earliest and latest times, critical path, floats · PERT: three time estimates, variance, probability of completion",
-builds:`<a href="#act14-q1">14.1</a> · 15.4 Probability`,leads:`<a href="#act14-q3">14.3 Crashing</a>`,
+sub:"Activities, events, dummies; network rules; activity-on-arrow and activity-on-node; CPM: earliest and latest times, critical path, floats; PERT: three time estimates, variance, probability of completion",
+builds:`<a href="#act14-q1">14.1</a>, 15.4 Probability`,leads:`<a href="#act14-q3">14.3 Crashing</a>`,
 walk:{place:"The stalled hall",sk:"hospital",why:["poor planning"],sees:"The hall's walls stand without a roof. The roofing team waited months for the columns; the columns waited for steel that nobody ordered in time; meanwhile the painters came and went twice."},
 talk:[
 ["n","The roofless hall; a painter's ladder leans against bare brick."],
@@ -69,7 +69,7 @@ theory:`<h4>Networks</h4>
 <p class="trap"><b>Exam traps.</b> Free float ≤ total float. Variances add, not standard deviations. CPM is deterministic and activity-oriented; PERT probabilistic and event-oriented.</p>`,
 sim:{name:"network",title:"find the critical path",cap:"Six-activity network for the hall (A foundations, B columns, C walls, D roof, E plastering, F finishing). Change durations and watch the critical path and floats shift."},
 solved:[
-{t:"The hall's network",level:"main",given:"A 4 (start); B 6 after A; C 3 after A; D 5 after B and C; E 2 after C; F 3 after D and E (weeks).",req:"Duration, critical path, floats of C and E.",assume:"CPM.",eq:"Forward and backward passes",rows:[["EF: A, B, C","4; 10; 7",""],["EF: D, E, F","15; 9; 18","project 18 weeks"],["Critical path","A–B–D–F","TF = 0"],["C","LS 7 − ES 4","TF 3, FF 0"],["E","LS 13 − ES 7","TF 6, FF 6, IF 3"]],answer:"18 weeks along A–B–D–F; C has 3 weeks of total float but no free float; E has 6 weeks free.",meaning:"The column steel (B) was critical; the painters (off the path) could have waited.",mistakes:"Taking free float as total float."},
+{t:"The hall's network",level:"main",given:"A 4 (start); B 6 after A; C 3 after A; D 5 after B and C; E 2 after C; F 3 after D and E (weeks).",req:"Duration, critical path, floats of C and E.",assume:"CPM.",eq:"forwards: earliest start = largest earliest finish before it<br>backwards: latest finish = smallest latest start after it<br>total float = latest start − earliest start",rows:[["EF: A, B, C","4; 10; 7",""],["EF: D, E, F","15; 9; 18","project 18 weeks"],["Critical path","A–B–D–F","TF = 0"],["C","LS 7 − ES 4","TF 3, FF 0"],["E","LS 13 − ES 7","TF 6, FF 6, IF 3"]],answer:"18 weeks along A–B–D–F; C has 3 weeks of total float but no free float; E has 6 weeks free.",meaning:"The column steel (B) was critical; the painters (off the path) could have waited.",mistakes:"Taking free float as total float."},
 {t:"Will the hall be ready in 20 weeks? (PERT)",level:"main",given:"Critical activities (t<sub>o</sub>, t<sub>m</sub>, t<sub>p</sub>): A (2, 4, 6), B (4, 6, 8), D (3, 5, 7), F (2, 3, 4).",req:"Expected duration, σ, probability of finishing in 20 weeks.",assume:"Normal approximation.",eq:"Z = (T<sub>s</sub> − T<sub>e</sub>)/σ",rows:[["T<sub>e</sub>","4 + 6 + 5 + 3","18 weeks"],["σ²","0.444 + 0.444 + 0.444 + 0.111","1.444"],["σ","","1.20 weeks"],["Z","2/1.20","1.66"],["P","Φ(1.66)","95 %"]],answer:"About a 95 % chance of finishing in 20 weeks.",meaning:"A schedule without a probability is a wish.",mistakes:"Adding σ instead of σ²."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Network schedules updated weekly; procurement of long-lead items (steel, lifts) planned as critical activities; float owned by the project, not spent casually.</p>
@@ -83,14 +83,14 @@ practice:[
 {level:"pre",q:"Variance of an activity with t<sub>o</sub> = 4, t<sub>p</sub> = 10:",o:["1","2","1.5","6"],a:0,w:"(6/6)²."},
 {level:"pre",q:"Free float of an activity is:",o:["LS − ES","min ES(successors) − EF","LF − EF − TF","Always zero"],a:1,w:"Delay without affecting successors."},
 {level:"main",ar:true,q:"Assertion (A): PERT is suited to research and development projects. Reason (R): Their activity durations are uncertain and better described probabilistically.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Originated for Polaris."}],
-remember:["ES/EF forward; LS/LF backward.","TF = LS − ES; FF = min ES(succ) − EF; IF = min ES(succ) − max LF(pred) − t.","te = (to + 4tm + tp)/6; σ² = ((tp − to)/6)².","Add variances along the path; Z = (Ts − Te)/σ.","CPM deterministic, activity; PERT probabilistic, event."],
-formulas:[["PERT time","te = (to + 4tm + tp)/6"],["Variance","σ² = ((tp − to)/6)²"],["Probability","Z = (Ts − Te)/σ"],["Total float","TF = LS − ES"]],
-sources:["PW · CPM · Fundamentals of Network, CPM, PERT (class notes, DPP)","Numbers in qa/act14_checks.py"]
+remember:["ES/EF forward; LS/LF backward.","TF = LS − ES; FF = min ES(succ) − EF; IF = min ES(succ) − max LF(pred) − t.","t_e = (t_o + 4 t_m + t_p)/6; σ² = ((t_p − t_o)/6)².","Add variances along the path; Z = (T_s − T_e)/σ.","CPM deterministic, activity; PERT probabilistic, event."],
+formulas:[["PERT time","t_e = (t_o + 4 t_m + t_p)/6"],["Variance","σ² = ((t_p − t_o)/6)²"],["Probability","Z = (T_s − T_e)/σ"],["Total float","TF = LS − ES"]],
+sources:["PW; CPM; Fundamentals of Network, CPM, PERT (class notes, DPP)","Numbers in qa/act14_checks.py"]
 });
 
 NAGAR.q(14,{
 t:"Can the hall be finished sooner, and at what price?",short:"Crashing, resources and updating",
-sub:"Direct and indirect costs · cost slope · crashing to the optimum duration · resource allocation, smoothing and levelling · updating · line of balance · software",
+sub:"Direct and indirect costs; cost slope; crashing to the optimum duration; resource allocation, smoothing and levelling; updating; line of balance; software",
 builds:`<a href="#act14-q2">14.2</a>`,leads:`<a href="#act14-q4">14.4 Equipment</a>`,
 walk:{place:"The hall site, monsoon approaching",sk:"crane",why:["poor planning","climate change"],sees:"With the monsoon weeks away, the hall's roof must be cast early or the walls will be soaked for months. Someone proposes overtime on every activity; the budget would not survive it."},
 talk:[
@@ -123,14 +123,14 @@ practice:[
 {level:"pre",q:"Resource smoothing:",o:["May extend duration","Keeps project duration and uses float","Ignores resources","Crashes activities"],a:1,w:"Within float."},
 {level:"pre",q:"The optimum project duration minimises:",o:["Direct cost","Indirect cost","Total cost","Resources"],a:2,w:"Sum of both."},
 {level:"main",ar:true,q:"Assertion (A): Crashing a non-critical activity does not shorten the project. Reason (R): The project duration is set by the critical path.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Basic logic."}],
-remember:["Total cost = direct + indirect; optimum at minimum.","Cost slope = (Cc − Cn)/(Tn − Tc).","Crash least-slope critical activity first.","Smoothing (duration fixed) vs levelling (may extend).","Update with actuals."],
-formulas:[["Cost slope","(Cc − Cn)/(Tn − Tc)"]],
-sources:["PW · CPM · Crashing, Updating and Resource Allocation (class notes); Crashing DPP Q5 (typed key)","Numbers in qa/act14_checks.py"]
+remember:["Total cost = direct + indirect; optimum at minimum.","Cost slope = (C_c − C_n)/(T_n − T_c).","Crash least-slope critical activity first.","Smoothing (duration fixed) vs levelling (may extend).","Update with actuals."],
+formulas:[["Cost slope","(C_c − C_n)/(T_n − T_c)"]],
+sources:["PW; CPM; Crashing, Updating and Resource Allocation (class notes); Crashing DPP Q5 (typed key)","Numbers in qa/act14_checks.py"]
 });
 
 NAGAR.q(14,{
 t:"Why did the hired machines stand idle?",short:"Construction equipment",
-sub:"Earthmoving (dozers, scrapers, excavators, loaders), hauling, hoisting, compacting and concreting equipment · selection · output and productivity · owning and operating costs · buy or hire",
+sub:"Earthmoving (dozers, scrapers, excavators, loaders), hauling, hoisting, compacting and concreting equipment; selection; output and productivity; owning and operating costs; buy or hire",
 builds:`<a href="#act14-q3">14.3</a>`,leads:`<a href="#act14-q8">14.8 Economy</a>`,
 walk:{place:"The link-road earthworks",sk:"lorry",why:["poor planning","corruption"],sees:"On the link-road earthworks, two hired excavators idle while a single tipper shuttles; the hire bill runs by the hour. Nobody matched the number of trucks to the excavators' output."},
 talk:[
@@ -165,12 +165,12 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): An unbalanced fleet raises the cost per cubic metre of earthwork. Reason (R): Expensive machines wait idle for others.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Match outputs."}],
 remember:["Output = q × 3600/t × E.","Trucks per loader = truck cycle/loading time.","Rollers: sheepsfoot (clay), vibratory (sand).","Owning vs operating costs.","Buy when utilisation is high."],
 formulas:[["Output","q × 3600/t × E"]],
-sources:["PW · CPM · Engineering Equipment (class notes; productivity and costs thin)","Numbers in qa/act14_checks.py"]
+sources:["PW; CPM; Engineering Equipment (class notes; productivity and costs thin)","Numbers in qa/act14_checks.py"]
 });
 
 NAGAR.q(14,{
 t:"Why did the hall's bill not match the building?",short:"Estimation and analysis of rates",
-sub:"Types of estimates · methods of measurement · quantities of earthwork, masonry, concrete, steel (bar bending schedule), finishes · analysis of rates · schedules of rates · valuation",
+sub:"Types of estimates; methods of measurement; quantities of earthwork, masonry, concrete, steel (bar bending schedule), finishes; analysis of rates; schedules of rates; valuation",
 builds:`<a href="#act2-q4">2.4 Areas, volumes</a>`,leads:`<a href="#act14-q6">14.6 Contracts</a>`,
 walk:{place:"The municipal office",sk:"register",why:["corruption"],sees:"In the municipal office, the hall's measurement book lists more brickwork than the walls contain and steel quantities that no bar bending schedule supports. Nobody measured independently."},
 talk:[
@@ -189,7 +189,7 @@ theory:`<h4>Types of estimates</h4>
 <p>Rate per unit = materials (with wastage) + labour + equipment + water and sundries + overheads and contractor's profit (a percentage, as set by the department's schedule). Schedule of rates (state or CPWD) gives standard rates. Valuation: present value of a property, depreciation (14.8), scrap and salvage values (concepts).</p>
 <p class="trap"><b>Exam traps.</b> Plinth area estimate uses built-up area; cube rate uses volume. Steel weight d²/162 kg/m.</p>`,
 solved:[
-{t:"Checking one wall and the steel",level:"main",given:"(a) A wall 10 m long, 3 m high, 230 mm thick. (b) 16 mm bars. (c) Plinth area 200 m² at Rs 25 000/m².",req:"(a) Brickwork volume and bricks (about 500 bricks per m³ with mortar, a common rule of thumb); (b) weight per metre; (c) preliminary estimate.",assume:"No openings.",eq:"V = L × H × t; w = d²/162",rows:[["(a) volume","10 × 3 × 0.23","6.9 m³"],["(a) bricks","6.9 × 500","about 3450"],["(b)","16²/162","1.58 kg/m"],["(c)","200 × 25 000","Rs 50 lakh"]],answer:"6.9 m³ and about 3450 bricks; 1.58 kg/m; Rs 50 lakh preliminary.",meaning:"Measure each wall like this and the inflated book falls apart.",mistakes:"Not deducting openings in real walls."}],
+{t:"Checking one wall and the steel",level:"main",given:"(a) A wall 10 m long, 3 m high, 230 mm thick. (b) 16 mm bars. (c) Plinth area 200 m² at Rs 25 000/m².",req:"(a) Brickwork volume and bricks (about 500 bricks per m³ with mortar, a common rule of thumb); (b) weight per metre; (c) preliminary estimate.",assume:"No openings.",eq:"V = L × H × t<br>w = d²/162",rows:[["(a) volume","10 × 3 × 0.23","6.9 m³"],["(a) bricks","6.9 × 500","about 3450"],["(b)","16²/162","1.58 kg/m"],["(c)","200 × 25 000","Rs 50 lakh"]],answer:"6.9 m³ and about 3450 bricks; 1.58 kg/m; Rs 50 lakh preliminary.",meaning:"Measure each wall like this and the inflated book falls apart.",mistakes:"Not deducting openings in real walls."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Independent check measurement; bar bending schedules approved before cutting; rates analysed from current market data and the schedule of rates.</p>
 <p><span class="tag acad">Academic simplification</span>No PW source covers estimation; this chapter follows standard practice and the companion guide's measurement principles.</p></div>`,
@@ -209,7 +209,7 @@ sources:["No PW source; companion guide (estimation) principles","Numbers in qa/
 
 NAGAR.q(14,{
 t:"How did the lowest bid become the most expensive hall?",short:"Tendering and contract management",
-sub:"Tender process · e-tendering · types of contracts: lump sum, item rate, percentage, cost-plus, EPC, BOT and PPP · conditions, variations, claims, disputes, arbitration · measurement and billing",
+sub:"Tender process; e-tendering; types of contracts: lump sum, item rate, percentage, cost-plus, EPC, BOT and PPP; conditions, variations, claims, disputes, arbitration; measurement and billing",
 builds:`<a href="#act14-q5">14.5</a>`,leads:`<a href="#act14-q7">14.7 Quality</a>`,
 walk:{place:"The municipal office, contract file",sk:"boundary",why:["corruption"],sees:"The hall's contract file shows the lowest bid, then a stack of variation orders and claims for 'extra' items that were in the original drawings. The final bill was nearly double the bid."},
 talk:[

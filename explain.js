@@ -14,12 +14,12 @@ const pretty=k=>{const i=k.indexOf("_");return i<0||/[/(]/.test(k)?esc(k):esc(k.
 const UNIT="(?:mm|cm|km|m|kN|MN|N|kPa|MPa|GPa|Pa|kg|g|mg|ML|L|s|h|min|t|kW|MW|MWh|W|V|Hz|rad|dB|J|kJ|ha|lakh|bars?|days?|years?|weeks?)";
 const MASK=new RegExp("([\\d½⅓⅔¼¾%⁰¹²³⁴⁵⁶⁷⁸⁹][ \u00a0]?)"+UNIT+"(?:[²³⁴]?[·/]"+UNIT+")*(?![\\p{L}₀-₉_])","gu");
 const RUN=/(?!ⁿ)[\p{L}](?:(?!ⁿ)[\p{L}\p{M}′₀-₉0-9_])*(?:,(?:lim|max|min|safe)\b)?/gu;
-const WORD=new Set("at of to in is up so by on or as no be an if and the for per sin cos tan log ln exp min max atan dx dy dz dA dV dM dt".split(" "));
+const WORD=new Set("at of to in is up so by on or as no be an if and the for per sin cos tan log ln exp min max atan dx dy dz dA dV dM dt dp du dh dE dL dv".split(" "));
 function lookup(T,r){return T[r]||TAB["*"][r]||null}
 function split(T,run){/* "wL" → w, L: longest known pieces that cover the whole run */
  const c=canon(run);if(lookup(T,c))return[[0,run.length,lookup(T,c)]];
  if(WORD.has(run)||/^[a-z]{3,}$/.test(run)||/^[A-Z][a-z]{2,}/.test(run)||run.length>14)return null;
- const go=i=>{if(i>=run.length)return[];for(let j=run.length;j>i;j--){if(/[\p{M}′₀-₉0-9_]/u.test(run[j]||""))continue;const s=run.slice(i,j)==="π"||lookup(T,canon(run.slice(i,j)));if(s===true){const rest=go(j);if(rest)return rest}else if(s){const rest=go(j);if(rest)return[[i,j,s],...rest]}}return null};
+ const go=i=>{if(i>=run.length)return[];for(let j=run.length;j>i;j--){if(/[\p{M}′₀-₉0-9_]/u.test(run[j]||""))continue;if(run[j-1]==="_")continue;const s=run.slice(i,j)==="π"||lookup(T,canon(run.slice(i,j)));if(s===true){const rest=go(j);if(rest)return rest}else if(s){const rest=go(j);if(rest)return[[i,j,s],...rest]}}return null};
  return go(0);
 }
 function find(k,text){
@@ -41,13 +41,22 @@ function symbols(note,k){
   (bl.length?bl:[el]).forEach(e=>{/* a box may have several lines */
    const text=wrap?e.textContent:e.innerText,{hits}=find(k,text);
    hits.forEach(h=>{if(!seen.has(h[2].k)){seen.add(h[2].k);fresh.push(h[2])}});
-   if(wrap&&e.children.length===0){let out="",i=0;hits.forEach(([a,b,s])=>{if(a<i)return;const raw=text.slice(a,b),u=s.k.indexOf("_"),sub=u>0&&raw===s.k.replace("_","");out+=esc(text.slice(i,a))+`<span class="sy" title="${esc(s.m)}">${sub?pretty(s.k):esc(raw)}</span>`;i=b});e.innerHTML=out+esc(text.slice(i))}
+   if(wrap&&e.children.length===0){let out="",i=0;hits.forEach(([a,b,s])=>{if(a<i)return;const raw=text.slice(a,b),u=s.k.indexOf("_"),sub=u>0&&raw===s.k.replace("_","");out+=esc(text.slice(i,a))+`<span class="sy" title="${esc(s.m)}">${sub?pretty(s.k):esc(raw)}</span>`;i=b});e.innerHTML=(out+esc(text.slice(i))).replace(RAISE,"<sup>$1$2</sup>").replace(/\^(<span[^>]*>(?:[^<]|<sub>[^<]*<\/sub>)*<\/span>)/g,"<sup>$1</sup>")}
   });
   if(fresh.length){el.classList.add("haswhere");el.insertAdjacentHTML("afterend",where(fresh))}
  })};
  block(note.querySelectorAll(".lesson .board"),true);
  block([...note.querySelectorAll(".part .eq:not([data-own])")],false);
 }
+/* a typed formula such as cNcsc becomes c N(c) s(c) with real subscripts, using the chapter's own list of symbols */
+const RAISE=/\^\(((?:[^()]|\([^()]*\))*)\)|\^([−-]?[\d.]+(?:\/\d+)?|½|[\p{L}](?:_\w+|<sub>[^<]*<\/sub>)?)/gu;
+N.nice=(k,t)=>{if(/<\/?[a-z]/.test(t))return t;
+ const one=t=>{const {hits}=find(k,t);let out="",i=0,end=-1;
+  hits.forEach(([a,b,s])=>{if(a<i||t[b-1]==="_"||t[b]==="_")return;if(a>i)out+=esc(t.slice(i,a));const c=t[a-1]||"";if(a===end||/[)\]]/.test(c)||/\d/.test(c)&&!/\^[\d./]*$/.test(t.slice(0,a)))out+="\u2009";out+=pretty(s.k);i=end=b});
+  return(out+esc(t.slice(i))).replace(RAISE,"<sup>$1$2</sup>")};
+ t=t.replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&");
+ const p=t.split(/; |, (?=[\p{L}Σ][^ ,=]{0,8} = )/u);return(p.length>1&&p.filter(x=>/[=≤≥≈]/.test(x)).length>1?p:[t]).map(one).join("<br>")};
+N.niceMiss=()=>{const out={};for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),m=new Set();[...(q.formulas||[]).map(f=>f[1]),...(q.remember||[])].filter(t=>!/</.test(t)).forEach(t=>find(k,t).miss.forEach(x=>m.add(x)));if(m.size)out[k]=[...m]});return out};
 /* for checking: formulas whose letters nobody has explained */
 N.unexplained=()=>{const out={};for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),d=document.createElement("div");d.innerHTML=q.theory||"";const t=[...(N.lessons[k]||[]).filter(l=>l[0]==="b").map(l=>l[1]),...[...d.querySelectorAll(".eq")].map(e=>e.innerHTML.replace(/<\/(div|span)>|<br>/g," ").replace(/<[^>]+>/g,""))];const m=new Set(t.flatMap(x=>find(k,x).miss));if(m.size)out[k]=[...m]});return out};
 
@@ -86,7 +95,7 @@ N.explainOff=off;
 /* x_u, x_{n+1}, h^0.75 and the usual short names (fck, xu, Ast) become proper sub- and superscripts, also inside drawings */
 const SHORT="fck fcr fcd fsc fst fyw fy fu xu,max xu,lim xu Ast,lim Ast,min Ast Asc Asv Mu,lim Mu Mcr Vus Vu Puz Pu Tu wu Ec Es Df bf bw yf Ld Zp Ze Mp Tdg Tdn Tdb Nq Nc Nγ sc sq sγ dq dγ τc,max τc τv τbd γm γf σcbc σst σct σcc emin",
  PAT=new RegExp("(?<![\\p{L}_.])([\\p{L}Σ√]{1,3}′?)_(?!checks)(\\{[^{}]{1,8}\\}|[\\p{L}\\d]+(?:,(?:max|min|lim|safe))?)|(\\p{L})\\^(\\d+(?:\\.\\d+)?)|(?<![\\p{L}_])("+SHORT.split(" ").map(x=>x.replace(".","\\.")).join("|")+")(?![\\p{L}\\d_])","gu"),
- SKIP="sub,sup,tspan,.where dt,script,style,textarea,input,select,[contenteditable],.gl,#gltip",SVGNS="http://www.w3.org/2000/svg";
+ SKIP="sub,tspan,.where dt,script,style,textarea,input,select,[contenteditable],.gl,#gltip",SVGNS="http://www.w3.org/2000/svg";
 N.subs=root=>{if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=w.nextNode()){PAT.lastIndex=0;if(PAT.test(n.data)&&!n.parentElement.closest(SKIP))ns.push(n)}
  PAT.lastIndex=0;ns.forEach(n=>{const s=n.data,svg=n.parentElement.namespaceURI===SVGNS,f=document.createDocumentFragment();let last=0;
   const small=(t,up)=>{if(!svg){const e=document.createElement(up?"sup":"sub");e.textContent=t;f.append(e);return}
@@ -101,6 +110,9 @@ N.vars=root=>{const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[]
   for(const m of s.matchAll(EX))for(let i=m.index;i<m.index+m[0].length;i++){if(s[i]!=="x")continue;let j=i+1;while(/\p{M}/u.test(s[j]||""))j++;
    const e=svg?document.createElementNS(SVGNS,"tspan"):document.createElement("i");e.setAttribute("class","vx");e.textContent=s.slice(i,j);f.append(s.slice(last,i),e);last=j}
   f.append(s.slice(last));n.replaceWith(f)})};
-const subsOnly=N.subs;N.subs=root=>{if(!root)return;subsOnly(root);N.vars(root)};
+/* a^(…) and a^2.5 are raised wherever they stand in the text */
+const raise=root=>{const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=w.nextNode()){RAISE.lastIndex=0;if(RAISE.test(n.data)&&n.parentElement.namespaceURI!==SVGNS&&!n.parentElement.closest(SKIP+",sup"))ns.push(n)}
+ ns.forEach(n=>{const f=document.createDocumentFragment(),s=n.data;let last=0;for(const m of s.matchAll(RAISE)){f.append(s.slice(last,m.index));last=m.index+m[0].length;const e=document.createElement("sup");e.textContent=m[1]??m[2];f.append(e)}f.append(s.slice(last));n.replaceWith(f)})};
+const subsOnly=N.subs;N.subs=root=>{if(!root)return;raise(root);subsOnly(root);N.vars(root)};
 N.subsLive=root=>{N.subs(root);root.querySelectorAll(".sim").forEach(el=>new MutationObserver(()=>N.subs(el)).observe(el,{childList:true,subtree:true}))};
 })();
