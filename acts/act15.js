@@ -93,7 +93,7 @@ sources:["PW · ICT (practice sheet, class notes); scheme details dated"]
 NAGAR.q(15,{
 t:"What is happening beyond Tripura?",short:"Current issues of national and international importance",
 sub:"Social, economic and industrial development · infrastructure programmes · environment, energy and climate reports · science and technology · how to study and verify current affairs",
-builds:`<a href="#act12-q11">12.11 Climate</a> · <a href="#act13-q1">13.1 Road programmes</a>`,leads:`Finale`,
+builds:`<a href="#act12-q11">12.11 Climate</a> · <a href="#act13-q1">13.1 Road programmes</a>`,leads:`<a href="#act15-q10">15.10 Current affairs, cards</a>`,
 walk:{place:"The reading room at the ghat",sk:"ghat",why:["poor planning"],sees:"In the little reading room at the ghat, newspapers lie unread in a pile. The town once lost a grant because nobody knew a national scheme had opened for exactly its kind of drainage project."},
 talk:[
 ["n","A pile of newspapers, yellowing."],
@@ -327,7 +327,7 @@ sources:["PW · General Aptitude, analytical and spatial (class notes, DPP)","Pi
 NAGAR.q(15,{
 t:"Which word belongs here?",short:"English",
 sub:"Parts of speech · one or many · pronouns, comparisons, adverbs, prepositions · conditionals · word list · reading comprehension, sentence order, gaps",
-builds:`<a href="#act15-q8">15.8 Order, cubes, pictures</a>`,leads:`Finale`,
+builds:`<a href="#act15-q8">15.8 Order, cubes, pictures</a>`,leads:`<a href="#act15-q10">15.10 What changed in the world</a>`,
 walk:{place:"The office of the town newspaper",plain:true,why:["poor planning"],sees:"The front page about the new bridge hangs on the wall to dry. Five mistakes are in it. Tomorrow three thousand people will read it."},
 theory:`<p>This part is for looking things up. Some school rules are stricter than today's usage. In the exam follow the rule.</p>
 <h4>Agreement</h4>
@@ -358,7 +358,46 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): In a reading question, a statement that's true in the world can still be the wrong answer. Reason (R): Only what follows from the given text is asked for.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"That's what \"can be inferred from the passage\" means."}],
 remember:["Cover what stands between subject and verb.","Only: right before its word.","No will or would after if.","Senior to, prefer to.","No sooner ... than, hardly ... when.","Ten words a day, each in a sentence of your own."],
 formulas:[],
+relief:"The front page has five red hooks and no mistakes. In the morning it hangs at every corner, and an old man reads it aloud to the others.",
+sources:["PW · Verbal Aptitude (class notes, DPP)"]
+});
+
+NAGAR.q(15,{
+t:"What's in the eight boxes?",short:"Current affairs, cards",
+sub:"Nature and climate reports · government programmes by ministry · constitution and law · clubs of countries, treaties, places · space · science and prizes · protected names",
+builds:`<a href="#act15-q3">15.3 Current issues</a>, <a href="#act12-q12">12.12 Living things, conventions, clean energy</a>`,leads:`Finale`,
+walk:{place:"The reading room at the ghat",sk:"school",plain:true,why:["poor planning"],sees:"Eight shoeboxes stand on the table, full of cards. Two years ago money for the drains was lost here because nobody read the newspaper. Now every programme has its card, and on each stands a date."},
+theory:`<p>This part is for looking things up. Checked in December 2026. The class notes are from April and May 2025.</p>
+<h4>What has changed since the class</h4>
+<ul class="plain"><li>Rural work: since 1 July 2026 VB-G RAM G with 125 days instead of MGNREGA with 100.</li>
+<li>Ramsar sites: 89 → 103. Climate performance: rank 10 → 28. Air: 5th → 6th worst, worst city Byrnihat → Loni.</li>
+<li>OPEC: 12 → 11 members (UAE left on 1 May 2026). BRICS: Indonesia joined in January 2025.</li>
+<li>Smart Cities Mission: closed on 31 March 2025. Angel tax: abolished from the financial year 2025-26.</li>
+<li>Chandrayaan-4: 2027 → 2028. NISAR: in space since 30 July 2025.</li>
+<li>Uniform civil code: Uttarakhand in January 2025, Gujarat's law in 2026.</li>
+<li>Chief Justice: the 53rd, Surya Kant, since November 2025.</li>
+<li>Delhi's electric vehicle policy: notified on 1 July 2026, with later dates than the draft.</li></ul>
+<h4>Money words</h4>
+<ul class="plain"><li>Central sector scheme: the centre pays everything. Centrally sponsored: shared, mostly 60 : 40, in the north-east and the hill states 90 : 10.</li>
+<li>1 lakh = 100 000. 1 crore = 10 million = 100 lakh.</li></ul>
+<p class="trap"><b>Exam traps.</b> Squad isn't Quad. The Maitree power station is at Rampal, in the district of Bagerhat. The report years and the years they describe differ by one. NITI Aayog isn't in the Constitution, the Election Commission is.</p>`,
+solved:[
+{t:"Forest and trees in per cent",level:"main",given:"Forest 715 343 km², trees outside the forest 112 014 km². Area of India 3 287 263 km².",req:"Each share, and what's missing to a third",assume:"Forest report 2023",eq:"share = area/3 287 263",rows:[["Forest","715 343/3 287 263","21.76 %"],["Trees outside","112 014/3 287 263","3.41 %"],["Together","827 357/3 287 263","25.17 %"],["Missing to 33 %","(0.33 − 0.2517) × 3 287 263","257 000 km²"]],answer:"25.17 %. About 257 000 km² are missing, more than the whole of Uttar Pradesh.",meaning:"The report also counts tree plantations as forest, so real forest is less.",mistakes:"Calling the 25.17 % forest cover. That's 21.76 %."}],
+apply:`<div class="apply">
+<p><span class="tag rec">Good practice</span>Before you apply for money for a town, look up on the ministry's own page whether the programme is still running, who may apply, and until when.</p>
+<p><span class="tag acad">Academic simplification</span>One line on a card is never the whole programme.</p></div>`,
+code:[],
+stops:`A card doesn't "know" anything. It repeats what somebody wrote on it on a certain day.`,
+practice:[
+{level:"basic",q:"How many days of work a year does the rural employment law guarantee since 1 July 2026?",o:["50","100","125","150"],a:2,w:"VB-G RAM G. Under MGNREGA it was 100."},
+{level:"basic",q:"Which country is in the Quad but not in the Squad?",o:["Japan","India","Australia","USA"],a:1,w:"The Squad has the Philippines instead."},
+{level:"pre",q:"A central sector scheme is paid",o:["by the centre alone","half by the states","by the states alone","by banks"],a:0,w:"PM-KISAN, for example."},
+{level:"pre",q:"How many Ramsar sites did India have in December 2026?",o:["75","89","96","103"],a:3,w:"In February 2025 it was 89."},
+{level:"pre",q:"Which rivers did the treaty of 1960 give to India?",o:["Indus, Jhelum, Chenab","Ravi, Beas, Sutlej","Ganga, Yamuna","Chenab, Ravi"],a:1,w:"The three eastern ones."},
+{level:"main",ar:true,q:"Assertion (A): India's rank in the climate performance index should always be given with its year. Reason (R): The rank is worked out anew every year and fell from 10 to 28 in two editions.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"10th in 2025, 23rd in 2026, 28th in 2027."}],
+remember:["What for, who, since when, for whom, who pays, date.","Central sector: the centre pays all.","Eastern rivers: Ravi, Beas, Sutlej.","Squad = Quad − India + Philippines.","Election Commission: 25 January 1950, Article 324.","Forest 21.76 %, with trees 25.17 %."],
+formulas:[["Share of the country","area/3 287 263 km²"]],
 relief:"The envelope goes back unopened, with a note in the register; permits move online; the reading room is busy in the evenings; the school's exam hall fills with candidates. At dawn, without a word, a young woman with a borrowed textbook sits on the ghat steps beside Deivyanshuu, opens it to Act 1, and begins.",
 blessing:"Sarasvatī, giver of knowledge: what is learned with a clear mind serves well.",
-sources:["PW · Verbal Aptitude (class notes, DPP)"]
+sources:["PW · Annual Current Affairs, lectures 1 to 15, practice sheets 1 and 2","Checked in December 2026: PIB, News on AIR, IQAir, WMO, WHO, UNEP, nobelprize.org, abelprize.no, pmindia.gov.in, Permanent Court of Arbitration, press reports"]
 });
