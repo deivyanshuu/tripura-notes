@@ -161,3 +161,40 @@ relief:"The kiln burns its bricks fully and the salt-free earth is chosen; the g
 blessing:"Agni, who tempers clay and steel: what has passed through the fire well endures.",
 sources:["PW · Mechanical Materials, Electrical Materials (class notes)","Numbers in qa/act4_checks.py"]
 });
+
+NAGAR.q(4,{
+t:"Why did the lamp at the jetty go out?",short:"Wires, insulators, magnets, chips",
+sub:"Conductors, resistivity and temperature · thermoelectric effects · superconductors · dielectrics, polarisation and losses · piezo-, pyro- and ferroelectric materials · magnetic materials, hysteresis, ferrites · semiconductors, doping, Hall effect",
+builds:`<a href="#act4-q9">4.9 Material science</a>`,leads:`<a href="#act5-q1">5.1 Stress and strain</a>`,
+walk:{place:"The jetty after sunset",plain:true,why:["poor engineering"],sees:"A new solar lamp on the jetty has gone dark. In its open box, a copper wire is twisted together with an aluminium one, and the joint has turned to green and white powder in the salt air."},
+theory:`<h4>Conductors</h4>
+<div class="eq">J = σE, σ = ne²τ/m = neμ<br>ρ₂ = ρ₁(1 + αΔT)<br>alloy: ρ = ρ<sub>thermal</sub> + ρ<sub>residual</sub></div>
+<p>Superconductors lose all resistance below T<sub>c</sub> and push the magnetic field out (Meissner effect). H<sub>c</sub> = H<sub>0</sub>[1 − (T/T<sub>c</sub>)²].</p>
+<h4>Dielectrics</h4>
+<div class="eq">D = ε<sub>0</sub>E + P = ε<sub>0</sub>ε<sub>r</sub>E<br>P = ε<sub>0</sub>(ε<sub>r</sub> − 1)E = NαE<br>tan δ = ε″/ε′<br>loss for each volume = ωε<sub>0</sub>ε′ tan δ E²</div>
+<p>Electronic and ionic polarisation don't depend on temperature. Orientational polarisation goes with 1/T.</p>
+<h4>Magnetic materials</h4>
+<div class="eq">B = μ<sub>0</sub>(H + M)<br>M = χ<sub>m</sub>H, μ<sub>r</sub> = 1 + χ<sub>m</sub></div>
+<p>Diamagnetic: χ<sub>m</sub> small and negative. Paramagnetic: small and positive. Ferromagnetic: very large, with hysteresis, up to the Curie temperature (iron 1043 K).</p>
+<h4>Semiconductors</h4>
+<div class="eq">σ = e(nμ<sub>n</sub> + pμ<sub>p</sub>)<br>np = n<sub>i</sub>²<br>V<sub>H</sub> = BI/(new), R<sub>H</sub> = 1/(ne), μ = σR<sub>H</sub></div>
+<p class="trap"><b>Exam traps.</b> A metal conducts worse when it's hot, a pure semiconductor better. A doped semiconductor is still neutral as a whole. All ferroelectric materials are pyroelectric, and all pyroelectric ones piezoelectric, but not the other way round.</p>`,
+solved:[
+{t:"Magnetic field in a material",level:"main",given:"Magnetisation M = 3300 A/m, flux density B = 0.0044 Wb/m².",req:"Field intensity H and relative permeability.",assume:"M parallel to H.",eq:"B = μ₀(H + M)",rows:[["H","0.0044/(4π × 10⁻⁷) − 3300","201 A/m"],["μr","1 + 3300/201.4","17.4"]],answer:"H = 201 A/m; relative permeability 17.4.",meaning:"Most of the field comes from the material itself.",mistakes:"Forgetting to subtract M."}],
+apply:`<div class="apply">
+<p><span class="tag rec">Good practice</span>Never twist copper and aluminium together. Use a bimetal clamp, keep it dry and seal it. Choose the wire by the current and the length, so that little voltage is lost.</p>
+<p><span class="tag acad">Academic simplification</span>Free electrons are treated like a gas. The full picture needs quantum mechanics.</p></div>`,
+code:[],
+stops:`A salty joint between two metals is a small battery, and the aluminium dissolves.`,
+practice:[
+{level:"basic",q:"When a pure metal gets hotter, its resistivity",o:["falls","rises","stays the same","becomes zero"],a:1,w:"The atoms shake more, and electrons bump into them more often."},
+{level:"basic",q:"Boron in silicon makes it",o:["n-type","p-type","intrinsic","superconducting"],a:1,w:"Three outer electrons: a hole is left."},
+{level:"pre",q:"For the core of a transformer you want",o:["a fat hysteresis loop","a thin hysteresis loop","a diamagnetic material","a superconductor"],a:1,w:"The area of the loop is lost as heat."},
+{level:"pre",q:"In a superconductor below its critical temperature, the magnetic susceptibility is",o:["0","+1","−1","very large"],a:2,w:"B = 0, so M = −H."},
+{level:"pre",q:"Which polarisation gets weaker with heat?",o:["electronic","ionic","orientational","none"],a:2,w:"Heat shakes the dipoles out of line: 1/T."}],
+remember:["σ = neμ; hot metal conducts worse, hot silicon better.","Superconductor: R = 0 and B = 0.","P = ε₀(εr − 1)E; loss with tan δ.","B = μ₀(H + M); loop area = heat.","np = ni²; Hall effect gives type, number and mobility."],
+formulas:[["Resistance and temperature","ρ₂ = ρ₁(1 + αΔT)"],["Polarisation","P = ε₀(εr − 1)E"],["Flux density","B = μ₀(H + M)"],["Mass action","np = ni²"],["Hall coefficient","R_H = 1/(ne)"]],
+relief:"The jetty lamp burns through the night. Every joint on the shore now sits in a sealed box, with the right clamp, and the boatmen come home by its light.",
+blessing:"Agni, lightning in the cloud and lamp in the hand: may your light find a clean path.",
+sources:["PW · Electrical Materials (class notes, practice sheet)"]
+});

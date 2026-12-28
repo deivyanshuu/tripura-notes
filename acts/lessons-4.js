@@ -490,7 +490,11 @@ NAGAR.lesson(4,8,[
 ["v",`Ore, coke and limestone go into the blast furnace, and pig iron comes out. From there, there are three ways: melt it again, and you get cast iron. Take out nearly all the carbon, and you get wrought iron. Take out just enough, and you get steel. Today people blow pure oxygen on it. That's called the LD process, after Linz and Donawitz.`],
 ["t",`<table><caption>Carbon</caption><thead><tr><th>Steel</th><th>Carbon</th></tr></thead><tbody><tr><td>Mild</td><td>0.15 to 0.3 %</td></tr><tr><td>Medium</td><td>0.3 to 0.5 %</td></tr><tr><td>High</td><td>0.5 to 1.5 %</td></tr><tr><td>Cast iron</td><td>2 to 4.5 %</td></tr></tbody></table>`],
 ["v",`More carbon: harder and stronger, but less tough, stretches less, and harder to weld.`],
+["t",`<table><caption>Four kinds of cast iron</caption><thead><tr><th>Name</th><th>The carbon inside</th><th>What it's like</th></tr></thead><tbody><tr><td>Grey</td><td>flakes of graphite, cooled slowly</td><td>damps shaking, for machine beds. Breaks along the flakes</td></tr><tr><td>White</td><td>no graphite, all tied up in cementite, cooled fast</td><td>very hard and brittle</td></tr><tr><td>Malleable</td><td>white iron, heated for days, until the carbon gathers in lumps</td><td>bends a little</td></tr><tr><td>Ductile (nodular)</td><td>magnesium or cerium makes the graphite round</td><td>tough, for pipes</td></tr></tbody></table>`],
+["d",`So it isn't only how much carbon there is, but what shape it has.`],
+["v",`Yes. A flake is a crack that's already there. A ball isn't. Silicon helps the graphite to come out.`],
 ["t",`<table><caption>What other metals do in steel</caption><thead><tr><th>Added</th><th>Makes it</th><th>For</th></tr></thead><tbody><tr><td>Manganese</td><td>tough, stands wear</td><td>railway crossings</td></tr><tr><td>Chromium</td><td>free from rust, hard</td><td>stainless</td></tr><tr><td>Nickel</td><td>tough, also in the cold</td><td>vehicles, tanks</td></tr><tr><td>Molybdenum</td><td>strong when hot</td><td>axles</td></tr><tr><td>Vanadium</td><td>fine-grained, tough</td><td>springs, tools</td></tr><tr><td>Tungsten</td><td>hard even when red-hot</td><td>drills, saws</td></tr><tr><td>Silicon</td><td>takes out oxygen, magnetic</td><td>transformers</td></tr><tr><td>Copper</td><td>rusts slowly</td><td>weathering steel</td></tr></tbody></table>`],
+["v",`And two things nobody wants. Sulphur makes iron sulphide, which melts at the grain borders when the steel is red-hot, so it cracks. Manganese catches the sulphur first. A little of that manganese sulphide makes steel easy to cut on a lathe, so it's called free-cutting steel. Phosphorus makes steel brittle in the cold.`],
 ["h",`What do the marks on a bar mean?`],
 ["v",`Fe500 means that it begins to yield at 500 N/mm². Every good bar has its maker and its grade rolled into it, about once every metre. And with every load there's a certificate from the mill.`],
 ["g",FIG.steelgrades,`How the bars behave when they are pulled. The strong ones stretch less before they break.`],
@@ -510,19 +514,36 @@ NAGAR.lesson(4,8,[
 ["d",`Why are window frames made of aluminium and not of steel?`],
 ["v",`Its own rust is a thin, tight skin that protects it. So it needs no paint. And it weighs only a third of steel. But it is also only a third as stiff. A beam of the same shape would bend three times as much.`],
 ["v",`Stainless steel does the same trick with chromium, at least 10.5 % of it. It's expensive, so you use it where rust would be very costly, near the sea for example.`],
+["v",`The best known one has 18 % chromium and 8 % nickel. The nickel keeps it FCC even when it's cold, so it's tough and not magnetic. If you hold it red-hot for long, for example beside a weld, the chromium goes into carbides at the grain borders, and there it rusts after all.`],
+["v",`Car bodies need steel that's easy to press and still strong. So some steels have soft ferrite with a few islands of hard martensite, dual phase steel.`],
 ["v",`Aluminium comes from bauxite. About 4 kg of it make 2 kg of alumina, and that makes 1 kg of metal. The alumina is melted with cryolite, because then 950 °C is enough and not 2050, and a strong current pulls out the metal. Charles Hall and Paul Héroult found this in the same year, 1886. Melting old aluminium takes only 5 % of that energy. And with a current in acid, you can make its skin thicker and colour it. That's anodising.`],
 ["t",`<table><caption>Aluminium with something in it</caption><thead><tr><th>Name</th><th>With</th><th>For</th></tr></thead><tbody><tr><td>Duralumin</td><td>4 % copper, a little manganese and magnesium</td><td>aeroplanes</td></tr><tr><td>Magnalium</td><td>about 5 % magnesium</td><td>vehicles</td></tr><tr><td>Y-alloy</td><td>4 % copper, 2 % nickel, 1.5 % magnesium</td><td>engines, stays strong when hot</td></tr></tbody></table>`],
 ["h",`What about plastics and glass?`],
 ["d",`Pipes used to be iron, and now they're all plastic. Is that only because of the price?`],
 ["v",`No. Plastic doesn't rust and it's light. Two families exist. Thermoplastics, like PVC, get soft when heated and can be shaped again. Thermosets, like epoxy, harden once and then never melt. Use the first for pipes and the second for glue.`],
 ["v",`They're all long chains of the same small piece. If the chains lie loose beside each other, heat lets them slide. If they're tied together crosswise, nothing slides any more.`],
+["v",`The small piece is the monomer, and joining is called polymerisation. Either they simply join on, one after another (addition, like polythene). Or something small splits off each time, such as water (condensation, like nylon and bakelite).`],
+["v",`Such a chain isn't straight. It's folded like the way of someone who turns at random after each step. After n steps of the length l they aren't n l away, but only about this far:`],
+["b",`distance from end to end = l √n
+10 000 steps: only 100 steps away`],
+["d",`So when I pull rubber, I'm not stretching the bonds. I'm pulling the folds straight!`],
+["v",`Right. That's why it comes back.`],
 ["t",`<table><caption>Plastics</caption><thead><tr><th>Name</th><th>Family</th><th>For</th></tr></thead><tbody><tr><td>Polythene, PVC</td><td>thermoplastic</td><td>pipes, sheets</td></tr><tr><td>Polystyrene</td><td>thermoplastic</td><td>packing, keeps heat in</td></tr><tr><td>Teflon</td><td>thermoplastic</td><td>bridge bearings, slides easily</td></tr><tr><td>Nylon</td><td>thermoplastic</td><td>ropes</td></tr><tr><td>Bakelite</td><td>thermoset</td><td>switches</td></tr><tr><td>Epoxy, polyester</td><td>thermoset</td><td>glue, resin for fibres</td></tr><tr><td>Rubber with sulphur</td><td>elastic</td><td>seals, bearings</td></tr></tbody></table>`],
 ["v",`Lay threads of glass, carbon or aramid into resin, and you have FRP. It's as strong as steel or stronger, a quarter of the weight, and it doesn't rust. Glass is cheap but creeps and doesn't like fresh concrete. Carbon is stiff and dear. But they all break without a warning.`],
+["v",`Two things that help each other are a composite. The one that holds is the matrix, the other is spread in it. Concrete with steel is one, and so are plywood and a sandwich plate with a light core.`],
+["b",`along the fibres: E = E_f V_f + E_m V_m
+across them, or with grains: 1/E = V_f/E_f + V_m/E_m`],
+["b",`a fibre must be long enough, or it slips out before it breaks: l_c = σ_f d/(2 τ)`],
+["b",`glass, 3500 N/mm², 0.01 mm thick, grip 35 N/mm²: l_c = 3500 × 0.01/(2 × 35) = 0.5 mm`],
+["v",`Long fibres in the direction of the pull use all their strength. Short ones, mixed in every direction, only about a fifth.`],
 ["d",`Is that the black cloth they glue around old columns?`],
 ["v",`Yes, carbon fibre, 1 to 2 mm thick. In an earthquake a column swells sideways and bursts. The wrap holds it together, so it can bend much further before it fails. It adds almost no weight, doesn't rust, and goes on in a day.`],
 ["v",`Tiles, fire bricks and porcelain are ceramics. Hard, good in heat, no rust, and brittle: strong when pressed, weak when pulled. Fired once to harden, then glazed and fired again.`],
+["v",`In them, metal atoms are tied to oxygen, carbon or nitrogen: alumina, silica, titanium carbide. The hardest ones cut steel: tungsten carbide, cubic boron nitride. Fire clay, silica and magnesia line furnaces.`],
 ["v",`Glass is strong in compression, but it breaks from the smallest scratch. Where people can fall against it, use toughened glass, which breaks into small blunt pieces. Or use laminated glass, with a plastic sheet inside that holds the pieces together.`],
 ["v",`It's sand, about 70 to 75 %, melted with soda, so that it melts earlier, and lime, so that water can't dissolve it. It has no crystals and no fixed melting point. Flat glass floats out on a bath of liquid tin.`],
+["v",`Why has it no crystals? Cool melted sand very slowly, and you get quartz, with every atom in its place. Cool it faster, and the atoms freeze where they are. Below a certain temperature, the glass transition, it's hard.`],
+["v",`Toughened glass is cooled by jets of air. The skin gets hard first, and then the inside shrinks and presses the skin together. Or you put it into hot potassium salt. The large potassium atoms push into the places of the small sodium atoms, and the skin is pressed even harder. A scratch must first overcome that pressure.`],
 ["t",`<table><caption>Kinds of glass</caption><thead><tr><th>Name</th><th>What's special</th><th>For</th></tr></thead><tbody><tr><td>Soda-lime</td><td>cheap</td><td>windows, bottles</td></tr><tr><td>Lead</td><td>bends light strongly</td><td>lenses. Much lead stops rays</td></tr><tr><td>Borosilicate</td><td>stands heat</td><td>laboratory</td></tr><tr><td>Wired</td><td>wire holds the pieces</td><td>fire doors</td></tr><tr><td>Laminated</td><td>plastic between two sheets</td><td>roofs, banks</td></tr><tr><td>Toughened</td><td>heated, then cooled quickly, 4 times as strong. Can't be cut later</td><td>doors</td></tr><tr><td>Double</td><td>dry air between, 6 to 13 mm</td><td>keeps heat out</td></tr><tr><td>Ground</td><td>lets light in, not looks</td><td>bathrooms</td></tr><tr><td>Foam, wool</td><td>full of air</td><td>keeps heat in</td></tr></tbody></table>`],
 ["h",`What is paint for?`],
 ["d",`To make it look nice?`],
@@ -549,15 +570,41 @@ why:[`Linseed oil carries the pigment and dries to a film that holds it on the s
 });
 NAGAR.lesson(4,9,[
 ["h",`How are the atoms arranged in a metal?`],
+["d",`What holds them together at all?`],
+["v",`They pull each other when they're far apart, and push when they come too close. In between there's a distance where both are equal, and there they stay. The deeper the hollow in which they sit, the stronger the bond and the higher the melting point. And the steeper its walls, the stiffer the material.`],
+["t",`<table><caption>Bonds</caption><thead><tr><th>Name</th><th>How</th><th>Example</th></tr></thead><tbody><tr><td>Ionic</td><td>one atom gives an electron, the other takes it</td><td>salt: hard, brittle, insulates</td></tr><tr><td>Covalent</td><td>two atoms share electrons, in fixed directions</td><td>diamond, silicon</td></tr><tr><td>Metallic</td><td>all share a cloud of loose electrons</td><td>bends, conducts</td></tr><tr><td>Van der Waals</td><td>weak pull between small dipoles</td><td>between the chains of a plastic</td></tr></tbody></table>`],
+["b",`how ionic a bond is = 1 − e^[−(x_A − x_B)²/4]
+sodium 0.9 and chlorine 3.0: 1 − e^(−1.10) = 67 %`],
 ["v",`In neat layers, like oranges on a fruit stall. There are a few ways to stack them. In iron at room temperature, there's one atom at each corner of a cube and one in its middle. This is called BCC. In aluminium and copper, there's one in the middle of each face. This is FCC.`],
 ["g",FIG.crystals,`Two ways to stack atoms. FCC is packed more tightly.`],
 ["b",`BCC fills 68 % of the space
 FCC fills 74 %`],
+["d",`How do you get 74 %?`],
+["v",`Count the atoms in one cube. A corner belongs to eight cubes, a face to two. In FCC that's 8/8 + 6/2 = 4. They touch along the diagonal of a face.`],
+["b",`FCC: a √2 = 4 r, so a = 2√2 r
+filled: 4 × (4/3) π r³/a³ = 0.74
+volume of the cube: a³ = 16√2 r³`],
+["b",`BCC: 2 atoms, touching along the diagonal of the cube: a √3 = 4 r
+filled: 0.68`],
+["t",`<table><caption>Ways to stack</caption><thead><tr><th>Name</th><th>Atoms in a cell</th><th>Neighbours</th><th>Filled</th><th>Example</th></tr></thead><tbody><tr><td>Simple cubic</td><td>1</td><td>6</td><td>52 %</td><td>polonium</td></tr><tr><td>BCC</td><td>2</td><td>8</td><td>68 %</td><td>iron, chromium</td></tr><tr><td>FCC</td><td>4</td><td>12</td><td>74 %</td><td>aluminium, copper</td></tr><tr><td>Hexagonal (HCP)</td><td>6</td><td>12</td><td>74 %</td><td>zinc, titanium</td></tr><tr><td>Diamond</td><td>8</td><td>4</td><td>34 %</td><td>silicon</td></tr></tbody></table>`],
+["v",`When you heat iron above 912 °C, it changes from BCC to FCC, and it shrinks, because it's packed closer. All materials belong to seven systems of cells, from the cube, with three equal sides and right angles, to the triclinic one, where nothing is equal.`],
+["d",`How do I say which layer I mean?`],
+["v",`See where the plane cuts the three edges of the cube, and turn those numbers upside down. A plane that never meets an edge has 1/∞ = 0 there. Those are the Miller indices.`],
+["b",`cuts at 1, ∞, ∞: (1 0 0), a side
+cuts at 1, 1, 1: (1 1 1), a slanted cut
+cuts at 1, ½, ∞: (1 2 0)`],
+["b",`distance between two such layers = a/√(h² + k² + l²)`],
+["v",`Directions stand in square brackets, planes in round ones. Along a direction you count atoms for each length, and on a plane for each area. The most crowded ones are where it slides.`],
 ["h",`How does metal bend without breaking?`],
 ["d",`To bend, the layers have to slide over each other. That would mean breaking millions of bonds at the same time. How can my hands bend a wire?`],
 ["v",`They don't slide all at once. Think of moving a heavy carpet. If you pull the whole thing, it won't move. But if you make a fold at one end and push the fold along, it goes easily. At the end, the whole carpet has moved a little.`],
 ["d",`And in metal there are such folds?`],
 ["v",`Yes, millions of them. They're called dislocations, places where the layers don't quite fit. When you pull, they move through the crystal, one row of atoms after another. A metal in which they move easily is ductile. It bends.`],
+["v",`There are two kinds. An edge dislocation is a half layer that ends in the middle. It moves the way the crystal slides, at right angles to its own line. A screw dislocation is like a spiral staircase. The step by which the crystal shifts is called the Burgers vector. For the edge it's at right angles to the line, for the screw it's along it.`],
+["b",`energy of a dislocation for each metre = G b²/2`],
+["b",`from class, iron: b = (√3/2) × 2.87 = 2.486 × 10⁻¹⁰ m, G = 80.2 × 10⁹ N/m²: 2.48 × 10⁻⁹ J/m`],
+["t",`<table><caption>Faults in a crystal</caption><thead><tr><th>Kind</th><th>Examples</th></tr></thead><tbody><tr><td>Point</td><td>a missing atom (vacancy), a foreign one in its place, a small one squeezed in between. In salts: a missing pair (Schottky), an atom moved to a wrong place (Frenkel)</td></tr><tr><td>Line</td><td>dislocations</td></tr><tr><td>Surface</td><td>borders between grains, mirror layers (twins), a wrong layer (stacking fault)</td></tr></tbody></table>`],
+["v",`A plane with a direction in it is a slip system. FCC has 12 easy ones, so it bends in any direction. HCP has only 3, so zinc is rather brittle.`],
 ["d",`So a perfect metal without faults would be much harder to bend?`],
 ["v",`Very much. And what makes real metal strong is anything that stops these folds from moving. Other atoms, or the borders between grains. That's why fine-grained steel is stronger. It has more borders.`],
 ["h",`Then why did this post snap?`],
@@ -567,6 +614,27 @@ FCC fills 74 %`],
 ["g",FIG.charpy,`The energy needed to break a steel bar at different temperatures. This is a typical shape, not data for one steel.`],
 ["d",`And aluminium?`],
 ["v",`FCC metals have more directions in which the layers can slide, so they stay tough in the cold. That's why tanks for liquid gas are made of them.`],
+["t",`<table><caption>Three ways to break</caption><thead><tr><th>Way</th><th>What you see</th></tr></thead><tbody><tr><td>Ductile</td><td>it gets thin, then breaks like a cup and a cone, dull</td></tr><tr><td>Brittle</td><td>flat and glittering, along planes, no warning</td></tr><tr><td>Fatigue</td><td>lines like on a shell, where the crack grew a little with each load</td></tr></tbody></table>`],
+["v",`Fatigue comes far below the yield stress, if the load comes back a million times. Smooth surfaces help, no sharp corners, and hammering the skin with little steel balls, so that it's pressed together.`],
+["v",`And if it's hot for years, it slowly gets longer under a load that doesn't change. That's creep. First quickly, then evenly for a long time, then faster and faster until it breaks. Warm grain borders are weak, so the blades of a jet engine are made of one single crystal.`],
+["h",`How do you measure all that?`],
+["v",`In the machine you get the force and how much longer the piece got, nothing else. The rest you calculate. If you divide by the area at the beginning, it's the engineering stress. But the bar gets thinner.`],
+["b",`true stress = σ (1 + e)
+true strain = ln(1 + e)`],
+["b",`while it flows: σ = K εⁿ
+with the speed as well: σ = K εⁿ ε̇ᵐ`],
+["d",`What's the n?`],
+["v",`How much stronger it gets while you bend it. A large n lets you press a deep pot without tearing it. Press it cold, below about 0.4 of its melting temperature in kelvin, and it stays hard. Above 0.6, new grains grow at once and it stays soft.`],
+["t",`<table><caption>Hardness</caption><thead><tr><th>Test</th><th>What's pressed in</th><th>You measure</th></tr></thead><tbody><tr><td>Brinell</td><td>steel ball, 10 mm, 500 to 3000 kg</td><td>the area</td></tr><tr><td>Vickers</td><td>diamond pyramid, 136°, 5 to 120 kg</td><td>the area</td></tr><tr><td>Rockwell</td><td>ball (B) or diamond cone, 120° (C), 60 to 150 kg</td><td>the depth</td></tr></tbody></table>`],
+["t",`<table><caption>Hammer tests</caption><thead><tr><th>Charpy</th><th>Izod</th></tr></thead><tbody><tr><td>lies on two supports, 55 mm</td><td>stands clamped below, 75 mm</td></tr><tr><td>notch away from the hammer</td><td>notch towards it</td></tr></tbody></table>`],
+["v",`Is there a crack already? Then ask how much stress it can bear before it runs.`],
+["b",`K_c = Y σ √(π a)
+a crack of a = 4 mm, K_c = 50 MPa√m, Y = 1: σ = 50/√(π × 0.004) = 446 N/mm²`],
+["v",`What's energy up to the yield point is resilience, for a spring. The whole area under the curve is toughness, for a railing.`],
+["v",`A rolled sheet isn't the same in every direction. Then a pressed cup gets ears at its rim. You compare how it gets narrower and thinner.`],
+["b",`R = strain across/strain through the thickness
+average = (R₀ + 2 R₄₅ + R₉₀)/4
+for the ears: (R₀ − 2 R₄₅ + R₉₀)/2`],
 ["h",`What does heat treatment do?`],
 ["d",`The blacksmith heats a chisel until it's red and throws it into water. What changes inside?`],
 ["v",`When steel is red-hot, the carbon is dissolved between the iron atoms. If it cools slowly, the carbon comes out as thin hard plates between soft ones. That's called pearlite. If it's thrown into water, the carbon has no time to leave. It's trapped and stretches the crystal. This is martensite, very hard and as brittle as glass.`],
@@ -593,4 +661,100 @@ talk:[
 feeling:`<p>Metal bends when tiny faults, called dislocations, can move through its crystals. It breaks like glass when they can't: with too much carbon, coarse grains or in the cold. Quick cooling makes steel hard and brittle, and gentle reheating gives it back its toughness. Fine grains make it both stronger and tougher.</p>`,
 voice:{who:`The snapped post speaks`,text:`<p>My brother bent, and bending, told<br>the cart to stop, the crowd to stand.<br>I had been quenched, my grain was cold,<br>I broke like glass on either hand.</p><p>We looked the same in coat and size,<br>no eye could tell us, paint on paint.<br>So test us, don't believe your eyes:<br>the strong can be the first to faint.</p>`},
 why:[`Four atoms of radius r fit in a cube with a side of 2√2 r, and they fill 74 % of it.`,`The carbon has no time to come out and is trapped in the crystal.`,`They are faults along a line of atoms. A missing atom is a point fault, and a grain border is a surface fault.`,`At this point, austenite changes completely into pearlite.`,`The current is forced into the protected metal, so it can't dissolve. The anode dissolves in its place.`,`The borders between grains stop both dislocations and cracks, and fine grain has more borders.`]
+});
+NAGAR.lesson(4,10,[
+["h",`Why does copper conduct?`],
+["v",`In a metal the last electrons belong to nobody. They run about like bees in a swarm, very fast and in every direction. Without a voltage, as many go left as right. With a voltage, the whole swarm drifts.`],
+["b",`V = I R
+R = ρ L/A
+for each area and each metre: J = σ E, with σ = 1/ρ`],
+["b",`100 m of copper, 2.5 mm²: 1.72 × 10⁻⁸ × 100/(2.5 × 10⁻⁶) = 0.69 ohm`],
+["d",`How fast does it drift? At the speed of light?`],
+["b",`J = n e v_d
+10 A in 2.5 mm², n = 8.5 × 10²⁸: v_d = 0.29 mm in a second`],
+["d",`That's slower than a snail! But the lamp goes on at once.`],
+["v",`Because the swarm fills the whole wire already. When you open a tap, water comes at once, too, though it wasn't the water from the tank.`],
+["v",`The electrons keep bumping into the atoms. The time between two bumps decides.`],
+["b",`v_d = μ E, with μ = e τ/m
+σ = n e² τ/m = n e μ`],
+["h",`Why does a hot wire conduct worse?`],
+["v",`The hotter, the more the atoms shake, and the more often something bumps into them.`],
+["b",`ρ₂ = ρ₁ (1 + α ΔT)
+copper, α = 0.0039, from 20 to 70 °C: 19.5 % more`],
+["v",`And every foreign atom and every fault is in the way as well, also in the cold. So an alloy always conducts worse than its pure metals. What comes from the heat and what comes from the faults you simply add (Augustus Matthiessen).`],
+["v",`Join two different metals and heat one joint, and a voltage appears. Thomas Seebeck found this, and it's used to measure the heat of furnaces. Send a current through instead, and one joint gets cold and the other hot, which is the effect of Jean Peltier.`],
+["h",`Can the resistance disappear?`],
+["v",`In some materials it does, quite suddenly, when they're very cold. In mercury at 4.2 K. A current in a ring of it would flow for years. And something else happens: the magnetic field is pushed out of it completely. A magnet floats above it. This is the Meissner effect.`],
+["b",`inside: B = 0, so M = −H and χ_m = −1`],
+["v",`Too much heat, too strong a field or too much current, and it's over.`],
+["b",`H_c = H₀ [1 − (T/T_c)²]
+for a wire (Silsbee): J_c = 2 H_c/r`],
+["t",`<table><caption>Two types</caption><thead><tr><th>Type I, soft</th><th>Type II, hard</th></tr></thead><tbody><tr><td>pure metals: lead, tin, mercury, aluminium</td><td>alloys and ceramics: niobium–titanium, YBCO</td></tr><tr><td>ends suddenly, at a small field</td><td>ends slowly, in between the field enters in threads</td></tr><tr><td>hardly used</td><td>magnets for hospitals (MRI), particle rings, floating trains</td></tr></tbody></table>`],
+["h",`And why doesn't plastic conduct?`],
+["v",`There every electron is tied to its atom. But that doesn't mean that nothing happens. In a field, the electrons are pulled a little to one side and the nucleus to the other. Each atom becomes a small dipole. The material is polarised.`],
+["v",`If you only want to keep the current in, it's called an insulator. If you want to store something with it, it's called a dielectric. Put it between two plates, and they hold more charge.`],
+["b",`C = ε₀ ε_r A/d
+energy = C V²/2`],
+["b",`P = ε₀ (ε_r − 1) E = ε₀ χ E
+atom by atom: P = N α E`],
+["t",`<table><caption>Four ways to be polarised</caption><thead><tr><th>Way</th><th>What moves</th><th>Too slow above about</th><th>With heat</th></tr></thead><tbody><tr><td>Electronic</td><td>the electrons of each atom</td><td>10¹⁵ Hz</td><td>no change</td></tr><tr><td>Ionic</td><td>plus and minus atoms in a salt</td><td>10¹³ Hz</td><td>no change</td></tr><tr><td>By turning</td><td>molecules that are lopsided, like water</td><td>10⁸ Hz or more</td><td>less, because heat shakes them</td></tr><tr><td>Space charge</td><td>charges caught at faults</td><td>100 Hz</td><td>more</td></tr></tbody></table>`],
+["v",`In a solid, each atom also feels its neighbours. For cubic crystals the field inside is a little larger.`],
+["b",`E_i = E + P/(3 ε₀)
+so (ε_r − 1)/(ε_r + 2) = N α/(3 ε₀) (Clausius and Mossotti)`],
+["d",`And in an alternating current they have to turn round all the time.`],
+["v",`Yes, and it makes them warm, as if they rubbed. That's how a microwave heats your soup. In a cable you don't want it.`],
+["b",`ε_r = ε′ − j ε″
+tan δ = ε″/ε′
+heat in each cubic metre = ω ε₀ ε′ tan δ × E²`],
+["b",`from class: 50 Hz, ε′ = 4.2, tan δ = 0.001, 50 kV/cm: 292 W/m³ = 0.29 mW/cm³`],
+["t",`<table><caption>Special ones</caption><thead><tr><th>Name</th><th>What it does</th><th>Example</th></tr></thead><tbody><tr><td>Piezoelectric</td><td>press it, and a voltage appears. And the other way round</td><td>quartz in a watch, microphone, lighter</td></tr><tr><td>Pyroelectric</td><td>the voltage appears when it gets warmer</td><td>motion sensors</td></tr><tr><td>Ferroelectric</td><td>stays polarised, and can be turned round by a field</td><td>barium titanate, Rochelle salt</td></tr></tbody></table>`],
+["v",`Every ferroelectric one is also pyroelectric, and every pyroelectric one is also piezoelectric. Above a certain temperature, the Curie temperature, the order is lost.`],
+["b",`above it: χ = C/(T − θ) (Curie and Weiss)`],
+["h",`What makes a magnet?`],
+["v",`Every electron spins, and that makes it a tiny magnet. In most atoms they stand in pairs, and cancel each other. In iron, four of them stand alone.`],
+["b",`B = μ₀ (H + M) = μ₀ μ_r H
+M = χ_m H, with χ_m = μ_r − 1`],
+["b",`from class: M = 3300 A/m, B = 0.0044 T: H = 0.0044/(4π × 10⁻⁷) − 3300 = 201 A/m, μ_r = 17.4`],
+["t",`<table><caption>Five kinds</caption><thead><tr><th>Name</th><th>The small magnets</th><th>χ_m</th><th>Example</th></tr></thead><tbody><tr><td>Diamagnetic</td><td>none, it's pushed away a little</td><td>small, below 0</td><td>copper, gold, water</td></tr><tr><td>Paramagnetic</td><td>there, but in disorder</td><td>small, above 0</td><td>aluminium, oxygen</td></tr><tr><td>Ferromagnetic</td><td>all parallel</td><td>very large</td><td>iron, cobalt, nickel</td></tr><tr><td>Antiferromagnetic</td><td>up and down, equally strong</td><td>small</td><td>manganese oxide</td></tr><tr><td>Ferrimagnetic</td><td>up and down, one side stronger</td><td>large</td><td>ferrites</td></tr></tbody></table>`],
+["b",`paramagnetic: χ_m = C/T
+ferromagnetic, above θ: χ_m = C/(T − θ)`],
+["v",`Heat iron above 770 °C, and it's only paramagnetic. Then the shaking is stronger than the order.`],
+["g",FIG.loop410,`How iron follows a field, there and back.`],
+["d",`The way back isn't the way there!`],
+["v",`That's hysteresis. When the outer field is gone, something stays, the remanence. To get rid of it, you need a field the other way, the coercive field. The area of the loop is lost as heat each time.`],
+["d",`Then for the pump's motor I want a thin loop, and for a door magnet a fat one.`],
+["v",`You've got it. Soft: thin loop, silicon steel, for transformers. Hard: fat loop, for permanent magnets. In thick iron, a changing field also drives currents in circles. So the core is made of thin sheets with varnish between them. Ferrites, which are ceramics of iron oxide, hardly conduct at all, so they're used at high frequency.`],
+["h",`And the panel up there?`],
+["v",`Silicon is in between. Every electron is tied, but only loosely. Think of two floors in a house. Downstairs they're tied, upstairs they run free. In metals both floors run into each other. In an insulator the stairs are much too high. In silicon it's one step of 1.1 electron volts, and warmth or light can lift some.`],
+["g",FIG.bands410,`How far an electron has to jump before it can run.`],
+["d",`And when one has gone up, there's a hole downstairs.`],
+["v",`And a neighbour can fall into the hole. Then the hole has moved. So the hole runs too, like something positive. In pure silicon there are always as many electrons as holes. The warmer, the more. So it conducts better when it's hot, just the opposite of copper.`],
+["b",`σ = e (n μ_n + p μ_p)`],
+["v",`Now add one foreign atom to a million others. Phosphorus has five outer electrons, and one is left over: n-type. Boron has only three, and there's a hole: p-type.`],
+["b",`n p = n_i², always
+n-type: n = N_D, so p = n_i²/N_D`],
+["b",`silicon, n_i = 1.5 × 10¹⁶, N_D = 10²¹ in a cubic metre: p = 2.25 × 10¹¹`],
+["v",`Put p and n together. Where they touch, a field appears. If light lifts an electron there, it's pushed to one side and the hole to the other, and a current flows. That's your panel. The other way round, a current makes light. That's your lamp.`],
+["t",`<table><caption>What for</caption><thead><tr><th>Material</th><th>Use</th></tr></thead><tbody><tr><td>Silicon</td><td>chips, solar cells</td></tr><tr><td>Gallium arsenide, gallium phosphide</td><td>lamps (LED), fast chips</td></tr><tr><td>Cadmium sulphide</td><td>light sensors</td></tr><tr><td>Lead sulphide</td><td>sees infrared</td></tr></tbody></table>`],
+["h",`How do you find out which type it is?`],
+["v",`Send a current through a flat piece and put it into a magnetic field across it. The field pushes the runners to one side. Then a voltage appears from edge to edge, and its sign tells you who's running, electrons or holes. Edwin Hall found that in 1879.`],
+["b",`V_H = B I/(n e w)
+R_H = 1/(n e)
+μ = σ R_H`],
+["v",`So you get the kind, the number and how easily they run. And if you know the material, you can use it to measure a magnetic field.`],
+["d",`And now the lamp?`],
+["v",`Cut off the green end, use the right clamp for two metals, seal it, and put the joint up in the box. Then turn it on.`],
+["n",`The light falls on the water. A boat that was waiting outside comes in.`]
+]);
+NAGAR.scene(4,10,{
+talk:[
+["n",`The jetty, after sunset. The new solar lamp flickers and goes out. Deivyanshuu opens the box and finds a green, crumbling wire end.`],
+["d",`Bhagavan, there's sun all day, the panel is new, and the battery is full. And still it's dark. Look, somebody twisted a copper wire and an aluminium wire together and left the end in the salt air.`],
+["v",`You know from the post why that rots. But why did they choose copper at all, and why is the skin around it plastic?`],
+["d",`Because copper lets the current through and plastic doesn't. But I don't know why.`],
+["v",`It's all in one small thing: how firmly an atom holds its last electrons. If you know that, you understand the wire, its skin, the magnet in the pump and the panel up there.`]
+],
+feeling:`<p>In a metal some electrons are free, and a voltage makes them drift. Heat and foreign atoms get in their way. In an insulator they're tied, but the atoms are pulled into small dipoles and can store energy. In iron, small magnets stand in order and keep their direction, until it gets too hot. A semiconductor lies between the two: warmth, light or one foreign atom in a million decides how well it conducts.</p>`,
+voice:{who:`The jetty lamp speaks`,text:`<p>I drank the sun from six to six<br>and kept it safe inside a cell.<br>Then two bare ends, a careless twist,<br>some salty air, and dark I fell.</p><p>It wasn't sun, it wasn't glass,<br>it was one joint that no one knew.<br>Now seal it well, and let them pass:<br>I'll hold the harbour up for you.</p>`},
+why:[`The drift is slow, but the electrons are everywhere in the wire already and all start together.`,`Foreign atoms stand in the way of the electrons, whatever the temperature is.`,`Warmth lifts more electrons to where they can run, and that counts more than the extra collisions.`,`The area of the loop is heat that's lost in every cycle, and a transformer goes through it 50 times a second.`,`Heat shakes the molecules out of the direction of the field.`,`The light lifts an electron, and the field at the border of p and n separates it from its hole.`]
 });
