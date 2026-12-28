@@ -6,13 +6,13 @@ const SUB="₀₁₂₃₄₅₆₇₈₉";
 const canon=s=>s.normalize("NFC").replace(/[₀-₉]/g,c=>SUB.indexOf(c)).replace(/ᵢ/g,"i").replace(/_/g,"");
 /* ---------- symbols ---------- */
 /* "## 10.6@some words of the box" holds meanings for the boxes with those words only; several places are parted by " @@ " */
-const TAB={},NUM={},IGN={},BOX={},HIDE={};let at=null,ch="";
+const TAB={},NUM={},IGN={},BOX={},HIDE={};let at=null,ch="",order=0;
 window.NAGAR_SYM.split("\n").forEach(l=>{
  l=l.trim();if(!l)return;if(l.startsWith("## ")){ch=l.slice(3);const w=ch.indexOf("@");if(w>0){at={};(BOX[ch.slice(0,w)]=BOX[ch.slice(0,w)]||[]).push({s:ch.slice(w+1).split(" @@ "),t:at,hide:HIDE[ch]=[]});return}at=TAB[ch]=TAB[ch]||{};return}
  if(l.startsWith("! ")&&HIDE[ch]){HIDE[ch].push(...l.slice(2).split(" "));return}
  if(l.startsWith("! ")){(IGN[ch]=IGN[ch]||new Set());l.slice(2).split(" ").forEach(x=>IGN[ch].add(x));return}
  if(l.startsWith("# ")){const i=l.indexOf(" = ");l.slice(2,i).split(" | ").forEach(k=>(NUM[ch]=NUM[ch]||{})[k]={k,m:l.slice(i+3)});return}
- const i=l.indexOf(" = ");l.slice(0,i).split(" | ").forEach(k=>at[canon(k.trim())]={k:k.trim(),m:l.slice(i+3)});
+ const i=l.indexOf(" = ");l.slice(0,i).split(" | ").forEach(k=>at[canon(k.trim())]={k:k.trim(),m:l.slice(i+3),o:order++});
 });
 const pretty=k=>{const i=k.indexOf("_");return i<0||/[/(]/.test(k)?esc(k):esc(k.slice(0,i))+"<sub>"+esc(k.slice(i+1).replace(/[{}]/g,""))+"</sub>"};
 const UNIT="(?:mL|mm|cm|km|m|kN|MN|N|kPa|MPa|GPa|Pa|kg|g|mg|ML|L|s|h|min|t|kW|MW|MWh|W|V|Hz|rad|dB|J|kJ|ha|lakh|bars?|days?|years?|weeks?)";
@@ -57,7 +57,8 @@ function find(k,text,whole){
 }
 /* fixed numbers (127, 0.87 …) in the theory boxes and derivations */
 function numbers(k,text){const T={...NUM["*"],...NUM[k.replace(/[~^&%$]$/,"")],...NUM[k]},o=[];for(const m of text.matchAll(/(?<![\d.₀-₉_\p{L}])\d[\d.]*(?: \d{3})*(?!\d)/gu)){const n=T[m[0].replace(/\.$/,"")];if(n&&!o.includes(n))o.push(n)}return o}
-function where(list){const by=new Map();list.forEach(s=>by.has(s.m)?by.get(s.m).push(s.k):by.set(s.m,[s.k]));return list.length?`<dl class="where">${[...by].map(([m,ks])=>({m,ks})).map(s=>`<div><dt>${s.ks.map(pretty).join(", ")}</dt><dd>${esc(s.m)}</dd></div>`).join("")}</dl>`:""}
+function where(list){const by=new Map();list.forEach(s=>by.has(s.m)?by.get(s.m).push(s):by.set(s.m,[s]));/* letters that share a meaning keep the order in which it names them */
+ by.forEach((l,m)=>by.set(m,l.sort((a,b)=>(a.o||0)-(b.o||0)).map(s=>s.k)));return list.length?`<dl class="where">${[...by].map(([m,ks])=>({m,ks})).map(s=>`<div><dt>${s.ks.map(pretty).join(", ")}</dt><dd>${esc(s.m)}</dd></div>`).join("")}</dl>`:""}
 /* the text of a box, with raised parts written as ^(…) so that they are not taken for subscripts */
 const boxText=h=>{const e=document.createElement("div");e.innerHTML=h.replace(/<sup[^>]*>(.*?)<\/sup>/g,(m,a)=>a.replace(/<[^>]+>/g,"")==="−"?"⁻":"^("+a+")").replace(/<\/(div|span|p|li)>|<br\/?>/g,"\n");return e.textContent};
 const derivText=d=>[...d.querySelectorAll(":scope>p:not(.small),li,.eq")].map(e=>boxText(e.innerHTML)).join("\n");

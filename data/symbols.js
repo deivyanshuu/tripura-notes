@@ -31,7 +31,8 @@ FoS = factor of safety
 SPT = standard penetration test
 CPM = critical path method
 WSM = working stress method
-BMD | SFD = bending moment diagram, shear force diagram
+BMD = bending moment diagram
+SFD = shear force diagram
 UDLs = loads spread evenly
 IRC = Indian Roads Congress
 PCC = plain concrete, without steel
@@ -51,15 +52,19 @@ R = resultant: the single force that does the same job as all of them together
 θ = angle between the two forces
 α = angle of the resultant, measured from P towards Q
 F = any one of the forces
-F_x | F_y = the parts of a force along x and along y
+F_x = part of a force along x
+F_y = part of a force along y
 θ_R = direction of the resultant, measured from the x-axis
 A | B = two arrows; also their size
 a_x | a_y | a_z | b_x | b_y | b_z = parts of the arrows along the three directions
-i | j | k = one step east, north and up
+i = one step east
+j = one step north
+k = one step up
 
 ## 1.1$
 y = the direction north, or upward
-R_x | R_y = parts of the resultant sideways and upward
+R_x = part of the resultant sideways
+R_y = part of the resultant upward
 
 ## 1.1&
 N = newton
@@ -84,11 +89,13 @@ a = distance between the two forces of the couple, m
 M = moment: the turning effect of a force, N·m
 F = the force, N
 d = perpendicular distance from the turning point to the line of the force, m
-R_A | R_B = load carried at A and at B, N
+R_A = load carried at A, N
+R_B = load carried at B, N
 M_A = moment about A
 M_O = moment about the point O
 x | y = position of the force measured from O
-F_x | F_y = the parts of the force along x and along y
+F_x = part of the force along x
+F_y = part of the force along y
 θ = angle between the force and the lever
 
 ## 1.2$
@@ -97,7 +104,8 @@ F_x | F_y = the parts of the force along x and along y
 W_B = weight hung at B
 
 ## 1.2%
-M_DL | M_IL = moment of the dead load and of the imposed load
+M_DL = moment of the dead load
+M_IL = moment of the imposed load
 DL = dead load
 
 ## 1.2&
@@ -108,13 +116,19 @@ P | Q = two forces that act at the same point, N
 A = the point where the forces act; for the couple, where the first force acts
 B = the point where the second force of the couple acts
 R = resultant of P and Q
-P_x | P_y | Q_x | Q_y | R_x | R_y = parts of each force along x and along y
+P_x = part of P along x
+P_y = part of P along y
+Q_x = part of Q along x
+Q_y = part of Q along y
+R_x = part of R along x
+R_y = part of R along y
 F_i = each force in turn
 M_couple = moment of the couple, N·m
 d = distance of the point O from the line of the nearer force, m
 
 ## 1.3
-F_x | F_y = the parts of each force along x and along y
+F_x = part of each force along x
+F_y = part of each force along y
 M = moment of each force about a chosen point
 P | Q = two of the three forces in balance
 R = the third force in balance; for a lift, the push of the floor on the person
@@ -133,7 +147,8 @@ r = radius of the sphere
 ! A B AB b
 H = level part of the slanted load
 R_B = upward push at B, kN
-V_A | H_A = upward and sideways push at A, kN
+V_A = upward push at A, kN
+H_A = sideways push at A, kN
 V = upright part of the slanted load
 
 ## 1.3%
@@ -204,7 +219,9 @@ F = level force that presses the block, N
 ## 1.4~
 β = angle of the pull above the horizontal
 P_min = the smallest pull that moves the block
-ΣF_x | ΣF_y | ΣM = sum of the forces sideways, sum upward, sum of the moments
+ΣF_x = sum of the forces sideways
+ΣF_y = sum of the forces upward
+ΣM = sum of the moments
 T = tension in the rope at one place, N
 P = pull on the rope of the block, N
 N = push of the ground on the block, the ladder or the rope, N
@@ -253,7 +270,9 @@ m = number of members
 j = number of joints
 r = number of support reactions
 F_AC | F_AB = force in the member between those two joints; plus is tension, minus is compression
-F_U1U2 | F_L1L2 | F_U1L2 = force in the top chord, the bottom chord and the diagonal
+F_U1U2 = force in the top chord
+F_L1L2 = force in the bottom chord
+F_U1L2 = force in the diagonal
 C = compression
 T = tension
 
@@ -262,18 +281,22 @@ D_s = number of forces that statics alone can't find
 ! A B AB ABC L0 L1 L2 L3 U1 U2 L0U1 U1U2 U1L2 U2L3 L1L2
 R_L0 | R_L3 = upward push at the two ends, kN
 R_B = upward push at B, kN
-F_L1L2 | F_U1U2 | F_U1L2 = force in the bottom bar, the top bar and the diagonal
+F_L1L2 = force in the bottom bar
+F_U1U2 = force in the top bar
+F_U1L2 = force in the diagonal
 ! C T
 
 ## 1.6%
-KL | KL/r = effective length, and slenderness of the member
+KL = effective length of the member
+KL/r = slenderness of the member
 r = number of reactions; in KL/r, the radius of gyration
 DL = dead load
 IL = imposed load
 EQ = earthquake load
 
 ## 1.6~
-ΣF_x | ΣF_y = sum of the forces sideways and upward
+ΣF_x = sum of the forces sideways
+ΣF_y = sum of the forces upward
 
 ## 1.7
 x = distance measured sideways
@@ -292,8 +315,10 @@ n = power of the curve
 R = radius of the disc
 dx = width of one thin strip
 y = height of the curve
-A₁ | A₂ = area of the plate and of the hole, mm²
-x₁ | x₂ = distance of their centroids from the left edge, mm
+A₁ = area of the plate, mm²
+A₂ = area of the hole, mm²
+x₁ = distance of the plate's centroid from the left edge, mm
+x₂ = distance of the hole's centroid from the left edge, mm
 # 0.424 = 4/(3π)
 b = width of the area
 h = height of the area
@@ -315,7 +340,8 @@ y = height above the base
 
 ## 1.8
 I = second moment of area (moment of inertia), mm⁴: how well the shape resists bending
-I_xx | I_yy = second moment of area about the x-axis and about the y-axis
+I_xx = second moment of area about the x-axis
+I_yy = second moment of area about the y-axis
 I_zz = second moment about the axis at right angles to the area
 J = polar second moment of area, used for twisting
 I_G = second moment about the axis through the centroid
@@ -339,7 +365,8 @@ a = one of the areas
 MI = moment of inertia
 
 ## 1.8%
-E_c | E_s = Young's modulus of concrete and of steel
+E_c = Young's modulus of concrete
+E_s = Young's modulus of steel
 f_cr = stress at which concrete cracks in bending
 
 ## 1.8&
@@ -453,8 +480,10 @@ l = longest offset, m
 
 ## 2.1$
 ! m
-L_m | L_true = measured and real length
-l′ | l = real and printed length of the chain
+L_m = measured length
+L_true = real length
+l′ = real length of the chain
+l = printed length of the chain
 σ_A = standard deviation of the area
 
 ## 2.1%
@@ -469,8 +498,12 @@ C = correction of the length
 H = height above the sea
 y = the second measured value
 x = the first measured value; in the least-squares line, the value you look for
-σ_x | σ_y | σ_A = standard deviation of x, of y and of the product A
-w | a | l = weight, factor and reading in each observation
+σ_x = standard deviation of x
+σ_y = standard deviation of y
+σ_A = standard deviation of the product A
+w = weight in each observation
+a = factor in each observation
+l = reading in each observation
 
 ## 2.1$@Four PW numbers
 P = the angle that is measured
@@ -494,7 +527,8 @@ x = the measured value
 k = a fixed number
 
 ## 2.2
-E | W = east and west declination
+E = east declination
+W = west declination
 AB | BC | CD | DA = the lines of the walk, each from one station to the next
 
 ## 2.2$
@@ -503,8 +537,10 @@ QB = bearing counted from north or south, 0 to 90°
 WCB = bearing counted clockwise from north, 0 to 360°
 
 ## 2.2%
-FB | BB = fore bearing and back bearing
-TB | MB = true and magnetic bearing
+FB = fore bearing
+BB = back bearing
+TB = true bearing
+MB = magnetic bearing
 δ = declination, plus to the east
 
 ## 2.2&
@@ -517,11 +553,14 @@ D = departure: how far east a line goes
 l = length of the line
 θ = bearing of the line
 e = closing error: the gap between where you end and where you began
-ΔN | ΔE = how far north and east
+ΔN = how far north
+ΔE = how far east
 ΣL = sum of all latitudes
 δl = error of the length
-N | S = north and south
-E | W = east and west
+N = north
+S = south
+E = east
+W = west
 
 ## 2.3$
 ! P Q PQ QR RS SP N30
@@ -540,9 +579,9 @@ FS = fore sight: last reading before the instrument is moved
 d = length of the sight, km
 V = volume of earthwork, m³
 L = length between the two end sections, m
-A₁ | A₂ = areas of the two end sections, m²
+A₁ = area of the first end section, m²
+A₂ = area of the second end section, m²
 A_m = area of the middle section, m²
-a₁ | b₁ | a₂ | b₂ = readings from the middle and from outside
 e = how much the sight rises in each metre
 S = change of the reading
 D = distance to the staff
@@ -551,7 +590,10 @@ h = height of the eye, m
 O₁ | O₂ | O₃ | O₄ | O₅ | O_n = offsets
 B = width of the top
 y = height of the bank
-h₁ | h₂ | h₃ | h₄ = depths where 1, 2, 3 or 4 squares meet
+h₁ = depths where one square meets
+h₂ = depths where two squares meet
+h₃ = depths where three squares meet
+h₄ = depths where four squares meet
 A = area
 n = number of marks, of offsets, or of the side slope
 a = in the hillside formula, how far the ground lies above the road at its middle
@@ -559,6 +601,8 @@ b = half the width of the road
 r = the hill rises 1 in r
 s = the bank slopes s flat to 1 upright
 h₆ = depth where six triangles meet
+a₁ | b₁ = readings of the two staffs with the instrument in the middle
+a₂ | b₂ = readings of the two staffs with the instrument outside
 
 ## 2.4$
 ! P Q
@@ -566,7 +610,8 @@ h₆ = depth where six triangles meet
 RLs = heights above the datum
 
 ## 2.4%
-O_even | O_odd = offsets with even and with odd numbers
+O_even = offsets with even numbers
+O_odd = offsets with odd numbers
 ΔRL = last height minus first height
 
 ## 2.4&
@@ -576,7 +621,8 @@ C_r = correction for refraction, the bending of light
 α = angle for one mark of the bubble
 s = change of the staff reading; for bank slopes, s flat to 1 upright
 O_others = all offsets between the first and the last
-even | odd = offsets with even and with odd numbers
+even = offsets with even numbers
+odd = offsets with odd numbers
 
 ## 2.4$@Levels across the river
 ! A B P Q
@@ -627,7 +673,8 @@ H = flying height above sea level (above the object's base in the relief formula
 h = height of the ground or object
 d = relief displacement: how far the top of an object leans outward on the photo
 r = distance of its image from the centre of the photo
-L | W = ground length and width covered by one photo
+L = length of the land
+W = width of the land
 X | Y = place on the ground
 x = place on the photograph
 y = place on the photograph; in the tilt formula, distance from the isocentre
@@ -635,8 +682,10 @@ b = distance of the two picture centres on the photograph
 Δp = parallax difference: how much further the top jumps than the foot
 t = tilt
 h₁ = height of the foot
-L | W = length and width of the land
-l | w = length and width of a photograph
+L = length of the land
+W = width of the land
+l = length of a photograph
+w = width of a photograph
 
 ## 2.7$
 ! a c
@@ -645,8 +694,10 @@ MSL = mean sea level
 ## 2.7%
 N = number of photographs
 A = area of the land
-p_l | p_w = overlap along and across the flight, as a share
-L | W = length and width covered by one photograph
+p_l = overlap along the flight, as a share
+p_w = overlap across the flight, as a share
+L = length covered by one photograph
+W = width covered by one photograph
 
 ## 2.8
 T = tangent length: from the intersection point back to the start of the curve
@@ -664,7 +715,8 @@ M = mid-ordinate: from the long chord to the middle of the curve
 LC = long chord: straight line from the start to the end of the curve
 D = degree of the curve
 x = distance along the line
-c_n | c_{n−1} = this chord and the one before
+c_n = this chord
+c_{n−1} = the chord before
 l = length along the spiral
 y = distance from the tangent
 v = speed, m/s
@@ -696,11 +748,13 @@ w_L = liquid limit: water content at which the clay starts to flow
 w_P = plastic limit: water content at which it starts to crumble
 LI = liquidity index: 0 at the plastic limit, 1 at the liquid limit
 D_r = relative density: 0 % is loosest, 100 % is densest
-e_max | e_min = void ratio in the loosest and densest state
+e_max = void ratio in the loosest state
+e_min = void ratio in the densest state
 γ_t = bulk unit weight, kN/m³
 γ_sat = unit weight when all spaces are full of water, kN/m³
 γ′ = unit weight under water, kN/m³
-γ_min | γ_max = dry unit weight of the sand in its loosest and densest state
+γ_min = dry unit weight of the sand in its loosest state
+γ_max = dry unit weight of the sand in its densest state
 n = porosity
 a_c = air content
 n_a = air voids
@@ -712,7 +766,8 @@ V₁ = volume of the wet cake
 V_d = volume of the dry cake
 SR = shrinkage ratio
 I_f = flow index
-N₁ | N₂ = blows at the water contents w₁ and w₂
+N₁ = blows at the water content w₁
+N₂ = blows at the water content w₂
 w₁ = first water content
 w₂ = second water content
 CI = consistency index
@@ -721,13 +776,18 @@ S_t = sensitivity
 V = whole volume of the soil, grains and gaps together, m³
 
 ## 3.1$
-W_w | W_s = weight of the water and of the grains
-ρ_w | ρ_d = density of water, dry density of the soil
+W_w = weight of the water
+W_s = weight of the grains
+ρ_w = density of water
+ρ_d = dry density of the soil
 C_c = compression index
 NC = normally consolidated
-V_borrow | V_fill = volume in the pit and in the bank
-γ_d,borrow | γ_d,fill = dry unit weight in the pit and in the bank
-Vborrowγd | Vfillγd = volume × dry unit weight: the same grains in the pit and in the bank
+V_borrow = volume in the pit
+V_fill = volume in the bank
+γ_d,borrow = dry unit weight in the pit
+γ_d,fill = dry unit weight in the bank
+Vborrowγd = volume × dry unit weight in the pit: the grains stay the same
+Vfillγd = volume × dry unit weight in the bank: the grains stay the same
 RC = relative compaction: dry density compared with the densest state
 
 ## 3.1%
@@ -745,8 +805,10 @@ D = size of the grain
 W₁ = weight of the wet cake
 
 ## 3.1~
-V_s | V_v = volume of the grains, volume of the gaps
-W_w | W_s = weight of the water, weight of the grains
+V_s = volume of the grains
+V_v = volume of the gaps
+W_w = weight of the water
+W_s = weight of the grains
 
 ## 3.2
 PI = plasticity index
@@ -778,7 +840,9 @@ SW = well-graded sand
 G = first letter of the group: gravel
 
 ## 3.2&
-L | I | H = low, medium and high liquid limit
+L = low liquid limit
+I = medium liquid limit
+H = high liquid limit
 
 ## 3.3
 OMC = optimum moisture content: the water content that gives the densest packing
@@ -802,7 +866,8 @@ S = degree of saturation
 ΔV = change of the volume, m³
 
 ## 3.3$
-ρ | ρ_d = density wet, and dry
+ρ = density wet
+ρ_d = density dry
 
 ## 3.3@ΔH/H = ΔV/V
 V = volume of the layer, m³
@@ -830,7 +895,8 @@ L = length of the sample
 h = head of water
 t = time
 a = area of the standpipe
-h₁ | h₂ = head at the start and at the end
+h₁ = head at the start
+h₂ = head at the end
 h_c = height to which water climbs, cm
 C = constant of the soil
 D₁₀ = size that 10 % of the soil is finer than
@@ -845,7 +911,8 @@ x = thickness of the sand laid on top, m
 
 ## 3.4$
 γ_bulk = unit weight of the moist soil above the water table
-k_i | H_i = permeability and thickness of each layer
+k_i = permeability of each layer
+H_i = thickness of each layer
 
 ## 3.4%
 WT = water table
@@ -871,7 +938,8 @@ N_f = number of flow channels in the flow net
 N_d = number of head drops in the flow net
 i_e = exit gradient: gradient where the water comes out
 i_c = critical gradient, about 1
-k_x | k_z = permeability sideways and up-and-down
+k_x = permeability sideways
+k_z = permeability up and down
 k′ = the single permeability to use in the redrawn net
 h = total head, m
 x = distance to the side, m
@@ -880,13 +948,17 @@ u = pore pressure, kN/m²
 γ_w = unit weight of water
 σ = total stress
 σ′ = effective stress
-D₁₅ | D₅₀ | D₈₅ = sizes that 15, 50 and 85 % are finer than
+D₁₅ = size that 15 % of the grains are finer than
+D₅₀ = size that 50 % of the grains are finer than
+D₈₅ = size that 85 % of the grains are finer than
 α₁ = angle before the border
 α₂ = angle after the border
-k₁ | k₂ = permeability before and after the border
+k₁ = permeability before the border
+k₂ = permeability after the border
 
 ## 3.5$
-γ_sat | γ′ = unit weight of the full soil, and under water
+γ_sat = unit weight of the soil full of water
+γ′ = unit weight of the soil under water
 i = hydraulic gradient
 A = area of the sample
 L = length of the sample
@@ -907,7 +979,8 @@ b = side of one square of the net, m
 Δh = head lost from one line to the next, m
 i = hydraulic gradient: head lost per metre
 Δq = flow through one channel
-v_x | v_z = speed of the water sideways and upward
+v_x = speed of the water sideways
+v_z = speed of the water upward
 
 ## 3.6
 R = radius of the circular load
@@ -948,7 +1021,8 @@ e₀ = void ratio before loading
 σ′₁ = effective stress after building, kPa
 σ′_p = the largest stress the clay has ever carried, kPa
 T_v = time factor, a number with no units
-T₅₀ | T₉₀ = time factor at 50 % and at 90 % consolidation
+T₅₀ = time factor at 50 % consolidation
+T₉₀ = time factor at 90 % consolidation
 c_v = coefficient of consolidation: how fast the clay squeezes out water
 t = time
 t₉₀ = time to reach 90 % of the settlement
@@ -970,7 +1044,8 @@ wL = liquid limit, %
 U = part of the settlement that has happened
 S_s = secondary settlement
 C_α = secondary compression index
-t₁ | t₂ = beginning and end of the time you look at
+t₁ = beginning of the time you look at
+t₂ = end of the time you look at
 OCR = overconsolidation ratio
 e = void ratio
 G = specific gravity of the grains
@@ -1008,7 +1083,8 @@ c = cohesion of the clay, kPa
 σ′₁ = largest effective stress at failure, kPa
 σ′₃ = smallest effective stress at failure, kPa
 σ = pressure on the plane
-σ₁ | σ₃ = largest and smallest principal stress at failure
+σ₁ = largest principal stress at failure
+σ₃ = smallest principal stress at failure
 φ = friction angle
 N = tan²(45° + φ/2)
 A₀ = area at the start
@@ -1021,13 +1097,15 @@ h = height of the vane
 Δu = rise of the water pressure
 Δσ₁ | Δσ₃ = rise of the two principal stresses
 A | B = Skempton's coefficients
-p | q = centre and radius of Mohr's circle
+p = centre of Mohr's circle
+q = radius of Mohr's circle
 PI = plasticity index
 u = pressure of the water in the soil
 c_u = undrained cohesion
 
 ## 3.8$
-σ_v | σ_h = upright and sideways total stress, kPa
+σ_v = upright total stress, kPa
+σ_h = sideways total stress, kPa
 φ_u = friction angle without drainage
 
 ## 3.8%
@@ -1069,7 +1147,8 @@ I = current through the outer rods
 # 100 = makes it a percentage
 
 ## 3.9$
-OD | ID = outer and inner diameter
+OD = outer diameter
+ID = inner diameter
 
 ## 3.9%
 D = diameter of the pile
@@ -1084,7 +1163,8 @@ d_e = diameter of clay served by one drain
 
 ## 3.10$
 U = part of the settlement that must happen before building
-S_needed | S_final = settlement needed now, and in the end
+S_needed = settlement needed now
+S_final = settlement in the end
 n = distance ratio of the drains
 d_w = diameter of a drain
 
@@ -1096,7 +1176,8 @@ w_L = liquid limit
 PI = plasticity index
 
 ## 4.1$
-W₁ | W₂ = dry and wet weight
+W₁ = dry weight
+W₂ = wet weight
 
 ## 4.2
 C₃S = tricalcium silicate
@@ -1106,15 +1187,21 @@ C₄AF = tetracalcium aluminoferrite
 OPC = ordinary Portland cement
 P = water for normal stiffness, in % of the cement
 H = water
-Na₂O | K₂O = the two alkalis: sodium oxide and potassium oxide
+Na₂O = sodium oxide, one of the two alkalis
+K₂O = potassium oxide, one of the two alkalis
 C₃S₂H₃ = the gel that makes cement strong (calcium silicate hydrate)
 Ca(OH)₂ = calcium hydroxide, slaked lime
 
 ## 4.2$
-CaO | SiO₂ | Al₂O₃ | Fe₂O₃ | SO₃ = lime, silica, alumina, iron oxide and sulphur trioxide in the clinker, %
+CaO = lime in the clinker, %
+SiO₂ = silica in the clinker, %
+Al₂O₃ = alumina in the clinker, %
+Fe₂O₃ = iron oxide in the clinker, %
+SO₃ = sulphur trioxide in the clinker, %
 
 ## 4.2%
-IST | FST = initial and final setting time
+IST = initial setting time
+FST = final setting time
 ! Le
 
 ## 4.3
@@ -1135,12 +1222,14 @@ E_c = Young's modulus of concrete, N/mm²
 f_cr = flexural strength: stress at which concrete cracks in bending
 x = gel–space ratio: how much of the space is filled by hardened cement
 α = share of the cement that has reacted
-c | w = weights of cement and water
+c = weight of cement
+w = weight of water
 C = cement, g
 W₀ = water, g
 P = load when it breaks
 L = span, or length of the cylinder
-b | d = width and depth of the beam
+b = width of the beam
+d = depth of the beam
 a = distance of the crack from the support
 D = thickness of the cylinder
 f = strength in pulling
@@ -1178,7 +1267,8 @@ f′ = strength to aim for, N/mm²
 
 ## 4.5%
 V_a = share of the volume that is aggregate
-C | W = kg of cement and of water in 1 m³
+C = kg of cement in 1 m³
+W = kg of water in 1 m³
 G_c = specific gravity of the cement
 ρ_c = density of the cement, 3150 kg/m³
 
@@ -1210,8 +1300,10 @@ HYSD = high yield strength deformed bars
 TMT = thermo-mechanically treated bars
 l = length of one step, or of one small piece
 E = stiffness, N/mm²
-E_f | E_m = stiffness of the fibre and of the matrix
-V_f | V_m = share of the volume that is fibre, and matrix
+E_f = stiffness of the fibre
+E_m = stiffness of the matrix
+V_f = share of the volume that is fibre
+V_m = share of the volume that is matrix
 l_c = shortest length at which a fibre can break instead of slipping out
 σ_f = strength of the fibre
 τ = grip between fibre and matrix, N/mm²
@@ -1270,12 +1362,14 @@ v_d = average speed of the electrons along the wire
 n = number of free electrons in a cubic metre
 p = number of holes in a cubic metre
 n_i = electrons, or holes, in the pure material
-N_D | N_A = foreign atoms that give an electron, that take one
+N_D = foreign atoms that give an electron
+N_A = foreign atoms that take an electron
 e = charge of an electron, 1.6 × 10⁻¹⁹ C
 τ = time between two collisions
 m = mass of an electron, 9.1 × 10⁻³¹ kg
 μ = mobility: speed for each field
-μ_n | μ_p = mobility of electrons and of holes
+μ_n = mobility of electrons
+μ_p = mobility of holes
 α = change for each degree; for atoms, how easily they are pulled apart
 ΔT = change of temperature
 T = temperature in kelvin
@@ -1344,7 +1438,8 @@ RA = reduction of area
 ΔA = loss of area at the neck
 
 ## 5.1%
-σ_t | ε_t = true stress and true strain
+σ_t = true stress
+ε_t = true strain
 A_current = area at that moment
 σ_e = stress at the elastic limit
 
@@ -1352,9 +1447,12 @@ A_current = area at that moment
 τ = shear stress, N/mm²
 γ = shear strain: change of a right angle, in radians
 V = shear force; in the energy formulas, volume of the bar
-L₀ | L_f = length before and after the test
-A₀ | A_f = area before and after the test
-ε_d | ε_L = strain of the diameter and along the length
+L₀ = length before the test
+L_f = length after the test
+A₀ = area before the test
+A_f = area after the test
+ε_d = strain of the diameter
+ε_L = strain along the length
 
 ## 5.1~
 ABCD = the four corners of the small square
@@ -1383,26 +1481,34 @@ L = length of the bar, mm
 σ = stress in the bar, N/mm²
 E = Young's modulus, N/mm²
 Δ = how far the support gives way, mm
-P_s | P_b = load carried by the steel and by the brass
-E_s | E_b = Young's modulus of steel and of brass
+P_s = load carried by the steel
+P_b = load carried by the brass
+E_s = Young's modulus of steel
+E_b = Young's modulus of brass
 b₁ | b₂ = width at the two ends
 t = thickness
 R_A | R_B | R = push of the supports
 a | b = distance of the load from the two ends
 γ = weight of each volume
 W = whole weight
-P_i | A_i | E_i | σ_i = load, area, stiffness and stress of one part
-α₁ | α₂ = growth for each degree, the larger one first
+P_i = load of one part
+A_i = area of one part
+E_i = stiffness of one part
+σ_i = stress of one part
+α₁ = growth for each degree, the larger one
+α₂ = growth for each degree, the smaller one
 gap = free room at the end
 A = area of the cross-section, mm²
 δ = change of length, mm
 
 ## 5.2$
 AsEs = area of the steel times its Young's modulus
-σ_s | σ_b = stress in the steel and in the brass
+σ_s = stress in the steel
+σ_b = stress in the brass
 ! π40
 d = diameter of the rod, mm
-A_s | A_b = area of the steel and of the brass
+A_s = area of the steel
+A_b = area of the brass
 AbEb = area of the brass times its Young's modulus
 
 ## 5.2%
@@ -1423,14 +1529,16 @@ L₁ | L₂ = lengths of the two parts
 L_i = length of each part
 
 ## 5.2$@The bored bar
-A₁ | A₂ = area of the whole part and of the bored part
+A₁ = area of the whole part
+A₂ = area of the bored part
 x = length that is bored
 
 ## 5.2$@The rails in summer
 Δ = gap that is free
 
 ## 5.2@P = (α₁ − α₂)
-A₁E₁ | A₂E₂ = area times stiffness of the first and of the second material
+A₁E₁ = area times stiffness of the first material
+A₂E₂ = area times stiffness of the second material
 
 ## 5.2~
 d = diameter at the distance x, mm
@@ -1514,15 +1622,18 @@ V = shear force
 
 ## 5.4%
 S = shape factor
-b_t | b_s = width of the timber and of the steel
+b_t = width of the timber
+b_s = width of the steel
 f_cr = stress at which concrete cracks
 
 ## 5.4&
 σ_perm = allowed stress
-σ_s | σ_t = stress in the steel and in the timber
+σ_s = stress in the steel
+σ_t = stress in the timber
 m = E_s/E_t: how many times stiffer steel is than timber
 NA = neutral axis
-E_s | E_t = Young's modulus of steel and of timber
+E_s = Young's modulus of steel
+E_t = Young's modulus of timber
 M_u | M_v = parts of the moment about the two principal axes
 I_u | I_v = second moments of area about them
 u | v = distances from the two principal axes
@@ -1538,7 +1649,8 @@ NA = neutral axis: the layer that keeps its length
 a = side of the square
 d = diameter of the circle; for the pipe, the inner diameter
 D = outer diameter
-Z_sq | Z_circ = section modulus of the square and of the circle
+Z_sq = section modulus of the square
+Z_circ = section modulus of the circle
 A = area
 
 ## 5.5
@@ -1549,7 +1661,8 @@ I = second moment of area of the whole section
 b = width at that layer; for the channel, flange width
 A = area beyond the layer
 ȳ = distance of that area's centroid from the neutral axis
-τ_max | τ_avg = largest and average shear stress
+τ_max = largest shear stress
+τ_avg = average shear stress
 h = height of the section
 e = distance of the shear centre from the web
 t = thickness of the metal
@@ -1588,13 +1701,15 @@ s = distance from the tip of the flange
 ε₁ = the largest strain
 E = modulus of elasticity: how stiff the material is, N/mm²
 γ = shear strain: how much a right angle gets out of square
-σ_x | σ_y = direct stresses on the x and y faces
+σ_x = direct stress on the x face
+σ_y = direct stress on the y face
 τ = shear stress on those faces
 τ_xy = shear stress on those faces
 σ_θ = direct stress on a plane turned by θ
 τ_θ = shear stress on a plane turned by θ
 θ = angle the plane is turned through
-σ₁ | σ₂ = principal stresses: the largest and smallest direct stress
+σ₁ = largest principal stress
+σ₂ = smallest principal stress
 τ_max = largest shear stress
 C = centre of Mohr's circle: the average stress
 R = radius of Mohr's circle
@@ -1606,7 +1721,8 @@ R = radius of Mohr's circle
 
 ## 5.6$
 x = the level direction
-σ_z | ε_z = stress and strain through the thickness
+σ_z = stress through the thickness
+ε_z = strain through the thickness
 µ = millionths
 σ = direct stress on the plane, N/mm²
 
@@ -1616,7 +1732,8 @@ C = (σ_x + σ_y)/2, the centre of the circle
 σ_{1,2} = the two principal stresses
 
 ## 5.6&
-σ_max | σ_min = largest and smallest direct stress, counting zero across the plate
+σ_max = largest direct stress, counting zero across the plate
+σ_min = smallest direct stress, counting zero across the plate
 σ₃ = the third principal stress, zero in a thin plate
 γ_xy = shear strain between x and y
 ε₀ | ε₄₅ | ε₆₀ | ε₉₀ | ε₁₂₀ = strain read by the gauge at that angle
@@ -1627,17 +1744,23 @@ x | y = the directions at right angles to the two faces
 C = centre of Mohr's circle
 R = radius of Mohr's circle
 a = (σ_x − σ_y)/2
-ε₀ | ε₄₅ | ε₉₀ = strains that the three gauges read, at 0°, 45° and 90°
+ε₀ = strain that the gauge at 0° reads
+ε₄₅ = strain that the gauge at 45° reads
+ε₉₀ = strain that the gauge at 90° reads
 γ_xy = shear strain between x and y
 σ = direct stress on the plane, N/mm²
 
 ## 5.7
 τ = shear stress, N/mm²
 σ = direct stress, N/mm²
-σ₁ | σ₂ | σ₃ = principal stresses, largest to smallest
+σ₁ = the largest principal stress
+σ₂ = the middle principal stress
+σ₃ = the smallest principal stress
 τ_y = shear stress at which the material yields
 d = bolt diameter
-σ₁ | σ₂ | σ₃ = the three principal stresses
+σ₁ = the largest principal stress
+σ₂ = the middle principal stress
+σ₃ = the smallest principal stress
 μ = Poisson ratio
 P = pull in the bolt, kN
 S = force across the bolt, kN
@@ -1647,7 +1770,8 @@ E = modulus of elasticity, N/mm²
 
 ## 5.7$
 ! A D
-σ_max | σ_min = largest and smallest principal stress
+σ_max = largest principal stress
+σ_min = smallest principal stress
 σ_eq | σ_e = the single pull that is as dangerous as all stresses together
 h = depth of the section
 V_d = design shear strength
@@ -1661,7 +1785,8 @@ f_yw = yield stress of the web
 σ_i | σ_j = two of the three principal stresses
 
 ## 5.7&
-M_e | T_e = the pure moment, and the pure torque, that would be as dangerous
+M_e = the pure moment that would be as dangerous
+T_e = the pure torque that would be as dangerous
 M = bending moment
 T = torque
 f_yc = yield stress in compression
@@ -1676,7 +1801,8 @@ U_d = part of it that changes the shape
 σ_e = the single pull that is as dangerous as all stresses together
 τ_max = largest shear stress
 FoS = factor of safety
-P | V = pull and shear force on the bolt
+P = pull on the bolt
+V = shear force on the bolt
 d = diameter of the bolt
 
 ## 5.8
@@ -1697,12 +1823,16 @@ n = number of coils
 W = load on the spring
 δ = how far the spring stretches
 β = inner diameter divided by outer
-T_i | G_i | J_i = torque, stiffness and J of one part
+T_i = torque of one part
+G_i = stiffness of one part
+J_i = J of one part
 T_A | T_C = torque at the two ends
 U = energy stored
 a | b = distances of the torque from the two ends
-L_A | L_C = lengths of the two parts, m
-J_A | J_C = polar second moments of the two parts, mm⁴
+L_A = length of the part next to A, m
+L_C = length of the part next to C, m
+J_A = polar second moment of the part next to A, mm⁴
+J_C = polar second moment of the part next to C, mm⁴
 A | C = the two fixed ends
 # 32 = from adding up r² over the whole circle
 
@@ -1714,7 +1844,8 @@ Amtτ = area inside the wall × its thickness × the stress
 
 ## 5.8%
 V_e = equivalent shear
-V_u | T_u = factored shear and torsion
+V_u = factored shear
+T_u = factored torsion
 M_t = moment that stands in for the torsion
 ! Σ1
 D = diameter of the coil or the outside diameter; in the code's formula, depth of the beam
@@ -1723,7 +1854,9 @@ k = stiffness of the spring; for a bored shaft, d/D
 
 ## 5.8&
 Z_p = polar modulus, J/r_max
-L_i | G_i | J_i = length, shear modulus and J of each part
+L_i = length of each part
+G_i = shear modulus of each part
+J_i = J of each part
 V = volume of the shaft
 q = shear flow: shear force on each mm of the wall
 t = thickness of the wall
@@ -1764,7 +1897,8 @@ x | y = distance of the point from the middle
 d = diameter of the shaft, or the inner width of a hollow section, mm
 
 ## 5.9$
-σ_max | σ_min = largest and smallest stress
+σ_max = largest stress
+σ_min = smallest stress
 I = second moment of area
 
 ## 5.9%
@@ -1861,7 +1995,8 @@ d = diameter of the strut, mm
 b = breadth of the column
 
 ## 5.11%
-l | l_e = length, and effective length, of the column
+l = length of the column
+l_e = effective length of the column
 e_min = smallest distance off the middle to be allowed for
 
 ## 5.11&
@@ -1894,7 +2029,8 @@ t = wall thickness
 σ = stress in the wall of a sphere
 r = distance from the centre
 A | B = constants found from the pressure at the two faces
-Δd | ΔL = how much wider and longer
+Δd = how much wider it gets
+ΔL = how much longer it gets
 η = strength of the seam compared with the plate
 
 ## 5.12$
@@ -1906,16 +2042,21 @@ h = height of the water
 σ = allowed hoop stress, N/mm²
 
 ## 5.12%
-V | δV = volume, and its growth
+V = volume
+δV = growth of the volume
 ! Lamé
 
 ## 5.12&
-η_l | η_c = strength of the seam along the pipe and around it, compared with the plate
-ε_h | ε_l = strain around the pipe and along it
+η_l = strength of the seam along the pipe, compared with the plate
+η_c = strength of the seam around the pipe, compared with the plate
+ε_h = strain around the pipe
+ε_l = strain along the pipe
 ε_v = strain of the volume
 ε = strain of the ball's skin
-r₁ | r₂ = inner and outer radius
-p_i | p_o = pressure inside and outside
+r₁ = inner radius
+r₂ = outer radius
+p_i = pressure inside
+p_o = pressure outside
 σ_θ,max = largest hoop stress, at the inner face
 
 ## 5.12@with the strength η of the seam
@@ -1944,8 +2085,11 @@ n = number of members at that hinge
 C = number of closed loops
 
 ## 6.1~
-N | V | M = axial force, shear force and bending moment at the cut
-ΣF_x | ΣF_y = sum of the forces sideways and upward
+N = axial force at the cut
+V = shear force at the cut
+M = bending moment at the cut
+ΣF_x = sum of the forces sideways
+ΣF_y = sum of the forces upward
 
 ## 6.2
 B | C = names of joints
@@ -1992,7 +2136,8 @@ M = bending moment from the real loads
 m = bending moment from the 1-unit load
 x = distance along the member
 δ = the movement you want
-δ_v | δ_h = movement downward and sideways
+δ_v = movement downward
+δ_h = movement sideways
 P = load at the tip
 a = length of the arm
 h = height of the post
@@ -2069,8 +2214,10 @@ X = force in the extra member
 N = force in a member without the extra one
 A = area of the member
 U = energy stored
-D_s | D_k = number of extra forces, number of unknown movements
-w₁ | w₂ = load per metre on the first and the second span
+D_s = number of extra forces
+D_k = number of unknown movements
+w₁ = load per metre on the first span
+w₂ = load per metre on the second span
 # 1.25 = 10/8
 
 ## 6.4$
@@ -2120,7 +2267,8 @@ AB = the part of the beam from A to B
 k_BA | k_BC = stiffness of each member at joint B
 EI = flexural rigidity
 DF = distribution factor: each member's share of the moment
-M_A | M_B = final moments at A and B
+M_A = final moment at A
+M_B = final moment at B
 R_A | R_B | R_C = reactions
 M_AB = moment at end A of member AB
 M_BA = moment at end B of member AB
@@ -2156,14 +2304,21 @@ EI = flexural rigidity
 L = length of the member
 A = area of the bar
 E = Young's modulus
-c | s = cos θ and sin θ, where θ is the bar's angle
+c = cos θ, where θ is the bar's angle
+s = sin θ, where θ is the bar's angle
 θ = angle of the bar
 K = stiffness matrix of the whole structure
 Δ = list of unknown joint movements
 F = list of loads at the joints
-θ_B | θ_C = rotation at B and at C
-M_A | M_B | M_C = moments at A, B and C
-v₁ | v₂ | θ₁ | θ₂ = movement and rotation of each end
+θ_B = rotation at B
+θ_C = rotation at C
+M_A = moment at A
+M_B = moment at B
+M_C = moment at C
+v₁ = movement of the first end
+v₂ = movement of the second end
+θ₁ = rotation of the first end
+θ₂ = rotation of the second end
 f₁₁ | f₂₂ | f₃₃ | f₂₃ | f₃₂ = flexibilities: movement at the first number from a force 1 at the second
 k₁₁ | k₂₂ | k₃₃ | k₂₃ | k₃₂ = stiffnesses: force at the first number for a movement 1 at the second
 R_B | R_C = reactions
@@ -2171,8 +2326,12 @@ AE = stiffness of the member along its length
 
 ## 6.6$
 ΣFEM = sum of the fixed-end moments at a joint
-K₁₁ | K₁₂ | K₂₁ | K₂₂ = moment or force at the first joint for a unit movement at the second
-a | b = EI θ_B and EI θ_C, the two unknowns
+K₁₁ = moment or force at the first joint for a unit movement at the first
+K₁₂ = moment or force at the first joint for a unit movement at the second
+K₂₁ = moment or force at the second joint for a unit movement at the first
+K₂₂ = moment or force at the second joint for a unit movement at the second
+a = EI θ_B, one of the two unknowns
+b = EI θ_C, one of the two unknowns
 v = upright movement of the top
 
 ## 6.6%
@@ -2195,10 +2354,12 @@ f = flexibility: movement from a unit load
 f₁₁ | f₁₂ | f₂₁ | f₂₂ = movement at the first place from a unit load at the second
 k = stiffness
 k₁₁ | k₁₂ | k₂₂ = force at the first place for a unit movement at the second
-u | v = movement of the end along x and along y
+u = movement of the end along x
+v = movement of the end along y
 x | y = the two directions
 det = determinant: f₁₁ f₂₂ − f₁₂ f₂₁
-c | s = cos θ and sin θ
+c = cos θ
+s = sin θ
 
 ## 6.7
 RA = upward push of the support at A, kN
@@ -2218,7 +2379,8 @@ R_A = upward push of the support at A, kN
 ## 6.7$
 ! A
 x̄ = distance of the centre of the loads from the first axle
-W | ΣW = load of one axle, and of all
+W = load of one axle
+ΣW = load of all axles
 
 ## 6.7%
 x = distance of the load from the support
@@ -2294,10 +2456,13 @@ TR = transmissibility: share of the machine's force that reaches the floor
 f_n = natural frequency, Hz
 ω = forcing frequency, rad/s
 ω_n = natural frequency, rad/s
-ω₁ | ω₂ = first and second natural frequencies, rad/s
-T₁ | T₂ = first and second periods, s
+ω₁ = first natural frequency, rad/s
+ω₂ = second natural frequency, rad/s
+T₁ = first period, s
+T₂ = second period, s
 x = movement
-ẍ | ẋ = acceleration and velocity
+ẍ = acceleration
+ẋ = velocity
 c = damping coefficient
 F₀ = size of the repeating force
 t = time
@@ -2318,7 +2483,8 @@ m = mass that swings; in the building, of each floor
 ## 6.9&
 φ = angle by which the movement lags; in {φ}, the shape of a mode
 f₁ | f₂ = the two frequencies at which the swing is 0.707 of its largest value
-K | M = tables of the stiffnesses and of the masses
+K = table of the stiffnesses
+M = table of the masses
 k₁ | k₂ = stiffness of the two storeys
 
 ## 6.9$@The mill floor
@@ -2332,7 +2498,8 @@ X = size of the swing
 φ = angle by which the movement lags behind the force
 m₁ | m₂ = masses of the two floors
 k₁ | k₂ = stiffness of the two storeys
-φ₁ | φ₂ = movement of the first and second floor in one mode
+φ₁ = movement of the first floor in one mode
+φ₂ = movement of the second floor in one mode
 ω₁ | ω₂ = the two natural frequencies
 
 ## 7.1
@@ -2351,7 +2518,8 @@ q = load on the surface, kN/m²
 γ_sat = saturated unit weight
 σ′ = effective weight of the soil above
 c = cohesion
-p_a | p_p = active and passive pressure at a depth
+p_a = active pressure at a depth
+p_p = passive pressure at a depth
 z₀ = depth of the crack
 PI = plasticity index
 OCR = overconsolidation ratio
@@ -2380,14 +2548,19 @@ z_c = depth of the cracks
 h = height of the water
 
 ## 7.1~
-σ_v | σ_h = upright and sideways pressure in the soil, kPa
+σ_v = upright pressure in the soil, kPa
+σ_h = sideways pressure in the soil, kPa
 
 ## 7.2
 φ = friction angle of the soil
 q_d = ultimate bearing capacity: pressure at which the soil fails, kPa
 c = cohesion
-N_c | N_q | N_γ = bearing capacity factors, read from a table for the friction angle
-s_c | s_q | s_γ = shape factors (strip, square or round footing)
+N_c = bearing capacity factor for cohesion, from a table
+N_q = bearing capacity factor for the soil beside the footing, from a table
+N_γ = bearing capacity factor for friction below it, from a table
+s_c = shape factor for the first part of the formula
+s_q = shape factor for the second part of the formula
+s_γ = shape factor for the third part of the formula
 d_c | d_q | d_γ = depth factors
 i_c | i_q | i_γ = factors for a sloping load
 q = weight of soil above the base level, kPa
@@ -2406,8 +2579,10 @@ F = factor of safety
 γ′ = submerged unit weight
 c_u = undrained cohesion
 e_x | e_y = distance of the load from the middle
-S_f | S_p = settlement of the footing and of the plate
-B_f | B_p = width of the footing and of the plate
+S_f = settlement of the footing
+S_p = settlement of the plate
+B_f = width of the footing
+B_p = width of the plate
 N = corrected blow count
 S_a = allowed settlement, mm
 C_w = factor for the water table
@@ -2434,7 +2609,9 @@ N′ = bearing capacity factors for local shear
 B′ = width that counts
 e = distance of the load from the middle
 E_s = elastic modulus of the soil
-s_i | s_f | s_p = settlement: immediate, of the footing, of the plate
+s_i = immediate settlement
+s_f = settlement of the footing
+s_p = settlement of the plate
 I_f = influence factor for shape and stiffness
 N_φ = tan²(45° + φ/2)
 N = blow count (SPT)
@@ -2448,7 +2625,8 @@ q = allowed pressure on the ground, kN/m²
 
 ## 7.2~
 σ₃ = smallest principal stress
-K_a | K_p = active and passive pressure coefficients
+K_a = active pressure coefficient
+K_p = passive pressure coefficient
 D_f,min = least depth
 q = pressure under the footing
 
@@ -2487,7 +2665,8 @@ C = extra movement that stands for the lost energy, cm
 η_b = efficiency of the blow
 Q_uplift = load that pulls the pile out, kN
 Q_safe = safe load of the pile, kN
-n | m = piles in a row, and number of rows
+n = piles in a row
+m = number of rows
 
 ## 7.3$
 N_c = bearing capacity factor, 9 for a pile
@@ -2506,8 +2685,10 @@ Q_a = safe load, kN
 S = movement of the pile for one blow, mm
 D = length of the pile in the group formula
 N = number of piles
-E | I = Young's modulus and second moment of area of the pile
-k | n_h = stiffness of the soil: constant with depth, or growing with it
+E = Young's modulus of the pile
+I = second moment of area of the pile
+k = stiffness of the soil: constant with depth
+n_h = stiffness of the soil: growing with depth
 H = fall of the hammer, mm
 C = extra movement for the lost energy, mm
 
@@ -2515,7 +2696,8 @@ C = extra movement for the lost energy, mm
 s = spacing of the piles
 d = diameter of a pile
 θ = tan⁻¹(d/s), in degrees
-m | n = number of rows and of piles in a row
+m = number of rows
+n = number of piles in a row
 
 ## 7.4
 H = height of the slope, m
@@ -2543,7 +2725,8 @@ S_n = Taylor's stability number
 G = specific gravity of the grains
 e = void ratio
 τ = shear stress at the point, kN/m²
-c′ | φ′ = cohesion and friction angle of the grains alone
+c′ = cohesion of the grains alone
+φ′ = friction angle of the grains alone
 σ′ = effective stress, kN/m²
 
 ## 7.4$
@@ -2556,7 +2739,8 @@ z = depth of the slip surface
 u = pore water pressure
 θ = angle at the centre of the slip circle, radians
 l = length of the slip surface under one slice
-c′ | φ′ = cohesion and friction angle of the grains alone
+c′ = cohesion of the grains alone
+φ′ = friction angle of the grains alone
 R = radius of the slip circle
 d = sideways distance of the weight from the centre
 
@@ -2636,12 +2820,15 @@ y = distance from the neutral axis to the edge, mm
 k_c = depth of the neutral axis divided by d, when both reach their limit together
 
 ## 8.1&
-E_c | E_s = Young's modulus of concrete and of steel
+E_c = Young's modulus of concrete
+E_s = Young's modulus of steel
 R = ½ σ_cbc k j: moment = R b d²
 
 ## 8.1~
-ε_c | ε_s = strain of the concrete at the edge, strain of the steel
-E_c | E_s = Young's modulus of concrete and of steel
+ε_c = strain of the concrete at the edge
+ε_s = strain of the steel
+E_c = Young's modulus of concrete
+E_s = Young's modulus of steel
 k_c = depth of the neutral axis divided by d, when both reach their limit together
 
 ## 8.2
@@ -2667,7 +2854,8 @@ w_u = factored load on each metre of the beam
 σ = standard deviation
 D = total depth of the beam
 f_sc = stress in the top steel
-b_f | b_w = effective width of the flange, width of the web
+b_f = effective width of the flange
+b_w = width of the web
 l₀ = distance between the points where the moment is zero
 f_s = stress in the steel in daily use, N/mm²
 x = depth of the neutral axis, mm
@@ -2723,7 +2911,8 @@ M₁ = moment that the bars at the support can take
 V = shear at the support
 L₀ = length of the bar beyond the middle of the support
 M_e = equivalent moment
-b₁ | d₁ = distances between the corner bars, sideways and upright
+b₁ = distance between the corner bars, sideways
+d₁ = distance between the corner bars, upright
 f_y = yield strength of the steel
 M_u = factored moment
 # 0.87 = 1/1.15, where 1.15 is the safety factor of the steel
@@ -2732,7 +2921,8 @@ M_u = factored moment
 τ_ve = equivalent shear stress, with torsion
 
 ## 8.3&
-M_e1 | M_e2 = equivalent moment for the steel on the pulled face and on the pressed face
+M_e1 = equivalent moment for the steel on the pulled face
+M_e2 = equivalent moment for the steel on the pressed face
 A_s = area of the tension steel
 k = factor for thin slabs
 
@@ -2740,14 +2930,17 @@ k = factor for thin slabs
 ! A
 
 ## 8.4
-w | w_u = load per square metre, before and after the 1.5 load factor
+w = load per square metre, before the 1.5 load factor
+w_u = load per square metre, after the 1.5 load factor
 M_u = factored moment per metre width
 A_st = steel area per metre width
 L = span
 d = effective depth
 w_x = share of the load carried by the short span
-l_x | l_y = short span and long span
-M_x | M_y = moments in the short and long directions
+l_x = short span
+l_y = long span
+M_x = moment in the short direction
+M_y = moment in the long direction
 r = long side divided by short side
 α_x | α_y = moment coefficients
 α = one of the two coefficients
@@ -2777,7 +2970,8 @@ k_s = factor for the shape of the column
 W = whole load on the panel
 
 ## 8.4~
-x | y = the short and the long direction
+x = the short direction
+y = the long direction
 EI = stiffness of a strip
 
 ## 8.5
@@ -2855,7 +3049,8 @@ q_a = allowed pressure on the ground
 ## 8.6&
 P_u = factored load of the column
 A = area of the footing
-A₁ | A₂ = area over which the pressure has spread, and area of the column
+A₁ = area over which the pressure has spread
+A₂ = area of the column
 β = long side divided by short side
 k_s = factor for the shape of the column
 
@@ -2931,7 +3126,8 @@ b = width of the lintel, mm
 ## 8.9%
 t = thickness of the wall
 γ = unit weight of the brickwork
-h_ef | t_ef = effective height and thickness
+h_ef = effective height
+t_ef = effective thickness
 
 ## 8.10
 f = stress at the top or bottom edge
@@ -2953,8 +3149,10 @@ m = modular ratio
 f_c = stress in the concrete beside the wire
 ε = shrinkage strain
 η = share of the force that is left
-M_d | M_L = moment from the own weight and from the other loads
-f_cc | f_ct = allowed push and pull in the concrete
+M_d = moment from the own weight
+M_L = moment from the other loads
+f_cc = allowed push in the concrete
+f_ct = allowed pull in the concrete
 D = depth of the girder
 E = elastic modulus of the steel, 200 000 N/mm²
 α = change of direction of the cable, in radians
@@ -2995,15 +3193,20 @@ T_a = natural period of the building
 Q_i = sideways force at floor i
 W_i = weight of floor i
 h_i = height of floor i above the base
-W_j | h_j = weight and height of every floor in turn
+W_j = weight of every floor in turn
+h_j = height of every floor in turn
 h = height of a floor above the ground, m
 
 ## 8.11$
-Q₁ | Q₂ | Q₃ | Q₄ = sideways force at each floor, from below
+Q₁ = sideways force at the first floor, kN
+Q₂ = sideways force at the second floor, kN
+Q₃ = sideways force at the third floor, kN
+Q₄ = sideways force at the roof, kN
 
 ## 8.11&
 ! V
-M_c | M_b = strength of the columns and of the beams at a joint
+M_c = strength of the columns at a joint
+M_b = strength of the beams at a joint
 φ = diameter of the hoop bar
 d = width of the building in the direction of the shaking, m
 
@@ -3037,12 +3240,14 @@ I_z = second moment of area about the strong axis
 ν = Poisson's ratio
 α = growth for each °C
 γ_m1 = safety factor for breaking, 1.25
-γ_mb | γ_mw = safety factors for bolts and for welds
+γ_mb = safety factor for bolts
+γ_mw = safety factor for welds
 β_b = 1 for plastic and compact sections, Z_e/Z_p for semi-compact ones
 A_v = area that takes the shear
 f_yw = yield strength of the web
 d = depth of the web between the roundings
-M_p | M_y = plastic moment, and moment at first yield
+M_p = plastic moment
+M_y = moment at first yield
 
 ## 9.2
 V_dsb = strength of one bolt in shear
@@ -3050,7 +3255,8 @@ V_dpb = strength of one bolt in bearing on the plate
 f_ub = ultimate strength of the bolt
 A_nb = bolt area through the threads
 A_sb = bolt area through the plain shank
-n_n | n_s = number of shear planes through threads and through shank
+n_n = number of shear planes through the threads
+n_s = number of shear planes through the shank
 γ_mb = safety factor for bolts, 1.25
 k_b = factor for how close the bolt is to the edge and to other bolts
 d = bolt diameter
@@ -3065,7 +3271,8 @@ r = distance of a bolt from the centre of the group
 K = factor for the hole
 F₀ = pull in the tightened bolt
 f_yb = yield strength of the bolt
-V | T = force across and along one bolt
+V = force across one bolt
+T = force along one bolt
 V_db | T_db = the most it can take of each
 e = distance of the load from the centre
 Σr² = add up the squares of all distances
@@ -3074,7 +3281,8 @@ F_d = equal share of the load
 m = number of rows
 p = distance between the bolts
 f_y = yield strength of the plate
-f | q = stress across and along the weld
+f = stress across the weld
+q = stress along the weld
 J = polar moment of the weld lines
 d₀ = diameter of the hole, mm
 # 2.5 = found in tests: the plate in front of the bolt can take 2.5 times f_u before it tears (IS 800)
@@ -3089,7 +3297,10 @@ M20 = bolt of 20 mm
 s = size of the weld
 
 ## 9.2&
-β_lj | β_lg | β_pk | β_lw = reduction factors for a long joint, thick grip, packing plates and a long weld
+β_lj = reduction factor for a long joint
+β_lg = reduction factor for a thick grip
+β_pk = reduction factor for packing plates
+β_lw = reduction factor for a long weld
 l_j = length of the joint
 A_n = area through the threads
 γ_m0 = safety factor for yielding, 1.10
@@ -3133,7 +3344,8 @@ n = number of surfaces that rub
 i = number of the bolt
 θ = small angle by which the plate turns
 k = force of a bolt for each mm it moves
-F_i | r_i = force on that bolt, and its distance from the centre
+F_i = force on that bolt
+r_i = its distance from the centre
 F_x | F_y = parts of the force
 x | y = place of the bolt, measured from the centre
 
@@ -3153,12 +3365,15 @@ p = stagger: distance between holes along the pull
 g = gauge: distance between holes across the pull
 t = plate thickness
 T = pull in the member
-A_vg | A_vn = cut surface, whole and without holes
-A_tg | A_tn = torn surface, whole and without holes
+A_vg = cut surface, whole
+A_vn = cut surface, without the holes
+A_tg = torn surface, whole
+A_tn = torn surface, without the holes
 f_y = yield strength
 A_nc = net area of the bolted leg
 A_go = area of the free leg
-β | α = share of the free leg, share of the net area
+β = share of the free leg
+α = share of the net area
 w = width of the free leg
 b_s = way from the bolts to the tip of the free leg
 L_c = length of the row of bolts
@@ -3214,12 +3429,14 @@ V_t = sideways force for the lacing, kN
 
 ## 9.4%
 ! I z y c
-h | b = depth and width of the section
+h = depth of the section
+b = width of the section
 
 ## 9.4&
 ! I
 h = depth of the section
-b_f | t_f = width and thickness of the flange
+b_f = width of the flange
+t_f = thickness of the flange
 t_s = thickness of the base plate
 
 ## 9.5
@@ -3247,7 +3464,8 @@ M_fd = moment that the flanges take alone
 β = share that is lost
 Z_e = elastic section modulus
 b_e = length of web that is pressed
-t_w | t_f = thickness of web and flange
+t_w = thickness of the web
+t_f = thickness of the flange
 R = rounding between web and flange
 b₁ = length of the support
 h = depth of the beam
@@ -3265,7 +3483,8 @@ c = the buckling curve to use (a, b, c or d)
 ## 9.5&
 ε = √(250/f_y)
 L_LT = length between points where the flange is held
-P | P_d = load, and the most the column can take
+P = load on the column
+P_d = the most the column can take
 K_y | K_LT | C_my = factors for how load and moment act together
 M_y | M_z = moments about the two axes
 M_dy | M_dz = the most the section can take about each
@@ -3302,7 +3521,10 @@ R_A = push of the left support
 x = distance of the first wheel from the left support
 
 ## 9.7
-k1 | k2 | k3 | k4 = factors for the importance of the building, the height and surroundings, the hills, and cyclones
+k1 = factor for the importance of the building
+k2 = factor for the height and surroundings
+k3 = factor for the hills
+k4 = factor for cyclones
 Vb = basic wind speed for the region, m/s
 V_z = design wind speed at that height, m/s
 V_b = basic wind speed for the place, from the map
@@ -3312,15 +3534,21 @@ k₃ = factor for hills and valleys
 k₄ = factor for cyclone areas
 p_z = wind pressure, N/m²
 p_d = design wind pressure
-K_d | K_a | K_c = factors for wind direction, area and combined effects
-t | p | r = cost of trusses, purlins and sheets for each square metre
+K_d = factor for wind direction
+K_a = factor for area
+K_c = factor for combined effects
+t = cost of trusses for each square metre
+p = cost of purlins for each square metre
+r = cost of sheets for each square metre
 α = slope of the roof
-P | H = load on the purlin across and along the slope
+P = load on the purlin across the slope
+H = load on the purlin along the slope
 L = distance between the trusses
 M = moment
 M_z | M_y = moments in the two directions
 M_dz | M_dy = the most it can take in each
-C_pe | C_pi = pressure coefficients outside and inside
+C_pe = pressure coefficient outside
+C_pi = pressure coefficient inside
 ρ = density of air, 1.2 kg/m³
 # 0.6 = ½ × 1.2, half the density of air
 # 0.7 = the code's lower limit: never less than 70 % of p_z
@@ -3338,10 +3566,12 @@ L = span
 UDL = uniformly distributed load
 S = shape factor
 M_y = moment at the first yield
-Z_p | Z_e = plastic and elastic section modulus
+Z_p = plastic section modulus
+Z_e = elastic section modulus
 A = area
 ȳ₁ | ȳ₂ = distances of the two halves from the line between them
-b | d = width and depth
+b = width
+d = depth
 a = distance of the load from the fixed end
 # 1.5 = 6/4
 W = one load at which the beam collapses, kN
@@ -3355,8 +3585,10 @@ r = number of extra reactions
 ! I
 λ_c = true collapse load factor
 M = bending moment
-W_c | w_c = collapse load: single, and on each metre
-V | H = upright and sideways load on the frame
+W_c = collapse load, single
+w_c = collapse load, on each metre
+V = upright load on the frame
+H = sideways load on the frame
 h = height of the frame
 L = span
 
@@ -3426,11 +3658,14 @@ GM = metacentric height: positive means it stays upright
 I = second moment of the waterline area
 V = volume of water pushed aside
 BG = distance from the centre of buoyancy to the centre of gravity
-b | d = width and height of the shape
+b = width of the shape
+d = height of the shape
 S = specific gravity
-W | W′ = weight in air and in water
+W = weight in air
+W′ = weight in water
 a = acceleration
-a_x | a_z = acceleration sideways and upward
+a_x = acceleration sideways
+a_z = acceleration upward
 z = height above the lowest point of the bowl
 ω = turning speed in radians per second
 r = distance from the axis
@@ -3468,9 +3703,13 @@ b = width of the strip
 I₀ = second moment of the area about the water surface
 
 ## 10.3
-V₁ | V₂ = speed of the water at the first and at the second place, m/s
-A₁ | A₂ = area of the pipe at the first and at the second place, m²
-u | v | w = velocity in the x, y and z directions
+V₁ = speed of the water at the first place, m/s
+V₂ = speed of the water at the second place, m/s
+A₁ = area of the pipe at the first place, m²
+A₂ = area of the pipe at the second place, m²
+u = velocity in the x direction
+v = velocity in the y direction
+w = velocity in the z direction
 x | y | z = position
 a = acceleration
 a_x = acceleration in the x direction
@@ -3499,7 +3738,8 @@ q = flow between two streamlines
 A = area
 
 ## 10.4
-V₁ | V₂ = speed of the water before and after, m/s
+V₁ = speed of the water before, m/s
+V₂ = speed of the water after, m/s
 F = the force that the water feels, N
 θ = the angle of the notch
 p = pressure
@@ -3510,25 +3750,31 @@ H = total head: total energy per unit weight, m
 h_L = head lost to friction
 Q = flow, m³/s
 C_d = coefficient of discharge: real flow divided by ideal flow
-a₁ | a₂ = area of the pipe and of the throat
+a₁ = area of the pipe
+a₂ = area of the throat
 h = drop in pressure head, m of water
 x = difference in mercury levels
-S_m | S = specific gravity of the mercury and of the water
+S_m = specific gravity of the mercury
+S = specific gravity of the water
 T = time to empty
 A = plan area of the tank
 a = area of the hole
-dp | dV | dz = small changes of pressure, speed and height
+dp = small change of pressure
+dV = small change of speed
+dz = small change of height
 t = time
 L = length of the crest
 C = weir number
 V_a = speed with which the water arrives
 h_a = V_a²/(2g)
-α | β = factors for energy and momentum
+α = factor for energy
+β = factor for momentum
 u = speed at one point
 dA = a small part of the area
 p₁ | p₂ = pressure at the two places
 z₁ | z₂ = height of the two places
-V₁ | V₂ = speed at the two places
+V₁ = speed of the water before, m/s
+V₂ = speed of the water after, m/s
 H₁ | H₂ = total head at the two places, m; for a tank, the water depth at the start and at the end; for a weir, the water above the crest in front and behind
 C_c = coefficient of contraction: area of the jet divided by area of the hole
 C_v = coefficient of velocity: real jet speed divided by ideal speed
@@ -3577,13 +3823,17 @@ Re = Reynolds number: inertia compared with viscosity
 V = velocity
 L = length
 L_r = length scale: model length divided by real length
-V_r | T_r | Q_r | F_r = the same ratio for velocity, time, flow and force
+V_r = ratio of model to river for velocity
+T_r = ratio of model to river for time
+Q_r = ratio of model to river for flow
+F_r = ratio of model to river for force
 ρ = density
 μ = viscosity
 F = drag force
 D = diameter of the sphere
 φ = "some function of", to be found by experiment
-M | T = mass and time (with L, the basic dimensions)
+M = mass, a basic dimension
+T = time, a basic dimension
 p = pressure
 σ = surface tension
 n = Manning's roughness
@@ -3592,21 +3842,27 @@ a | b | c = powers you are looking for
 Fr = Froude number: inertia compared with gravity; F with a small r is the ratio of the forces
 
 ## 10.5$
-Q_m | Q_p = flow in the model and in the river
+Q_m = flow in the model
+Q_p = flow in the river
 
 ## 10.5&
-Eu | We | Ma = Euler, Weber and Mach number
+Eu = Euler number
+We = Weber number
+Ma = Mach number
 Δp = difference of pressure
 P_r = ratio of the powers
 ν_r = ratio of the kinematic viscosities
 c = speed of sound
-n | m = number of quantities, and of basic dimensions
+n = number of quantities
+m = number of basic dimensions
 
 ## 10.5@speed: √L
 L = length scale: length of the model/real length
 
 ## 10.5@ρᵃ Vᵇ Dᶜ F
-M | L | T = the three basic dimensions: mass, length and time
+M = basic dimension: mass
+L = basic dimension: length
+T = basic dimension: time
 
 ## 10.5~
 f = "depends on"
@@ -3652,7 +3908,8 @@ a = area of the tank and of the pipe
 L₁ | L₂ = lengths of the pipes
 D₁ | D₂ = diameters of the pipes
 H_J = height of the energy line where the pipes meet
-V₁ | V₂ = speed before and behind
+V₁ = speed before
+V₂ = speed behind
 J = the point where the pipes meet
 V = average speed of the water in the pipe, m/s
 A = area of the pipe, m²
@@ -3664,7 +3921,8 @@ Q₁ | Q₂ = flow in the two branches
 
 ## 10.6&
 f′ = the other friction coefficient, f/4
-L_i | D_i = length and diameter of each pipe
+L_i = length of each pipe
+D_i = diameter of each pipe
 n = power of the flow in the loss
 V_max = speed in the middle
 k = height of the bumps; K in valves, the loss factor
@@ -3729,7 +3987,8 @@ L = length of the plate; in the lift formulas, the lift
 
 ## 10.8
 S1 = slope of the energy line
-R1 | R2 = hydraulic radius at the first and the second place, m
+R1 = hydraulic radius at the first place, m
+R2 = hydraulic radius at the second place, m
 V = average velocity, m/s
 n = Manning's roughness: bigger for rougher channels
 R = hydraulic radius: flow area divided by wetted perimeter
@@ -3753,10 +4012,12 @@ d = size of the stones
 τ₀ = pull of the water on the bed
 γ = unit weight of water
 c = speed of a small wave
-y₁ | y₂ = depth before and after
+y₁ = depth before
+y₂ = depth after
 F = specific force
 ȳ = depth of the centre of the area
-V₁ | V₂ = speed before and after
+V₁ = speed before
+V₂ = speed after
 V_w = speed of the surge
 q_max = largest flow for each metre of width
 ρ = density of water, 1000 kg/m³
@@ -3769,10 +4030,16 @@ k = a fixed number
 ky0 = the number k × the depth
 
 ## 10.8&
-α | β = factors for energy and for momentum
+α = factor for energy
+β = factor for momentum
 M = specific force
 z̄ = depth of the centroid of the water
 Δz = height of the hump
+
+## 10.8$@Velocity distribution factors
+V = speed at the height y, m/s
+y = height above the bed, m
+y₀ = depth of the water, m
 
 ## 10.9
 y = depth of water
@@ -3804,7 +4071,8 @@ Q = flow, m³/s
 ΔE = difference of the specific energy
 
 ## 10.10
-y₁ | y₂ = depth before and after the jump
+y₁ = depth before the jump
+y₂ = depth after the jump
 Fr₁ = Froude number before the jump
 V₁ = velocity before the jump
 E_L = head lost in the jump
@@ -3814,7 +4082,8 @@ Fr₂ = Froude number after the jump
 E₁ = energy before the jump
 r = y₂/y₁
 y_t = depth of the river below
-A₁ | A₂ = area before and after
+A₁ = area before
+A₂ = area after
 ȳ₁ | ȳ₂ = depth of the centre of the area
 γ = unit weight of water, 9.81 kN/m³
 
@@ -3824,7 +4093,8 @@ y = depth of the still water
 ## 10.10&
 Q = flow under the gate, m³/s
 C_d = coefficient of discharge
-b | a = width of the gate, and how far it is open
+b = width of the gate
+a = how far the gate is open
 c = speed of the wave
 V = speed of the water
 
@@ -3857,16 +4127,25 @@ B = width of the wheel
 γ = unit weight of water
 η₀ = overall efficiency
 V₁ = speed of the water at the inlet
-u₁ | u₂ = speed of the wheel at the inlet and at the outlet
+u₁ = speed of the wheel at the inlet
+u₂ = speed of the wheel at the outlet
 V_r = speed of the water seen from the blade
-V_w | V_w1 | V_w2 = part of the speed along the rim, whirl
-V_f | V_f1 = part of the speed across the rim, flow
+V_w = part of the speed along the rim, whirl
+V_w1 = part of the speed along the rim, whirl, at the inlet
+V_w2 = part of the speed along the rim, whirl, at the outlet
+V_f = part of the speed across the rim, flow
+V_f1 = part of the speed across the rim, flow, at the inlet
 p = pressure
-H_a | H_v = height of the air pressure and of the vapour pressure
+H_a = height of the air pressure
+H_v = height of the vapour pressure
 H_s = height of the wheel above the water below
-V₂ | V₃ = speed at the top and at the bottom of the tube
+V₂ = speed at the top of the tube
+V₃ = speed at the bottom of the tube
 σ = Thoma's number
-N_m | D_m | P_m | η_m = speed, size, power and efficiency of the model
+N_m = speed of the model
+D_m = size of the model
+P_m = power of the model
+η_m = efficiency of the model
 η = efficiency
 
 ## 10.11$
@@ -3878,8 +4157,11 @@ F_n = force at right angles to the plate
 C_v = coefficient of velocity
 σ_critical = value below which bubbles begin to form
 H_atm = air pressure as a height of water
-N_u | Q_u | P_u = speed, flow and power for a head of 1 m
-D | d = diameter of the wheel and of the jet
+N_u = speed for a head of 1 m
+Q_u = flow for a head of 1 m
+P_u = power for a head of 1 m
+D = diameter of the wheel
+d = diameter of the jet
 
 ## 10.11@pressure below the wheel
 k = share of the speed energy that is lost in the tube
@@ -3896,7 +4178,8 @@ H = head
 N = speed of the pump
 D = diameter of the impeller
 P = power
-u₁ | u₂ = speed of the wheel inside and outside
+u₁ = speed of the wheel at its inner edge
+u₂ = speed of the wheel at its outer edge
 V_w2 = whirl of the water at the outlet
 V_f | V_f1 | V_f2 = speed of the water across the wheel
 φ = angle of the blade at the outlet
@@ -3923,11 +4206,13 @@ P_shaft = power on the shaft
 H_static = height that the water is lifted
 k = resistance of the pipe
 h_a = head needed to speed up the water
-l | a = length and area of the pipe
+l = length of the pipe
+a = area of the pipe
 ω = turning speed of the crank, rad/s
 r = radius of the crank
 θ = angle of the crank
-Q_th | Q_act = calculated and real flow
+Q_th = calculated flow
+Q_act = real flow
 
 ## 10.13
 P = power
@@ -3988,7 +4273,8 @@ W = W-index
 E = evaporation
 ρ = density of water
 L = heat that turns 1 kg of water into vapour
-e_w | e_a = vapour pressure at the water and in the air, mm of mercury
+e_w = vapour pressure at the water, mm of mercury
+e_a = vapour pressure in the air, mm of mercury
 V = wind, km/h
 p = air pressure, mm of mercury; in the formula for plants, share of daylight, %
 C = a number for the lake
@@ -4086,13 +4372,16 @@ K = frequency factor, from the return period; in flood routing, the travel time 
 K₁₀₀ = frequency factor for 100 years
 σ = standard deviation of the yearly peaks
 Q₁₀₀ = the 100-year flood
-I₁ | I₂ = inflow at the start and end of the time step
-O₁ | O₂ = outflow at the start and end of the time step
+I₁ = inflow at the start of the time step
+I₂ = inflow at the end of the time step
+O₁ = outflow at the start of the time step
+O₂ = outflow at the end of the time step
 C₀ | C₁ | C₂ = routing coefficients; they always add up to 1
 C = the three routing coefficients in order
 x = weighting between inflow and outflow, 0 to 0.5
 Δt = time step, h
-p | q = chance that it comes, and that it doesn't come, in one year
+p = chance that it comes in one year
+q = chance that it doesn't come in one year
 r = how many times
 P = chance
 y = a step in Gumbel's method
@@ -4100,7 +4389,8 @@ V = speed of the water
 N = turns per second; in flood routing, a step
 a | b = numbers of the meter
 S = water stored in the reach
-I | O = inflow and outflow
+I = inflow
+O = outflow
 dS/dt = how quickly the storage grows
 
 ## 11.4$
@@ -4108,15 +4398,19 @@ D = the denominator K − K x + 0.5 Δt
 
 ## 11.4&
 Q = flow, m³/s
-G | a = water level, and level at which the flow is zero
+G = water level
+a = water level at which the flow is zero
 C | β = numbers of the station
-C_D | C_R = numbers of Dickens and of Ryves for the region
+C_D = number of Dickens for the region
+C_R = number of Ryves for the region
 A = area of the catchment, km²
 P = chance in one year
 m = rank of the flood, 1 for the largest
 N = number of years of record
-S₁ | S₂ = water stored at the start and at the end of the step
-y_n | S_n = Gumbel's average and spread for a short record
+S₁ = water stored at the start of the step
+S₂ = water stored at the end of the step
+y_n = Gumbel's average for a short record
+S_n = Gumbel's spread for a short record
 
 ## 11.5
 Q = pumping rate
@@ -4126,7 +4420,6 @@ r₁ | r₂ = distance of those wells from the pumped well
 R = radius of influence: the distance from the well at which the drawdown has become almost zero
 b = thickness of the confined aquifer
 s = drawdown: how far the water level has dropped
-s₁ | s₂ = drawdown at the two wells; for the open well, at the start and end
 T = transmissivity: permeability times thickness
 t = time since pumping began
 r = distance from the pumped well
@@ -4138,9 +4431,12 @@ u = r²S/(4Tt), a number without a unit that puts distance and pumping time toge
 v = speed by Darcy's law
 i = slope of the water level
 n = porosity
-α | β = how much sand and water can be squeezed
+α = how much the sand can be squeezed
+β = how much the water can be squeezed
 γ = unit weight of water
 r_w = radius of the well, m
+s₁ = drawdown at the first well; for the open well, at the start
+s₂ = drawdown at the second well; for the open well, at the end
 
 ## 11.5$
 D = diameter of the well
@@ -4149,7 +4445,8 @@ D = diameter of the well
 Δs = difference of the drawdowns
 
 ## 11.5&
-S_y | S_r = share of the water that drains out, and that stays
+S_y = share of the water that drains out
+S_r = share of the water that stays
 W(u) = Theis's well function, from a table
 
 ## 11.5$@Three more PW well
@@ -4163,7 +4460,8 @@ t = time in which the water rises from s₁ to s₂, h
 K = water that the well gives in an hour for each metre of drawdown, m³/h for each m
 
 ## 11.5~
-dh | dr = a small change of the water level, over a small distance
+dh = a small change of the water level
+dr = a small distance
 h = water level above the bottom of the aquifer, m
 b = thickness of the aquifer, m
 
@@ -4181,7 +4479,8 @@ T = years until the volume is full
 
 ## 11.6&
 K = water missing so far
-D_t | Q_t = demand and inflow in the month t
+D_t = demand in the month t
+Q_t = inflow in the month t
 
 ## 11.7
 Q = flow needed at the head of the canal, m³/s
@@ -4200,14 +4499,20 @@ y = depth of the water on the field
 f = how fast the soil drinks, per hour
 A = area
 t = time
-Na | Ca | Mg = sodium, calcium and magnesium in the water, milliequivalents per litre
+Na = sodium in the water, milliequivalents per litre
+Ca = calcium in the water, milliequivalents per litre
+Mg = magnesium in the water, milliequivalents per litre
 SAR = sodium adsorption ratio
 EC = electrical conductivity: how salty the water is
 S = distance between the drains
 K = permeability of the soil
-a | b = height of the pipes and of the highest water above the tight layer
+a = height of the pipes above the tight layer
+b = height of the highest water above the tight layer
 q = water that one metre of drain carries off
-CIR | NIR | FIR | GIR = water needed by the plant, in the field, at the field's edge, at the head of the canal
+CIR = water needed by the plant
+NIR = water needed in the field
+FIR = water needed at the field's edge
+GIR = water needed at the head of the canal
 Na₂CO₃ = sodium carbonate
 CaSO₄ = calcium sulphate, gypsum
 CaCO₃ = calcium carbonate, lime
@@ -4290,13 +4595,16 @@ G_E,safe = the safe exit gradient for that sand
 φ_E1 | φ_D1 | φ_C1 = the same at the front cut-off
 
 ## 11.9%
-L_h | L_v = level and upright parts of the path
+L_h = level parts of the path
+L_v = upright parts of the path
 
 ## 11.9&
 L_w = weighted creep length
-L_horizontal | L_vertical = level and upright parts of the path
+L_horizontal = level parts of the path
+L_vertical = upright parts of the path
 F = flexibility of the outlet
-q | Q = flow through the outlet, and in the distributary
+q = flow through the outlet
+Q = flow in the distributary
 
 ## 11.10
 P = push of the water on each metre of the dam, kN
@@ -4314,9 +4622,11 @@ K_a = active earth pressure coefficient
 γ′ = weight of the silt under water
 h_w = height of the waves
 F = length of the lake along the wind, km
-k_h | k_v = earthquake as a share of gravity, sideways and up or down
+k_h = earthquake as a share of gravity, sideways
+k_v = earthquake as a share of gravity, up or down
 W = weight of the dam
-ΣV | ΣH = all upright and all sideways forces
+ΣV = all upright forces
+ΣH = all sideways forces
 e = distance from the middle of the base
 q = grip between dam and rock, kN/m²
 α = angle of the back face
@@ -4324,7 +4634,8 @@ p = water pressure at the toe
 σ₁ = largest stress
 σ_toe = upright stress at the toe
 τ = shear stress
-x | y = distance behind and below the crest
+x = distance behind the crest
+y = distance below the crest
 H_d = height of the water above the crest in the design flood
 Q = flow over the spillway
 C = weir number
@@ -4360,7 +4671,8 @@ q = flow for each metre of width
 ## 12.1
 P_n = population after n decades
 P₀ = last census count (in the logistic formula: the first of the three counts)
-P₁ | P₂ = the second and the third of three counts at equal distances in time
+P₁ = the second of three counts at equal distances in time
+P₂ = the third of three counts at equal distances in time
 P_s = saturation population: the number at which the town is full
 n = number of decades from the last count
 r = growth in a decade, in percent
@@ -4412,7 +4724,8 @@ p_s = normal pressure in the pipe, N/mm²
 ! N
 
 ## 12.1&
-r | r₀ = average increase, and last increase, in %
+r = average increase, in %
+r₀ = last increase, in %
 d = average decrease of the percentage
 e = 2.718, the base of natural logarithms
 t₁ = years between two counts
@@ -4440,7 +4753,11 @@ P = population
 
 ## 12.2
 CaCO₃ = calcium carbonate (limestone); hardness and alkalinity are reported as if they were this
-Ca | Mg | Na | Al | Fe = calcium, magnesium, sodium, aluminium, iron
+Ca = calcium
+Mg = magnesium
+Na = sodium
+Al = aluminium
+Fe = iron
 HCO₃ | HCO₃⁻ = bicarbonate
 CO₃ | CO₃²⁻ = carbonate
 OH = hydroxide
@@ -4463,11 +4780,14 @@ C_i = measured value
 S_i = limit for this value
 q_i = quality rating of one test
 WQI = water quality index
-N₁ | V₁ = strength and volume of the acid or alkali that you add
-N₂ | V₂ = strength and volume of the sample
+N₁ = strength of the acid or alkali that you add
+V₁ = volume of the acid or alkali that you add
+N₂ = strength of the sample
+V₂ = volume of the sample
 pH = how sour the water is: 7 is neutral, less is acid
 pOH = the same measure for OH⁻
-[H⁺] | [OH⁻] = moles of hydrogen and of hydroxide in one litre
+[H⁺] = moles of hydrogen in one litre
+[OH⁻] = moles of hydroxide in one litre
 Mn²⁺ = manganese dissolved in the water
 OH⁻ = hydroxide
 Mn(OH)₂ = manganese hydroxide
@@ -4493,14 +4813,17 @@ Cl⁻ = chloride
 ! E
 
 ## 12.2$@Alkalinity with two
-V₁ | V₂ = acid used until the first and until the second change of colour, mL
+V₁ = acid used until the first change of colour, mL
+V₂ = acid used until the second change of colour, mL
 
 ## 12.3
 V_s = settling velocity: the constant speed at which a grain sinks
 V₀ | V_0 = surface overflow rate, Q divided by A
 Q = flow
 A = area of the tank or filter, seen from above
-L | B | H = length, width and depth of the tank
+L = length of the tank
+B = width of the tank
+H = depth of the tank
 d = diameter of the grain
 D = diameter of a round tank
 G = specific gravity of the grain; in stirring: velocity gradient, per second
@@ -4518,13 +4841,18 @@ V = volume of the tank
 t = time
 Gt = velocity gradient times time
 h = pressure needed to lift the sand, in metres of water
-z | z_e = depth of the sand, and its depth while it's being washed
-n | n_e = porosity (share of the gaps) of the sand, and its porosity while it's being washed
+z = depth of the sand
+z_e = depth of the sand while it's being washed
+n = porosity (share of the gaps) of the sand
+n_e = porosity (share of the gaps) of the sand while it's being washed
 V_B = upward speed of the wash water
-D₁₀ | D₆₀ = size below which 10 % or 60 % of the sand lies
-N | N₀ = living germs after the time t, and at the start
+D₁₀ = size below which 10 % of the sand lies
+D₆₀ = size below which 60 % of the sand lies
+N = living germs after the time t
+N₀ = living germs at the start
 k = rate at which germs die, per minute
-C | Ct = concentration of chlorine, and concentration times time
+C = concentration of chlorine
+Ct = concentration times time
 HOCl = hypochlorous acid (strong) and hypochlorite (weak): the two forms of free chlorine
 Cl₂ = chlorine
 HCl = hydrochloric acid
@@ -4580,10 +4908,14 @@ F = force on the paddles, N
 q = flow in an hour
 ML = million litres
 M = chlorine used in a day
-C₁ | C₂ = chlorine before and after the change
-Q₁ | Q₂ = flow before and after
-M₁ | M₂ = chlorine per day before and after
-t₁ | t₂ = contact time before and after
+C₁ = chlorine before the change
+C₂ = chlorine after the change
+Q₁ = flow before the change
+Q₂ = flow after the change
+M₁ = chlorine per day before the change
+M₂ = chlorine per day after the change
+t₁ = contact time before the change
+t₂ = contact time after the change
 Ca²⁺ | Ca = calcium
 Na⁺ = sodium
 
@@ -4636,11 +4968,14 @@ n = power of the flow in the loss, for example 1.85
 ## 12.4$
 ! A B CA AC m
 h = loss of head in a pipe
-Q₁ | Q₂ = flow in the old and in the new pipe
-D₁ | D₂ = diameter of the old and of the new pipe
+Q₁ = flow in the old pipe
+Q₂ = flow in the new pipe
+D₁ = diameter of the old pipe
+D₂ = diameter of the new pipe
 
 ## 12.4&
-L_i | D_i = length and diameter of each pipe
+L_i = length of each pipe
+D_i = diameter of each pipe
 pH = how sour the water is
 pH_s = pH at which the water neither dissolves nor deposits lime
 p = pressure inside the pipe
@@ -4672,7 +5007,8 @@ C = runoff coefficient: the share of the rain that runs off
 I = intensity of the rain, mm per hour
 A = area that drains to this point, in hectares
 t = time of concentration, in minutes
-a | b = numbers in the rain formula: 30 and 10 up to 20 minutes, 40 and 20 above
+a = number in the rain formula: 30 up to 20 minutes, 40 above
+b = number in the rain formula: 10 up to 20 minutes, 20 above
 H₂S = hydrogen sulphide
 ML = million litres
 θ = half of the angle at the centre that the water covers, radians
@@ -4686,16 +5022,22 @@ C₂ = runoff coefficient of the second part
 ## 12.5$
 L = length of the drain
 t_f = time in the drain
-C_i | b_i = runoff coefficient and width of each strip
-t_c | t_i = time of concentration, and time to the inlet
+C_i = runoff coefficient of each strip
+b_i = width of each strip
+t_c = time of concentration
+t_i = time to the inlet
 
 ## 12.5&
 S_s = slope for the same cleaning effect
 γ = unit weight of water
-C_i | A_i = runoff coefficient and area of each part
+C_i = runoff coefficient of each part
+A_i = area of each part
 y = depth of the water
 α = angle at the centre between the ends of the water surface, radians
-A_f | R_f | V_f | Q_f = area, hydraulic radius, speed and flow of the full pipe
+A_f = area of the full pipe
+R_f = hydraulic radius of the full pipe
+V_f = speed of the full pipe
+Q_f = flow of the full pipe
 a | b = numbers of the rain formula
 A = area of the water in the pipe; in the rain formula, the area that drains, hectares
 
@@ -4708,25 +5050,31 @@ L₀ = ultimate BOD: all the oxygen that bacteria need in the end
 L_t = BOD that is left after t days
 y_t = BOD that has been used after t days
 k = rate of the reaction, per day
-k_T | k₂₀ = rate at the temperature T, and at 20 °C
+k_T = rate at the temperature T
+k₂₀ = rate at 20 °C
 T = temperature in °C
 t = time in days
 e = 2.718, the base of natural logarithms
 S = relative stability, percent
-DO₁ | DO₂ = dissolved oxygen in the bottle at the start and at the end
-V_bottle | V_sample = volume of the bottle and of the sewage in it
+DO₁ = dissolved oxygen in the bottle at the start
+DO₂ = dissolved oxygen in the bottle at the end
+V_bottle = volume of the bottle
+V_sample = volume of the sewage in it
 H₂S = hydrogen sulphide
 CO₂ = carbon dioxide
 H₂O = water
 O₂ = oxygen
 C₆H₁₂O₆ = glucose, a sugar
 x = short for e^(−2k)
-y₂ | y₄ = BOD after 2 and after 4 days, mg/L
+y₂ = BOD after 2 days, mg/L
+y₄ = BOD after 4 days, mg/L
 
 ## 12.6$
-DO_i | DO_f = oxygen at the start and at the end, mg/L
+DO_i = oxygen at the start, mg/L
+DO_f = oxygen at the end, mg/L
 p = share of sewage in the bottle
-DOsewage | DOwater = oxygen in the sewage and in the dilution water
+DOsewage = oxygen in the sewage
+DOwater = oxygen in the dilution water
 θ = factor for one degree, 1.047
 y₅ = oxygen used up in five days
 C₆H₆ = benzene
@@ -4739,9 +5087,12 @@ y = oxygen used up after t days
 
 ## 12.6&
 DO = dissolved oxygen, mg/L
-V_s | DO_s = volume of the sample, and its oxygen
-V_d | DO_d = volume of the dilution water, and its oxygen
-D₁ | D₂ = oxygen in the bottle at the start and at the end
+V_s = volume of the sample
+DO_s = oxygen of the sample
+V_d = volume of the dilution water
+DO_d = oxygen of the dilution water
+D₁ = oxygen in the bottle at the start
+D₂ = oxygen in the bottle at the end
 B₁ | B₂ = the same in the bottle with seed only
 P = share of the sample in the bottle
 ! B
@@ -4754,8 +5105,10 @@ C = carbon
 
 ## 12.7
 Q = flow of sewage, m³ per day
-Q_r | Q_s = flow of the river, and of the sewage
-C_r | C_s = concentration in the river, and in the sewage
+Q_r = flow of the river
+Q_s = flow of the sewage
+C_r = concentration in the river
+C_s = concentration in the sewage
 C = concentration after mixing
 L = BOD that is still left
 L₀ = ultimate BOD after mixing with the river, mg/L
@@ -4770,7 +5123,8 @@ V = volume of the tank
 X = concentration of the bacteria (sludge) in the tank
 X_R = concentration of the sludge at the bottom of the settling tank
 Q_R = flow of the return sludge
-S₀ | S = BOD₅ of the water that enters, and of the cleaned water
+S₀ = BOD₅ of the water that enters
+S = BOD₅ of the cleaned water
 Y = yield: kg of new bacteria from 1 kg of BOD₅
 θ = sludge age: how long the bacteria stay in the plant, days
 k_e = share of the bacteria that uses itself up per day
@@ -4780,8 +5134,9 @@ SVI = sludge volume index, mL per gram
 W = BOD₅ load, kg per day
 F = factor for the return flow of the trickling filter
 R = return flow divided by the sewage flow
-V₁ | V₂ = volume of the sludge before and after
-p₁ | p₂ = water content before and after, percent
+V₂ = volume of the sludge after
+p₁ = water content before, percent
+p₂ = water content after, percent
 t = time in days
 V_s = speed between the bars, m/s
 V_a = speed in front of the screen, m/s
@@ -4807,8 +5162,10 @@ V₂ = volume of the second stage, hectare-metres (filters); volume of the diges
 F₂ = recirculation factor of the second stage
 Q_L = water load on the bed
 q = water that the soil takes, litres per m² and day
-P_s | P_w = share of solids and of water in the sludge, %
-S_o | S_m = specific gravity of the organic and of the mineral part
+P_s = share of solids in the sludge, %
+P_w = share of water in the sludge, %
+S_o = specific gravity of the organic part
+S_m = specific gravity of the mineral part
 S_sl = specific gravity of the whole sludge
 S_s = specific gravity of the solids
 B = width of the grit chamber, m
@@ -4822,21 +5179,28 @@ CH₄ = methane
 k = how quickly the bacteria work, per day
 F₁ = recirculation factor of the first filter
 K = how easily the sewage is cleaned, a number from tests
+V₁ = volume of the sludge before
 
 ## 12.7$
-C_w | Q_w = concentration and flow of the sewage
-DOsat | DOmix = the most oxygen that the water can hold, and what it has after mixing
+C_w = concentration of the sewage
+Q_w = flow of the sewage
+DOsat = oxygen: the most that the water can hold
+DOmix = oxygen: what it has after mixing
 x = distance down the river
 MLSS = sludge in the tank, mg/L
 SS = suspended solids
-M₁ | M₂ = dry solids before and after, kg a day
-G₁ | G₂ = specific gravity of the sludge before and after
+M₁ = dry solids before, kg a day
+M₂ = dry solids after, kg a day
+G₁ = specific gravity of the sludge before
+G₂ = specific gravity of the sludge after
 ρ_w = density of water
 p = share of water in the sludge
-S_in | S_out = BOD₅ that enters and that leaves, mg/L
+S_in = BOD₅ that enters, mg/L
+S_out = BOD₅ that leaves, mg/L
 
 ## 12.7%
-N | P = nitrogen and phosphorus
+N = nitrogen
+P = phosphorus
 g = gram
 
 ## 12.7&
@@ -4901,10 +5265,12 @@ OH⁻ = hydroxide, the part that makes water alkaline
 pH = how sour the water is: 7 is neutral
 NaOH = caustic soda
 H₂O = water
-Q_i | C_i = volume and BOD₅ of each shift
+Q_i = volume of each shift
+C_i = BOD₅ of each shift
 Cr(OH)₃ = chromium hydroxide
 Cr³⁺ = chromium
-O | H = oxygen and hydrogen
+O = oxygen
+H = hydrogen
 Q = flow, m³ a day
 ρ = density of the wet sludge
 η = share that is removed
@@ -4937,16 +5303,26 @@ W = mass of the sample as delivered
 D = mass after drying at 105 °C
 BF = part of the organic matter that can rot
 LC = lignin, % of the dry organic mass
-C | H | O | N | S = carbon, hydrogen, oxygen, nitrogen and sulphur
+C = carbon
+H = hydrogen
+O = oxygen
+N = nitrogen
+S = sulphur
 CH₄ = methane
 k = permeability of the clay, m/s
 A = area of the landfill, m²
 g = gram
 
 ## 12.9$
-NH₃ | SO₂ | NO₂ | O₂ = ammonia, sulphur dioxide, nitrogen dioxide, oxygen
+NH₃ = ammonia
+SO₂ = sulphur dioxide
+NO₂ = nitrogen dioxide
+O₂ = oxygen
 m = mass
-mC | mH | mO | mN = mass of carbon, hydrogen, oxygen and nitrogen, g
+mC = mass of carbon, g
+mH = mass of hydrogen, g
+mO = mass of oxygen, g
+mN = mass of nitrogen, g
 w = share of water
 
 ## 12.9%
@@ -4954,14 +5330,21 @@ a | b = constants of the driving time, measured for the town
 
 ## 12.9&
 pH = how sour it is: 7 is neutral
-a | b | c | d = numbers of the atoms C, H, O and N
+a = number of C atoms
+b = number of H atoms
+c = number of O atoms
+d = number of N atoms
 ρ_i = density of each part
 
 ## 12.9$@Methane from one
-a | b | c | d = moles of carbon, hydrogen, oxygen and nitrogen
+a = moles of carbon
+b = moles of hydrogen
+c = moles of oxygen
+d = moles of nitrogen
 
 ## 12.9$@Mixing sewage sludge
-m_i | w_i = mass of each part, and its share of water
+m_i = mass of each part
+w_i = share of water in each part
 x = tonnes of sludge
 
 ## 12.9@trips in 8 hours
@@ -4971,8 +5354,10 @@ N = number of trips
 M = mass of one mole, grams
 I = index of one pollutant; for sound: energy that passes through 1 m² each second
 I₀ = the weakest sound that can be heard, 10⁻¹² W/m²
-I_lo | I_hi = index at the lower and at the upper corner
-C_lo | C_hi = concentration at the lower and at the upper corner
+I_lo = index at the lower corner
+I_hi = index at the upper corner
+C_lo = concentration at the lower corner
+C_hi = concentration at the upper corner
 C = concentration, µg/m³ or g/m³
 z = height above the ground, km
 h = height of the chimney, m
@@ -4982,27 +5367,34 @@ Q = what comes out: kg/h, t/h or g/s, as stated; for a precipitator the flow of 
 V = speed of the smoke in the chimney, m/s
 d = inside diameter of the chimney, m
 u = wind speed, m/s
-T_s | T_a = temperature of the smoke and of the air, kelvin
+T_s = temperature of the smoke, kelvin
+T_a = temperature of the air, kelvin
 p = pressure: of the air in mbar (chimney), of the sound in pascals (noise)
 p₀ = the weakest sound pressure that can be heard, 20 µPa
-σ_y | σ_z = how far the smoke has spread to the side, and up and down, m
+σ_y = how far the smoke has spread to the side, m
+σ_z = how far the smoke has spread up and down, m
 η = efficiency
 w = speed at which dust moves to the plate, m/s
 A = area of the plates, m²
 e = 2.718, the base of natural logarithms
 L = sound level in decibels, dB
-L₁ | L₂ = sound level at the distances r₁ and r₂
+L₁ = sound level at the distance r₁
+L₂ = sound level at the distance r₂
 r₁ | r₂ = distances from the source, m
-L_i | t_i = each single level, and how long it lasts
+L_i = each single level
+t_i = how long that level lasts
 L_eq = constant level with the same energy
 SO₂ = sulphur dioxide
 CO = carbon monoxide
 CO₂ = carbon dioxide
-PM2.5 | PM10 = dust smaller than 2.5 µm, and smaller than 10 µm
+PM2.5 = dust smaller than 2.5 µm
+PM10 = dust smaller than 10 µm
 S = sulphur
 R = gas constant, 0.0821 L·atm/(mol·K)
-u₁ | u₂ = wind speed at the lower and the higher point, m/s
-z₁ | z₂ = their heights, m
+u₁ = wind speed at the lower point, m/s
+u₂ = wind speed at the higher point, m/s
+z₁ = height of the lower point, m
+z₂ = height of the higher point, m
 y = distance to the side of the plume, m
 λ = wavelength, m
 f = frequency, Hz
@@ -5026,7 +5418,8 @@ L_i = level of each sound
 ! Σ10
 
 ## 12.10$@Number of filter bags
-d | L = diameter and length of a bag, m
+d = diameter of a bag, m
+L = length of a bag, m
 
 ## 12.10@volume of one mole
 p = pressure of the air, atm
@@ -5053,7 +5446,8 @@ O = a single atom of oxygen
 
 ## 12.11$
 R1 | R2 | R3 = the three rivers
-Q_i | C_i = flow and concentration of each river
+Q_i = flow of each river
+C_i = concentration of each river
 ! m
 E = energy that the eagle needs
 W = phosphorus that enters in a year
@@ -5103,9 +5497,11 @@ S = sight distance
 L_t = length of the transition curve
 C = how quickly the sideways acceleration may grow, m/s³
 N = change of the slope; for the tilt, it rises 1 in N
-W | W_e = width of the road, and extra width in the bend
+W = width of the road
+W_e = extra width in the bend
 n₁ = first slope
-x | y = distance along and below the tangent
+x = distance along the tangent
+y = distance below the tangent
 V_B = speed of the slow car that is overtaken, km/h
 # 127 = 3.6² × 9.81: it turns km/h into m/s and puts in g
 # 225 = 127/0.75²: only 75 % of the speed is counted
@@ -5113,7 +5509,9 @@ V_B = speed of the slow car that is overtaken, km/h
 # 0.15 = most sideways friction that the design may count on
 
 ## 13.2$
-VPI | VPC | VPT = where the two slopes meet, where the curve begins and where it ends
+VPI = where the two slopes meet
+VPC = where the curve begins
+VPT = where the curve ends
 
 ## 13.2%
 L_s = length of the transition curve
@@ -5159,7 +5557,9 @@ P_s = share of stone in the mix, %
 G_sb = specific gravity of the stones
 VFB = voids filled with bitumen
 CBR = California bearing ratio
-M₁ | M₂ | M_b = mass of each kind of stone and of the bitumen
+M₁ = mass of the first kind of stone
+M₂ = mass of the second kind of stone
+M_b = mass of the bitumen
 G₁ | G₂ | G_b = their specific gravities
 G = specific gravity
 C = mass of water that fills the pot, kg
@@ -5201,7 +5601,10 @@ k = modulus of subgrade reaction: how springy the ground is
 L = slab length
 f = friction between slab and base
 p = pressure under the plate or the tyre
-k₁ | k₂ | d₁ | d₂ = values and widths of the two plates
+k₁ = value of the first plate
+k₂ = value of the second plate
+d₁ = width of the first plate
+d₂ = width of the second plate
 b = radius over which the load spreads inside the slab
 C | C_x | C_y = Bradbury's numbers
 σ_s = stress allowed in the steel
@@ -5236,7 +5639,10 @@ V_f = speed on an empty road, km/h
 n = number of the curve, or how many vehicles
 V₀ = speed of your own car; for Greenberg, speed at the greatest flow
 S = distance from car to car, m
-q₁ | q₂ | k₁ | k₂ = flow and density on both sides of the edge
+q₁ = flow in the thin stream that arrives, vehicles per hour
+q₂ = flow in the thick stream ahead, vehicles per hour
+k₁ = density of the thin stream that arrives, vehicles per km
+k₂ = density of the thick stream ahead, vehicles per km
 Q = what a roundabout can take in an hour
 w = width between two arms, m
 l = length between two arms, m; in the speed groups, the lower end of the group
@@ -5249,15 +5655,20 @@ s = cars that can go each second
 t = time
 V = speed, km/h
 ΣV = all speeds added up
-f₁ | f₀ | f₂ = vehicles in the largest group, in the one before and in the one after
+f₁ = vehicles in the largest group
+f₀ = vehicles in the group before it
+f₂ = vehicles in the group after it
 f = vehicles in the group with the middle one
 
 ## 13.6$
-g₁ | g₂ = green time of the two roads, s
+g₁ = green time of the main road, s
+g₂ = green time of the cross road, s
 
 ## 13.6&
-x | y = vehicles met going against the traffic, and net number overtaking you
-t_a | t_w = time against the traffic and with it
+x = vehicles met going against the traffic
+y = net number overtaking you
+t_a = time against the traffic
+t_w = time with the traffic
 y_i = flow divided by capacity in each phase
 C₀ = best length of the cycle, s
 
@@ -5295,7 +5706,8 @@ BG = broad gauge
 c = length of the string, m
 e_d = lack of tilt, mm
 L = length of the transition or of the rail
-x | y = distance along the straight line and away from it
+x = distance along the straight line
+y = distance away from it
 W = weight of the train
 N = number of the slope or of the turnout, 1 in N
 n = number of driving axles
@@ -5364,17 +5776,21 @@ FF = free float: how long it can slip without delaying the next activity
 IF = independent float
 A | B | C | D | E | F = names of the pieces of work
 t_e = expected time
-t_o | t_m | t_p = shortest, most likely and longest time
+t_o = shortest time
+t_m = most likely time
+t_p = longest time
 σ = standard deviation
 T_e = expected project time
 T_s = target time
 Z = how many standard deviations the target is from the expected time
 P = probability of finishing in time
-i | j = the circle where an arrow begins, and where it ends
+i = the circle where an arrow begins
+j = the circle where an arrow ends
 E_i | E_j = earliest time of a circle
 L_i | L_j = latest time of a circle
 t = time the work takes
-i | j = the circle where an arrow begins, and where it ends
+i = the circle where an arrow begins
+j = the circle where an arrow ends
 E_i | E_j = earliest time of a circle
 L_i | L_j = latest time of a circle
 S | T | Q | R = names of the jobs; the numbers are their times
@@ -5383,14 +5799,20 @@ S | T | Q | R = names of the jobs; the numbers are their times
 Φ = chance from the table of the bell curve
 
 ## 14.2&
-ES | EF = earliest start and finish
-LS | LF = latest start and finish
-TF | FF | IF = total, free and independent float
+ES = earliest start
+EF = earliest finish
+LS = latest start
+LF = latest finish
+TF = total float
+FF = free float
+IF = independent float
 t = time of the activity
 
 ## 14.3
-C_c | C_n = cost when crashed and at normal speed
-T_n | T_c = normal time and crashed time
+C_c = cost when crashed
+C_n = cost at normal speed
+T_n = normal time
+T_c = crashed time
 A | B | C | D = names of the jobs
 
 ## 14.3$
@@ -5400,7 +5822,8 @@ A | B | C | D = names of the jobs
 P = price
 S = what it still brings at the end
 n = years
-H | H₀ = power under normal conditions, and as measured
+H = power under normal conditions
+H₀ = power as measured
 p₀ = air pressure at the test, mm of mercury
 t₀ = temperature at the test, °C
 s = seconds
@@ -5421,7 +5844,9 @@ d = bar diameter, mm
 ## 14.5$
 ! m
 V = volume of the wall
-L | H | t = length, height and thickness of the wall
+L = length of the wall
+H = height of the wall
+t = thickness of the wall
 
 ## 14.5%
 w = weight of 1 m of the bar, kg
@@ -5481,7 +5906,8 @@ i = interest rate per year
 n = number of years
 ⁿ = number of years
 B/C = benefit–cost ratio
-Q | Q₀ = number of pieces, and at break-even
+Q = number of pieces
+Q₀ = number of pieces at break-even
 F₁ | F₂ = fixed cost
 C₁ | C₂ = running cost of each piece
 q = 1 + i
@@ -5489,7 +5915,8 @@ c = how often interest is added in a year
 k = years between two payments
 C = price
 S = what it still brings at the end
-Q | Q₀ = number of pieces, and at break-even
+Q = number of pieces
+Q₀ = number of pieces at break-even
 F₁ | F₂ = fixed cost
 C₁ | C₂ = running cost of each piece
 V = running gain on each rupee, with P
@@ -5497,18 +5924,23 @@ F = amount in the future; when you look for break-even, the fixed cost
 P/V = share of the sales that is left after the running cost
 
 ## 14.8$
-s | c = selling price and running cost of one piece
+s = selling price of one piece
+c = running cost of one piece
 
 ## 14.8%
 CRF = capital recovery factor
-SL | DB | SOYD = straight line, declining balance, sum of the years' digits
+SL = straight line
+DB = declining balance
+SOYD = sum of the years' digits
 SFF = sinking fund factor
 
 ## 14.8&
-D | D_t = loss in value each year, and in the year t
+D = loss in value each year
+D_t = loss in value in the year t
 r = share lost each year
 t = number of the year
-C | S = price, and value at the end
+C = price
+S = value at the end
 
 ## 14.8^
 F = amount in the future
@@ -5571,7 +6003,8 @@ det A = determinant of A
 P | Q = P( ) is the chance of what stands in the brackets; in P dx + Q dy, two functions of x and y
 n | m | p = numbers of rows and columns; p also a chance
 u | v = two functions; with a row of points, u counts the steps from x₀
-f′ | f″ = slope, and slope of the slope
+f′ = slope
+f″ = slope of the slope
 f_xx | f_xy | f_yy = slopes of the slopes in the two directions
 r = the first of these three at a flat place; with circles, the distance; with chances, how many; with two lists, how well they go together
 s = the second of these three; with Laplace, his new variable
@@ -5584,21 +6017,26 @@ z = the third variable; later the complex number x + iy; with the bell, the dist
 P(A) = chance of A
 σ = spread
 k₁ | k₂ | k₃ | k₄ = guesses for the change of y
-y₀ | y₁ | yₙ = first, next and last value
+y₀ = first value
+y₁ = next value
+yₙ = last value
 Δ = difference to the next value
 ε = allowed error
 μ = a given number; with chances, how many in each unit of time
 a | b | c | d = given numbers: in a table, its entries; in an integral, the two ends; in an ellipse, half its width and half its height
 πab = π times half the width times half the height
-k | kA = a plain number, and every entry of A multiplied by it
 Aᵀ | Bᵀ | ᵀ = the table turned over: its rows become columns
 f = the function
-u′ | v′ | x′ = slope of u, of v, and of x
+u′ = slope of u
+v′ = slope of v
+x′ = slope of x
 ˣ | ᵗ | ˢᵗ = x, t, or s times t as a power
 λʳ = λ to the power r; here λ is the mean number
-θ | iθ = angle, and i times the angle
+θ = angle
+iθ = i times the angle
 dS = a very small piece of the surface
-x₀ | x₁ = first and next value of x
+x₀ = first value of x
+x₁ = next value of x
 Γ = gamma function
 adj | adj A = adjoint, the turned table of cofactors
 Σ = sum of
@@ -5610,9 +6048,13 @@ nPr = number of ordered choices
 nCr = number of choices
 ! = factorial: 5! = 5 × 4 × 3 × 2 × 1
 x_u | y_v | x_v | y_u = slopes of x and y in the new variables u and v
-σ_x | σ_y = spreads of x and y
-f_x | f_y = slopes of f in x and in y
-u_x | u_y | u_t = slopes of u in x, in y, in time
+σ_x = spread of x
+σ_y = spread of y
+f_x = slope of f in x
+f_y = slope of f in y
+u_x = slope of u in x
+u_y = slope of u in y
+u_t = slope of u in time
 x₂ | x₃ | y₂ | y₃ = places of the corners of the triangle
 g = a second function
 g′ = slope of g
@@ -5621,11 +6063,14 @@ sinᵐθ | cosⁿθ = sine and cosine to the powers m and n
 C = a free number
 Q_x = how fast Q grows along x (partial derivative)
 P_y = how fast P grows along y (partial derivative)
+k = a plain number
+kA = every entry of A multiplied by k
 
 ## 15.4$
 Φ = chance from the table of the bell curve
 y₀ | y₁ | y₂ = values of the function at the points
-x₁ | x₂ = first and second value that you find
+x₁ = first value that you find
+x₂ = second value that you find
 r = how many you take
 p = chance of a single one
 ! C
@@ -5683,7 +6128,8 @@ x | y = the two speeds
 A | B = two workers or two pipes; the days each needs alone
 a | b = two changes in per cent
 nCr = number of ways to choose r out of n
-n | r = how many there are, and how many are taken
+n = how many there are
+r = how many are taken
 n! = all whole numbers from 1 to n multiplied
 v₁ | v₂ = the two speeds
 
@@ -5691,7 +6137,8 @@ v₁ | v₂ = the two speeds
 a | b = days that each of the two workers needs
 
 ## 15.6
-H | M = hours and minutes on the clock
+H = hours on the clock
+M = minutes on the clock
 a | b = two changes in per cent, one after the other
 n = a whole number
 n! = all whole numbers from 1 to n multiplied
@@ -5709,7 +6156,8 @@ u | v = speeds of the two
 L = length of the round track
 b = speed of the boat in still water; in figures, a side
 r = speed of the river; in figures, radius; in counting, how many are taken
-n | k = how many there are, and how many of them are tied together
+n = how many there are
+k = how many of them are tied together
 n! = all whole numbers from 1 to n multiplied
 R = radius of the big circle
 s = half of the way around a triangle
@@ -5725,7 +6173,9 @@ LCM = least common multiple
 ## 15.8
 n = number of pieces along an edge; in the alphabet, a letter
 A | B | C = the groups
-AB | BC | CA = those in two groups, whether or not they're in the third
+AB = those in A and B, whether or not they're in the third
+BC = those in B and C, whether or not they're in the third
+CA = those in C and A, whether or not they're in the third
 ABC = those in all three
 ! A E J O T Z B Y DIMPLE K P Q
 
@@ -5753,7 +6203,9 @@ F = factor of safety of the levee
 R = risk: chance that it comes at least once
 x_T = flood with a return period of T years
 x̄ = average of the yearly floods
-O₁ | O₂ = outflow at the start and end of the step
-I₁ | I₂ = inflow at the start and end of the step
+O₁ = outflow at the start of the step
+O₂ = outflow at the end of the step
+I₁ = inflow at the start of the step
+I₂ = inflow at the end of the step
 C₀ | C₁ | C₂ = routing coefficients
 `;
