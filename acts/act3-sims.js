@@ -22,7 +22,7 @@ N.sim("flownet",el=>N.mkSim(el,{cap:"Weir floor of length b with a downstream sh
  read:[{id:"ge",l:"Exit gradient G<sub>E</sub> (Khosla)"},{id:"fs",l:"FS vs i<sub>c</sub> = 1"},{id:"cr",l:"Bligh creep length b + 2d"}]}).run((s,W,Hh)=>{
  const {H,b,d}=s.V,al=b/d,lam=(1+Math.sqrt(1+al*al))/2,ge=H/(d*Math.PI*Math.sqrt(lam)),fs=1/ge;
  s.out("H",H);s.out("b",b);s.out("d",d);s.set("ge",f(ge,3));s.set("fs",f(fs,2));s.set("cr",f(b+2*d,1)+" m");
- if(fs<4)s.mood("hurt","Exit gradient too high: below the usual factor of safety of 4–5. The sand at the toe could start to pipe.");else s.mood("calm","Exit gradient acceptable: the water arrives at the toe slowly.");
+ if(fs<4)s.mood("hurt","Exit gradient too high: below 4, the least that is asked for. The sand at the toe could start to pipe.");else s.mood("calm","Exit gradient acceptable: the water arrives at the toe slowly.");
  const x0=30,x1=W-30,sc=(x1-x0)/Math.max(b+20,40),gy=Hh*.4,fx0=x0+10*sc,fx1=fx0+b*sc;
  let g=`<rect x="${x0}" y="${gy}" width="${x1-x0}" height="${Hh-gy-10}" fill="url(#hatchp)" opacity=".6"/><line x1="${x0}" x2="${x1}" y1="${gy}" y2="${gy}" stroke="var(--ink)"/>`;
  g+=`<rect x="${fx0}" y="${gy-10}" width="${fx1-fx0}" height="10" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/><line x1="${fx1}" x2="${fx1}" y1="${gy}" y2="${gy+d*sc}" stroke="var(--ink)" stroke-width="3"/>`;

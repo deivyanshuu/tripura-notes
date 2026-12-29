@@ -76,7 +76,7 @@ practice:[
 {level:"pre",q:"A project is economically acceptable if B/C is:",o:["< 1","= 0","> 1","Negative"],a:2,w:"Benefits exceed costs."},
 {level:"pre",q:"The internal rate of return is the rate at which:",o:["Benefits are maximum","Present worth is zero","Costs are minimum","Depreciation is zero"],a:1,w:"Definition."},
 {level:"main",ar:true,q:"Assertion (A): A cheaper option can be more expensive over its life. Reason (R): Repeated replacement and maintenance costs, discounted, may exceed the higher first cost of a durable option.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Life-cycle cost."}],
-remember:["F = P(1 + i)^n; CRF = i(1 + i)^n/((1 + i)^n − 1); SFF = i/((1 + i)^n − 1).","Capitalised cost = P + A/i.","PW, AW, IRR, B/C, payback, break-even.","SL, DB (r = 1 − (S/C)^1/n), SOYD, sinking fund.","Replacement: compare equivalent annual costs."],
+remember:["F = P(1 + i)^n; CRF = i(1 + i)^n/((1 + i)^n − 1); SFF = i/((1 + i)^n − 1).","Capitalised cost = P + A/i.","PW, AW, IRR, B/C, payback, break-even.","SL, DB (r = 1 − (S/C)^(1/n)), SOYD, sinking fund.","Replacement: compare equivalent annual costs."],
 formulas:[["Compound amount","F = P(1 + i)^n"],["Capital recovery","A = P i(1 + i)^n/[(1 + i)^n − 1]"],["Capitalised cost","P + A/i"],["SOYD","D_t = (C − S)(n − t + 1)/[n(n + 1)/2]"]],
 sources:["PW; CPM; Engineering Economy 01–04 (class notes)","Numbers in qa/act14_checks.py"]
 });

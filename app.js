@@ -129,6 +129,41 @@ const DEV_NOTE="These verses express reverence for knowledge, craft and the peop
 const actName=m=>m===16?"Finale":"Act "+m;
 function actPager(n){const p=ACTS[n-2],x=ACTS[n];return `<nav class="pager" aria-label="Acts">${p?`<a href="#act${n-1}"><small>Previous: ${actName(n-1)}</small><span>${p.t}</span></a>`:""}${x?`<a class="nx" href="#act${n+1}"><small>Next: ${actName(n+1)}</small><span>${x.t}</span></a>`:""}</nav>`}
 function actStrip(n){return `<nav class="actstrip" aria-label="All acts">${ACTS.map((a,i)=>`<a href="#act${i+1}"${i+1===n?' aria-current="page"':""} title="${actName(i+1)}: ${a.t}">${i===15?"F":i+1}</a>`).join("")}</nav>`}
+/* the end of an act: each chapter in a few words, and a test with questions from all of them */
+const plainText=h=>{const e=document.createElement("div");e.innerHTML=h||"";return e.textContent.replace(/\s+/g," ").trim()};
+const firstWords=h=>{const s=plainText(h).split(/(?<=[a-z\d)][.!?]) (?=[A-Z])/);let t=s[0]||"";for(let i=1;i<s.length&&(t+" "+s[i]).length<230;i++)t+=" "+s[i];return t};
+const pool=data=>data.qs.flatMap((q,i)=>(q.practice||[]).map((x,j)=>({...x,ch:i+1,j})));
+function recap(n,data){const P=pool(data);return `<section><div class="shell row"><div class="margin"><h2>The act in short</h2></div><div class="main"><dl class="recap">${data.qs.map((q,i)=>`<div><dt><a href="#act${n}-q${i+1}">${n}.${i+1} ${q.short||q.t}</a></dt><dd>${esc(firstWords(q.feeling))}</dd></div>`).join("")}</dl></div></div></section>
+${P.length>5?`<section><div class="shell row"><div class="margin"><h2>Mixed test</h2><p class="small" style="margin-top:8px">Questions from all chapters of this act, in a new order each time.</p></div><div class="main"><button class="btn" type="button" id="mixbtn">Start with ${Math.min(10,P.length)} questions</button><p class="score" aria-live="polite"></p><div class="quiz mixed" id="mixed"></div></div></div></section>`:""}`}
+function mixed(n){const P=pool(N.acts[n]);for(let i=P.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[P[i],P[j]]=[P[j],P[i]]}
+ const L=P.slice(0,10).map(x=>({...x,id:qkey(n,x.ch-1)+"."+x.j,src:`<a href="#act${n}-q${x.ch}">${n}.${x.ch}</a>`}));
+ $("mixed").innerHTML=quizHTML(L,"",true);N.subs($("mixed"));$("mixbtn").textContent="New questions";document.querySelector(".score").textContent=""}
+new MutationObserver(()=>{const m=$("mixed");if(!m||!m.children.length)return;const q=[...m.children],d=q.filter(x=>x.classList.contains("done")),r=d.filter(x=>x.querySelector("button.ok")&&!x.querySelector("button.no")&&!/^Answer:/.test(x.querySelector(".why").textContent)).length,t=d.length?`${r} right out of ${d.length} answered`+(d.length===q.length?". That was all.":""):"";const s=document.querySelector(".score");if(s&&s.textContent!==t)s.textContent=t}).observe(document.getElementById("view"),{subtree:true,attributes:true,attributeFilter:["class"]});
+
+/* ---------- search ---------- */
+const norm=t=>t.normalize("NFD").replace(/[\u0300-\u036f_]/g,"").normalize("NFKC").toLowerCase();
+let IDX=null;
+function index(){if(IDX)return IDX;IDX=[];const strip=h=>h.replace(/<\/(?:p|li|td|th|tr|h\d|div|caption)>|<br>/g,"\n").replace(/<su[bp]>|<\/su[bp]>/g,"").replace(/<[^>]+>/g," ").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&");
+ for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),E=[],add=(w,h)=>strip(h||"").split("\n").forEach(t=>{t=t.replace(/\s+/g," ").trim();if(t.length>1)E.push([w,t,norm(t)])});
+  add(100,q.t);add(60,q.short);add(30,q.sub);(N.lessons[k]||[]).forEach(([w,t,c])=>{if(w==="h")add(40,t);else if(w==="g")add(12,c);else if("svdnbt".includes(w))add(w==="b"?10:6,w==="s"?c:t)});(q.formulas||[]).forEach(f=>add(14,f[0]+": "+f[1]));add(5,q.theory);(q.solved||[]).forEach(s=>add(8,s.t));IDX.push({k,a:+a,q:i+1,t:q.t,s:q.short||"",E})});return IDX}
+function find(v){const W=norm(v).split(/\s+/).filter(Boolean);if(!W.length||norm(v).trim().length<2)return null;
+ const edge=(t,w)=>{let b=0,i=-1;while((i=t.indexOf(w,i+1))>=0){const l=i===0||!/[\p{L}\d]/u.test(t[i-1]),r=!/^(?:s|es)?[\p{L}\d]/u.test(t.slice(i+w.length))||/^(?:s|es)(?![\p{L}\d])/u.test(t.slice(i+w.length));b=Math.max(b,l&&r?1:l?.4:.2)}return b};
+ const R=[];index().forEach(c=>{const H=[];c.E.forEach(([w,t,n])=>{let s=w;for(const x of W){const e=edge(n,x);if(!e){s=0;break}s*=e}if(s>.8)H.push([s,t])});if(c.k===v.trim())H.push([500,c.t]);if(H.length){H.sort((x,y)=>y[0]-x[0]);R.push({c,H,s:H[0][0]*3+H.slice(0,12).reduce((x,y)=>x+y[0],0)})}});
+ return R.sort((x,y)=>y.s-x.s)}
+const hit=(t,v)=>{const W=norm(v).split(/\s+/).filter(Boolean),n=[...t].map(c=>norm(c)).join("").length===t.length?norm(t):t.toLowerCase();let p=Math.max(0,Math.min(...W.map(w=>{const i=n.indexOf(w);return i<0?0:i}))-60);if(p)p=t.indexOf(" ",p)+1;const cut=t.slice(p,p+190),m=norm(cut);let o="",i=0;if(m.length!==cut.length)return(p?"… ":"")+esc(cut)+(p+190<t.length?" …":"");
+ const M=[];W.forEach(w=>{let j=-1;while((j=m.indexOf(w,j+1))>=0)M.push([j,j+w.length])});M.sort((x,y)=>x[0]-y[0]);M.forEach(([a,b])=>{if(a<i)return;o+=esc(cut.slice(i,a))+"<mark>"+esc(cut.slice(a,b))+"</mark>";i=b});return(p?"… ":"")+o+esc(cut.slice(i))+(p+190<t.length?" …":"")};
+function searchPage(){setNav("search");let v="";try{v=sessionStorage.getItem("nagar-search")||""}catch(e){}
+ view().innerHTML=`<section style="border:0"><div class="shell row"><div class="margin"><h2>Search</h2><p class="small" style="margin-top:8px">Looks through titles, lessons, theory and formulas of all chapters.</p></div><div class="main"><label class="sbox"><span class="small">Word, topic or chapter number</span><input id="sq" type="search" autocomplete="off" value="${esc(v)}"></label><p class="small" id="sn" aria-live="polite"></p><div id="sr"></div></div></div></section>`;
+ const I=$("sq"),go=()=>{const v=I.value;try{sessionStorage.setItem("nagar-search",v)}catch(e){}const R=find(v);if(!R){$("sn").textContent="";$("sr").innerHTML="";return}
+  $("sn").textContent=R.length?`${R.length} ${R.length===1?"chapter":"chapters"}${R.length>25?", the best 25 are shown":""}`:"Nothing found. Try a shorter word.";
+  $("sr").innerHTML=R.slice(0,25).map(r=>`<div class="sres"><h3><a href="#act${r.c.a}-q${r.c.q}">${r.c.k} ${esc(plainText(r.c.t))}</a></h3><ul>${r.H.filter(h=>h[1]!==r.c.t).slice(0,3).map(h=>`<li><a href="#act${r.c.a}-q${r.c.q}" data-find="${esc(h[1])}">${hit(h[1],v)}</a></li>`).join("")}</ul></div>`).join("")};
+ let t;I.oninput=()=>{clearTimeout(t);t=setTimeout(go,150)};go();scrollTo(0,0);I.focus({preventScroll:true})}
+let goal="";document.addEventListener("click",e=>{const a=e.target.closest("[data-find]");if(a)goal=a.dataset.find});
+function toGoal(){if(!goal)return;const sq=t=>norm(t).replace(/[^\p{L}\d]/gu,""),g=sq(goal).slice(0,70);goal="";if(!g)return;
+ const e=[...view().querySelectorAll("#note h1,#note h4,#note .line>span:last-child,#note .bl,#note .board,#note figcaption,#note caption,#note td,#note li,#note p")].find(x=>sq(x.textContent).includes(g));if(!e)return;
+ const d=e.closest("details");if(d)d.open=true;e.scrollIntoView({block:"center"});e.classList.add("found");setTimeout(()=>e.classList.remove("found"),2600)}
+{const nav=document.querySelector(".mast nav"),m=nav&&nav.querySelector('[data-r="marks"]');if(m&&!nav.querySelector('[data-r="search"]')){const a=document.createElement("a");a.href="#search";a.dataset.r="search";a.textContent="Search";m.before(a)}}
+
 function actPage(n){
  setNav("act");
  const A=ACTS[n-1],data=N.acts[n];if(!A){return home()}
@@ -141,7 +176,9 @@ ${devAt(`Act ${n} opener`)}
 <section><div class="shell row"><div class="margin"><h2>${ready?"Before the first question":"This act is being written"}</h2></div><div class="main"><div class="prologue">${ready&&data.prologue?data.prologue:`<p>${A.f}</p>`}</div></div></div></section>
 ${n===1?devAt("Prologue"):""}
 <section><div class="shell row"><div class="margin"><h2>Questions in this act</h2><p class="small" style="margin-top:8px">${ready?`${data.qs.filter((q,i)=>d[qkey(n,i)]).length} of ${data.qs.length} understood`:""}</p></div><div class="main"><ol class="toc">${toc}</ol>${ready?`<a class="go" href="#act${n}-q1">Start with question 1</a>`:""}</div></div></section>
+${ready?recap(n,data):""}
 <div class="shell row"><div class="margin"></div><div class="main">${actPager(n)}</div></div>`;
+ const mb=$("mixbtn");if(mb)mb.onclick=()=>mixed(n);
  scrollTo(0,0);
 }
 
@@ -151,8 +188,8 @@ const photo=(k,cap)=>{const P=window.NAGAR_PHOTOS&&NAGAR_PHOTOS[k];return P?`<fi
 const part=(h,body)=>body?`<div class="part"><h3>${h}</h3>${body}</div>`:"";
 const LVL={basic:"Basic",pre:"ESE Prelims",main:"ESE Mains",hard:"ESE Prelims, harder"};
 const lvl=l=>l?`<span class="lvl lvl-${l}">${LVL[l]||l}</span>`:"";
-function quizHTML(list,k){const res=LS.get("nagar-quiz",{});
- return list.map((x,i)=>{const id=k+"."+i,r=res[id];return `<div class="q${r!=null?" done":""}" data-id="${id}" data-a="${x.a}"><p><span class="num">Q${i+1}</span>${lvl(x.level==="main"?"hard":x.level)}${x.ar?`<span class="lvl">Assertion–reason</span>`:""}${x.q}${x.src?`<span class="src">${x.src}</span>`:""}</p><div class="opts${x.o.some(o=>o.length>60)?" long":""}">${x.o.map((o,j)=>`<button type="button" data-o="${j}" class="${r!=null&&j===x.a?"ok":""}${r!=null&&r===j&&j!==x.a?"no":""}"><span>${"abcd"[j]}</span>${o}</button>`).join("")}</div>${r==null?`<p class="qs"><button type="button" class="btn alt" data-show>I don't know, show the solution</button></p>`:""}<p class="why">${r===-1?`<b>Answer: ${"abcd"[x.a]}.</b> `:""}${x.w}</p></div>`}).join("")}
+function quizHTML(list,k,fresh){const res=fresh?{}:LS.get("nagar-quiz",{});
+ return list.map((x,i)=>{const id=x.id||k+"."+i,r=res[id];return `<div class="q${r!=null?" done":""}" data-id="${id}" data-a="${x.a}"><p><span class="num">Q${i+1}</span>${lvl(x.level==="main"?"hard":x.level)}${x.ar?`<span class="lvl">Assertion–reason</span>`:""}${x.q}${x.src?`<span class="src">${x.src}</span>`:""}</p><div class="opts${x.o.some(o=>o.length>60)?" long":""}">${x.o.map((o,j)=>`<button type="button" data-o="${j}" class="${r!=null&&j===x.a?"ok":""}${r!=null&&r===j&&j!==x.a?"no":""}"><span>${"abcd"[j]}</span>${o}</button>`).join("")}</div>${r==null?`<p class="qs"><button type="button" class="btn alt" data-show>I don't know, show the solution</button></p>`:""}<p class="why">${r===-1?`<b>Answer: ${"abcd"[x.a]}.</b> `:""}${x.w}</p></div>`}).join("")}
 /* worked examples: new structured form (req present) or the older rows form */
 function solvedHTML(list,k){return list.map((s,i)=>{
  const head=`<h4>${list.length>1?`Example ${i+1}. `:""}${s.t}${lvl(s.level)}</h4>`;
@@ -186,8 +223,9 @@ function qPage(n,qi){
  const prev=qi>1?data.qs[qi-2]:null,next=data.qs[qi]||null;
  view().innerHTML=`<div class="shell qpage"><div class="row"><div class="margin"><dl class="meta">
 <div><dt>${n===16?"Finale":"Act "+n}: ${A.t}</dt><dd>Question ${qi} of ${data.qs.length}</dd></div>
-${Q.builds?`<div><dt>Builds on</dt><dd>${Q.builds}</dd></div>`:""}
-${Q.leads?`<div><dt>Leads to</dt><dd>${Q.leads}</dd></div>`:""}
+${Q.builds?`<div><dt>Builds on</dt><dd>${N.refs(Q.builds,n+qi/100)}</dd></div>`:""}
+${Q.leads?`<div><dt>Leads to</dt><dd>${N.refs(Q.leads)}</dd></div>`:""}
+<div class="onpage"><dt>On this page</dt><dd><details><summary>Show the headings</summary><ul></ul></details></dd></div>
 <div class="tocwrap"><dt>In this act</dt><dd><ol>${data.qs.map((q,i)=>`<li><a href="#act${n}-q${i+1}"${i===qi-1?' aria-current="page"':""} class="${d[qkey(n,i)]?"on":""}"><span class="num">${String(i+1).padStart(2,"0")}</span>${q.short||q.t}</a></li>`).join("")}</ol></dd></div>
 </dl></div>
 <article class="qart" id="note" data-k="${k}">
@@ -214,6 +252,8 @@ ${part("Sources",Q.sources&&`<ul class="srcs">${Q.sources.map(r=>`<li>${r}</li>`
 <nav class="pager" aria-label="Questions">${prev?`<a href="#act${n}-q${qi-1}"><small>Previous</small><span>${prev.t}</span></a>`:""}${next?`<a class="nx" href="#act${n}-q${qi+1}"><small>Next</small><span>${next.t}</span></a>`:ACTS[n]?`<a class="nx" href="#act${n+1}"><small>Next: ${actName(n+1)}</small><span>${ACTS[n].t}</span></a>`:`<a class="nx" href="#act${n}"><small>End of the notes</small><span>Back to the ${actName(n)}</span></a>`}</nav>
 </article></div></div>`;
  view().querySelectorAll("[data-sim]").forEach(el=>{const f=N.sims[el.dataset.sim];if(f)f(el)});
+ /* the headings of this page */
+ {const u=view().querySelector(".onpage ul"),art=$("note");[...art.querySelectorAll(":scope>.part>h3,.lesson h4")].forEach(h=>{const li=document.createElement("li"),b=document.createElement("button");b.type="button";b.textContent=h.textContent;if(h.tagName==="H4")li.className="sub";b.onclick=()=>{h.scrollIntoView({block:"start"});scrollBy(0,-80);h.tabIndex=-1;h.focus({preventScroll:true})};li.append(b);u.append(li)})}
  {const m=document.querySelector(".meta"),c=m&&m.querySelector("a[aria-current]");if(c&&m.scrollHeight>m.clientHeight)m.scrollTop=c.getBoundingClientRect().top-m.getBoundingClientRect().top-m.clientHeight/2}
  $("donebtn").addEventListener("click",e=>{const m=doneMap();m[k]=!m[k];LS.set("nagar-done",m);e.currentTarget.setAttribute("aria-pressed",m[k]);e.currentTarget.textContent=m[k]?"Understood ✓":"Mark as understood";const a=document.querySelector(`.meta ol a[aria-current]`);if(a)a.classList.toggle("on",m[k])});
  scrollTo(0,0);
@@ -249,8 +289,8 @@ ${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}"
 
 /* ---------- router ---------- */
 function route(){const h=location.hash.slice(1),m=/^act(\d+)(?:-q(\d+))?$/.exec(h),c=/^class(?:(\d+)-q(\d+))?$/.exec(h);
- if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(c||h==="past"){setNav(c?"class":"past");const f=c?N.clsPage:N.pastPage;if(f)f(ACTS.map(a=>a.t),c&&c[1]&&c[1]+"."+c[2]);else view().innerHTML=`<div class="shell" style="padding-block:var(--s7)"><p>A part of the notes did not load. Reload the page to see the questions.</p></div>`}else if(h==="marks")marksPage();else home();
- const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" | ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.subsLive(view());N.notes.page()}
+ if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(h==="search")searchPage();else if(c||h==="past"){setNav(c?"class":"past");const f=c?N.clsPage:N.pastPage;if(f)f(ACTS.map(a=>a.t),c&&c[1]&&c[1]+"."+c[2]);else view().innerHTML=`<div class="shell" style="padding-block:var(--s7)"><p>A part of the notes did not load. Reload the page to see the questions.</p></div>`}else if(h==="marks")marksPage();else home();
+ const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" | ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.subsLive(view());/* real fractions: only in the local copy until the style is approved */if(location.hostname==="localhost")N.stack(view());N.notes.page();toGoal()}
 N.boot=()=>{if(LS.get("nagar-noacc",false))document.documentElement.classList.add("noacc");addEventListener("hashchange",route);route();
  const tb=$("theme");const th=LS.get("nagar-theme",null);if(th)document.documentElement.dataset.theme=th;
  tb.addEventListener("click",()=>{const cur=document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),nx=cur==="dark"?"light":"dark";document.documentElement.dataset.theme=nx;LS.set("nagar-theme",nx)});};

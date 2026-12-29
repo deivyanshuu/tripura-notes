@@ -216,7 +216,7 @@ practice:[
 {level:"pre",q:"If tailwater depth is less than the sequent depth, the jump:",o:["Drowns","Moves downstream","Moves upstream","Disappears"],a:1,w:"Insufficient downstream force."},
 {level:"pre",q:"Energy loss in a jump from 0.5 m to 2.5 m:",o:["0.8 m","1.6 m","2.0 m","3.2 m"],a:1,w:"2³/(4 × 0.5 × 2.5) = 1.6."},
 {level:"main",ar:true,q:"Assertion (A): Oscillating jumps are avoided in stilling basin design. Reason (R): They generate irregular waves that travel far downstream and erode banks.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Fr 2.5–4.5."}],
-remember:["y_2/y_1 = ½[√(1 + 8Fr_1²) − 1]; y_1 y_2(y_1 + y_2) = 2q²/g.","E_L = (y_2 − y_1)³/(4 y_1 y_2).","Length ≈ 6 y_2.","Types: 1–1.7–2.5–4.5–9.","Surge c = √[g y_2(y_1 + y_2)/2 y_1]; small wave √gy."],
+remember:["y_2/y_1 = ½[√(1 + 8Fr_1²) − 1]; y_1 y_2(y_1 + y_2) = 2q²/g.","E_L = (y_2 − y_1)³/(4 y_1 y_2).","Length ≈ 6 y_2.","Types: 1–1.7–2.5–4.5–9.","Surge c = √[g y_2(y_1 + y_2)/(2 y_1)]; small wave √(gy)."],
 formulas:[["Sequent depth","y_2/y_1 = ½[√(1 + 8Fr_1²) − 1]"],["Energy loss","E_L = (y_2 − y_1)³/(4 y_1 y_2)"],["Surge celerity","c = √[g y_2(y_1 + y_2)/(2 y_1)]"]],
 sources:["PW; OCF; Rapidly Varied Flow and Channel Transition & Unsteady Flow (class notes, DPP); Open Channel Properties DPP Q8, Q9 (typed key)","Numbers in qa/act10_checks.py"]
 });

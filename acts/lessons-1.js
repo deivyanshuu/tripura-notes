@@ -11,6 +11,7 @@ NAGAR.lesson(1,1,[
 ["v",`This drawing is called the parallelogram of forces. The two pulls are two of its sides, and the resultant R is its diagonal.`],
 ["v",`You don't have to measure it. There is a formula for its size:`],
 ["b",`R² = P² + Q² + 2PQ cos θ`],
+["v",`θ is the angle between the two wires. Here it is 60°, and cos 60° is 0.5.`],
 ["b",`R² = 400² + 300² + 2 × 400 × 300 × 0.5 = 370 000 → R = 608.3 N`],
 ["d",`So 92 N out of the 700 has simply disappeared. Where did it go?`],
 ["v",`Nothing has disappeared. Each wire also pulls a little sideways, away from the other one, and those sideways parts act against each other. What is left is 608 N.`],
@@ -426,7 +427,7 @@ x̄ = (A₁ x₁ − A₂ x₂)/(A₁ − A₂) = (20 000 × 100 − 1256.6 × 5
 ["v",`No. The bolts have to go through the leg, beside the centroid. So the pull on the angle is off-centre, and it bends the angle a little. You'll have to allow for that in steel design.`],
 ["h",`Which shapes should I remember?`],
 ["d",`And if the edge is a curve? I can't cut that into rectangles.`],
-["v",`You can, if they're thin enough. Make strips of the width dx and add them all up. That's an integral. Take the area below y = k x², up to x = b, where it's h high:`],
+["v",`You can, if they're thin enough. Make strips of the width dx and add them all up. That's an integral. If you haven't met one yet, just follow the picture; chapter 15.4 teaches the rest. Take the area below y = k x², up to x = b, where it's h high:`],
 ["b",`A = ∫ k x² dx = b h/3
 x̄ = ∫ x y dx/A = 3b/4
 ȳ = ∫ (y²/2) dx/A = 3h/10`],
@@ -539,8 +540,8 @@ T = 2π √(m/k)`],
 ["v",`Turn it round. Let it swing, count how many swings it makes in a minute, and calculate k from that. This is how engineers test old bridges and towers without harming them.`],
 ["d",`When the tank is empty, does it swing faster?`],
 ["v",`Yes, because m is smaller. So a tank has more than one period, and you have to check it both full and empty.`],
-["h",`Why does it stop?`],
-["v",`What does the movement look like? The pull back grows with the distance x, so:`],
+["h",`What does one swing look like?`],
+["v",`The pull back grows with the distance x, so:`],
 ["b",`d²x/dt² + ω² x = 0 → x = A sin(ω t + φ)`],
 ["b",`greatest speed A ω
 greatest acceleration A ω²
@@ -558,7 +559,7 @@ pendulum of length l: ωn = √(g/l)
 ["b",`side by side: k = k₁ + k₂
 one after the other: 1/k = 1/k₁ + 1/k₂`],
 ["d",`And a mass between two springs, one above and one below?`],
-["v",`Side by side! Both move by the same distance. Ask that, and don't look at the drawing. And a beam is a spring too:`],
+["v",`Side by side! Both move by the same distance. Ask that, and don't look at the drawing. And a beam is a spring too. Where these three come from, you'll see in chapter 5.10; for now, take them as given:`],
 ["b",`balcony, mass at the end: k = 3EI/L³
 on two supports, in the middle: 48EI/L³
 column fixed at both ends, pushed sideways: 12EI/L³`],
@@ -579,6 +580,7 @@ T = 2π √(12 000/(30 × 10⁶)) = 0.126 s`],
 f = ω/2π = 1.59 Hz`],
 ["d",`Why a third?`],
 ["v",`One end stands still, and the other moves with the mass. Add up ½ m v² along it, and you get a third. The energy tells you the whole law, by the way: ½ m v² + ½ k x² always stays the same.`],
+["h",`Why does it stop?`],
 ["v",`With every swing, a little energy is used up by friction, in the joints and inside the concrete. This is called damping. We compare it with the amount that would bring the tank back to the middle without a single swing. That amount is called critical damping. For concrete structures, the usual value is about 5 % of it.`],
 ["g",FIG.decay,`Free vibration with damping, displacement–time curve. The tank's movement after one push, with 5 % damping. After five swings about a fifth is left.`],
 ["v",`This is a displacement–time curve. The time t runs sideways and the movement upwards. Each peak is lower than the one before by the same share. That's how you see the damping.`],

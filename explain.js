@@ -83,7 +83,7 @@ function symbols(note,k){
  note.querySelectorAll(".deriv").forEach(d=>{const l=d.querySelector("ol"),h=[...new Set(derivHits(k,d))];if(l&&h.length)l.insertAdjacentHTML("beforebegin",where(h))});
 }
 /* a typed formula such as cNcsc becomes c N(c) s(c) with real subscripts, using the chapter's own list of symbols */
-const RAISE=/\^\(((?:[^()]|\([^()]*\))*)\)|\^([−-]?[\d.]+(?:\/\d+)?|½|[\p{L}](?:_\w+|<sub>[^<]*<\/sub>)?)/gu;
+const RAISE=/\^\(((?:[^()]|\([^()]*\))*)\)|\^([−-]?(?:\d+(?:\.\d+)?|\.\d+)(?:\/\d+)?|½|[\p{L}](?:_\w+|<sub>[^<]*<\/sub>)?)/gu;
 N.nice=(k,t)=>{if(/<\/?[a-z]/.test(t))return t;
  const one=t=>{const {hits}=find(k,t);let out="",i=0,end=-1;
   hits.forEach(([a,b,s])=>{if(a<i||t[b-1]==="_"||t[b]==="_")return;if(a>i)out+=esc(t.slice(i,a));const c=t[a-1]||"";if(a===end||/[)\]]/.test(c)||/\d/.test(c)&&!/\^[\d./]*$/.test(t.slice(0,a)))out+="\u2009";out+=pretty(s.k);i=end=b});
@@ -149,7 +149,14 @@ document.addEventListener("focusin",e=>{const g=gl(e);if(g&&g.matches(":focus-vi
 document.addEventListener("click",e=>{const g=gl(e);if(g&&getSelection().isCollapsed)show(g);else if(!tip.contains(e.target))off()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")off();else if((e.key==="Enter"||e.key===" ")&&gl(e)){e.preventDefault();show(gl(e))}});
 addEventListener("scroll",()=>{if(!tip.hidden)off()},{passive:true});
-N.explain=(note,k)=>{off();if(!note)return;symbols(note,k);words(note,k.split(".")[0])};
+/* chapter numbers become links: all of them in "Builds on" and "Leads to", in the text only where they are named as chapters */
+const isCh=t=>{const [a,b]=t.split(".");return !!(N.acts[a]&&N.acts[a].qs[b-1])},aTo=(t,x)=>`<a href="#act${t.replace(".","-q")}">${x||t}</a>`;
+N.refs=(h,own)=>h.split(/(<a [^>]*>.*?<\/a>)/).map(p=>{const m=p.match(/^<a href="#act(\d+)-q(\d+)"/),late=c=>own&&+c.split(".")[0]+c.split(".")[1]/100>own?' <small>(comes later)</small>':"";if(m)return p+late(m[1]+"."+m[2]);return p.replace(/(?:Act )?(?<![\d.])(\d{1,2}\.\d{1,2})(?![\d.])((?: (?!\d|Act |·)[^,;:<(]+)?)/g,(x,c,w)=>isCh(c)?aTo(c,x)+late(c):x)}).join("");
+const REF=/\b[Cc]hapters? (\d{1,2}\.\d{1,2})(?!\d)|\bAct (\d{1,2}\.\d{1,2})(?!\d)|\bAct (\d{1,2})(?![\d.]\d)|(?<=\b(?:in|of|from) )(1[2-5]\.\d{1,2})(?=[.,:;?)]| (?:and|where|we|you)\b|$)/g;
+function links(note,k){const own=k;note.querySelectorAll(".line>span:last-child,.lesson td,[data-theory] p,[data-theory] li,.remember li").forEach(root=>{const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=w.nextNode()){REF.lastIndex=0;if(REF.test(n.data)&&!n.parentElement.closest("a,button,.eq,svg,.sim"))ns.push(n)}
+ ns.forEach(n=>{const s=n.data,f=document.createDocumentFragment();let last=0;REF.lastIndex=0;for(const m of s.matchAll(REF)){const c=m[1]||m[2]||m[4];if(c?!isCh(c)||c===own:!N.acts[m[3]]||m[3]===own.split(".")[0])continue;const a=document.createElement("a");a.className="ref";a.href=c?"#act"+c.replace(".","-q"):"#act"+m[3];a.textContent=m[0];f.append(s.slice(last,m.index),a);last=m.index+m[0].length}
+  if(last){f.append(s.slice(last));n.replaceWith(f)}})})}
+N.explain=(note,k)=>{off();if(!note)return;symbols(note,k);links(note,k);words(note,k.split(".")[0])};
 N.explainOff=off;
 /* ---------- real subscripts ---------- */
 /* x_u, x_{n+1}, h^0.75 and the usual short names (fck, xu, Ast) become proper sub- and superscripts, also inside drawings */
@@ -175,4 +182,111 @@ const raise=root=>{const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),
  ns.forEach(n=>{const f=document.createDocumentFragment(),s=n.data;let last=0;for(const m of s.matchAll(RAISE)){f.append(s.slice(last,m.index));last=m.index+m[0].length;const e=document.createElement("sup");e.textContent=m[1]??m[2];f.append(e)}f.append(s.slice(last));n.replaceWith(f)})};
 const subsOnly=N.subs;N.subs=root=>{if(!root)return;raise(root);subsOnly(root);N.vars(root)};
 N.subsLive=root=>{N.subs(root);root.querySelectorAll(".sim").forEach(el=>new MutationObserver(()=>N.subs(el)).observe(el,{childList:true,subtree:true}))};
+})();
+/* Tripura: formulas with real fractions, roots and tall brackets, drawn after the letters are explained.
+   Only wraps what stands on the page. The slash and brackets that are no longer needed stay in the text, unseen,
+   so highlights, copying and the checks work as before. app.js calls NAGAR.stack(root). */
+(()=>{
+const N=window.NAGAR;
+const BLOCK=/^(DIV|P|OL|UL|LI|DL|DD|DT|TABLE|TBODY|THEAD|TR|TD|TH|BR|FIGURE|DETAILS|SUMMARY)$/;
+const OPEN="([{",CLOSE=")]}",POST=/^[*²³⁴⁵⁶⁷⁸⁹⁰¹⁻⁺ⁿᵃᵇᶜᵏᵐˣᵗˢ′″]$/,WORDCH=/[\p{L}\p{M}\p{N}.₀-₉_%°½¼¾⅓⅔∞!]/u,OPER=/^[=+−×÷±<>≤≥≈≠,;:→·∝✓|–-]$/;
+const FN=/^Δ?(?:sin|cos|tan|cot|sec|log|ln|exp|sinh|cosh|tanh|max|min|log₁₀|arctan|det|Σ)[²³]?$/;
+/* slashes that belong to a unit (kN/m²) or a year (2024/25) */
+const U2="(?:mm|cm|m|km|kN|kg|g|mg|µg|μg|L|mL|s|h|hr|min|day|days|d|year|yr|month|week|ha|J|kWh|kW|veh|person|head|lane|t|K|°C|N|mol|bag|piece|unit|hour|trip|truck|capita|storey|worker|point|side)";
+const UNITS=[
+ new RegExp("(?<![\\p{L}\\d])(?:mm|cm|km|kN(?:·m)?|MN|N·m|N·s|kg|mg|µg|μg|meq|mol|mL|ML|MLD|kJ|MJ|kW|MW|kWh|veh|rad|Rs|dB|kV|mW|Gt|equivalents?|µS|μS|mS|persons?|people|vehicles?|lorries|trucks|pcu|PCU|kPa|MPa|ha|lakh|million|cal|bar)[²³⁴]?\\^?/(?="+U2+"(?![\\p{L}₀-₉_]))","gu"),
+ new RegExp("(?<=[\\d½¼¾)⁰¹²³⁴⁵⁶⁷⁸⁹] ?|\\bin |\\bper |^|\\(|\\[|= )(?:m/(?=s)|(?<!= )m[²³⁴]?/(?=(?:s|h|min|day|m|km|year|kg|g|ha|t|kN|month|week|person|N)(?![\\p{L}₀-₉_]))|N/(?=(?:mm|m|cm)(?![\\p{L}₀-₉_]))|(?<!\\()[gLJt]/(?=(?:s|h|m|cm|L|mol|day|kg|min|year|g|ha|km|person|head|mL|K)(?![\\p{L}₀-₉_]))|[VWA]/(?=m(?![\\p{L}₀-₉_]))|°/(?=(?:m|min|s|h)(?!\\p{L})))","gu"),
+ /\b(?:and|he)\/(?=or|she)/g,/\bN\/(?=A\b)/g,/(?<!\p{L})[²³m]*m[²³]\/(?=(?:s|h|day|year)(?!\p{L}))/gu,/(?<!\p{L})N\/(?=(?:mm|cm)[²³]?(?!\p{L}))/gu,/%\/(?=°|\d)/g,/(?<=\bN|θ E|Face L|\bE\s?S|\bL\s?S)\/(?=(?:S|W|R|EF|LF)\b)/g,/(?<=[ ≤]\d\s?d)\/(?=(?:300|450)\b)/g,/(?<=\/(?:kg|m|L|day|person|head)[²³]?)\/(?=\p{L})/gu];
+const el=(c,...k)=>{const e=document.createElement("span");e.className=c;e.append(...k);return e};
+function run(nodes){/* one line of a formula: the inline nodes between two breaks */
+ const flat0=nodes.map(n=>n.textContent).join("");if(!/[/√∛]/.test(flat0))return false;
+ const A=[];nodes.forEach(n=>{if(n.nodeType===3)for(const c of n.data)A.push({c,n:null});else if(n.nodeType===1)A.push({c:"",n,t:n.textContent,post:/^SU[BP]$/.test(n.tagName),sym:n.matches(".sy,.vx,i")})});
+ A.forEach(a=>{if(a.n&&!a.post&&/[/√∛]/.test(a.t)&&!a.n.matches("svg,button,a"))run([...a.n.childNodes])});
+ let flat="";A.forEach(a=>{a.p=flat.length;flat+=a.n?(a.n.tagName==="SUP"?(/^[23]$/.test(a.t)?"²":"^"+a.t):a.t):a.c});
+ const unit=new Set();for(const m of flat.matchAll(/(?<!\d)(?:19|20)(\d\d)\/(\d\d)(?!\d)/g))if((+m[1]+1)%100===+m[2])unit.add(m.index+4);UNITS.forEach(r=>{for(const m of flat.matchAll(r))unit.add(m.index+m[0].lastIndexOf("/"))});for(const m of flat.matchAll(UNITS.at(-1)))unit.add(m.index);
+ A.forEach(a=>{if(a.c==="/"&&unit.has(a.p))a.unit=true});
+ /* brackets */
+ let i=0;const tree=stop=>{const L=[];while(i<A.length){const a=A[i];if(a.c&&OPEN.includes(a.c)){const s=i++,k=tree(CLOSE[OPEN.indexOf(a.c)]);if(i<A.length&&A[i].c===CLOSE[OPEN.indexOf(a.c)]){L.push({br:1,o:a.c,e:A[i].c,k});i++}else{L.push(a,...k)}continue}if(a.c&&a.c===stop)return L;L.push(a);i++}return L};
+ const L=tree(null);if(i<A.length)return false;
+ const at=nodes[0].parentNode,mark=document.createComment("");at.insertBefore(mark,nodes[0]);const out=draw(L,true);nodes.forEach(n=>{if(n.parentNode===at)n.remove()});mark.replaceWith(out);return true;
+}
+const isPost=x=>x&&(x.post||x.c&&POST.test(x.c)||x.n&&POST.test(x.t)),isCh=x=>x&&!x.br&&!x.rt&&!x.fr&&!isPost(x)&&(x.n?(x.sym||WORDCH.test(x.t)):WORDCH.test(x.c)||x.c==="\u2009"||x.c==="/"&&x.unit),txt=l=>l.map(x=>x.fr?txt(x.num)+"/"+txt(x.den):x.rt?"√"+txt(x.k):x.br?x.o+txt(x.k)+x.e:x.n?x.t:x.c).join("");
+const word=(L,a,b)=>{const t=L.slice(a,b);if(t.some(x=>x.n&&x.n.matches(".gl")&&x.t.length>2))return true;if(t.some(x=>x.br||x.n&&!x.n.matches(".gl")||x.rt||x.fr))return false;const s=txt(t);return !FN.test(s)&&((/^[a-z’'-]{3,}$/.test(s)||STOPW.test(s)&&s!=="a")||/^(?!Wab)[A-Z][a-z]{2,}$/.test(s))};
+const STOPW=/^(?:is|and|so|if|gives|always|about|then|by|as|or|belongs|goes|here|now|not|than|are|was|times|put|both|after|vs|EQ|seismic|to|of|in|at|on|the|a|for|from|its|per)$/,SMALL=/^(?:to|with|it|of|in|at|on|the|a|for|from|its|per)$/;
+function back(L,j){/* start of the factor that ends at j */
+ const e=j;if(L[j].c==="|"){let k=j-1;while(k>=0&&L[k].c!=="|")k--;if(k<0)return e+1;k--;while(k>=0&&(isCh(L[k])||isPost(L[k])))k--;return k+1}
+ while(j>=0&&isPost(L[j]))j--;if(j<0)return e+1;
+ if(L[j].br||L[j].rt){j--;while(j>=0&&(isCh(L[j])||isPost(L[j])))j--;if(j>=0&&/[√∛]/.test(L[j].c||""))j--;return j+1}
+ if(L[j].fr)return j;
+ if(!isCh(L[j]))return e+1;
+ while(j>=0&&(isCh(L[j])||isPost(L[j])))j--;
+ while(j>0&&L[j].c===" "&&/^\d{3}(?!\d)/.test(txt(L.slice(j+1,j+5)))&&/\d/.test(L[j-1].c||"")&&!/\./.test(txt(L.slice(Math.max(0,j-4),j)))){j--;while(j>=0&&/[\d.]/.test(L[j].c||""))j--}
+ if(j>=0&&/[√∛Δ∂]/.test(L[j].c||""))j--;return j+1}
+function fwd(L,j){/* end of the factor that starts at j */
+ const s=j;if(L[j]&&/[−-]/.test(L[j].c||"")&&!L[j].n)j++;while(L[j]&&/[√∛Δ∂Σ]/.test(L[j].c||""))j++;if(!L[j])return s;
+ const b=j;while(L[j]&&(isCh(L[j])||isPost(L[j])))j++;
+ while(L[j]&&L[j].c===" "&&/^\d{3}(?![\d.])/.test(txt(L.slice(j+1,j+5)))&&/^\d{1,3}(?: \d{3})*$/.test(txt(L.slice(b,j)))){j+=4}
+ const num=/^[\d.]+$/.test(txt(L.slice(b,j)));
+ while(L[j-1]&&L[j-1].c==="."&&j-1>b&&!(L[j]&&isCh(L[j])))j--;
+ if(L[j]&&(L[j].rt||L[j].br&&(j===b||L[j].o!=="["||FN.test(txt(L.slice(b,j)))))){const lone=j===b&&L[j].br;j++;while(L[j]&&(isPost(L[j])||!lone&&(isCh(L[j])||L[j].br&&L[j].o==="(")))j++}
+ else if(L[j]&&/[√]/.test(L[j].c||"")&&j>b)j=fwd(L,j);
+ else if(FN.test(txt(L.slice(s,j)).trim())&&L[j]&&L[j].c===" ")j=fwd(L,j+1);
+ if(L[j]&&L[j].c==="|"){let k=j+1;while(L[k]&&L[k].c!=="|"&&k<j+8)k++;if(L[k]&&L[k].c==="|")j=k+1}
+ while(j-1>s&&L[j-1].c==="."&&!(L[j]&&isCh(L[j])))j--;return j>b||j>s&&!/[−-]$/.test(txt(L.slice(s,j)))?j:s}
+function fractions(L){
+ for(let i=0;i<L.length;i++){if(L[i].br&&!L[i].done){L[i].k.sub=1;L[i].k=fractions(L[i].k);L[i].done=1}}
+ /* roots first */
+ for(let i=0;i<L.length;i++)if(/^[√∛]$/.test(L[i].c||"")&&L[i+1]){if(L[i+1].br)L.splice(i,2,{rt:L[i].c,k:L[i+1].k,o:L[i+1].o,e:L[i+1].e});else{let j=i+1;if(/[0-9.]/.test(L[j].c||"")){while(L[j]&&/[\d.]/.test(L[j].c||""))j++;while(L[j]&&L[j].c===" "&&/^\d{3}(?![\d.])/.test(txt(L.slice(j+1,j+5))))j+=4;if(/^\s?g/.test(txt(L.slice(j,j+2))))while(isCh(L[j])||isPost(L[j]))j++;else if(L[j-1].c===".")j--}else{while(isCh(L[j])||isPost(L[j]))j++;while(j>i+1&&/[.\u2009]/.test(L[j-1].c||""))j--}if(j>i+1)L.splice(i,j-i,{rt:L[i].c,k:L.slice(i+1,j),o:"",e:""})}}
+ for(let i=1;i<L.length;i++){if(L[i].c!=="/"||L[i].unit||!L[i+1]||L[i+1].c===" "||L[i-1].c===" ")continue;
+  if(L[i+1].c==="∫"){let s=i-1,e=i+1;while(s>=0&&L[s].c!=="∫")s--;while(e<L.length&&!/[=,;]/.test(L[e].c||""))e++;while(L[e-1].c===" "||L[e-1].c===".")e--;if(s>=0){L.splice(s,e-s,{fr:1,num:L.slice(s,i),den:L.slice(i+1,e)});i=s}continue}
+  let a=back(L,i-1),b;if(a>=i)continue;
+  /* words: whole/part, only when both sides are short and stand alone */
+  const wb=fwd(L,i+1);if(wb<=i+1)continue;b=wb;
+  if(a>0&&L[a-1].c==="/"&&!L[a-1].unit)continue;/* 1.2/1.4/1.5 is a list */
+  if(word(L,a,i)||word(L,i+1,b)){
+   const dt=txt(L.slice(i+1,b)),dn=/^[\d.]+$/.test(dt)||!word(L,i+1,b)&&!/^Σ ?[a-z]{3,}$/.test(dt)&&!/^ of /.test(txt(L.slice(b,b+4)));
+   let s=i-1;while(s>=0&&!(L[s].c&&/[=+−×÷±<>≤≥≈,;:→?]/.test(L[s].c))&&!L[s].fr)s--;s++;while(L[s].c===" ")s++;
+   let e=b;if(!dn){e=i+1;while(e<L.length&&!(L[e].c&&(/[=+−×÷±<>≤≥≈,;:→/]/.test(L[e].c)||L[e].c==="."&&!isCh(L[e+1])))&&!(L[e].c===" "&&L[e+1]&&L[e+1].br))e++;while(L[e-1].c===" ")e--}
+   const n=txt(L.slice(s,i)),d=txt(L.slice(i+1,e)),W=(n+" "+d).replace(/\([^)]*\)/g,"").split(/\s+/),pre=txt(L.slice(0,s)).trim().slice(-1),aft=txt(L.slice(e,e+3)).trim()[0]||"";
+   const math=/[=×+−≈≤≥÷]/.test(pre)||!pre&&(L.sub||!aft)||/[=+×−<>≤≥]/.test(aft)||pre===":"&&!aft;
+   if(!n||!d||!math||/^[/]/.test(aft)||W.some(w=>STOPW.test(w)&&!SMALL.test(w))||n.split(" ").length>10||d.split(" ").length>15)continue;a=s;b=e}
+  else{
+   for(;;){/* the product to the left */
+    if(a>1&&L[a-1].c===" "){const p=L[a-2];if(isCh(p)||isPost(p)||p.br||p.rt){const q=back(L,a-2);if(q>a-2||word(L,q,a-1)||q>0&&(L[q-1].c==="/"&&!L[q-1].unit||/['’∫]/.test(L[q-1].c||"")&&/^(?:['’]|∫$)/.test((L[q-1].c||"")+(L[q-1].c==="∫"&&!/^[₀-₉ʰᴸ]/.test(txt([L[q]]))?"x":"")))||/^(?:∂|d)[²³⁴]?\p{L}/u.test(txt(L.slice(a,i)))&&/^(?:∂|d)\p{L}/u.test(txt(L.slice(i+1,b)))||q>0&&L[q-1].c==="|")break;if(/^\d[\d.]*$/.test(txt(L.slice(q,a-1)))&&/^[\d]/.test(txt(L.slice(a,i))))break;if(/^(?:a|A|I)$/.test(txt(L.slice(q,a-1)))&&!L[q].n&&/^[a-z]{3}/.test(txt(L.slice(a,i))))break;a=q;continue}
+     if(p.c==="×"&&!(L[a].br&&/\p{L}{4}/u.test(txt([L[a]])))&&a>3&&L[a-3].c===" "&&txt(L.slice(a,i))!=="1"){const q=back(L,a-4);if(q>a-4||L[q].fr||word(L,q,a-3)||q>0&&/[/|^]/.test(L[q-1].c||"")&&!L[q-1].unit||q>1&&L[q-1].c===" "&&/[/]/.test(txt(L.slice(Math.max(0,q-9),q-1)))&&!/[=+−×]/.test(txt(L.slice(Math.max(0,q-9),q-1))))break;if(txt(L.slice(q,i)).length>44)break;a=q;continue}}
+    else if(a>0&&(L[a-1].br||L[a-1].rt)){a=back(L,a-1);continue}
+    break}
+   const d=txt(L.slice(i+1,b));
+   {let k=a-1;if(k>0&&L[k].c===" ")k--;if(k>=0&&L[k].c==="Σ"&&(/^Σ/.test(d)||k===a-1&&!/^\s?1$/.test(txt(L.slice(a,i)))&&!/ᵢ|i(?![\p{L}])/u.test(txt(L.slice(a,b))))){a=k;if(L[a-1]&&(isCh(L[a-1])))a=back(L,a-1)}}
+   if(/^\d+$/.test(d)&&/^ E I(?![\p{L}₀-₉_])/u.test(txt(L.slice(b,b+5))))b+=4;/* L³/3 E I */
+   if(/^Σ/.test(d))while(L[b]&&L[b].c===" "&&L[b+1]&&(isCh(L[b+1])||L[b+1].br)){const q=fwd(L,b+1);if(q<=b+1||word(L,b+1,q)||L[b+1].br&&/\p{L}{4}/u.test(txt([L[b+1]])))break;b=q}
+   const u=txt(L.slice(b,b+9)).match(/^ (mm|cm|m|km|kN|kg|h|s|days?|hours?|minutes|years?)[²³]?(?![\p{L}₀-₉_·/])/u);if(u&&/\d$/.test(d)&&/\d /.test(txt(L.slice(a,i))+" ")&&/ (?:mm|cm|m|km|kN|kg|h|s|m³|L|days?|hours?)[²³]?$/.test(txt(L.slice(a,i))))b+=u[0].length}
+  if(L[b]&&L[b].c==="/"&&!L[b].unit)continue;/* a/b/c stays */
+  L.splice(a,b-a,{fr:1,num:L.slice(a,i),den:L.slice(i+1,b)});i=a}
+ return L}
+const tall=l=>l.some(x=>x.fr||x.rt||x.br&&tall(x.k));
+const glue=(f,e)=>{/* ln[ … ] stays together at the end of a line */const w=el("nb");let t="";const l=f.lastChild;if(l&&l.nodeType===3){const m=l.data.match(/[\p{L}₀-₉]+$/u);if(m){t=m[0];l.data=l.data.slice(0,-t.length)}}if(!t)return f.append(e);w.append(t,e);f.append(w)};
+function draw(L,top){
+ if(top)L=fractions(L);
+ const f=document.createDocumentFragment();let t="";const put=()=>{if(t){f.append(t);t=""}};
+ const bare=l=>{const e=document.createDocumentFragment();if(l.length===1&&l[0].br)e.append(el("hp",l[0].o),draw(l[0].k),el("hp",l[0].e));else e.append(draw(l));return e};
+ for(let i=0;i<L.length;i++){const x=L[i];
+  if(x.fr){put();f.append(el("fr",el("nu",bare(x.num)),el("hp","/"),el("de",bare(x.den))))}
+  else if(x.rt){put();const r=el("rt"+(x.rt==="∛"?" cu":""),el("hp",x.rt+x.o),el("ov",draw(x.k)));if(x.e)r.append(el("hp",x.e));f.append(r)}
+  else if(x.br){const p=L[i-1],q=L[i+1];
+   if(!tall(x.k)){t+=x.o;put();f.append(draw(x.k));t+=x.e;continue}
+   put();if(x.k.length===1&&x.k[0].fr&&!isPost(q)&&!(p&&(isCh(p)||isPost(p)||p.br&&!p.lone))){x.lone=1;f.append(el("hp",x.o),draw(x.k),el("hp",x.e));continue}
+   const w=el("tb",el("hp",x.o),el("bi b"+"rsc"["([{".indexOf(x.o)]+"l"),el("in",draw(x.k)),el("bi b"+"rsc"["([{".indexOf(x.o)]+"r"),el("hp",x.e));
+   if(isPost(q)){const s=el("up");while(isPost(L[i+1])){i++;s.append(L[i].n||L[i].c)}w.append(s)}glue(f,w)}
+  else if(x.n){put();f.append(x.n)}else t+=x.c}
+ put();return f}
+function lines(e){/* inline runs between blocks and breaks; each step of a chain a = b = c on its own line */
+ let r=[],any=false;const go=()=>{if(r.length&&run(r))any=true;r=[]};
+ [...e.childNodes].forEach(n=>{if(n.nodeType===1&&(BLOCK.test(n.tagName)||n.matches(".bl,.bk,.fig,.sim,svg,.where"))){go();if(!n.matches("br,.bk,.fig,.sim,svg,.where,.eq,.fr"))lines(n)}else r.push(n)});go();if(any)e.classList.add("hasfr")}
+function chain(e){
+ if(!e.querySelector(".fr"))return;const N=[...e.childNodes],cut=[];let since="",n=0;
+ N.forEach((x,i)=>{if(x.nodeType===3){let s=x.data,o=0;for(const m of s.matchAll(/ (?==)/g)){const b=since+s.slice(o,m.index);if(n>0&&b.replace(/\s/g,"").length>11&&!/[,;:]|\p{L}{4,}/u.test(b))cut.push([x,m.index+1]);n++;since="";o=m.index+2}const c=s.slice(o);if(/[,;:]/.test(c)){n=0}since+=c}else since+=x.textContent});
+ cut.reverse().forEach(([x,i])=>{const b=x.splitText(i),w=el("fstep");let k=b;while(k){const nx=k.nextSibling;if(k.classList&&k.classList.contains("fstep"))break;w.append(k);k=nx}x.after(w)})}
+const WHERE=".lesson .board,.part .eq:not([data-own]),.deriv li,.deriv>p,td.f,dd.f,.remember li";
+N.stackWhere=WHERE;N.stack=root=>{if(!root)return;root.querySelectorAll(WHERE).forEach(e=>{if(e.dataset.fr)return;e.dataset.fr=1;const before=e.textContent;lines(e);(e.matches(".board")&&e.querySelector(".bl")?[...e.querySelectorAll(".bl")]:e.matches(".board,.eq,td.f,dd.f")?[e,...e.querySelectorAll(":scope>div")]:[]).forEach(chain);if(e.textContent!==before)console.error("fraction.js changed the text:",before,"→",e.textContent)})};
 })();

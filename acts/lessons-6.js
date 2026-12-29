@@ -249,7 +249,7 @@ X = −51.2 a/(4.83 a) = −10.6 kN; the other diagonal: 21.2 − 10.6 = +10.6 k
 ["b",`missing length = X Σ(k² L)/(A E), and the diagonal is 1.414 a long
 X = 0.001 × 1.414 a × A E/(4.83 a) = 0.001 × 1.414 × 200 000/4.83 = 58.6 kN pull in both diagonals, 41.4 kN push in the sides`],
 ["h",`Is there a formula for such beams?`],
-["v",`B. P. É. Clapeyron wrote one for any two neighbouring spans. For two equal spans with the same load w on every metre, it gives:`],
+["v",`B. P. É. Clapeyron wrote one for any two neighbouring spans. For two equal spans with the same load w on every metre, it gives M_B = −w L²/8. Our beam carries 15 kN on every metre, and each span is 4 m long:`],
 ["b",`MB = −w L²/8 = −15 × 4²/8 = −30 kN·m`],
 ["d",`It's negative, so the top is pulled above the column. And that's exactly where the crack is!`],
 ["v",`The builder put in steel only at the bottom, as if there were two separate beams. Now the reactions.`],
@@ -303,7 +303,7 @@ mistakes:[`Don't treat it as two separate beams. The middle column carries 75 kN
 });
 NAGAR.lesson(6,5,[
 ["h",`What happens at the joint?`],
-["v",`Imagine that you hold the joint at B with a giant clamp, so that it can't turn. Now each span is held at both ends, and you know the moments from the table.`],
+["v",`The first span, AB, is 6 m long and carries 20 kN on every metre. The second, BC, is 4 m long, and the water tank presses with 40 kN on its middle. Imagine that you hold the joint at B with a giant clamp, so that it can't turn. Now each span is held at both ends, and you know the moments from the table.`],
 ["b",`AB, load on every metre: w L²/12 = 20 × 6²/12 = 60 kN·m
 BC, load in the middle, with C free to turn: 3 W L/16 = 3 × 40 × 4/16 = 30 kN·m`],
 ["g",FIG.mdist,`The joint over the column, first held, then let go.`],
@@ -656,6 +656,7 @@ NAGAR.lesson(6,9,[
 ["b",`DMF = 1/√[(1 − r²)² + (2ζr)²], where ζ is the damping. For concrete, ζ = 0.05
 r² = 0.826, 2ζr = 2 × 0.05 × 0.909 = 0.091
 DMF = 1/√[(1 − 0.826)² + 0.091²] = 5.1`],
+["v",`This ζ is the damping ratio that we called ξ in chapter 1.9. Books use both letters.`],
 ["d",`Five times as much! And at half speed?`],
 ["b",`r = 10/22 = 0.4545: DMF = 1/√[(1 − 0.2066)² + 0.045²] = 1.26`],
 ["d",`So it's only a quarter more. That's why I hardly felt it.`],
@@ -663,7 +664,7 @@ DMF = 1/√[(1 − 0.826)² + 0.091²] = 5.1`],
 ["v",`This is the transmissibility curve. The frequency ratio r runs sideways, and upwards the transmissibility TR, the part of the force that gets through. All curves meet at r = √2, and only to the right of it does the spring help.`],
 ["h",`How do I calculate such a rhythm?`],
 ["d",`You said that the floor swings 22 times a second. If I can't jump on it, can I work it out?`],
-["v",`You need two things: how stiff it is, k, and how heavy, m.`],
+["v",`The same way as for the water tank in chapter 1.9. You need two things: how stiff it is, k, and how heavy, m.`],
 ["b",`ω = √(k/m)
 f = ω/(2π)
 T = 1/f`],

@@ -9,7 +9,7 @@ prologue:`<p>Before anything in Tripura can be rebuilt, someone must know where 
 NAGAR.q(2,{
 t:"Why do the two boundary walls disagree by a metre?",short:"Survey principles, distance and errors",
 sub:"Plane and geodetic surveying; principles: whole to part, two control points; chains and tapes; tape corrections: standard, temperature, pull, sag, slope, sea level; mistakes and errors; theory of errors, most probable value, weights",
-builds:`<a href="#act1-q3">1.3 Cables</a>`,leads:`<a href="#act2-q3">2.3 Traversing</a>, 15.4 Statistics`,
+builds:`<a href="#act1-q3">1.3 Equilibrium</a>, 6.8 Cables`,leads:`<a href="#act2-q3">2.3 Traversing</a>, 15.4 Statistics`,
 walk:{place:"Two walls by the ghat",sk:"boundary",why:["poor engineering","corruption"],sees:"By the ghat, two neighbours' boundary walls run side by side a metre apart, each built where its owner's chain said the line was. One chain had stretched; the other was used on a slope and never corrected."},
 talk:[
 ["n","Two parallel walls with a metre of rubble between them."],

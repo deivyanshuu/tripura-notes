@@ -162,7 +162,7 @@ NAGAR.lesson(15,3,[
 ["v",`There you have it. A number like that is like milk. It was good when it was bottled.`],
 ["s",`oldcard`,`Read the same card after some years.`],
 ["h",`Whom can I believe?`],
-["d",`My uncle sends me ten messages every day. In half of them there's a number.`],
+["d",`Someone from the relief colony sends me ten messages every day. In half of them there's a number.`],
 ["v",`Where do they come from?`],
 ["d",`From someone to whom someone sent them.`],
 ["v",`Go to the source. For a programme, that's the ministry. For money, the budget, and the Economic Survey, which comes out shortly before it every year. For the climate, the reports of the IPCC. If two sources disagree, write down both.`],
@@ -172,7 +172,7 @@ NAGAR.lesson(15,3,[
 ["v",`That's how they came about. Someone stood before a dry tap.`],
 ["h",`How much time does it need?`],
 ["v",`A quarter of an hour a day. And once a week, half an hour, to throw away what's no longer important.`],
-["d",`That's less than my uncle's messages.`],
+["d",`That's less than those messages.`],
 ["v",`And once a month, go through the cards and look at the dates. What's older than a year, look up again.`],
 ["h",`What do we do about the drains?`],
 ["d",`The programme has ended. But there's a new one, with a different name. I looked on the website of the ministry this morning. Applications are open until March.`],
@@ -544,7 +544,7 @@ NAGAR.lesson(15,5,[
 ["v",`I know. You also wanted to repair every wall in this town yourself. And if wrong answers cost marks, only guess if you can rule out at least two of the four.`],
 ["h",`And the night before?`],
 ["v",`Sleep. What you don't know by then, you won't learn in that night. And eat something in the morning that you know.`],
-["d",`You sound like my mother.`],
+["d",`That's what the cook of the relief colony always says.`],
 ["v",`Who do you think taught her?`]
 ]);
 NAGAR.scene(15,5,{

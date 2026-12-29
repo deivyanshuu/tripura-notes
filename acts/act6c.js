@@ -56,7 +56,7 @@ sources:["PW; Structural Analysis; Introduction to Matrix Approach (class notes)
 NAGAR.q(6,{
 t:"Why did one lorry break a culvert that had carried buses for years?",short:"Rolling loads and influence lines",
 sub:"Influence lines for reactions, shear and moment; Müller-Breslau principle; point loads, UDLs longer and shorter than the span; series of loads; absolute maximum bending moment; trusses",
-builds:`<a href="#act5-q3">5.3 SFD and BMD</a>, <a href="#act6-q3">6.3 Maxwell–Betti</a>`,leads:`13.x Bridge loading, 9.6 Gantry girders`,
+builds:`<a href="#act5-q3">5.3 SFD and BMD</a>, <a href="#act6-q3">6.3 Maxwell–Betti</a>`,leads:`9.6 Gantry girders`,
 walk:{place:"The village culvert",sk:"lorry",why:["corruption"],sees:"A culvert slab crushed in two wheel tracks. During the evacuation a sand lorry, three times over its permit weight, stopped with its heavy axle at exactly the worst place."},
 talk:[
 ["n","The culvert on the village road. Two dented tracks run across its slab, and a crack runs between them."],
@@ -111,7 +111,7 @@ sources:["PW; Structural Analysis; Influence Line Diagram 01–03 (class notes);
 NAGAR.q(6,{
 t:"How did stones with no steel outlast the new concrete bridge?",short:"Arches and cables",
 sub:"Three-hinged arches: thrust, normal thrust and radial shear; parabolic arch under UDL; two-hinged arches and temperature; cables under UDL and point loads; cable length and tension; suspension bridges",
-builds:`<a href="#act6-q2">6.2 Three-hinged frames</a>`,leads:`13.x Bridges, 2.1 Tape sag`,
+builds:`<a href="#act6-q2">6.2 Three-hinged frames</a>`,leads:`2.1 Tape sag`,
 walk:{photo:"a6-arch",place:"The two bridges",sk:"arch",why:["poor engineering"],sees:"A hundred-year-old stone arch bridge stands untouched. Upstream, a new concrete slab bridge has lost a span: its deck was never tied down to its piers, and when flood debris jammed against it and the river heaped up behind, the span was pushed off its bearings. Across the river, the plan is a light suspension footbridge for the school."},
 talk:[
 ["n","Upstream of the town, two bridges: one stone, curved and old; one concrete, flat, new and broken."],
@@ -212,7 +212,7 @@ practice:[
 {level:"pre",q:"For a two-storey shear building with equal masses m and equal storey stiffnesses k, the fundamental frequency is:",o:["√(k/m)","0.618√(k/m)","1.618√(k/m)","2√(k/m)"],a:1,w:"Derived above."},
 {level:"pre",q:"In the first mode of a regular multi-storey frame:",o:["All floors move in the same direction","Alternate floors move oppositely","The top floor is stationary","Only the ground floor moves"],a:0,w:"The fundamental mode has no nodes above the base."},
 {level:"main",ar:true,q:"Assertion (A): Natural modes of a structure are orthogonal with respect to its mass matrix. Reason (R): The mass and stiffness matrices are symmetric.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Symmetry of [M] and [K] gives φ₁ᵀ[M]φ₂ = 0 for distinct frequencies."}],
-remember:["DMF = 1/√[(1 − r²)² + (2ζr)²]; at r = 1, 1/2ζ.","TR < 1 only for r > √2; soft mounts isolate.","Half-power: ζ ≈ Δf/2 f_n.","2-DOF equal storeys: ω = 0.618 and 1.618 √(k/m); modes {1, 1.618}, {1, −0.618}.","Response spectrum: peak SDOF response vs period; basis of IS 1893."],
+remember:["DMF = 1/√[(1 − r²)² + (2ζr)²]; at r = 1, 1/2ζ.","TR < 1 only for r > √2; soft mounts isolate.","Half-power: ζ ≈ Δf/(2 f_n).","2-DOF equal storeys: ω = 0.618 and 1.618 √(k/m); modes {1, 1.618}, {1, −0.618}.","Response spectrum: peak SDOF response vs period; basis of IS 1893."],
 formulas:[["DMF","1/√[(1 − r²)² + (2ζr)²]"],["Transmissibility","√[1 + (2ζr)²]/√[(1 − r²)² + (2ζr)²]"],["2-DOF eigenproblem","det([K] − ω²[M]) = 0"],["Half-power damping","ζ = (f_2 − f_1)/2 f_n"]],
 relief:"The footbridge, the canopy, the verandah and the mill floor are made sound. A family of carpenters returns: there is work again, and a safe way across the canal for their children.",
 blessing:"Viṣṇu, who sustains: what is built is held up.",

@@ -96,7 +96,7 @@ sources:["PW; RCC; Prestressed Concrete 01–05 (class notes); Prestressed Concr
 NAGAR.q(8,{
 t:"Why did the building with the parking floor collapse?",short:"Earthquake-resistant design",
 sub:"Ground shaking and response spectrum; zone factor, importance, response reduction; approximate period; base shear and its distribution; irregularities: soft storey, torsion, short column; ductile detailing; masonry bands",
-builds:`<a href="#act1-q9">1.9 Vibration</a>, <a href="#act6-q9">6.9 Structural dynamics</a>, <a href="#act8-q5">8.5 Columns</a>`,leads:`2 Seismology (Act 2), 14 Safety`,
+builds:`<a href="#act1-q9">1.9 Vibration</a>, <a href="#act6-q9">6.9 Structural dynamics</a>, <a href="#act8-q5">8.5 Columns</a>`,leads:`14.10 Safety`,
 walk:{photo:"a8-softstorey",place:"The bypass road",sk:"softstorey",why:["poor engineering","poor planning"],sees:"A four-storey apartment block on the bypass leans forward over its ground floor, which was left open for parking. In a moderate tremor some years ago, the slender ground-floor columns cracked and kinked; the brick-filled floors above barely cracked at all."},
 talk:[
 ["n","The bypass. The upper floors of an apartment block sit almost intact, tilted, on a crushed ground storey."],

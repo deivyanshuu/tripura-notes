@@ -745,7 +745,7 @@ why:[`Below 12 the column hardly bends sideways, so there's no extra moment.`,`W
 });
 NAGAR.lesson(8,6,[
 ["h",`How large must the footing be?`],
-["v",`The column brings 1000 kN, and the ground may take 250 kN/m². Add about 10 % for the footing itself.`],
+["v",`The column brings 1000 kN, as much as the one in the last chapter, and the ground may take 250 kN/m². Add about 10 % for the footing itself.`],
 ["b",`area = 1.1 × load/allowed pressure = 1.1 × 1000/250 = 4.4 m² → 2.1 m × 2.1 m`],
 ["d",`You used 1000 and not 1500. For the beams we multiplied by 1.5 first.`],
 ["v",`You're watching closely. The 250 already contains the safety of the ground. So for the size, take the real load. For the concrete and the steel, take 1.5 times.`],

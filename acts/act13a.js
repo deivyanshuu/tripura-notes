@@ -214,7 +214,7 @@ practice:[
 {level:"pre",q:"Frictional stress in a concrete slab is maximum at:",o:["Slab ends","Mid-slab","Corners","Joints"],a:1,w:"Restrained length L/2."},
 {level:"pre",q:"Night-time critical stress combination is at:",o:["Edge with friction","Corner with warping","Interior","Joint only"],a:1,w:"Curl down at corners."},
 {level:"main",ar:true,q:"Assertion (A): Contraction joints are cut in plain concrete pavements. Reason (R): They control the location of shrinkage and thermal cracks.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Planned weakness."}],
-remember:["l = [Eh³/12(1 − μ²)k]^1/4.","Corner load: 3P/h²[1 − (a√2/l)^0.6].","Corner warping: EαΔT√(a/l)/[3(1 − μ)].","Friction: γLf/2.","Dowels transverse; tie bars longitudinal."],
+remember:["l = [Eh³/12(1 − μ²)k]^1/4.","Corner load: (3P/h²)[1 − (a√2/l)^0.6].","Corner warping: EαΔT√(a/l)/[3(1 − μ)].","Friction: γLf/2.","Dowels transverse; tie bars longitudinal."],
 formulas:[["Relative stiffness","l = [Eh³/(12(1 − μ²)k)]^0.25"],["Corner load stress","σ_c = (3P/h²)[1 − (a√2/l)^0.6]"],["Corner warping","σ = EαΔT√(a/l)/[3(1 − μ)]"],["Friction","σ = γLf/2"]],
 sources:["PW; Highway; Rigid Pavement (class notes); Pavement DPP Q12 (typed key)","Numbers in qa/act13_checks.py"]
 });

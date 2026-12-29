@@ -59,7 +59,7 @@ accidental errors grow with √L`],
 of the average: σ/√n
 probable error: 0.6745 σ
 largest: 3.29 σ`],
-["v",`These numbers come from the bell curve. Half of all errors are smaller than 0.6745 σ, the probable error. And only one in a thousand is larger than 3.29 σ. So if you find one, treat it as a mistake.`],
+["v",`σ is the usual spread around the average. These numbers come from the bell curve, which chapter 15.4 explains. Half of all errors are smaller than 0.6745 σ, the probable error. And only one in a thousand is larger than 3.29 σ. So if you find one, treat it as a mistake.`],
 ["v",`And if you calculate something from measured values, their errors come along:`],
 ["b",`sum: e = √(e₁² + e₂²)
 10″ and 20″: √(10² + 20²) = 22.4″
@@ -268,9 +268,6 @@ NAGAR.lesson(2,4,[
 ["d",`A larger reading on the plinth means that the plinth is lower?`],
 ["v",`Yes. The ground is further below the line of sight, so you read higher up on the staff.`],
 ["d",`What if the plinth is too far away to read the staff?`],
-["d",`And the ceiling of the hall? It's above the line of sight.`],
-["v",`Hold the staff upside down, its foot against the ceiling. Then add the reading instead of taking it away. In the book it gets a minus.`],
-["b",`bench mark 135.15, reads 1.05, ceiling reads 2.30 upside down: 135.15 + 1.05 + 2.30 = 138.50 m`],
 ["v",`Then go step by step. Choose a firm stone in between and read it. Move the instrument past it, and read the same stone again. Its height connects the two positions. This is called a change point.`],
 ["t",`<table><caption>The level book: 0.780, 1.535, 1.955, 2.985, 3.480 and then 1.155, 2.365, 3.640</caption><thead><tr><th>Point</th><th>Back</th><th>Between</th><th>Fore</th><th>Line of sight</th><th>Height</th></tr></thead><tbody><tr><td>A</td><td>0.780</td><td>–</td><td>–</td><td>100.780</td><td>100.000</td></tr><tr><td>B</td><td>–</td><td>1.535</td><td>–</td><td>–</td><td>99.245</td></tr><tr><td>C</td><td>–</td><td>1.955</td><td>–</td><td>–</td><td>98.825</td></tr><tr><td>D</td><td>–</td><td>2.985</td><td>–</td><td>–</td><td>97.795</td></tr><tr><td>E</td><td>1.155</td><td>–</td><td>3.480</td><td>98.455</td><td>97.300</td></tr><tr><td>F</td><td>–</td><td>2.365</td><td>–</td><td>–</td><td>96.090</td></tr><tr><td>G</td><td>–</td><td>–</td><td>3.640</td><td>–</td><td>94.815</td></tr></tbody></table>`],
 ["v",`How do you see where the level was moved? The readings grow downhill. If one is suddenly small, it was moved.`],
@@ -278,7 +275,10 @@ NAGAR.lesson(2,4,[
 ["b",`rise = reading before − reading now
 0.780 − 1.535 = −0.755, a fall
 all rises − all falls = ΣBS − ΣFS`],
-["v",`To find the height of a ceiling, hold the staff upside down and write the reading as negative: 102 − (−3) = 105 m.`],
+["d",`And the ceiling of the hall? It's above the line of sight.`],
+["v",`Hold the staff upside down, its foot against the ceiling. Then add the reading instead of taking it away. In the book it gets a minus.`],
+["b",`bench mark 135.15, reads 1.05, ceiling reads 2.30 upside down: 135.15 + 1.05 + 2.30 = 138.50 m`],
+["v",`One from class, with that minus: line of sight at 102 m, ceiling read as −3 m, so its height is 102 − (−3) = 105 m.`],
 ["d",`After twenty such steps, how do I know that I didn't make a mistake in adding?`],
 ["v",`Add all the back sights and subtract all the fore sights. That must be equal to the last height minus the first. But this checks only your arithmetic. To check the readings, level back to where you began.`],
 ["b",`ΣBS − ΣFS = last height − first height`],
@@ -302,7 +302,6 @@ together −0.0673 d²`],
 ["b",`6 marks of 2 mm move the reading by S = 0.086 m at D = 100 m: 0.086/(6 × 100) × 206 265 = 29.6″
 R = d × 206 265/angle = 0.002 × 206 265/29.6 = 14 m`],
 ["t",`<table><caption>Kinds of levelling</caption><thead><tr><th>Name</th><th>For</th></tr></thead><tbody><tr><td>Fly levelling</td><td>quick, over a long way, only back and fore sights</td></tr><tr><td>Profile</td><td>along the middle of a road</td></tr><tr><td>Cross-section</td><td>at right angles to it</td></tr><tr><td>Check</td><td>back to the start in the evening</td></tr><tr><td>Reciprocal</td><td>across a river</td></tr><tr><td>By air pressure, by boiling water</td><td>rough heights in mountains</td></tr></tbody></table>`],
-["b",`correction = 0.0673 d², with d in km`],
 ["d",`But across the river I can't stand in the middle.`],
 ["v",`Then stand on one bank and read both staffs. Cross over, and do the same from the other bank. Each of the two differences has an error, but in opposite directions. Their average is right.`],
 ["b",`true difference = average of both differences = [(3.810 − 2.165) + (2.355 − 0.910)]/2 = (1.645 + 1.445)/2 = 1.545 m`],
@@ -409,6 +408,9 @@ or a bar of length s lying flat, seen under the angle β: D = s/[2 tan(β/2)]`],
 ["v",`If you know how far away it is, from a map or from two other stations, you only need the vertical angle.`],
 ["b",`V = D tan α + 0.0673 D²
 in the last part D is in km and the answer in m: the curve of the earth and the bending of light from 2.4`],
+["v",`The first part uses D in metres. The second is for the curve of the earth and the bending of light. It uses D in kilometres, and it gives metres.`],
+["d",`For 3 km, the second part is 0.0673 × 9 = 0.61 m. If I forgot it, I'd think the hill was 60 cm lower than it is.`],
+["v",`Yes. It's nothing at 100 m and important at 3 km. It grows with the square of the distance.`],
 ["d",`And if I don't know how far away it is?`],
 ["v",`Then look from two places in one line with the hill, d apart.`],
 ["g",FIG.trig25,`The same point from two stations in one line.`],
@@ -421,10 +423,7 @@ B 125 m behind, line of sight 101.565, 22°28′`],
 ["v",`If you can't stand in line, measure the two angles on the ground as well, and use the sine rule.`],
 ["b",`75 m, 62°18′ and 72°42′, so 45° at the chimney
 distance: 75 sin 72°42′/sin 45° = 101.27 m
-height of the top: 400 + 2.24 + 101.27 tan 20°12′ = 439.50 m`],
-["v",`The first part uses D in metres. The second is for the curve of the earth and the bending of light. It uses D in kilometres, and it gives metres.`],
-["d",`For 3 km, the second part is 0.0673 × 9 = 0.61 m. If I forgot it, I'd think the hill was 60 cm lower than it is.`],
-["v",`Yes. It's nothing at 100 m and important at 3 km. It grows with the square of the distance.`]
+height of the top: 400 + 2.24 + 101.27 tan 20°12′ = 439.50 m`]
 ]);
 NAGAR.scene(2,5,{
 talk:[
@@ -522,7 +521,7 @@ H above the ground, b = distance of the two centres on the photograph`],
 ["v",`With 65 % overlap, three photographs in a row share 2 × 65 − 100 = 30 %.`],
 ["b",`new ground in each photograph = (0.4 × 2.3) × (0.7 × 2.3) = 1.48 km²`],
 ["b",`number = whole area/new ground = 150/1.48 = 101 photographs`],
-["d",`And a few extra ones for the edges. What about satellites? They're hundreds of kilometres away.`],
+["d",`And a few extra ones for the edges.`],
 ["v",`If you know the length and the width, count them properly:`],
 ["b",`in a strip: L/[(1 − 0.6) l/S] + 1
 strips: W/[(1 − 0.3) w/S] + 1, each rounded up`],
@@ -536,6 +535,7 @@ in all 29 × 14 = 406 photographs`],
 ["g",FIG.crab27,`Wind from the side: the photographs drift, or they stand crooked.`],
 ["v",`If the wind pushes the plane off its line, that's drift. If the pilot turns the nose against it and leaves the camera as it is, the pictures stand crooked, and that's crab.`],
 ["h",`What can a satellite see?`],
+["d",`What about satellites? They're hundreds of kilometres away.`],
 ["v",`They see more than your eyes do. Healthy leaves reflect a lot of infrared light, which you can't see. So in an infrared picture a sick field looks different days before the farmer notices. Radar works through clouds and at night.`],
 ["d",`How do I know whether a certain satellite is good enough for my work?`],
 ["v",`Ask four questions. How small a thing can it see? How many colours does it separate? How fine are the steps between light and dark? And how often does it come back? These are the four kinds of resolution: spatial, spectral, radiometric and temporal.`],
@@ -580,15 +580,15 @@ from the corner to the curve: R (sec(Δ/2) − 1) = 38.5 m`],
 R = 500 m: 1719/500 = 3.44°`],
 ["h",`Where does the curve begin?`],
 ["v",`Along a road, every point has a chainage, its distance from the start. The point of intersection is at 1585.60 m. Go back by the tangent length.`],
+["b",`start: 1585.60 − 218.38 = 1367.22 m
+end: 1367.22 + 418.88 = 1786.10 m`],
+["d",`Why not add the tangent length again to find the end?`],
+["v",`Because nobody drives to the point of intersection. The road follows the curve, and that's shorter than the two tangents.`],
 ["d",`And if the corner lies in a pond?`],
 ["v",`Then join the two straights by a line PQ on dry land, and measure it and the angles at P and Q. That gives you a triangle, and the triangle gives you the corner.`],
 ["b",`PQ = 265.45 m, inside angles 44°24′ and 35°36′: Δ = 80°
 P to the corner = 265.45 sin 35°36′/sin 80° = 156.9 m`],
 ["b",`R = 382 m: T = 320.5 m, so the curve begins 320.5 − 156.9 = 163.6 m before P`],
-["b",`start: 1585.60 − 218.38 = 1367.22 m
-end: 1367.22 + 418.88 = 1786.10 m`],
-["d",`Why not add the tangent length again to find the end?`],
-["v",`Because nobody drives to the point of intersection. The road follows the curve, and that's shorter than the two tangents.`],
 ["h",`How do I put the pegs?`],
 ["v",`Stand at the start and look along the straight road. Turn the telescope by a small angle, measure 20 m, and put a peg where the two meet. Then turn further, and measure 20 m from the last peg.`],
 ["b",`angle to turn = half of the angle at the centre = c/(2R), and one radian has 3437.7′, so 1718.9 c/R
@@ -609,6 +609,8 @@ together 25°, half of 50°`],
 ["d",`A driver on the straight road has the steering wheel in the middle. At the first peg of the circle, they'd have to turn it at once.`],
 ["v",`And the passengers would be thrown to the side. So between the straight and the circle there's a curve that gets tighter little by little, a transition. To make room for it, the circle moves inward a bit.`],
 ["b",`shift = L²/(24 R) = 100²/(24 × 600) = 0.69 m`],
+["d",`Only 69 cm, for a transition of 100 m. And the road can be tilted along the same length.`],
+["v",`Exactly. So it has three jobs: the steering, the tilt and the widening all grow together.`],
 ["b",`angle turned at its end = L/(2R), in radians
 7° = 0.1222 with R = 400 m: L = 2 × 400 × 0.1222 = 97.7 m`],
 ["b",`whole tangent = (R + shift) tan(Δ/2) + L/2`],
@@ -617,9 +619,7 @@ together 25°, half of 50°`],
 for small angles: y = l³/(6 R L)`],
 ["b",`length for comfort: L = v³/(a R)
 v = 17.2 m/s, R = 300 m, and the sideways push may grow by a = 0.3 m/s² in each second: 17.2³/(0.3 × 300) = 56 m`],
-["d",`Only 69 cm, for a transition of 100 m. And the road can be tilted along the same length.`],
 ["s",`pegs`,`Our curve, peg by peg. Then a car at 60 km/h, first without and then with the transition.`],
-["v",`Exactly. So it has three jobs: the steering, the tilt and the widening all grow together.`],
 ["h",`What other curves are there?`],
 ["v",`Two arcs with different radii that bend the same way make a compound curve. Two that bend in opposite directions make a reverse curve, like an S.`],
 ["d",`In an S the road would have to tilt to the left and then at once to the right.`],

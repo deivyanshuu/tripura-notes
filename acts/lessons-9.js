@@ -49,14 +49,13 @@ whole section: Zp = 641 cm³
 ["v",`Yes. Its steel is nearly all far out, where it yields first.`],
 ["b",`shear: V_d = h t_w f_y/(√3 × 1.10). Steel yields in shear at f_y/√3 (von Mises), and 1.10 is the safety factor for yielding
 web of 7.5 mm: 300 × 7.5 × 250/(√3 × 1.10) = 295 kN`],
-["d",`And the beam with 37.5 kN on each metre needs 168.75. So this section is too weak for it!`],
+["d",`There's the √3 from von Mises again. And the beam with 37.5 kN on each metre needs 168.75. So this section is too weak for it!`],
 ["v",`Yes. Go the other way round: from the moment to the Z_p that you need, and then into the table of rolled sections.`],
 ["b",`Z_p needed = M × 1.10/f_y = 168.75 × 10⁶ × 1.10/250 = 742 500 mm³
 ISMB 350 has 889 600 mm³: M_d = 889 600 × 250/1.10 = 202 kN·m, enough`],
 ["v",`And you still have the sag. You know the formula from Act 5. Use the load without factors, 27 kN/m. I of this section is 13 630 cm⁴.`],
 ["b",`δ = 5 w L⁴/(384 E I) = 5 × 27 × 6000⁴/(384 × 200 000 × 136.3 × 10⁶) = 16.7 mm
 allowed: span/300 = 20 mm, so it's fine`],
-["d",`There's the √3 from von Mises again.`],
 ["h",`What would you do with the other posts of this bridge?`],
 ["d",`I don't know their steel. I'd cut a piece from one and test it. And if it's bad, all of them have to go.`],
 ["v",`Yes. One failed post is a warning about the whole batch. And for the new ones, ask for the mill certificate, and check that the number on it is the one stamped on the steel.`]
@@ -298,10 +297,11 @@ NAGAR.lesson(9,4,[
 ["v",`These are the buckling curves a, b, c and d of IS 800. The slenderness KL/r runs sideways and the design stress f_cd upwards. Curve a is the best, d the worst.`],
 ["t",`<table><caption>Five ways for a column to fail</caption><thead><tr><th>Way</th><th>Which columns</th></tr></thead><tbody><tr><td>Squashing</td><td>short and thick</td></tr><tr><td>Local buckling</td><td>thin flanges or webs</td></tr><tr><td>Bending out</td><td>the usual one, about the weak axis</td></tr><tr><td>Twisting</td><td>thin open sections, like a cross</td></tr><tr><td>Bending and twisting together</td><td>angles, channels, T-sections</td></tr></tbody></table>`],
 ["h",`How do I use them?`],
-["v",`The leg is 5600 mm² in area, and its radius of gyration about the weak axis is 30 mm. With the brace, the free length is 3 m.`],
+["v",`The leg is 5600 mm² in area, and its radius of gyration about the weak axis is 30 mm. In Act 1 and Act 5 we called it k. IS 800 writes r, and K is now the factor for how the ends are held. With the brace, the free length is 3 m.`],
 ["b",`slenderness: KL/r = 3000/30 = 100`],
 ["b",`Euler's stress: f_cc = π² E/(KL/r)² = π² × 200 000/100² = 197 N/mm²
 λ = √(f_y/f_cc) = √(250/197) = 1.125`],
+["v",`Be careful with λ. In chapter 5.11 it was the length divided by the radius. IS 800 uses it for the root of these two stresses.`],
 ["v",`Then comes the imperfection. For this section it's class b, with α = 0.34.`],
 ["b",`φ = 0.5 × [1 + α (λ − 0.2) + λ²], 0.2 because very short columns don't buckle
 φ = 0.5 × [1 + 0.34 × (1.125 − 0.2) + 1.125²] = 1.290`],
@@ -309,6 +309,7 @@ NAGAR.lesson(9,4,[
 f_cd = (250/1.10)/[1.290 + √(1.290² − 1.125²)] = 118 N/mm²`],
 ["b",`P_d = A f_cd = 5600 × 118 = 662 kN`],
 ["d",`Euler gives 197, and the code allows only 118. That's a big price for being a little crooked.`],
+["v",`At this slenderness it's the worst. Very short columns don't notice it, and for very long ones Euler is nearly right. In the middle, both dangers come together.`],
 ["t",`<table><caption>Which curve?</caption><thead><tr><th>Section</th><th>About the strong axis</th><th>About the weak axis</th></tr></thead><tbody><tr><td>Rolled I, deeper than 1.2 × width, flange up to 40 mm</td><td>a</td><td>b</td></tr><tr><td>Rolled I, broad</td><td>b</td><td>c</td></tr><tr><td>Welded I, flange up to 40 mm</td><td>b</td><td>c</td></tr><tr><td>Hollow, rolled hot</td><td>a</td><td>a</td></tr><tr><td>Hollow, shaped cold</td><td>b</td><td>b</td></tr><tr><td>Channel, angle, T, solid bar, built-up</td><td>c</td><td>c</td></tr></tbody></table>`],
 ["t",`<table><caption>How crooked: the factor α</caption><thead><tr><th>a</th><th>b</th><th>c</th><th>d</th></tr></thead><tbody><tr><td>0.21</td><td>0.34</td><td>0.49</td><td>0.76</td></tr></tbody></table>`],
 ["v",`One from class: ISHB 350, 9221 mm², weakest radius 52.2 mm, 3.5 m high, both ends held and fixed, so 0.65 of the length. Curve b.`],
@@ -326,7 +327,6 @@ f_cd = (250/1.10)/[1.290 + √(1.290² − 1.125²)] = 118 N/mm²`],
 λ_φ = (b₁ + b₂)/(2 t × 88.9), for E250`],
 ["t",`<table><caption>The three numbers</caption><thead><tr><th>Bolts at the end</th><th>Plate</th><th>k₁</th><th>k₂</th><th>k₃</th></tr></thead><tbody><tr><td>two or more</td><td>stiff</td><td>0.20</td><td>0.35</td><td>20</td></tr><tr><td>two or more</td><td>can turn</td><td>0.70</td><td>0.60</td><td>5</td></tr><tr><td>one</td><td>stiff</td><td>0.75</td><td>0.35</td><td>20</td></tr><tr><td>one</td><td>can turn</td><td>1.25</td><td>0.50</td><td>60</td></tr></tbody></table>`],
 ["v",`Two angles, one on each side of the plate, count as pressed in the middle. Their length is 0.7 to 0.85 of the real one.`],
-["v",`At this slenderness it's the worst. Very short columns don't notice it, and for very long ones Euler is nearly right. In the middle, both dangers come together.`],
 ["h",`And without the brace?`],
 ["b",`KL/r = 6000/30 = 200 → fcd = 38.5 N/mm² → P_d = A fcd = 5600 × 38.5 = 216 kN`],
 ["d",`Less than a third! And the code doesn't even allow more than 180.`],

@@ -146,7 +146,9 @@ inside: 2388 + 285 = 2673 kN/m² absolute`],
 ["v",`Follow that push straight up. Where it meets the middle line of the platform is the metacentre, M. If it's above the centre of gravity G, the platform is turned back.`],
 ["b",`GM = I/V − BG
 I: second moment of area of the waterline, V: volume under water, BG: from the centre of that volume up to G
-our platform: 1.33 − 0.32 = 1.01 m`],
+our platform, 4 m wide, 1 m deep in the water, G 0.32 m above the centre of that volume: I/V = 4²/(12 × 1) = 1.33 m, GM = 1.33 − 0.32 = 1.01 m`],
+["d",`I is the second moment of area of the part at the water surface. So a wide platform is far more stable than a narrow one.`],
+["v",`Yes, with the third power of the width. And that's why you never stand up in a narrow boat.`],
 ["t",`<table><caption>Will it stay upright?</caption><thead><tr><th>Thing</th><th>Stable if</th></tr></thead><tbody><tr><td>Swimming at the surface</td><td>M is above G</td></tr><tr><td>Completely under water, like a balloon in air</td><td>the centre of the pushed-away water is above G</td></tr></tbody></table>`],
 ["b",`from class: a wooden cylinder, 4 m wide, 3 m high, S = 0.6. It sinks in by 1.8 m.`],
 ["b",`I/V = d²/(16 × 1.8) = 0.556 m
@@ -170,8 +172,6 @@ z = ω² r²/(2 g) = 33.5² × 0.075²/19.62 = 0.322 m
 spilled: half of π × 0.075² × 0.322 = 2.8 litres`],
 ["t",`<table><caption>Two kinds of whirl</caption><thead><tr><th>Whirl</th><th>Speed</th><th>Example</th></tr></thead><tbody><tr><td>Forced, somebody turns it</td><td>V = ω r, faster outside</td><td>drum, stirred cup</td></tr><tr><td>Free, left alone</td><td>V = c/r, faster inside</td><td>water at the drain, outer part of a cyclone</td></tr></tbody></table>`],
 ["v",`In a free whirl nothing adds energy, so Bernoulli's sum is the same everywhere. In a forced one it isn't.`],
-["d",`I is the second moment of area of the part at the water surface. So a wide platform is far more stable than a narrow one.`],
-["v",`Yes, with the third power of the width. And that's why you never stand up in a narrow boat.`],
 ["s",`raft`,`Our platform tilts and comes back. Then a narrow box with a high load.`],
 ["y",`AYBnabJXumU`,`A model boat with a weight that is moved up its mast, until it turns over (3 minutes).`]
 ]);
@@ -343,6 +343,8 @@ Q = (2/3) × 0.6 × 4.43 × 5 × 0.253 = 2.24 m³/s`],
 ["h",`What happens in a bend?`],
 ["v",`When water goes round a corner, it changes its direction. For that, the pipe has to push it. And the water pushes back.`],
 ["b",`F = ρ Q (V₂ − V₁)`],
+["d",`So the bend wants to slide outward. That's why there are blocks of concrete at every bend of the main!`],
+["v",`Yes, thrust blocks. Where one is missing, the pipe pulls apart at the next joint, usually at night, when the pressure is highest.`],
 ["v",`Don't forget the pressure. It pushes on both ends of the bend, and it's usually much more. For a level bend that turns by θ and doesn't get narrower:`],
 ["b",`F = 2 (p A + ρ Q V) sin(θ/2)`],
 ["b",`300 mm, 20 m of water, 3.5 m/s, 45°: A = 0.0707 m²
@@ -355,9 +357,7 @@ F = 2 × 14.7 × 0.383 = 11.3 kN`],
 ["v",`Not quite. In the middle the water is faster. V² of the average isn't the average of V². So there are two factors, α for the energy and β for the momentum:`],
 ["b",`α = ∫u³ dA/(V³ A)
 β = ∫u² dA/(V² A)`],
-["t",`<table><caption>The two factors</caption><thead><tr><th>Flow</th><th>α</th><th>β</th></tr></thead><tbody><tr><td>Laminar in a pipe</td><td>2</td><td>4/3</td></tr><tr><td>Laminar between two plates</td><td>1.54</td><td>1.2</td></tr><tr><td>Turbulent in a pipe</td><td>1.03 to 1.06</td><td>about 1.02</td></tr><tr><td>Same speed everywhere</td><td>1</td><td>1</td></tr></tbody></table>`],
-["d",`So the bend wants to slide outward. That's why there are blocks of concrete at every bend of the main!`],
-["v",`Yes, thrust blocks. Where one is missing, the pipe pulls apart at the next joint, usually at night, when the pressure is highest.`]
+["t",`<table><caption>The two factors</caption><thead><tr><th>Flow</th><th>α</th><th>β</th></tr></thead><tbody><tr><td>Laminar in a pipe</td><td>2</td><td>4/3</td></tr><tr><td>Laminar between two plates</td><td>1.54</td><td>1.2</td></tr><tr><td>Turbulent in a pipe</td><td>1.03 to 1.06</td><td>about 1.02</td></tr><tr><td>Same speed everywhere</td><td>1</td><td>1</td></tr></tbody></table>`]
 ]);
 NAGAR.scene(10,4,{
 talk:[
@@ -458,7 +458,7 @@ NAGAR.lesson(10,6,[
 1000 × 1200 × 1.5 = 1 800 000 N/m² = 1.8 N/mm²`],
 ["b",`as a height: 1 800 000/9810 = 183 m of water`],
 ["d",`183 m on top of the 40! And the pipe was made for 60.`],
-["v",`Nikolai Joukowsky found this formula in Moscow, where the pipes kept bursting.`],
+["v",`Nikolai Joukowsky found this formula in Moscow, where the pipes kept bursting. In chapter 12.1 you'll use it for the main of the town, and for a valve that closes slowly.`],
 ["h",`How slowly must a valve be closed?`],
 ["d",`If they'd closed it slowly, would the wave not come at all?`],
 ["v",`The wave runs to the tank and comes back, and then it takes pressure away. If the valve isn't closed yet when it returns, the full pressure never builds up.`],
@@ -534,6 +534,10 @@ loss = (V₁ − V₂)²/2g = 5.97²/19.62 = 1.8 m`],
 ["d",`In the town there are loops. Water can reach a street from two sides. How do I know how much comes from each?`],
 ["v",`It shares itself so that the loss is the same on both ways. If one were easier, more water would go there, until it isn't easier any more.`],
 ["d",`Like people choosing between two roads.`],
+["v",`You start with a guess. Then go round the loop and add up the losses, plus for one direction and minus for the other. If it isn't zero, correct all the flows in the loop by a little.`],
+["b",`ΔQ = −Σ(r Q²)/Σ(2 r Q)`],
+["v",`Hardy Cross invented this too. After two or three rounds it fits.`],
+["d",`The same man, and the same idea as with the beams. Guess, see what's left over, and share it out.`],
 ["t",`<table><caption>Pipes together</caption><thead><tr><th>In a row</th><th>Side by side</th></tr></thead><tbody><tr><td>Q is the same</td><td>h_f is the same</td></tr><tr><td>losses add up</td><td>flows add up</td></tr><tr><td>one pipe instead: L/D⁵ = L₁/D₁⁵ + L₂/D₂⁵ + ...</td><td>same length and f: D^2.5 = D₁^2.5 + D₂^2.5 + ...</td></tr></tbody></table>`],
 ["v",`From class: a pipe of 20 cm, 2000 m, 20 m of height, f = 0.015. Then a second one is laid beside the last 1200 m.`],
 ["b",`before: 20 = 0.015 × 2000 Q²/(12.1 × 0.2⁵), Q = 50.8 litres per second`],
@@ -544,11 +548,7 @@ loss = (V₁ − V₂)²/2g = 5.97²/19.62 = 1.8 m`],
 h_f = 0.015 × 3000 × 1.5²/(12.1 × 1⁵) = 8.4 m
 H_J = 135 − 8.4 = 126.6 m`],
 ["b",`tank 2 at 120 m, lower than J, so water runs into it: 0.42 m³/s
-for tank 3: 1.5 − 0.42 = 1.08 m³/s`],
-["v",`You start with a guess. Then go round the loop and add up the losses, plus for one direction and minus for the other. If it isn't zero, correct all the flows in the loop by a little.`],
-["b",`ΔQ = −Σ(r Q²)/Σ(2 r Q)`],
-["v",`Hardy Cross invented this too. After two or three rounds it fits.`],
-["d",`The same man, and the same idea as with the beams. Guess, see what's left over, and share it out.`]
+for tank 3: 1.5 − 0.42 = 1.08 m³/s`]
 ]);
 NAGAR.scene(10,6,{
 talk:[
@@ -690,7 +690,6 @@ R = 43.5/20.8 = 2.09 m`],
 deeper: (V at 0.2 + V at 0.8)/2`],
 ["b",`2.0 at 0.2 and 0.5 at 0.8: V = 1.25 m/s`],
 ["v",`Or let a float drift. The average is 0.8 to 0.95 of the speed at the surface.`],
-["v",`I couldn't have said it better.`],
 ["h",`Which shape carries the most?`],
 ["d",`If I dig a new canal with 6 m² of area, should it be wide and shallow or narrow and deep?`],
 ["v",`Neither. You want the least contact. A half circle would be best, but it's hard to dig. For a rectangle, the width should be twice the depth. For sloping sides, the best is half of a hexagon.`],
@@ -729,7 +728,7 @@ y + 2.592²/(19.62 y²) = 1.5 is true for y = 1.30 m (Fr = 0.56) and 0.63 m (Fr 
 ["v",`You can also turn it round: for a given energy, the flow is largest at the critical depth.`],
 ["v",`Now you can explain your stone. In the calm flow, you're on the upper branch. If the bed rises, the energy above it gets smaller, and you move to the left. What happens to the depth?`],
 ["d",`It gets smaller. So the surface dips! And on the lower branch, going to the left makes the water deeper. So it rises.`],
-["v",`And if the stone is too high?`],
+["v",`I couldn't have said it better. And if the stone is too high?`],
 ["d",`Then there isn't enough energy to pass. The water has to pile up in front of it until there is.`],
 ["v",`That's called choking. You see it at bridges that are too narrow. In a flood, the river stands higher above them than below.`],
 ["v",`Now with numbers. A canal of 5 m carries 15 m³/s, 2 m deep. How high may a step in the bed be, before the water piles up?`],
@@ -783,10 +782,10 @@ NAGAR.lesson(10,9,[
 ["v",`Look at a short piece. The bed falls by S₀, and friction takes away Sf. The difference goes into a change of depth.`],
 ["b",`dy/dx = (S₀ − Sf)/(1 − Fr²)`],
 ["d",`If friction takes away just what the slope gives, the top is zero. Then the depth doesn't change. That must be the normal depth.`],
+["v",`Yes. Near the weir the water is deep and slow, so there's hardly any friction, and the depth changes nearly as fast as the bed falls. Further up it gets shallower and faster, and the two come closer.`],
 ["v",`This formula assumes that the depth changes slowly, that the pressure grows straight with the depth, and that friction is the same as in uniform flow at that depth, with Sf in place of the slope. Written with the energy it's even simpler:`],
 ["b",`dE/dx = S₀ − Sf
 Sf = n² V²/R^(4/3)`],
-["v",`Yes. Near the weir the water is deep and slow, so there's hardly any friction, and the depth changes nearly as fast as the bed falls. Further up it gets shallower and faster, and the two come closer.`],
 ["h",`Can you show me the numbers?`],
 ["v",`The canal from the last chapter: normal depth 1.5 m, and 2.5 m at the weir. Go in steps. From 2.5 to 2.4 m:`],
 ["b",`q = 1.805 m²/s
