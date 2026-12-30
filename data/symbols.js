@@ -2953,6 +2953,10 @@ b = width of the strip, 1000 mm
 V_u = factored shear, kN
 τ_v = shear stress in the slab, N/mm²
 τ_c = shear stress that the concrete can take, N/mm²
+f_s = stress in the steel under the everyday load, N/mm²
+W = whole load on one panel, with the factor 1.5, kN
+l_n = clear span between the columns, m
+M₀ = the whole moment that one direction of the panel must carry, kN·m
 
 ## 8.4$
 γ_f = safety factor of the load, 1.5
@@ -3011,6 +3015,8 @@ M_u = factored moment
 # 0.002 = strain at which concrete under straight push gives way
 # 0.75 = share of f_y that Fe415 has reached at that strain
 # 0.9 = 1 less 10 %
+k = factor for a column that isn't fully loaded
+P_b = load at the balanced point of the curve, where the concrete is crushed just as the steel yields, kN
 
 ## 8.5&
 A_k = area of the core inside the spiral
@@ -3094,6 +3100,10 @@ a = distance between two bars, mm
 h′ = depth at which half of the bars can stop
 q = load on the ground behind the wall
 
+## 8.7$@The heel of the same wall
+M | M_u = moment at the stem that bends the heel, for each metre of wall, kN·m
+d = depth of the steel in the base slab, mm
+
 ## 8.7@d = 450 − 50 − 8
 d = effective depth of the base, mm
 M_u = factored moment in the base, kN·m
@@ -3115,6 +3125,7 @@ m = modular ratio: how many times stiffer steel is than concrete
 WSM = working stress method
 HYSD = high yield strength deformed bars
 # 1000 = a strip of one metre, in mm
+M = moment at the foot of the wall, kN·m
 
 ## 8.8%
 σ = pull in the concrete

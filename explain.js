@@ -60,7 +60,7 @@ function numbers(k,text){const T={...NUM["*"],...NUM[k.replace(/[~^&%$]$/,"")],.
 function where(list){const by=new Map();list.forEach(s=>by.has(s.m)?by.get(s.m).push(s):by.set(s.m,[s]));/* letters that share a meaning keep the order in which it names them */
  by.forEach((l,m)=>by.set(m,l.sort((a,b)=>(a.o||0)-(b.o||0)).map(s=>s.k)));return list.length?`<dl class="where">${[...by].map(([m,ks])=>({m,ks})).map(s=>`<div><dt>${s.ks.map(pretty).join(", ")}</dt><dd>${esc(s.m)}</dd></div>`).join("")}</dl>`:""}
 /* the text of a box, with raised parts written as ^(…) so that they are not taken for subscripts */
-const boxText=h=>{const e=document.createElement("div");e.innerHTML=h.replace(/<sup[^>]*>(.*?)<\/sup>/g,(m,a)=>a.replace(/<[^>]+>/g,"")==="−"?"⁻":"^("+a+")").replace(/<\/(div|span|p|li)>|<br\/?>/g,"\n");return e.textContent};
+const boxText=h=>{const e=document.createElement("div");e.innerHTML=h.replace(/<sup[^>]*>(.*?)<\/sup>/g,(m,a)=>a.replace(/<[^>]+>/g,"")==="−"?"⁻":"^("+a+")").replace(/<\/(div|span|p|li)>|<br\/?>/g,"\n");return e.textContent.replace(/\[\[[^\]]*\]\]/g,"…")};
 const derivText=d=>[...d.querySelectorAll(":scope>p:not(.small),li,.eq")].map(e=>boxText(e.innerHTML)).join("\n");
 const derivHits=(k,d)=>{const t=derivText(d);k+="~";return[...find(k,t).hits.map(h=>h[2]),...numbers(k,t)]};
 function symbols(note,k){
