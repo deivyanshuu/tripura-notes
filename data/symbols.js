@@ -3727,6 +3727,9 @@ V = volume
 ## 10.1&
 ρ_water = density of water, 1000 kg/m³
 
+## 10.1$@Three short ones
+! m
+
 ## 10.1@a drop of 1 mm
 d = diameter of the drop, m
 
@@ -3783,6 +3786,9 @@ Hg = mercury
 
 ## 10.2&
 θ = slope of the water surface
+
+## 10.2$@Does the ferry float upright?
+! B
 
 ## 10.2@I/V = d²/(16
 d = diameter of the cylinder, m
@@ -3885,12 +3891,20 @@ C = coefficient of the Pitot tube
 L = length of the crest
 n = number of end contractions
 H = height of the water above the crest
+C_d = share of the calculated flow that really comes
+a₁ = area of the pipe, m²
+a₂ = area of the narrow place, m²
 
 ## 10.4^
 H₁ | H₂ = total head at the two places, m
 
-## 10.4$@Draining the old cistern
+## 10.4$@Emptying the old tank
 H = depth of the water at the start, m
+
+## 10.4$@The meter in the new main
+C_d = share of the calculated flow that really comes
+a₁ = area of the pipe, m²
+a₂ = area of the narrow place, m²
 
 ## 10.4@F = 2 (p A @@ 300 mm, 20 m of water, 3.5 m/s
 θ = angle by which the pipe bends
@@ -4028,7 +4042,11 @@ k = height of the bumps; K in valves, the loss factor
 K = loss factor of a bend or valve
 h_f = head lost to friction
 
-## 10.6$@Three PW pipe numbers
+## 10.6^
+# 32 = 8 × 4: in a pipe Δp = 8 μ V L/R², and R² = D²/4
+# 12.1 = 2 g π²/16, because V = 4Q/(π D²)
+
+## 10.6$@Three pipes
 Δp = fall of the pressure along the pipe
 
 ## 10.6@time to empty a tank A through a pipe a
@@ -4135,7 +4153,7 @@ M = specific force
 z̄ = depth of the centroid of the water
 Δz = height of the hump
 
-## 10.8$@Velocity distribution factors
+## 10.8$@When the speed isn
 V = speed at the height y, m/s
 y = height above the bed, m
 y₀ = depth of the water, m
@@ -4188,6 +4206,9 @@ A₂ = area after
 
 ## 10.10$
 y = depth of the still water
+
+## 10.10%
+y = depth of the water, m
 
 ## 10.10&
 Q = flow under the gate, m³/s
@@ -4312,6 +4333,12 @@ r = radius of the crank
 θ = angle of the crank
 Q_th = calculated flow
 Q_act = real flow
+
+## 10.12$@Three short ones
+η₀ = overall efficiency
+Q₁ | Q₂ = flow of the first and the second pump, m³/s
+N₁ | N₂ = turns in a minute of the first and the second pump
+D₁ | D₂ = diameter of the first and the second wheel, m
 
 ## 10.13
 P = power

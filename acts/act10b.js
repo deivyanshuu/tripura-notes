@@ -12,29 +12,37 @@ talk:[
 ["v","Exactly. And in ordinary running the same pipe loses head to friction. Let's take both."]],
 feeling:`<p>In a pipe, viscosity creates friction losses: in laminar flow (Re below about 2000) losses are proportional to velocity; in turbulent flow, roughly to its square, through the friction factor. Networks share the flow so that every loop's head losses balance. When flow is stopped suddenly, the water's compressibility and the pipe's elasticity let a pressure wave travel at speed c; if the valve closes faster than the wave's round trip 2L/c, the full Joukowsky rise ρcV arrives.</p>`,
 voice:{who:"The rising main speaks",text:`<p>I carried the river up the bank for twenty years. One night the valve slammed, and the whole column of water stopped against it at once. A wave struck me at two hundred metres of head. Give me a slow valve and an air vessel, and I will never feel it.</p>`},
-theory:`<h4>Laminar and turbulent flow</h4>
-<ul class="plain"><li>Hagen–Poiseuille: h<sub>f</sub> = 32μVL/(ρgD²); velocity parabolic, V<sub>max</sub> = 2V; f = 64/Re.</li>
-<li>Darcy–Weisbach: h<sub>f</sub> = fLV²/(2gD) (f = 4f′ where f′ is the Fanning-type coefficient used in some texts: h<sub>f</sub> = 4f′LV²/2gD).</li>
-<li>Turbulent: smooth pipes (Blasius f = 0.316/Re<sup>0.25</sup>, Re up to 10⁵), rough pipes (f depends on k/D only at high Re), Moody chart; Prandtl's mixing length and the logarithmic velocity profile.</li>
-<li>Minor losses: sudden expansion (V<sub>1</sub> − V<sub>2</sub>)²/2g; contraction 0.5V²/2g (entrance), exit V²/2g; bends, valves KV²/2g.</li></ul>
-<h4>Systems</h4>
-<ul class="plain"><li>Series: Q same, losses add; parallel: losses equal, Q add; equivalent pipe (Dupuit): L/D⁵ = ΣL<sub>i</sub>/D<sub>i</sub>⁵.</li>
-<li>Siphon: summit pressure must stay above vapour pressure (practically about 7–8 m below atmospheric at most).</li>
-<li>Maximum power transmission: h<sub>f</sub> = H/3, efficiency 66.7 %.</li>
-<li>Hardy Cross (loops): ΔQ = −Σr Q|Q|<sup>n−1</sup>/(nΣr|Q|<sup>n−1</sup>), n = 2 (Darcy) or 1.852 (Hazen–Williams).</li></ul>
-<h4>Water hammer and surge tanks</h4>
-<div class="eq">c = √[(K/ρ)/(1 + KD/(Et))]<br>Δp = ρcV for t<sub>c</sub> &lt; 2L/c (rapid closure)<br>gradual closure: Δp ≈ ρLV/t<sub>c</sub></div>
-<p>Protection: slow-closing valves, air vessels, surge tanks (penstocks, 10.13), pressure-relief valves, non-return valves with dashpots.</p>
-<p class="trap"><b>Exam traps.</b> Two "f" conventions differ by 4. Laminar: h<sub>f</sub> ∝ V; turbulent rough: ∝ V². Rapid closure: t<sub>c</sub> &lt; 2L/c.</p>`,
+theory:`<p>This part is for looking things up. The lesson above shows where the formulas come from.</p>
+<h4>Loss by friction</h4>
+<div class="eq">h<sub>f</sub> = fLV²/(2gD) = fLQ²/(12.1D⁵)<br>laminar: h<sub>f</sub> = 32μVL/(ρgD²)</div>
+<ul class="plain"><li>Laminar, Re below 2000: f = 64/Re, the speed is a parabola, and in the middle it's twice the average.</li>
+<li>Turbulent in a smooth pipe: f = 0.316/Re<sup>0.25</sup> up to Re = 100 000. In a rough pipe at high Re only the roughness counts. In between use Moody's chart.</li>
+<li>Some books use f′ = f/4 and write 4f′.</li>
+<li>Small losses: entry 0.5V²/(2g), end V²/(2g), sudden widening (V₁ − V₂)²/(2g), bends and valves KV²/(2g).</li></ul>
+<h4>Several pipes ([[ways106]])</h4>
+<ul class="plain"><li>In a row: the same flow, the losses add up. One pipe instead: L/D⁵ = ΣL<sub>i</sub>/D<sub>i</sub>⁵.</li>
+<li>Side by side: the same loss, the flows add up.</li>
+<li>Loops, after Hardy Cross: ΔQ = −ΣrQ|Q|/(2Σr|Q|), with h<sub>f</sub> = rQ². If the formula has Q<sup>1.852</sup> (Hazen and Williams), put 1.852 for the 2.</li>
+<li>Most power arrives if a third of the height is lost.</li></ul>
+<h4>Water hammer</h4>
+<div class="eq">c = √[(K/ρ)/(1 + KD/(Et))]<br>closed quicker than 2L/c: Δp = ρcV<br>closed slowly in the time T: Δp = ρLV/T</div>
+<p>What helps: valves that close slowly, a cushion of air, a surge tank (chapter 10.13), valves that open when the pressure is too high.</p>
+<p class="trap"><b>Where people slip in the exam.</b> Look which f the question means, the two differ by 4. In laminar flow the loss goes with V, in turbulent flow with V². And a valve that closes just a little quicker than 2L/c is as bad as one that closes at once.</p>`,
 deriv:[{t:"Hagen–Poiseuille",open:true,steps:["Force balance on a cylinder of radius r: Δp πr² = τ 2πrL → τ = Δp r/2L.","Newton: τ = −μ du/dr → u = (Δp/4μL)(R² − r²).","Integrate: Q = πΔpR⁴/(8μL); V = Q/πR² = ΔpD²/(32μL)."],res:"h_f = 32μVL/(ρgD²)"},{t:"Joukowsky rise",open:false,steps:["A pressure wave moves upstream at c; behind it the water stops.","In time dt a length c dt of water, mass ρAc dt, loses velocity V.","Impulse: Δp A dt = ρAc dt V."],res:"Δp = ρcV"}],
 sim:{name:"hammer",title:"close the valve",cap:"Pressure rise at the valve of a 2400 m main (V = 1.5 m/s, c = 1200 m/s) as the closure time changes. Rapid closure gives the full Joukowsky rise; slower closure, a fraction."},
 solved:[
-{t:"The night the valve slammed",level:"main",given:"Rising main 2400 m long, velocity 1.5 m/s, wave speed 1200 m/s.",req:"Pressure rise for an instantaneous closure; the critical closure time.",assume:"Frictionless, rigid closure.",eq:"Δp = ρcV<br>t<sub>c</sub> = 2L/c",rows:[["Δp","1000 × 1200 × 1.5","1.8 MPa"],["Head","1.8 × 10⁶/9810","183.5 m"],["2L/c","2 × 2400/1200","4 s"]],answer:"183.5 m of head: any closure faster than 4 s brings the full rise.",meaning:"A valve closed over 30–40 s, or an air vessel, would have reduced it to a small fraction.",mistakes:"Using the steady pressure as the design pressure."},
-{t:"Three PW pipe numbers",level:"pre",given:"(a) CI pipe 0.3 m, 500 m between reservoirs 40 m apart, f = 0.04. (b) 0.2 m pipe at 1V:10H downhill, constant pressure, f = 0.02. (c) 150 mm horizontal pipe, 150 m, Δp 1000 kN/m², μ = 10 poise.",req:"(a) Q; (b) V; (c) Q.",assume:"Minor losses neglected.",eq:"h<sub>f</sub> = fLV²/2gD<br>laminar V = ΔpD²/32μL",rows:[["(a) V","√(40 × 2g × 0.3/(0.04 × 500))","3.43 m/s"],["(a) Q","3.43 × π × 0.15²","0.24 m³/s"],["(b) h<sub>f</sub>/L = sin θ","1/√101","0.0995"],["(b) V","√(0.0995 × 2g × 0.2/0.02)","4.42 m/s"],["(c) V","10⁶ × 0.0225/(32 × 1 × 150)","4.69 m/s"],["(c) Q","4.69 × π × 0.075²","0.0828 m³/s = 82.8 L/s"]],answer:"0.24 m³/s; 4.42 m/s; 82.8 L/s (PW keys).",meaning:"(b): constant pressure means friction exactly eats the elevation drop.",mistakes:"(a) using the Fanning convention by mistake."},
-{t:"A loop of the town network (Hardy Cross)",level:"main",given:"100 L/s splits between two parallel pipes with h<sub>f</sub> = 1000Q² and 2000Q² (Q in m³/s). Trial: 50/50 L/s.",req:"First correction; exact split.",assume:"n = 2.",eq:"ΔQ = −ΣrQ|Q|/(2Σr|Q|)",rows:[["Σ rQ|Q| (clockwise +)","1000 × 0.05² − 2000 × 0.05²","−2.5"],["2Σr|Q|","2 × (1000 × 0.05 + 2000 × 0.05)","300"],["ΔQ","+2.5/300 = 0.00833 m³/s","+8.33 L/s"],["After one iteration","50 + 8.33; 50 − 8.33","58.33, 41.67 L/s"],["Exact","1000Q<sub>1</sub>² = 2000Q<sub>2</sub>², so Q<sub>1</sub> = √2 Q<sub>2</sub>; Q<sub>2</sub> = 100/(1 + √2)","58.58, 41.42 L/s"]],answer:"One correction lands within 0.3 L/s of the exact split.",meaning:"Real networks repeat this loop by loop until all ΔQ are tiny.",mistakes:"Wrong sign convention around the loop."}],
+{t:"The night when the valve was shut",level:"main",given:"A pipe of 2400 m, 1.5 m/s, wave speed 1200 m/s.",req:"The rise of the pressure, and how slowly the valve must close.",assume:"No friction, closed at once.",eq:"Δp = ρcV<br>time there and back = 2L/c",
+rows:[["<b>Rise of the pressure</b>","1000 × 1200 × 1.5","1.8 × 10⁶ N/m²"],["<b>As a height of water</b>","1.8 × 10⁶/9810","183 m"],["<b>There and back</b> ([[hammer]])","2 × 2400/1200","4 s"]],
+answer:"183 m of water on top of the usual pressure. Anything quicker than 4 s is as bad as at once.",meaning:"A note \"close in 40 seconds\" would have saved the pipe.",mistakes:"People choose the pipe for the usual pressure. The worst moment decides."},
+{t:"Three pipes",level:"pre",given:"(a) 0.3 m wide, 500 m long, between two tanks with 40 m difference, f = 0.04. (b) 0.2 m wide, downhill 1 in 10, the pressure stays the same, f = 0.02. (c) 150 mm, 150 m long, level, 1000 kN/m² of difference, oil with μ = 1 N·s/m².",req:"(a) The flow. (b) The speed. (c) The flow.",assume:"Small losses are left out.",eq:"h<sub>f</sub> = fLV²/(2gD)<br>laminar: V = ΔpD²/(32μL)",
+rows:[["<b>(a) Speed</b>","√(40 × 2 × 9.81 × 0.3/(0.04 × 500))","3.43 m/s"],["<b>(a) Flow</b>","3.43 × π × 0.3²/4","0.24 m³/s"],["<b>(b) Loss on each metre</b> = the fall, 1 in √(10² + 1²)","1/√101","0.0995"],["<b>(b) Speed</b>","√(0.0995 × 2 × 9.81 × 0.2/0.02)","4.42 m/s"],["<b>(c) Speed</b>","1 000 000 × 0.15²/(32 × 1 × 150)","4.69 m/s"],["<b>(c) Flow</b>","4.69 × π × 0.15²/4","0.083 m³/s"]],
+answer:"0.24 m³/s, 4.42 m/s, 83 litres a second.",meaning:"In (b) the friction eats just what the slope gives. That's why the pressure stays the same.",mistakes:"In (c) people use f = 0.02. First look whether it's laminar: with 1000 kg/m³ Re is only 700."},
+{t:"A loop in the town, by Hardy Cross",level:"main",given:"100 litres a second share themselves between two pipes with h<sub>f</sub> = 1000Q² and 2000Q², Q in m³/s. The first guess is 50 and 50.",req:"The first correction, and the exact answer.",assume:"The loss goes with Q².",eq:"ΔQ = −ΣrQ|Q|/(2Σr|Q|)",
+rows:[["<b>Loss around the loop,</b> plus one way, minus the other","1000 × 0.05² − 2000 × 0.05²","−2.5 m"],["<b>Below the line</b>","2 × (1000 × 0.05 + 2000 × 0.05)","300"],["<b>Correction</b>","2.5/300","0.0083 m³/s = 8.3 litres a second"],["<b>New flows</b>","50 + 8.3; 50 − 8.3","58.3 and 41.7"],["<b>Exact:</b> both losses equal, so Q₁ = √2 Q₂","100 × √2/(1 + √2); 100/(1 + √2)","58.6 and 41.4 ✓"]],
+answer:"58.3 and 41.7 after one step, exactly 58.6 and 41.4.",meaning:"One step already comes within a third of a litre.",mistakes:"People mix up the signs. Walk around the loop in one direction: flow with you is plus, against you minus."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Rising mains: non-return valves with controlled closure, air vessels or surge tanks, air valves at summits, thrust blocks at bends; pressure rating covering surge.</p>
-<p><span class="tag acad">Academic simplification</span>Rigid-column and single-pipe Joukowsky results; real networks need transient analysis.</p></div>`,
+<p><span class="tag rec">Good practice</span>A long main needs valves that close slowly, a cushion of air or a surge tank, valves that let air out at the highest points, and thrust blocks at the bends. And the pipe must bear the blow.</p>
+<p><span class="tag acad">Academic simplification</span>These formulas are for one pipe. In a network the waves run into each other, and you need a computer.</p></div>`,
 code:[],
 stops:`The main did not "feel" the blow; an elastic pressure wave of amplitude ρcV raised the hoop stress pD/2t beyond the pipe's strength.`,
 practice:[
@@ -44,7 +52,7 @@ practice:[
 {level:"pre",q:"Valve closure is 'rapid' when closure time is less than:",o:["L/c","2L/c","L/2c","4L/c"],a:1,w:"Wave round trip."},
 {level:"pre",q:"For pipes in parallel:",o:["Q is the same","Head loss is the same","Velocity is the same","Diameter is the same"],a:1,w:"Same end points."},
 {level:"main",ar:true,q:"Assertion (A): A surge tank protects a penstock from water hammer. Reason (R): It provides a free surface close to the turbine that reflects pressure waves and absorbs the decelerating water column.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"10.13."}],
-remember:["Laminar: h_f = 32μVL/ρgD², f = 64/Re.","Darcy: h_f = fLV²/2gD (= 4f′LV²/2gD).","Series: add h_f; parallel: equal h_f.","Max power: h_f = H/3.","Hardy Cross ΔQ = −ΣrQ|Q|/(2Σr|Q|).","Δp = ρcV; rapid if t_c < 2L/c."],
+remember:["h_f = f L V²/(2 g D). Half the diameter, 32 times the loss.", "Laminar: f = 64/Re and h_f = 32 μ V L/(ρ g D²).", "In a row the losses add up, side by side they're equal.", "Most power: h_f = H/3.", "Hardy Cross: ΔQ = −ΣrQ|Q|/(2Σr|Q|).", "Water hammer: Δp = ρ c V if the valve closes quicker than 2 L/c."],
 formulas:[["Hagen–Poiseuille","h_f = 32μVL/(ρgD²)"],["Darcy–Weisbach","h_f = fLV²/(2gD)"],["Joukowsky","Δp = ρcV"],["Hardy Cross","ΔQ = −ΣrQ|Q|/(nΣr|Q|^(n−1))"]],
 sources:["PW; Fluid Mechanics; Laminar/Turbulent Flow, Pipe Flow (class notes); BL & Pipe Flow DPP Q8, Q9; Laminar DPP Q12 (typed key)","Numbers in qa/act10_checks.py"]
 });
@@ -62,21 +70,28 @@ talk:[
 ["v","The same viscosity, the other way round: a slow grain feels drag, and falls at the speed where drag balances its weight. Stokes' law, for 12.3."]],
 feeling:`<p>Near any surface the fluid sticks (no-slip), so velocity grows from zero at the wall to the free stream across a thin boundary layer. Inside it, viscosity matters; outside, the flow is nearly ideal. The layer begins laminar, thickens, and becomes turbulent. If the pressure rises along the surface (adverse gradient), the layer can separate, leaving a wake that causes pressure drag. Lift arises when circulation makes the flow faster on one side.</p>`,
 voice:{who:"The ferry boat speaks",text:`<p>The water clings to my hull and drags at every square metre of me. Against the flood, it slides past me nearly twice as fast as I move over the ground. Give me a stronger engine, or wait for the river to calm.</p>`},
-theory:`<h4>Boundary layer thicknesses</h4>
-<p>δ (99 % of free stream); displacement δ* = ∫(1 − u/U)dy; momentum θ = ∫(u/U)(1 − u/U)dy; energy δ<sub>e</sub> = ∫(u/U)(1 − u²/U²)dy; shape factor H = δ*/θ (laminar Blasius ≈ 2.59). Von Kármán: τ<sub>0</sub> = ρU² dθ/dx.</p>
-<h4>Flat plate results</h4>
-<ul class="plain"><li>Laminar (Re<sub>x</sub> &lt; 5 × 10⁵): δ/x = 5/√Re<sub>x</sub> (Blasius; 4.64 for a cubic profile); average C<sub>D</sub> = 1.328/√Re<sub>L</sub>.</li>
-<li>Turbulent: δ/x = 0.37/Re<sub>x</sub><sup>1/5</sup>; C<sub>D</sub> = 0.074/Re<sub>L</sub><sup>1/5</sup> (5 × 10⁵ – 10⁷); C<sub>D</sub> = 0.455/(log<sub>10</sub>Re<sub>L</sub>)<sup>2.58</sup> (higher Re).</li>
-<li>Drag F = C<sub>D</sub>(½ρU²)A.</li></ul>
-<h4>Separation, drag, lift</h4>
-<p>Separation where ∂u/∂y = 0 at the wall under an adverse pressure gradient; control by streamlining, suction, vortex generators. Stokes' law (Re &lt; 1): F = 3πμDV; settling velocity V<sub>s</sub> = g(G − 1)d²/(18ν). Lift L = C<sub>L</sub>(½ρU²)A; Kutta–Joukowski L = ρUΓ per unit span; Magnus effect on spinning cylinders.</p>
-<p class="trap"><b>Exam traps.</b> Laminar δ ∝ x<sup>1/2</sup>, turbulent ∝ x<sup>4/5</sup>. Streamlining cuts pressure drag; skin friction remains. Stokes' law only for Re &lt; 1.</p>`,
+theory:`<p>This part is for looking things up. The lesson above explains the ideas.</p>
+<h4>How thick is the slow layer?</h4>
+<p>δ goes to where the water has 99 % of its full speed U. What the layer takes away is given as three thicknesses: δ* = ∫(1 − u/U)dy for the water, θ = ∫(u/U)(1 − u/U)dy for the momentum, δ<sub>E</sub> = ∫(u/U)(1 − u²/U²)dy for the energy. H = δ*/θ is about 2.6 if it's laminar. The friction at the wall is τ₀ = ρU² dθ/dx.</p>
+<h4>Along a flat plate</h4>
+<ul class="plain"><li>Laminar, Re<sub>x</sub> below 500 000: δ = 5x/√Re<sub>x</sub>, C<sub>D</sub> = 1.328/√Re<sub>L</sub>.</li>
+<li>Turbulent: δ = 0.37x/Re<sub>x</sub><sup>1/5</sup>, C<sub>D</sub> = 0.074/Re<sub>L</sub><sup>1/5</sup> up to 10⁷ and 0.455/(log Re<sub>L</sub>)<sup>2.58</sup> above.</li>
+<li>Pull F = C<sub>D</sub> × ½ρU² × A. For a plate A is the area that's wet, for a body the area seen from the front.</li></ul>
+<h4>Whirls, falling grains, lift</h4>
+<ul class="plain"><li>The flow leaves the wall where du/dy = 0 at the wall, behind the widest place ([[sep107]]). It helps to get narrow slowly.</li>
+<li>Stokes, for Re below 1: F = 3πμdV, and a grain sinks with V = g(G − 1)d²/(18ν).</li>
+<li>Lift = C<sub>L</sub> × ½ρU² × A. For 1 m of a wing it's ρUΓ, with the circulation Γ. A ball that spins gets lift too (Magnus).</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> Use the speed of the water past the body, not the speed over the ground. A laminar layer grows with √x, a turbulent one with x<sup>4/5</sup>. And a smooth shape makes the whirls smaller, but not the friction.</p>`,
 solved:[
-{t:"The ferry against the flood (PW practice sheet)",level:"pre",given:"Hull wetted area 200 m², length 40 m; boat 6 m/s upstream against a 4 m/s current; μ = 1 cP.",req:"Skin-friction drag.",assume:"Turbulent flat plate, C<sub>D</sub> = 0.455/(log Re)<sup>2.58</sup>.",eq:"F = C<sub>D</sub> ½ρU²A",rows:[["U relative","6 + 4","10 m/s"],["Re<sub>L</sub>","10 × 40/10⁻⁶","4 × 10⁸"],["C<sub>D</sub>","0.455/8.602<sup>2.58</sup>","0.00177"],["F","0.00177 × 0.5 × 1000 × 200 × 100","17.7 kN"]],answer:"About 17.7 kN (PW key 17.5–17.8).",meaning:"Drag scales roughly with U²: in still water (6 m/s relative) it would be about 36 % of this; the flood nearly triples the load on the engine.",mistakes:"Using the boat's speed relative to the bank."},
-{t:"A plate in the canal, and a silt grain",level:"basic",given:"(a) Smooth plate 1 m long in water at 0.5 m/s. (b) Silt grain 0.02 mm, G = 2.65, ν = 10⁻⁶ m²/s.",req:"(a) δ at the trailing edge, C<sub>D</sub>. (b) Settling velocity.",assume:"(a) Laminar; (b) Stokes.",eq:"δ = 5x/√Re<sub>x</sub><br>V<sub>s</sub> = g(G − 1)d²/18ν",rows:[["(a) Re","0.5 × 1/10⁻⁶","5 × 10⁵ (transition)"],["(a) δ","5 × 1/√(5 × 10⁵)","7.07 mm"],["(a) C<sub>D</sub>","1.328/√(5 × 10⁵)","0.00188"],["(b) V<sub>s</sub>","9.81 × 1.65 × (2 × 10⁻⁵)²/(18 × 10⁻⁶)","0.36 mm/s"]],answer:"7 mm; 0.0019; 0.36 mm/s.",meaning:"Fine silt falls a metre in about 46 minutes: the basis of settling-tank design (12.3).",mistakes:"Using μ for ν in Stokes' formula."}],
+{t:"The ferry against the flood",level:"pre",given:"200 m² of the hull are under water, 40 m long. The boat makes 6 m/s against a current of 4 m/s. ν = 10⁻⁶ m²/s.",req:"The pull by friction.",assume:"Like a flat plate, turbulent.",eq:"C<sub>D</sub> = 0.455/(log Re<sub>L</sub>)<sup>2.58</sup><br>F = C<sub>D</sub> × ½ρU²A",
+rows:[["<b>Speed of the water past the hull</b>","6 + 4","10 m/s"],["<b>Reynolds number</b>","10 × 40/10⁻⁶","4 × 10⁸"],["<b>C<sub>D</sub></b>","0.455/8.602<sup>2.58</sup>","0.00177"],["<b>Pull</b>","0.00177 × ½ × 1000 × 10² × 200","17.7 kN"]],
+answer:"17.7 kN.",meaning:"In still water it would be 6.8 kN. The flood makes it 2.6 times as much.",mistakes:"People take 6 m/s, the speed over the ground. The hull only feels the water."},
+{t:"A plate and a grain of silt",level:"basic",given:"(a) A smooth plate of 1 m in water at 0.5 m/s. (b) A grain of 0.02 mm, G = 2.65. ν = 10⁻⁶ m²/s.",req:"(a) δ at the end of the plate and C<sub>D</sub>. (b) How fast the grain sinks.",assume:"(a) laminar, (b) Stokes.",eq:"δ = 5x/√Re<sub>x</sub><br>V = g(G − 1)d²/(18ν)",
+rows:[["<b>(a) Reynolds number</b>","0.5 × 1/10⁻⁶","500 000, just laminar"],["<b>(a) Thickness</b>","5 × 1/√500 000","7.1 mm"],["<b>(a) C<sub>D</sub></b>","1.328/√500 000","0.0019"],["<b>(b) Speed</b>","9.81 × 1.65 × 0.00002²/(18 × 10⁻⁶)","0.36 mm/s"]],
+answer:"7.1 mm, 0.0019, 0.36 mm/s.",meaning:"The grain needs 46 minutes for one metre. So the tank of the water works must be large and calm (chapter 12.3).",mistakes:"In (b) people put in μ for ν. Then the density must stand in the formula too."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Streamlined bridge piers and intake structures reduce drag and scour; clean hulls reduce skin friction.</p>
-<p><span class="tag acad">Academic simplification</span>Flat-plate formulas ignore pressure gradients; real hulls add wave and form drag.</p></div>`,
+<p><span class="tag rec">Good practice</span>Give bridge piers a shape that gets narrow slowly. The river pushes them less and digs less. And a clean hull saves fuel.</p>
+<p><span class="tag acad">Academic simplification</span>A hull isn't a flat plate. It also makes waves and whirls, and they pull in addition.</p></div>`,
 code:[],
 stops:`Water does not "cling" by intent: the no-slip condition is a property of viscous fluids at solid walls, and the drag is its integrated shear.`,
 practice:[
@@ -86,7 +101,7 @@ practice:[
 {level:"pre",q:"Shape factor δ*/θ for the Blasius laminar profile is about:",o:["1.3","2.59","3.5","1.0"],a:1,w:"Turbulent about 1.3."},
 {level:"pre",q:"Streamlining a body mainly reduces:",o:["Skin friction","Pressure (form) drag","Lift","Buoyancy"],a:1,w:"Delays separation."},
 {level:"main",ar:true,q:"Assertion (A): A golf ball's dimples reduce its drag. Reason (R): They trigger a turbulent boundary layer that separates later, narrowing the wake.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Drag crisis."}],
-remember:["δ/x = 5/√Re_x (laminar), 0.37/Re_x^0.2 (turbulent).","C_D = 1.328/√Re_L (laminar), 0.074/Re_L^0.2, 0.455/(log Re_L)^2.58.","δ*, θ, H = δ*/θ.","Stokes: F = 3πμDV; V_s = g(G − 1)d²/18ν.","L = ρUΓ."],
+remember:["Laminar: δ = 5x/√Re_x and C_D = 1.328/√Re_L. Turbulent: δ = 0.37x/Re_x^0.2.", "C_D turbulent: 0.074/Re_L^0.2 up to 10⁷, above 0.455/(log Re_L)^2.58.", "Pull F = C_D × ½ρU²A, with the speed of the water past the body.", "The flow leaves the wall where du/dy = 0 there.", "Stokes: F = 3πμdV and V = g(G − 1)d²/(18ν)."],
 formulas:[["Laminar thickness","δ = 5x/√Re_x"],["Drag","F = CD ½ρU²A"],["Settling","V_s = g(G − 1)d²/(18ν)"],["Kutta–Joukowski","L = ρUΓ"]],
 sources:["PW; Fluid Mechanics; Boundary Layer Theory (class notes); BL DPP Q5 (typed key)","Numbers in qa/act10_checks.py"]
 });
@@ -104,23 +119,30 @@ talk:[
 ["v","Exactly. Let's compute the depth before and after."]],
 feeling:`<p>In uniform flow the water slides down the slope with gravity balanced by friction, at a 'normal depth' set by discharge, slope, shape and roughness. Specific energy (depth plus velocity head) has a minimum at the critical depth: deeper, slower flow is subcritical (Fr &lt; 1, disturbances travel upstream), shallower, faster flow supercritical (Fr &gt; 1).</p>`,
 voice:{who:"The canal speaks",text:`<p>My bed was clean and my water ran quick and shallow. Then silt and weeds slowed me, and to carry the same water I had to rise. Clean me, and I will stay inside my banks.</p>`},
-theory:`<h4>Uniform flow</h4>
-<div class="eq">Chézy V = C√(RS)<br>Manning V = (1/n)R<sup>2/3</sup>S<sup>1/2</sup> (C = R<sup>1/6</sup>/n)</div>
-<p>n: concrete 0.013–0.015, earth 0.020–0.025, weedy 0.03+. Velocity correction factors α (kinetic energy) ≥ 1, β (momentum) ≥ 1.</p>
-<h4>Most economical sections (maximum Q for given area)</h4>
-<p>Rectangle: b = 2y, R = y/2. Trapezoid: half a hexagon (sides at 60°), R = y/2; for a given side slope, the top width equals twice the sloping side length. Triangle: 90° vertex.</p>
-<h4>Specific energy</h4>
-<div class="eq">E = y + q²/(2gy²)<br>y<sub>c</sub> = (q²/g)<sup>1/3</sup><br>E<sub>c</sub> = 1.5y<sub>c</sub> (rectangle)<br>Fr = V/√(gD)</div>
-<p>General critical condition Q²T/(gA³) = 1. Alternate depths share E. Specific force M = Q²/(gA) + A z̄ (sequent depths, 10.10). Transitions: a hump of height Δz lowers the water surface in subcritical flow; if Δz exceeds E − E<sub>c</sub>, the flow chokes and backs up. Contractions similarly.</p>
-<p class="trap"><b>Exam traps.</b> Critical depth depends only on q (rectangle), not on slope or roughness. In subcritical flow, the surface dips over a hump; in supercritical flow it rises.</p>`,
+theory:`<p>This part is for looking things up. The lesson above shows where the formulas come from.</p>
+<h4>Uniform flow</h4>
+<div class="eq">V = (1/n)R<sup>2/3</sup>S<sup>1/2</sup><br>V = C√(RS), with C = R<sup>1/6</sup>/n<br>R = A/P</div>
+<p>The first is Manning's formula, the second Chézy's. n is about 0.013 for concrete, 0.020 to 0.025 for clean earth and more than 0.030 with weeds.</p>
+<h4>The best shape</h4>
+<p>Least contact for the same area: a rectangle twice as wide as deep, half a hexagon, or a triangle with a right angle. For the first two R = y/2. For given sloping sides, the width at the top is twice the length of one side.</p>
+<h4>Energy above the bed</h4>
+<div class="eq">E = y + q²/(2gy²)<br>y<sub>c</sub> = (q²/g)<sup>1/3</sup><br>E<sub>c</sub> = 1.5y<sub>c</sub><br>Fr = V/√(gD)</div>
+<ul class="plain"><li>q is the flow on one metre of width, D = A/T. These formulas for y<sub>c</sub> and E<sub>c</sub> are for a rectangle. For any shape Q²T/(gA³) = 1 at the critical depth.</li>
+<li>Two depths with the same E are alternate depths ([[energy]]). Two depths with the same specific force Q²/(gA) + Aȳ belong to a jump (chapter 10.10).</li>
+<li>A step in the bed of the height Δz takes Δz away from E. If less than E<sub>c</sub> is left, the water piles up in front of it. A narrow place works in the same way.</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> The critical depth depends only on the flow and the shape, not on slope or roughness. Over a stone calm water dips and shooting water rises.</p>`,
 deriv:[{t:"Critical depth",open:true,steps:["E = y + q²/(2gy²).","dE/dy = 1 − q²/(gy³) = 0.","So y<sub>c</sub>³ = q²/g; at y<sub>c</sub>, V²/2g = y<sub>c</sub>/2, so E<sub>c</sub> = 1.5y<sub>c</sub> and Fr = 1."],res:"y_c = (q²/g)^1/3, E_c = 1.5 y_c"}],
 sim:{name:"spenergy",title:"read the E–y curve",cap:"Specific energy diagram for a 4 m wide rectangular channel. Change the discharge and the depth; see the critical point and the alternate depth."},
 solved:[
-{t:"The canal, clean and silted",level:"main",given:"Rectangular canal b = 4 m, normal depth 1.5 m, bed slope 0.0004; n = 0.015 when clean, 0.025 when silted and weedy.",req:"Velocity and discharge when clean; velocity at the same depth when silted; critical depth.",assume:"Uniform flow.",eq:"V = (1/n)R<sup>2/3</sup>S<sup>1/2</sup>",rows:[["A, P, R","4 × 1.5; 4 + 2 × 1.5; 6/7","6 m²; 7 m; 0.857 m"],["V clean","(1/0.015) × 0.857<sup>2/3</sup> × 0.02","1.20 m/s"],["Q","1.20 × 6","7.22 m³/s"],["V silted (same depth)","(1/0.025) × 0.857<sup>2/3</sup> × 0.02","0.72 m/s: to pass 7.22 m³/s it must flow much deeper"],["q, y<sub>c</sub>","7.22/4; (1.805²/9.81)<sup>1/3</sup>","1.805 m²/s; 0.69 m"],["Fr at 1.5 m","1.20/√(9.81 × 1.5)","0.31: subcritical"]],answer:"7.22 m³/s at 1.5 m when clean; silted, the velocity drops 40 %, and the depth must rise above the bank.",meaning:"Annual desilting and weed clearing keep the design capacity.",mistakes:"Thinking roughness changes the critical depth."},
-{t:"Velocity distribution factors (PW practice sheet)",level:"pre",given:"(a) V = ky<sup>0.5</sup> over depth y<sub>0</sub>. (b) V = ky².",req:"(a) α; (b) β.",assume:"Wide rectangular channel.",eq:"α = ∫V³dA/(V̄³A)<br>β = ∫V²dA/(V̄²A)",rows:[["(a) V̄","(1/y<sub>0</sub>)∫ky<sup>0.5</sup> dy from 0 to y<sub>0</sub>","(2/3)ky<sub>0</sub><sup>0.5</sup>"],["(a) α","∫(ky<sup>0.5</sup>)³ dy/y<sub>0</sub> = 0.4k³y<sub>0</sub><sup>1.5</sup>; 0.4/(2/3)³","1.35"],["(b) β","V̄ = ky<sub>0</sub>²/3, ∫V² dy/y<sub>0</sub> = k²y<sub>0</sub>⁴/5; (1/5)/(1/3)²","1.8"]],answer:"1.35; 1.8 (PW keys).",meaning:"Non-uniform velocity carries more energy and momentum than its average suggests.",mistakes:"Forgetting to cube the average."}],
+{t:"The canal, clean and full of weeds",level:"main",given:"A rectangle, 4 m wide, 1.5 m deep, slope 0.0004. n = 0.015 when clean, 0.025 with weeds.",req:"Speed and flow when clean, speed with weeds at the same depth, the critical depth and Fr.",assume:"Uniform flow.",eq:"V = (1/n)R<sup>2/3</sup>S<sup>1/2</sup>",
+rows:[["<b>Area, wet edge and R</b>","4 × 1.5 = 6; 4 + 2 × 1.5 = 7; 6/7","0.857 m"],["<b>Speed, clean</b>","(1/0.015) × 0.857<sup>2/3</sup> × √0.0004","1.20 m/s"],["<b>Flow</b>","1.203 × 6","7.22 m³/s"],["<b>Speed with weeds</b>","(1/0.025) × 0.857<sup>2/3</sup> × √0.0004","0.72 m/s"],["<b>Critical depth</b>","((7.22/4)²/9.81)<sup>1/3</sup>","0.69 m"],["<b>Froude number</b>","1.20/√(9.81 × 1.5)","0.31: calm"]],
+answer:"1.20 m/s and 7.22 m³/s. With weeds 0.72 m/s.",meaning:"For the same flow the weedy canal must be 2.19 m deep, and that's higher than its banks ([[manning]]).",mistakes:"People take the depth for R. That's only right if the river is much wider than deep."},
+{t:"When the speed isn't the same everywhere",level:"pre",given:"Over the depth y₀ the speed is (a) V = k√y, (b) V = ky².",req:"(a) α. (b) β.",assume:"A wide channel.",eq:"α = ∫V³dA/(V̄³A)<br>β = ∫V²dA/(V̄²A)",
+rows:[["<b>(a) Average speed</b>","(1/y₀)∫k√y dy","⅔k√y₀"],["<b>(a) Average of V³</b>","(1/y₀)∫k³y<sup>1.5</sup> dy","0.4k³y₀<sup>1.5</sup>"],["<b>(a) α</b>","0.4/(2/3)³","1.35"],["<b>(b) Average speed</b>","(1/y₀)∫ky² dy","ky₀²/3"],["<b>(b) Average of V²</b>","(1/y₀)∫k²y⁴ dy","k²y₀⁴/5"],["<b>(b) β</b>","(1/5)/(1/3)²","1.8"]],
+answer:"α = 1.35, β = 1.8.",meaning:"The more uneven the speed, the more energy the water has compared with its average.",mistakes:"People take the average first and then the third power. The average of the cubes is larger than the cube of the average."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Line canals where seepage and weeds are severe (11.8); desilt before every season; freeboard on the banks.</p>
-<p><span class="tag acad">Academic simplification</span>Manning's n is treated as constant; it varies with depth and season.</p></div>`,
+<p><span class="tag rec">Good practice</span>Clean a canal before every season. Line it with concrete where weeds and leaks are bad (chapter 11.8). And build the banks higher than the water.</p>
+<p><span class="tag acad">Academic simplification</span>We take n as fixed. In reality it changes with the depth and the season.</p></div>`,
 code:[],
 stops:`The canal does not "rise" by choice: Manning's equation fixes the depth needed to pass Q at the new roughness.`,
 practice:[
@@ -130,7 +152,7 @@ practice:[
 {level:"pre",q:"In subcritical flow over a small hump, the water surface:",o:["Rises","Falls","Stays level","Becomes critical"],a:1,w:"Specific energy falls."},
 {level:"pre",q:"A wide canal carries 3 m³/s on each metre of its width, 1.2 m deep. The flow is:",o:["Critical, Fr = 1","Supercritical, Fr = 1.37","Subcritical, Fr = 0.73","Subcritical, Fr = 0.53"],a:2,w:"V = 3/1.2 = 2.5 m/s."},
 {level:"main",ar:true,q:"Assertion (A): The most efficient trapezoidal section is half a regular hexagon. Reason (R): For a given area it has the least wetted perimeter among trapezoids.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Max R."}],
-remember:["V = (1/n)R^2/3 S^1/2; C = R^1/6/n.","Economical: rectangle b = 2y; trapezoid half-hexagon; R = y/2.","y_c = (q²/g)^1/3; E_c = 1.5 y_c; Fr = V/√(gD).","Q²T/(gA³) = 1 at critical.","Hump: subcritical surface dips; choking if Δz > E − E_c."],
+remember:["V = (1/n) R^(2/3) S^(1/2), with R = A/P.", "Best shapes: rectangle B = 2y, half a hexagon, triangle with a right angle. R = y/2 for the first two.", "E = y + q²/(2 g y²). Rectangle: y_c = (q²/g)^(1/3) and E_c = 1.5 y_c. Any shape: Q² T = g A³.", "Fr = V/√(g D). Below 1 calm, above 1 shooting.", "Stone in the bed: calm water dips, shooting water rises. If the stone is too high, the water piles up."],
 formulas:[["Manning","V = (1/n)R^2/3 S^1/2"],["Specific energy","E = y + q²/(2gy²)"],["Critical depth","y_c = (q²/g)^1/3"],["Froude","Fr = V/√(gD)"]],
 sources:["PW; OCF; Open Channel Properties DPP Q7, Q8, Q13; Uniform Flow and Energy Depth DPP (typed keys)","Numbers in qa/act10_checks.py"]
 });
@@ -148,22 +170,25 @@ talk:[
 ["v","Exactly. The GVF equation tells us how fast the depth changes with distance; the step method adds it up."]],
 feeling:`<p>Where something disturbs uniform flow (a weir, a fall, a change of slope), the depth changes gradually over long distances. The rate depends on how far the depth is from normal (friction vs slope) and from critical (Froude number). The twelve classic profiles follow from the signs of these two differences.</p>`,
 voice:{who:"The backwater speaks",text:`<p>They raised the weir a metre, and I rose a metre at its crest. I could not stop there: the water behind me had to be higher still to push through, all the way back to the fields. Ask me how far I reach before you raise the weir.</p>`},
-theory:`<h4>The GVF equation</h4>
+theory:`<p>This part is for looking things up. The lesson above explains how the curves are made.</p>
+<h4>The equation</h4>
 <div class="eq">dy/dx = (S<sub>0</sub> − S<sub>f</sub>)/(1 − Fr²)</div>
-<p>S<sub>f</sub> from Manning at the local depth. Assumptions: gradual change, hydrostatic pressure, uniform-flow friction law applies locally.</p>
-<h4>Slopes and profiles</h4>
-<ul class="plain"><li>Mild (y<sub>n</sub> &gt; y<sub>c</sub>): M1 (y &gt; y<sub>n</sub>, backwater behind weirs), M2 (y<sub>c</sub> &lt; y &lt; y<sub>n</sub>, drawdown to a fall), M3 (y &lt; y<sub>c</sub>, below a sluice).</li>
-<li>Steep (y<sub>c</sub> &gt; y<sub>n</sub>): S1, S2, S3. Critical: C1, C3. Horizontal: H2, H3. Adverse: A2, A3. Twelve in all.</li>
-<li>Zones 1 and 3 rise in the flow direction; zone 2 falls.</li>
-<li>Controls: subcritical profiles are controlled from downstream, supercritical from upstream.</li></ul>
-<h4>Computation</h4>
-<p>Direct step: Δx = (E<sub>2</sub> − E<sub>1</sub>)/(S<sub>0</sub> − S̄<sub>f</sub>) between chosen depths (prismatic channels). Standard step: fix stations, iterate depth (natural channels).</p>
-<p class="trap"><b>Exam traps.</b> M1 approaches y<sub>n</sub> asymptotically upstream and a horizontal surface downstream. Profiles approach normal depth asymptotically and critical depth at right angles.</p>`,
+<p>S₀ is the slope of the bed and S<sub>f</sub> the loss by friction, from Manning's formula at the depth that's there. It holds if the depth changes slowly.</p>
+<h4>The curves ([[gvf109]])</h4>
+<ul class="plain"><li>Mild slope (y<sub>n</sub> above y<sub>c</sub>): M1 behind a weir, M2 before a fall, M3 behind a gate.</li>
+<li>Steep slope (y<sub>n</sub> below y<sub>c</sub>): S1, S2, S3. Critical slope: C1, C3. Level bed: H2, H3. Rising bed: A2, A3. Twelve in all.</li>
+<li>In the zones 1 and 3 the depth grows along the flow, in zone 2 it shrinks.</li>
+<li>Calm flow is ruled from downstream, shooting flow from upstream. Begin the calculation there.</li></ul>
+<h4>How to calculate them</h4>
+<p>Direct step: choose the depths and find the length between them, Δx = (E₂ − E₁)/(S₀ − S<sub>f</sub>), with the average S<sub>f</sub>. Standard step: choose the places and try depths until the energy fits. You need that for real rivers.</p>
+<p class="trap"><b>Where people slip in the exam.</b> A curve comes to the normal depth slowly and never quite reaches it. The critical depth it would cross at a right angle. And first decide whether the slope is mild or steep: compare y<sub>n</sub> with y<sub>c</sub>.</p>`,
 solved:[
-{t:"How far does the backwater reach?",level:"main",given:"Canal of 10.8 (b = 4 m, n = 0.015, S<sub>0</sub> = 0.0004, Q = 7.22 m³/s, y<sub>n</sub> = 1.5 m, y<sub>c</sub> = 0.69 m). The raised weir holds 2.5 m just upstream.",req:"Profile type; dy/dx at 2.5 m; distance over which the depth falls from 2.5 to 2.4 m.",assume:"Direct step, mean S<sub>f</sub>.",eq:"dy/dx = (S<sub>0</sub> − S<sub>f</sub>)/(1 − Fr²)",rows:[["Profile","y > y<sub>n</sub> > y<sub>c</sub> on a mild slope","M1"],["At 2.5 m: V, S<sub>f</sub>, Fr²","7.22/(4 × 2.5) = 0.722 m/s, R = 10/9 = 1.111 m; (0.015 × 0.722/1.111<sup>2/3</sup>)²; 0.722²/(9.81 × 2.5)","1.02 × 10⁻⁴; 0.0213"],["dy/dx","(4 − 1.02) × 10⁻⁴/0.979","3.05 × 10⁻⁴"],["Δx for 2.5 → 2.4 m","E<sub>1</sub> = 2.5266, E<sub>2</sub> = 2.4288, mean S<sub>f</sub> = 1.08 × 10⁻⁴: 0.0978/(4 × 10⁻⁴ − 1.08 × 10⁻⁴)","334 m upstream"]],answer:"M1; the first 10 cm of drop takes over 300 m, and the curve continues for kilometres.",meaning:"The fields were inside the backwater; a survey of the profile before raising the weir would have shown it.",mistakes:"Assuming the raised level affects only the reach near the weir."}],
+{t:"How far does the raised weir reach?",level:"main",given:"The canal of chapter 10.8: 4 m wide, n = 0.015, S₀ = 0.0004, 7.22 m³/s, y<sub>n</sub> = 1.5 m, y<sub>c</sub> = 0.69 m. At the weir the water is 2.5 m deep.",req:"The kind of curve, how fast the depth changes at the weir, and the way from 2.5 to 2.4 m.",assume:"Direct step.",eq:"dy/dx = (S₀ − S<sub>f</sub>)/(1 − Fr²)<br>Δx = (E₁ − E₂)/(S₀ − S<sub>f</sub>)",
+rows:[["<b>Which curve?</b> 2.5 m is above y<sub>n</sub> and y<sub>c</sub>, on a mild slope","2.5 > 1.5 > 0.69","M1 ([[backwater]])"],["<b>Speed and R</b> at the weir","7.22/(4 × 2.5); 10/9","0.722 m/s; 1.11 m"],["<b>Friction</b> there","(0.015 × 0.722)²/1.111<sup>4/3</sup>","S<sub>f</sub> = 0.000102"],["<b>Fr²</b>","0.722²/(9.81 × 2.5)","0.021"],["<b>Change of the depth</b>","(0.0004 − 0.000102)/(1 − 0.021)","0.000304: 30 cm in a kilometre"],["<b>Energy</b> at 2.5 and 2.4 m","2.5 + 0.722²/19.62; 2.4 + 0.752²/19.62","2.527 and 2.429 m"],["<b>Way</b> with the average S<sub>f</sub> = 0.000108","(2.5266 − 2.4288)/(0.0004 − 0.000108)","335 m"]],
+answer:"M1. The water is 10 cm lower only after 335 m.",meaning:"Until it's back to nearly 1.6 m it takes 4.6 km. All fields on this way lie lower than the water.",mistakes:"People draw a level line from the weir. The water still has to flow, so its surface falls a little, and it reaches further."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Compute backwater profiles for every weir, barrage or bridge constriction and acquire or protect the affected land (11.9).</p>
-<p><span class="tag acad">Academic simplification</span>Prismatic channel; natural rivers need the standard-step method with surveyed sections.</p></div>`,
+<p><span class="tag rec">Good practice</span>Before you build a weir or a narrow bridge, calculate how far the water rises, and talk to the people whose land lies there (chapter 11.9).</p>
+<p><span class="tag acad">Academic simplification</span>This is for a canal with the same shape everywhere. In a river you need measured cross-sections and the standard step.</p></div>`,
 code:[],
 stops:`The backwater does not "push" by itself: each section needs depth enough that friction on the slope carries the flow; behind a control, that requirement propagates upstream in subcritical flow.`,
 practice:[
@@ -173,7 +198,7 @@ practice:[
 {level:"pre",q:"In the GVF equation, the denominator is:",o:["S<sub>0</sub> − S<sub>f</sub>","1 − Fr²","1 + Fr²","Fr² − 1"],a:1,w:"dE/dy."},
 {level:"pre",q:"Total number of GVF profiles:",o:["9","10","12","15"],a:2,w:"M3, S3, C2, H2, A2 (with C counted as 2: C1, C3)."},
 {level:"main",ar:true,q:"Assertion (A): Subcritical flow profiles are computed from a downstream control. Reason (R): In subcritical flow, small disturbances travel upstream.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Fr < 1."}],
-remember:["dy/dx = (S_0 − S_f)/(1 − Fr²).","Mild: M_1 backwater, M_2 drawdown, M_3 below sluice.","12 profiles: M_3, S_3, C_2, H_2, A_2.","Subcritical from downstream; supercritical from upstream.","Direct step Δx = ΔE/(S_0 − S̄_f)."],
+remember:["dy/dx = (S_0 − S_f)/(1 − Fr²).", "Letter: M mild, S steep, C critical, H level, A rising. Number: 1 above both lines, 2 between, 3 below.", "M1 behind a weir, M2 before a fall, M3 behind a gate.", "Calm flow: begin downstream. Shooting flow: begin upstream.", "Direct step: Δx = (E_2 − E_1)/(S_0 − S_f) with the average S_f."],
 formulas:[["GVF","dy/dx = (S_0 − S_f)/(1 − Fr²)"],["Direct step","Δx = (E_2 − E_1)/(S_0 − S̄_f)"],["Friction slope","S_f = n²V²/R^4/3"]],
 sources:["PW; OCF; Gradually Varied Flow (class notes, DPP)","Numbers in qa/act10_checks.py"]
 });
@@ -191,22 +216,29 @@ talk:[
 ["v","The tailwater did not rise as much as the jump needed, so it swept downstream off the apron, onto the bare bed. Let's compute the sequent depth and the energy it must destroy."]],
 feeling:`<p>A hydraulic jump is the abrupt change from supercritical to subcritical flow. Momentum is conserved across it (specific force equal), energy is not: the turbulent roller converts it to heat. The jump forms where the tailwater depth equals the sequent depth of the incoming flow; if the tailwater is lower, the jump moves downstream; if higher, it drowns.</p>`,
 voice:{who:"The jump speaks",text:`<p>I am the river losing its temper so that it can be calm. I belong on stone. In the great floods the tailwater was too low to hold me, and I ran off the apron and tore the bed.</p>`},
-theory:`<h4>Rectangular channel</h4>
+theory:`<p>This part is for looking things up. The lesson above shows where the formulas come from.</p>
+<h4>The jump in a rectangular channel</h4>
 <div class="eq">y<sub>2</sub>/y<sub>1</sub> = ½[√(1 + 8Fr<sub>1</sub>²) − 1]<br>E<sub>L</sub> = (y<sub>2</sub> − y<sub>1</sub>)³/(4y<sub>1</sub>y<sub>2</sub>)<br>y<sub>1</sub>y<sub>2</sub>(y<sub>1</sub> + y<sub>2</sub>) = 2q²/g</div>
-<p>Length about 5–7 y<sub>2</sub> (≈ 6.1y<sub>2</sub> for steady jumps). Types by Fr<sub>1</sub>: undular 1–1.7, weak 1.7–2.5, oscillating 2.5–4.5 (avoid: waves), steady 4.5–9 (best dissipation, 45–70 %), strong &gt; 9.</p>
-<h4>Controls and surges</h4>
-<ul class="plain"><li>Sluice gate: Q = C<sub>d</sub>ba√(2gy<sub>1</sub>); free or submerged flow.</li>
-<li>Stilling basins (USBR types, Indian standards) fix the jump with chute blocks, baffle piers and end sills; apron level set so tailwater matches y<sub>2</sub> over the range of flows.</li>
-<li>Surges: positive (a moving wall of water, like a moving jump); celerity relative to the water ahead c = √[gy<sub>2</sub>(y<sub>1</sub> + y<sub>2</sub>)/(2y<sub>1</sub>)]; small waves c = √(gy); negative surges flatten as they travel.</li></ul>
-<p class="trap"><b>Exam traps.</b> The jump conserves momentum, not energy. Oscillating jumps (Fr 2.5–4.5) send waves downstream and are avoided in design. Elementary wave speed upstream = √(gy) − V.</p>`,
+<p>y₁ and Fr₁ belong to the shooting water before it, y₂ to the calm water behind it. E<sub>L</sub> is the energy that's destroyed. The jump is about 6 times y₂ long. Its five kinds stand in the table of the lesson. Between Fr₁ = 2.5 and 4.5 it swings, so avoid that.</p>
+<h4>Gates and basins</h4>
+<ul class="plain"><li>Gate with the opening a: Q = C<sub>d</sub>ba√(2gy₁), y₁ being the depth in front of it.</li>
+<li>A stilling basin holds the jump with blocks and a sill. Its floor must lie so deep that the river fits to y₂ at all flows ([[tail]]).</li></ul>
+<h4>Waves</h4>
+<ul class="plain"><li>A small wave runs with √(gy) against the water, so upstream with √(gy) − V.</li>
+<li>A step of water: c = √[gy₂(y₁ + y₂)/(2y₁)]. A rising one stays steep, a falling one gets flat.</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> In a jump the energy isn't kept, only push and momentum together. Check the basin for small and large floods. And in shooting water no wave runs upstream.</p>`,
 deriv:[{t:"Sequent depth",open:true,steps:["Momentum per unit width: ½γy<sub>1</sub>² − ½γy<sub>2</sub>² = ρq(V<sub>2</sub> − V<sub>1</sub>).","With V = q/y: (y<sub>1</sub>² − y<sub>2</sub>²)/2 = (q²/g)(1/y<sub>2</sub> − 1/y<sub>1</sub>), so y<sub>1</sub>y<sub>2</sub>(y<sub>1</sub> + y<sub>2</sub>) = 2q²/g.","Solve the quadratic for y<sub>2</sub>/y<sub>1</sub> with Fr<sub>1</sub>² = q²/(gy<sub>1</sub>³)."],res:"y_2/y_1 = ½[√(1 + 8Fr_1²) − 1]"}],
 sim:{name:"jump",title:"hold the jump",cap:"Hydraulic jump in a rectangular channel. Change the incoming depth and discharge; see the sequent depth, energy loss, jump type and whether the tailwater holds the jump on the apron."},
 solved:[
-{t:"The jump below the weir",level:"main",given:"q = 5 m²/s; depth at the toe of the glacis y<sub>1</sub> = 0.5 m.",req:"Fr<sub>1</sub>, y<sub>2</sub>, energy loss, power dissipated, length, type.",assume:"Horizontal rectangular apron.",eq:"y<sub>2</sub> = (y<sub>1</sub>/2)[√(1 + 8Fr<sub>1</sub>²) − 1]",rows:[["V<sub>1</sub>, Fr<sub>1</sub>","5/0.5 = 10 m/s; 10/√(9.81 × 0.5)","4.52"],["y<sub>2</sub>","0.25 × (√(1 + 8 × 20.4) − 1)","2.95 m"],["E<sub>L</sub>","(2.453)³/(4 × 0.5 × 2.953)","2.50 m"],["Power lost","9.81 × 5 × 2.50","123 kW per metre width"],["Length","≈ 6 × 2.95","≈ 18 m"],["Type","Fr<sub>1</sub> = 4.5","on the border of oscillating and steady"]],answer:"The tailwater must stand at about 2.95 m to hold the jump; the apron must be about 18 m long and the jump destroys 2.5 m of head.",meaning:"In big floods q rises and so does the required y<sub>2</sub>; if the river's tailwater rises less, the jump moves off the apron: what happened here. A lower apron or end sill fixes it.",mistakes:"Using energy conservation across the jump."},
-{t:"Two surge speeds (PW practice sheet)",level:"pre",given:"(a) Positive surge 0.6 m high entering still water 1.8 m deep. (b) Small wave in flow 1.6 m deep at 2.4 m/s (g = 10).",req:"(a) Celerity; (b) speed of a wave moving upstream.",assume:"Rectangular channel.",eq:"wave that meets still or slow water: c = √[g y<sub>2</sub> (y<sub>1</sub> + y<sub>2</sub>)/(2y<sub>1</sub>)]<br>small wave running upstream: speed = √(g y) − V",rows:[["(a)","√(9.81 × 2.4 × 4.2/3.6)","5.24 m/s"],["(b)","√16 − 2.4","1.6 m/s"]],answer:"5.24 m/s; 1.6 m/s (PW keys).",meaning:"In supercritical flow (V > √gy) no wave can travel upstream.",mistakes:"Adding V instead of subtracting for the upstream wave."}],
+{t:"The jump below the weir",level:"main",given:"5 m³/s on each metre, 0.5 m deep at the foot of the weir.",req:"Fr₁, y₂, the energy that's destroyed, the length and the kind.",assume:"A level floor.",eq:"y₂ = (y₁/2)[√(1 + 8Fr₁²) − 1]<br>E<sub>L</sub> = (y₂ − y₁)³/(4y₁y₂)",
+rows:[["<b>Speed</b>","5/0.5","10 m/s"],["<b>Froude number</b>","10/√(9.81 × 0.5)","4.52"],["<b>Depth behind it</b> ([[jump]])","0.25 × [√(1 + 8 × 4.52²) − 1]","2.95 m"],["<b>Energy destroyed</b>","2.45³/(4 × 0.5 × 2.95)","2.5 m"],["<b>Power</b> on each metre","9.81 × 5 × 2.5","123 kW"],["<b>Length</b>","6 × 2.95","18 m"],["<b>Kind</b>","4.5 is the border","between swinging and steady"]],
+answer:"Fr₁ = 4.52, y₂ = 2.95 m, 2.5 m or 123 kW destroyed, 18 m long.",meaning:"If the river stands lower than 2.95 m, the jump leaves the concrete and digs the hole.",mistakes:"People use Bernoulli from one side to the other. In the foam energy is lost, so it doesn't hold."},
+{t:"Two waves",level:"pre",given:"(a) A step of 0.6 m runs into still water 1.8 m deep. (b) Water 1.6 m deep flows at 2.4 m/s, take g = 10.",req:"(a) How fast it runs. (b) How fast a small wave gets upstream.",assume:"Rectangular channel.",eq:"c = √[gy₂(y₁ + y₂)/(2y₁)]<br>upstream: √(gy) − V",
+rows:[["<b>(a)</b> y₂ = 1.8 + 0.6 = 2.4 m","√[9.81 × 2.4 × (1.8 + 2.4)/(2 × 1.8)]","5.24 m/s"],["<b>(b)</b>","√(10 × 1.6) − 2.4","1.6 m/s"]],
+answer:"5.24 and 1.6 m/s.",meaning:"If the water in (b) were faster than 4 m/s, no wave could get upstream at all.",mistakes:"In (b) people add the 2.4. Upstream the wave runs against the water."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Design stilling basins for the full range of flows by comparing the tailwater rating curve with the sequent-depth curve; protect the bed beyond the apron with launching aprons and concrete blocks (11.9).</p>
-<p><span class="tag acad">Academic simplification</span>Horizontal, frictionless, rectangular jump; sloping aprons and real channels modify the ratio.</p></div>`,
+<p><span class="tag rec">Good practice</span>Design the basin for every flow, not only for one flood. Draw both curves as in the lesson. And lay blocks and loose stones on the bed behind the concrete (chapter 11.9).</p>
+<p><span class="tag acad">Academic simplification</span>The formula is for a level floor and a rectangle. On a slope or in a river it's a little different.</p></div>`,
 code:[],
 stops:`The jump has no temper: momentum balance fixes y<sub>2</sub>, and turbulence in the roller dissipates the energy difference as heat and noise.`,
 practice:[
@@ -217,7 +249,7 @@ practice:[
 {level:"pre",q:"Energy loss in a jump from 0.5 m to 2.5 m:",o:["0.8 m","1.6 m","2.0 m","3.2 m"],a:1,w:"2³/(4 × 0.5 × 2.5) = 1.6."},
 {level:"main",ar:true,q:"Assertion (A): Oscillating jumps are avoided in stilling basin design. Reason (R): They generate irregular waves that travel far downstream and erode banks.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Fr 2.5–4.5."},
 {level:"pre",q:"A gate is closed a little, and a wave 0.6 m high runs up a canal where the water stood still, 1.8 m deep. How fast does it run?",o:["4.2 m/s","3.1 m/s","6.0 m/s","5.24 m/s"],a:3,w:"c = √[g y<sub>2</sub>(y<sub>1</sub> + y<sub>2</sub>)/(2 y<sub>1</sub>)].",src:"PW OCF Open Channel Properties DPP Q8"}],
-remember:["y_2/y_1 = ½[√(1 + 8Fr_1²) − 1]; y_1 y_2(y_1 + y_2) = 2q²/g.","E_L = (y_2 − y_1)³/(4 y_1 y_2).","Length ≈ 6 y_2.","Types: 1–1.7–2.5–4.5–9.","Surge c = √[g y_2(y_1 + y_2)/(2 y_1)]; small wave √(gy)."],
+remember:["y_2 = (y_1/2)[√(1 + 8 Fr_1²) − 1], and y_1 y_2 (y_1 + y_2) = 2q²/g.", "Energy lost: (y_2 − y_1)³/(4 y_1 y_2). Length about 6 y_2.", "Kinds: up to 1.7 waves, to 2.5 weak, to 4.5 swinging, to 9 steady, above that rough.", "River lower than y_2: the jump runs away. Higher: it's drowned. Check all flows.", "Step of water: c = √[g y_2 (y_1 + y_2)/(2 y_1)]. Small wave: √(g y)."],
 formulas:[["Sequent depth","y_2/y_1 = ½[√(1 + 8Fr_1²) − 1]"],["Energy loss","E_L = (y_2 − y_1)³/(4 y_1 y_2)"],["Surge celerity","c = √[g y_2(y_1 + y_2)/(2 y_1)]"]],
 sources:["PW; OCF; Rapidly Varied Flow and Channel Transition & Unsteady Flow (class notes, DPP); Open Channel Properties DPP Q8, Q9 (typed key)","Numbers in qa/act10_checks.py"]
 });

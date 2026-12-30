@@ -12,26 +12,34 @@ talk:[
 ["v","Through one number: the specific speed. Let's take the jet first."]],
 feeling:`<p>A jet striking a vane exerts a force equal to the rate of change of its momentum. A moving vane does work; a series of vanes on a wheel (Pelton) catches the whole jet. Impulse turbines (Pelton) use high heads and small flows; reaction turbines (Francis, Kaplan) run full of water under pressure, suit medium and low heads with larger flows, and need a draft tube. Specific speed tells which type fits a site.</p>`,
 voice:{who:"The Pelton wheel speaks",text:`<p>I turned the jet back on itself a hundred times a second and gave its strength to the millstone. They gave me a fatter jet full of silt, and I wore my cups thin running at the wrong speed. Give me clean water and my own speed.</p>`},
-theory:`<h4>Jets on vanes</h4>
-<ul class="plain"><li>Stationary flat plate, normal: F = ρaV²; inclined at θ: F<sub>n</sub> = ρaV² sin θ.</li>
-<li>Moving flat plate (single): F = ρa(V − u)²; series of plates (wheel): F = ρaV(V − u), η<sub>max</sub> = 50 % at u = V/2.</li>
-<li>Curved vane deflecting by φ (series): F = ρaV(V − u)(1 + k cos(180° − φ)); efficiency 2(u/V)(1 − u/V)(1 + k cos β), maximum at u = V/2.</li>
-<li>Jet power ½ρaV³.</li></ul>
+theory:`<p>This part is for looking things up. The lesson above shows where the formulas come from.</p>
+<h4>Jets on plates ([[jets1011]])</h4>
+<ul class="plain"><li>Plate that stands still: F = ρaV². At an angle: ρaV² sin θ, at a right angle to the plate.</li>
+<li>One plate that moves away: F = ρa(V − u)². Many plates on a wheel: F = ρaV(V − u), best at u = V/2 with 50 %.</li>
+<li>Many cups that turn the water back to the angle β: F = ρaV(V − u)(1 + k cos β), k for the friction on the cup.</li>
+<li>Power of the jet: ½ρaV³.</li></ul>
 <h4>Turbines</h4>
-<ul class="plain"><li>Pelton (impulse): V = C<sub>v</sub>√(2gH) (C<sub>v</sub> ≈ 0.98); speed ratio u/√(2gH) ≈ 0.43–0.47; jet ratio D/d about 12 or more; buckets deflect about 165°.</li>
-<li>Francis (radial/mixed, reaction), Kaplan (axial, adjustable blades), propeller (fixed blades). Degree of reaction, velocity triangles, Euler head (V<sub>w1</sub>u<sub>1</sub> ± V<sub>w2</sub>u<sub>2</sub>)/g.</li>
-<li>Draft tube: recovers kinetic energy at outlet and lets the runner sit above tailwater.</li>
-<li>Specific speed N<sub>s</sub> = N√P/H<sup>5/4</sup> (P in kW): Pelton about 10–35 (single jet), Francis about 60–300, Kaplan about 300–1000.</li>
-<li>Unit quantities: N<sub>u</sub> = N/√H, Q<sub>u</sub> = Q/√H, P<sub>u</sub> = P/H<sup>3/2</sup>. Similarity: Q ∝ ND³, H ∝ N²D², P ∝ N³D⁵.</li>
-<li>Efficiencies: hydraulic, mechanical, volumetric, overall. Cavitation: Thoma σ = (H<sub>atm</sub> − H<sub>v</sub> − H<sub>s</sub>)/H must exceed σ<sub>critical</sub>.</li></ul>
-<p class="trap"><b>Exam traps.</b> Single moving plate uses (V − u)²; a wheel uses V(V − u). Pelton maximum efficiency at u = V/2. Turbine N<sub>s</sub> uses power, pump N<sub>s</sub> uses discharge.</p>`,
+<ul class="plain"><li>Pelton: V = 0.98√(2gH), cups at 0.43 to 0.47√(2gH), wheel at least 11 to 14 times as wide as the jet.</li>
+<li>Francis: the water comes from the side and leaves along the shaft. Kaplan: a propeller whose blades can be turned.</li>
+<li>Euler: height used = (V<sub>w1</sub>u₁ − V<sub>w2</sub>u₂)/g ([[tri1011]]).</li>
+<li>Draft tube: turns speed back into pressure, so the wheel can stand above the water ([[draft1011]]).</li></ul>
+<h4>Which one, and how large?</h4>
+<ul class="plain"><li>N<sub>s</sub> = N√P/H<sup>5/4</sup> with P in kW: Pelton about 10 to 50, Francis 60 to 300, Kaplan 300 to 1000.</li>
+<li>The same turbine under another height: N/√H, Q/√H and P/H<sup>3/2</sup> stay the same.</li>
+<li>The same shape in another size: Q is like ND³, H like N²D², P like N³D⁵.</li>
+<li>Against boiling: Thoma's σ = (H<sub>a</sub> − H<sub>v</sub> − H<sub>s</sub>)/H must be larger than the critical value.</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> One plate that moves away gets (V − u)², a wheel V(V − u), because on a wheel no water is lost. And N<sub>s</sub> of a turbine has the power in it, that of a pump the flow.</p>`,
 deriv:[{t:"Best speed of a Pelton wheel",open:true,steps:["Work per second per unit weight: (V − u)(1 + k cos β)u/g.","Divide by the jet's kinetic energy V²/2g: η = 2u(V − u)(1 + k cos β)/V².","dη/du = 0 → V − 2u = 0."],res:"u = V/2, η_max = (1 + k cos β)/2"}],
 solved:[
-{t:"The mill's wheel, sized again",level:"main",given:"Net head 300 m; C<sub>v</sub> 0.98; buckets deflect 165° (β = 15°), k = 1; a site needing 5000 kW at 500 rpm.",req:"Jet velocity, ideal efficiency at the best speed, specific speed.",assume:"No bucket friction.",eq:"V = C<sub>v</sub>√2gH<br>η = (1 + cos β)/2<br>N<sub>s</sub> = N√P/H<sup>5/4</sup>",rows:[["V","0.98√(2 × 9.81 × 300)","75.2 m/s"],["Best bucket speed","V/2 = 75.2/2","37.6 m/s"],["η<sub>max</sub>","(1 + cos 15°)/2","98.3 % (hydraulic, ideal)"],["N<sub>s</sub>","500√5000/300<sup>1.25</sup>","28.3: a single-jet Pelton"]],answer:"75 m/s jet, best at 37.6 m/s bucket speed; N<sub>s</sub> ≈ 28 confirms a Pelton.",meaning:"The wheel's diameter is set so that its buckets move at half the jet speed at the generator's speed.",mistakes:"Using (V − u)² for a wheel."},
-{t:"Six PW numbers on jets and turbines",level:"pre",given:"(a) Oil jet S 0.7, 10 m/s, 0.03 m² on a fixed normal plate. (b) Water jet 20 m/s, 0.01 m², on a single plate moving away at 10 m/s. (c) 120 mm jet at 40 m/s: power. (d) Francis turbine 800 kW at 500 m; power at 250 m. (e) 0.15 m³/s at 300 m: unit discharge. (f) Utilised head 90 m at 90 % efficiency, gross head 150 m: friction loss.",req:"As stated.",assume:"Similar operation in (d).",eq:"fixed plate: F = ρ a V²<br>plate moving at u: F = ρ a (V − u)²<br>power of the jet: P = ½ ρ a V³<br>same turbine, other head: P ∝ H<sup>(3/2)</sup><br>unit flow: Q<sub>u</sub> = Q/√H",rows:[["(a)","700 × 0.03 × 100","2.1 kN"],["(b)","1000 × 0.01 × 10²","1000 N"],["(c)","½ × 1000 × π × 0.06² × 40³","362 kW"],["(d)","800 × 0.5<sup>1.5</sup>","283 kW"],["(e)","0.15/√300","8.66 L/s"],["(f)","150 − 90/0.9","50 m"]],answer:"2.1 kN; 1000 N; 362 kW; 283 kW; 8.66 L/s; 50 m (PW keys).",meaning:"Each is momentum or similarity applied once.",mistakes:"(b) using V(V − u) for a single plate."}],
+{t:"The wheel of the mill, calculated again",level:"main",given:"H = 300 m, C<sub>v</sub> = 0.98. The cups turn the water back to β = 15°. 5000 kW at 500 turns a minute.",req:"The speed of the jet, the best speed of the cups, the best efficiency and N<sub>s</sub>.",assume:"No friction on the cups.",eq:"V = C<sub>v</sub>√(2gH)<br>η = (1 + cos β)/2<br>N<sub>s</sub> = N√P/H<sup>5/4</sup>",
+rows:[["<b>Jet</b>","0.98 × √(2 × 9.81 × 300)","75.2 m/s"],["<b>Cups:</b> half of it ([[wheel]])","75.2/2","37.6 m/s"],["<b>Best efficiency</b>","(1 + cos 15°)/2","98 %"],["<b>Specific speed</b>","500 × √5000/300<sup>1.25</sup>","28: Pelton"]],
+answer:"75 m/s, cups at 37.6 m/s, 98 %, N<sub>s</sub> = 28.",meaning:"Choose the wheel so wide that its cups move at half the speed of the jet: 37.6 × 60/(π × 500) = 1.44 m.",mistakes:"People make the wheel as fast as the jet. Then the water doesn't press on the cups at all."},
+{t:"Six short ones",level:"pre",given:"(a) Oil jet, S = 0.7, 10 m/s, 0.03 m², on a plate that stands still. (b) Water, 20 m/s, 0.01 m², on one plate that moves away at 10 m/s. (c) Jet of 120 mm at 40 m/s. (d) A turbine gives 800 kW at 500 m, now 250 m. (e) 0.15 m³/s at 300 m. (f) The turbine uses 90 m at 90 % efficiency, the lake is 150 m higher.",req:"(a) Force. (b) Force. (c) Power. (d) Power. (e) Unit flow. (f) Loss in the pipe.",assume:"In (d) the same turbine works in the same way.",eq:"F = ρaV²<br>F = ρa(V − u)²<br>P = ½ρaV³<br>P<sub>u</sub> = P/H<sup>3/2</sup><br>Q<sub>u</sub> = Q/√H",
+rows:[["<b>(a)</b>","700 × 0.03 × 10²","2100 N"],["<b>(b)</b>","1000 × 0.01 × (20 − 10)²","1000 N"],["<b>(c)</b>","½ × 1000 × π × 0.12²/4 × 40³","362 kW"],["<b>(d)</b>","800 × (250/500)<sup>1.5</sup>","283 kW"],["<b>(e)</b>","0.15/√300","0.0087"],["<b>(f)</b> Net height, and what's missing","150 − 90/0.9","50 m"]],
+answer:"2100 N, 1000 N, 362 kW, 283 kW, 0.0087, 50 m.",meaning:"In (d) half the height gives only 35 % of the power, because less water flows as well.",mistakes:"In (b) people use V(V − u). That's for a wheel. One single plate runs away from a part of the water."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Desilting basins upstream of small hydro intakes; governors to hold speed; check σ against cavitation for reaction turbines.</p>
-<p><span class="tag acad">Academic simplification</span>Ideal velocity triangles; real efficiencies include friction, leakage and mechanical losses.</p></div>`,
+<p><span class="tag rec">Good practice</span>Let the sand settle before the water goes into the pipe. Give every turbine something that keeps its speed. And for Francis and Kaplan check that the water doesn't boil below the wheel.</p>
+<p><span class="tag acad">Academic simplification</span>The triangles are for perfect blades. In reality friction, leaks and bearings take something too.</p></div>`,
 code:[],
 stops:`The wheel does not "give its strength"; it extracts power equal to the jet's momentum change times bucket speed, maximised by kinematics at u = V/2.`,
 practice:[
@@ -41,7 +49,7 @@ practice:[
 {level:"pre",q:"A draft tube is used in:",o:["Pelton wheels","Reaction turbines","Centrifugal pumps","Reciprocating pumps"],a:1,w:"Recover exit energy."},
 {level:"pre",q:"Kaplan turbines suit:",o:["High head, small flow","Low head, large flow","Medium head only","Any head with small flow"],a:1,w:"Axial, high N<sub>s</sub>."},
 {level:"main",ar:true,q:"Assertion (A): The maximum efficiency of a series of flat plates struck by a jet is 50 %. Reason (R): At u = V/2 half the jet's kinetic energy remains in the water leaving the plates.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Flat plates do not reverse the jet."}],
-remember:["Fixed plate ρaV²; single moving ρa(V − u)²; series ρaV(V − u).","Pelton u = V/2; η_max = (1 + k cos β)/2.","N_s = N√P/H^5/4: Pelton 10–35, Francis 60–300, Kaplan 300–1000.","N_u = N/√H, Q_u = Q/√H, P_u = P/H^1.5.","Thoma σ for cavitation."],
+remember:["Plate that stands still: ρ a V². One that moves away: ρ a (V − u)². Wheel: ρ a V (V − u).", "Pelton: best at u = V/2, η = (1 + k cos β)/2.", "N_s = N √P/H^(5/4): Pelton about 10 to 50, Francis 60 to 300, Kaplan 300 to 1000.", "Other height, same turbine: N/√H, Q/√H, P/H^1.5 stay the same.", "Euler: (V_w1 u_1 − V_w2 u_2)/g. Thoma's σ against boiling."],
 formulas:[["Jet force (series)","F = ρaV(V − u)"],["Turbine specific speed","N_s = N√P/H^5/4"],["Jet power","P = ½ρaV³"],["Similarity","Q ∝ ND³, H ∝ N²D², P ∝ N³D⁵"]],
 sources:["PW; Hydraulic Machines; Impact of Jet, Hydraulic Turbines (class notes); Turbines DPP Q8–Q10; Hydro Power & Impact of Jet DPP Q3, Q6, Q8, Q10 (typed keys)","Numbers in qa/act10_checks.py"]
 });
@@ -59,25 +67,30 @@ talk:[
 ["v","The suction lift took too much of the atmosphere's push. Let's compute the margin, the net positive suction head, and find where this pump should run on its curve."]],
 feeling:`<p>A centrifugal pump flings water outward with its impeller, adding velocity and pressure. Its head falls as its flow rises (its characteristic); the pipeline needs more head as flow rises (the system curve). The pump runs where the two meet. On the suction side, the atmosphere pushes water into the pump; if the lift and losses take too much, the pressure drops to vapour pressure and the pump cavitates.</p>`,
 voice:{who:"The impeller speaks",text:`<p>I spun to lift the river to the hill. They set me too high above the water, and at my eye the water boiled though it was cold. A thousand bubbles a second burst against my vanes. Set me lower, and I will be whole.</p>`},
-theory:`<h4>Centrifugal pumps</h4>
-<ul class="plain"><li>Euler head (radial entry): H<sub>e</sub> = V<sub>w2</sub>u<sub>2</sub>/g. Manometric head H<sub>m</sub> = static lift + friction + exit velocity head; manometric efficiency gH<sub>m</sub>/(V<sub>w2</sub>u<sub>2</sub>); overall η<sub>o</sub> = ρgQH<sub>m</sub>/P<sub>shaft</sub>.</li>
-<li>Specific speed N<sub>s</sub> = N√Q/H<sup>3/4</sup>; similarity Q ∝ ND³, H ∝ N²D², P ∝ N³D⁵.</li>
-<li>Minimum starting speed: the centrifugal head (u<sub>2</sub>² − u<sub>1</sub>²)/2g developed by the spinning impeller must at least equal the manometric head.</li>
-<li>Priming: centrifugal pumps cannot lift air; they must be full of water to start.</li>
-<li>NPSH available = (p<sub>atm</sub> − p<sub>v</sub>)/ρg − h<sub>s</sub> − h<sub>fs</sub> must exceed NPSH required (from the maker).</li>
-<li>Series: heads add (same Q); parallel: flows add (same H). Operating point at the intersection with the system curve H = H<sub>static</sub> + kQ².</li></ul>
-<h4>Reciprocating pumps</h4>
-<ul class="plain"><li>Theoretical Q = ALN/60 (single-acting), 2ALN/60 (double-acting); slip = (Q<sub>th</sub> − Q<sub>act</sub>)/Q<sub>th</sub> (can be negative).</li>
-<li>Acceleration head h<sub>a</sub> = (l/g)(A/a)ω²r cos θ: maximum at stroke ends; risks separation on the suction side.</li>
-<li>Air vessels near the cylinder make the flow in the pipes nearly uniform: they cut acceleration head and save friction work (about 84.8 % saving for single-acting, 39.2 % for double-acting).</li></ul>
-<p class="trap"><b>Exam traps.</b> Pump N<sub>s</sub> uses Q, not P. Parallel pumps for higher flow, series for higher head. NPSH<sub>a</sub> falls as the pump is set higher or the water warms.</p>`,
+theory:`<p>This part is for looking things up. The lesson above explains each step.</p>
+<h4>Pumps with a wheel</h4>
+<ul class="plain"><li>Height given to the water: H<sub>e</sub> = V<sub>w2</sub>u₂/g, with V<sub>w2</sub> = u₂ − V<sub>f2</sub>/tan φ ([[out1012]]).</li>
+<li>Manometric head H<sub>m</sub>: height to lift and all losses. Manometric efficiency gH<sub>m</sub>/(V<sub>w2</sub>u₂). Overall efficiency ρgQH<sub>m</sub>/P.</li>
+<li>N<sub>s</sub> = N√Q/H<sub>m</sub><sup>3/4</sup>. The same shape: Q is like ND³, H like N²D², P like N³D⁵.</li>
+<li>It begins to deliver when (u₂² − u₁²)/(2g) is as large as H<sub>m</sub>.</li>
+<li>One after the other: heights add up. Side by side: flows add up. It works where its curve crosses that of the pipe, H = height to lift + kQ² ([[pumpcurve]]).</li>
+<li>NPSH that's there = (p<sub>atm</sub> − p<sub>v</sub>)/(ρg) − h<sub>s</sub> − h<sub>fs</sub>. It must be more than the maker asks for ([[npsh]]). h<sub>s</sub> is the height of the pump above the water and h<sub>fs</sub> the loss in the suction pipe.</li></ul>
+<h4>Pumps with a piston</h4>
+<ul class="plain"><li>Q = ALN/60, or twice that if it pushes on both sides. A is the area of the piston, L its stroke, N the turns in a minute. Slip = (calculated − real)/calculated.</li>
+<li>At each end of the stroke the water must speed up: h<sub>a</sub> = (l/g)(A/a)ω²r cos θ, with the length l and the area a of the pipe and the crank r. If the pressure gets too low, the water breaks off.</li>
+<li>A chamber with air near the pump makes the flow even. It saves 84.8 % of the work against friction with one side and 39.2 % with two.</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> N<sub>s</sub> of a pump has the flow in it, not the power. Two pumps side by side don't give twice the flow, because the pipe stays the same. And a pump that stands higher or gets warmer water has less NPSH.</p>`,
 sim:{name:"pumpcurve",title:"find the operating point",cap:"Pump curve H = H<sub>0</sub> − aQ² against the system curve H = H<sub>s</sub> + kQ². Change the static lift and the pipe resistance, or add a second pump in parallel or series."},
 solved:[
-{t:"The river pump: operating point and suction margin",level:"main",given:"Pump H = 40 − 2000Q²; system H = 15 + 8000Q² (Q in m³/s). Suction: atmosphere 10.33 m, vapour pressure 0.24 m, lift 4 m, suction losses 0.5 m. N = 1450 rpm.",req:"Operating point, NPSH available, specific speed.",assume:"Steady operation.",eq:"40 − 2000Q² = 15 + 8000Q²",rows:[["Q","√(25/10 000)","0.05 m³/s"],["H","40 − 2000 × 0.0025","35 m"],["NPSH<sub>a</sub>","10.33 − 0.24 − 4 − 0.5","5.59 m"],["N<sub>s</sub>","1450√0.05/35<sup>0.75</sup>","22.5 (radial-flow pump)"]],answer:"50 L/s at 35 m; NPSH<sub>a</sub> 5.6 m. With the old 6 m lift and warm summer water it fell below the pump's requirement: cavitation.",meaning:"Lower the pump (a sump or a floating/jetty mount), shorten the suction pipe, enlarge it.",mistakes:"Using total head instead of suction conditions for NPSH."},
-{t:"Three PW pump numbers",level:"pre",given:"(a) 0.048 m³/s to 24 m through 150 mm pipe 120 m long, 4f′ convention with f′ = 0.01, η<sub>o</sub> 0.75. (b) Pump 0.4 m, 1400 rpm, 0.025 m³/s; similar pump 0.25 m at 2800 rpm. (c) Single-acting reciprocating pump, 120 rpm, 200 mm bore, 300 mm stroke, suction + delivery 24 m, η 0.75.",req:"(a) Power; (b) discharge; (c) power.",assume:"Similarity in (b).",eq:"h<sub>f</sub> = 4f′LV²/2gD<br>Q ∝ ND³<br>Q = ALN/60",rows:[["(a) V, h<sub>f</sub>","0.048/(π × 0.15²/4) = 2.72 m/s; 4 × 0.01 × 120 × 2.72²/(2g × 0.15)","12.0 m"],["(a) P","height 24 + 12.0 = 36.0 m: 9.81 × 0.048 × 36.0/0.75","22.6 kW"],["(b) Q","0.025 × (2800/1400) × (0.25/0.4)³","12.2 L/s"],["(c) Q","π/4 × 0.2² × 0.3 × 2","0.0189 m³/s"],["(c) P","9.81 × 0.0189 × 24/0.75","5.9 kW"]],answer:"22.6 kW; 12.2 L/s; 5.9 kW (PW keys).",meaning:"Similarity laws let a tested pump predict another.",mistakes:"(a) forgetting the 4 in the 4f′ convention."}],
+{t:"The pump at the river",level:"main",given:"Pump H = 40 − 2000Q², pipe H = 15 + 8000Q², Q in m³/s. Air 10.33 m, vapour 0.24 m. The pump stands 4 m above the river, 0.5 m are lost in the suction pipe. 1450 turns.",req:"Flow and height, NPSH and N<sub>s</sub>.",assume:"It runs evenly.",eq:"40 − 2000Q² = 15 + 8000Q²<br>N<sub>s</sub> = N√Q/H<sup>3/4</sup>",
+rows:[["<b>Where the curves cross</b> ([[pumpcurve]])","√[(40 − 15)/(2000 + 8000)]","Q = 0.05 m³/s"],["<b>Height there</b>","40 − 2000 × 0.05²","35 m"],["<b>NPSH</b> ([[npsh]])","10.33 − 0.24 − 4 − 0.5","5.59 m"],["<b>Specific speed</b>","1450 × √0.05/35<sup>0.75</sup>","22.5"]],
+answer:"50 litres a second at 35 m. NPSH = 5.6 m, N<sub>s</sub> = 22.5.",meaning:"The old pump stood 6 m up. In warm summer water too little was left, and the bubbles ate the wheel.",mistakes:"People read only the plate of the pump. How much really flows is decided by pump and pipe together."},
+{t:"Three short ones",level:"pre",given:"(a) 0.048 m³/s, 24 m high, through 120 m of pipe with 150 mm, f′ = 0.01 (formula with 4f′), η₀ = 0.75. (b) A pump of 0.4 m gives 0.025 m³/s at 1400 turns. A similar one has 0.25 m and 2800 turns. (c) A piston pump, 200 mm wide, stroke 300 mm, 120 turns, 24 m high, η = 0.75.",req:"(a) Power. (b) Flow. (c) Power.",assume:"In (b) the same shape.",eq:"h<sub>f</sub> = 4f′LV²/(2gD)<br>Q₂/Q₁ = (N₂/N₁)(D₂/D₁)³<br>Q = ALN/60",
+rows:[["<b>(a) Speed</b>","0.048/(π × 0.15²/4)","2.72 m/s"],["<b>(a) Loss</b>","4 × 0.01 × 120 × 2.716²/(2 × 9.81 × 0.15)","12.0 m"],["<b>(a) Power</b>","9.81 × 0.048 × (24 + 12.0)/0.75","22.6 kW"],["<b>(b)</b>","0.025 × (2800/1400) × (0.25/0.4)³","0.0122 m³/s"],["<b>(c) Flow</b>","π × 0.2²/4 × 0.3 × 120/60","0.0189 m³/s"],["<b>(c) Power</b>","9.81 × 0.0189 × 24/0.75","5.9 kW"]],
+answer:"22.6 kW, 12.2 litres a second, 5.9 kW.",meaning:"In (a) half as much again goes into friction. A wider pipe would pay for itself.",mistakes:"In (a) people calculate the power for 24 m only. The pump must also push against the friction."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Check NPSH at the lowest river level and highest water temperature; foot valves and priming arrangements; standby pumps in parallel; non-return valves with surge protection (10.6).</p>
-<p><span class="tag acad">Academic simplification</span>Quadratic pump and system curves; real curves come from the maker's tests. Reciprocating pumps and air vessels have thin PW coverage; the standard results above are from the textbook derivation (recorded in QA).</p></div>`,
+<p><span class="tag rec">Good practice</span>Check the NPSH for the lowest river and the warmest water. Give the pump a valve at its foot, so that it stays full. Have a second pump ready. And think of the water hammer (chapter 10.6).</p>
+<p><span class="tag acad">Academic simplification</span>We take both curves as parabolas. The real curve of a pump comes from its maker.</p></div>`,
 code:[],
 stops:`Water does not "bite"; collapsing vapour bubbles produce micro-jets and shock pressures that fatigue and pit the metal.`,
 practice:[
@@ -87,7 +100,7 @@ practice:[
 {level:"pre",q:"Priming of a centrifugal pump is needed because:",o:["It cannot develop enough head with air","Water is too heavy","The motor is weak","It prevents slip"],a:0,w:"Head ∝ density."},
 {level:"pre",q:"Negative slip in a reciprocating pump occurs when:",o:["Valves leak","Actual discharge exceeds theoretical","Speed is low","Air vessels are absent"],a:1,w:"Long suction, high speed."},
 {level:"main",ar:true,q:"Assertion (A): Air vessels reduce the work done against friction in reciprocating pumps. Reason (R): They make the flow in the pipes beyond them nearly uniform.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Friction ∝ V² averaged."}],
-remember:["H_e = V_w2 u_2/g; η_o = ρ g Q H_m/P.","N_s = N√Q/H^3/4.","NPSH_a = (p_atm − p_v)/ρg − h_s − h_fs.","Series: heads add; parallel: flows add.","Reciprocating: Q = ALN/60; air vessels save 84.8 % (single) friction work."],
+remember:["Height given to the water: V_w2 u_2/g. Overall efficiency ρ g Q H_m/P.", "N_s = N √Q/H^(3/4). Flow goes with N, height with N², power with N³.", "NPSH = (p_atm − p_v)/(ρ g) − h_s − h_fs. It must be more than the pump needs.", "It works where the curves of pump and pipe cross. One after the other: heights add. Side by side: flows add.", "Piston: Q = A L N/60. An air chamber saves 84.8 % or 39.2 % of the friction work."],
 formulas:[["Euler head","H_e = V_w2 u_2/g"],["Pump specific speed","N_s = N√Q/H^3/4"],["NPSH available","(p_atm − p_v)/ρg − h_s − h_fs"],["Reciprocating discharge","Q = ALN/60"]],
 sources:["PW; Hydraulic Machines; Hydraulic Pumps (class notes); Pumps DPP Q2, Q3, Q7 (typed keys)","Numbers in qa/act10_checks.py"]
 });
@@ -105,19 +118,24 @@ talk:[
 ["v","Exactly. Let's size it."]],
 feeling:`<p>Hydropower turns the river's head and flow into electricity: P = ηρgQH. The scheme's value depends on how much flow is reliably available (firm power), how the town's demand varies over the day (load curve), and how much water can be held to match the two (pondage, storage). Surge tanks protect penstocks; tailraces return the water.</p>`,
 voice:{who:"The stream speaks",text:`<p>I am strong for four months and thin for eight. They built for my strength and forgot my thinness. Give me a pond to hold my nights for your evenings, and I will light your lamps all year.</p>`},
-theory:`<h4>Classification and components</h4>
-<p>By head (low &lt; 30 m, medium 30–300 m, high &gt; 300 m: Kaplan, Francis, Pelton), by load (base, peak), by storage (run-of-river, with pondage, storage, pumped storage). Components: dam or weir, intake with trash rack, conveyance (canal, tunnel), forebay or surge tank, penstock, powerhouse, draft tube, tailrace.</p>
-<h4>Power and factors</h4>
-<div class="eq">P = ηρgQH<br>load factor = average load/peak load<br>capacity (plant) factor = average output/installed capacity<br>utilisation factor = peak load/installed capacity</div>
-<p>Flow duration curve: flows plotted against the percentage of time they are equalled or exceeded; firm (primary) power from the flow available about 90–95 % of the time; secondary power from the rest.</p>
-<h4>Pondage and storage</h4>
-<p>Pondage holds water over a day or week to meet peaks from a steady river flow; storage carries water across seasons (11.6, mass curve).</p>
-<p class="trap"><b>Exam traps.</b> Load factor uses peak load, capacity factor uses installed capacity. Pumped storage consumes more energy than it returns but sells peak energy.</p>`,
+theory:`<p>This part is for looking things up. The lesson above explains the words with one small plant.</p>
+<h4>Power</h4>
+<div class="eq">P = ηρgQH<br>load factor = average need/highest need<br>capacity factor = average output/installed power<br>utilisation factor = highest need/installed power</div>
+<p>The firm power comes from the flow that's there on 90 to 95 % of all days ([[fdc]]). What's more is called secondary power.</p>
+<h4>Kinds of plants</h4>
+<ul class="plain"><li>By height: up to about 60 m low (Kaplan), to 300 m medium (Francis), above that high (Pelton). Some books draw the first line at 30 m.</li>
+<li>By water: what comes (run-of-river), a small pond for the day (pondage), a large lake for the dry season (storage), two ponds (pumped storage).</li>
+<li>By use: for the need that's always there (base load) or only for the peaks.</li></ul>
+<h4>The parts ([[plant1013]])</h4>
+<p>Dam or weir, grating, channel or tunnel, a small tank at the edge (forebay or surge tank), the steep pipe (penstock), power house, draft tube, channel back.</p>
+<p class="trap"><b>Where people slip in the exam.</b> The load factor is divided by the highest need, the capacity factor by what's installed. And two ponds give back less than they took. They pay because they give it at the right time.</p>`,
 solved:[
-{t:"Sizing the stream scheme",level:"main",given:"Firm flow 20 m³/s at 50 m net head, η 0.85. Town load: 10 MW for 6 evening hours, 4 MW for the other 18 hours. Installed capacity 12 MW.",req:"Firm power; average load; load, capacity and utilisation factors; pondage.",assume:"River flow steady through the day.",eq:"P = ηρgQH",rows:[["Firm power","0.85 × 9.81 × 20 × 50","8.34 MW"],["Average load","(10 × 6 + 4 × 18)/24","5.5 MW (≤ 8.34: the river suffices on average)"],["Load factor","5.5/10","0.55"],["Capacity factor","5.5/12","0.46"],["Utilisation factor","10/12","0.83"],["Evening shortfall below the firm 8.34 MW","(10 − 8.34) × 6","10 MWh of stored water"],["Night surplus to refill it","(8.34 − 4) × 18","78 MWh available ✓"],["If the river gave only the average 5.5 MW","(10 − 5.5) × 6","27 MWh"]],answer:"The stream's firm power covers the average load. To meet the 10 MW evening peak, a pond must hold the 6-hour shortfall above the firm 8.34 MW, about 10 MWh of water, easily refilled from the night's surplus. (A river that gave only the average 5.5 MW would need 27 MWh.)",meaning:"In head and flow: 10 MWh at 50 m and 85 % is about 0.86 × 10⁵ m³ of pondage (27 MWh would need 2.3 × 10⁵ m³).",mistakes:"Dividing by installed capacity for the load factor."}],
+{t:"The plant on the stream",level:"main",given:"20 m³/s on 95 % of the days, 50 m, η = 0.85. The town needs 10 MW for 6 hours in the evening and 4 MW for 18 hours. 12 MW are installed.",req:"Firm power, average, the three factors, and how much the pond must store.",assume:"The stream flows evenly over the day.",eq:"P = ηρgQH",
+rows:[["<b>Firm power</b>","0.85 × 9.81 × 20 × 50/1000","8.34 MW"],["<b>Average need</b>","(10 × 6 + 4 × 18)/24","5.5 MW, less than 8.34 ✓"],["<b>Load factor</b>","5.5/10","0.55"],["<b>Capacity factor</b>","5.5/12","0.46"],["<b>Utilisation factor</b>","10/12","0.83"],["<b>Missing in the evening</b> ([[pondage]])","(10 − 8.34) × 6","10 MWh"],["<b>Left over in the other hours</b>","(8.34 − 4) × 18","78 MWh ✓"],["<b>As water</b>","10 000 × 3600/(0.85 × 9.81 × 50)","86 000 m³"]],
+answer:"8.34 MW are sure. Factors 0.55, 0.46 and 0.83. The pond must hold 10 MWh, 86 000 m³.",meaning:"Over the whole day there's more than enough water. Only the evening needs the pond.",mistakes:"People compare 10 MW with 8.34 and say that the stream is too small. The pond moves the water from the night to the evening."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Size small hydro from a long flow record (flow duration curve); provide desilting and trash racks; environmental flow below the intake.</p>
-<p><span class="tag acad">Academic simplification</span>Constant efficiency and head; both vary with flow and reservoir level.</p></div>`,
+<p><span class="tag rec">Good practice</span>Choose the size from many years of measured flow. Keep sand and branches out. And leave some water in the stream for the fish and the people below.</p>
+<p><span class="tag acad">Academic simplification</span>We take height and efficiency as fixed. Both change with the flow and with the level of the lake.</p></div>`,
 code:[],
 stops:`The stream does not "hold its nights"; a pond stores a volume that the turbines draw faster than the inflow during the peak and refill below it at night.`,
 practice:[
@@ -127,7 +145,7 @@ practice:[
 {level:"pre",q:"A surge tank is placed:",o:["At the tailrace","Near the powerhouse end of the tunnel, before the penstock","On the dam crest","In the draft tube"],a:1,w:"Protects the tunnel."},
 {level:"pre",q:"Pumped storage plants are used mainly for:",o:["Base load","Peak load","Irrigation","Flood control"],a:1,w:"Buy cheap off-peak, sell peak."},
 {level:"main",ar:true,q:"Assertion (A): Run-of-river plants without pondage cannot follow a varying daily load. Reason (R): Their output at any moment is limited by the river's flow at that moment.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Pondage adds flexibility."}],
-remember:["P = ηρgQH.","Load factor avg/peak; capacity factor avg/installed; utilisation peak/installed.","Firm power: flow at ~90–95 % exceedance.","Pondage: daily; storage: seasonal.","Low/medium/high head: Kaplan/Francis/Pelton."],
+remember:["P = η ρ g Q H.", "Load factor: average/highest need. Capacity factor: average/installed. Utilisation: highest need/installed.", "Firm power: the flow that's there on 90 to 95 % of the days.", "A pond moves water within a day, a lake from season to season.", "Low, medium, high head: Kaplan, Francis, Pelton."],
 formulas:[["Hydropower","P = ηρgQH"],["Load factor","avg/peak"],["Capacity factor","avg/installed"]],
 relief:"The rising main has an air vessel and a slow-closing valve; the pump stands on a lowered platform; water reaches the upper lanes again; the canal is cleared and the jump stays on its apron; the mill's wheel turns. At dusk the lamps come on along the ghat, and a girl fills her pot at a tap on the hill and carries it home without looking back.",
 blessing:"Varuṇa, lord of the waters: what flows by its law nourishes.",
