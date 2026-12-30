@@ -2714,6 +2714,12 @@ n_h = stiffness of the soil: growing with depth
 H = fall of the hammer, mm
 C = extra movement for the lost energy, mm
 
+## 7.3$@A pile for the water tower
+F = safety: the load at which the pile gives way, divided by the safe load
+
+## 7.3$@How long must the pile be
+F = safety: the load at which the pile gives way, divided by the safe load
+
 ## 7.3~
 s = spacing of the piles
 d = diameter of a pile
