@@ -143,7 +143,7 @@ new MutationObserver(()=>{const m=$("mixed");if(!m||!m.children.length)return;co
 /* ---------- search ---------- */
 const norm=t=>t.normalize("NFD").replace(/[\u0300-\u036f_]/g,"").normalize("NFKC").toLowerCase();
 let IDX=null;
-function index(){if(IDX)return IDX;IDX=[];const strip=h=>h.replace(/<\/(?:p|li|td|th|tr|h\d|div|caption)>|<br>/g,"\n").replace(/<su[bp]>|<\/su[bp]>/g,"").replace(/<[^>]+>/g," ").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&");
+function index(){if(IDX)return IDX;IDX=[];const strip=h=>h.replace(/\[\[([\w-]+)\]\]/g,(m,x)=>figs()[x]?figs()[x].n:"").replace(/<\/(?:p|li|td|th|tr|h\d|div|caption)>|<br>/g,"\n").replace(/<su[bp]>|<\/su[bp]>/g,"").replace(/<[^>]+>/g," ").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&");
  for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),E=[],add=(w,h)=>strip(h||"").split("\n").forEach(t=>{t=t.replace(/\s+/g," ").trim();if(t.length>1)E.push([w,t,norm(t)])});
   add(100,q.t);add(60,q.short);add(30,q.sub);(N.lessons[k]||[]).forEach(([w,t,c])=>{if(w==="h")add(40,t);else if(w==="g")add(12,c);else if("svdnbt".includes(w))add(w==="b"?10:6,w==="s"?c:t)});(q.formulas||[]).forEach(f=>add(14,f[0]+": "+f[1]));add(5,q.theory);(q.solved||[]).forEach(s=>add(8,s.t));IDX.push({k,a:+a,q:i+1,t:q.t,s:q.short||"",E})});return IDX}
 function find(v){const W=norm(v).split(/\s+/).filter(Boolean);if(!W.length||norm(v).trim().length<2)return null;
@@ -184,7 +184,7 @@ ${ready?recap(n,data):""}
 
 /* ---------- question page ---------- */
 const credit=P=>`Photo: <a href="${P.page}">${P.title}</a>, ${P.author}, ${P.licUrl?`<a href="${P.licUrl}">${P.lic}</a>`:P.lic}, via Wikimedia Commons.`;
-const photo=(k,cap)=>{const P=window.NAGAR_PHOTOS&&NAGAR_PHOTOS[k];return P?`<figure class="lfig lpic"><img src="${P.src}" alt="${esc(P.shows)}" loading="lazy"><figcaption>${cap||P.shows} <span class="cr">${credit(P)}</span></figcaption></figure>`:""};
+const photo=(k,cap,lb,key)=>{const P=window.NAGAR_PHOTOS&&NAGAR_PHOTOS[k];return P?`<figure class="lfig lpic" data-key="${key||""}"><img src="${P.src}" alt="${esc(P.shows)}" loading="lazy"><figcaption>${lb||""}${cap||P.shows} <span class="cr">${credit(P)}</span></figcaption></figure>`:""};
 const part=(h,body)=>body?`<div class="part"><h3>${h}</h3>${body}</div>`:"";
 const LVL={basic:"Basic",pre:"ESE Prelims",main:"ESE Mains",hard:"ESE Prelims, harder"};
 const lvl=l=>l?`<span class="lvl lvl-${l}">${LVL[l]||l}</span>`:"";
@@ -200,6 +200,16 @@ function solvedHTML(list,k){return list.map((s,i)=>{
 <p class="ans"><b>Answer.</b> ${s.answer}</p>${s.meaning?`<p><b>What it means.</b> ${s.meaning}</p>`:""}${s.mistakes?`<p class="trap"><b>Common mistakes.</b> ${s.mistakes}</p>`:""}</div>`;}).join("")}
 function derivHTML(list){return list.map(d=>`<details class="deriv"${d.open?" open":""}><summary>${N.nice("",d.t)}</summary>${d.pre?`<p>${d.pre}</p>`:""}<ol>${d.steps.map(x=>`<li>${x}</li>`).join("")}</ol>${d.res?`<div class="eq">${N.nice("",d.res)}</div>`:""}${d.check?`<p class="small">Dimensional check: ${d.check}</p>`:""}</details>`).join("")}
 const KIND={mandatory:"Code requires",advisory:"Code permits / recommends",summary:"Companion summary, not code text",unavailable:"Code text not available on disk"};
+/* Drawings, interactives and videos have numbers. In the texts [[key]] becomes a link such as "Figure 8.6.2" */
+const REFS=true;
+let FREG=null;
+function figs(){if(FREG)return FREG;FREG={};const key=new Map(Object.entries(window.FIG||{}).map(([k,v])=>[v,k]));
+ for(const k in N.lessons){const c={};N.lessons[k].forEach(([w,t])=>{const T={g:"Figure",p:"Figure",s:"Interactive",y:"Video"}[w];if(!T)return;c[T]=(c[T]||0)+1;const id=w==="g"?key.get(t):t;if(id&&!FREG[id])FREG[id]={k,n:`${T} ${k}.${c[T]}`}})}return FREG}
+const figRefs=(h,here)=>h.replace(/\[\[([\w-]+)\]\]/g,(m,id)=>{const f=figs()[id];if(!f){console.error("no drawing",id);return ""}return `<a class="fref" href="#act${f.k.replace(".","-q")}" data-fig="${id}">${f.n}</a>`});
+N.figMiss=()=>{const o=[],all=JSON.stringify([N.lessons,N.acts]);for(const m of all.matchAll(/\[\[([\w-]+)\]\]/g))if(!figs()[m[1]])o.push(m[1]);return o};
+let goFig="",backY=null;
+function toFig(id){const e=view().querySelector(`[data-key="${id}"]`);if(!e)return;const d=e.closest("details");if(d)d.open=true;e.scrollIntoView({block:"start"});scrollBy(0,-90);e.classList.add("found");setTimeout(()=>e.classList.remove("found"),2200)}
+document.addEventListener("click",e=>{const a=e.target.closest(".fref");if(!a)return;if(a.getAttribute("href")!==location.hash){goFig=a.dataset.fig;return}e.preventDefault();backY=scrollY;toFig(a.dataset.fig);let b=$("figback");if(!b){b=document.createElement("button");b.id="figback";b.type="button";b.className="btn";b.textContent="Back to the text";document.body.append(b);b.onclick=()=>{if(backY!=null)scrollTo(0,backY);b.hidden=true}}b.hidden=false});
 function qPage(n,qi){
  const data=N.acts[n];if(!data||!data.qs[qi-1])return actPage(n);
  setNav("act");
@@ -210,18 +220,19 @@ function qPage(n,qi){
  const walk=Q.walk?`<figure class="walk${PH?" hasphoto":PL?" plain":DD?" hasdia":""}">${PL?"":`<div class="wfig">`}${PH?`<img src="${PH.src}" alt="${esc(PH.shows)}" loading="lazy">`:DD?DG.svg(DD.svg):PL?"":(window.SKETCH?SKETCH(Q.walk.sk):"")}${PL?"":"</div>"}<figcaption><span class="wk">On the walk: ${Q.walk.place}</span><span>${Q.walk.sees}</span>${Q.walk.why&&Q.walk.why.length?`<span class="whyt">Why it failed: ${Q.walk.why.map(w=>`<b>${WHYL[w]||w}</b>`).join(" ")}</span>`:""}${PH?`<span class="pnote"><b>Real example:</b> ${PH.shows} ${credit(PH)}</span>`:DD?`<span class="pnote"><b>Diagram:</b> ${DD.cap}</span>`:PL?"":`<span class="pnote">Drawing for now; a photograph of a real failure of this kind will replace it.</span>`}</figcaption></figure>`:"";
  const ending=(Q.relief||Q.blessing)?`<div class="ending">${Q.relief?`<p><span class="tag rel">Relief</span>${Q.relief}</p>`:""}${Q.blessing?`<p><span class="tag bless">Blessing</span>${Q.blessing}</p>`:""}</div>`:"";
  /* a YouTube video is loaded only after a click; inside claude.ai, where players are blocked, there is only the link */
- const video=(id,cap)=>`<figure class="yt" data-yt="${id}"><div class="ytbox">${/claude|anthropic/.test(location.hostname+document.referrer)&&!/github\.io$/.test(location.hostname)?"":`<button type="button" class="btn">Play the video here</button>`}<a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Open it on YouTube</a></div>${cap?`<figcaption>${cap}</figcaption>`:""}</figure>`;
+ const video=(id,cap,key)=>`<figure class="yt" data-yt="${id}" data-key="${key||""}"><div class="ytbox">${/claude|anthropic/.test(location.hostname+document.referrer)&&!/github\.io$/.test(location.hostname)?"":`<button type="button" class="btn">Play the video here</button>`}<a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Open it on YouTube</a></div>${cap?`<figcaption>${cap}</figcaption>`:""}</figure>`;
  /* n narration, d and v speakers, b formula, h heading, g figure; a speaker's name is not repeated while they keep talking */
- const script=list=>{let last="";return list.map(([w,t,cap])=>{if(w==="b")return `<div class="board">${t.includes("\n")?t.split("\n").map(x=>`<span class="bl">${x}</span>`).join("\n"):t}</div>`;if(w==="t"){last="";return `<div class="tbl ltab">${t}</div>`}if(w==="g")return `<figure class="lfig">${t}${cap?`<figcaption>${cap}</figcaption>`:""}</figure>`;if(w==="p")return photo(t,cap);if(w==="s")return `<div class="sim wide" data-sim="${t}"></div>${cap?`<p class="small simnote">${cap}</p>`:""}`;if(w==="y")return video(t,cap);if(w==="h"||w==="n"){last="";return w==="h"?`<h4>${t}</h4>`:`<p class="line n">${t}</p>`}
+ const cnt={},label=(w,t)=>{const T={g:"Figure",p:"Figure",s:"Interactive",y:"Video"}[w];if(!REFS||!N.inLesson)return["",""];cnt[T]=(cnt[T]||0)+1;return[`<b class="fnum">${T} ${n}.${qi}.${cnt[T]}</b> `,w==="g"?(Object.keys(window.FIG).find(k=>FIG[k]===t)||""):t]};
+ const script=list=>{let last="";return list.map(([w,t,cap])=>{if(w==="b")return `<div class="board">${t.includes("\n")?t.split("\n").map(x=>`<span class="bl">${x}</span>`).join("\n"):t}</div>`;if(w==="t"){last="";return `<div class="tbl ltab">${t}</div>`}const [lb,key]="gpsy".includes(w)?label(w,t):["",""],cp=cap?lb+cap:lb;if(w==="g")return `<figure class="lfig" data-key="${key}">${t}${cp?`<figcaption>${cp}</figcaption>`:""}</figure>`;if(w==="p")return photo(t,cap,lb,key);if(w==="s")return `<div data-key="${key}"><div class="sim wide" data-sim="${t}"></div>${cp?`<p class="small simnote">${cp}</p>`:""}</div>`;if(w==="y")return video(t,cp,key);if(w==="h"||w==="n"){last="";return w==="h"?`<h4>${t}</h4>`:`<p class="line n">${t}</p>`}
   const same=last===w;last=w;return `<p class="line"><span class="who${w==="v"?" k":""}"${w==="v"?' title="Bhagavān Viśvakarmā"':""}>${same?"":WHO[w]}</span><span>${t}</span></p>`}).join("")};
  const talk=script(Q.talk);
  const LL=N.lessons[n+"."+qi];
- const lesson=LL?`<div class="lesson">${script(LL)}</div>`:"";
+ N.inLesson=true;const lesson=LL?`<div class="lesson">${script(LL)}</div>`:"";N.inLesson=false;
  const voice=Q.voice?`<figure class="voice"><figcaption>${Q.voice.who}</figcaption><blockquote>${Q.voice.text}</blockquote></figure>`:"";
  const code=Q.code&&Q.code.length?Q.code.map(c=>`<div class="clause"><cite>${c.cite}${c.kind?` (<span class="kind">${KIND[c.kind]||c.kind}</span>)`:""}</cite>${c.text}</div>`).join("")+(Q.codeNote?`<p>${Q.codeNote}</p>`:""):"";
  const sim=Q.sim?`<div class="sim" data-sim="${Q.sim.name}"></div>${Q.sim.cap?`<p class="small">${Q.sim.cap}</p>`:""}`:"";
  const prev=qi>1?data.qs[qi-2]:null,next=data.qs[qi]||null;
- view().innerHTML=`<div class="shell qpage"><div class="row"><div class="margin"><dl class="meta">
+ view().innerHTML=figRefs(`<div class="shell qpage"><div class="row"><div class="margin"><dl class="meta">
 <div><dt>${n===16?"Finale":"Act "+n}: ${A.t}</dt><dd>Question ${qi} of ${data.qs.length}</dd></div>
 ${Q.builds?`<div><dt>Builds on</dt><dd>${N.refs(Q.builds,n+qi/100)}</dd></div>`:""}
 ${Q.leads?`<div><dt>Leads to</dt><dd>${N.refs(Q.leads)}</dd></div>`:""}
@@ -250,7 +261,7 @@ ${part("In the town",ending+devAt(`Act ${n}.${qi}:`))}
 ${part("Sources",Q.sources&&`<ul class="srcs">${Q.sources.map(r=>`<li>${r}</li>`).join("")}</ul>`)}
 <div class="done-row"><button class="btn" type="button" id="donebtn" aria-pressed="${!!d[k]}">${d[k]?"Understood ✓":"Mark as understood"}</button><span class="small">Select any words to highlight them or add a note. Everything you save is on <a href="#marks">My notes</a>.</span></div>
 <nav class="pager" aria-label="Questions">${prev?`<a href="#act${n}-q${qi-1}"><small>Previous</small><span>${prev.t}</span></a>`:""}${next?`<a class="nx" href="#act${n}-q${qi+1}"><small>Next</small><span>${next.t}</span></a>`:ACTS[n]?`<a class="nx" href="#act${n+1}"><small>Next: ${actName(n+1)}</small><span>${ACTS[n].t}</span></a>`:`<a class="nx" href="#act${n}"><small>End of the notes</small><span>Back to the ${actName(n)}</span></a>`}</nav>
-</article></div></div>`;
+</article></div></div>`);
  view().querySelectorAll("[data-sim]").forEach(el=>{const f=N.sims[el.dataset.sim];if(f)f(el)});
  /* the headings of this page */
  {const u=view().querySelector(".onpage ul"),art=$("note");[...art.querySelectorAll(":scope>.part>h3,.lesson h4")].forEach(h=>{const li=document.createElement("li"),b=document.createElement("button");b.type="button";b.textContent=h.textContent;if(h.tagName==="H4")li.className="sub";b.onclick=()=>{h.scrollIntoView({block:"start"});scrollBy(0,-80);h.tabIndex=-1;h.focus({preventScroll:true})};li.append(b);u.append(li)})}
@@ -290,7 +301,7 @@ ${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}"
 /* ---------- router ---------- */
 function route(){const h=location.hash.slice(1),m=/^act(\d+)(?:-q(\d+))?$/.exec(h),c=/^class(?:(\d+)-q(\d+))?$/.exec(h);
  if(m&&m[2])qPage(+m[1],+m[2]);else if(m)actPage(+m[1]||1);else if(h==="sheet")sheetPage();else if(h==="search")searchPage();else if(c||h==="past"){setNav(c?"class":"past");const f=c?N.clsPage:N.pastPage;if(f)f(ACTS.map(a=>a.t),c&&c[1]&&c[1]+"."+c[2]);else view().innerHTML=`<div class="shell" style="padding-block:var(--s7)"><p>A part of the notes did not load. Reload the page to see the questions.</p></div>`}else if(h==="marks")marksPage();else home();
- const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" | ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.subsLive(view());/* real fractions: only in the local copy until the style is approved */if(location.hostname==="localhost")N.stack(view());N.notes.page();toGoal()}
+ const t=view().querySelector("h1");document.title=(t&&h&&h!=="city"?t.textContent+" | ":"")+"Tripura notes";const nt=$("note");N.explain(nt,nt&&nt.dataset.k);N.subsLive(view());if(REFS)N.stack(view());N.notes.page();toGoal();if(goFig){const g=goFig;goFig="";toFig(g)}}
 N.boot=()=>{if(LS.get("nagar-noacc",false))document.documentElement.classList.add("noacc");addEventListener("hashchange",route);route();
  const tb=$("theme");const th=LS.get("nagar-theme",null);if(th)document.documentElement.dataset.theme=th;
  tb.addEventListener("click",()=>{const cur=document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),nx=cur==="dark"?"light":"dark";document.documentElement.dataset.theme=nx;LS.set("nagar-theme",nx)});};

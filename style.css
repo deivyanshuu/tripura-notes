@@ -539,3 +539,8 @@ footer{padding-bottom:calc(var(--s7) + 56px)}
 .sres{padding:var(--s4) 0;border-top:1px solid var(--rule)}.sres h3{margin:0;font-size:19px}.sres ul{list-style:none;margin:var(--s2) 0 0;padding:0}.sres li{margin-top:6px}.sres li a{color:var(--ink2);text-decoration:none;overflow-wrap:anywhere}.sres li a:hover{color:var(--ink);text-decoration:underline}.sres mark{background:none;color:var(--red);font-weight:500}
 .found{outline:2px solid var(--red);outline-offset:4px}
 @media print{.onpage,.mixed,#mixbtn{display:none}}
+
+/* numbers of drawings and links to them */
+.fnum{font-weight:600;color:var(--ink2)}.fref{white-space:nowrap}
+#figback{position:fixed;left:16px;bottom:16px;z-index:40}
+@media print{#figback{display:none}}
