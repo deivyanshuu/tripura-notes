@@ -2126,7 +2126,7 @@ R = push of each support, kN
 ## 6.2&
 ! a
 
-## 6.2$@The bazaar canopy
+## 6.2$@The canopy in the bazaar
 ! A B C
 RC = push of the roller at C
 L_AB = length from A to B
@@ -2193,7 +2193,7 @@ T = torque
 k = shape factor for shear
 R = an extra reaction that statics alone can't find
 
-## 6.3$@Maxwell–Betti
+## 6.3$@Change the places
 ! A
 a = distance of the load from the left support, m
 
@@ -2304,6 +2304,11 @@ MOA | MOB | MOC = moment that each member takes at the joint O
 
 ## 6.5&
 k = stiffness of a member at the joint
+θ = how far a joint turns, radians
+
+## 6.5$@Three members at one joint
+M = moment that a member takes, kN·m
+k = stiffness of a member at the joint
 
 ## 6.5~
 A | B = the two ends of the member
@@ -2336,6 +2341,7 @@ f₁₁ | f₂₂ | f₃₃ | f₂₃ | f₃₂ = flexibilities: movement at the
 k₁₁ | k₂₂ | k₃₃ | k₂₃ | k₃₂ = stiffnesses: force at the first number for a movement 1 at the second
 R_B | R_C = reactions
 AE = stiffness of the member along its length
+k = stiffness matrix of one member: the forces at its ends for movements of 1
 
 ## 6.6$
 ΣFEM = sum of the fixed-end moments at a joint
@@ -2401,7 +2407,7 @@ e = distance from the load to the resultant
 ILD = influence line diagram
 ! Müller
 
-## 6.7$@Absolute maximum
+## 6.7$@The worst place
 M = bending moment under the 100 kN axle
 x = distance of the load from the first axle
 
@@ -2502,6 +2508,9 @@ k₁ | k₂ = stiffness of the two storeys
 
 ## 6.9$@The mill floor
 f = rhythm of the machine, Hz
+
+## 6.9$@The two rhythms of the new school
+! N
 
 ## 6.9@ω = √(k/m) @@ k = 3EI/L³ @@ 32 kg on 12 kN/m @@ x = x_m sin
 ω = natural frequency: how fast it swings by itself, rad/s

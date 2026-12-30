@@ -199,7 +199,7 @@ const UNITS=[
  /\b(?:and|he)\/(?=or|she)/g,/\bN\/(?=A\b)/g,/(?<!\p{L})[²³m]*m[²³]\/(?=(?:s|h|day|year)(?!\p{L}))/gu,/(?<!\p{L})N\/(?=(?:mm|cm)[²³]?(?!\p{L}))/gu,/%\/(?=°|\d)/g,/(?<=\bN|θ E|Face L|\bE\s?S|\bL\s?S)\/(?=(?:S|W|R|EF|LF)\b)/g,/(?<=[ ≤]\d\s?d)\/(?=(?:300|450)\b)/g,/(?<=\/(?:kg|m|L|day|person|head)[²³]?)\/(?=\p{L})/gu];
 const el=(c,...k)=>{const e=document.createElement("span");e.className=c;e.append(...k);return e};
 function run(nodes){/* one line of a formula: the inline nodes between two breaks */
- const flat0=nodes.map(n=>n.textContent).join("");if(!/[/√∛]/.test(flat0))return false;
+ const flat0=nodes.map(n=>n.textContent).join("");if(!/[/√∛]|\[[^\]]+;/.test(flat0))return false;
  const A=[];nodes.forEach(n=>{if(n.nodeType===3)for(const c of n.data)A.push({c,n:null});else if(n.nodeType===1)A.push({c:"",n,t:n.textContent,post:/^SU[BP]$/.test(n.tagName),sym:n.matches(".sy,.vx,i")})});
  A.forEach(a=>{if(a.n&&!a.post&&/[/√∛]/.test(a.t)&&!a.n.matches("svg,button,a"))run([...a.n.childNodes])});
  let flat="";A.forEach(a=>{a.p=flat.length;flat+=a.n?(a.n.tagName==="SUP"?(/^[23]$/.test(a.t)?"²":"^"+a.t):a.t):a.c});
@@ -266,6 +266,15 @@ function fractions(L){
  return L}
 const tall=l=>l.some(x=>x.fr||x.rt||x.br&&tall(x.k));
 const glue=(f,e)=>{/* ln[ … ] stays together at the end of a line */const w=el("nb");let t="";const l=f.lastChild;if(l&&l.nodeType===3){const m=l.data.match(/[\p{L}₀-₉]+$/u);if(m){t=m[0];l.data=l.data.slice(0,-t.length)}}if(!t)return f.append(e);w.append(t,e);f.append(w)};
+/* [a b; c d] is a matrix: rows end with ; and cells with , or a space */
+const matrix=k=>{const cut=(l,c)=>{const o=[[]];l.forEach(x=>x.c===c?o.push([]):o.at(-1).push(x));return o};
+ const trim=l=>{let a=0,b=l.length;while(a<b&&l[a].c===" ")a++;while(b>a&&l[b-1].c===" ")b--;return l.slice(a,b)};
+ const rows=cut(k,";").map(trim);if(rows.length<2)return null;const comma=rows.every(r=>r.some(x=>x.c===","));
+ const cells=rows.map(r=>cut(r,comma?",":" ").map(trim).filter(c=>c.length));const n=cells[0].length;
+ return n>1&&cells.every(r=>r.length===n)?{cells,n,sep:comma?", ":" "}:null};
+function drawMatrix(m,x){const g=el("mxg");g.style.gridTemplateColumns=`repeat(${m.n},auto)`;
+ m.cells.forEach((r,i)=>r.forEach((c,j)=>{const e=el("mxc",draw(c));if(j<m.n-1)e.append(el("hp",m.sep));else if(i<m.cells.length-1)e.append(el("hp","; "));g.append(e)}));
+ return el("tb mx",el("hp",x.o),el("bi bsl"),el("in",g),el("bi bsr"),el("hp",x.e))}
 function draw(L,top){
  if(top)L=fractions(L);
  const f=document.createDocumentFragment();let t="";const put=()=>{if(t){f.append(t);t=""}};
@@ -273,6 +282,7 @@ function draw(L,top){
  for(let i=0;i<L.length;i++){const x=L[i];
   if(x.fr){put();f.append(el("fr",el("nu",bare(x.num)),el("hp","/"),el("de",bare(x.den))))}
   else if(x.rt){put();const r=el("rt"+(x.rt==="∛"?" cu":""),el("hp",x.rt+x.o),el("ov",draw(x.k)));if(x.e)r.append(el("hp",x.e));f.append(r)}
+  else if(x.br&&x.o==="["&&x.k.some(y=>y.c===";")&&matrix(x.k)){put();f.append(drawMatrix(matrix(x.k),x))}
   else if(x.br){const p=L[i-1],q=L[i+1];
    if(!tall(x.k)){t+=x.o;put();f.append(draw(x.k));t+=x.e;continue}
    put();if(x.k.length===1&&x.k[0].fr&&!isPost(q)&&!(p&&(isCh(p)||isPost(p)||p.br&&!p.lone))){x.lone=1;f.append(el("hp",x.o),draw(x.k),el("hp",x.e));continue}
@@ -288,5 +298,5 @@ function chain(e){
  N.forEach((x,i)=>{if(x.nodeType===3){let s=x.data,o=0;for(const m of s.matchAll(/ (?==)/g)){const b=since+s.slice(o,m.index);if(n>0&&b.replace(/\s/g,"").length>11&&!/[,;:]|\p{L}{4,}/u.test(b))cut.push([x,m.index+1]);n++;since="";o=m.index+2}const c=s.slice(o);if(/[,;:]/.test(c)){n=0}since+=c}else since+=x.textContent});
  cut.reverse().forEach(([x,i])=>{const b=x.splitText(i),w=el("fstep");let k=b;while(k){const nx=k.nextSibling;if(k.classList&&k.classList.contains("fstep"))break;w.append(k);k=nx}x.after(w)})}
 const WHERE=".lesson .board,.part .eq:not([data-own]),.deriv li,.deriv>p,td.f,dd.f,.remember li";
-N.stackWhere=WHERE;N.stack=root=>{if(!root)return;root.querySelectorAll(WHERE).forEach(e=>{if(e.dataset.fr)return;e.dataset.fr=1;const before=e.textContent;lines(e);(e.matches(".board")&&e.querySelector(".bl")?[...e.querySelectorAll(".bl")]:e.matches(".board,.eq,td.f,dd.f")?[e,...e.querySelectorAll(":scope>div")]:[]).forEach(chain);if(e.textContent!==before)console.error("fraction.js changed the text:",before,"→",e.textContent)})};
+N.stackWhere=WHERE;N.stack=root=>{if(!root)return;root.querySelectorAll(WHERE).forEach(e=>{if(e.dataset.fr)return;e.dataset.fr=1;const before=e.textContent;lines(e);(e.matches(".board")&&e.querySelector(".bl")?[...e.querySelectorAll(".bl")]:e.matches(".board,.eq,td.f,dd.f")?[e,...e.querySelectorAll(":scope>div")]:[]).forEach(chain);if(e.textContent.replace(/\s/g,"")!==before.replace(/\s/g,""))console.error("fraction.js changed the text:",before,"→",e.textContent)})};
 })();
