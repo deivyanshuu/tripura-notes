@@ -801,6 +801,10 @@ D = size of the grain
 μ = viscosity of water
 γ_d,max = largest dry unit weight in the laboratory
 
+## 3.1$@The jar of pond clay
+V_v = volume of the spaces
+V_s = volume of the grains
+
 ## 3.1@from a wet cake
 W₁ = weight of the wet cake
 
@@ -843,6 +847,7 @@ G = first letter of the group: gravel
 L = low liquid limit
 I = medium liquid limit
 H = high liquid limit
+! U
 
 ## 3.3
 OMC = optimum moisture content: the water content that gives the densest packing
@@ -955,6 +960,7 @@ D₈₅ = size that 85 % of the grains are finer than
 α₂ = angle after the border
 k₁ = permeability before the border
 k₂ = permeability after the border
+l = length of the last box, m
 
 ## 3.5$
 γ_sat = unit weight of the soil full of water
@@ -971,7 +977,7 @@ x′ = distance in the redrawn net
 l = length of the last square
 d = level distance that belongs to the base parabola of the dam
 
-## 3.5$@Upward flow in a sand
+## 3.5$@Water that comes up through sand
 q = flow, mL/s
 
 ## 3.5~
@@ -1061,11 +1067,13 @@ B = width of the footing, m
 ! D
 t₅₀ = time for half of the settlement
 ! Δlog
+! Go
 
 ## 3.7&
 σ′ = effective stress
 log = logarithm to base 10
 ! Δlog
+! Up
 
 ## 3.7~
 σ′ = effective stress, kPa
@@ -1115,6 +1123,9 @@ c_u = undrained cohesion
 ## 3.8&
 ! CU
 
+## 3.8$@How deep can the trench be
+z = depth of the cracks at the top, m
+
 ## 3.8@A = A₀ (1 @@ 15 cm², 25 %
 A = area of the sample now
 
@@ -1145,6 +1156,8 @@ a = distance between two rods, m
 V = voltage between the inner rods
 I = current through the outer rods
 # 100 = makes it a percentage
+N₁ = number of blows, corrected for the depth
+σ′ = stress between the grains at the depth of the test, kN/m²
 
 ## 3.9$
 OD = outer diameter
@@ -1154,6 +1167,8 @@ ID = inner diameter
 D = diameter of the pile
 Δσ = stress added by the building
 σ = stress
+N_1 = number of blows, corrected for the depth
+σ′ = stress between the grains at the depth of the test, kN/m²
 
 ## 3.10
 FSI = free swell index
@@ -1174,6 +1189,14 @@ s = distance between the drains
 ## 3.10&
 w_L = liquid limit
 PI = plasticity index
+s = distance between the drains, m
+
+## 3.10$@Pressing the clay
+S = settlement at a given time, mm
+t = time, years
+T_v = time factor
+d = longest way of the water, m
+c_v = coefficient of consolidation, m² a year
 
 ## 4.1$
 W₁ = dry weight

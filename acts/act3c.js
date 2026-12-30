@@ -12,30 +12,40 @@ talk:[
 ["v","Every cohesive soil, yes, and you can calculate it from its strength. That is what shear strength is for: it decides how steep a slope can be, how hard a wall is pushed, and how much a footing can carry."]],
 feeling:`<p>Soil fails by sliding, not by crushing. Along any plane, the soil resists with friction (which grows with the effective normal stress pressing the grains together) and, in clays, cohesion (a grip that does not depend on pressure). Mohr–Coulomb puts both in one line: τ = c′ + σ′ tan φ′. A soil fails when any plane in it reaches that line.</p>`,
 voice:{who:"The trench wall speaks",text:`<p>My grip held my own weight to four metres. They kept digging. At five I could not hold myself any longer, and I slid along a curve, the way all soil gives way: not crushed, but sheared.</p>`},
-theory:`<h4>Mohr–Coulomb</h4>
-<div class="eq">τ<sub>f</sub> = c′ + σ′ tan φ′<br>σ′₁ = σ′₃ tan²(45° + φ′/2) + 2c′ tan(45° + φ′/2)<br>failure plane at 45° + φ′/2 to the major principal plane</div>
+theory:`<p>This part is for looking things up. The lesson above explains the tests.</p>
+<h4>Strength of soil (Mohr and Coulomb)</h4>
+<div class="eq">τ = c′ + σ′ tan φ′<br>σ′₁ = σ′₃ tan²(45° + φ′/2) + 2c′ tan(45° + φ′/2)</div>
+<p>It breaks on a plane at 45° + φ′/2 to the plane on which σ₁ presses. [[mohr]] shows why.</p>
 <h4>Tests</h4>
-<ul class="plain"><li><b>Direct shear</b>: forced failure plane; easy for sands; drainage not controlled.</li>
-<li><b>Triaxial</b>: UU (undrained throughout; φ<sub>u</sub> = 0 for saturated clay, gives c<sub>u</sub>), CU (consolidated, then sheared undrained; pore pressure measured gives c′, φ′), CD (drained; slow; gives c′, φ′ directly).</li>
-<li><b>Unconfined compression</b> (σ₃ = 0): q<sub>u</sub> = 2c<sub>u</sub> for saturated clays.</li>
-<li><b>Vane shear</b>: in-situ c<sub>u</sub> of soft clays. Sensitivity = undisturbed/remoulded strength.</li>
-<li>Skempton's pore pressure parameters: Δu = B[Δσ₃ + A(Δσ₁ − Δσ₃)]; B ≈ 1 for saturated soil; A<sub>f</sub> positive for NC clays, can be negative for heavily OC clays.</li></ul>
-<h4>Sands</h4>
-<p>Dense sands dilate when sheared (peak strength, then fall to critical state); loose sands contract. Under undrained cyclic loading (earthquakes) loose saturated sands build up pore pressure until σ′ → 0: <b>liquefaction</b>.</p>
-<h4>Unsupported vertical cut in clay (φ = 0)</h4>
-<p>Depth of tension cracks z<sub>c</sub> = 2c/γ; critical height of a vertical cut H<sub>c</sub> = 4c/γ (Rankine-based; 3.85c/γ by Culmann's planar analysis).</p>
-<p class="trap"><b>Exam traps.</b> The failure plane makes 45° + φ/2 with the major principal plane (not with σ₁'s direction). In UU tests on saturated clay all Mohr circles have the same diameter. q<sub>u</sub> = 2c<sub>u</sub>, not c<sub>u</sub>.</p>`,
+<ul class="plain"><li><b>Shear box:</b> quick, for sand. The plane is given, and you can't control the water.</li>
+<li><b>Triaxial test:</b> UU gives c<sub>u</sub> with φ<sub>u</sub> = 0. CU with the water pressure measured gives c′ and φ′. CD gives them directly but takes days.</li>
+<li><b>Unconfined compression:</b> q<sub>u</sub> = 2c<sub>u</sub>.</li>
+<li><b>Vane:</b> c<sub>u</sub> of soft clay in the ground. Undisturbed strength/kneaded strength is the sensitivity.</li>
+<li>Rise of the water pressure (Skempton): Δu = B[Δσ₃ + A(Δσ₁ − Δσ₃)]. B is 1 if the soil is full of water. A is about 1 in normally consolidated clay and can be below 0 in strongly overconsolidated clay.</li></ul>
+<h4>Sand</h4>
+<p>Dense sand gets larger while it's sheared, has a peak and then loses some strength. Loose sand gets smaller ([[shear38]]). If it's full of water and shaken, the water pressure rises until σ′ is zero: liquefaction.</p>
+<h4>A trench in clay without support</h4>
+<p>It cracks at the top down to 2c<sub>u</sub>/γ and stands to 4c<sub>u</sub>/γ in theory. Culmann gets 3.85c<sub>u</sub>/γ.</p>
+<p class="trap"><b>Where people slip in the exam.</b> The plane of failure is measured from the plane of σ₁, not from its direction. In UU tests all circles have the same size. And q<sub>u</sub> is twice c<sub>u</sub>.</p>`,
 deriv:[{t:"Principal stress relation at failure",open:true,steps:["Mohr circle centre p = (σ₁ + σ₃)/2, radius q = (σ₁ − σ₃)/2, tangent to τ = c + σ tan φ.","Geometry: q = p sin φ + c cos φ.","Rearrange: σ₁(1 − sin φ) = σ₃(1 + sin φ) + 2c cos φ, and (1 + sin φ)/(1 − sin φ) = tan²(45° + φ/2)."],res:"σ_1 = σ_3 tan²(45 + φ/2) + 2c tan(45 + φ/2)"}],
 sim:{name:"mcoul",title:"load the sample to failure",cap:"A triaxial test: set the cell pressure and the soil's c and φ; the Mohr circle grows with the deviator stress until it touches the failure line. The readouts give the failure deviator stress and the angle of the failure plane."},
 solved:[
-{t:"Friction angle from a triaxial test (PW practice sheet)",level:"basic",given:"Sand: cell pressure 380 kPa, deviator at failure 570 kPa, pore pressure 100 kPa.",req:"φ′.",assume:"c′ = 0.",eq:"sin φ′ = (σ′₁ − σ′₃)/(σ′₁ + σ′₃)",rows:[["σ′₃","380 − 100","280 kPa"],["σ′₁","380 + 570 − 100 = 950 − 100","850 kPa"],["sin φ′","(850 − 280)/(850 + 280) = 570/1130","0.504"],["φ′","sin⁻¹ 0.504","30.3°"]],answer:"30.29° (PW key).",meaning:"Effective stresses, not total, decide the friction.",mistakes:"Forgetting to subtract the pore pressure."},
-{t:"Strength at a new cell pressure (PW practice sheet)",level:"pre",given:"Dry sand, drained: at σ₃ = 2 kg/cm², failure at a deviator of 4.38 kg/cm².",req:"Deviator at failure for σ₃ = 3 kg/cm² (in kPa).",assume:"c = 0; 1 kg/cm² = 98.1 kPa.",eq:"σ₁/σ₃ = tan²(45 + φ/2) constant",rows:[["Ratio","(2 + 4.38)/2 = 6.38/2","3.19"],["σ₁ at σ₃ = 3","3.19 × 3","9.57 kg/cm²"],["Deviator","(9.57 − 3) × 98.1 = 6.57 × 98.1, 1 kg/cm² = 98.1 kPa","644.5 kPa"]],answer:"644.5 kPa (PW key 644.52).",meaning:"For a cohesionless soil, strength is proportional to confinement.",mistakes:"Adding the same deviator."},
-{t:"Strength at a point after excess pore pressure (PW practice sheet)",level:"main",given:"σ<sub>v</sub> = 300 kPa, σ<sub>h</sub> = 170 kPa (principal); static u = 30 kPa, excess at failure 94.5 kPa; c′ = 0, φ′ = 36°.",req:"Shear strength on the failure plane.",assume:"Failure at these stresses.",eq:"τ<sub>f</sub> = ½(σ′₁ − σ′₃) cos φ′",rows:[["u","30 + 94.5","124.5 kPa"],["σ′₁, σ′₃","300 − 124.5; 170 − 124.5","175.5; 45.5 kPa"],["τ<sub>f</sub>","½(175.5 − 45.5) cos 36° = 65 cos 36°","52.59 kPa"]],answer:"52.59 kPa (PW key).",meaning:"The shear stress on the failure plane is less than the maximum shear stress (65 kPa).",mistakes:"Reporting (σ′₁ − σ′₃)/2."},
-{t:"How deep can the trench stand?",level:"basic",given:"Saturated clay, c<sub>u</sub> = 20 kPa, γ = 18 kN/m³.",req:"Tension crack depth and the critical height of an unsupported vertical cut.",assume:"φ<sub>u</sub> = 0; Rankine.",eq:"z<sub>c</sub> = 2c/γ<br>H<sub>c</sub> = 4c/γ",rows:[["z<sub>c</sub>","2 × 20/18","2.2 m"],["H<sub>c</sub>","4 × 20/18","4.4 m"]],answer:"About 4.4 m: it stood at 4 m and failed at 5 m.",meaning:"No factor of safety at all near 4.4 m; any trench deeper than about 1.5 m with people in it should be shored or battered back.",mistakes:"Using q<sub>u</sub> in place of c<sub>u</sub>."}],
+{t:"The friction angle of our sand",level:"basic",given:"Triaxial test: 380 kN/m² around the sample, 570 more on top at failure, 100 in the water.",req:"φ′.",assume:"Sand, so c′ = 0.",eq:"sin φ′ = (σ′₁ − σ′₃)/(σ′₁ + σ′₃)",
+rows:[["<b>Around it,</b> without the water","380 − 100","280 kN/m²"],["<b>From the top,</b> without the water","380 + 570 − 100","850 kN/m²"],["<b>From the circle</b> ([[mohr]])","(850 − 280)/(850 + 280)","0.504"],["<b>Angle</b>","sin⁻¹ 0.504","30.3°"]],
+answer:"φ′ = 30.3°.",meaning:"Radius divided by the distance of the centre: that's the sine you see in the drawing.",mistakes:"People leave the 100 in. With total stresses the angle would come out as 25.4°."},
+{t:"The same sand, pressed harder",level:"pre",given:"Dry sand breaks at σ₃ = 200 with 438 kN/m² more on top.",req:"The extra push at σ₃ = 300 kN/m².",assume:"c = 0, so σ₁/σ₃ stays the same.",eq:"σ₁/σ₃ = tan²(45° + φ/2)",
+rows:[["<b>Ratio at failure</b>","(200 + 438)/200","3.19"],["<b>σ₁</b> at 300","3.19 × 300","957 kN/m²"],["<b>Extra push</b>","957 − 300","657 kN/m²"]],
+answer:"657 kN/m².",meaning:"Sand is as strong as you press it together. One and a half times the pressure gives one and a half times the strength.",mistakes:"People keep the 438. That's only true for clay in a UU test."},
+{t:"Strength at a point where water is trapped",level:"main",given:"From above 300, from the side 170 kN/m². The water has 30 at rest and 94.5 more at failure. c′ = 0, φ′ = 36°.",req:"The shear stress on the plane where it breaks.",assume:"Both stresses are principal stresses.",eq:"τ = ½(σ′₁ − σ′₃) cos φ′",
+rows:[["<b>Pressure of the water</b>","30 + 94.5","124.5 kN/m²"],["<b>For the grains</b>","300 − 124.5; 170 − 124.5","175.5 and 45.5 kN/m²"],["<b>Shear stress</b> on the plane of failure","½ × (175.5 − 45.5) × cos 36°","52.6 kN/m²"]],
+answer:"52.6 kN/m².",meaning:"The largest shear stress is 65, at the top of the circle. But it breaks where the line touches the circle, a little lower.",mistakes:"People give the 65. On that plane the pressure is larger too, so it holds."},
+{t:"How deep can the trench be?",level:"basic",given:"Clay full of water, c<sub>u</sub> = 20 kN/m², 18 kN/m³.",req:"The depth of the cracks and the depth at which it falls.",assume:"Dug quickly, φ<sub>u</sub> = 0.",eq:"z = 2c<sub>u</sub>/γ<br>H<sub>c</sub> = 4c<sub>u</sub>/γ",
+rows:[["<b>Cracks</b>","2 × 20/18","2.2 m"],["<b>It falls at</b>","4 × 20/18","4.4 m"]],
+answer:"2.2 m and 4.4 m.",meaning:"The trench stood at 4 m and fell at 5. At 4.4 m there's no safety at all. Whoever works in a trench deeper than about 1.5 m needs supports.",mistakes:"People put q<sub>u</sub> in for c<sub>u</sub>. Then the depth comes out twice as large, and somebody may die."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Excavations are shored, benched or battered; workers never enter an unsupported trench deeper than the safety rules allow (labour safety, Act 14).</p>
-<p><span class="tag rec">Good practice</span>Use undrained (c<sub>u</sub>) strength for short-term stability of saturated clays and drained (c′, φ′) strength for the long term.</p>
-<p><span class="tag acad">Academic simplification</span>Mohr–Coulomb is a straight-line envelope; real envelopes curve at high stress, and peak and residual strengths differ.</p></div>`,
+<p><span class="tag rec">Good practice</span>Hold the sides of a trench with struts, or cut them back to steps or a slope. Nobody goes into a deep trench without supports (Act 14).</p>
+<p><span class="tag rec">Good practice</span>For the first weeks of a building on clay calculate with c<sub>u</sub>, for the long run with c′ and φ′.</p>
+<p><span class="tag acad">Academic simplification</span>We draw the limit as a straight line. At high pressure it bends a little. And after the peak the soil has less strength than before.</p></div>`,
 code:[],codeNote:`IS 2720 shear test procedures are not on disk.`,
 stops:`The wall did not "hold its weight" by effort; its cohesion is a material constant. "Sheared, not crushed" is exact: soil failure is a shear failure along a surface.`,
 practice:[
@@ -45,7 +55,7 @@ practice:[
 {level:"pre",q:"In a UU test on a saturated clay, Mohr circles at different cell pressures:",o:["Grow with cell pressure","Have equal diameters","Shrink with cell pressure","Coincide"],a:1,w:"Undrained: added cell pressure goes into pore pressure."},
 {level:"pre",q:"Liquefaction is most likely in:",o:["Dense dry gravel","Loose saturated fine sand","Stiff clay","Dense sand above the water table"],a:1,w:"Contractive, saturated, low permeability for rapid drainage."},
 {level:"main",ar:true,q:"Assertion (A): Dense sands show a peak strength followed by a drop. Reason (R): Dense sands dilate during shear, and the interlocking is lost at large strain.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Peak then critical-state strength."}],
-remember:["τ_f = c′ + σ′ tan φ′; σ_1 = σ_3 tan²(45 + φ/2) + 2c tan(45 + φ/2).","Failure plane at 45° + φ/2 to the major principal plane.","UU (φ_u = 0), CU (with u), CD (drained); q_u = 2 c_u.","Δu = B[Δ σ_3 + A(Δ σ_1 − Δ σ_3)].","Vertical cut: z_c = 2c/γ, H_c = 4c/γ."],
+remember:["τ = c′ + σ′ tan φ′, and σ_1 = σ_3 tan²(45° + φ/2) + 2c tan(45° + φ/2).", "It breaks at 45° + φ/2 to the plane of σ_1.", "UU: φ_u = 0. CU: measure the water pressure. CD: slowly, with the water let out. q_u = 2 c_u.", "Δu = B[Δσ_3 + A(Δσ_1 − Δσ_3)].", "A trench in clay cracks to 2 c_u/γ and falls at 4 c_u/γ.", "Loose, wet sand that's shaken turns liquid."],
 formulas:[["Mohr–Coulomb","τ = c′ + σ′ tan φ′"],["Principal stresses at failure","σ_1 = σ_3 tan²(45 + φ/2) + 2c tan(45 + φ/2)"],["Unconfined","q_u = 2 c_u"],["Skempton","Δu = B[Δ σ_3 + A(Δ σ_1 − Δ σ_3)]"],["Critical cut","H_c = 4c/γ"]],
 sources:["PW; Geotechnical Engineering; Shear Strength 01–04 (class notes); DPP 01 Q7, Q8, Q17–Q19 with typed key","Numbers in qa/act3_checks.py"]
 });
@@ -63,28 +73,35 @@ talk:[
 ["v","The code tells you. Deep enough that the building's stress has faded to a tenth of what the soil already carries. And at each borehole, samples, tests, and a log that anyone can read after you."]],
 feeling:`<p>Soil exploration is listening before speaking: finding out what lies below, layer by layer, before deciding what to put on top. A borehole is a small window; enough of them, deep enough, in the right places, give a picture of the ground. Every number in a foundation design should trace back to a test in that picture.</p>`,
 voice:{who:"The hospital's file speaks",text:`<p>I hold the drawings, the bills and the signatures. I do not hold a single measurement of the ground. Whoever opens me next will find a guess where knowledge should be.</p>`},
-theory:`<h4>Planning (IS 1892:2021)</h4>
-<ul class="plain"><li><b>Location</b> (Table 2): at least one borehole or trial pit at the centre for a lightly loaded one- or two-storey building; for about 0.4 hectare, one at each corner and one at the centre; for larger sites or buildings over 50 m, a grid at not more than 50 m (minimum two); taller than 50 m, at least three per building; linear works, 50 m to 500 m spacing.</li>
-<li><b>Depth</b> (cl. 5.6.3): to where the stress increase from the foundation is less than 10 % of the in-situ stress; for shallow footings 2 to 3 times the width of the largest footing below founding level; rafts 1 to 2 times the raft width; piles at least 5 m or 5 pile diameters below the pile tip.</li></ul>
-<h4>Methods</h4>
-<p>Trial pits (shallow, visual); auger boring; shell and auger; rotary boring; percussion drilling (IS 1892:2021 deleted wash boring and mud-rotary boring from its list). Core drilling in rock (core recovery, RQD).</p>
-<h4>Sampling</h4>
-<div class="eq">Area ratio A<sub>r</sub> = (D<sub>w</sub>² − D<sub>c</sub>²)/D<sub>c</sub>² × 100<br>inside clearance (D<sub>s</sub> − D<sub>c</sub>)/D<sub>c</sub><br>outside clearance (D<sub>w</sub> − D<sub>t</sub>)/D<sub>t</sub></div>
-<p>IS 1892 advises an area ratio "not greater than about 20 percent for stiff formations; for soft sensitive clays an area ratio of 10 percent or less should be preferred". Thin-walled (Shelby) tubes for undisturbed samples; split spoon (SPT) for disturbed samples.</p>
-<h4>In-situ tests</h4>
-<ul class="plain"><li><b>SPT</b>: blows for the last 300 mm of 450 mm penetration with a 63.5 kg hammer falling 750 mm. Corrections (as in PW): overburden (for sands), and dilatancy for saturated fine sands with N &gt; 15: N′ = 15 + (N − 15)/2.</li>
-<li>Static cone (CPT, CPTu with pore pressure), dynamic cone, vane shear, pressuremeter, dilatometer, plate load test (Act 7.2).</li>
-<li>Geophysical: seismic refraction, electrical resistivity, MASW and others: quick, approximate, to be confirmed by boreholes.</li></ul>
-<p class="trap"><b>Exam traps.</b> Area ratio uses the cutting shoe's outer and inner diameters. Dilatancy correction applies only to saturated fine/silty sands with N &gt; 15. Geophysics does not replace boreholes.</p>`,
+theory:`<p>This part is for looking things up. The lesson above explains the methods.</p>
+<h4>How many holes, and how deep? (IS 1892:2021)</h4>
+<ul class="plain"><li>Small house: one hole or pit in the middle. Site of about 0.4 hectares: one at each corner and one in the middle. Larger: a grid of at most 50 m. Buildings higher than 50 m: at least three each. Roads: every 50 to 500 m.</li>
+<li>Go down until the building adds less than 10 % of the stress that's already there. For footings that's 2 to 3 widths below the base, for a raft 1 to 2 widths, for piles at least 5 m or 5 diameters below the tip.</li></ul>
+<h4>Making the hole</h4>
+<p>Pits, screws (augers), drilling with a turning bit, or a falling chisel. The edition of 2021 doesn't list wash boring any more. In rock you take cores.</p>
+<h4>Samples ([[samp39]])</h4>
+<div class="eq">A<sub>r</sub> = (D₂² − D₁²)/D₁²<br>C<sub>i</sub> = (D₃ − D₁)/D₁<br>C<sub>o</sub> = (D₂ − D₄)/D₄</div>
+<p>D₁ and D₂ are the inner and outer diameters of the cutting edge, D₃ and D₄ those of the tube. IS 1892 wants an area ratio of at most about 20 % in stiff soil and at most 10 % in soft, sensitive clay.</p>
+<h4>Tests in the ground</h4>
+<ul class="plain"><li>SPT: hammer of 63.5 kg, fall of 750 mm, the blows for the last 300 of 450 mm ([[spt]]). Correct it for the depth. In fine sand under water with N above 15 also N′ = 15 + (N − 15)/2.</li>
+<li>Cones that are pushed or hammered in, the vane, the plate (chapter 7.2).</li>
+<li>Shock waves and electric current are quick and cover large areas ([[seis39]], [[rods39]]). A few holes must tell you what they mean.</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> The area ratio is divided by the inner diameter. The correction with 15 is only for fine, wet sand above 15 blows. Correct for the depth first, then for the water.</p>`,
 deriv:[],
 solved:[
-{t:"A good sampler? (PW practice sheet)",level:"basic",given:"Shelby tube: inner diameter 48 mm, outer 52 mm. A second sampler: cutting edge OD 100 mm, tube OD 90 mm.",req:"Area ratio of the first; outside clearance of the second.",assume:"—",eq:"A<sub>r</sub> = (D<sub>w</sub>² − D<sub>c</sub>²)/D<sub>c</sub>²<br>C<sub>o</sub> = (D<sub>w</sub> − D<sub>t</sub>)/D<sub>t</sub>",rows:[["A<sub>r</sub>","(52² − 48²)/48²","17.36 %"],["C<sub>o</sub>","(100 − 90)/90","11.11 %"]],answer:"17.36 % (acceptable for stiff soils, too high for soft sensitive clays by IS 1892); 11.11 % (PW keys).",meaning:"A thick-walled tube disturbs the sample it takes.",mistakes:"Dividing by the outer diameter."},
-{t:"Planning the investigation for the hospital",level:"pre",given:"Hospital block 45 m × 18 m, four storeys, on a site of about 0.3 ha; isolated footings expected up to 2.5 m wide at 1.5 m depth.",req:"Number, location and depth of boreholes.",assume:"IS 1892:2021 Table 2 and cl. 5.6.3.",eq:"depth of the holes = depth of the footing + 2B to 3B",rows:[["Building plan < 50 m, height < 50 m, site < 0.4 ha","Table 2 (ii): corners and centre","5 boreholes"],["Depth below founding","2 to 3 × 2.5 m","5 to 7.5 m"],["Below ground","1.5 + 7.5","about 9 m, deeper if the soft clay continues"]],answer:"Five boreholes (four corners and centre), each to about 9 m, extended until stiff strata or the 10 % stress criterion is met.",meaning:"Here the pond clay would have been found at the first borehole.",mistakes:"Stopping at the founding level."},
-{t:"Correcting an SPT value",level:"basic",given:"Saturated fine sand below the water table, observed N = 25.",req:"N after dilatancy correction.",assume:"PW's rule.",eq:"N′ = 15 + (N − 15)/2",rows:[["N′","15 + 10/2","20"]],answer:"20.",meaning:"Dense fine sands below water resist the hammer briefly through negative pore pressure: the raw count overstates their strength.",mistakes:"Applying the correction when N ≤ 15."}],
+{t:"Is this a good sampler?",level:"basic",given:"First tube: 48 mm inside, 52 outside. Second: cutting edge 100 mm outside, tube 90.",req:"The area ratio of the first and the outside clearance of the second.",assume:"The cutting edge decides.",eq:"A<sub>r</sub> = (D₂² − D₁²)/D₁²<br>C<sub>o</sub> = (D₂ − D₄)/D₄",
+rows:[["<b>Area ratio</b>","(52² − 48²)/48²","17.4 %"],["<b>Outside clearance</b>","(100 − 90)/90","11.1 %"]],
+answer:"17.4 % and 11.1 %.",meaning:"The first is good enough for stiff soil and too thick for soft clay. The second cuts a hole that's much too wide, 0 to 2 % would be right.",mistakes:"People divide by the outer diameter. You compare the steel with the soil that comes in."},
+{t:"Where to drill for the hospital",level:"pre",given:"A building of 45 × 18 m with four floors on 0.3 hectares. Footings up to 2.5 m wide, 1.5 m deep.",req:"Number, places and depth of the holes.",assume:"IS 1892, Table 2 and cl. 5.6.3.",eq:"depth = depth of the footing + 2B to 3B",
+rows:[["<b>Number</b>","site up to 0.4 hectares","4 corners and the middle: 5"],["<b>Depth below the footing</b>","2 × 2.5 to 3 × 2.5","5 to 7.5 m"],["<b>Depth below the ground</b>","1.5 + 7.5","9 m"]],
+answer:"Five holes, 9 m deep, and deeper if the soft clay goes on.",meaning:"The first hole would have shown the old pond.",mistakes:"People stop at 9 m although the bit is still in soft clay. The 9 m are the least. Never end in a bad layer."},
+{t:"Correcting the number of blows",level:"basic",given:"Fine sand under the water, N = 25, already corrected for the depth.",req:"The value to use.",assume:"N is above 15.",eq:"N′ = 15 + (N − 15)/2",
+rows:[["<b>Corrected</b>","15 + (25 − 15)/2","20"]],
+answer:"20.",meaning:"During the blow the water is sucked in and holds the grains. So the sand seems stronger than it is.",mistakes:"People also correct a value of 12. Below 15 nothing is changed."}],
 apply:`<div class="apply">
-<p><span class="tag mand">Code requires</span>IS 1892:2021 cl. 5.6.3.1: "the investigation shall be carried out to a minimum depth to which the increase in stress level due to the foundation load is lesser than 10 percent of the in-situ stress level."</p>
-<p><span class="tag rec">Code permits / recommends</span>IS 1892:2021 Table 2 (disposition of boreholes) and cl. 5.6.3.2 (depth guidelines); "Boreholes are preferred over trial pits."</p>
-<p><span class="tag rec">Good practice</span>The bore log records depth, strata description, groundwater level, sample types and depths, SPT N values and test results; it goes into the design file with the design calculations.</p></div>`,
+<p><span class="tag mand">Code requires</span>IS 1892, cl. 5.6.3.1: go at least so deep that the building adds less than 10 % of the stress that's already there.</p>
+<p><span class="tag rec">Code permits / recommends</span>Table 2 says where the holes should be, and cl. 5.6.3.2 how deep. Holes are better than pits, because they go deeper.</p>
+<p><span class="tag rec">Good practice</span>Write a log for each hole: depth and kind of every layer, the water with its date, the samples and the blows. Keep it with the calculations of the building.</p></div>`,
 code:[{cite:"IS 1892:2021, cl. 5.6.3.1 and 5.6.3.2 Depth of investigation (text on disk)",kind:"mandatory",text:`<p>"The depth of investigation shall be adequate enough to provide necessary data for estimating safe bearing capacity and settlement. In general, the investigation shall be carried out to a minimum depth to which the increase in stress level due to the foundation load is lesser than 10 percent of the in-situ stress level." "a) Shallow foundation (other than raft foundations) in soil — The depth of investigation shall be up to 2 to 3 times the estimated width of the largest foundation below the expected founding level."</p>`},
 {cite:"IS 1892:2021, Table 2 Disposition of borehole/trial pit (text on disk)",kind:"advisory",text:`<p>"i) For lightly loaded residential building (such as single/double storeyed building): At least one borehole/trial pit in the centre of the building. ii) For building(s) in a site covering an area of about 0.4 hectares: At least one borehole in each corner and one in the centre. … NOTE — Boreholes are preferred over trial pits."</p>`},
 {cite:"IS 1892:2021, Area ratio of samplers (text on disk)",kind:"advisory",text:`<p>"Its value should not be greater than about 20 percent for stiff formations; for soft sensitive clays an area ratio of 10 percent or less should be preferred."</p>`}],
@@ -95,8 +112,8 @@ practice:[
 {level:"pre",q:"The SPT dilatancy correction applies to:",o:["Dry sands","Saturated fine or silty sands with N > 15","Clays","All soils"],a:1,w:"N′ = 15 + (N − 15)/2."},
 {level:"pre",q:"As per IS 1892:2021, the depth of investigation for shallow (non-raft) footings is:",o:["Equal to the footing width","2 to 3 times the largest footing width below founding level","5 m always","Up to rock"],a:1,w:"cl. 5.6.3.2(a).",src:"IS 1892:2021 cl. 5.6.3.2"},
 {level:"main",ar:true,q:"Assertion (A): Geophysical methods cannot replace boreholes. Reason (R): They give only approximate stratification, which must be confirmed by direct investigation.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"IS 1892 cl. 5.1 says the same."}],
-remember:["IS 1892: depth to where Δσ < 10 % of in-situ σ; footings 2–3B, rafts 1–2B, piles ≥ 5 m or 5D below tip.","Boreholes: one at centre (small building); corners + centre (~0.4 ha); grid ≤ 50 m.","A_r = (D_w² − D_c²)/D_c²; ≤ 20 % stiff, ≤ 10 % soft sensitive clays.","SPT: 63.5 kg, 750 mm; dilatancy N′ = 15 + (N − 15)/2."],
-formulas:[["Area ratio","A_r = (D_w² − D_c²)/D_c²"],["Outside clearance","(D_w − D_t)/D_t"],["Dilatancy correction","N′ = 15 + (N − 15)/2"]],
+remember:["IS 1892: go down until the building adds less than 10 %. Footings 2 to 3 widths, rafts 1 to 2, piles 5 m or 5 diameters below the tip.", "Small house: one hole. About 0.4 hectares: four corners and the middle.", "Area ratio (D_2² − D_1²)/D_1²: at most 20 % in stiff soil, 10 % in soft clay.", "SPT: 63.5 kg, 750 mm, the last 300 mm count. Correct for the depth, then in fine wet sand N′ = 15 + (N − 15)/2."],
+formulas:[["Area ratio","A_r = (D_2² − D_1²)/D_1²"],["Outside clearance","C_o = (D_2 − D_4)/D_4"],["Correction for depth","N_1 = 0.77 N log(2000/σ′)"],["Correction for fine wet sand","N′ = 15 + (N − 15)/2"]],
 sources:["IS 1892:2021 (text on disk): cl. 5.1, 5.4, 5.6.2 (Table 2), 5.6.3, sampler clauses","PW; Geotechnical Engineering; Soil Exploration (in Soil Stabilisation notes); DPP Q16, Q17 with typed key","Numbers in qa/act3_checks.py"]
 });
 
@@ -113,27 +130,35 @@ talk:[
 ["v","We can, if we respect it: replace it near the surface, keep its moisture steady, or carry the building past it on piles. And where soil is too weak or too slow, we can improve it before we build. Let's see the tools."]],
 feeling:`<p>Not every ground has to be accepted as it is. Loose sands can be vibrated dense; soft clays can be preloaded so they finish settling before the building arrives; drains shorten the path for their water; lime and cement can turn a weak, plastic clay into a stiff layer. And expansive soils, which breathe with the seasons, can be lived with by keeping their moisture steady or reaching past them.</p>`,
 voice:{who:"The black soil under the clinic speaks",text:`<p>When I drink I grow, and nothing can stop me pushing. They poured a floor on me in the dry season and promised I would stay still. I did not break the floor out of spite. I only took back my water, and my size with it.</p>`},
-theory:`<h4>Stabilisation</h4>
-<ul class="plain"><li>Mechanical: blend soils for a good grading, then compact.</li><li>Lime: cation exchange and flocculation reduce plasticity and swell immediately; pozzolanic reactions add strength over time (typically 2–8 % lime for clays).</li><li>Cement: binds granular and low-plasticity soils. Bitumen: waterproofs and binds sands. Chemical and fly-ash stabilisation.</li></ul>
-<h4>Soft clays</h4>
-<ul class="plain"><li><b>Preloading</b> (surcharge) to consolidate the clay before construction; <b>vertical drains</b> (sand drains, prefabricated vertical drains) shorten the drainage path to the drain spacing, so radial consolidation finishes in months instead of years.</li><li>Stone columns: reinforce and drain soft clays; vibro-replacement.</li></ul>
-<h4>Loose sands</h4>
-<p>Vibroflotation, dynamic compaction (heavy weights dropped repeatedly), blasting; compaction piles.</p>
-<h4>Grouting</h4>
-<p>Cement, chemical or bentonite grouts injected to fill voids, reduce permeability or strengthen.</p>
-<h4>Geosynthetics</h4>
-<p>Geotextiles (separation, filtration, drainage), geogrids (reinforcement of slopes, walls, bases), geomembranes (containment: canal and landfill liners), geocells (confinement), geocomposites. The function, not the product, is chosen first.</p>
-<h4>Expansive soils</h4>
-<ul class="plain"><li>Identification: high w<sub>L</sub> and PI, high activity, free swell index FSI = (V<sub>d</sub> − V<sub>k</sub>)/V<sub>k</sub> × 100 (volume of 10 g dry soil in water vs in kerosene); swelling pressure test.</li>
-<li>Remedies: replace the top soil; cohesive non-swelling (CNS) layer; moisture barriers and wide aprons to keep moisture steady; lime stabilisation; <b>under-reamed piles</b> taking the load below the active zone (Act 7.3); grade beams kept clear of the ground.</li></ul>
-<p class="trap"><b>Exam traps.</b> Lime reduces plasticity (raises w<sub>P</sub>, lowers PI) and swell. Vertical drains speed consolidation; they do not reduce its amount. Geotextiles filter; geomembranes do not let water through.</p>`,
+theory:`<p>This part is for looking things up. The lesson above explains why each method works.</p>
+<h4>Changing the soil</h4>
+<ul class="plain"><li>Mix soils until the sizes fit, and roll them.</li>
+<li>Lime, 2 to 8 % for clay: the clay swells less at once and gets harder over months.</li>
+<li>Cement for sand and gravel. Bitumen keeps water out. Fly ash and other chemicals.</li></ul>
+<h4>Soft clay</h4>
+<ul class="plain"><li>Press it first with a heap of earth. Vertical drains make the way of the water short, so it takes months and not years. Each drain works for a circle of the diameter d<sub>e</sub> = 1.05s if the drains stand in triangles and 1.128s if in squares, with s for their distance.</li>
+<li>Stone columns carry a part of the load and work as drains.</li></ul>
+<h4>Loose sand</h4>
+<p>Shake it with a vibrating rod, drop heavy weights on it, or drive piles into it (chapter 3.3).</p>
+<h4>Filling holes</h4>
+<p>Press cement, bentonite or a chemical into the ground. It fills the spaces, stops water and makes the soil firmer.</p>
+<h4>Plastics in the soil</h4>
+<ul class="plain"><li>Geotextile, a cloth: keeps layers apart, filters and drains.</li><li>Geogrid, a net: holds soil together.</li><li>Geomembrane, a closed sheet: stops water.</li><li>Geocells, like a honeycomb: hold sand in place.</li></ul>
+<h4>Soil that swells</h4>
+<ul class="plain"><li>You recognise it by a high liquid limit, a high plasticity index, and a free swell index (V<sub>d</sub> − V<sub>k</sub>)/V<sub>k</sub> above 50 %. V<sub>d</sub> is the volume in water and V<sub>k</sub> the one in kerosene.</li>
+<li>Take it out, cover it with a clay that doesn't swell (CNS), keep its moisture even with a wide apron, mix in lime, or go below the active zone with under-reamed piles ([[underream]]).</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> Drains make the sinking faster, not smaller. A geotextile lets water through, a geomembrane doesn't. And lime raises the plastic limit, so the plasticity index falls.</p>`,
 deriv:[],
 solved:[
-{t:"Is the clinic soil expansive?",level:"basic",given:"10 g of oven-dried soil settles to 18 cm³ in water and 10 cm³ in kerosene.",req:"Free swell index.",assume:"Standard procedure.",eq:"FSI = (V<sub>d</sub> − V<sub>k</sub>)/V<sub>k</sub> × 100",rows:[["FSI","(18 − 10)/10 × 100","80 %"]],answer:"80 %: a highly expansive soil.",meaning:"Expect large swelling pressures under floors and shallow footings.",mistakes:"Swapping the two volumes."},
-{t:"Preloading the school's neighbour plot",level:"pre",given:"The school's clay (3.7) would settle 190 mm under a new two-storey block, 9 years to 90 %. A surcharge is placed to consolidate it first.",req:"Settlement to achieve before removing the surcharge; effect of drains at 1.5 m triangular spacing with 0.3 m diameter.",assume:"Surcharge equal to the final building load; triangular pattern d<sub>e</sub> = 1.05s.",eq:"S<sub>needed</sub> = U × S<sub>final</sub><br>n = d<sub>e</sub>/d<sub>w</sub>",rows:[["Settlement at U = 90 %","0.9 × 190","171 mm"],["Drain influence diameter","1.05 × 1.5","1.58 m"],["n","1.58/0.3","5.25"]],answer:"Monitor until about 171 mm has occurred; with drains the drainage path is about 0.8 m sideways instead of 4 m down, so the time falls from years to months (radial consolidation, Barron's theory).",meaning:"Drains change how fast, not how much.",mistakes:"Expecting drains to reduce the final settlement."}],
+{t:"Does the soil of the clinic swell?",level:"basic",given:"10 g of dry soil fill 18 cm³ in water and 10 cm³ in kerosene after a day.",req:"The free swell index.",assume:"The usual test.",eq:"FSI = (V<sub>d</sub> − V<sub>k</sub>)/V<sub>k</sub>",
+rows:[["<b>Index</b>","(18 − 10)/10","80 %"]],
+answer:"80 %. That's very high.",meaning:"Above 50 % you must expect that floors and light walls are lifted.",mistakes:"People divide by the volume in water. Kerosene shows the soil as it is, so it stands below the line."},
+{t:"Pressing the clay before the new wing is built",level:"pre",given:"The clay of chapter 3.7, 4 m thick, would sink 190 mm, with 90 % after 9 years. A heap of earth as heavy as the wing is put on it. Drains of 0.3 m stand 1.5 m apart in triangles.",req:"How far it must sink before the heap is taken away, and about how long that takes.",assume:"Water moves as easily sideways as upward.",eq:"S = U × final sinking<br>d<sub>e</sub> = 1.05s<br>t = T<sub>v</sub>d²/c<sub>v</sub>",
+rows:[["<b>Wait until it has sunk</b> by 90 %","0.9 × 190","171 mm"],["<b>Each drain works for a circle of</b>","1.05 × 1.5","1.58 m"],["<b>Longest way of the water</b> now","1.58/2","0.79 m instead of 4 m"],["<b>Time,</b> roughly","9 × (0.79/4)²","0.35 years, about 4 months"]],
+answer:"171 mm, after about 4 months instead of 9 years.",meaning:"You see the difference in the second part of [[improve]]. The exact time comes from Barron's theory for water that moves in circles.",mistakes:"People think that the clay sinks less with drains. It sinks just as far, only sooner."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>On black cotton soil: replace the top 0.5–1 m below floors with granular or CNS material, provide wide plinth aprons, avoid trees near walls, and found on under-reamed piles below the zone of seasonal moisture change.</p>
-<p><span class="tag acad">Academic simplification</span>Swelling depends on initial water content, density and confinement; one index does not predict heave.</p></div>`,
+<p><span class="tag rec">Good practice</span>On black cotton soil: take out the top 0.5 to 1 m below the floors and fill in sand or a clay that doesn't swell. Make a wide apron around the house, plant no trees beside it, and use piles with a bulb that reach below the active zone.</p>
+<p><span class="tag acad">Academic simplification</span>How far a soil really swells depends also on how wet and how dense it is and on what stands on it. One test alone can't tell you.</p></div>`,
 code:[],codeNote:`IS 2911 (Part 3, under-reamed piles) and IS 9451 (CNS layer) are not on disk; IS 2720 Part 40 (free swell) is not on disk.`,
 relief:"The school's east wing is underpinned and its doors close again; children walk back through the gate. The clinic's floor is relaid on a non-swelling cushion, and the first patients are seen.",
 blessing:"Bhūmi Devī, the earth: the ground accepts the load.",
@@ -145,7 +170,7 @@ practice:[
 {level:"pre",q:"The geosynthetic used mainly as an impermeable barrier is a:",o:["Geotextile","Geogrid","Geomembrane","Geocell"],a:2,w:"Containment function."},
 {level:"pre",q:"A suitable foundation for a light building on deep black cotton soil is:",o:["Raft on the surface","Under-reamed piles","Isolated footings at 0.5 m","Strip footing on the surface"],a:1,w:"They anchor below the active zone."},
 {level:"main",ar:true,q:"Assertion (A): Vibroflotation is effective in loose sands but not in clays. Reason (R): Vibration rearranges cohesionless grains but cannot quickly expel water from low-permeability clays.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Densification needs fast drainage."}],
-remember:["Lime: lowers PI and swell; cement and bitumen for granular soils.","Preload + vertical drains: faster consolidation, same amount.","Stone columns (clays), vibroflotation and dynamic compaction (sands).","Geotextile: separate/filter/drain; geogrid: reinforce; geomembrane: contain.","Expansive soils: FSI, CNS layer, moisture control, under-reamed piles."],
+remember:["Lime for clay: it swells less, and the plasticity index falls. Cement and bitumen for sand.", "Press soft clay first. Drains make it faster, not less.", "Clay: stone columns. Sand: shaking and falling weights.", "Geotextile keeps apart, filters and drains. Geogrid holds together. Geomembrane stops water.", "Free swell index above 50 %: danger. Use piles with a bulb below the active zone and a gap under the beams."],
 formulas:[["Free swell index","FSI = (V_d − V_k)/V_k × 100"],["Drain influence diameter","d_e = 1.05s (triangular), 1.128s (square)"]],
 sources:["PW; Geotechnical Engineering; Soil Stabilisation and Foundation in Expansive Soil (class notes; DPP with typed key)","Numbers in qa/act3_checks.py"]
 });
