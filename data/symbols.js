@@ -1310,6 +1310,15 @@ c_v = coefficient of consolidation, m² a year
 W₁ = dry weight
 W₂ = wet weight
 
+## 4.1$@Bricks for a path
+N = number of bricks
+A = area of the path, m²
+l | b = length and width of a brick, m
+j = joint, m
+
+## 4.1$@How much does the brick
+w = water absorption, %
+
 ## 4.2
 C₃S = tricalcium silicate
 C₂S = dicalcium silicate
@@ -1322,6 +1331,7 @@ Na₂O = sodium oxide, one of the two alkalis
 K₂O = potassium oxide, one of the two alkalis
 C₃S₂H₃ = the gel that makes cement strong (calcium silicate hydrate)
 Ca(OH)₂ = calcium hydroxide, slaked lime
+CaO | SiO₂ | Al₂O₃ | Fe₂O₃ | SO₃ = share of this oxide in the cement, %
 
 ## 4.2$
 CaO = lime in the clinker, %
@@ -1343,6 +1353,11 @@ FM_t = fineness modulus wanted for the mix
 
 ## 4.3&
 FM_target = fineness modulus that you want
+
+## 4.3$@How many boxes
+V = volume of the damp sand, m³
+V₀ = volume of the dry sand, m³
+b = bulking
 
 ## 4.4
 OPC = ordinary Portland cement
@@ -1380,6 +1395,12 @@ UPV = ultrasonic pulse velocity
 
 ## 4.4^
 A | B = two numbers from tests with your own cement
+# 5000 = from many tests, IS 456, cl. 6.2.3.1
+# 0.7 = from many tests, IS 456, cl. 6.2.2
+
+## 4.4$@Pulling, stiffness
+ε = strain by creep
+θσ = creep coefficient × stress, N/mm²
 
 ## 4.5
 f′_ck = target mean strength: the average to aim for
@@ -1406,6 +1427,12 @@ G_c = specific gravity of the cement
 ## 4.5&
 G_c = specific gravity of the cement
 
+## 4.5$@The mix for the hall
+V = room for sand and stone, m³
+
+## 4.5$@The same mix after rain
+S = weight of the sand, kg
+
 ## 4.5~
 μ = average strength of all cubes, N/mm²
 P = chance
@@ -1418,11 +1445,20 @@ CO₂ = carbon dioxide
 H₂O = water
 Ca(OH)₂ = calcium hydroxide, slaked lime
 
+## 4.6$@Bricks, cement and sand
+V = volume of the wall, m³
+v = volume of one brick, m³
+D = dry mortar, m³
+N = number of bricks
+
 ## 4.7
 MC = moisture content
 W = weight as received
 W_d = weight after oven drying
 FSP = fibre saturation point: cell walls full of water, cavities empty
+
+## 4.7^
+# 100 = turns the share into %
 
 ## 4.8
 d = diameter of the bar, mm
@@ -1442,6 +1478,11 @@ n = number of steps
 
 ## 4.8%
 ! C
+! Fe500D
+! D
+
+## 4.8$@Can the rusty bars
+m = weight of 1 m of bar, kg
 
 ## 4.8@l_c = σ_f d
 d = thickness of the fibre, mm
@@ -1467,6 +1508,9 @@ m = how much it depends on the speed
 K_c = fracture toughness
 Y = number for the shape, near 1
 R | R₀ | R₄₅ | R₉₀ = narrowing against thinning, at that angle to the rolling direction
+σ_y = yield stress, N/mm²
+σ₀ = yield stress with very large grains, N/mm²
+d = size of the grains, m
 
 ## 4.9%
 σ_y = yield stress
@@ -1474,6 +1518,11 @@ R | R₀ | R₄₅ | R₉₀ = narrowing against thinning, at that angle to the 
 k = a number of the metal
 d = size of the grains
 n = number of atoms in one cube
+
+## 4.9&
+σ_y = yield stress, N/mm²
+σ₀ = yield stress with very large grains, N/mm²
+d = size of the grains, m
 
 ## 4.10
 V = voltage; in the condenser, too

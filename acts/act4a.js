@@ -19,22 +19,27 @@ talk:[
 ["v","And the clay before it. Let's look at what a brick must pass."]],
 feeling:`<p>Bricks are burnt clay: alumina gives plasticity, silica (about half) gives shape and prevents shrinkage, a little lime and iron help fusion and colour; excess lime, alkalis and pyrites cause trouble. Burning to the right temperature vitrifies the clay. Tests check strength, water absorption and efflorescence. Stone is chosen by its strength, durability, appearance and workability.</p>`,
 voice:{who:"The under-burnt brick speaks",text:`<p>I left the fire before I was done. I drink the rain and give it back as salt on my face, and every season I lose a little of myself. Burn my brothers fully.</p>`},
-theory:`<h4>Stone</h4>
-<p>Geological (igneous, sedimentary, metamorphic), physical (stratified, unstratified, foliated) and chemical (siliceous, argillaceous, calcareous) classes. Quarrying (hand tools, wedging, blasting), dressing, seasoning. Tests: crushing strength, water absorption, hardness (Mohs), toughness (impact), attrition, crystallisation and acid tests. Uses: granite (strong, durable), basalt, sandstone, limestone, marble, slate, laterite.</p>
-<h4>Bricks (as in PW notes; IS 1077, 3495 not on disk)</h4>
-<ul class="plain"><li>Brick earth: alumina about 20–30 %, silica about 50–60 %, lime under about 10 %, iron oxide under about 7 %, magnesia under 1 %; harmful: excess lime (splitting), alkalis (efflorescence), pyrites, organic matter.</li>
-<li>Manufacture: preparation (unsoiling, digging, weathering, blending, tempering), moulding (hand, machine), drying, burning (clamps, intermittent and continuous kilns such as Hoffman's and Bull's trench).</li>
-<li>Standard modular size 190 × 90 × 90 mm (nominal 200 × 100 × 100 with mortar).</li>
-<li>Tests: compressive strength (first class at least about 10.5 N/mm² as taught), water absorption (first class under about 20 % by 24-hour immersion), efflorescence (nil to slight), dimensions, hardness and soundness (ring).</li>
-<li>Defects: efflorescence, bloating, black core, chuffs, lamination, cracks. Special bricks: fire bricks, fly-ash lime bricks, hollow and perforated bricks, engineering bricks.</li></ul>
+theory:`<p>This part is for looking things up. The lesson above shows how a brick is made.</p>
+<h4>Stone</h4>
+<p>Sorted by birth (igneous, sedimentary, metamorphic), by build (layered or not) and by what it's made of (silica, clay, lime). Cut it at the quarry while it's soft, dry it for 6 to 12 months, and lay it with its layers flat. Tests: crushing, water, hardness, toughness, rubbing, acid, frost. The table in the lesson has the limits.</p>
+<h4>Bricks</h4>
+<ul class="plain"><li>Earth: alumina 20 to 30 %, silica 50 to 60 %, lime below 10 %, iron oxide below 7 %, magnesia below 1 %. Bad: lumps of lime, salts, roots.</li>
+<li>Steps: dig, let it lie, mix, knead, mould, dry, burn at about 1000 °C ([[kiln41]]).</li>
+<li>Size 190 × 90 × 90 mm, with joints 200 × 100 × 100.</li>
+<li>First class: at least 10 N/mm² (IS 1077; some books say 10.5) and at most 20 % of water ([[brickabs]]).</li></ul>
 <h4>Ceramics</h4>
-<p>Earthenware, stoneware, porcelain; terracotta; glazed and vitrified tiles; refractories (acidic, basic, neutral).</p>
-<p class="trap"><b>Exam traps.</b> Efflorescence is due to soluble salts (alkalis), not to lime alone. Bull's trench kiln is continuous; clamps are intermittent.</p>`,
+<p>Earthenware, stoneware and porcelain, each burnt hotter than the one before. Terracotta, glazed tiles, and fire bricks: acid, basic or neutral.</p>
+<p class="trap"><b>Where people slip in the exam.</b> The white powder comes from salts, not from lime. Divide the water by the dry weight. A clamp goes out after each burning, Bull's trench and Hoffmann's kiln never do.</p>`,
 solved:[
-{t:"Bricks and their water",level:"main",given:"(a) A brick weighs 2.90 kg dry and 3.42 kg after 24-hour immersion. (b) Single-brick flat soling of 10 m² with 20 × 10 × 10 cm nominal bricks, 1.2 cm mortar all round, 1 % wastage.",req:"(a) Water absorption; (b) number of bricks.",assume:"(b) Each brick plus joint occupies 21.2 × 11.2 cm.",eq:"Absorption = (W<sub>2</sub> − W<sub>1</sub>)/W<sub>1</sub>",rows:[["(a)","(3.42 − 2.90)/2.90","17.9 %: within first class"],["(b) per brick","0.212 × 0.112","0.02374 m²"],["(b) number","10/0.02374 × 1.01","425 bricks (PW key)"]],answer:"17.9 %; 425 bricks.",meaning:"The row houses' bricks absorbed far more: water carried their salts out.",mistakes:"(a) dividing by the wet weight."}],
+{t:"How much does the brick drink?",level:"basic",given:"2.90 kg dry, 3.42 kg after a day in water.",req:"Water absorption, and its class.",assume:"Dried in an oven first.",eq:"w = (W₂ − W₁)/W₁ × 100",
+rows:[["<b>Water taken in</b>","3.42 − 2.90","0.52 kg"],["<b>Compared with the dry brick</b> ([[brickabs]])","0.52/2.90 × 100","17.9 %"]],
+answer:"17.9 %, below 20: first class.",meaning:"The bricks of the row houses drank much more. The water carried their salt to the face.",mistakes:"People divide by the wet weight and get 15 %. Then a bad brick may pass."},
+{t:"Bricks for a path",level:"pre",given:"10 m², bricks of 20 × 10 cm laid flat, joints of 1.2 cm, 1 % breaks.",req:"The number of bricks.",assume:"Each brick has a joint on all sides.",eq:"N = A/(l + j)(b + j)",
+rows:[["<b>Room for one,</b> with its joint ([[count41]])","(0.20 + 0.012) × (0.10 + 0.012)","0.02374 m²"],["<b>Number</b>","10/0.02374","421"],["<b>With the broken ones</b>","421 × 1.01","425"]],
+answer:"425 bricks.",meaning:"Without the joints you'd order 500.",mistakes:"People forget the joints, or count them twice."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Sample and test bricks from each lot (compressive strength, absorption, efflorescence); reject under-burnt and salty bricks; prefer fly-ash bricks where available; damp-proof course (10.1).</p>
-<p><span class="tag acad">Academic simplification</span>Limits quoted are as taught; IS 1077 classes govern purchases.</p></div>`,
+<p><span class="tag rec">Good practice</span>Take some bricks out of every load and test them: strength, water, salts. Send back the soft and the salty ones. And put a damp-proof course into every wall (chapter 10.1).</p>
+<p><span class="tag acad">Academic simplification</span>The limits here are those from the class. When you buy, IS 1077 counts.</p></div>`,
 code:[],
 stops:`The brick did not "leave the fire early" by choice; firing time and temperature decide vitrification, and under-fired clay stays porous and weak.`,
 practice:[
@@ -44,7 +49,7 @@ practice:[
 {level:"pre",q:"Excess lime in brick earth causes:",o:["Bloating","Bricks to melt and lose shape","Black core","Low weight"],a:1,w:"Fusion."},
 {level:"pre",q:"Marble is suited to:",o:["Foundations in water","Decorative flooring and facing","Road aggregate","Fire bricks"],a:1,w:"Appearance."},
 {level:"main",ar:true,q:"Assertion (A): Well-burnt bricks give a metallic ringing sound when struck together. Reason (R): Proper burning vitrifies the clay, making the brick dense and hard.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Field test."}],
-remember:["Brick earth: alumina 20–30 %, silica 50–60 %, lime < 10 %.","Modular 190 × 90 × 90 mm.","Tests: compressive strength, absorption (< 20 % first class), efflorescence.","Kilns: clamp (intermittent); Hoffman, Bull's trench (continuous).","Stone tests: crushing, absorption, hardness, toughness, attrition, acid, crystallisation."],
+remember:["Brick earth: alumina 20 to 30 %, silica 50 to 60 %, lime below 10 %.", "190 × 90 × 90 mm, with joints 200 × 100 × 100.", "First class: 10 N/mm², at most 20 % of water, no salts.", "Water = (wet − dry)/dry.", "Clamp goes out, Bull's trench and Hoffmann burn on.", "Stone: lay it as it lay in the ground."],
 formulas:[["Water absorption","(W_2 − W_1)/W_1 × 100"]],
 sources:["PW; BMC; Stone, Brick 01–03, Ceramics (class notes); Brick Masonry DPP Q1 (typed key)","Numbers in qa/act4_checks.py"]
 });
@@ -62,21 +67,24 @@ talk:[
 ["v","Until it meets water. Let's see what happens inside when it does."]],
 feeling:`<p>Portland cement is made by burning limestone and clay to clinker and grinding it with gypsum. Its four main compounds react with water at different speeds: C₃A first (flash set, held back by gypsum), C₃S next (early strength, much heat), C₂S slowly (later strength, little heat), C₄AF little. The products bind sand and stone into concrete.</p>`,
 voice:{who:"The lumpy bag speaks",text:`<p>I waited months on a wet floor, drinking the damp through my paper. I set alone, uselessly, in the dark. Store me dry, off the floor, first in, first out.</p>`},
-theory:`<h4>Lime</h4>
-<p>Quick lime (CaO), slaked (hydrated) lime Ca(OH)₂; fat lime (high calcium, hardens by carbonation), hydraulic lime (with clay, sets under water). Slaking is exothermic.</p>
+theory:`<p>This part is for looking things up. The lesson above explains what each part does.</p>
+<h4>Lime</h4>
+<p>Quicklime CaO takes in water and becomes slaked lime Ca(OH)₂, with much heat. Fat lime hardens only in air, hydraulic lime (with clay) under water too. More in chapter 4.6.</p>
 <h4>Cement</h4>
-<ul class="plain"><li>Manufacture: wet and dry processes; rotary kiln (about 1400–1500 °C) to clinker; gypsum added to control setting.</li>
-<li>Oxide composition (typical): CaO about 60–67 %, SiO₂ 17–25 %, Al₂O₃ 3–8 %, Fe₂O₃ 0.5–6 %.</li>
-<li>Bogue compounds: C₃S (early strength, heat), C₂S (later strength), C₃A (flash set, heat, sulphate attack), C₄AF.</li>
-<li>Hydration products: C–S–H gel (strength), Ca(OH)₂ (alkalinity; reacts with pozzolanas).</li>
-<li>Types: OPC 33, 43, 53; PPC (pozzolana: less heat, better durability); PSC (slag); rapid hardening; low heat; sulphate resisting (low C₃A); white; hydrophobic; quick setting; expansive; high alumina.</li>
-<li>Tests (values as taught): fineness (sieve, Blaine); standard consistency (Vicat, plunger 5–7 mm from the bottom); initial setting time not less than 30 min, final not more than 600 min (OPC); soundness (Le Chatelier expansion not more than 10 mm; autoclave); compressive strength on 70.6 mm mortar cubes.</li></ul>
-<p class="trap"><b>Exam traps.</b> Gypsum controls C₃A's flash set. Low C₃A for sulphate resistance. Le Chatelier tests for free lime.</p>`,
+<ul class="plain"><li>Limestone and clay, burnt at about 1450 °C to clinker and ground with gypsum.</li>
+<li>Oxides: CaO 60 to 65 %, SiO₂ 17 to 25 %, Al₂O₃ 3 to 8 %, Fe₂O₃ 0.5 to 6 %.</li>
+<li>Four compounds ([[bogue]]): C₃S early strength and heat, C₂S late strength, C₃A sets first and is weak against sulphates, C₄AF does little.</li>
+<li>With water: a jelly C–S–H that gives the strength, and Ca(OH)₂ that protects the steel. Fly ash turns Ca(OH)₂ into more jelly.</li></ul>
+<h4>Tests ([[vicat42]])</h4>
+<p>Setting not before 30 and not after 600 minutes. Le Chatelier at most 10 mm, for free lime. Autoclave, for lime and magnesia. Strength on cubes of 70.6 mm. All kinds of cement stand in the table of the lesson.</p>
+<p class="trap"><b>Where people slip in the exam.</b> Gypsum holds back C₃A. Against sulphates take little C₃A. And Le Chatelier finds only lime, not magnesia.</p>`,
 solved:[
-{t:"What's in the clinker? (Bogue)",level:"main",given:"Oxides: CaO 63 %, SiO₂ 21 %, Al₂O₃ 6 %, Fe₂O₃ 3 %, SO₃ 2 %.",req:"C₃S, C₂S, C₃A, C₄AF.",assume:"Bogue's equations.",eq:"C₃S = 4.07CaO − 7.60SiO₂ − 6.72Al₂O₃ − 1.43Fe₂O₃ − 2.85SO₃",rows:[["C₃S","4.07 × 63 − 7.60 × 21 − 6.72 × 6 − 1.43 × 3 − 2.85 × 2 = 256.4 − 159.6 − 40.3 − 4.3 − 5.7","46.5 %"],["C₂S","2.87 × 21 − 0.754 × 46.5","25.2 %"],["C₃A","2.65 × 6 − 1.69 × 3","10.8 %"],["C₄AF","3.04 × 3","9.1 %"]],answer:"C₃S 47 %, C₂S 25 %, C₃A 11 %, C₄AF 9 %: an ordinary Portland cement.",meaning:"Its 11 % C₃A would make it vulnerable to sulphate soils; SRC limits C₃A.",mistakes:"Using SO₃ wrongly signed."}],
+{t:"What's in the clinker?",level:"main",given:"CaO 63 %, SiO₂ 21 %, Al₂O₃ 6 %, Fe₂O₃ 3 %, SO₃ 2 %.",req:"The four compounds.",assume:"Bogue's formulas from the lesson.",eq:"C₃S = 4.07CaO − 7.60SiO₂ − 6.72Al₂O₃ − 1.43Fe₂O₃ − 2.85SO₃<br>C₂S = 2.87SiO₂ − 0.754C₃S<br>C₃A = 2.65Al₂O₃ − 1.69Fe₂O₃<br>C₄AF = 3.04Fe₂O₃",
+rows:[["<b>C₃S</b>","4.07 × 63 − 7.60 × 21 − 6.72 × 6 − 1.43 × 3 − 2.85 × 2","46.5 %"],["<b>C₂S:</b> the silica that's left","2.87 × 21 − 0.754 × 46.5","25.2 %"],["<b>C₃A</b>","2.65 × 6 − 1.69 × 3","10.8 %"],["<b>C₄AF:</b> all the iron","3.04 × 3","9.1 %"]],
+answer:"47, 25, 11 and 9 %. That's ordinary cement.",meaning:"With 11 % of C₃A it's wrong for a sewer. Sulphate resisting cement has at most 5 %.",mistakes:"People add the part with SO₃. The sulphur has taken some lime for the gypsum, so it's taken away."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Store cement on raised platforms, away from walls, stacks not higher than about 10 bags; use within about three months; test doubtful lots.</p>
-<p><span class="tag acad">Academic simplification</span>Bogue's equations assume equilibrium crystallisation; real clinker differs somewhat.</p></div>`,
+<p><span class="tag rec">Good practice</span>Keep the bags on planks, away from the wall, at most ten high. Use the oldest first, within three months. If you doubt, test.</p>
+<p><span class="tag acad">Academic simplification</span>Bogue assumes that everything has reacted completely. In a real kiln a little is left over.</p></div>`,
 code:[],
 stops:`The cement did not "set alone" mysteriously; hydration began whenever moisture reached it, as in any concrete.`,
 practice:[
@@ -86,7 +94,7 @@ practice:[
 {level:"pre",q:"Sulphate-resisting cement has low:",o:["C₃S","C₂S","C₃A","C₄AF"],a:2,w:"Ettringite formation."},
 {level:"pre",q:"Initial setting time of OPC is not less than:",o:["10 min","30 min","60 min","600 min"],a:1,w:"As taught."},
 {level:"main",ar:true,q:"Assertion (A): PPC gives better long-term durability than OPC. Reason (R): Pozzolana reacts with calcium hydroxide to form additional C–S–H.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Pozzolanic reaction."}],
-remember:["Bogue: C₃S (early strength, heat), C₂S (later), C3A (flash set), C4AF.","Gypsum controls C3A.","IST ≥ 30 min, FST ≤ 600 min (OPC).","Le Chatelier ≤ 10 mm.","PPC, PSC, SRC (low C3A), LHC, RHC."],
+remember:["C₃S early, C₂S late, C₃A sets and heats, C₄AF little.", "Gypsum holds back C₃A. Without it: flash set.", "Setting: 30 minutes to 600 minutes.", "Le Chatelier 10 mm for lime, autoclave for lime and magnesia.", "Dam: low heat. Sulphates: little C₃A. Most work: PPC."],
 formulas:[["Bogue C₃S","4.07C − 7.60S − 6.72A − 1.43F − 2.85S̄"],["Bogue C₂S","2.87S − 0.754C₃S"],["Bogue C3A","2.65A − 1.69F"],["C4AF","3.04F"]],
 sources:["PW; BMC; Cement 01–05 (class notes, DPP)","Numbers in qa/act4_checks.py"]
 });
@@ -104,22 +112,31 @@ talk:[
 ["v","Three-quarters of concrete is aggregate. Let's test it."]],
 feeling:`<p>Aggregates are the skeleton of concrete: graded so that smaller grains fill the gaps between larger ones, strong, clean and durable. Fineness modulus summarises grading. Moist sand swells in volume (bulking), up to about 20–30 % at 4–6 % moisture. Admixtures adjust workability and setting; mineral admixtures such as fly ash improve durability and reuse industrial waste.</p>`,
 voice:{who:"The muddy sand speaks",text:`<p>Each of my grains wears a coat of silt, and the cement slides off it. Wash me, grade me, measure me dry, and I will hold your concrete together.</p>`},
-theory:`<h4>Aggregates</h4>
-<ul class="plain"><li>Fine (passing 4.75 mm) and coarse; natural and crushed; normal, light and heavy weight; shape (rounded, irregular, angular, flaky, elongated) and texture.</li>
-<li>Grading by sieve analysis; fineness modulus = (cumulative % retained on standard sieves)/100 (fine sand about 2.2–2.6, medium 2.6–2.9, coarse 2.9–3.2); grading zones I–IV for sand.</li>
-<li>Combining aggregates for a target FM: fraction of fine = (FM<sub>c</sub> − FM<sub>target</sub>)/(FM<sub>target</sub> − FM<sub>f</sub>) parts per part of coarse.</li>
-<li>Bulking: moist sand volume increases (maximum at 4–6 % moisture); saturated sand does not bulk.</li>
-<li>Deleterious: clay, silt, coal, organic matter, mica, shells, salts; alkali-reactive silica (alkali–aggregate reaction: expansion and cracking; IS 456 cl. 8.2.5.4).</li>
-<li>Tests: crushing value, impact, abrasion (13.3), specific gravity and absorption, soundness, silt content.</li></ul>
-<h4>Admixtures</h4>
-<p>Chemical: accelerators (calcium chloride, not with steel), retarders, plasticisers and superplasticisers (water reducers), air-entraining agents (freeze–thaw), waterproofers. Mineral: fly ash (class F low-lime, class C high-lime), GGBS, silica fume, metakaolin, rice husk ash: pozzolanic, reduce heat and permeability.</p>
-<p class="trap"><b>Exam traps.</b> Bulking increases volume of moist sand; batch by mass or correct for bulking. Saturated sand shows no bulking. Calcium chloride corrodes reinforcement.</p>`,
+theory:`<p>This part is for looking things up. The lesson above shows why sand must be weighed.</p>
+<h4>Sand and stone</h4>
+<ul class="plain"><li>Sand passes the sieve of 4.75 mm. IS 383 sorts it into four zones, I the coarsest, IV the finest.</li>
+<li>Fineness modulus = sum of what's kept/100: fine 2.2 to 2.6, medium 2.6 to 2.9, coarse 2.9 to 3.2.</li>
+<li>Mixing ([[blend43]]): sand/stone = (FM<sub>c</sub> − FM)/(FM − FM<sub>f</sub>).</li>
+<li>Bulking ([[bulking]]): most at 4 to 6 % of water, none when dry or fully wet.</li>
+<li>Bad: mud, clay, coal, mica, shells, salt, and stones whose silica reacts with alkalis (IS 456, cl. 8.2.5.4).</li></ul>
+<h4>What's added</h4>
+<ul class="plain"><li>Liquids: plasticisers, retarders, accelerators, air-entrainers. No calcium chloride where there's steel.</li>
+<li>Powders: fly ash, slag, silica fume, burnt clay, ash of rice husks. They make the concrete denser and give less heat.</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> If you measure damp sand in a box, you must take more of it, so multiply by 1 + bulking. Sand under water doesn't bulk.</p>`,
 solved:[
-{t:"Grading the pit sand and blending it",level:"main",given:"(a) Cumulative % retained on 4.75, 2.36, 1.18, 0.6, 0.3, 0.15 mm sieves: 2, 10, 28, 55, 80, 96. (b) FM fine 2.78, coarse 7.82, target 6.14 (PW sheet). (c) 0.5 m³ of dry sand needed; moist sand bulks 25 %.",req:"(a) FM; (b) fine aggregate per part of coarse; (c) volume of moist sand to measure.",assume:"Standard sieves.",eq:"FM = Σ(% kept)/100<br>fine : coarse = (FM<sub>c</sub> − FM)/(FM − FM<sub>f</sub>)<br>damp volume = dry volume × (1 + bulking)",rows:[["(a) FM","(2 + 10 + 28 + 55 + 80 + 96)/100 = 271/100","2.71: medium sand"],["(b)","(7.82 − 6.14)/(6.14 − 2.78)","0.5 part (50 %) (PW key)"],["(c)","0.5 × 1.25","0.625 m³ of moist sand"]],answer:"FM 2.71; 1 : 0.5 coarse to fine; measure 0.625 m³ of the moist sand.",meaning:"The masons measured 0.5 m³ of moist sand: 20 % short.",mistakes:"(c) dividing by 1.25 instead of multiplying."}],
+{t:"Is the sand coarse or fine?",level:"basic",given:"On the sieves 4.75, 2.36, 1.18, 0.6, 0.3 and 0.15 mm stay in all 2, 10, 28, 55, 80 and 96 %.",req:"The fineness modulus.",assume:"The numbers already add up what stays on each sieve and above it.",eq:"FM = Σ(kept)/100",
+rows:[["<b>Add up</b>","2 + 10 + 28 + 55 + 80 + 96","271"],["<b>Divide</b>","271/100","2.71"]],
+answer:"2.71, medium sand.",meaning:"Its average grain lies between 0.3 and 0.6 mm: count the sieves from the finest.",mistakes:"People add what stays on each sieve alone. It has to be added up from the top."},
+{t:"Mixing sand and stone",level:"pre",given:"Sand 2.78, stone 7.82, wanted 6.14.",req:"How much sand for one part of stone.",assume:"Fineness moduli mix like averages.",eq:"sand/stone = (FM<sub>c</sub> − FM)/(FM − FM<sub>f</sub>)",
+rows:[["<b>From the mix to the stone</b> ([[blend43]])","7.82 − 6.14","1.68"],["<b>From the mix to the sand</b>","6.14 − 2.78","3.36"],["<b>Sand for each part of stone</b>","1.68/3.36","0.5"]],
+answer:"Half a part of sand for one of stone.",meaning:"Check: (0.5 × 2.78 + 7.82)/1.5 = 6.14 ✓.",mistakes:"People turn the fraction round. Look: the mix lies nearer to the stone, so there must be more stone."},
+{t:"How many boxes of damp sand?",level:"basic",given:"The mix needs 0.5 m³ of dry sand. The damp sand takes up 25 % more room.",req:"The volume to measure.",assume:"Measured in a box, not weighed.",eq:"V = V₀(1 + b)",
+rows:[["<b>Damp volume</b>","0.5 × (1 + 0.25)","0.625 m³"],["<b>What the masons really put in,</b> with 0.5 m³","0.5/1.25","0.4 m³"]],
+answer:"0.625 m³.",meaning:"They put in a fifth less sand than they thought. That's where the holes in the columns come from ([[a4-honeycomb]]).",mistakes:"People take less, because the sand is wet. It's the other way round."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Wash silty sand; test silt content (field settling test); batch by mass; use manufactured sand where river sand is poor; fly ash in PPC or as a mineral admixture.</p>
-<p><span class="tag mand">Code requires</span>IS 456 cl. 8.2.5.4: precautions against alkali–aggregate reaction where aggregates are unfamiliar (page image, p. 20).</p>
-<p><span class="tag acad">Academic simplification</span>FM is a single number; two sands with the same FM can grade differently.</p></div>`,
+<p><span class="tag rec">Good practice</span>Wash sand that's muddy. Shake some in a glass of water to see. Weigh it, don't measure it in baskets. If the river sand is bad, take sand from a crusher.</p>
+<p><span class="tag mand">Code requires</span>IS 456 (cl. 8.2.5.4) says what to do if a stone may react with the alkalis of the cement: other stones, cement with little alkali, or fly ash.</p>
+<p><span class="tag acad">Academic simplification</span>One number can't say everything. Two sands with the same fineness modulus can still be different.</p></div>`,
 code:[],
 stops:`The sand does not "wear a coat"; clay films physically separate grain and cement paste, reducing bond.`,
 practice:[
@@ -129,7 +146,7 @@ practice:[
 {level:"pre",q:"Superplasticisers mainly:",o:["Accelerate setting","Reduce water for the same workability","Entrain air","Retard setting only"],a:1,w:"High-range water reducers."},
 {level:"pre",q:"Class F fly ash is:",o:["High-lime","Low-lime, pozzolanic","Inert","Cementitious only"],a:1,w:"Bituminous coal."},
 {level:"main",ar:true,q:"Assertion (A): Calcium chloride is not used as an accelerator in reinforced concrete. Reason (R): Chlorides promote corrosion of the reinforcement.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Durability."}],
-remember:["FM = Σ cumulative % retained/100.","Blending: (FMc − FM)/(FM − FMf).","Bulking up to 20–30 % at 4–6 % moisture; none when saturated.","Deleterious: silt, clay, organics, mica, salts; AAR.","Admixtures: accelerators, retarders, (super)plasticisers, AEA; fly ash, GGBS, silica fume."],
+remember:["FM = Σ of what's kept/100. Larger means coarser.", "Sand/stone = (FM_c − FM)/(FM − FM_f).", "Damp sand bulks up to 25 %, most at 4 to 6 % of water. Wet sand doesn't.", "No mud, no salt, no stones that react.", "No calcium chloride with steel."],
 formulas:[["Fineness modulus","Σ cumulative % retained/100"],["Blending","(FMc − FM)/(FM − FMf)"]],
 sources:["PW; BMC; Aggregates, Fly Ash (class notes); Aggregates DPP Q2 (typed key)","IS 456:2000 cl. 8.2.5.4 (page image)","Numbers in qa/act4_checks.py"]
 });
@@ -147,22 +164,35 @@ talk:[
 ["v","The water–cement ratio rules strength. Curing rules whether that strength is reached."]],
 feeling:`<p>Fresh concrete must be workable enough to place and compact without segregating or bleeding. Hardened concrete's strength depends mainly on the water–cement ratio (Abrams) because excess water leaves capillary pores; more exactly on the gel–space ratio. Concrete shrinks as it dries and creeps under sustained load. Curing keeps it moist so hydration continues; without it the surface weakens and cracks.</p>`,
 voice:{who:"The cracked slab speaks",text:`<p>They gave me too much water to make me flow, and then the sun drank my skin before I was strong. I shrank and split. Give me less water and seven days of wet sacking.</p>`},
-theory:`<h4>Fresh concrete</h4>
-<p>Workability tests: slump (true, shear, collapse), compaction factor (0.78–0.95 range as taught for low to high workability), Vee-Bee consistometer (stiff mixes), flow table. Segregation, bleeding, laitance.</p>
-<h4>Strength</h4>
-<div class="eq">Abrams: f<sub>c</sub> = A/B<sup>w/c</sup><br>Powers: f<sub>c</sub> = 240x³ MPa, gel–space ratio x = 0.657cα/(0.319cα + w)</div>
-<p>Cube (150 mm) characteristic strength defines grade (IS 456 Table 2); flexural f<sub>cr</sub> = 0.7√f<sub>ck</sub>; split tensile 2P/(πDL); modulus E<sub>c</sub> = 5000√f<sub>ck</sub> (±20 %).</p>
-<h4>Deformation and durability</h4>
-<p>Shrinkage (plastic, drying, autogenous; design value 0.0003 without data); creep (coefficient 2.2, 1.6, 1.1 for loading at 7 days, 28 days, 1 year: IS 456 cl. 6.2.5.1); thermal expansion. Durability: exposure classes, w/c and cement limits, cover (IS 456 Tables 3–5, 16; 8.1); sulphate, chloride, carbonation, freeze–thaw, AAR. Curing: water (ponding, wet coverings), membranes, steam.</p>
-<h4>Testing and special concretes</h4>
-<p>NDT: rebound hammer (surface hardness), ultrasonic pulse velocity (homogeneity); cores. Special: high-strength, self-compacting, fibre-reinforced, lightweight, ready-mixed, high-performance, shotcrete.</p>
-<p class="trap"><b>Exam traps.</b> Compaction factor 0.95 = high workability. Creep coefficient falls with age at loading. Slump is unsuitable for very stiff or very wet mixes.</p>`,
+theory:`<p>This part is for looking things up. The lesson above explains each number.</p>
+<h4>Fresh</h4>
+<p>Slump ([[kinds44]]), compacting factor 0.78 (very stiff) to 0.95 (soft), Vee-Bee for stiff mixes, spread for soft ones. Mistakes: segregation, bleeding, a weak skin.</p>
+<h4>Strength ([[abrams]])</h4>
+<div class="eq">Abrams: S = A/B<sup>w/c</sup><br>Powers: S = 240x³, x = 0.657αc/(0.319αc + w)</div>
+<p>c is the weight of the cement, w that of the water, α the share of the cement that has reacted. The grade is the strength of a cube of 150 mm that at most 5 % fall short of.</p>
+<div class="eq">f<sub>cr</sub> = 0.7√f<sub>ck</sub><br>splitting: f = 2P/(πDL)<br>E<sub>c</sub> = 5000√f<sub>ck</sub></div>
+<h4>Later</h4>
+<ul class="plain"><li>Shrinkage: 0.0003 if you know nothing better.</li>
+<li>Creep: 2.2, 1.6 or 1.1 times the first strain, if loaded after 7 days, 28 days or a year (IS 456, cl. 6.2.5.1).</li>
+<li>Keep it wet for 7 days with OPC, 10 with fly ash or in heat.</li>
+<li>How dense it must be: tables 3 to 5 and 16 of IS 456, see chapters 4.5 and 8.1.</li></ul>
+<h4>Testing a finished building</h4>
+<p>Rebound hammer for the skin, sound for the inside, a core for the true strength.</p>
+<p class="trap"><b>Where people slip in the exam.</b> The older the concrete is when the load comes, the less it creeps. The slump test says nothing about very stiff mixes. And f<sub>cr</sub> is for bending, not for a straight pull.</p>`,
 solved:[
-{t:"Strength, stiffness and water",level:"main",given:"(a) Split cylinder 150 × 300 mm fails at 100 kN (PW sheet). (b) M25 concrete. (c) Abrams constants A = 100 MPa, B = 7 (illustrative): w/c 0.5 vs 0.6. (d) Powers: c with α = 0.7, w/c 0.5. (e) Sustained stress 8 N/mm² applied at 28 days on M25.",req:"(a) Split strength; (b) E<sub>c</sub>, f<sub>cr</sub>; (c) strength change; (d) strength; (e) creep strain.",assume:"IS 456 cl. 6.2.2, 6.2.3.1, 6.2.5.1.",eq:"split strength f = 2P/(π D L)<br>E<sub>c</sub> = 5000 √f<sub>ck</sub>, f<sub>cr</sub> = 0.7 √f<sub>ck</sub> (IS 456)<br>Abrams: S = A/B<sup>(w/c)</sup><br>creep strain = θ × stress/E<sub>c</sub>",rows:[["(a)","2 × 100 000/(π × 150 × 300)","1.41 N/mm²"],["(b)","5000√25; 0.7√25","25 000; 3.5 N/mm²"],["(c)","100/7<sup>0.5</sup>; 100/7<sup>0.6</sup>","37.8 → 31.1 MPa (−18 %)"],["(d) x","0.657α/(0.319α + w/c) = 0.657 × 0.7/(0.319 × 0.7 + 0.5) = 0.636; strength 240 × 0.636³","61.7 MPa (ideal)"],["(e)","1.6 × 8/25 000","5.1 × 10⁻⁴"]],answer:"1.41 N/mm²; E 25 000 N/mm², f<sub>cr</sub> 3.5 N/mm²; extra water (0.5 → 0.6) costs about 18 % of strength; creep strain 0.00051.",meaning:"The hall's extra water cost strength; no curing cost the rest.",mistakes:"(a) using the cube formula for a cylinder split test."}],
+{t:"A little more water",level:"basic",given:"A cement with A = 100 N/mm² and B = 7. Water–cement ratio 0.5, then 0.6.",req:"Both strengths.",assume:"Abrams.",eq:"S = A/B<sup>w/c</sup>",
+rows:[["<b>With 0.5</b> ([[abrams]])","100/7<sup>0.5</sup>","37.8 N/mm²"],["<b>With 0.6</b>","100/7<sup>0.6</sup>","31.1 N/mm²"],["<b>Lost</b>","(37.8 − 31.1)/37.8 × 100","18 %"]],
+answer:"37.8 and 31.1 N/mm².",meaning:"Five litres of water in each bag, and nearly a fifth of the strength is gone.",mistakes:"People think that 0.1 is little. Compared with 0.5 it's a fifth more water."},
+{t:"What the jelly could carry",level:"pre",given:"Water–cement ratio 0.5, 70 % of the cement has reacted.",req:"The strength after Powers.",assume:"For 1 g of cement 0.5 g of water.",eq:"x = 0.657αc/(0.319αc + w)<br>S = 240x³",
+rows:[["<b>Jelly</b>","0.657 × 0.7 × 1","0.460 cm³"],["<b>Room for it</b>","0.319 × 0.7 × 1 + 0.5","0.723 cm³"],["<b>Filled</b>","0.460/0.723","0.636"],["<b>Strength</b>","240 × 0.636³","61.7 N/mm²"]],
+answer:"62 N/mm², if there were no other holes.",meaning:"Real concrete has less, because of air and of weak places around the stones.",mistakes:"People leave out α. The cement that hasn't reacted gives no jelly."},
+{t:"Pulling, stiffness and creep",level:"main",given:"(a) A cylinder of 150 × 300 mm splits at 100 kN. (b) M25. (c) 8 N/mm² on M25 for years, beginning after 28 days.",req:"(a) The strength. (b) E<sub>c</sub> and f<sub>cr</sub>. (c) The strain by creep.",assume:"IS 456, cl. 6.2.2, 6.2.3.1 and 6.2.5.1.",eq:"f = 2P/(πDL)<br>E<sub>c</sub> = 5000√f<sub>ck</sub><br>f<sub>cr</sub> = 0.7√f<sub>ck</sub><br>ε = θσ/E<sub>c</sub>",
+rows:[["<b>(a)</b> ([[conctests44]])","2 × 100 000/(π × 150 × 300)","1.41 N/mm²"],["<b>(b) Stiffness</b>","5000 × √25","25 000 N/mm²"],["<b>(b) Bending</b>","0.7 × √25","3.5 N/mm²"],["<b>(c)</b> After 28 days θ = 1.6","1.6 × 8/25 000","0.00051"]],
+answer:"1.41 N/mm², 25 000 and 3.5 N/mm², 0.00051.",meaning:"0.00051 is half a millimetre in each metre, on top of the first shortening of 0.00032.",mistakes:"In (c) people count only the creep. The whole strain is 2.6 times the first one."}],
 apply:`<div class="apply">
-<p><span class="tag mand">Code requires</span>IS 456 cl. 6.2.2 (f<sub>cr</sub>), 6.2.3.1 (E<sub>c</sub>), 6.2.4.1 (shrinkage 0.0003), 6.2.5.1 (creep coefficients) (quoted below); curing per cl. 13.5 (named).</p>
-<p><span class="tag rec">Good practice</span>Control water on site (no water added after batching); cure for at least seven days (longer with blended cements and hot weather); protect from sun and wind.</p>
-<p><span class="tag acad">Academic simplification</span>Abrams' constants depend on materials and age; illustrative values here.</p></div>`,
+<p><span class="tag mand">Code requires</span>IS 456 gives the numbers: bending strength in cl. 6.2.2, stiffness in 6.2.3.1, shrinkage in 6.2.4.1, creep in 6.2.5.1 and curing in 13.5.</p>
+<p><span class="tag rec">Good practice</span>Nobody may add water after the mixer. Keep the concrete wet for at least seven days, longer in heat and with fly ash. Protect it from sun and wind from the first hour.</p>
+<p><span class="tag acad">Where it is simplified</span>A and B belong to one cement at one age. The numbers in this chapter are examples.</p></div>`,
 code:[{cite:"IS 456:2000, cl. 6.2.2, 6.2.3.1, 6.2.4.1, 6.2.5.1 (page image, p. 16)",kind:"mandatory",text:`<p>6.2.2: "Flexural strength, f<sub>cr</sub> = 0.7 √f<sub>ck</sub> N/mm²." 6.2.3.1: "E<sub>c</sub> = 5 000 √f<sub>ck</sub> … Actual measured values may differ by ± 20 percent." 6.2.4.1: "In the absence of test data, the approximate value of the total shrinkage strain for design may be taken as 0.000 3." 6.2.5.1: creep coefficient 2.2 (7 days), 1.6 (28 days), 1.1 (1 year).</p>`}],
 stops:`The slab did not "split from the sun's thirst" alone; drying shrinkage strain restrained by the concrete beneath exceeded the young concrete's tensile strain capacity.`,
 practice:[
@@ -172,7 +202,7 @@ practice:[
 {level:"pre",q:"Ultrasonic pulse velocity tests:",o:["Surface hardness","Homogeneity and cracks","Slump","Setting time"],a:1,w:"Wave speed."},
 {level:"pre",q:"A compaction factor of 0.95 indicates:",o:["Very low workability","Low","Medium","High workability"],a:3,w:"As taught."},
 {level:"main",ar:true,q:"Assertion (A): Adding water at site to improve workability reduces the strength of concrete. Reason (R): Extra water increases the water–cement ratio and capillary porosity.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The hall."}],
-remember:["Workability: slump, CF, Vee-Bee, flow.","Abrams f_c = A/B^(w/c); Powers 240x³.","f_cr = 0.7√f_ck; E_c = 5000√f_ck; split 2P/πDL.","Shrinkage 0.0003; creep 2.2/1.6/1.1.","Cure ≥ 7 days; NDT: rebound, UPV."],
+remember:["Cement needs water of about 0.4 of its weight. More leaves holes.", "Abrams S = A/B^(w/c), Powers S = 240x³.", "E_c = 5000√f_ck, f_cr = 0.7√f_ck, splitting 2P/(πDL).", "Creep 2.2, 1.6, 1.1, shrinkage 0.0003.", "Slump: slab 75 to 100 mm, full of steel 100 to 150.", "Wet for at least 7 days."],
 formulas:[["Abrams","f_c = A/B^(w/c)"],["Gel–space","f_c = 240x³"],["Split tensile","2P/(πDL)"],["IS 456","E_c = 5000√f_ck; f_cr = 0.7√f_ck"]],
 sources:["PW; BMC; Concrete 01–05 (class notes); Concrete DPP Q1 (typed key)","IS 456:2000 cl. 6.2 (page image)","Numbers in qa/act4_checks.py"]
 });
@@ -190,20 +220,27 @@ talk:[
 ["v","Exactly."]],
 feeling:`<p>Concrete strength varies from batch to batch roughly normally. To make sure no more than 5 % of results fall below the characteristic strength f<sub>ck</sub>, the mix is designed for a target mean f<sub>ck</sub> + 1.65s. The water–cement ratio is chosen for that strength and limited by durability; water content by workability; cement follows; aggregates fill the remaining volume.</p>`,
 voice:{who:"The 28-day cube speaks",text:`<p>I am the mix's report card. Half of my brothers failed because the recipe aimed at the pass mark. Aim higher than you need, and we will all pass.</p>`},
-theory:`<h4>Basis (IS 456 cl. 9.2)</h4>
-<div class="eq">f′<sub>ck</sub> = f<sub>ck</sub> + 1.65s (5 % defectives)<br>assumed s (Table 8): M10–M15 3.5, M20–M25 4.0, M30–M50 5.0 N/mm²</div>
-<h4>Steps (IS 10262 method as in PW notes; code not on disk)</h4>
-<ol><li>Target mean strength.</li><li>Water–cement ratio from strength relations, not more than the durability limit (IS 456 Table 5).</li><li>Water content for the slump and aggregate size (adjust for admixtures).</li><li>Cement = water/(w/c), not less than the durability minimum (Table 5).</li><li>Aggregate volume = 1 − air − cement/(1000G<sub>c</sub>) − water/1000; split coarse and fine by grading and zone.</li><li>Masses from volumes and specific gravities; adjust for absorption and moisture; trial mixes.</li></ol>
-<p>Nominal mixes (Table 9) for M20 and below. ACI method outline: similar logic with different tables.</p>
-<p class="trap"><b>Exam traps.</b> 1.65 corresponds to 5 % below f<sub>ck</sub>. Durability limits can govern over strength. Absorbed water must be added to the mixing water.</p>`,
+theory:`<p>This part is for looking things up. The lesson above goes through two whole mixes, M25 and M40.</p>
+<h4>The aim ([[bell]])</h4>
+<div class="eq">f′<sub>ck</sub> = f<sub>ck</sub> + 1.65s</div>
+<p>s after Table 8 of IS 456: 3.5 for M10 and M15, 4.0 for M20 and M25, 5.0 for M30 to M50. The newer IS 10262 also asks for at least f<sub>ck</sub> + X.</p>
+<h4>The steps (IS 10262)</h4>
+<ol><li>Strength to aim at.</li><li>Water–cement ratio: from the strength, but not more than durability allows (table in the lesson).</li><li>Water, for the slump and the size of the stones. Less with a plasticiser.</li><li>Cement = water/(w/c), but not less than the least amount.</li><li>What's left of 1 m³ is sand and stone ([[mixbox]]).</li><li>Weights from the densities. Correct for wet sand. Then a trial mix.</li></ol>
+<p>Up to M20 you may use a nominal mix (Table 9).</p>
+<p class="trap"><b>Where people slip in the exam.</b> 1.65 belongs to 5 % that fall short. Near the sea often durability decides, not strength. And dry stones drink water, so add it, wet sand brings some, so take it away.</p>`,
 deriv:[{t:"Why 1.65s",open:true,steps:["Strength ~ normal(μ, s).","Require P(f < f<sub>ck</sub>) = 5 %.","The standard normal value with 5 % below it is −1.645: f<sub>ck</sub> = μ − 1.65s."],res:"f′_ck = f_ck + 1.65s"}],
 sim:{name:"mixdesign",title:"aim above the mark",cap:"Normal distribution of cube strengths for a mix with target mean f′ and standard deviation s; the shaded tail is the fraction below f<sub>ck</sub>."},
 solved:[
-{t:"Tripura's M25 for moderate exposure",level:"main",given:"M25 RCC, moderate exposure; s = 4.0 N/mm²; w/c 0.45 from the trial strength curve; water 186 kg/m³ for the slump; air 1 %; cement G 3.15; fine aggregate 35 % of total aggregate by volume, G 2.60; coarse G 2.70.",req:"Target mean; check durability; mix quantities per m³.",assume:"Saturated surface-dry aggregates.",eq:"target: f′ = f<sub>ck</sub> + 1.65 s<br>cement = water/(w/c)<br>1 m³ = air + cement/3150 + water/1000 + sand and stone",rows:[["Target mean","25 + 1.65 × 4","31.6 N/mm²"],["Durability (Table 5, moderate RCC)","w/c ≤ 0.50; cement ≥ 300 kg/m³; ≥ M25","0.45 ✓"],["Cement","186/0.45","413 kg/m³ ✓"],["Aggregate volume","1 − 0.01 − 413/3150 − 186/1000 = 1 − 0.01 − 0.131 − 0.186","0.673 m³"],["Fine aggregate","0.673 × 0.35 × 2600","612 kg"],["Coarse aggregate","0.673 × 0.65 × 2700","1181 kg"]],answer:"Per m³: cement 413 kg, water 186 kg, sand 612 kg, stone 1181 kg (about 1 : 1.48 : 2.86 by mass); confirm by trial cubes.",meaning:"Designed for 31.6 mean, only about 5 % of cubes should fall below 25.",mistakes:"Forgetting the 1 % air in the volume."}],
+{t:"The mix for the hall: M25",level:"main",given:"Moderate exposure, s = 4, w/c = 0.45 from trial mixes, 186 kg of water, 1 % of air. Densities: cement 3150, sand 2600, stone 2700 kg/m³. 35 % of sand and stone is sand.",req:"The strength to aim at, and the weights for 1 m³.",assume:"Sand and stones neither drink nor bring water.",eq:"f′<sub>ck</sub> = f<sub>ck</sub> + 1.65s<br>C = W/(w/c)<br>V = 1 − air − C/3150 − W/1000",
+rows:[["<b>Aim</b> ([[bell]])","25 + 1.65 × 4","31.6 N/mm²"],["<b>Durability:</b> at most 0.50","0.45 < 0.50","✓"],["<b>Cement</b>","186/0.45","413 kg, more than 300 ✓"],["<b>Room for sand and stone</b> ([[mixbox]])","1 − 0.01 − 413/3150 − 186/1000","0.673 m³"],["<b>Sand</b>","0.673 × 0.35 × 2600","612 kg"],["<b>Stone</b>","0.673 × 0.65 × 2700","1181 kg"]],
+answer:"413 kg of cement, 186 of water, 612 of sand, 1181 of stone: 1 : 1.48 : 2.86.",meaning:"It's a good guess. Now make a trial mix and cubes.",mistakes:"People aim at 25. Then half of the cubes fall short."},
+{t:"The same mix after rain",level:"pre",given:"The sand holds 5 % of free water.",req:"What to weigh for 1 m³.",assume:"The stones are dry on the surface. S is the weight of the sand.",eq:"W<sub>s</sub> = 0.05S",
+rows:[["<b>Water in the sand</b>","0.05 × 612","31 kg"],["<b>Weigh this much sand</b>","612 + 31","643 kg"],["<b>Add this much water</b>","186 − 31","155 kg"],["<b>If nobody thinks of it</b>","(186 + 31)/413","w/c = 0.53"]],
+answer:"643 kg of sand and 155 of water.",meaning:"0.53 and not 0.45 costs 5 to 6 N/mm². That's the bad cubes of July.",mistakes:"People take away the water but forget to weigh more sand."}],
 apply:`<div class="apply">
-<p><span class="tag mand">Code requires</span>IS 456 cl. 9.2.2 (target mean), Table 8 (assumed s), Table 5 (durability limits), quoted below.</p>
-<p><span class="tag rec">Good practice</span>Trial mixes with the actual materials; update s from site data (at least 30 results); acceptance criteria (IS 456 cl. 16) for cube results.</p>
-<p><span class="tag acad">Academic simplification</span>IS 10262 tables are not on disk; the w/c and water values here are stated as chosen from trial data.</p></div>`,
+<p><span class="tag mand">Code requires</span>IS 456: the aim in cl. 9.2.2 with Table 8, durability in Table 5, whether the cubes are good enough in cl. 16.</p>
+<p><span class="tag rec">Good practice</span>Try the mix with the real stones and sand. After 30 results put in your own s. Measure the water in the sand every morning in the rains.</p>
+<p><span class="tag acad">Where it is simplified</span>The water and the ratio here come from trial mixes. Each cement has its own curve.</p></div>`,
 code:[{cite:"IS 456:2000, cl. 9.2.2, Table 8, Table 5 (page images, pp. 20, 22–23)",kind:"mandatory",text:`<p>9.2.2: "The target mean strength of concrete mix should be equal to the characteristic strength plus 1.65 times the standard deviation." Table 8 (assumed standard deviation): M10–M15 3.5; M20–M25 4.0; M30–M50 5.0 N/mm². Table 5, reinforced concrete, moderate exposure: minimum cement 300 kg/m³, maximum free water–cement ratio 0.50, minimum grade M25.</p>`}],
 stops:`The cube does not "pass" or "fail" by luck alone; its strength is one draw from a distribution whose mean and spread the mix design controls.`,
 practice:[
@@ -213,7 +250,7 @@ practice:[
 {level:"pre",q:"Nominal mixes are permitted up to:",o:["M15","M20","M25","M30"],a:1,w:"cl. 9.3."},
 {level:"pre",q:"The factor 1.65 corresponds to the percentage of results allowed below f<sub>ck</sub>:",o:["1 %","5 %","10 %","50 %"],a:1,w:"Normal distribution."},
 {level:"main",ar:true,q:"Assertion (A): The cement content of a mix may be governed by durability rather than strength. Reason (R): IS 456 sets minimum cement contents for each exposure condition.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Table 5."}],
-remember:["f′_ck = f_ck + 1.65s; s = 3.5/4.0/5.0.","w/c: strength curve, ≤ Table 5 limit.","Cement = water/(w/c) ≥ Table 5 minimum.","Aggregate volume = 1 − air − cement/ρ_c − water.","Nominal mixes only up to M20 (Table 9)."],
+remember:["Aim: f_ck + 1.65 s, s = 3.5, 4 or 5.", "w/c: the smaller one of strength and durability.", "Cement = water/(w/c), but not less than the table.", "Sand and stone fill what's left of 1 m³.", "Wet sand: more sand, less water.", "Nominal mixes only up to M20."],
 formulas:[["Target mean","f′_ck = f_ck + 1.65s"],["Aggregate volume","V_a = 1 − air − C/(1000 G_c) − W/1000"]],
 sources:["IS 456:2000 cl. 9.2, 9.3, Tables 5, 8, 9 (page images)","PW; BMC; Concrete (mix design) (class notes); IS 10262 not on disk","Numbers in qa/act4_checks.py"]
 });

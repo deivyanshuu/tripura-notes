@@ -12,20 +12,26 @@ talk:[
 ["v","English bond, Flemish bond. Let's see why."]],
 feeling:`<p>Mortar beds bricks evenly, bonds them, seals joints and distributes load. Its strength comes from the binder (lime or cement); sand gives bulk and reduces shrinkage. Bonding arranges bricks so that vertical joints are staggered (no continuous vertical joints), tying the wall into one mass.</p>`,
 voice:{who:"The unbonded wall speaks",text:`<p>My bricks stand in columns, one on another, never across. My mortar is sand pretending to be cement. A crack found my straight joint and climbed me in a day. Bond me.</p>`},
-theory:`<h4>Mortars</h4>
-<p>Lime mortar (fat lime hardens slowly by carbonation; hydraulic lime by hydration), cement mortar (1:3 to 1:6 for masonry; 1:3 to 1:4 for plaster), composite (cement–lime: better workability and less cracking), surkhi and fly-ash mortars. Tests: compressive strength (cubes), water retention, setting time, adhesion. Functions: bed, bond, seal, finish.</p>
-<h4>Bonds</h4>
-<ul class="plain"><li>Stretcher bond (half-brick walls), header bond (curved walls, footings).</li>
-<li>English bond: alternate courses of headers and stretchers; queen closer after the first header; strongest for one-brick walls and above.</li>
-<li>Flemish bond: headers and stretchers alternate in each course; better appearance, slightly weaker; double and single Flemish.</li>
-<li>Others: garden-wall, raking, dutch, facing, brick-on-edge. Rules: no continuous vertical joints, minimum lap of a quarter brick, uniform thickness.</li></ul>
-<h4>Defects</h4>
-<p>Efflorescence, sulphate attack on mortar, cracking (settlement, thermal, shrinkage), dampness, poor bond; remedies: proper curing, DPC, movement joints, good bricks.</p>
-<p class="trap"><b>Exam traps.</b> Queen closer used in English bond after the quoin header. Flemish bond is more attractive, English stronger.</p>`,
-solved:[],
+theory:`<p>This part is for looking things up. The lesson above shows why walls crack.</p>
+<h4>Mortar</h4>
+<ul class="plain"><li>It gives each brick a bed, holds the bricks together and keeps rain out.</li>
+<li>Walls 1 : 4 to 1 : 6, plaster 1 : 4, joints 1 : 3. With some lime it's softer to work with and cracks less.</li>
+<li>Fat lime hardens in air, hydraulic lime under water too.</li></ul>
+<h4>Bonds ([[bonds]])</h4>
+<ul class="plain"><li>Stretcher: walls of half a brick. Header: curved walls.</li>
+<li>English: one course long, one course ends. Strongest.</li>
+<li>Flemish: long and end in every course. Looks best.</li>
+<li>No joint above another, lap at least a quarter of a brick. The queen closer comes after the first header.</li></ul>
+<h4>Stone, cavities, joints</h4>
+<p>Random rubble, coursed rubble, ashlar. Through stones tie the two faces. A cavity of 50 mm keeps rain and heat out ([[cavity46]]). Height or length/thickness at most 27.</p>
+<p class="trap"><b>Where people slip in the exam.</b> English is stronger, Flemish is prettier. The queen closer is a brick cut along, not across. And a mortar that's too strong lets the bricks crack.</p>`,
+solved:[
+{t:"Bricks, cement and sand for a wall",level:"pre",given:"A wall 5 m long, 3 m high and 0.2 m thick, mortar 1 : 6.",req:"Bricks, bags of cement and sand.",assume:"V is the wall, v one brick, D the dry mortar. A fifth is mortar, dry powder 1.33 times as much, bricks 0.19 × 0.09 × 0.09 m, a bag has 0.035 m³.",eq:"N = 0.8V/v<br>D = 0.2V × 1.33",
+rows:[["<b>Wall</b>","5 × 3 × 0.2","3.0 m³"],["<b>Bricks</b>","0.8 × 3.0/(0.19 × 0.09 × 0.09)","1559, say 1600"],["<b>Dry mortar</b>","0.2 × 3.0 × 1.33","0.80 m³"],["<b>Cement:</b> 1 part of 7","0.80/7/0.035","3.3 bags"],["<b>Sand</b>","0.80 × 6/7","0.69 m³"]],
+answer:"1600 bricks, 4 bags, 0.7 m³ of sand.",meaning:"For 1 : 3 you'd need 6 bags, and the wall would crack through its bricks.",mistakes:"People divide by 6. 1 : 6 are seven parts."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Batch mortar by volume with measured boxes; use within its working life; soak bricks before laying; rake and point joints; cure masonry for seven days.</p>
-<p><span class="tag acad">Academic simplification</span>Masonry strength depends on unit and mortar together (8.9).</p></div>`,
+<p><span class="tag rec">Good practice</span>Measure cement and sand in the same box. Use the mortar before it stiffens. Soak the bricks, fill every joint, and keep the wall wet for seven days.</p>
+<p><span class="tag acad">Academic simplification</span>How strong a wall is depends on the brick and on the mortar together. The table stands in chapter 8.9.</p></div>`,
 code:[],
 stops:`The crack did not "find" the joint by cunning; aligned vertical joints form a continuous plane of weakness with no brick bridging it.`,
 practice:[
@@ -35,7 +41,7 @@ practice:[
 {level:"pre",q:"Fat lime hardens by:",o:["Hydration","Carbonation (absorbing CO₂)","Evaporation only","Freezing"],a:1,w:"Slow."},
 {level:"pre",q:"The main purpose of bonding in brickwork is to:",o:["Improve appearance only","Avoid continuous vertical joints and distribute load","Reduce mortar","Speed construction"],a:1,w:"Monolithic action."},
 {level:"main",ar:true,q:"Assertion (A): English bond is stronger than Flemish bond for the same wall thickness. Reason (R): English bond has no continuous vertical joints inside the wall.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Flemish has some internal straight joints."}],
-remember:["Mortar functions: bed, bond, seal, finish.","Cement mortar 1:3–1:6; composite cement–lime.","English: alternate header and stretcher courses; queen closer.","Flemish: alternate headers and stretchers in each course.","No continuous vertical joints."],
+remember:["No joint above another. Lap at least a quarter of a brick.", "English: strongest. Flemish: prettiest. Queen closer after the first header.", "Mortar a little weaker than the brick: 1 : 4 to 1 : 6.", "1 m³ of wall: 520 bricks and 0.2 m³ of mortar.", "At most 1.5 m in a day, soaked bricks, wet for a week.", "2 × rise + tread = 600 mm."],
 formulas:[],
 sources:["PW; BMC; Brick Masonry & Mortar (class notes, DPP)"]
 });
@@ -53,20 +59,26 @@ talk:[
 ["v","Exactly. Let's see how much water this timber held."]],
 feeling:`<p>Wood is a natural composite of cellulose fibres in lignin, strong along the grain and weak across it, varying with species, moisture and defects. Fresh-cut timber holds much water; seasoning dries it to about the moisture of its surroundings so that it stops shrinking and resists decay. Preservatives protect it from fungi and insects.</p>`,
 voice:{who:"The temple door speaks",text:`<p>I was cut from the soft outer wood and hung wet. The termites came up from the damp floor and ate me from within while my carvings stayed. Season my successor and treat it, and it will outlast us both.</p>`},
-theory:`<h4>Structure and classification</h4>
-<p>Pith, heartwood (dark, durable), sapwood (light, perishable), cambium, bark, medullary rays, annual rings. Exogenous (hardwood: teak, sal, shisham; softwood: deodar, pine, chir) and endogenous (bamboo, palm).</p>
-<h4>Properties and defects</h4>
-<p>Strength along and across the grain, density, moisture content (MC = (W − W<sub>d</sub>)/W<sub>d</sub>), fibre saturation point (about 25–30 %; below it strength rises and shrinkage begins). Defects: knots, shakes (heart, cup, star, ring), checks, twisted fibres, upsets, rind galls; seasoning defects (warping, bowing, splitting, honeycombing); decay (dry rot, wet rot) and insects (termites, beetles).</p>
-<h4>Seasoning and preservation</h4>
-<p>Natural (air) seasoning; artificial: kiln, boiling, chemical, electrical; water seasoning. Preservatives: coal tar, creosote (oil type), copper–chrome–arsenic (CCA) and other water-borne salts; methods: brushing, spraying, dipping, pressure impregnation (full-cell and empty-cell). Fire resistance: large sections char and protect the core; fire-retardant treatments.</p>
-<h4>Wood products</h4>
-<p>Plywood (odd number of veneers, grains crossed), particle board, fibre board, block and lamin boards, glulam.</p>
-<p class="trap"><b>Exam traps.</b> Moisture content is on the dry-weight basis. Heartwood is more durable than sapwood. Plywood uses an odd number of plies.</p>`,
+theory:`<p>This part is for looking things up. The lesson above shows why the doors rotted.</p>
+<h4>The trunk ([[trunk]])</h4>
+<p>From the middle: pith, dark heartwood that lasts, pale sapwood that's eaten, cambium that grows, bark. Hard wood: teak, sal, shisham. Soft wood: deodar, chir, kail. Bamboo and palm grow from inside.</p>
+<h4>Water in wood ([[woodmc]])</h4>
+<div class="eq">MC = (W − W<sub>d</sub>)/W<sub>d</sub> × 100</div>
+<p>W is the wet and W<sub>d</sub> the dry weight. Below 25 to 30 % it shrinks and gets stronger. Season it to 10 to 12 % for a dry room.</p>
+<h4>Protecting it</h4>
+<ul class="plain"><li>Seasoning: in air, in water, in a kiln, by current.</li>
+<li>Against termites and rot: creosote, salts of copper, chromium and arsenic, pressed in and not only painted on.</li>
+<li>Against fire: thick beams, because charcoal protects them.</li></ul>
+<h4>Boards</h4>
+<p>Plywood (odd number of sheets, crossed), block board, particle board, fibre board, glued beams.</p>
+<p class="trap"><b>Where people slip in the exam.</b> The water is compared with the dry weight, so it can be more than 100 %. Always wet or always dry wood doesn't rot, but wood that's sometimes wet does.</p>`,
 solved:[
-{t:"How wet was the timber?",level:"basic",given:"A sample weighs 120 g as received and 100 g oven-dry.",req:"Moisture content.",assume:"Dry-weight basis.",eq:"MC = (W − W<sub>d</sub>)/W<sub>d</sub>",rows:[["MC","(120 − 100)/100","20 %"]],answer:"20 %: too wet for joinery (season to about 10–12 % for indoor use as taught).",meaning:"The door was hung far wetter, and shrank and split.",mistakes:"Dividing by the wet weight."}],
+{t:"How wet is the wood?",level:"basic",given:"120 g as it came, 100 g after the oven.",req:"Its moisture, and whether it's ready.",assume:"Compared with the dry weight.",eq:"MC = (W − W<sub>d</sub>)/W<sub>d</sub> × 100",
+rows:[["<b>Water</b>","120 − 100","20 g"],["<b>Compared with the dry wood</b> ([[woodmc]])","20/100 × 100","20 %"]],
+answer:"20 %. Too wet for a door, it needs 10 to 12 %.",meaning:"A door of 1 m, that shrinks by 2.5 % when it dries, gets a gap of 25 mm.",mistakes:"People divide by 120."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Specify seasoned, treated heartwood; keep timber off damp floors; anti-termite treatment of soil under buildings; ventilate.</p>
-<p><span class="tag acad">Academic simplification</span>Moisture–strength relations vary by species.</p></div>`,
+<p><span class="tag rec">Good practice</span>Ask for seasoned and treated heartwood. Keep it off wet floors. Treat the soil below the house against termites, and let air in.</p>
+<p><span class="tag acad">Academic simplification</span>Each kind of tree is different. The numbers here are averages.</p></div>`,
 code:[],
 stops:`The door was not "eaten while its carvings stayed" by malice; termites consume cellulose from inside and avoid light, leaving the surface.`,
 practice:[
@@ -76,7 +88,7 @@ practice:[
 {level:"pre",q:"Plywood is made with an odd number of veneers to:",o:["Save glue","Balance stresses and avoid warping","Reduce weight","Increase thickness only"],a:1,w:"Symmetry."},
 {level:"pre",q:"A crack running from the pith outward is a:",o:["Cup shake","Heart shake","Ring shake","Knot"],a:1,w:"Radial from centre."},
 {level:"main",ar:true,q:"Assertion (A): Seasoning increases the strength and durability of timber. Reason (R): Removing water below the fibre saturation point stiffens the fibres and deprives fungi of moisture.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Why season."}],
-remember:["Heartwood durable; sapwood perishable.","MC = (W − W_d)/W_d; FSP ≈ 25–30 %.","Defects: knots, shakes, checks; decay; insects.","Seasoning: air, kiln, water, chemical; preservatives: creosote, CCA; pressure methods.","Plywood: odd number of crossed plies."],
+remember:["Heartwood lasts, sapwood is eaten.", "Moisture = (wet − dry)/dry. It shrinks only below 25 to 30 %.", "Across the rings it shrinks half as much as around them.", "Season to 10 to 12 % for inside.", "Plywood: odd number of sheets, crossed.", "A thick beam chars about 40 mm in an hour."],
 formulas:[["Moisture content","(W − W_d)/W_d × 100"]],
 sources:["PW; BMC; Timber 01–03 (class notes, DPP)","Numbers in qa/act4_checks.py"]
 });
@@ -94,17 +106,30 @@ talk:[
 ["v","As do glass, plastics and paints, each with its own nature."]],
 feeling:`<p>Steel is iron with a little carbon and other elements that give strength and toughness; reinforcing bars are ribbed for bond and made by thermo-mechanical treatment (TMT) for strength with ductility. Aluminium is light and corrosion-resistant; glass is brittle and transparent; polymers are light and durable but weak and creep; FRPs combine strong fibres with polymer matrices. Paints protect surfaces from moisture and corrosion.</p>`,
 voice:{who:"The rusted bar speaks",text:`<p>I lay in the mud through the monsoon with no cover and no name tag. My skin flaked away and with it some of my strength. Stack me on timber, under a roof, with my certificate.</p>`},
-theory:`<h4>Iron and steel</h4>
-<p>Pig iron (blast furnace), cast iron (brittle, about 2–4.5 % C), wrought iron (very low C), steel (up to about 2 % C; structural about 0.2–0.3 %). Steel making: Bessemer, open hearth, basic oxygen, electric arc. Alloying: manganese (strength, deoxidiser), chromium and nickel (stainless, corrosion resistance), silicon, vanadium, molybdenum. Reinforcement: mild steel Fe250, HYSD/TMT Fe415, Fe500, Fe550 (IS 1786, not on disk); structural steel E250 etc. (9.1). Storage: on raised supports, covered; mill certificates and grade marks.</p>
-<h4>Aluminium, glass, polymers, FRP</h4>
-<p>Aluminium: light (about one-third of steel's density), E about 70 GPa, corrosion-resistant oxide film; used in windows, cladding, formwork. Glass: soda-lime, borosilicate, toughened, laminated, wired, insulated glazing units. Polymers: thermoplastics (PVC, polyethylene: soften on heating, recyclable) and thermosets (epoxy, phenolic: set permanently); uses in pipes, membranes, sealants. FRP: glass, carbon, aramid fibres in resin; strengthening (8.2 plate bonding), rebars, sections.</p>
-<h4>Paints</h4>
-<p>Constituents: base (white lead, zinc oxide, titanium dioxide), vehicle (linseed oil), pigment, solvent (thinner), drier, extender. Types: oil, enamel, emulsion, cement, bituminous, anti-corrosive, epoxy; varnish (resin in oil or spirit); distemper (water-based, whiting and glue). Defects: blistering, flaking, chalking, wrinkling, bleeding.</p>
-<p class="trap"><b>Exam traps.</b> Thermoplastics can be remoulded; thermosets cannot. Turpentine is a solvent (thinner), linseed oil a vehicle.</p>`,
-solved:[],
+theory:`<p>This part is for looking things up. The lesson above has a table for each material.</p>
+<h4>Iron and steel ([[steelgrades]])</h4>
+<ul class="plain"><li>Cast iron 2 to 4.5 % of carbon, brittle. Wrought iron nearly none. Steel for buildings 0.15 to 0.3 %.</li>
+<li>Chromium and nickel: stainless. Manganese: tough. Sulphur and phosphorus: bad.</li>
+<li>Bars: Fe415, Fe500, Fe550, D for ductile (IS 1786). Plates and beams: E250 and higher (chapter 9.1).</li>
+<li>1 m of a bar weighs d²/162 kg, d in mm.</li></ul>
+<h4>Aluminium, plastics, fibres, glass</h4>
+<ul class="plain"><li>Aluminium: a third of the weight and a third of the stiffness of steel, no rust.</li>
+<li>Thermoplastics get soft in heat again (PVC, polythene), thermosets never (epoxy, bakelite).</li>
+<li>Fibres in resin: E = E<sub>f</sub>V<sub>f</sub> + E<sub>m</sub>V<sub>m</sub> along them. f means fibre, m matrix, V the share of each.</li>
+<li>Glass: toughened breaks into small blunt pieces, laminated holds together.</li></ul>
+<h4>Paint</h4>
+<p>Base covers, vehicle carries (linseed oil), pigment colours, thinner spreads (turpentine), drier hardens, extender fills. The primer stops the rust.</p>
+<p class="trap"><b>Where people slip in the exam.</b> Thermo<em>plastics</em> can be melted again, thermo<em>sets</em> can't. Linseed oil is the vehicle, turpentine only the thinner. And toughened glass can't be cut any more.</p>`,
+solved:[
+{t:"Can the rusty bars be used?",level:"basic",given:"A bar of 12 mm. 1 m of it, brushed clean, weighs 0.84 kg.",req:"What it should weigh, and how much is gone.",assume:"Steel 7850 kg/m³. About 5 % less is still allowed for this size.",eq:"m = d²/162",
+rows:[["<b>It should weigh</b>","12²/162","0.889 kg"],["<b>Missing</b>","(0.889 − 0.84)/0.889 × 100","5.5 %"]],
+answer:"5.5 % is missing, a little too much. Send some to be tested.",meaning:"The bars at the bottom of the heap, in the water, are worse. Weigh those first.",mistakes:"People judge by the colour. Brown skin alone does no harm, missing steel does."},
+{t:"A bar of glass fibre",level:"pre",given:"60 % of glass (70 000 N/mm²) in resin (3500 N/mm²).",req:"Its stiffness along and across the fibres.",assume:"The fibres all run one way.",eq:"along: E = E<sub>f</sub>V<sub>f</sub> + E<sub>m</sub>V<sub>m</sub><br>across: 1/E = V<sub>f</sub>/E<sub>f</sub> + V<sub>m</sub>/E<sub>m</sub>",
+rows:[["<b>Along</b>","70 000 × 0.60 + 3500 × 0.40","43 400 N/mm²"],["<b>Across</b>","1/(0.60/70 000 + 0.40/3500)","8140 N/mm²"]],
+answer:"43 400 along, 8140 across.",meaning:"Along it has a fifth of the stiffness of steel. So a beam with such bars bends more, though they're stronger.",mistakes:"People use the first formula in both directions. Across, the soft resin decides."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Store steel off the ground and covered; check grade marks and certificates; wire-brush loose rust before use; specify corrosion-resistant coatings in aggressive exposure.</p>
-<p><span class="tag acad">Academic simplification</span>Material properties quoted as typical ranges.</p></div>`,
+<p><span class="tag rec">Good practice</span>Keep steel on blocks and under a roof, sorted by size. Read the marks on the bars and ask for the certificate. Brush off loose rust.</p>
+<p><span class="tag acad">Academic simplification</span>The numbers are usual values. For real work take those of the maker.</p></div>`,
 code:[],
 stops:`The bar did not "lose its name"; unmarked steel is untraceable, which is why traceability by marks and certificates is part of quality control (Act 14).`,
 practice:[
@@ -114,7 +139,7 @@ practice:[
 {level:"pre",q:"TMT bars combine:",o:["High strength with ductility","Low strength with brittleness","High carbon with brittleness","No ribs"],a:0,w:"Quenched surface, ductile core."},
 {level:"pre",q:"Laminated glass is used where:",o:["Cost must be lowest","Safety against shattering is needed","Heat resistance is needed only","Colour is needed"],a:1,w:"Interlayer holds fragments."},
 {level:"main",ar:true,q:"Assertion (A): Reinforcement with loose, flaky rust should be cleaned before use. Reason (R): Loose scale reduces bond with concrete.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Tight thin rust is acceptable."}],
-remember:["Cast iron 2–4.5 % C; steel < 2 %; structural ~0.2–0.3 %.","Cr, Ni: stainless; Mn: strength.","Fe250/415/500/550; TMT.","Thermoplastic vs thermoset; FRP.","Paint: base, vehicle, pigment, solvent, drier, extender."],
+remember:["More carbon: harder, more brittle. Cast iron 2 to 4.5 %, steel for buildings about 0.2 %.", "Fe500D: yields at 500 N/mm², D = ductile. TMT: hard skin, tough core.", "1 m of bar = d²/162 kg.", "Aluminium: a third as heavy, a third as stiff.", "Thermoplastics melt again, thermosets don't.", "Primer stops rust, colour protects the primer."],
 formulas:[],
 sources:["PW; BMC; Steel and Aluminium, Glass & FRP, Plastics, Paints and Varnishes (class notes, DPP)"]
 });
@@ -132,20 +157,31 @@ talk:[
 ["v","From atoms to beams."]],
 feeling:`<p>A material's properties follow from its atoms, their bonds and their arrangement. Metals have crystal lattices whose defects (vacancies, dislocations, grain boundaries) govern strength and ductility; phase diagrams show which phases form at each composition and temperature; heat treatment changes the microstructure and hence the properties. The same ideas explain corrosion, conductivity and magnetism.</p>`,
 voice:{who:"The snapped post speaks",text:`<p>My crystals were coarse and full of impurities, and my slip planes were locked. When the cart struck, I had no way to give, so I cracked along my grains. My neighbour flowed and survived.</p>`},
-theory:`<h4>Structure</h4>
-<p>Bonding: ionic, covalent, metallic, secondary (van der Waals, hydrogen). Crystal structures: simple cubic (APF 0.52), BCC (0.68: α-iron, Cr), FCC (0.74: Al, Cu, γ-iron), HCP (0.74: Zn, Mg). Miller indices for planes and directions. Defects: point (vacancies, interstitials, substitutional), line (edge and screw dislocations), planar (grain boundaries, twins).</p>
-<h4>Phase diagrams and heat treatment</h4>
-<p>Iron–carbon diagram: ferrite, austenite, cementite, pearlite; eutectoid about 0.8 % C (727 °C), eutectic 4.3 % C (1147 °C). Heat treatments: annealing (soft, ductile), normalising (fine grain), hardening by quenching (martensite, hard, brittle), tempering (toughness restored), case hardening.</p>
-<h4>Mechanical properties and testing</h4>
-<p>Tensile test (yield, ultimate, elongation; 5.1), hardness (Brinell, Vickers, Rockwell), impact (Charpy, Izod; ductile–brittle transition), fatigue (S–N curve, endurance limit), creep. Strengthening: grain refinement (Hall–Petch), solid solution, work hardening, precipitation.</p>
-<h4>Corrosion and functional materials</h4>
-<p>Electrochemical corrosion (anode, cathode, electrolyte), galvanic series; prevention: coatings, cathodic protection, inhibitors, design. Conductors, semiconductors (intrinsic, n- and p-type), superconductors, dielectrics, magnetic materials (dia-, para-, ferro-; soft and hard). Composites, ceramics, polymers, nanomaterials.</p>
-<p class="trap"><b>Exam traps.</b> FCC metals stay ductile at low temperature; BCC steels show a ductile–brittle transition. Quenching hardens, tempering toughens.</p>`,
+theory:`<p>This part is for looking things up. The lesson above explains why the post snapped.</p>
+<h4>Atoms and crystals ([[crystals]])</h4>
+<ul class="plain"><li>Bonds: ionic, covalent, metallic, and the weak ones between molecules.</li>
+<li>Filled: simple cubic 52 %, BCC 68 % (iron), FCC 74 % (aluminium, copper), hexagonal 74 % (zinc).</li>
+<li>Faults: points, lines (dislocations), surfaces (grain borders).</li>
+<li>Planes: 1/where they cut the edges (Miller).</li></ul>
+<h4>Making metal stronger</h4>
+<p>Smaller grains (Hall and Petch: σ<sub>y</sub> = σ₀ + k/√d), foreign atoms, bending it cold, tiny hard particles.</p>
+<h4>Steel and heat ([[ironcarbon]])</h4>
+<ul class="plain"><li>Ferrite is soft, cementite hard, pearlite both in layers, austenite only when hot, martensite when quenched.</li>
+<li>0.8 % at 727 °C is the eutectoid, 4.3 % at 1147 °C the eutectic.</li>
+<li>Annealing: soft. Normalising: fine grains. Quenching: hard and brittle. Tempering: tough again.</li></ul>
+<h4>Breaking and rusting</h4>
+<p>Charpy finds the temperature at which steel gets brittle ([[charpy]]). Fatigue comes from many loads, creep from heat and time. Rust needs water, air and two places with different voltage. Against it: coats, zinc, a counter-current.</p>
+<p class="trap"><b>Where people slip in the exam.</b> BCC steel gets brittle in the cold, FCC metals don't. A corner belongs to eight cells, a face to two. Quenching makes hard, tempering makes tough.</p>`,
 solved:[
-{t:"How full is a crystal?",level:"basic",given:"Hard-sphere atoms of radius r in FCC (a = 2√2 r, 4 atoms per cell) and BCC (a = 4r/√3, 2 atoms per cell).",req:"Atomic packing factors.",assume:"Hard spheres.",eq:"APF = n(4/3)πr³/a³",rows:[["FCC","4 × (4/3)π(√2/4)³","0.740"],["BCC","2 × (4/3)π(√3/4)³","0.680"]],answer:"FCC 0.74, BCC 0.68.",meaning:"Close-packed FCC has many slip systems: aluminium and copper stay ductile even in the cold.",mistakes:"Using the wrong atoms per cell."}],
+{t:"How full is a crystal?",level:"basic",given:"Balls of the radius r. FCC: 4 in a cube of a = 2√2 r. BCC: 2 in a cube of a = 4r/√3.",req:"Which share of the room is filled.",assume:"The balls touch. APF is the share that's filled, n the number of atoms in a cube.",eq:"APF = n × (4/3)πr³/a³",
+rows:[["<b>FCC</b> ([[crystals]]), r/a = 1/(2√2)","4 × (4/3) × π × (1/(2√2))³","0.74"],["<b>BCC,</b> r/a = √3/4","2 × (4/3) × π × (√3/4)³","0.68"]],
+answer:"74 % and 68 %.",meaning:"That's why iron shrinks when it changes from BCC to FCC in the heat.",mistakes:"People count 8 + 1 = 9 atoms in BCC. Each corner belongs to eight cubes."},
+{t:"Smaller grains, stronger steel",level:"pre",given:"σ₀ = 70 N/mm², k = 0.74 N/mm² × √m. The grains shrink from 0.04 mm to 0.01 mm.",req:"The yield stress before and after.",assume:"Hall and Petch.",eq:"σ<sub>y</sub> = σ₀ + k/√d",
+rows:[["<b>Coarse,</b> d = 4 × 10⁻⁵ m","70 + 0.74/√(4 × 10⁻⁵)","187 N/mm²"],["<b>Fine,</b> d = 1 × 10⁻⁵ m","70 + 0.74/√(1 × 10⁻⁵)","304 N/mm²"]],
+answer:"187 and 304 N/mm².",meaning:"It's the only way that makes steel stronger and tougher at the same time.",mistakes:"People put in d in mm. k goes with metres here."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Specify tested, traceable steel with impact properties for cold or dynamic service; avoid dissimilar-metal contact in wet conditions; cathodic protection for buried pipes.</p>
-<p><span class="tag acad">Academic simplification</span>Hard-sphere and ideal-crystal models; real materials are polycrystalline with mixed defects.</p></div>`,
+<p><span class="tag rec">Good practice</span>For cold places order steel whose Charpy value is tested. Don't let two different metals touch where it's wet. Give pipes in the ground a block of zinc or a counter-current.</p>
+<p><span class="tag acad">Academic simplification</span>Atoms aren't hard balls, and real metal has many small crystals. But the picture explains a lot.</p></div>`,
 code:[],
 stops:`The post did not "refuse to give"; with dislocations pinned and grain boundaries weakened by impurities, cleavage fracture needed less energy than plastic flow.`,
 practice:[
@@ -155,7 +191,7 @@ practice:[
 {level:"pre",q:"The eutectoid composition of steel is about:",o:["0.02 % C","0.8 % C","2 % C","4.3 % C"],a:1,w:"Pearlite (0.76–0.8 % in different texts)."},
 {level:"pre",q:"Cathodic protection makes the protected structure the:",o:["Anode","Cathode","Electrolyte","Insulator"],a:1,w:"Sacrificial anode or impressed current."},
 {level:"main",ar:true,q:"Assertion (A): Fine-grained steel is both stronger and tougher than coarse-grained steel. Reason (R): Grain boundaries obstruct dislocation motion and crack propagation.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Hall–Petch."}],
-remember:["Bonds: ionic, covalent, metallic, secondary.","APF: SC 0.52, BCC 0.68, FCC/HCP 0.74.","Defects: point, line (dislocations), planar.","Fe–C: eutectoid ~0.8 % C at 727 °C; eutectic 4.3 % C.","Anneal, normalise, quench, temper; Charpy for toughness."],
+remember:["Filled: BCC 68 %, FCC 74 %.", "Metal bends because dislocations move. What stops them makes it strong.", "Fine grains: σ_y = σ₀ + k/√d.", "BCC steel is brittle in the cold, FCC isn't.", "Quench: hard. Temper: tough. Anneal: soft. Normalise: fine.", "Two metals in water: the one nearer to magnesium dissolves."],
 formulas:[["Packing factor","APF = n(4/3)πr³/a³"],["Hall–Petch","σ_y = σ_0 + kd^(−1/2)"]],
 relief:"The kiln burns its bricks fully and the salt-free earth is chosen; the godown's cement stands on platforms and is used in order; the sand is washed and weighed; the hall's slab is cured under wet sacking; the cube register shows its results above the line; new doors of seasoned, treated heartwood hang in the temple; the steel lies covered, with its certificates. On a clear morning, without a word, a potter at the kiln lifts a brick from the stack, taps it, and smiles at the ring.",
 blessing:"Agni, who tempers clay and steel: what has passed through the fire well endures.",
@@ -167,23 +203,28 @@ t:"Why did the lamp at the jetty go out?",short:"Wires, insulators, magnets, chi
 sub:"Conductors, resistivity and temperature; thermoelectric effects; superconductors; dielectrics, polarisation and losses; piezo-, pyro- and ferroelectric materials; magnetic materials, hysteresis, ferrites; semiconductors, doping, Hall effect",
 builds:`<a href="#act4-q9">4.9 Material science</a>`,leads:`<a href="#act5-q1">5.1 Stress and strain</a>`,
 walk:{place:"The jetty after sunset",plain:true,why:["poor engineering"],sees:"A new solar lamp on the jetty has gone dark. In its open box, a copper wire is twisted together with an aluminium one, and the joint has turned to green and white powder in the salt air."},
-theory:`<h4>Conductors</h4>
-<div class="eq">J = σE<br>σ = ne²τ/m = neμ<br>ρ₂ = ρ₁(1 + αΔT)<br>alloy: ρ = ρ<sub>thermal</sub> + ρ<sub>residual</sub></div>
-<p>Superconductors lose all resistance below T<sub>c</sub> and push the magnetic field out (Meissner effect). H<sub>c</sub> = H<sub>0</sub>[1 − (T/T<sub>c</sub>)²].</p>
-<h4>Dielectrics</h4>
-<div class="eq">D = ε<sub>0</sub>E + P = ε<sub>0</sub>ε<sub>r</sub>E<br>P = ε<sub>0</sub>(ε<sub>r</sub> − 1)E = NαE<br>tan δ = ε″/ε′<br>loss for each volume = ωε<sub>0</sub>ε′ tan δ E²</div>
-<p>Electronic and ionic polarisation don't depend on temperature. Orientational polarisation goes with 1/T.</p>
-<h4>Magnetic materials</h4>
-<div class="eq">B = μ<sub>0</sub>(H + M)<br>M = χ<sub>m</sub>H<br>μ<sub>r</sub> = 1 + χ<sub>m</sub></div>
-<p>Diamagnetic: χ<sub>m</sub> small and negative. Paramagnetic: small and positive. Ferromagnetic: very large, with hysteresis, up to the Curie temperature (iron 1043 K).</p>
-<h4>Semiconductors</h4>
-<div class="eq">σ = e(nμ<sub>n</sub> + pμ<sub>p</sub>)<br>np = n<sub>i</sub>²<br>V<sub>H</sub> = BI/(n e w)<br>R<sub>H</sub> = 1/(ne)<br>μ = σR<sub>H</sub></div>
-<p class="trap"><b>Exam traps.</b> A metal conducts worse when it's hot, a pure semiconductor better. A doped semiconductor is still neutral as a whole. All ferroelectric materials are pyroelectric, and all pyroelectric ones piezoelectric, but not the other way round.</p>`,
+theory:`<p>This part is for looking things up. The lesson above explains each letter.</p>
+<h4>What conducts</h4>
+<div class="eq">J = σE<br>σ = ne²τ/m = neμ<br>ρ₂ = ρ₁(1 + αΔT)<br>H<sub>c</sub> = H₀[1 − (T/T<sub>c</sub>)²]</div>
+<p>In an alloy the resistance from heat and the one from faults add up. A superconductor below T<sub>c</sub> has no resistance and pushes the magnetic field out.</p>
+<h4>What insulates</h4>
+<div class="eq">P = ε₀(ε<sub>r</sub> − 1)E = NαE<br>tan δ = ε″/ε′<br>heat in each m³ = ωε₀ε′ tan δ E²</div>
+<h4>Magnets ([[loop410]])</h4>
+<div class="eq">B = μ₀(H + M)<br>M = χ<sub>m</sub>H<br>μ<sub>r</sub> = 1 + χ<sub>m</sub></div>
+<p>χ<sub>m</sub> is a little below 0 for diamagnetic, a little above 0 for paramagnetic and very large for ferromagnetic materials, for iron up to 1043 K.</p>
+<h4>Semiconductors ([[bands410]])</h4>
+<div class="eq">σ = e(nμ<sub>n</sub> + pμ<sub>p</sub>)<br>np = n<sub>i</sub>²<br>V<sub>H</sub> = BI/(new)<br>R<sub>H</sub> = 1/(ne)</div>
+<p class="trap"><b>Where people slip in the exam.</b> A hot metal conducts worse, a hot pure semiconductor better. A doped one is still neutral as a whole. And everything ferroelectric is also pyroelectric and piezoelectric, but not the other way round.</p>`,
 solved:[
-{t:"Magnetic field in a material",level:"main",given:"Magnetisation M = 3300 A/m, flux density B = 0.0044 Wb/m².",req:"Field intensity H and relative permeability.",assume:"M parallel to H.",eq:"B = μ₀(H + M)",rows:[["H","0.0044/(4π × 10⁻⁷) − 3300","201 A/m"],["μr","1 + 3300/201.4","17.4"]],answer:"H = 201 A/m; relative permeability 17.4.",meaning:"Most of the field comes from the material itself.",mistakes:"Forgetting to subtract M."}],
+{t:"How strong is this magnet?",level:"main",given:"M = 3300 A/m, B = 0.0044 T.",req:"H and μ<sub>r</sub>.",assume:"M and H point the same way.",eq:"B = μ₀(H + M)<br>μ<sub>r</sub> = 1 + M/H",
+rows:[["<b>H and M together</b>","0.0044/(4π × 10⁻⁷)","3501 A/m"],["<b>H alone</b>","3501 − 3300","201 A/m"],["<b>How many times stronger</b> than in air","1 + 3300/201","17.4"]],
+answer:"H = 201 A/m, μ<sub>r</sub> = 17.4.",meaning:"Nearly all of the field comes from the material itself.",mistakes:"People forget to take away M and get μ<sub>r</sub> = 1."},
+{t:"How much voltage is lost on the way to the lamp?",level:"basic",given:"A copper wire of 2.5 mm², 100 m there and 100 m back, 10 A. ρ = 1.72 × 10⁻⁸ ohm·m at 20 °C, α = 0.0039. In the sun it has 60 °C.",req:"The voltage that's lost.",assume:"The joints are good.",eq:"R = ρL/A<br>ρ₂ = ρ₁(1 + αΔT)<br>V = IR",
+rows:[["<b>Copper at 60 °C</b>","1.72 × 10⁻⁸ × (1 + 0.0039 × 40)","1.99 × 10⁻⁸ ohm·m"],["<b>Resistance,</b> there and back","1.99 × 10⁻⁸ × 200/(2.5 × 10⁻⁶)","1.59 ohm"],["<b>Lost</b>","10 × 1.59","15.9 V"]],
+answer:"16 V of 230, that's 7 %.",meaning:"That's more than you should lose. Take 4 mm², and it's 10 V.",mistakes:"People count the wire only once. The current also has to come back."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Never twist copper and aluminium together. Use a bimetal clamp, keep it dry and seal it. Choose the wire by the current and the length, so that little voltage is lost.</p>
-<p><span class="tag acad">Academic simplification</span>Free electrons are treated like a gas. The full picture needs quantum mechanics.</p></div>`,
+<p><span class="tag rec">Good practice</span>Never twist copper and aluminium together. Take a clamp made for both, keep it dry and seal it. Choose the wire by the current and by its length.</p>
+<p><span class="tag acad">Academic simplification</span>We let electrons run like a gas. The full picture needs quantum mechanics.</p></div>`,
 code:[],
 stops:`A salty joint between two metals is a small battery, and the aluminium dissolves.`,
 practice:[
@@ -192,7 +233,7 @@ practice:[
 {level:"pre",q:"For the core of a transformer you want",o:["a fat hysteresis loop","a thin hysteresis loop","a diamagnetic material","a superconductor"],a:1,w:"The area of the loop is lost as heat."},
 {level:"pre",q:"In a superconductor below its critical temperature, the magnetic susceptibility is",o:["0","+1","−1","very large"],a:2,w:"B = 0, so M = −H."},
 {level:"pre",q:"Which polarisation gets weaker with heat?",o:["electronic","ionic","orientational","none"],a:2,w:"Heat shakes the dipoles out of line: 1/T."}],
-remember:["σ = neμ; hot metal conducts worse, hot silicon better.","Superconductor: R = 0 and B = 0.","P = ε₀(ε_r − 1)E; loss with tan δ.","B = μ₀(H + M); loop area = heat.","np = ni²; Hall effect gives type, number and mobility."],
+remember:["σ = n e μ. Hot metal conducts worse, hot silicon better.", "Superconductor: no resistance and no field inside.", "P = ε₀(ε_r − 1)E. Heat with tan δ.", "B = μ₀(H + M). The area of the loop is lost as heat.", "n p = n_i². The Hall effect tells kind, number and how easily they run."],
 formulas:[["Resistance and temperature","ρ₂ = ρ₁(1 + αΔT)"],["Polarisation","P = ε₀(ε_r − 1)E"],["Flux density","B = μ₀(H + M)"],["Mass action","np = ni²"],["Hall coefficient","R_H = 1/(ne)"]],
 relief:"The jetty lamp burns through the night. Every joint on the shore now sits in a sealed box, with the right clamp, and the boatmen come home by its light.",
 blessing:"Agni, lightning in the cloud and lamp in the hand: may your light find a clean path.",
