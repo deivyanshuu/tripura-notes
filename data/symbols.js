@@ -3286,6 +3286,8 @@ w = load per metre
 L = span
 I = second moment of area, mm⁴
 δ = sag in the middle, mm
+b_f = width of the flange, mm
+d = depth of the web between the flanges, mm
 
 ## 9.1$
 I_z = second moment of area about the strong axis
@@ -3302,6 +3304,11 @@ f_yw = yield strength of the web
 d = depth of the web between the roundings
 M_p = plastic moment
 M_y = moment at first yield
+
+## 9.1^
+β_b = 1 for plastic and compact sections, Z_e/Z_p for semi-compact ones
+Z_p = section modulus when the whole section yields, mm³
+f_y = yield stress of the steel, N/mm²
 
 ## 9.2
 V_dsb = strength of one bolt in shear
@@ -3371,7 +3378,7 @@ n = number of bolts
 K = 0.7 for a right angle
 e = distance of the hole from the edge of the plate
 
-## 9.2$@A shop fillet weld
+## 9.2$@A weld made in the shop
 ! m
 
 ## 9.2@T = 0.9 f_ub
@@ -3440,6 +3447,10 @@ Tdb1 | Tdb2 = the two ways in which a block can tear out
 ## 9.3&
 p_s = stagger: distance between holes along the pull
 
+## 9.3^
+# 0.9 = the code counts only nine tenths of the breaking strength across holes
+# 1.4 | 0.076 = from tests on angles that were bolted at one leg
+
 ## 9.3~
 ! A
 
@@ -3493,6 +3504,12 @@ b_f = width of the flange
 t_f = thickness of the flange
 t_s = thickness of the base plate
 
+## 9.4^
+# 2.5 | 0.3 = from bending of a plate in two directions, with Poisson's ratio 0.3
+
+## 9.4$@Another curve
+! c
+
 ## 9.5
 M_d = design bending strength
 Z_p = plastic section modulus
@@ -3533,6 +3550,7 @@ I_t = torsion constant, mm⁴
 I_w = warping constant: resistance of the two flanges when the section twists, mm⁶
 L = length between two places where the top flange is held, mm
 E = Young's modulus of steel, N/mm²
+h_f = distance between the middles of the flanges, mm
 
 ## 9.5&
 ε = √(250/f_y)
@@ -3543,6 +3561,7 @@ K_y | K_LT | C_my = factors for how load and moment act together
 M_y | M_z = moments about the two axes
 M_dy | M_dz = the most the section can take about each
 h_f = distance between the flanges
+I = second moment of area
 
 ## 9.6
 EOT = electric overhead travelling crane
@@ -3610,6 +3629,9 @@ C_pi = pressure coefficient inside
 ## 9.7&
 F = wind force
 A = area of the surface
+
+## 9.7$@Wind on the new market shed
+k = one of the four factors k₁ to k₄ for the wind speed
 
 ## 9.8
 w = load on every metre at which the beam collapses, kN/m
