@@ -5603,6 +5603,10 @@ L = length of road needed
 R = radius of the curve, m
 N = the road falls 1 in N
 
+## 13.1$@How long must the road
+h = height to climb, m
+L = length of the road, m
+
 ## 13.2
 L = length of the vehicle from axle to axle, m
 e = superelevation: how much the road is banked
@@ -5662,10 +5666,13 @@ e = superelevation
 L = length of the transition or of the vertical curve, m
 h = height of the object on the road
 
+## 13.2$@Four short ones
+! A
+
 ## 13.2@4.4 = (√ @@ dip: 1 in 30 @@ below the tangent at the distance x @@ 1 in 30 up, 1 in 20 down
 L = length of the vertical curve, m
 
-## 13.2@SSD = v t @@ at 80 km/h (22.2 @@ 90 km/h, down to 30 @@ 12.2 m of marks
+## 13.2@SSD = v t @@ at 80 km/h = 22.2 @@ 90 km/h, down to 30 @@ 12.2 m of marks
 f = friction of the tyres along the road
 
 ## 13.2@V = (α/β)(1
@@ -5701,6 +5708,10 @@ C = mass of water that fills the pot, kg
 # 100 = makes it a percentage
 W = mass of the stones in the pot, kg
 
+## 13.3$@How strong is the soil
+P = load on this soil, kg
+P_s = load on crushed stone, kg
+
 ## 13.4
 W = axle load, kN
 W_s = standard axle load, 80 kN
@@ -5720,6 +5731,11 @@ z = depth
 d = gap between the two tyres
 S = distance between the middles of the two tyres
 # 365 = days in a year
+
+## 13.4$@How many axles
+p = share of the axles
+W = load of the axle, kN
+F = damage factor of one lorry
 
 ## 13.5
 σ_c = stress at the corner
@@ -5820,6 +5836,7 @@ GSB = granular sub-base
 WMM = wet mix macadam
 DBM = dense bituminous macadam
 BC = bituminous concrete
+w = share of water in the earth, compared with the dry earth
 
 ## 13.7%
 D = deflection to design for
@@ -5827,6 +5844,15 @@ D = deflection to design for
 ## 13.7&
 σ = standard deviation
 ! IRI
+
+## 13.7$@Is this layer
+V = volume of the hole, m³
+M_s = mass of the sand in the hole, kg
+ρ_s = density of the sand, kg/m³
+M = mass of the earth out of the hole, kg
+ρ = density of the earth with its water, kg/m³
+ρ_d = dry density, kg/m³
+w = share of water
 
 ## 13.8
 e = cant: height of the outer rail above the inner
@@ -5861,6 +5887,10 @@ W = weight on the driving wheels, tonnes
 
 ## 13.8%
 T = pull of the locomotive
+σ = stress in the rail from the heat, N/mm²
+E = stiffness of steel, N/mm²
+α = how much steel grows for 1 °C
+ΔT = how much warmer the rail is than when it was fixed, °C
 
 ## 13.8&
 W = weight of the train
@@ -5875,9 +5905,21 @@ D = distance between the middles of the two tracks, m
 ## 13.9
 TBM = tunnel boring machine
 
+## 13.9$@Do the two teams
+x = shift in the middle, m
+L = way of one team, m
+δ = error of the angle
+
 ## 13.10
 v = speed of the ship, m/s
 m = mass of the ship, kg
+
+## 13.10$@How deep for the ship
+E = energy of the ship, J
+m = mass of the ship, kg
+v = speed of the ship, m/s
+F = push on the wall, N
+s = way by which the fender gives, m
 
 ## 13.11
 ART = airport reference temperature
@@ -5898,6 +5940,11 @@ ICAO = International Civil Aviation Organization
 
 ## 13.11%
 T = standard temperature at that height, °C
+h = height above the sea, m
+
+## 13.11$@How long must the runway
+T = planning temperature, °C
+T₀ = normal temperature at that height, °C
 h = height above the sea, m
 
 ## 14.1

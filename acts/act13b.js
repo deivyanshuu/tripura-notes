@@ -12,20 +12,24 @@ talk:[
 ["v","And testing is how we see it. Let's go layer by layer."]],
 feeling:`<p>Construction turns a design into layers: the subgrade and embankment compacted in thin lifts at the right moisture (3.3), granular sub-base and base, then bituminous or concrete layers placed hot (or fresh), compacted and cured. Each layer is tested before the next covers it. Maintenance then keeps water out and the surface sealed; evaluation measures when strengthening is needed.</p>`,
 voice:{who:"The sunken embankment speaks",text:`<p>They dumped me in thick heaps and drove over me once. The rain found every void in me, and I settled under the road. Build me in thin layers, rolled at the right moisture, and test me.</p>`},
-theory:`<h4>Earthwork</h4>
-<p>Embankment in layers (about 200–250 mm loose), compacted to specified dry density at near OMC; cuts with stable slopes and drains; mass-haul diagram for balancing cut and fill (Act 2).</p>
-<h4>Pavement layers</h4>
-<ul class="plain"><li>GSB (granular sub-base, drainage and filter), WMM (wet mix macadam, plant-mixed graded aggregate), WBM (water bound macadam, traditional).</li>
-<li>Prime coat (low-viscosity binder on granular base), tack coat (thin binder between bituminous layers).</li>
-<li>Bituminous macadam (BM), dense bituminous macadam (DBM), bituminous concrete (BC), semi-dense BC (SDBC), surface dressing, mastic asphalt.</li>
-<li>Concrete pavements: slip-form or fixed-form paving, curing, joint sawing and sealing (13.5).</li></ul>
-<h4>Quality and maintenance</h4>
-<p>Field density (sand replacement, core cutter, nuclear gauge), layer thickness, surface regularity (straight edge), binder content, temperature of mix. Maintenance: routine (patching, crack sealing, drains), periodic (renewal coats), special. Evaluation: Benkelman beam rebound deflection for overlay design (characteristic deflection = mean + 2σ for important roads), roughness (bump integrator, IRI), skid resistance.</p>
-<p class="trap"><b>Exam traps.</b> Prime coat on porous granular surfaces; tack coat between bituminous layers. Benkelman beam measures rebound deflection under a standard axle.</p>`,
-solved:[],
+theory:`<p>This part is for looking things up. The lesson above shows why a new bank sank.</p>
+<h4>The bank</h4>
+<p>Layers of 20 to 25 cm, with the right moisture, rolled to 95 to 97 % of the density from the laboratory. Each one is tested with the sand test ([[sandhole137]]), the core cutter or a nuclear gauge.</p>
+<h4>The layers of the road ([[pavement]])</h4>
+<ul class="plain"><li>GSB: coarse gravel that lets water out.</li>
+<li>WMM: crushed stone mixed with water in a plant and rolled. WBM: the older way, stones rolled first and then filled with water and fine stuff.</li>
+<li>Prime coat: thin bitumen that soaks into the stone layer. Tack coat: a sticky film between two black layers.</li>
+<li>Black layers: bituminous macadam (BM) or dense macadam (DBM) below, bituminous concrete (BC) on top.</li></ul>
+<h4>Keeping it alive</h4>
+<p>Every day: holes, cracks, ditches. Every few years: a new thin top. The Benkelman beam measures how much the road springs back below a loaded lorry. For important roads you design for the average + 2σ. Also measured are the bumps and how slippery it is.</p>
+<p class="trap"><b>Where people slip in the exam.</b> The prime coat goes on stones, the tack coat between black layers. And compare the dry density with the laboratory, not the wet one.</p>`,
+solved:[
+{t:"Is this layer rolled well enough?",level:"basic",given:"A hole in the bank gave 1.98 kg of earth with 10 % of water. 1.45 kg of sand filled it, the sand has 1450 kg/m³. In the laboratory the greatest dry density was 1850 kg/m³. 97 % are asked.",req:"The dry density, and whether it's enough.",assume:"The sand falls into the hole as loosely as in its own test.",eq:"V = M<sub>s</sub>/ρ<sub>s</sub><br>ρ = M/V<br>ρ<sub>d</sub> = ρ/(1 + w)",
+rows:[["<b>Volume of the hole</b> ([[sandhole137]])","1.45/1450","0.0010 m³"],["<b>Density</b> with its water","1.98/0.0010","1980 kg/m³"],["<b>Dry density</b>","1980/(1 + 0.10)","1800 kg/m³"],["<b>Compared with the laboratory</b>","1800/1850","97.3 % ✓"]],
+answer:"1800 kg/m³, 97 %. The next layer may come.",meaning:"The test has to be made for every layer. Later nobody can reach the lower ones any more.",mistakes:"People compare the 1980. The water makes it look better than it is."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>MoRTH specifications (not on disk) for layer thickness and compaction; test strips; third-party quality audits (Act 14).</p>
-<p><span class="tag acad">Academic simplification</span>Laboratory compaction targets assume uniform borrow soil; field variability is controlled by frequent testing.</p></div>`,
+<p><span class="tag rec">Good practice</span>Roll a test piece first, and see how often the roller must pass. And let somebody check who doesn't work for the builder.</p>
+<p><span class="tag acad">Academic simplification</span>The laboratory tests one bag of earth. In the bank it changes from lorry to lorry, so test often.</p></div>`,
 code:[],
 stops:`The embankment did not "settle" from rain alone; its air voids, left by poor compaction, collapsed when wetted.`,
 practice:[
@@ -35,7 +39,7 @@ practice:[
 {level:"pre",q:"Field density of compacted soil can be measured by:",o:["Marshall test","Sand replacement method","Penetration test","Los Angeles test"],a:1,w:"Or core cutter."},
 {level:"pre",q:"A prime coat is applied on:",o:["Old bituminous surface","Porous granular base","Concrete slab","Subgrade only"],a:1,w:"Penetrates and seals."},
 {level:"main",ar:true,q:"Assertion (A): Embankments are built in thin layers. Reason (R): Compaction equipment can densify only a limited depth effectively.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Lift thickness."}],
-remember:["Thin lifts at OMC; test density.","GSB, WMM/WBM, prime, BM/DBM, tack, BC.","Prime on granular; tack between bituminous.","Benkelman: mean + 2σ deflection.","Roughness IRI; skid resistance."],
+remember:["Layers of 20 to 25 cm, right moisture, 95 to 97 % of the laboratory density.", "Sand test: volume = mass of sand/density of sand. Compare the dry density.", "From below: gravel, crushed stone, prime coat, black layer, tack coat, black layer.", "Prime coat on stones, tack coat between black layers.", "Benkelman beam: how much the road springs back, average + 2σ."],
 formulas:[["Characteristic deflection","D = mean + 2σ"]],
 sources:["PW; Highway; Highway Development and Construction (class notes); maintenance evaluation thin","Numbers in qa/act13_checks.py"]
 });
@@ -53,26 +57,31 @@ talk:[
 ["v","Exactly. And on curves it is also a guide that must tilt for the train's speed: cant. Let's design both."]],
 feeling:`<p>A railway track is a ladder of rails, sleepers and ballast that spreads wheel loads to the formation and guides the wheels. Wheels are coned so that they centre themselves and ease round curves. On curves, the outer rail is raised (cant) so that the train's weight helps provide the centripetal force; trains faster or slower than the equilibrium speed feel cant deficiency or excess.</p>`,
 voice:{who:"The buckled rail speaks",text:`<p>I was laid in cool weather, held by thin ballast. Each summer afternoon I wanted to grow longer, and could not. Today I could bear it no more and stepped sideways. Hold me with deep shoulders and lay me at the right temperature.</p>`},
-theory:`<h4>Track</h4>
-<ul class="plain"><li>Gauges (Indian Railways): broad 1676 mm, metre 1000 mm, narrow 762/610 mm; standard 1435 mm (metro and high-speed).</li>
-<li>Rails: flat-footed sections (52 kg, 60 kg), wear, creep (longitudinal movement; anchors), welding (flash-butt, thermit); short welded, long welded and continuous welded rails (LWR/CWR) with stress-free temperature and switch expansion joints.</li>
-<li>Sleepers: wooden, steel, cast iron, concrete (PSC, most common now); sleeper density M + x (M rail length in m).</li>
-<li>Ballast: broken stone, depth and shoulder width per standard; fastenings: elastic rail clips, liners, pads.</li>
-<li>Coning of wheels (1 in 20) and tilting of rails.</li></ul>
-<h4>Resistance and haulage</h4>
-<p>Train resistance: rolling, journal, wind (speed-dependent), gradient (W × slope), curve. Hauling capacity = μ × weight on driving axles (μ about 0.2 dry). Grade compensation on curves (BG 0.04 % per degree, as in PW notes).</p>
-<h4>Curves and cant</h4>
-<div class="eq">Equilibrium cant e = GV²/(127R) (G centre-to-centre of rails, mm; V km/h; R m)<br>degree of curve D ≈ 1750/R (BG, 30.5 m chord)</div>
-<p>Cant deficiency (higher speed) and cant excess (lower speed) limits as in PW notes (BG: deficiency 75 mm generally; maximum cant 165–185 mm by route). Maximum permissible speed from cant + allowed deficiency; transition curves (cubic parabola) and negative cant on turnouts from curves.</p>
-<h4>Points, crossings, stations, signals</h4>
-<p>Turnout: switches (tongue and stock rails), crossing (nose, wing rails), check rails, lead; crossing number N (1 in N; angle by right-angle method tan α = 1/N). Crossovers, diamonds, scissors. Stations and yards (marshalling yards: flat, gravity, hump). Signalling and interlocking (prevent conflicting routes). Maintenance (mechanised tamping, track recording). Modernisation: LWR/CWR, concrete sleepers, high-speed corridors, dedicated freight corridors, Kavach (dated facts: check official sources; no PW source).</p>
-<p class="trap"><b>Exam traps.</b> Cant uses gauge G between rail centres (≈ 1750 mm for BG). Creep and buckling are different: creep is longitudinal movement; buckling is lateral instability under compression.</p>`,
+theory:`<p>This part is for looking things up. The lesson above shows why the track bent.</p>
+<h4>The track ([[track]])</h4>
+<ul class="plain"><li>Gauges: broad 1676 mm, metre 1000 mm, narrow 762 or 610 mm, standard 1435 mm (metro, high speed).</li>
+<li>Rails of 52 or 60 kg for a metre, welded together. They're fixed at a middle temperature.</li>
+<li>Sleepers: M + x on one rail, M is its length in m. Mostly prestressed concrete.</li>
+<li>Broken stone holds them. Its depth is half the free distance between two sleepers.</li>
+<li>Wheels are cones, 1 in 20.</li></ul>
+<h4>Bends ([[cant138]])</h4>
+<div class="eq">e = GV²/(127R)<br>R = 1750/D</div>
+<p>G is the distance between the middles of the rails, 1750 mm on broad gauge, and D the degree of the bend. The fast train may lack 75 mm, the slow one may have 75 mm too much. The greatest tilt is 165 mm.</p>
+<h4>Pulling</h4>
+<p>Pull = μ × weight on the driving wheels, μ about 0.2. Against it work rolling, air, slope and bend. On broad gauge a bend costs like a slope of 0.04 % for each degree.</p>
+<h4>Turnouts ([[turnout138]])</h4>
+<p>1 in N, N = cot α. Tongue rails lead the wheel, the crossing lets it through the other rail, check rails keep it away from the nose. Interlocking: the signal turns green only if the way is set.</p>
+<p class="trap"><b>Where people slip in the exam.</b> For the tilt use 1750 mm, not the gauge 1676. Creep is a rail that wanders along, buckling one that bends to the side. And only the weight on the driving wheels pulls.</p>`,
 solved:[
-{t:"Cant and speed on the siding's curve",level:"main",given:"BG (G ≈ 1750 mm); radius 875 m; equilibrium speed 80 km/h; cant deficiency limit 75 mm.",req:"Degree of curve, equilibrium cant, maximum speed.",assume:"Formulas as in PW notes.",eq:"e = GV²/127R<br>V<sub>max</sub> = √[127R(e + C<sub>d</sub>)/G]",rows:[["D","1750/875","2°"],["e","1750 × 80²/(127 × 875)","100.8 mm"],["V<sub>max</sub>","√[127 × 875 × 175.8/1750]","105.7 km/h"]],answer:"2° curve, 101 mm cant, maximum speed about 105 km/h.",meaning:"Slow goods trains on this curve run with cant excess, wearing the inner rail.",mistakes:"Using the gauge 1676 mm instead of the rail-centre distance."},
-{t:"Hauling, turnouts and sleepers",level:"basic",given:"(a) Locomotive with 6 driving axles of 22 t, μ = 0.2. (b) Crossing number 12. (c) 13 m rails, sleeper density M + 7.",req:"(a) Tractive effort; (b) crossing angle; (c) sleepers per rail.",assume:"Right-angle method in (b).",eq:"T = μW<br>tan α = 1/N",rows:[["(a)","0.2 × 6 × 22 = 0.2 × 132","26.4 t"],["(b)","tan⁻¹(1/12)","4.76°"],["(c)","13 + 7","20 sleepers per rail length"]],answer:"26.4 t; 4.76°; 20.",meaning:"Adhesion limits what a locomotive can pull up a gradient.",mistakes:"Using total locomotive weight instead of driving-axle weight."}],
+{t:"Tilt and speed on a bend",level:"main",given:"Broad gauge, R = 875 m, average speed 80 km/h, 75 mm may be missing.",req:"The degree of the bend, the tilt and the greatest speed.",assume:"G = 1750 mm.",eq:"e = GV²/(127R)<br>V = √[127R(e + 75)/G]",
+rows:[["<b>Degree</b>","1750/875","2°"],["<b>Tilt</b> ([[cant138]])","1750 × 80²/(127 × 875)","101 mm"],["<b>Greatest speed</b>","√[127 × 875 × (100.8 + 75)/1750]","106 km/h"]],
+answer:"2°, 101 mm, 106 km/h.",meaning:"A slow goods train has too much tilt here and wears the inner rail.",mistakes:"People put in the gauge, 1676. The train stands on the middles of the rails."},
+{t:"Pull, angle and sleepers",level:"basic",given:"(a) An engine with 6 driving axles of 22 t, μ = 0.2. (b) A turnout 1 in 12. (c) Rails of 13 m, M + 7 sleepers.",req:"(a) The pull. (b) The angle. (c) Sleepers under one rail.",assume:"Dry rails.",eq:"T = μW<br>N = cot α",
+rows:[["<b>(a)</b>","0.2 × 6 × 22","26.4 t"],["<b>(b)</b>","tan⁻¹(1/12)","4.8°"],["<b>(c)</b>","13 + 7","20"]],
+answer:"26.4 t, 4.8°, 20 sleepers.",meaning:"On wet or oily rails μ falls to a half. Then sand is blown under the wheels.",mistakes:"In (a) people take the whole engine. Wheels that only roll along don't pull."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Indian Railways permanent way and LWR manuals (not on disk): stress-free (destressing) temperature, ballast shoulders, hot-weather patrolling; elastic fastenings; regular tamping.</p>
-<p><span class="tag acad">Academic simplification</span>Cant formulas assume steady speed and ignore track irregularities.</p></div>`,
+<p><span class="tag rec">Good practice</span>Fix the rails at the right temperature. Keep enough stones at the sides, and spring clips on every sleeper. Let someone walk along the track on hot days.</p>
+<p><span class="tag acad">Academic simplification</span>The formula is for a steady speed on a perfect track.</p></div>`,
 code:[],
 stops:`The rail did not "step aside"; the compressive force EαΔT·A exceeded the lateral resistance of ballast and fastenings, so the track buckled (5.11).`,
 practice:[
@@ -82,7 +91,7 @@ practice:[
 {level:"pre",q:"Creep of rails is:",o:["Vertical wear","Longitudinal movement of rails","Lateral buckling","Corrosion"],a:1,w:"Anchors resist it."},
 {level:"pre",q:"Interlocking ensures:",o:["Rails are welded","Signals and points cannot set conflicting routes","Sleepers are spaced","Trains are cleaned"],a:1,w:"Safety."},
 {level:"main",ar:true,q:"Assertion (A): Long welded rails need adequate ballast shoulders. Reason (R): The ballast provides the lateral resistance against buckling under thermal compression.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The siding."}],
-remember:["Gauges: BG 1676, MG 1000, NG 762/610, SG 1435 mm.","Sleeper density M + x.","Cant e = GV²/127R; D ≈ 1750/R (BG).","Tractive effort = μ × driving-axle weight.","Crossing: tan α = 1/N (right-angle)."],
+remember:["Broad gauge 1676 mm, middles of the rails 1750 mm.", "Heat: σ = E α ΔT. The stones at the sides keep the rail from bending out.", "Tilt e = G V²/(127 R), R = 1750/D. 75 mm may be missing.", "Pull = 0.2 × weight on the driving wheels.", "Turnout 1 in N: N = cot α."],
 formulas:[["Cant","e = GV²/(127R)"],["Maximum speed","V = √[127R(e + C_d)/G]"],["Degree of curve (BG)","D ≈ 1750/R"],["Hauling","T = μW"]],
 sources:["PW; Non-Highway Transport; Railway Track, Points and Crossings (class notes, DPP); modernisation: no PW source, dated facts flagged","Photo: rail buckling (Wikimedia Commons; credit in the photo caption)","Numbers in qa/act13_checks.py"]
 });
@@ -100,21 +109,23 @@ talk:[
 ["v","Exactly."]],
 feeling:`<p>Tunnels carry roads, railways, water and services through hills and under cities. Their shape follows the ground pressure (circular or horseshoe in weak ground), their method follows the ground (drill and blast or TBM in rock, shields and cut-and-cover in soft ground), and their lining and support follow the geology encountered, observed as the tunnel advances (NATM).</p>`,
 voice:{who:"The tunnel's fault zone speaks",text:`<p>I am the broken rock between two good ones. They came through me without asking, and left me unsupported. Ask the geologist, bolt and shotcrete me, and I will hold the hill over your boats.</p>`},
-theory:`<h4>Types and shapes</h4>
-<p>By purpose (traffic, conveyance, services), by ground (rock, soft ground), by shape (circular, horseshoe, D-shaped, egg-shaped, rectangular for cut and cover).</p>
-<h4>Surveying and geology</h4>
-<p>Surface survey, transfer of alignment and levels underground through shafts (plumb wires, gyro-theodolites) and portals; geological investigation (Act 2.10): rock type, joints, faults, water; rock mass classification (RMR, Q system) guides support.</p>
-<h4>Methods</h4>
-<ul class="plain"><li>Rock: full-face, heading and bench, drift methods; drill and blast; tunnel boring machines.</li>
-<li>Soft ground: needle beams, forepoling, liner plates, shields, compressed air, TBMs with pressure balance; cut and cover for shallow urban tunnels.</li>
-<li>NATM: use the ground as part of the support, with shotcrete, rock bolts and monitoring of convergence.</li></ul>
-<h4>Services</h4>
-<p>Lining (concrete, precast segments), drainage, mucking (rail, conveyor, trucks), lighting, ventilation (natural for short tunnels; mechanical longitudinal or transverse for long ones), dust control and safety.</p>
-<p class="trap"><b>Exam traps.</b> NATM relies on controlled deformation and monitoring. Cut and cover is for shallow tunnels only.</p>`,
-solved:[],
+theory:`<p>This part is for looking things up. The lesson above goes through one tunnel that fell in.</p>
+<h4>Before digging</h4>
+<p>Walk over the hill with a geologist, drill, send sound through it. Cross a fault at a right angle. The rock is given marks (RMR, Q), and they tell you how much support it needs. From inside always drill 20 to 30 m ahead.</p>
+<h4>Ways of digging</h4>
+<ul class="plain"><li>Rock ([[faces139]]): full face, top first and then the rest, a small tunnel first. With explosives or with a boring machine.</li>
+<li>Soft ground: rods driven in ahead, needle beams, steel plates, compressed air, shield. If it's not deep: open trench, build, cover.</li>
+<li>NATM: the rock holds itself. Sprayed concrete, bolts, and measure how it moves.</li></ul>
+<h4>Shape and equipment</h4>
+<p>Circle in soft ground, horseshoe in soft rock, arch on straight walls in good rock, egg for sewers. A finished tunnel needs a lining, a slope with a channel, light, air and ways out.</p>
+<p class="trap"><b>Where people slip in the exam.</b> In NATM the rock is allowed to move a little, and you measure it. And an open trench is only for shallow tunnels.</p>`,
+solved:[
+{t:"Do the two teams meet, and when?",level:"basic",given:"A tunnel of 1000 m is dug from both ends. Each round gives 3 m, two rounds a day at each end. One team is wrong by one minute.",req:"How far it misses the middle, and how many days it takes.",assume:"The rock is good all the way. x is the shift, δ the error of the angle, L the way.",eq:"x = L tan δ",
+rows:[["<b>Way of each team</b>","1000/2","500 m"],["<b>Shift in the middle</b> ([[meet139]])","500 × tan(1/60°)","0.145 m"],["<b>Way in one day,</b> each end","2 × 3","6 m"],["<b>Days</b>","500/6","84 days"]],
+answer:"14.5 cm, 84 days.",meaning:"With a boring machine it would be faster. But it needs months before it can start.",mistakes:"People take one minute for nothing. A minute is 29 cm in a kilometre."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Probe holes ahead of the face; support installed immediately in weak zones; convergence monitoring; ventilation design for vehicle emissions and fire.</p>
-<p><span class="tag acad">Academic simplification</span>Rock is idealised as continuous; real behaviour is governed by joints and faults.</p></div>`,
+<p><span class="tag rec">Good practice</span>Drill thin holes ahead. In weak rock put in the support at once. Measure how the walls move. And plan the air for the smoke of a fire, not only for exhaust.</p>
+<p><span class="tag acad">Academic simplification</span>The drawing shows rock without cracks. Real rock breaks along its joints and faults.</p></div>`,
 code:[],
 stops:`The fault zone did not "ask"; its low strength and stand-up time meant it collapsed before any support was placed.`,
 practice:[
@@ -124,7 +135,7 @@ practice:[
 {level:"pre",q:"Alignment is transferred underground through a shaft using:",o:["Benkelman beam","Plumb wires (or gyro-theodolite)","Rain gauges","Current meter"],a:1,w:"Act 2."},
 {level:"pre",q:"Long road tunnels typically need:",o:["Natural ventilation only","Mechanical ventilation","No ventilation","Compressed air"],a:1,w:"Emissions and fire."},
 {level:"main",ar:true,q:"Assertion (A): Geological investigation is essential before tunnelling. Reason (R): Rock conditions govern the method, support and cost of a tunnel.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The canal tunnel."}],
-remember:["Shapes: circular, horseshoe, D, egg, rectangular.","Rock: drill & blast, TBM; soft: shield, forepoling, cut & cover.","NATM: shotcrete + bolts + monitoring.","Transfer alignment via shafts.","Ventilation: natural (short), mechanical (long)."],
+remember:["The load goes around the tunnel. Only the loose rock must be held.", "Rock: explosives or a boring machine. Soft ground: shield, forepoling, open trench.", "NATM: sprayed concrete, bolts, and measure.", "One minute of error is 29 cm in a kilometre.", "Air: wind up to about 500 m, then fans."],
 formulas:[],
 sources:["PW; Non-Highway Transport; Tunnel Engineering (thin; one class file)"]
 });
@@ -142,20 +153,24 @@ talk:[
 ["v","Everything connects."]],
 feeling:`<p>A harbour gives vessels shelter from waves and enough depth to berth and turn. Breakwaters create calm water; wharves, quays and jetties let ships load; fenders and dolphins absorb berthing impact; docks hold water at a constant level or allow ships to be repaired dry. Coastal sediment moves along shores (littoral drift) and into channels, so dredging is a permanent part of port operation.</p>`,
 voice:{who:"The silted berth speaks",text:`<p>Every flood laid a little of the hills in me. Now I am a mudbank where boats once tied up. Dredge me, and green the hills, or move me to where the current runs deep.</p>`},
-theory:`<h4>Classification and site</h4>
-<p>Natural, semi-natural, artificial; harbours of refuge, commercial, fishing, military; ports (harbour plus terminal facilities). Site: depth, shelter, sediment regime, connections to land transport, foundation conditions, room to expand.</p>
-<h4>Structures</h4>
-<ul class="plain"><li>Breakwaters: rubble mound (stone, armour units such as tetrapods), vertical wall, composite.</li>
-<li>Berthing: wharves and quays (parallel to shore), piers and jetties (projecting), dolphins (isolated mooring structures), fenders (energy absorption).</li>
-<li>Docks: wet docks (impounded water at constant level, lock entrances), dry docks (for repair), floating docks.</li>
-<li>Transit sheds and warehouses; navigational aids: lighthouses, light vessels, buoys, beacons.</li></ul>
-<h4>Coastal processes and dredging</h4>
-<p>Tides (spring and neap), waves (height, period, fetch), littoral drift; groynes and breakwaters change drift patterns (accretion updrift, erosion downdrift). Dredgers: grab, bucket, suction, cutter-suction, trailing suction hopper; capital and maintenance dredging.</p>
-<p class="trap"><b>Exam traps.</b> A pier projects into the water; a quay lies along the shore. Wet docks maintain water level with lock gates.</p>`,
-solved:[],
+theory:`<p>This part is for looking things up. The lesson above shows what ships need.</p>
+<h4>Harbours</h4>
+<p>Natural, half natural or built by people. For trade, fishing, the navy or shelter. A harbour is the calm water, a port also has everything for loading. Look for deep water, shelter, little sand, firm ground and a road.</p>
+<h4>Structures ([[harbour1310]])</h4>
+<ul class="plain"><li>Breakwater: heap of stones or tetrapods, upright wall, or a wall on a heap.</li>
+<li>Along the shore: wharf or quay. Out into the water: pier or jetty. Standing alone, to tie ships to: dolphin. Rubber in front: fender.</li>
+<li>Wet dock: its gate keeps the water high. Dry dock: pumped empty for repairs. Floating dock: a tub that lifts the ship.</li>
+<li>Lighthouse, light ship, buoys and beacons show the way.</li></ul>
+<h4>Water and sand</h4>
+<p>Spring tides are the largest, neap tides the smallest. Waves grow with the wind and with the length of open water (fetch). The sand wanders along the coast: a wall collects it on one side, and the other side is eaten away ([[drift]]). Dredgers take mud out with a grab, with buckets or with a pump.</p>
+<p class="trap"><b>Where people slip in the exam.</b> A pier sticks out, a quay lies along the shore. The depth is measured at the lowest water. And the sand collects on the side from which it comes.</p>`,
+solved:[
+{t:"How deep for the ship, and how hard does it land?",level:"basic",given:"A ship of 10 000 tonnes goes 9 m deep. 0.6 m for waves and 0.9 m to spare. It touches the wall at 0.2 m/s, and the fender gives by 0.25 m.",req:"The depth, the energy, and the push on the wall.",assume:"The push of the fender stays the same while it gives.",eq:"E = ½mv²<br>F = E/s",
+rows:[["<b>Depth</b> at the lowest water ([[berth1310]])","9 + 0.6 + 0.9","10.5 m"],["<b>Energy</b>","½ × 10 000 000 × 0.2²","200 000 J"],["<b>Push</b>","200 000/0.25","800 000 N = 800 kN"]],
+answer:"10.5 m, 200 kJ, 800 kN.",meaning:"A wall without rubber gives perhaps 1 cm. Then it would be 20 000 kN.",mistakes:"People measure the depth at the average water. Twice a day it's lower."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Model studies (10.5) of currents and sediment for new berths; maintenance dredging budgets; catchment treatment upstream (11.6).</p>
-<p><span class="tag acad">Academic simplification</span>Sediment transport is highly variable; field monitoring guides dredging.</p></div>`,
+<p><span class="tag rec">Good practice</span>Try currents and sand in a model before you build. Keep money for dredging every year. And look after the hills where the mud comes from.</p>
+<p><span class="tag acad">Academic simplification</span>Nobody can calculate exactly how much sand will come. So measure the depth again and again.</p></div>`,
 code:[],
 stops:`The berth did not "fill itself"; where the river slows near the bank, its sediment settles (Stokes, 10.7), and nothing removed it.`,
 practice:[
@@ -165,7 +180,7 @@ practice:[
 {level:"pre",q:"A wet dock is:",o:["A dock for ship repair","A basin with lock gates maintaining water level","A floating dock","A breakwater"],a:1,w:"Tidal harbours."},
 {level:"pre",q:"Fenders are provided to:",o:["Guide ships at night","Absorb berthing impact","Break waves","Dredge silt"],a:1,w:"Energy absorption."},
 {level:"main",ar:true,q:"Assertion (A): A groyne on a coast causes accretion on one side and erosion on the other. Reason (R): It interrupts littoral drift.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Updrift and downdrift."}],
-remember:["Natural, semi-natural, artificial harbours.","Breakwaters: rubble mound, vertical, composite.","Quay/wharf along shore; pier/jetty projecting; dolphins; fenders.","Wet, dry, floating docks.","Dredging: capital and maintenance."],
+remember:["A harbour needs deep and calm water.", "Depth = draught + waves + something to spare, at the lowest water.", "Along the shore: quay. Out into the water: pier.", "A wall collects sand on one side and starves the other.", "Fender: energy ½ m v² = push × way."],
 formulas:[],
 sources:["PW; Non-Highway Transport; Port, Harbour and Docks (class notes)"]
 });
@@ -183,22 +198,25 @@ talk:[
 ["v","Let's compute its length for Tripura's summer."]],
 feeling:`<p>An airport's layout begins with the wind: runways are aligned so that the crosswind component stays within limits for a high percentage of the time (wind rose). Its length begins with the aircraft's needs at sea level in standard conditions and grows with elevation, temperature and gradient. Taxiways, aprons and terminals follow the traffic.</p>`,
 voice:{who:"The old airstrip speaks",text:`<p>I was laid across the wind and cut short. On summer afternoons the air was too thin for planes to leave me. Turn me into the wind and lengthen me for the heat.</p>`},
-theory:`<h4>Planning and orientation</h4>
-<p>Site: flat land, good approaches free of obstructions, soil, drainage, weather (fog), access, noise, expansion room. Wind rose (type I direction–duration, type II, type III with speeds): choose orientation giving the highest wind coverage within the allowable crosswind (ICAO coverage of 95 %).</p>
-<h4>Runway length corrections (ICAO, as in PW notes)</h4>
-<ul class="plain"><li>Elevation: +7 % per 300 m above MSL.</li>
-<li>Temperature: +1 % per 1 °C that the airport reference temperature (ART = T<sub>a</sub> + (T<sub>m</sub> − T<sub>a</sub>)/3, monthly mean of daily mean and of daily maximum for the hottest month) exceeds the standard temperature at that elevation (15 °C − 6.5 °C per 1000 m).</li>
-<li>Check: combined elevation and temperature correction should not exceed 35 % (else special study).</li>
-<li>Gradient: +20 % per 1 % effective gradient (applied after the others).</li></ul>
-<h4>Geometry and facilities</h4>
-<p>Runway width, shoulders, strips, transverse and longitudinal gradients, sight distance; taxiways and high-speed exit taxiways (turn-off angles around 30°); aprons, terminal concepts (linear, pier, satellite, transporter), hangars; visual aids (approach and runway lighting, markings, PAPI); air traffic control.</p>
-<p class="trap"><b>Exam traps.</b> Apply corrections in order: elevation, then temperature on the corrected length, then gradient. ART uses one-third of the difference.</p>`,
+theory:`<p>This part is for looking things up. The lesson above goes through one runway that was too short.</p>
+<h4>Which way? ([[windrose]])</h4>
+<p>Against the wind that blows most often. The runway must be usable on 95 % of the days without too much wind from the side. Otherwise you need two.</p>
+<h4>How long? ([[runway]])</h4>
+<ul class="plain"><li>Height: 7 % more for each 300 m.</li>
+<li>Heat: 1 % more for each °C that the planning temperature T<sub>a</sub> + (T<sub>m</sub> − T<sub>a</sub>)/3 lies above the normal one, 15 − 0.0065h. T<sub>a</sub> is the average of the hottest month, T<sub>m</sub> the average of its daily highest.</li>
+<li>Height and heat together at most 35 %.</li>
+<li>Slope: 20 % more for each per cent, (highest − lowest point)/length.</li></ul>
+<h4>The rest</h4>
+<p>Taxiways and quick exits at about 30°, places to stand, terminal (in a line, with piers, with satellites), hangars, lights and marks, tower. Look for flat land without hills, fog, birds and houses.</p>
+<p class="trap"><b>Where people slip in the exam.</b> First the height, then the heat on the new length, then the slope. And take only a third of the difference between T<sub>m</sub> and T<sub>a</sub>.</p>`,
 sim:{name:"runway",title:"lengthen for the heat",cap:"ICAO runway length corrections: basic length, elevation, monthly mean and maximum temperatures of the hottest month, and effective gradient."},
 solved:[
-{t:"Runway for the plateau (PW sheet)",level:"main",given:"Basic runway length 2000 m; elevation 270 m; hottest month: mean of daily mean 31 °C, mean of daily maximum 46 °C; effective gradient 0.25 %.",req:"Corrected runway length.",assume:"ICAO corrections in sequence.",eq:"height: + 7 % for each 300 m<br>ART = T<sub>a</sub> + (T<sub>m</sub> − T<sub>a</sub>)/3<br>standard temperature = 15 − 0.0065 × height<br>heat: + 1 % for each °C above it<br>slope: + 20 % for each 1 % of effective gradient",rows:[["Elevation","7 % × 270/300 = 6.3 %","2000 → 2126 m"],["Standard temperature","15 − 0.0065 × 270","13.245 °C"],["ART","31 + (46 − 31)/3","36 °C"],["Temperature correction","(36 − 13.245) % of 2126","+483.8 m → 2609.8 m"],["Combined check","6.3 + 22.76","29.1 % < 35 % ✓"],["Gradient","20 % × 0.25 = 5 % of 2609.8","+130.5 m → 2740.3 m"]],answer:"About 2740 m (PW key 2740.27 m).",meaning:"Summer heat added more length than the plateau's height.",mistakes:"Applying all percentages to the basic length."}],
+{t:"How long must the runway on the plateau be?",level:"main",given:"2000 m under the best conditions. 270 m above the sea. Hottest month: average 31 °C, average of the daily highest 46 °C. Slope 0.25 %.",req:"The length.",assume:"One step after the other. T is the planning temperature, T₀ the normal one at the height h.",eq:"T = T<sub>a</sub> + (T<sub>m</sub> − T<sub>a</sub>)/3<br>T₀ = 15 − 0.0065h",
+rows:[["<b>Height</b> ([[runway]])","2000 × (1 + 0.07 × 270/300)","2126 m"],["<b>Normal temperature</b> there","15 − 0.0065 × 270","13.2 °C"],["<b>Planning temperature</b>","31 + (46 − 31)/3","36 °C"],["<b>Heat</b>","2126 × (1 + (36 − 13.245)/100)","2610 m"],["<b>Check:</b> height and heat together","2610/2000 − 1","30.5 % < 35 % ✓"],["<b>Slope</b>","2610 × (1 + 0.20 × 0.25)","2740 m"]],
+answer:"2740 m.",meaning:"The heat adds 480 m, the height only 126. On a cool morning a much shorter run is enough.",mistakes:"People take the 46 °C. In the hottest hour you can wait."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>ICAO Annex 14 and DGCA requirements (not on disk); obstacle limitation surfaces; wildlife hazard control; noise contours in land-use planning.</p>
-<p><span class="tag acad">Academic simplification</span>Basic length is aircraft-specific; corrections are for planning, not for operational performance.</p></div>`,
+<p><span class="tag rec">Good practice</span>Keep the air around the runway free of towers, and rubbish dumps far away, because of the birds. And don't allow houses where it's loud.</p>
+<p><span class="tag acad">Academic simplification</span>Each plane needs its own length. These rules are for planning, the pilot calculates again for every flight.</p></div>`,
 code:[],
 stops:`The strip was not "too short" by itself; thinner, hotter air reduces engine thrust and lift, so take-off distance grows, which the corrections capture.`,
 practice:[
@@ -208,7 +226,7 @@ practice:[
 {level:"pre",q:"Standard temperature at 1000 m elevation:",o:["15 °C","8.5 °C","21.5 °C","0 °C"],a:1,w:"15 − 6.5."},
 {level:"pre",q:"Gradient correction:",o:["7 % per 1 %","20 % per 1 % effective gradient","1 % per 1 %","35 %"],a:1,w:"Applied last."},
 {level:"main",ar:true,q:"Assertion (A): Airports at high elevation need longer runways. Reason (R): Lower air density reduces lift and engine thrust.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Elevation correction."}],
-remember:["Elevation +7 %/300 m; temperature +1 %/°C over standard; gradient +20 %/1 %.","Standard T = 15 − 0.0065h.","ART = T_a + (T_m − T_a)/3.","Elevation + temperature ≤ 35 %.","Wind coverage 95 %."],
+remember:["Height: 7 % for each 300 m. Heat: 1 % for each °C. Slope: 20 % for each per cent.", "Planning temperature T_a + (T_m − T_a)/3, normal one 15 − 0.0065h.", "Height and heat together at most 35 %.", "Against the wind, usable on 95 % of the days.", "Number on the runway: direction divided by ten."],
 formulas:[["Standard temperature","T = 15 − 0.0065h"],["ART","T_a + (T_m − T_a)/3"],["Gradient correction","20 % per 1 %"]],
 relief:"The link road stands on a raised bank with culverts; the sharp curve above the ghat is banked, signed and fenced; the quarry trucks cross a weighbridge; the bypass slabs are doweled and sealed; the junction's lights turn green on time; the siding is relaid and ballasted; the jetty's berth is dredged. On the first market day, without a word, a bus pulls into the stand and children step down with their satchels.",
 blessing:"Pūṣan, guardian of paths and travellers: what is well made leads safely home.",

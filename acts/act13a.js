@@ -19,18 +19,24 @@ talk:[
 ["v","And the first decision of every road. Let's see what controls it."]],
 feeling:`<p>Road planning starts with the network: what places to connect, by what class of road. Then each road's alignment is chosen through surveys: map study, reconnaissance, preliminary and final location surveys. The obligatory points, the terrain, the gradients, the floods and the cost decide the line. Drainage is not an afterthought: water is a road's worst enemy.</p>`,
 voice:{who:"The washed-out road speaks",text:`<p>I took the shortest path and lay low across the fields. The water had always crossed here; I stood in its way with one small pipe. Raise me, give me culverts, and I will stay.</p>`},
-theory:`<h4>Development and classification</h4>
-<p>Plans: Jayakar Committee (1927), Nagpur Plan (1943), Bombay Plan (1961), Lucknow Plan (1981); programmes NHDP, PMGSY (rural roads), Bharatmala (current programme details change; check official sources). Classification: expressways, national highways, state highways, major and other district roads, village roads; urban: arterial, sub-arterial, collector, local. Patterns: rectangular, radial, hexagonal, star-and-grid.</p>
-<h4>Alignment</h4>
-<p>Requirements: short, easy, safe, economical. Controls: obligatory points (bridge sites, towns, passes; points to avoid), traffic, geometric design (gradients, curves), economics, terrain, drainage, stability (avoid landslide-prone slopes), monotony. Hill roads: ruling gradient, hairpin bends, avoiding unstable slopes. Surveys: map study, reconnaissance, preliminary (with alternatives), final location and detailed survey (Act 2).</p>
-<h4>Drainage</h4>
-<p>Surface: camber, side drains, catch-water drains on hill roads; cross-drainage: culverts and causeways sized for the design flood (11.3); subsurface: lowering the water table and intercepting seepage below the pavement (subgrade must stay dry).</p>
-<p class="trap"><b>Exam traps.</b> Nagpur plan: star-and-grid pattern; Lucknow plan: 20-year targets. Obligatory points can be points to pass through or to avoid.</p>`,
+theory:`<p>This part is for looking things up. The lesson above shows why the road was in the wrong place.</p>
+<h4>A good line</h4>
+<ul class="plain"><li>Short, easy to drive, safe and cheap to build and to keep.</li>
+<li>Obligatory points: places it must pass (bridge, pass, town) and places it must avoid (swamp, sliding slope, graves).</li>
+<li>In the hills the slope decides the length: length = height × (1/slope). In a bend make the slope gentler by (30 + R)/R %, at most 75/R %, but never below 4 %.</li>
+<li>Surveys: map, a walk (reconnaissance), measuring the best lines (preliminary), pegging out the final one.</li></ul>
+<h4>Keep it dry</h4>
+<p>Camber on top, ditches at the side, a ditch above the road on a hillside, and the road high above the ground water or on a layer of coarse sand. Bridges and pipes for the flood from chapter 11.3.</p>
+<h4>Plans and classes</h4>
+<p>Jayakar Committee 1927, Nagpur plan 1943, Bombay plan 1961, Lucknow plan 1981, later NHDP and PMGSY for the villages. Classes: expressway, national highway, state highway, major and other district roads, village roads. In a town: arterial, sub-arterial, collector and local streets.</p>
+<p class="trap"><b>Where people slip in the exam.</b> The Nagpur plan has the pattern of a star with a grid. And an obligatory point can also be one that the road must avoid.</p>`,
 solved:[
-{t:"How long must a hill road be?",level:"basic",given:"The new road must climb 120 m to the ridge; ruling gradient for mountainous terrain 1 in 20 (5 %, IRC as given in the PW notes).",req:"Minimum length of climb.",assume:"Uniform ruling gradient.",eq:"L = rise × 20",rows:[["L","120 × 20","2.4 km"]],answer:"At least 2.4 km of climbing road, more with hairpins and grade compensation on curves.",meaning:"Gradient, not distance on the map, sets the length of hill roads.",mistakes:"Ignoring that curves need flatter gradients."}],
+{t:"How long must the road to the temple be?",level:"basic",given:"The ridge is 120 m above the plain. A lorry can climb 1 in 20.",req:"The shortest possible road.",assume:"The same slope all the way.",eq:"L = h × 20",
+rows:[["<b>Length</b> ([[climb131]])","120 × 20","2400 m"]],
+answer:"At least 2.4 km.",meaning:"With bends it gets longer still, because the slope must be gentler there.",mistakes:"People measure the way on the map, 600 m. The height decides, not the map."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Keep the formation level above the high flood level with freeboard; provide culverts at every natural drainage line (11.3); IRC guidelines (not on disk) for drainage and alignment.</p>
-<p><span class="tag acad">Academic simplification</span>Alignment choice is a multi-criteria decision; cost–benefit and environmental impact (12.11) are part of it.</p></div>`,
+<p><span class="tag rec">Good practice</span>Build the road higher than the highest flood, and put a pipe or a small bridge wherever water runs in the rains.</p>
+<p><span class="tag acad">Academic simplification</span>Here only length and slope count. In reality you also weigh cost, forest, houses and fields.</p></div>`,
 code:[],
 stops:`The road was not "in the water's way" by bad luck; it blocked a drainage line whose flood flow could be computed, and its culvert was too small for it.`,
 practice:[
@@ -40,7 +46,7 @@ practice:[
 {level:"pre",q:"Catch-water drains are used on:",o:["Plain roads","Hill roads","Runways","Rail yards"],a:1,w:"Intercept hill-side runoff."},
 {level:"pre",q:"An obligatory point to avoid would be:",o:["A bridge site","A religious place or unstable slope","A town to be served","A mountain pass"],a:1,w:"Negative control."},
 {level:"main",ar:true,q:"Assertion (A): A road alignment should be kept above the highest flood level where possible. Reason (R): Saturated subgrades and overtopping cause rapid pavement failure.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Drainage."}],
-remember:["Plans: Jayakar 1927, Nagpur 1943, Bombay 1961, Lucknow 1981.","Short, easy, safe, economical.","Controls: obligatory points, traffic, geometrics, economics, terrain, drainage.","Surveys: map, reconnaissance, preliminary, final location.","Water: camber, side drains, culverts, subsurface drains."],
+remember:["Short, easy, safe, cheap. First mark where it must pass and where it must not.", "Length in the hills = height × (1/slope).", "Map, walk, measure, peg out.", "Keep water away: camber, ditches, openings, a road that lies high.", "Plans: 1927 Jayakar, 1943 Nagpur, 1961 Bombay, 1981 Lucknow."],
 formulas:[["Hill road length","L ≥ rise × (1/ruling gradient)"]],
 sources:["PW; Highway; Highway Development and Construction (class notes, DPP)","Numbers in qa/act13_checks.py"]
 });
@@ -58,27 +64,35 @@ talk:[
 ["v","Let's compute what this curve needed."]],
 feeling:`<p>A vehicle on a curve needs a sideways force towards the centre; it comes from banking (superelevation) and tyre friction. Sight distance must be at least the distance to perceive, react and brake. Transitions ease the change from straight to curve; vertical curves smooth crests and sags so that drivers can see over them and feel no jolt.</p>`,
 voice:{who:"The curve speaks",text:`<p>I am sharp, flat and hidden. Drivers meet me at the speed of the long straight behind me and find me too late. Bank me, warn of me, cut back the rock so they can see me.</p>`},
-theory:`<h4>Sight distances (IRC values as in PW notes)</h4>
-<ul class="plain"><li>SSD = vt + v²/[2g(f ± 0.01n)] (t = 2.5 s, f ≈ 0.35–0.40 depending on speed; n % gradient).</li>
-<li>OSD (two-way) = d<sub>1</sub> + d<sub>2</sub> + d<sub>3</sub> = v<sub>b</sub>t + (v<sub>b</sub>T + 2s) + vT, s = 0.7v<sub>b</sub> + 6 m, T = √(4s/a).</li>
-<li>ISD (intermediate) = 2 × SSD.</li></ul>
-<h4>Horizontal curves</h4>
-<div class="eq">e + f = v²/(gR) = V²/(127R)<br>design: e = V²/(225R) (75 % speed, no friction), limited to e<sub>max</sub> (7 % plain and rolling, 10 % hills as in PW notes), then check f ≤ 0.15<br>else restrict speed</div>
-<ul class="plain"><li>Extra widening W<sub>e</sub> = nl²/(2R) + V/(9.5√R) (mechanical + psychological).</li>
-<li>Transition length: L = v³/(CR), C = 80/(75 + V) (0.5–0.8 m/s³); also by rate of introducing superelevation and by IRC empirical formula; adopt the largest.</li>
-<li>Set-back distance m = R − (R − d)cos(S/[2(R − d)]), the angle in radians (S < L<sub>c</sub>).</li></ul>
-<h4>Vertical curves</h4>
-<p>Summit (L &gt; S): L = NS²/[2(√H + √h)²] (= NS²/4.4 for SSD with H = 1.2 m, h = 0.15 m); valley: headlight sight distance L = NS²/(1.5 + 0.035S) (L &gt; S) and comfort L = 2√(Nv³/C); deviation angle N = algebraic difference of grades.</p>
-<p class="trap"><b>Exam traps.</b> Use (f − 0.01n) for descending grades. e = V²/225R is a design step, not a law. Mechanical widening uses wheelbase l and number of lanes n.</p>`,
+theory:`<p>This part is for looking things up. The lesson above goes through one dangerous bend.</p>
+<h4>How far one must see</h4>
+<ul class="plain"><li>To stop: SSD = vt + v²/[2g(f ± 0.01n)], t = 2.5 s, f about 0.35 to 0.40, n the slope in %, plus uphill. On one lane for both directions twice as much.</li>
+<li>To overtake: OSD = v<sub>b</sub>t + (v<sub>b</sub>T + 2s) + vT, s = 0.7v<sub>b</sub> + 6 m, T = √(4s/a). v<sub>b</sub> is the slow vehicle.</li>
+<li>In between: 2 × SSD.</li></ul>
+<h4>Bends</h4>
+<div class="eq">e + f = V²/(127R)<br>for mixed traffic: e = V²/(225R)</div>
+<ul class="plain"><li>e at most 7 % on the plain and 10 % in the hills. Then check that f isn't more than 0.15. If it is, lower the speed.</li>
+<li>Wider by W<sub>e</sub> = nl²/(2R) + V/(9.5√R).</li>
+<li>Transition: L = v³/(CR) with C = 80/(75 + V), or from the tilt ([[tilt132]]), or 2.7V²/R. The largest counts.</li>
+<li>Free of rock: m = R − (R − d)cos(S/[2(R − d)]), the angle in radians.</li></ul>
+<h4>Hilltops and dips</h4>
+<p>N is the change of the slope. Hilltop, L longer than S: L = NS²/4.4. Dip: L = NS²/(1.5 + 0.035S), and for comfort L = 2√(Nv³/C).</p>
+<p class="trap"><b>Where people slip in the exam.</b> v is in m/s and V in km/h. Downhill take f − 0.01n. And if L comes out shorter than S, use the other formula.</p>`,
 deriv:[{t:"Superelevation and friction",open:true,steps:["On a banked curve, resolve forces along the bank: centrifugal mv²/R cos θ balanced by W sin θ plus friction f(W cos θ + mv²/R sin θ).","For small θ, tan θ = e, and neglecting small products: v²/(gR) = (e + f)/(1 − ef) ≈ e + f.","In km/h: V²/(127R) = e + f."],res:"e + f = V²/(127R)"}],
 sim:{name:"curve",title:"bank the curve",cap:"Superelevation and friction on a horizontal curve: design speed, radius and superelevation limit. See whether friction demand exceeds 0.15 and the speed that must be posted."},
 solved:[
-{t:"What the curve needed",level:"main",given:"Design speed 80 km/h; radius 200 m; e<sub>max</sub> 0.07; f ≤ 0.15; two-lane road, wheelbase 6 m.",req:"Superelevation, friction demand, safe speed, extra widening.",assume:"IRC design steps (PW notes).",eq:"e = V²/225R<br>f = V²/127R − e",rows:[["e (75 % speed)","80²/(225 × 200)","0.142 > 0.07 → use 0.07"],["f required","80²/(127 × 200) − 0.07","0.182 > 0.15 ✗"],["Allowable speed","√(127 × 200 × 0.22)","74.8 km/h: post 70–75 km/h"],["Extra widening","2 × 6²/(2 × 200) + 80/(9.5√200)","0.18 + 0.60 = 0.78 m"]],answer:"Bank at 7 %, widen by about 0.8 m, and limit speed to about 75 km/h with signs well before the curve.",meaning:"The flat, unsigned curve demanded friction no tyre could reliably give.",mistakes:"Using e = 0.142 beyond the maximum."},
-{t:"PW sight-distance and transition numbers",level:"pre",given:"(a) 120 km/h, f 0.37, 5 % up gradient, t 2.5 s. (b) Vehicle stops in 3 s leaving 11.2 m of skid. (c) Spot speeds 60–70 (12), 70–80 (18), 80–90 (30), 90–100 (10); design for the mode, f 0.35, t 2.4 s. (d) Transition for 82 km/h, R 200 m (centrifugal criterion).",req:"(a) SSD; (b) f; (c) SSD; (d) length.",assume:"Uniform deceleration.",eq:"SSD = vt + v²/2g(f + 0.01n)",rows:[["(a)","33.33 × 2.5 + 33.33²/(2g × 0.42)","218.3 m"],["(b) v, f","2 × 11.2/3 = 7.47 m/s; (7.47/3)/g","0.254"],["(c) mode","80 + 12/32 × 10","83.75 km/h"],["(c) SSD","0.278 × 83.75 × 2.4 + 83.75²/(254 × 0.35)","134.7 m"],["(d) C, L","80/157 = 0.51; 22.78³/(0.51 × 200)","115.9 → 120 m"]],answer:"218.3 m; 0.254; 134.7 m; 120 m (PW keys).",meaning:"Upgrades help braking; downgrades hurt.",mistakes:"(b) taking v = s/t (that is the average speed)."},
-{t:"A crest on the hill road (PW sheet)",level:"pre",given:"+3 % meets −2.5 %; VPI at chainage 1000 m, level 100 m; SSD 180 m.",req:"Length and the VPC and VPT.",assume:"L > S; IRC heights (NS²/4.4).",eq:"L = NS²/4.4",rows:[["N","0.03 + 0.025","0.055"],["L","0.055 × 180²/4.4","405 m (> 180 ✓)"],["VPC","1000 − 202.5; 100 − 0.03 × 202.5","(797.5 m, 93.925 m)"],["VPT","1000 + 202.5; 100 − 0.025 × 202.5","(1202.5 m, 94.94 m)"]],answer:"405 m; VPC (797.5, 93.925), VPT (1202.5, 94.94) (PW key).",meaning:"A short crest hides the road beyond from a driver's eye.",mistakes:"Using L < S formula without checking."}],
+{t:"What the bend above the ghat needed",level:"main",given:"80 km/h, R = 200 m, two lanes, 6 m between the axles. At most e = 0.07 and f = 0.15.",req:"The tilt, the friction, the safe speed and the extra width.",assume:"The steps of the Indian road code.",eq:"e = V²/(225R)<br>f = V²/(127R) − e<br>V = √[127R(e + f)]<br>W<sub>e</sub> = nl²/(2R) + V/(9.5√R)",
+rows:[["<b>Tilt</b> for 75 % of the speed","80²/(225 × 200)","0.142, more than 0.07, so take 0.07"],["<b>Friction</b> that's needed ([[bank]])","80²/(127 × 200) − 0.07","0.182 > 0.15 ✗"],["<b>Safe speed</b>","√[127 × 200 × (0.07 + 0.15)]","75 km/h"],["<b>Extra width</b>","2 × 6²/(2 × 200) + 80/(9.5 × √200)","0.78 m"]],
+answer:"Tilt it by 7 %, make it 0.8 m wider, and allow at most 75 km/h.",meaning:"It was flat and had no sign. So it asked for more friction than any wet tyre has.",mistakes:"People build in the 0.142. Then a slow cart slides to the inside."},
+{t:"Four short ones",level:"pre",given:"(a) 120 km/h, f = 0.37, 5 % uphill, t = 2.5 s. (b) A car stops within 3 s and leaves marks of 11.2 m. (c) Speeds of 60–70: 12 cars, 70–80: 18, 80–90: 30, 90–100: 10. Design for the mode, f = 0.35, t = 2.4 s. (d) 82 km/h, R = 200 m.",req:"(a) SSD. (b) f. (c) SSD. (d) Length of the transition.",assume:"The cars brake evenly.",eq:"SSD = vt + v²/[2g(f + 0.01n)]<br>L = v³/(CR)",
+rows:[["<b>(a)</b> 120 km/h = 33.3 m/s ([[stopping]])","33.33 × 2.5 + 33.33²/(2 × 9.81 × (0.37 + 0.05))","218 m"],["<b>(b) Speed at the start:</b> twice the average","2 × 11.2/3","7.47 m/s"],["<b>(b) Friction</b>","7.47/(3 × 9.81)","0.254"],["<b>(c) Mode</b>","80 + 10 × (30 − 18)/[(30 − 18) + (30 − 10)]","83.75 km/h"],["<b>(c) SSD</b>","83.75/3.6 × 2.4 + 83.75²/(254 × 0.35)","134.7 m"],["<b>(d) C</b>","80/(75 + 82)","0.51"],["<b>(d) Length,</b> 82 km/h = 22.8 m/s","22.78³/(0.51 × 200)","116 m, say 120 m"]],
+answer:"218 m, 0.254, 135 m, 120 m.",meaning:"Uphill the slope helps to brake, downhill it works against you.",mistakes:"In (b) people take 11.2/3 as the speed. That's the average, at the start it was twice as fast."},
+{t:"A hilltop on the hill road",level:"pre",given:"3 % up meets 2.5 % down at 1000 m, 100 m high. SSD = 180 m.",req:"The length of the curve, its start and its end.",assume:"Eye 1.2 m, obstacle 0.15 m high.",eq:"L = NS²/4.4",
+rows:[["<b>Change of the slope</b>","0.03 + 0.025","0.055"],["<b>Length</b> ([[vert132]])","0.055 × 180²/4.4","405 m, longer than 180 ✓"],["<b>Start:</b> half of it before the corner","1000 − 405/2; 100 − 0.03 × 202.5","at 797.5 m, 93.93 m high"],["<b>End</b>","1000 + 405/2; 100 − 0.025 × 202.5","at 1202.5 m, 94.94 m high"]],
+answer:"405 m, from 797.5 to 1202.5 m.",meaning:"A shorter one would hide a stopped car behind the top.",mistakes:"People take 0.03 − 0.025. One goes up and one goes down, so the change is the sum."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Consistency of design speed along a route (no sharp curve after a long straight); advance warning signs and chevrons; cut back slopes for set-back distance; crash barriers at drops.</p>
-<p><span class="tag acad">Academic simplification</span>Point-mass vehicle; heavy vehicles can overturn before sliding if their centre of gravity is high.</p></div>`,
+<p><span class="tag rec">Good practice</span>Don't put a sharp bend after a long straight. Warn in time, with signs and arrows. Cut back the rock, and put a barrier where it goes down.</p>
+<p><span class="tag acad">Academic simplification</span>We took the car as one point. A tall loaded lorry can tip over before it slides.</p></div>`,
 code:[],
 stops:`The curve does not "punish"; it demands a lateral friction coefficient V²/127R − e, and when that exceeds what tyres can supply, the vehicle slides outward.`,
 practice:[
@@ -88,7 +102,7 @@ practice:[
 {level:"pre",q:"Psychological widening on a curve is:",o:["nl²/2R","V/(9.5√R)","l²/R","V²/R"],a:1,w:"Drivers keep a clearance."},
 {level:"pre",q:"The length of a summit curve for SSD (L > S) with IRC heights:",o:["NS²/4.4","NS²/9.6","2√(Nv³/C)","NS/2"],a:0,w:"H 1.2 m, h 0.15 m."},
 {level:"main",ar:true,q:"Assertion (A): Transition curves are provided between straights and circular curves. Reason (R): They introduce centrifugal force and superelevation gradually.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Comfort and safety."}],
-remember:["SSD = vt + v²/2g(f ± 0.01n); t 2.5 s.","OSD = v_b t + (v_b T + 2s) + vT; s = 0.7 v_b + 6; T = √(4s/a).","e + f = V²/127R; e = V²/225R ≤ e_max; f ≤ 0.15.","W_e = n l²/2R + V/9.5√R.","L_s = v³/(C R), C = 80/(75 + V); summit NS²/4.4."],
+remember:["Stop: SSD = v t + v²/[2 g (f ± 0.01 n)], t = 2.5 s.", "Overtake: v_b t + (v_b T + 2 s) + v T, s = 0.7 v_b + 6, T = √(4 s/a).", "Bend: e + f = V²/(127 R). Tilt for mixed traffic V²/(225 R), at most 7 or 10 %, f at most 0.15.", "Wider: n l²/(2 R) + V/(9.5 √R). Transition: v³/(C R), C = 80/(75 + V).", "Hilltop: N S²/4.4. Dip: N S²/(1.5 + 0.035 S)."],
 formulas:[["SSD","vt + v²/[2g(f ± 0.01n)]"],["Superelevation","e + f = V²/(127R)"],["Transition","L_s = v³/(CR)"],["Summit curve","L = NS²/4.4"]],
 sources:["PW; Highway; Sight Distance DPP Q12, Q15, Q26(i); Horizontal and Vertical Curves DPP Q9, Q24 (typed keys); IRC values as given in PW","Numbers in qa/act13_checks.py"]
 });
@@ -106,20 +120,28 @@ talk:[
 ["v","Exactly. The Marshall method balances strength, voids and binder. And the tests on aggregate and bitumen decide which materials qualify at all."]],
 feeling:`<p>Pavement materials are tested for the job each does: the subgrade must not deform (CBR), aggregates must resist crushing, impact, abrasion and weather; bitumen must be stiff enough in summer, flexible enough in winter, and stick to stone. A bituminous mix needs just enough binder to coat and bind the aggregate while leaving a few per cent of air voids for expansion.</p>`,
 voice:{who:"The bleeding road speaks",text:`<p>They gave me more binder than my stones could hold, to save on stone. In the heat it rose to my skin and made me slippery, and the trucks pushed me into ruts. Give me the right mix and test it.</p>`},
-theory:`<h4>Subgrade and aggregates</h4>
-<p>CBR = load at 2.5 mm (or 5 mm) penetration as % of the standard load (1370 kg at 2.5 mm, 2055 kg at 5 mm); plate bearing test (modulus of subgrade reaction k). Aggregate tests: crushing value, Los Angeles abrasion, aggregate impact value, flakiness and elongation indices, soundness, specific gravity and water absorption, stripping (bitumen adhesion).</p>
-<h4>Binders</h4>
-<p>Bitumen (penetration grades, viscosity grades VG-10 to VG-40), tar, cutback bitumen (RC, MC, SC by solvent), emulsions (RS, MS, SS by setting). Tests: penetration (hardness), ductility, softening point (ring and ball), flash and fire points, viscosity, specific gravity, loss on heating. Modified binders (polymer, crumb rubber); waste plastics in mixes; reclaimed asphalt pavement.</p>
-<h4>Marshall mix design</h4>
+theory:`<p>This part is for looking things up. The lesson above goes through one mix.</p>
+<h4>Soil and stones</h4>
+<ul class="plain"><li>CBR = load on the soil/load on crushed stone. The standard is 1370 kg at 2.5 mm and 2055 kg at 5 mm.</li>
+<li>Stones: crushing value (strength), Los Angeles (hardness), impact (toughness), flaky and long ones (shape), soundness (weather), stripping (does bitumen stick?).</li></ul>
+<h4>Bitumen</h4>
+<ul class="plain"><li>Tests: penetration (hardness), softening point (heat), ductility (how far it stretches), viscosity, flash and fire point.</li>
+<li>Grades by viscosity: VG 10 to VG 40. The hotter the place, the higher the grade.</li>
+<li>Thinned with petrol or diesel (cutback): rapid, medium, slow curing. Mixed with water (emulsion): rapid, medium, slow setting.</li></ul>
+<h4>The mix after Marshall ([[marshall]])</h4>
 <div class="eq">V<sub>a</sub> = (G<sub>mm</sub> − G<sub>mb</sub>)/G<sub>mm</sub> × 100<br>VMA = 100 − G<sub>mb</sub>P<sub>s</sub>/G<sub>sb</sub><br>VFB = (VMA − V<sub>a</sub>)/VMA × 100</div>
-<p>Optimum binder content from stability, flow, density and air voids (typically about 4 % voids).</p>
-<p class="trap"><b>Exam traps.</b> Penetration measures hardness (higher = softer). Ductility measures adhesion and elongation. Rapid-setting emulsions for surface dressing; slow-setting for mixes with fines.</p>`,
+<p>V<sub>a</sub> is the air, VMA the room between the stones, VFB how much of it is filled. G<sub>mm</sub> is the density without air, G<sub>mb</sub> the one of the sample, P<sub>s</sub> the share of stones in %, G<sub>sb</sub> the density of the stones. The best amount is the average of three: greatest strength, greatest density, 4 % air.</p>
+<p class="trap"><b>Where people slip in the exam.</b> A larger penetration means softer bitumen. The room between the stones is calculated with G<sub>mb</sub>, not with G<sub>mm</sub>. And if the CBR at 5 mm is larger, repeat the test first.</p>`,
 solved:[
-{t:"The mix that bled",level:"main",given:"Marshall specimen: G<sub>mb</sub> 2.35, G<sub>mm</sub> 2.45; aggregate bulk specific gravity 2.65; binder 5.5 % by mix.",req:"Air voids, VMA, VFB.",assume:"P<sub>s</sub> = 94.5 % aggregate.",eq:"air voids = (G<sub>mm</sub> − G<sub>mb</sub>)/G<sub>mm</sub> × 100<br>VMA = 100 − G<sub>mb</sub> P<sub>s</sub>/G<sub>sb</sub><br>VFB = (VMA − air voids)/VMA × 100",rows:[["V<sub>a</sub>","(2.45 − 2.35)/2.45 × 100","4.1 %"],["VMA","100 − 2.35 × 94.5/2.65","16.2 %"],["VFB","(16.2 − 4.1)/16.2 × 100","74.8 %"]],answer:"Va 4.1 %, VMA 16.2 %, VFB 75 %: a sound mix. The bleeding road's mix, with more binder, had voids near zero and VFB near 100 %.",meaning:"Air voids are the mix's room to breathe in the heat.",mistakes:"Using G<sub>mm</sub> in the VMA formula."},
-{t:"Subgrade strength (PW sheet)",level:"pre",given:"Loads 79 kg at 2.5 mm and 113 kg at 5 mm penetration.",req:"CBR.",assume:"Standard loads 1370 and 2055 kg.",eq:"CBR = test/standard × 100",rows:[["2.5 mm","79/1370","5.77 %"],["5 mm","113/2055","5.50 %"],["CBR","higher (2.5 mm value)","5.77 %"]],answer:"5.77 % (PW key).",meaning:"A weak subgrade: the pavement above must be thick (13.4).",mistakes:"Taking the 5 mm value without repeating the test."}],
+{t:"Is this mix good?",level:"main",given:"G<sub>mb</sub> = 2.35, G<sub>mm</sub> = 2.45, stones with 2.65, 5.5 % bitumen.",req:"Air, room between the stones, and how much of it is filled.",assume:"So 94.5 % are stones.",eq:"V<sub>a</sub> = (G<sub>mm</sub> − G<sub>mb</sub>)/G<sub>mm</sub> × 100<br>VMA = 100 − G<sub>mb</sub>P<sub>s</sub>/G<sub>sb</sub><br>VFB = (VMA − V<sub>a</sub>)/VMA × 100",
+rows:[["<b>Air</b>","(2.45 − 2.35)/2.45 × 100","4.1 %"],["<b>Room between the stones</b>","100 − 2.35 × 94.5/2.65","16.2 %"],["<b>Filled</b>","(16.2 − 4.1)/16.2 × 100","75 %"]],
+answer:"4.1 % of air, 16.2 % of room, 75 % filled.",meaning:"That's a good mix ([[marshall]]). The road that bled had almost no air left.",mistakes:"People use 2.45 for the room. The sample weighs 2.35, with its air."},
+{t:"How strong is the soil below?",level:"pre",given:"The piston needs 79 kg for 2.5 mm and 113 kg for 5 mm.",req:"CBR.",assume:"P is the load on this soil, P<sub>s</sub> the one on crushed stone: 1370 and 2055 kg.",eq:"CBR = P/P<sub>s</sub> × 100",
+rows:[["<b>At 2.5 mm</b>","79/1370 × 100","5.77 %"],["<b>At 5 mm</b>","113/2055 × 100","5.50 %"]],
+answer:"The larger one, 5.8 %.",meaning:"That's weak. The road above it must be thick (chapter 13.4).",mistakes:"People take the average. The larger value counts."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Job-mix formula from Marshall design; plant calibration; binder content checked by extraction tests; viscosity-grade bitumen chosen for the climate (IS 73, not on disk).</p>
-<p><span class="tag acad">Academic simplification</span>Marshall is empirical; performance-based (Superpave) methods test rutting and fatigue directly.</p></div>`,
+<p><span class="tag rec">Good practice</span>Find the mix in the laboratory, and then check at the plant that it's really made like that. Dissolve the bitumen out of a sample and weigh it. Choose the grade for the heat of the place.</p>
+<p><span class="tag acad">Academic simplification</span>Marshall's test comes from experience. Newer ones, like Superpave, roll a wheel over the sample.</p></div>`,
 code:[],
 stops:`The road does not "melt" from sun alone; excess binder with no void space is pushed to the surface by thermal expansion and traffic, a volumetric fact.`,
 practice:[
@@ -129,7 +151,7 @@ practice:[
 {level:"pre",q:"Bleeding of bituminous surfaces is caused mainly by:",o:["Too little binder","Excess binder or low voids","High aggregate strength","Cold weather"],a:1,w:"Voids filled."},
 {level:"pre",q:"Emulsions for surface dressing should be:",o:["Slow setting","Medium setting","Rapid setting","Cutback"],a:2,w:"Break quickly on stone."},
 {level:"main",ar:true,q:"Assertion (A): A bituminous mix is designed with a few per cent of air voids. Reason (R): Voids allow for further compaction by traffic and expansion of binder without bleeding.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"About 4 %."}],
-remember:["CBR standards 1370 kg (2.5 mm), 2055 kg (5 mm).","Aggregate tests: crushing, LA abrasion, impact, shape, soundness, stripping.","Binder tests: penetration, ductility, softening point, flash/fire, viscosity.","V_a = (G_mm − G_mb)/G_mm; VMA = 100 − G_mb P_s/G_sb; VFB = (VMA − V_a)/VMA.","Optimum binder at ~4 % voids."],
+remember:["CBR: 1370 kg at 2.5 mm, 2055 kg at 5 mm. The larger value counts.", "Stones: crushing, Los Angeles, impact, shape, soundness, stripping.", "Bitumen: penetration, softening point, ductility, viscosity, flash point.", "V_a = (G_mm − G_mb)/G_mm, VMA = 100 − G_mb P_s/G_sb, VFB = (VMA − V_a)/VMA.", "About 4 % of air must stay."],
 formulas:[["Air voids","V_a = (G_mm − G_mb)/G_mm × 100"],["VMA","100 − G_mb P_s/G_sb"],["VFB","(VMA − V_a)/VMA × 100"],["CBR","test load/standard load × 100"]],
 sources:["PW; Highway; Highway Materials (class notes, DPP); Pavement DPP Q7 (typed key)","Numbers in qa/act13_checks.py"]
 });
@@ -147,19 +169,22 @@ talk:[
 ["v","Millions of them. Let's count."]],
 feeling:`<p>A flexible pavement spreads wheel loads through layers of decreasing stiffness down to the subgrade. It fails by fatigue cracking at the bottom of the bituminous layer and by rutting (permanent deformation) in the subgrade. Design converts all the traffic over the design life into equivalent standard axles (80 kN) and chooses layer thicknesses that keep strains within limits.</p>`,
 voice:{who:"The quarry road speaks",text:`<p>I was built to carry millions of ordinary axles over fifteen years. They sent me trucks loaded twice over, and every one hurt me sixteen times. I broke in three years. Weigh the trucks.</p>`},
-theory:`<h4>Layers and stresses</h4>
-<p>Surface (bituminous), base (WMM, bituminous base), sub-base (GSB, drainage and filter), subgrade (compacted soil). Stresses spread with depth (Boussinesq, Burmister layered theory). ESWL for dual wheels: equals one wheel load at depth d/2, twice at 2S, log-linear between (Boyd and Foster).</p>
-<h4>Design traffic</h4>
+theory:`<p>This part is for looking things up. The lesson above shows how the traffic is counted.</p>
+<h4>The layers ([[layers]])</h4>
+<p>Black top layer, base of well-mixed crushed stone, sub-base of gravel that lets water out, and the rolled soil. Each spreads the load for the next one. Two wheels side by side press like one: P down to the depth d/2, 2P from 2S on (Boyd and Foster).</p>
+<h4>The traffic</h4>
 <div class="eq">N = 365A[(1 + r)<sup>n</sup> − 1]/r × D × F (standard axles)<br>EALF = (W/W<sub>s</sub>)⁴</div>
-<p>A: commercial vehicles per day at the start of design life; r growth rate; n design life (years); D lane distribution factor (two-lane two-way: 0.5 as taught); F vehicle damage factor from axle load surveys (Σ fractions × (axle load/standard)⁴, standard single axle 80 kN; tandem and tridem standards larger).</p>
-<h4>IRC 37 approach (as in PW notes; code not on disk)</h4>
-<p>Mechanistic–empirical: limit horizontal tensile strain at the bottom of the bituminous layer (fatigue) and vertical compressive strain at the top of the subgrade (rutting) for the design msa; subgrade modulus from CBR; design charts and catalogues give layer thicknesses. Older CBR method: thickness from CBR and traffic curves.</p>
-<p class="trap"><b>Exam traps.</b> The fourth-power law: 2 × load → 16 × damage. VDF is per commercial vehicle, from axle load surveys. Only commercial vehicles (above 3 t) are counted.</p>`,
+<p>N is the number of standard axles in the whole life. A: lorries a day at the start, r: growth, n: years, D: share on the busiest lane, F: vehicle damage factor of one lorry. W is the load of an axle and W<sub>s</sub> the standard one, 80 kN for a single axle with two wheels on each side.</p>
+<h4>The thickness, IRC 37</h4>
+<p>Two strains must stay small: the stretch at the bottom of the black layer, so that it doesn't crack, and the squeeze on top of the soil, so that there are no ruts. With the CBR and the number of axles you read the layers from charts.</p>
+<p class="trap"><b>Where people slip in the exam.</b> Twice the load does 16 times the damage. Only lorries count, more than 3 tonnes. And F belongs to one lorry, not to one axle.</p>`,
 solved:[
-{t:"The quarry highway's design traffic",level:"main",given:"Axle spectrum (single axles): 20–60 kN 30 %, 60–100 kN 35 %, 100–140 kN 25 %, 140–180 kN 10 %; 2000 commercial vehicles/day at opening; growth 5 %; design life 15 years; two-lane two-way (D = 0.5).",req:"VDF; cumulative standard axles.",assume:"Mid-class loads; standard axle 80 kN; one axle per vehicle in the spectrum (as the PW question).",eq:"N = 365A[(1 + r)<sup>n</sup> − 1]/r × D × F",rows:[["VDF","0.3(40/80)⁴ + 0.35(80/80)⁴ + 0.25(120/80)⁴ + 0.1(160/80)⁴","3.23 (PW key)"],["Growth factor","(1.05¹⁵ − 1)/0.05","21.58"],["N","365 × 2000 × 21.58 × 0.5 × 3.23","25.4 msa"]],answer:"About 25 million standard axles.",meaning:"If trucks run at double legal load, each heavy axle counts as 16; the same pavement's life is consumed several times faster.",mistakes:"Counting all vehicles including cars."}],
+{t:"How many axles for the quarry road?",level:"main",given:"Axles of 40 kN: 30 %, 80 kN: 35 %, 120 kN: 25 %, 160 kN: 10 %. 2000 lorries a day at the start, 5 % more each year, 15 years, two lanes (D = 0.5).",req:"The damage factor and the number of standard axles.",assume:"One axle for each lorry, as in the question. p is the share of the axles, W their load in kN.",eq:"F = Σp(W/80)⁴<br>N = 365A[(1 + r)<sup>n</sup> − 1]/r × D × F",
+rows:[["<b>Damage factor</b> ([[share134]])","0.3 × (40/80)⁴ + 0.35 × (80/80)⁴ + 0.25 × (120/80)⁴ + 0.1 × (160/80)⁴","3.23"],["<b>All 15 years,</b> as a multiple of the first","(1.05<sup>15</sup> − 1)/0.05","21.58"],["<b>Standard axles</b>","365 × 2000 × 21.58 × 0.5 × 3.23","25.4 million"]],
+answer:"25 million standard axles.",meaning:"If the 160 kN axles stay away, F falls to 1.6 and the road lasts almost twice as long.",mistakes:"People count the cars too. Ten thousand of them do as much as one axle."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Weigh-in-motion checks and enforcement of legal axle limits; design from axle load surveys; good drainage of sub-base; timely overlays (13.7).</p>
-<p><span class="tag acad">Academic simplification</span>The fourth-power law is an empirical average from the AASHO road test.</p></div>`,
+<p><span class="tag rec">Good practice</span>Weigh the lorries and stop the overloaded ones. Design from axles that were really weighed. Let the water out below, and lay a new top in time.</p>
+<p><span class="tag acad">Academic simplification</span>The fourth power is an average from one large test in America, not a law of nature.</p></div>`,
 code:[],
 stops:`The road was not "hurt" emotionally; fatigue damage accumulates per load repetition in proportion to (load)⁴ approximately, and when the sum reaches its capacity, cracks appear.`,
 practice:[
@@ -169,7 +194,7 @@ practice:[
 {level:"pre",q:"VDF is obtained from:",o:["Traffic volume count","Axle load survey","CBR test","Benkelman beam"],a:1,w:"Weighing axles."},
 {level:"pre",q:"ESWL for dual wheels at depth greater than 2S equals:",o:["One wheel load","Twice the wheel load","Half","Zero"],a:1,w:"Acts as one combined load."},
 {level:"main",ar:true,q:"Assertion (A): Overloaded trucks greatly shorten pavement life. Reason (R): Pavement damage increases roughly with the fourth power of axle load.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"AASHO."}],
-remember:["N = 365A[(1 + r)^n − 1]/r × D × F.","EALF = (W/80)⁴.","VDF from axle load survey; LDF two-lane 0.5.","IRC 37: fatigue (ε_t) and rutting (ε_v).","ESWL: P at d/2, 2P at 2S."],
+remember:["Damage = (load/standard load)⁴. Twice the load, 16 times the damage.", "N = 365 A [(1 + r)^n − 1]/r × D × F.", "F from weighed axles, D = 0.5 for a road with two lanes.", "IRC 37: no cracks at the bottom of the black layer, no ruts in the soil.", "Two wheels: P down to d/2, 2P from 2S on."],
 formulas:[["Cumulative axles","N = 365A[(1 + r)^n − 1]D F/r"],["Equivalence","EALF = (W/Ws)⁴"]],
 sources:["PW; Highway; Flexible Pavement (class notes); Pavement DPP Q6 (typed key); IRC 37 as given in PW","Numbers in qa/act13_checks.py"]
 });
@@ -187,24 +212,28 @@ talk:[
 ["v","Westergaard gave us the load stresses; let's add the warping."]],
 feeling:`<p>A concrete pavement acts as a stiff plate on an elastic foundation (Winkler springs of modulus k). Its stresses depend on where the wheel is (interior, edge, corner) and on the radius of relative stiffness l, which compares the slab's stiffness to the soil's. Daily temperature gradients curl the slab and add warping stresses; seasonal changes and friction with the base add more. Joints control cracking; dowel bars transfer load across them.</p>`,
 voice:{who:"The cracked corner speaks",text:`<p>I am the loneliest part of the slab, held only on one side. When the rain washed the soil from beneath my joint and the night curled me up, the wheels found me hanging. Dowel me to my neighbour and seal my joint.</p>`},
-theory:`<h4>Stiffness</h4>
+theory:`<p>This part is for looking things up. The lesson above goes through one cracked slab.</p>
+<h4>How far the slab spreads the load</h4>
 <div class="eq">l = [Eh³/(12(1 − μ²)k)]<sup>1/4</sup></div>
-<p>k from the plate bearing test (75 cm plate; reading at 1.25 mm settlement).</p>
-<h4>Load stresses (Westergaard)</h4>
-<p>Corner: σ<sub>c</sub> = (3P/h²)[1 − (a√2/l)<sup>0.6</sup>] (modified by Kelley; edge and interior formulas give lower stresses for the same load). Equivalent radius of resisting section b for small a.</p>
-<h4>Temperature and friction</h4>
-<ul class="plain"><li>Warping: interior σ = (EαΔT/2)[(C<sub>x</sub> + μC<sub>y</sub>)/(1 − μ²)]; edge CEαΔT/2; corner (EαΔT/[3(1 − μ)])√(a/l) (Bradbury C from L/l).</li>
-<li>Frictional (seasonal contraction): friction on half the slab, γhLf/2 for each metre of width, divided by the thickness h: σ = γLf/2 (at mid-slab, L slab length).</li>
-<li>Critical combinations: summer midday (edge: load + warping − friction), winter (edge: load + warping + friction), night (corner: load + warping).</li></ul>
-<h4>Joints</h4>
-<p>Expansion (with dowels, filler), contraction (sawn, every 4.5 m or so), construction, longitudinal (tie bars), warping joints. Dowel bars transfer load in shear across transverse joints; tie bars hold longitudinal joints closed.</p>
-<p class="trap"><b>Exam traps.</b> Corner warping uses √(a/l). Friction stress is maximum at mid-slab. Dowels at transverse joints, tie bars at longitudinal joints.</p>`,
+<p>E and h belong to the concrete, k is the spring of the soil from the plate test (plate of 75 cm, pressed in by 1.25 mm).</p>
+<h4>The three stresses</h4>
+<ul class="plain"><li>Wheel at the corner: σ = (3P/h²)[1 − (a√2/l)<sup>0.6</sup>] ([[slab135]]). For the edge and the middle there are other formulas, see the lesson.</li>
+<li>Heat (Bradbury): middle (EαΔT/2)(C<sub>x</sub> + μC<sub>y</sub>)/(1 − μ²), edge CEαΔT/2, corner [EαΔT/(3(1 − μ))]√(a/l).</li>
+<li>Friction in winter: σ = γLf/2, largest in the middle of the slab.</li></ul>
+<p>Add for summer noon at the edge: wheel + heat − friction. For winter noon at the edge: wheel + heat + friction. For midnight at the corner: wheel + heat.</p>
+<h4>Joints ([[joints135]])</h4>
+<p>Contraction joint: a cut about every 4.5 m. Expansion joint: a gap with something soft. Dowel bars go across the road's joints and carry load. Tie bars go across the joint between two lanes and hold them together.</p>
+<p class="trap"><b>Where people slip in the exam.</b> In the wheel formula stands a√2/l to the power 0.6, in the heat formula √(a/l). For the friction use half the length. And dowels are smooth, tie bars are ribbed.</p>`,
 solved:[
-{t:"The bypass slab at night (PW sheet)",level:"main",given:"h = 30 cm; E = 3.5 × 10⁵ kg/cm²; μ = 0.15; α = 10⁻⁵/°C; k = 7.6 kg/cm³; loaded radius a = 16 cm; temperature differential 0.5 °C per cm (ΔT = 15 °C); wheel load 5100 kg.",req:"l; corner warping stress; corner load stress.",assume:"Westergaard corner formulas.",eq:"l = [Eh³/12(1 − μ²)k]<sup>1/4</sup>",rows:[["l","[3.5 × 10⁵ × 27 000/(12 × 0.9775 × 7.6)]<sup>1/4</sup>","101.5 cm"],["Corner warping","[3.5 × 10⁵ × 10⁻⁵ × 15/(3 × 0.85)]√(16/101.5)","8.2 kg/cm² (PW key)"],["Corner load","a√2 = 16 × 1.414 = 22.6: (3 × 5100/30²)[1 − (22.6/101.5)<sup>0.6</sup>]","10.1 kg/cm²"],["Night total","8.2 + 10.1","18.3 kg/cm²"]],answer:"About 18 kg/cm² at the corner at night, about 40–45 % of the flexural strength of ordinary paving concrete (about 40–45 kg/cm²): at that stress ratio repeated wheel loads begin to cause fatigue damage. With lost support, the stress is much higher.",meaning:"Dowels and sealed joints halve the corner's problem.",mistakes:"Using ΔT per cm instead of the total."},
-{t:"Seasonal friction at mid-slab",level:"basic",given:"Slab length 5 m; concrete 2400 kg/m³ (0.0024 kg/cm³); coefficient of subgrade friction 1.5.",req:"Frictional stress.",assume:"σ = γ(L/2)f.",eq:"σ = γ(L/2)f",rows:[["σ","0.0024 × 250 × 1.5","0.9 kg/cm²"]],answer:"0.9 kg/cm² (small, but it sets contraction joint spacing for plain slabs).",meaning:"Longer slabs need steel or closer joints.",mistakes:"Using full length instead of half."}],
+{t:"The slab of the bypass at night",level:"main",given:"h = 30 cm, E = 3.5 × 10⁵ kg/cm², μ = 0.15, α = 10⁻⁵ for 1 °C, k = 7.6 kg/cm³, a = 16 cm, 5100 kg of wheel, 0.5 °C for each cm of thickness.",req:"l, and the stress in the corner from heat and wheel.",assume:"The slab lies on the ground everywhere.",eq:"l = [Eh³/(12(1 − μ²)k)]<sup>1/4</sup><br>heat: σ = [EαΔT/(3(1 − μ))]√(a/l)<br>wheel: σ = (3P/h²)[1 − (a√2/l)<sup>0.6</sup>]",
+rows:[["<b>l</b>","[3.5 × 10⁵ × 30³/(12 × 0.9775 × 7.6)]<sup>1/4</sup>","101.5 cm"],["<b>Top colder than the bottom by</b>","0.5 × 30","15 °C"],["<b>Heat</b> ([[curl]])","[3.5 × 10⁵ × 10⁻⁵ × 15/(3 × 0.85)] × √(16/101.5)","8.2 kg/cm²"],["<b>Wheel</b> ([[slab135]])","(3 × 5100/30²) × [1 − (16 × √2/101.5)<sup>0.6</sup>]","10.1 kg/cm²"],["<b>Together</b>","8.2 + 10.1","18.3 kg/cm²"]],
+answer:"18.3 kg/cm² in the corner.",meaning:"The concrete breaks at about 42. But with water below, the corner hangs in the air, and the formula isn't true any more.",mistakes:"People take the wheel alone. At night the heat adds almost as much."},
+{t:"Friction in winter",level:"basic",given:"A slab of 5 m, 2400 kg/m³, friction f = 1.5.",req:"The stress in the middle.",assume:"The slab gets shorter from both ends.",eq:"σ = γLf/2",
+rows:[["<b>Stress,</b> 2400 kg/m³ = 0.0024 kg/cm³","0.0024 × 500 × 1.5/2","0.9 kg/cm²"]],
+answer:"0.9 kg/cm².",meaning:"It's little here. But for a slab of 40 m it would be eight times as much, and it would crack.",mistakes:"People take the whole length. Each half is pulled only by its own friction."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Dowel bars at transverse joints, tie bars at longitudinal joints; joint sealing; a dry lean concrete or granular base with drainage; IRC 58 (not on disk) for design.</p>
-<p><span class="tag acad">Academic simplification</span>Westergaard assumes full contact on a dense liquid foundation; loss of support is not in the formula.</p></div>`,
+<p><span class="tag rec">Good practice</span>Put in the dowels, and check them before the concrete comes. Keep the joints sealed. And lay the slab on lean concrete or gravel that lets water out.</p>
+<p><span class="tag acad">Academic simplification</span>Westergaard's slab lies on the ground everywhere. When the ground is washed out, the stress is much larger.</p></div>`,
 code:[],
 stops:`The corner is not "lonely"; its stress is high because support exists on only one quadrant, which the √(a/l) and corner formulas express.`,
 practice:[
@@ -214,7 +243,7 @@ practice:[
 {level:"pre",q:"Frictional stress in a concrete slab is maximum at:",o:["Slab ends","Mid-slab","Corners","Joints"],a:1,w:"Restrained length L/2."},
 {level:"pre",q:"Night-time critical stress combination is at:",o:["Edge with friction","Corner with warping","Interior","Joint only"],a:1,w:"Curl down at corners."},
 {level:"main",ar:true,q:"Assertion (A): Contraction joints are cut in plain concrete pavements. Reason (R): They control the location of shrinkage and thermal cracks.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Planned weakness."}],
-remember:["l = [Eh³/12(1 − μ²)k]^1/4.","Corner load: (3P/h²)[1 − (a√2/l)^0.6].","Corner warping: EαΔT√(a/l)/[3(1 − μ)].","Friction: γLf/2.","Dowels transverse; tie bars longitudinal."],
+remember:["l = [E h³/(12 (1 − μ²) k)]^(1/4).", "Wheel at the corner: (3 P/h²)[1 − (a√2/l)^0.6].", "Heat at the corner: [E α ΔT/(3 (1 − μ))] √(a/l).", "Friction: γ L f/2.", "Dowels carry load across the road's joints, tie bars hold the lanes together."],
 formulas:[["Relative stiffness","l = [Eh³/(12(1 − μ²)k)]^0.25"],["Corner load stress","σ_c = (3P/h²)[1 − (a√2/l)^0.6]"],["Corner warping","σ = EαΔT√(a/l)/[3(1 − μ)]"],["Friction","σ = γLf/2"]],
 sources:["PW; Highway; Rigid Pavement (class notes); Pavement DPP Q12 (typed key)","Numbers in qa/act13_checks.py"]
 });
@@ -232,22 +261,32 @@ talk:[
 ["v","Greenshields' model shows why. Then Webster tells us how long the signal cycle should be."]],
 feeling:`<p>Traffic flow q, density k and speed v are linked by q = kv. As density rises, speed falls; flow first rises, peaks at capacity, then falls into congestion. Intersections are where conflicts concentrate; signals separate conflicting movements in time, and their cycle length trades delay against lost time.</p>`,
 voice:{who:"The junction speaks",text:`<p>Four roads pour into me and none will wait. My lights went dark and nobody repaired them. Give me a cycle of turns and islands to guide each stream, and I will pass them all.</p>`},
-theory:`<h4>Traffic studies</h4>
-<p>Volume counts (manual, automatic), PCU conversion; spot speeds (time-mean vs space-mean speed; 85th percentile for limits, 98th for design, 15th for minimum); journey time (moving-car method: q = (x + y)/(t<sub>a</sub> + t<sub>w</sub>)); O–D surveys; parking (accumulation, turnover); accident studies (collision and condition diagrams).</p>
-<h4>Flow relations (Greenshields)</h4>
+theory:`<p>This part is for looking things up. The lesson above goes through one crowded junction.</p>
+<h4>Flow, density, speed ([[green]])</h4>
 <div class="eq">v = v<sub>f</sub>(1 − k/k<sub>j</sub>)<br>q = kv<br>q<sub>max</sub> = v<sub>f</sub>k<sub>j</sub>/4 at k = k<sub>j</sub>/2, v = v<sub>f</sub>/2</div>
-<p>Headways: Poisson arrivals P(n) = (λt)ⁿe<sup>−λt</sup>/n!; exponential headways P(h ≥ t) = e<sup>−λt</sup>. Capacity and level of service A–F.</p>
-<h4>Intersections and signals</h4>
-<p>Conflict points: a 4-arm, two-way junction has 32 (16 crossing, 8 merging, 8 diverging). Channelisation; rotaries (Wardrop's capacity formula; weaving sections). Webster optimum cycle C<sub>0</sub> = (1.5L + 5)/(1 − Y), Y = Σy<sub>i</sub> (critical flow ratios q/s), effective green split in proportion to y<sub>i</sub>. Pedestrian crossing time; warrants for signals. Road safety: 4 E's (engineering, enforcement, education, emergency care); signs (regulatory, warning, informatory) and markings; ITS.</p>
-<p class="trap"><b>Exam traps.</b> Space-mean speed ≤ time-mean speed. q<sub>max</sub> at half the jam density. Webster's L is total lost time per cycle.</p>`,
+<p>v is the speed, k the vehicles on one kilometre, q the vehicles in an hour. v<sub>f</sub> is the speed on the empty road and k<sub>j</sub> the density in a jam.</p>
+<h4>Counting and measuring</h4>
+<ul class="plain"><li>All kinds are changed into cars (PCU).</li>
+<li>Speeds: average at one place, or average over a stretch, which is never larger. The 98th percentile is for the design, the 85th the upper and the 15th the lower limit.</li>
+<li>From a moving car: q = (x + y)/(t<sub>a</sub> + t<sub>w</sub>). x is the number you meet, y the number that passes you less those you pass, t<sub>a</sub> and t<sub>w</sub> the times against and with the stream.</li>
+<li>Gaps by chance: P(n) = (λt)<sup>n</sup>e<sup>−λt</sup>/n!, a gap of at least t: e<sup>−λt</sup>.</li></ul>
+<h4>Junctions</h4>
+<ul class="plain"><li>Two roads: 32 places, 16 where paths cross, 8 where they join, 8 where they part ([[conflict136]]).</li>
+<li>Webster: C₀ = (1.5L + 5)/(1 − Y). L is the time lost in one round, Y the sum of coming/possible flow. Share the green in the same way.</li>
+<li>Safety: engineering, enforcement, education, emergency care.</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> Most cars pass at half the density of the jam, not at the greatest speed. L is lost in the whole round, not in one phase. And λ and t must have the same unit of time.</p>`,
 deriv:[{t:"Maximum flow (Greenshields)",open:true,steps:["q = kv = v<sub>f</sub>(k − k²/k<sub>j</sub>).","dq/dk = v<sub>f</sub>(1 − 2k/k<sub>j</sub>) = 0 → k = k<sub>j</sub>/2.","q<sub>max</sub> = v<sub>f</sub>(k<sub>j</sub>/2)(1/2)."],res:"q_max = v_f k_j/4"}],
 sim:{name:"webster",title:"time the junction",cap:"Webster's optimum cycle for a two-phase signal: change the critical flow ratios and the lost time. Watch the cycle explode as Y approaches 1."},
 solved:[
-{t:"Signals for the bus-stand junction",level:"main",given:"Two phases; critical flow ratios 0.35 (main road) and 0.25 (cross road); total lost time 8 s per cycle. Road's free speed 80 km/h, jam density 120 veh/km.",req:"Optimum cycle, green times; road capacity (Greenshields).",assume:"Webster; Greenshields.",eq:"C<sub>0</sub> = (1.5L + 5)/(1 − Y)",rows:[["Y","0.35 + 0.25","0.60"],["C<sub>0</sub>","(1.5 × 8 + 5)/0.4","42.5 s → 43 s"],["Effective green","42.5 − 8","34.5 s"],["g<sub>1</sub>, g<sub>2</sub>","34.5 × 0.35/0.6; × 0.25/0.6","20.1 s, 14.4 s"],["q<sub>max</sub>","80 × 120/4","2400 veh/h at 40 km/h"]],answer:"A 43 s cycle with about 20 s and 14 s of effective green; the approach roads carry up to 2400 veh/h each.",meaning:"As Y nears 1 (demand near capacity), the cycle grows without limit: then the junction needs more lanes or a flyover.",mistakes:"Using actual green instead of effective green."},
-{t:"A gap for pedestrians",level:"basic",given:"Traffic 360 veh/h on a lane (random arrivals).",req:"Probability of a gap of at least 10 s.",assume:"Exponential headways.",eq:"P(h ≥ t) = e<sup>−λt</sup>",rows:[["λ","360/3600","0.1 per s"],["P","e<sup>−1</sup>","0.37"]],answer:"About 37 % of gaps are 10 s or longer.",meaning:"Children need marked, signalled crossings where gaps are rare.",mistakes:"Using a uniform headway."}],
+{t:"The light at the bus stand",level:"main",given:"Main road 0.35, side road 0.25 of what could pass. 8 s are lost in one round. Empty road 80 km/h, jam 120 vehicles on a km.",req:"The length of a round, the green times, and the most the road can carry.",assume:"Webster, Greenshields.",eq:"C₀ = (1.5L + 5)/(1 − Y)<br>q<sub>max</sub> = v<sub>f</sub>k<sub>j</sub>/4",
+rows:[["<b>How full?</b>","0.35 + 0.25","Y = 0.60"],["<b>One round</b>","(1.5 × 8 + 5)/(1 − 0.60)","42.5 s"],["<b>Green to share out</b>","42.5 − 8","34.5 s"],["<b>Main road</b>","34.5 × 0.35/0.60","20 s"],["<b>Side road</b>","34.5 × 0.25/0.60","14 s"],["<b>Most cars</b> ([[green]])","80 × 120/4","2400 an hour, at 40 km/h"]],
+answer:"43 s, with 20 and 14 s of green. The road carries at most 2400 an hour.",meaning:"If Y gets close to 1, no light helps any more. Then the junction needs more lanes.",mistakes:"People share out all 42.5 s. 8 of them are lost when the light changes."},
+{t:"A gap for the old woman",level:"basic",given:"360 vehicles an hour. She needs 10 s.",req:"How often a gap is long enough.",assume:"The vehicles come by chance.",eq:"P(h ≥ t) = e<sup>−λt</sup>",
+rows:[["<b>Vehicles in a second</b>","360/3600","λ = 0.1"],["<b>Gaps of at least 10 s</b>","e<sup>−0.1 × 10</sup>","0.37"]],
+answer:"37 % of the gaps.",meaning:"With four times as many cars it's only 2 %. Then she needs a light.",mistakes:"People say that one comes every 10 s, so every gap is long enough. Most gaps are shorter than the average."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Signal warrants and timing (IRC 93, not on disk); channelising islands and pedestrian refuges; maintenance of signal heads; enforcement.</p>
-<p><span class="tag acad">Academic simplification</span>Greenshields' linear speed–density model; mixed Indian traffic needs PCU and lane-less models.</p></div>`,
+<p><span class="tag rec">Good practice</span>Count before you build a light. Put islands in the middle for people on foot. And repair the lights that are there.</p>
+<p><span class="tag acad">Academic simplification</span>Greenshields took a straight line and only cars. Where carts, scooters and buses mix without lanes, it's only a rough picture.</p></div>`,
 code:[],
 stops:`The junction does not "refuse"; conflicting movements occupying the same space need a rule (time or space separation), and without one, flow collapses toward zero.`,
 practice:[
@@ -257,7 +296,7 @@ practice:[
 {level:"pre",q:"Webster's optimum cycle for L = 10 s and Y = 0.5:",o:["20 s","40 s","50 s","60 s"],a:1,w:"(15 + 5)/0.5."},
 {level:"pre",q:"Speed limits are usually set at the:",o:["15th percentile","50th percentile","85th percentile","98th percentile"],a:2,w:"Most drivers comply."},
 {level:"main",ar:true,q:"Assertion (A): Space-mean speed is less than or equal to time-mean speed. Reason (R): Time-mean speed weights faster vehicles more, since more of them pass a point in a given time.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"vt = vs + σ²/vs."}],
-remember:["q = k v; v = v_f(1 − k/k_j); q_max = v_f k_j/4.","Poisson arrivals; P(h ≥ t) = e^(−λ t).","32 conflict points (4-arm).","C_0 = (1.5L + 5)/(1 − Y); green ∝ y_i.","Speeds: 15th, 85th, 98th percentiles."],
+remember:["q = k v, v = v_f (1 − k/k_j), most: v_f k_j/4 at half the density.", "A gap of at least t: e^(−λ t).", "Two roads: 32 places, 16 of them real crossings.", "Webster: C_0 = (1.5 L + 5)/(1 − Y), green in the same shares.", "98th percentile for the design, 85th and 15th for the limits."],
 formulas:[["Flow","q = k v"],["Greenshields capacity","q_max = v_f k_j/4"],["Webster","C_0 = (1.5L + 5)/(1 − Y)"],["Headway","P(h ≥ t) = e^(−λt)"]],
 sources:["PW; Highway; Traffic Flow Characteristics, Traffic Signal Design and Traffic Engineering (class notes, DPP)","Numbers in qa/act13_checks.py"]
 });
