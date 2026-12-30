@@ -24,19 +24,20 @@ talk:[
 feeling:`<p>Two people tugging a rope in nearly the same direction add almost all their strength; tugging in opposite directions, they cancel and nothing moves. In between, they partly agree, and the load goes somewhere between them, closer to whoever pulls harder.</p>
 <p>A force is that kind of pull. It has a size (how much) and a direction (towards what), and that pair is what makes it a <em>vector</em>. Two forces combine by size <em>and</em> direction together, never by size alone.</p>`,
 voice:{who:"The pole speaks",text:`<p>Three wires were promised to me; two were fitted. I don't feel 700 newtons from the two that are left. When they spread apart, their sideways parts cancel, and only what remains holds my head. I am leaning, but I have not fallen. Give me my third wire and set it against their pull.</p>`},
-theory:`<p><b>Force</b> is an action that changes, or tends to change, the state of rest or uniform motion of a body (Newton's first law), or that deforms it. Unit: the newton, N = kg·m/s², the force that gives 1 kg an acceleration of 1 m/s². A mass of 1 kg weighs 1 kgf = 9.81 N at standard gravity. A force is fully specified by its <b>magnitude, direction, sense and point of application</b> (equivalently, its line of action and a point on it).</p>
-<p><b>Rigid-body idealisation.</b> In Act 1 a body is treated as rigid: the distances between its points do not change. This is an assumption: real bodies deform (Act 5), but the deformations of a well-designed structure are small enough that equilibrium can be written on the undeformed shape.</p>
-<p><b>Principle of transmissibility.</b> For a rigid body, a force may be slid along its own line of action without changing its external effect (the motion or the support reactions). It does <em>not</em> hold for internal effects: pushing a beam at its left end or pulling at its right end along the same line gives the same reactions but compresses or stretches the beam (Act 5).</p>
-<h4>Classification of force systems</h4>
+theory:`<p>This part is for looking things up. The lesson above shows where the formulas come from.</p>
+<h4>What a force is</h4>
+<p>Something that sets a body moving, stops it or bends it. 1 N gives 1 kg an acceleration of 1 m/s². 1 kg weighs 9.81 N. To describe a force you need its size, its direction and its point.</p>
+<p>In Act 1 bodies are rigid, they don't change their shape. Then you may slide a force along its own line. That's called transmissibility. It's not true for what happens inside the body.</p>
+<h4>How forces can lie</h4>
 <div class="tbl"><table><thead><tr><th>System</th><th>Lines of action</th><th>Equations of equilibrium (plane)</th></tr></thead><tbody>
 <tr><td>Collinear</td><td>One common line</td><td class="f">1: ΣF = 0</td></tr>
 <tr><td>Concurrent</td><td>Meet at one point</td><td class="f">2: ΣFx = 0, ΣFy = 0</td></tr>
 <tr><td>Parallel</td><td>Parallel lines</td><td class="f">2: ΣF = 0, ΣM = 0</td></tr>
 <tr><td>General (non-concurrent, non-parallel)</td><td>Any</td><td class="f">3: ΣFx, ΣFy, ΣM</td></tr>
 </tbody></table></div>
-<h4>Parallelogram law</h4>
-<p>Two forces P and Q acting at a point with angle θ between them are equivalent to the single force R given by the diagonal of the parallelogram they form (derivation below):</p>
-<div class="eq"><div>R² = P² + Q² + 2PQ cos θ</div><div>tan α = Q sin θ / (P + Q cos θ) <span>α measured from P, towards Q</span></div></div>
+<h4>Two forces ([[para]])</h4>
+<div class="eq">R² = P² + Q² + 2PQ cos θ<br>tan α = Q sin θ/(P + Q cos θ)</div>
+<p>α is measured from P towards Q.</p>
 <div class="tbl"><table><thead><tr><th>Case</th><th>Resultant</th><th>In words</th></tr></thead><tbody>
 <tr><td>θ = 0°</td><td class="f">R = P + Q</td><td>They agree completely: the maximum</td></tr>
 <tr><td>θ = 90°</td><td class="f">R = √(P² + Q²)</td><td>Neither helps nor hurts the other</td></tr>
@@ -44,12 +45,11 @@ theory:`<p><b>Force</b> is an action that changes, or tends to change, the state
 <tr><td>P = Q</td><td class="f">R = 2P cos(θ/2), α = θ/2</td><td>Equal pulls: the resultant bisects the angle</td></tr>
 <tr><td>P = Q, θ = 120°</td><td class="f">R = P</td><td>Three equal forces at 120° are in balance</td></tr>
 </tbody></table></div>
-<h4>Triangle and polygon laws</h4>
-<p>Placing forces tip to tail gives the same result: the closing side, from the first tail to the last tip, is the resultant. If the polygon closes by itself, the resultant is zero and the forces are in equilibrium (1.3). For three forces this closing triangle is the basis of Lami's theorem.</p>
-<h4>Resolution into components</h4>
-<div class="eq"><div>Fx = F cos θ<br>Fy = F sin θ <span>θ measured anticlockwise from the +x axis</span></div><div>R = √((ΣFx)² + (ΣFy)²)<br>direction: θR = atan2(ΣFy, ΣFx)</div></div>
-<p>Components need not be at right angles: a force can be split along any two non-parallel lines with the sine rule. But rectangular components are the ones that add simply, which is why they are used for many forces.</p>
-<p class="trap"><b>Exam trap.</b> Take the quadrant of the resultant from the <em>signs</em> of ΣFx and ΣFy, not from tan⁻¹ on a calculator: tan⁻¹ of a negative number returns a fourth-quadrant angle even when the force points into the second.</p>`,
+<p>You can also draw them one after the other, tip to tail. The line from the first tail to the last tip is the resultant. If it ends where it began, the forces are in balance.</p>
+<h4>Many forces</h4>
+<div class="eq">F<sub>x</sub> = F cos θ<br>F<sub>y</sub> = F sin θ<br>R = √((ΣF<sub>x</sub>)² + (ΣF<sub>y</sub>)²)<br>tan θ<sub>R</sub> = ΣF<sub>y</sub>/ΣF<sub>x</sub></div>
+<p>θ is measured from the x-axis, against the clock.</p>
+<p class="trap"><b>Where people slip in the exam.</b> The calculator gives the same tangent for two opposite directions. Look at the signs of ΣF<sub>x</sub> and ΣF<sub>y</sub>, they tell you the quarter.</p>`,
 deriv:[
 {t:"Parallelogram law: magnitude and direction of the resultant",open:true,
  pre:"Let P lie along the x-axis and Q make angle θ with P. Resolve both into x and y components and add.",
@@ -61,26 +61,25 @@ deriv:[
  res:"R = 2P cos(θ/2), α = θ/2"}],
 sim:{name:"resultant",title:"pull the cart",cap:"Move the two pulls and the angle between them. The red diagonal is what the cart actually feels."},
 solved:[
-{t:"Two equal ropes at right angles",level:"basic",given:"P = Q = 100 N, θ = 90°.",req:"Magnitude and direction of the resultant.",assume:"Concurrent forces at one point; rigid body.",eq:"R = 2P cos(θ/2)<br>α = θ/2",
- rows:[["Magnitude","2 × 100 × cos 45°","141.4 N"],["Direction","θ/2","45° from either rope"]],
- answer:"R = 141.4 N, bisecting the two ropes.",meaning:"Two people at right angles deliver √2 ≈ 1.41 times one person's pull, not twice.",mistakes:"Adding magnitudes (200 N) ignores direction."},
-{t:"The two stay wires on the pole",level:"basic",given:"P = 400 N (wire A), Q = 300 N (wire B), angle between the wires θ = 60°.",req:"Resultant and its direction from wire A.",assume:"Both wires act at one point of the pole head (concurrent); rigid body.",eq:"R² = P² + Q² + 2PQ cos θ<br>tan α = Q sin θ/(P + Q cos θ)",
- rows:[["R²","400² + 300² + 2(400)(300)(0.5)","370 000 N²"],["R","√370 000","608.3 N"],["tan α","300 × 0.8660 / (400 + 300 × 0.5) = 259.8/550","0.4724"],["α","tan⁻¹ 0.4724","25.3°"]],
- answer:"R = 608.3 N at 25.3° from wire A, towards wire B.",meaning:"About 92 N of the two pulls is lost to pulling apart. The pole head is drawn along the resultant, so it leans towards wire B's side; the third stay must be set opposite the resultant to answer it.",mistakes:"Measuring α from the wrong force; forgetting that α is from P, the force placed on the x-axis."},
-{t:"PW practice sheet: 40 N and 60 N at 40°",level:"pre",given:"60 N horizontal; 40 N at 40° to it.",req:"Magnitude and direction of the resultant.",assume:"Concurrent forces.",eq:"Parallelogram law with P = 60 N on the x-axis",
- rows:[["R","√(60² + 40² + 2 × 60 × 40 cos 40°)","94.22 N"],["tan α","40 sin 40°/(60 + 40 cos 40°) = 25.71/90.64","0.2837"],["α","tan⁻¹ 0.2837","15.84° = 15°50′"]],
- answer:"R = 94.22 N at 15°50′ to the 60 N force.",meaning:"The resultant leans towards the larger force.",mistakes:"PW's printed option gives 15°15′; the computed angle is 15°50′ (15.84°). The magnitude matches option (a). Logged in the errata.",},
-{t:"Five forces on a survey peg (polygon by components)",level:"main",given:"All pulls at one point: 25 N due North; 10 N North-East; 15 N due East; 20 N at 30° East of South; 30 N at 60° South of West.",req:"Resultant force (magnitude and direction).",assume:"x = East, y = North; angles anticlockwise from East: 90°, 45°, 0°, −60°, 240°.",eq:"ΣFx = ΣF cos θ, ΣFy = ΣF sin θ",
- rows:[["ΣFx","25 × 0 + 10 cos 45° + 15 + 20 sin 30° − 30 cos 60° = 0 + 7.07 + 15 + 10 − 15","17.07 N"],["ΣFy","25 + 10 sin 45° + 0 − 20 cos 30° − 30 sin 60° = 25 + 7.07 − 17.32 − 25.98","−11.23 N"],["R","√(17.07² + 11.23²)","20.43 N"],["Direction","atan2(−11.23, 17.07)","33.3° south of east"]],
- answer:"R = 20.43 N, pointing 33.3° south of east.",meaning:"Matches the PW key (20.43 N). The direction is fixed by the signs: x positive, y negative, so the fourth quadrant.",mistakes:"'60° south of west' is measured from west towards south, i.e. 240° from east, not 210°."},
-{t:"Three ropes on a peg",level:"pre",given:"50 N at 0°, 80 N at 60°, 60 N at 150°, anticlockwise from +x.",req:"Resultant.",assume:"Concurrent.",eq:"R<sub>x</sub> = ΣF cos θ, R<sub>y</sub> = ΣF sin θ<br>R = √(R<sub>x</sub>² + R<sub>y</sub>²)",
- rows:[["ΣFx","50 + 80 cos 60° + 60 cos 150° = 50 + 40 − 51.96","38.04 N"],["ΣFy","80 sin 60° + 60 sin 150° = 69.28 + 30","99.28 N"],["R","√(38.04² + 99.28²)","106.3 N"],["θR","tan⁻¹(99.28/38.04), both positive","69.0°"]],
- answer:"R = 106.3 N at 69.0° from +x.",meaning:"",mistakes:"cos 150° is negative; dropping the sign gives ΣFx = 141.96 N and a wrong answer."}],
+{t:"Two ropes at a right angle",level:"basic",given:"Both pull with 100 N, 90° between them.",req:"The resultant and its direction.",assume:"Both pull at one point.",eq:"R = 2P cos(θ/2)",
+rows:[["<b>Size</b>","2 × 100 × cos 45°","141.4 N"],["<b>Direction:</b> in the middle","90/2","45° from each rope"]],
+answer:"141.4 N, in the middle between them.",meaning:"Two people at a right angle pull only 1.4 times as hard as one.",mistakes:"People add them to 200 N. That's only right if both pull the same way."},
+{t:"The two wires on the pole",level:"basic",given:"400 N and 300 N, 60° between them.",req:"The resultant and its angle from the first wire.",assume:"Both act at the top of the pole.",eq:"R² = P² + Q² + 2PQ cos θ<br>tan α = Q sin θ/(P + Q cos θ)",
+rows:[["<b>Square of R</b>","400² + 300² + 2 × 400 × 300 × 0.5","370 000 N²"],["<b>R</b> ([[para]])","√370 000","608.3 N"],["<b>Tangent of the angle</b>","300 × 0.866/(400 + 300 × 0.5)","0.4724"],["<b>Angle</b>","tan⁻¹ 0.4724","25.3°"]],
+answer:"608.3 N, 25.3° from the 400 N wire.",meaning:"The missing wire must stand just opposite and pull with 608 N.",mistakes:"People measure α from the wrong wire. It's counted from P, the one that stands alone in the sum below the line."},
+{t:"60 N and 40 N at 40°",level:"pre",given:"60 N level, 40 N at 40° to it.",req:"The resultant and its angle.",assume:"Both act at one point.",eq:"R² = P² + Q² + 2PQ cos θ<br>tan α = Q sin θ/(P + Q cos θ)",
+rows:[["<b>R</b>","√(60² + 40² + 2 × 60 × 40 × cos 40°)","94.2 N"],["<b>Tangent</b>","40 × sin 40°/(60 + 40 × cos 40°)","0.2837"],["<b>Angle</b>","tan⁻¹ 0.2837","15.8° = 15°50′"]],
+answer:"94.2 N at 15°50′ to the 60 N.",meaning:"It leans to the larger force. The answer sheet of the class prints 15°15′, but the sum gives 15°50′.",mistakes:"People put in 40 for the angle and for the force and mix them up. Write the letters first."},
+{t:"Five forces on a peg",level:"main",given:"25 N north, 10 N north-east, 15 N east, 20 N at 30° from south to east, 30 N at 60° from west to south.",req:"The resultant.",assume:"x points east, y north.",eq:"R<sub>x</sub> = ΣF cos θ<br>R<sub>y</sub> = ΣF sin θ<br>R = √(R<sub>x</sub>² + R<sub>y</sub>²)",
+rows:[["<b>All the east parts</b> ([[five11]])","0 + 10 cos 45° + 15 + 20 sin 30° − 30 cos 60°","17.07 N"],["<b>All the north parts</b>","25 + 10 sin 45° + 0 − 20 cos 30° − 30 sin 60°","−11.23 N"],["<b>Size</b>","√(17.07² + 11.23²)","20.43 N"],["<b>Angle:</b> east is plus, north is minus","tan⁻¹(11.23/17.07)","33.3° south of east"]],
+answer:"20.43 N, 33.3° south of east.",meaning:"100 N pull on the peg, and only 20 are left.",mistakes:"People turn the wrong way. \"60° from west to south\" is 180 + 60 = 240° from the east, not 210°."},
+{t:"Three ropes on a peg",level:"pre",given:"50 N at 0°, 80 N at 60°, 60 N at 150°, all measured from the x-axis against the clock.",req:"The resultant.",assume:"All pull at one point.",eq:"R<sub>x</sub> = ΣF cos θ<br>R<sub>y</sub> = ΣF sin θ<br>R = √(R<sub>x</sub>² + R<sub>y</sub>²)",
+rows:[["<b>x-parts</b>","50 + 80 × cos 60° + 60 × cos 150°","38.04 N"],["<b>y-parts</b>","80 × sin 60° + 60 × sin 150°","99.28 N"],["<b>Size</b>","√(38.04² + 99.28²)","106.3 N"],["<b>Angle,</b> both are plus","tan⁻¹(99.28/38.04)","69°"]],
+answer:"106.3 N at 69°.",meaning:"The third rope pulls back against the first, so little is left sideways.",mistakes:"People forget that cos 150° is negative. Then R<sub>x</sub> comes out as 142 N."}],
 apply:`<div class="apply">
-<p><span class="tag mand">Code requires</span>Every design load in India starts from a force calculation. IS 456:2000 cl. 19.2.1 allows dead loads to be taken from IS 875 (Part 1) unit weights, or as 24 kN/m³ for plain and 25 kN/m³ for reinforced concrete (quoted below). A 150 mm RCC slab therefore presses down with 0.15 × 25 = 3.75 kN on every square metre: a vector pointing at the centre of the earth.</p>
-<p><span class="tag rec">Good practice</span>On site, guy ropes, crane slings and tie-backs are set out so their angles are known. A sling's tension grows as its legs spread (1.3), so riggers limit the included angle between sling legs.</p>
-<p><span class="tag acad">Academic simplification</span>All forces in this chapter are treated as acting at a point. Real loads are spread over areas (pressures, kN/m²) and along lengths (kN/m); the resultant of a distributed load is found in 1.2 and 1.7.</p>
-<p><span class="tag illus">Illustration</span>The cart, the ropes and the peg are illustrations; the numbers are chosen to be easy to check.</p></div>`,
+<p><span class="tag mand">Code requires</span>Every building starts with forces. IS 456 allows 25 kN/m³ for reinforced concrete and 24 for plain (cl. 19.2.1). So a slab of 150 mm presses with 0.15 × 25 = 3.75 kN on each square metre, straight down.</p>
+<p><span class="tag rec">Good practice</span>Set out ropes, slings and stays so that you know their angles. The wider the legs of a sling spread, the harder they pull (chapter 1.3).</p>
+<p><span class="tag acad">Where it is simplified</span>Here every force acts at one point. Real loads lie on an area or along a length. How to put them into one point comes in 1.2 and 1.7.</p></div>`,
 code:[{cite:"IS 456:2000, cl. 19.2.1 (verbatim, checked against the code text on disk)",kind:"advisory",text:`<p>"…the dead loads may be calculated on the basis of unit weights of materials given in IS 875 (Part 1). Unless more accurate calculations are warranted, the unit weights of plain concrete and reinforced concrete made with sand and gravel or crushed natural stone aggregate may be taken as 24 kN/m³ and 25 kN/m³ respectively."</p>`},
 {cite:"IS 875 (Part 1):1987, Table 1, item 22 'Cement Concrete, Reinforced' (read from the page image)",kind:"advisory",text:`<p>With sand and gravel or crushed natural stone aggregate: with 1 percent steel 22.75 to 24.20 kN/m³; with 2 percent steel 23.25 to 24.80 kN/m³; with 5 percent steel 24.80 to 26.50 kN/m³.</p>`}],
 codeNote:`The two codes agree: IS 875 gives the range by steel content, and IS 456 permits the round 25 kN/m³ unless a more accurate calculation is warranted.`,
@@ -94,7 +93,7 @@ practice:[
 {level:"pre",q:"The resultant of P and a 30 N force is 40 N, inclined at 60° to the 30 N force. P and its direction from the 30 N force are:",o:["36.06 N at 106.1°","36.06 N at 73.9°","15.41 N at 60°","50 N at 90°"],a:0,w:"P = R − Q as vectors: R = (20, 34.64), so P = (−10, 34.64): |P| = 36.06 N at 106.1° (106°6′). PW's key prints 106°16′; the computed value is 106°6′.",src:"PW DPP, Introduction…, Q2"},
 {level:"basic",ar:true,q:"Assertion (A): The principle of transmissibility can be used to find the support reactions of a beam. Reason (R): Sliding a force along its line of action does not change its external effect on a rigid body.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Reactions are external effects, so transmissibility applies. (It would not apply to finding the internal forces.)"},
 {level:"basic",q:"The principle of transmissibility holds for:",o:["Rigid bodies only","Deformable bodies only","All bodies","Fluids"],a:0,w:"Sliding a force along its line leaves the external effect unchanged for a rigid body, but changes internal forces and deformation in a real body."}],
-remember:["A force is a vector: magnitude, direction, sense and point of application.","R² = P² + Q² + 2PQ cos θ; tan α = Q sin θ/(P + Q cos θ), measured from P.","R is largest at θ = 0° (P + Q), smallest at 180° (|P − Q|). Equal forces: R = 2P cos(θ/2).","Many forces: resolve, add ΣFx and ΣFy, recombine; fix the quadrant from the signs.","1 kgf = 9.81 N. IS 456 cl. 19.2.1: concrete 24 kN/m³ plain, 25 kN/m³ reinforced."],
+remember:["A force has a size, a direction and a point.", "Two forces: R² = P² + Q² + 2PQ cos θ, tan α = Q sin θ/(P + Q cos θ), counted from P.", "Most at 0° (P + Q), least at 180° (the difference). Equal ones: 2P cos(θ/2).", "Many forces: add the x-parts, add the y-parts, put them together. The signs give the quarter.", "1 kg weighs 9.81 N. Concrete: 24 kN/m³ plain, 25 with steel (IS 456, 19.2.1)."],
 formulas:[["Resultant of two forces","R² = P² + Q² + 2PQ cos θ"],["Direction from P","tan α = Q sin θ / (P + Q cos θ)"],["Equal forces","R = 2P cos(θ/2), α = θ/2"],["Components","Fx = F cos θ, Fy = F sin θ"],["Many forces","R = √(ΣFx² + ΣFy²), θ_R = atan2(ΣFy, ΣFx)"],["Unit weights (IS 456 cl. 19.2.1)","PCC 24 kN/m³, RCC 25 kN/m³"]],
 sources:["PW; Engineering Mechanics; Forces and Vectors (class notes); DPP 01 'Introduction… Equilibrium of Forces' Q1, Q2, Q3, Q6 with key","IS 456:2000 cl. 19.2.1 (text on disk); IS 875 (Part 1):1987 Table 1 item 22 (page image)","Derivations: standard vector algebra, written out above; numbers recomputed in qa/act1_checks.py"]
 });
@@ -113,19 +112,20 @@ talk:[
 ["v","The bag is 1 m from you and 2 m from me. Weight near you is yours to carry. Tell me exactly how much each of us is holding."]],
 feeling:`<p>A moment is the turning effect of a force. Close to the hinge, a big push hardly matters; far away, a small one swings the whole gate. On a shared pole, the person nearer the load carries more of it, in exact proportion to the other's distance from it.</p>`,
 voice:{who:"The gate speaks",text:`<p>My hinge is rusted and my far edge droops, because my whole weight hangs a long way from the one hinge left. Push me near the hinge and I barely notice. Push at my far edge and I swing for a finger. It isn't how hard you push; it's how far from my hinge you stand.</p>`},
-theory:`<h4>Moment of a force</h4>
-<p>The moment of a force F about a point O (strictly, about the axis through O perpendicular to the plane) is the product of the force and the <b>perpendicular</b> distance d from O to its line of action. Unit: N·m (kN·m in structures; 1 kN·m = 10⁶ N·mm). Sign convention in these notes: anticlockwise positive. Any consistent convention works; mixing conventions within one equation is the commonest source of error.</p>
-<div class="eq"><div>M_O = F × d <span>d ⟂ line of action</span></div><div>M_O = x F_y − y F_x <span>force applied at (x, y) relative to O</span></div></div>
-<p>The second form needs no perpendicular distance and is the safer one for slanted forces.</p>
-<h4>Varignon's theorem</h4>
-<p>The moment of the resultant of concurrent forces about any point equals the algebraic sum of the moments of the individual forces about that point. It lets a slanted force be split into components whose moments are easy to find, and it is the basis of locating centroids (1.7) and resultants of distributed loads.</p>
+theory:`<p>This part is for looking things up. The lesson above explains the ideas.</p>
+<h4>Moment</h4>
+<div class="eq">M = F × d<br>M = xF<sub>y</sub> − yF<sub>x</sub></div>
+<p>d is measured at a right angle to the line of the force ([[gatearm]]). In the second line the force acts at the point (x, y), counted from the turning point. Against the clock is plus here. Unit N·m or kN·m, and 1 kN·m = 10⁶ N·mm.</p>
+<p>Varignon: the moment of a force is the sum of the moments of its parts.</p>
 <h4>Couple</h4>
-<p>Two forces equal in magnitude, opposite in sense and parallel but not collinear form a couple. Their resultant force is zero, so the body does not translate, but it turns. The moment of a couple is M = F a, where a is the perpendicular distance between the lines (the arm).</p>
-<ul class="plain"><li>The moment of a couple is the same about every point in the plane: it is a free vector.</li><li>A couple can be balanced only by another couple, never by a single force.</li><li>Couples of equal moment and sense are equivalent whatever their F and a.</li></ul>
-<h4>Force–couple system</h4>
-<p>A force F acting at A is equivalent to the same force F acting at another point B together with a couple of moment F d, where d is the perpendicular distance from B to the original line of action. This is how an eccentric load on a column becomes an axial force plus a bending moment.</p>
-<h4>Resultant of non-concurrent and parallel forces</h4>
-<p>Magnitude and direction from ΣFx and ΣFy (as in 1.1). Position: the resultant's moment about any point must equal ΣM about that point, so its perpendicular distance from O is d = ΣM_O/R, and its intercept on the x-axis is x = ΣM_O/ΣF_y. For a system of parallel forces the same rule gives the line of the resultant; for a distributed load it gives the centroid of the load diagram.</p>`,
+<ul class="plain"><li>Two equal forces in opposite directions on two lines. Together they push nothing, but they turn with M = Fa.</li>
+<li>Its moment is the same about every point.</li>
+<li>Only another couple can balance it.</li></ul>
+<h4>Moving a force to another line ([[bracket12]])</h4>
+<p>The same force on a line at the distance d, and a couple Fd with it.</p>
+<h4>Where does the resultant lie?</h4>
+<p>Its moment about any point must be the sum of all moments. So its distance is d = ΣM/R, and it crosses the x-axis at x = ΣM/ΣF<sub>y</sub>.</p>
+<p class="trap"><b>Where people slip in the exam.</b> The distance goes to the line of the force, not to the point where it acts. And don't mix the two directions of turning in one sum.</p>`,
 deriv:[
 {t:"Varignon's theorem (two forces through a point)",open:true,
  pre:"Let forces P and Q act at A = (x, y), with resultant R = P + Q.",
@@ -134,20 +134,22 @@ deriv:[
 {t:"The moment of a couple is independent of the point",
  steps:["Let +F act at A and −F at B, with the arm a between their parallel lines.","About any point O at distance d from the line of −F (and d + a from +F): M = F(d + a) − F d.","= F a, whatever d is."],res:"M_couple = F a"}],
 solved:[
-{t:"The cement bag on two shoulders",level:"basic",given:"Pole AB = 3 m, one labourer at A, another at B; 600 N bag hung 1 m from A.",req:"The load on each shoulder.",assume:"Pole weightless and rigid; supports act vertically.",eq:"ΣM_A = 0<br>ΣF_y = 0",
- rows:[["Moments about A","R_B × 3 = 600 × 1","R_B = 200 N"],["Vertical balance","R_A = 600 − 200","400 N"],["Check about B","R_A × 3 = 600 × 2","400 N ✓"]],
- answer:"The labourer at A carries 400 N and the one at B carries 200 N.",meaning:"Each support's share is inversely proportional to its distance from the load. This is the reaction formula for every simply supported beam: R_A = W b/L.",mistakes:"Taking moments with the load's distance from the wrong end."},
-{t:"Balancing a metre rule",level:"basic",given:"A metre rule pivoted at its centre; A = 50 N at 20 cm on one side, B at 40 cm on the other.",req:"Weight of B for balance.",assume:"Rule weight acts at the pivot, so it has no moment.",eq:"ΣM_pivot = 0",
- rows:[["Balance","50 × 20 = W_B × 40","W_B = 25 N"]],answer:"W_B = 25 N.",meaning:"The PW key gives (c) 25 N.",mistakes:"Forgetting to say why the rule's own weight drops out."},
-{t:"Eccentric column load as a force–couple system",level:"pre",given:"A 10 kN load from a bracket acts 100 mm from the centroidal axis of a column.",req:"The equivalent system at the column axis.",assume:"Load vertical; the column is the rigid body considered.",eq:"force F at A = force F at B + a couple M = F d",
- rows:[["Force at axis","Same force","10 kN"],["Couple","10 kN × 0.100 m","1 kN·m"]],answer:"10 kN axial compression plus a 1 kN·m bending moment.",meaning:"This is why IS 456 asks every column to be designed for a minimum eccentricity (Act 8): no real load is perfectly central.",mistakes:"Forgetting the couple, i.e. designing for axial load only."},
-{t:"Four forces around a square",level:"main",given:"Square ABCD of side 2 m: A (0, 0), B (2, 0), C (2, 2), D (0, 2). Forces 10 N along AB, 20 N along BC, 30 N along CD, 40 N along DA.",req:"Resultant, its perpendicular distance from A, and where it cuts line AB.",assume:"Forces act along the sides in the order of the letters; anticlockwise moments positive.",eq:"R = √[(ΣF<sub>x</sub>)² + (ΣF<sub>y</sub>)²]<br>M<sub>A</sub> = Σ(x F<sub>y</sub> − y F<sub>x</sub>)<br>distance from A = M<sub>A</sub>/R<br>cuts line AB at x = M<sub>A</sub>/ΣF<sub>y</sub>",
- rows:[["ΣF_x","+10 − 30","−20 N"],["ΣF_y","+20 − 40","−20 N"],["R","√(20² + 20²)","28.28 N, down-left"],["M_A","AB, DA through A: 0; BC: 2 × 20 = +40; CD: −(2)(−30) = +60","+100 N·m"],["Distance from A","100/28.28","3.54 m"],["Cuts line AB at","x(−20) = 100","x = −5 m"]],
- answer:"R = 28.28 N acting down and to the left, along a line 3.54 m from A that crosses AB extended 5 m to the left of A.",meaning:"Forces round a closed shape can add to a small force with a large moment.",mistakes:"Sign of the CD moment: with F_x = −30 at y = 2, x F_y − y F_x = −2 × (−30) = +60."}],
+{t:"The bag on two shoulders",level:"basic",given:"A pole of 3 m, one person at each end. 600 N hang 1 m from A.",req:"How much each one carries.",assume:"The pole weighs nothing.",eq:"ΣM<sub>A</sub> = 0<br>ΣF<sub>y</sub> = 0",
+rows:[["<b>About A:</b> its own force drops out ([[pole]])","600 × 1/3","R<sub>B</sub> = 200 N"],["<b>Up and down</b>","600 − 200","R<sub>A</sub> = 400 N"],["<b>Check</b> about B","400 × 3 = 600 × 2","1200 = 1200 ✓"]],
+answer:"400 N at A, 200 N at B.",meaning:"Twice as close means twice as much. Every beam on two walls works like this: R<sub>A</sub> = Wb/L.",mistakes:"People take the distance from the wrong end. Always say first about which point you turn."},
+{t:"A ruler in balance",level:"basic",given:"A metre rule rests on its middle. 50 N hang 20 cm to one side. B hangs 40 cm to the other.",req:"How heavy B is.",assume:"The rule's own weight acts at the middle, so it doesn't turn it.",eq:"ΣM = 0",
+rows:[["<b>Both sides turn equally</b>","50 × 20/40","25 N"]],
+answer:"25 N.",meaning:"Twice the distance, half the weight.",mistakes:"People add the weight of the rule. It has no arm here."},
+{t:"A load beside the column",level:"pre",given:"10 kN on a bracket, 100 mm from the middle of the column.",req:"What the column feels in its middle.",assume:"The load hangs straight down.",eq:"M = Fd",
+rows:[["<b>Push in the middle</b>","10 kN stays 10 kN","10 kN"],["<b>Couple</b> ([[bracket12]])","10 × 0.100","1 kN·m"]],
+answer:"10 kN of push and 1 kN·m of bending.",meaning:"No load is perfectly in the middle. So IS 456 lets you design every column for a little bending (Act 8).",mistakes:"People design only for the 10 kN and forget the bending."},
+{t:"Four forces around a square",level:"main",given:"A square of 2 m with A at (0, 0), B at (2, 0), C at (2, 2), D at (0, 2). 10 N from A to B, 20 N from B to C, 30 N from C to D, 40 N from D to A.",req:"The resultant, its distance from A, and where it crosses the line AB.",assume:"Against the clock is plus.",eq:"R = √[(ΣF<sub>x</sub>)² + (ΣF<sub>y</sub>)²]<br>M<sub>A</sub> = Σ(xF<sub>y</sub> − yF<sub>x</sub>)<br>d = M<sub>A</sub>/R<br>x = M<sub>A</sub>/ΣF<sub>y</sub>",
+rows:[["<b>Sideways</b> ([[square12]])","10 − 30","−20 N"],["<b>Up and down</b>","20 − 40","−20 N"],["<b>Size,</b> to the left and down","√(20² + 20²)","28.3 N"],["<b>Moment about A:</b> only BC and CD have an arm","20 × 2 + 30 × 2","100 N·m"],["<b>Distance from A</b>","100/28.3","3.54 m"],["<b>Where it crosses AB</b>","100/(−20)","x = −5 m, left of A"]],
+answer:"28.3 N to the left and down, on a line 3.54 m from A.",meaning:"The forces nearly cancel, but together they turn strongly.",mistakes:"People give CD a minus. It pulls to the left above A, and that turns against the clock."}],
 apply:`<div class="apply">
-<p><span class="tag mand">Code requires</span>IS 456:2000 cl. 20.1 requires the restoring moment against overturning to be at least 1.2 × (overturning moment from characteristic dead load) + 1.4 × (overturning moment from characteristic imposed load), counting only 0.9 × dead load where it restores. Moments are how that rule is checked for retaining walls (Act 7) and tall, slender buildings.</p>
-<p><span class="tag rec">Good practice</span>Brackets, cantilever chhajjas and eccentric beam connections are detailed for the couple they introduce, not just the force.</p>
-<p><span class="tag acad">Academic simplification</span>Moments here are about axes perpendicular to one plane; in 3-D a moment is a vector M = r × F (used in Act 9 for bolt groups).</p></div>`,
+<p><span class="tag mand">Code requires</span>A building may not tip over. IS 456 (cl. 20.1) asks that the holding moment is at least 1.2 times the tipping moment of the dead load plus 1.4 times that of the other loads. Where the dead load holds, only 0.9 of it counts. You'll need it for retaining walls in Act 7.</p>
+<p><span class="tag rec">Good practice</span>Brackets, balconies and joints beside a beam bring a couple with them. Design for it, not only for the force.</p>
+<p><span class="tag acad">Where it is simplified</span>Here everything lies in one drawing. In space the moment is an arrow too, M = r × F.</p></div>`,
 code:[{cite:"IS 456:2000, cl. 20.1 Overturning (verbatim from the code text on disk)",kind:"mandatory",text:`<p>"The stability of a structure as a whole against overturning shall be ensured so that the restoring moment shall be not less than the sum of 1.2 times the maximum overturning moment due to the characteristic dead load and 1.4 times the maximum overturning moment due to the characteristic imposed loads. In cases where dead load provides the restoring moment, only 0.9 times the characteristic dead load shall be considered. Restoring moment due to imposed loads shall be ignored."</p>`},
 {cite:"IS 1893 (Part 1):2016, vertical distribution of base shear, as summarised in the Building Code Companion",kind:"summary",text:`<p>"Vertical distribution: Q<sub>i</sub> = V<sub>B</sub> W<sub>i</sub>h<sub>i</sub>² / Σ W<sub>j</sub>h<sub>j</sub>²." (The 2016 code text is not on disk; the 1984 edition on disk is not the current one.)</p>`}],
 codeNote:`Earthquake force at floor i grows with h<sub>i</sub>², and each floor force also has the longest lever arm about the base, so the overturning moment Σ(Q<sub>i</sub> h<sub>i</sub>) is dominated by the top floors (Act 8).`,
@@ -159,7 +161,7 @@ practice:[
 {level:"pre",q:"A force F at A is moved to a parallel line through B, a perpendicular distance d away. To keep the effect the same you must add:",o:["Nothing","A force F at A","A couple of moment F·d","A couple of moment F/d"],a:2,w:"Force–couple system: F at B plus a couple F·d."},
 {level:"pre",q:"A 2 m pole carries 300 N at 0.5 m from end A. The reaction at A is:",o:["75 N","150 N","225 N","300 N"],a:2,w:"Moments about B: R_A × 2 = 300 × 1.5, so R_A = 225 N."},
 {level:"pre",ar:true,q:"Assertion (A): A couple produces the same moment about every point in its plane. Reason (R): The resultant force of a couple is zero.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Because the resultant force is zero, moving the reference point by r changes the moment by r × (ΣF) = 0. So R explains A."}],
-remember:["Moment = force × perpendicular distance; in coordinates M_O = xF_y − yF_x. Anticlockwise + (keep one convention).","Varignon: moment of the resultant = sum of the moments of the components.","Couple: zero net force, moment F·a, the same about every point; balanced only by a couple.","Force at A ≡ the same force at B + a couple F·d.","Line of the resultant: d = ΣM_O/R; x-intercept = ΣM_O/ΣF_y.","IS 456 cl. 20.1: restoring ≥ 1.2 M_DL + 1.4 M_IL (overturning), with only 0.9 DL if it restores."],
+remember:["Moment = force × distance to its line, at a right angle.", "With x and y: M = xF_y − yF_x, against the clock plus.", "A force may be split: the moments of the parts add up (Varignon).", "Couple: no push, only turning, the same about every point.", "Force beside the middle = the same force in the middle + a couple F d.", "IS 456, 20.1: holding at least 1.2 × dead + 1.4 × live, with only 0.9 of the dead load that holds."],
 formulas:[["Moment","M = F·d (d perpendicular)"],["Moment from coordinates","M_O = x·Fy − y·Fx"],["Couple","M = F·a, free vector"],["Shift a force","F at A ≡ F at B + couple F·d"],["Position of resultant","d = ΣM_O/R; x = ΣM_O/ΣFy"],["IS 456 cl. 20.1","Restoring ≥ 1.2 M_DL + 1.4 M_IL; 0.9 DL if restoring"]],
 sources:["PW; Engineering Mechanics; System of Forces (class notes); DPP 01 'Introduction… Equilibrium of Forces' Q10 with key","IS 456:2000 cl. 20.1 (text on disk); IS 1893 (Part 1):2016 via Building Code Companion (code text not on disk)","Derivations written out above; numbers recomputed in qa/act1_checks.py"]
 });
@@ -177,12 +179,13 @@ talk:[
 ["v","Find its share and you'll know. Then hang the bell so that neither rope is asked for more than it can give."]],
 feeling:`<p>Being at peace is not having nothing pulling at you; it is having every pull answered. A building is pulled down by gravity, sideways by wind and up by the ground, and it stands. Flatten the ropes and both must pull harder: a rope that pulls mostly sideways holds little of the weight up, so it needs a large tension to do its share. In an uneven hang, though, it is the steeper rope, nearer the vertical, that carries the larger share (the solved example below).</p>`,
 voice:{who:"The knot speaks",text:`<p>Three ropes pull me three ways and I don't move. Not because nobody pulls, but because every pull is answered. Hang me as flat as you like, but know this: the flatter you pull, the harder you must pull.</p>`},
-theory:`<h4>Conditions of equilibrium</h4>
-<p>A rigid body is in equilibrium when the resultant force and the resultant moment are both zero. In a plane this gives three independent equations: ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0 about any point. Two moment equations and one force equation also work, provided the line joining the two moment points is not perpendicular to the force direction; three moment equations work if the three points are not collinear.</p>
-<p>A plane body can therefore be solved by statics alone if it has at most three unknown reaction components (and they are not all concurrent or all parallel). With more, it is <b>statically indeterminate</b> (Act 6).</p>
-<h4>Free-body diagram (FBD)</h4>
-<p>Isolate the body from everything that touches it. Draw every external force on it: its weight at the centre of gravity, applied loads, and the reaction of every support or contact you removed. Choose axes and a sign convention. Most wrong answers come from a missing or extra force on the FBD, not from algebra.</p>
-<h4>Supports: reactions and degrees of freedom</h4>
+theory:`<p>This part is for looking things up. The lesson above goes through the bell.</p>
+<h4>Balance</h4>
+<div class="eq">ΣF<sub>x</sub> = 0<br>ΣF<sub>y</sub> = 0<br>ΣM = 0</div>
+<p>So in a flat drawing you can find three unknowns. If all forces meet in one point, only the first two are left. If there are more unknowns, the structure is statically indeterminate (Act 6).</p>
+<h4>Free body diagram</h4>
+<p>Draw the body alone. Then draw everything that pushes or pulls it from outside: its weight, the loads, and one arrow for each support that you took away.</p>
+<h4>Supports ([[supports]])</h4>
 <div class="tbl"><table><thead><tr><th>Support (plane)</th><th>Reactions</th><th>Freedoms left</th></tr></thead><tbody>
 <tr><td>Free end</td><td class="f">0</td><td class="f">3 (Δx, Δy, θ)</td></tr>
 <tr><td>Roller (on a smooth surface)</td><td class="f">1: normal to the surface</td><td class="f">2 (slide, rotate)</td></tr>
@@ -191,14 +194,15 @@ theory:`<h4>Conditions of equilibrium</h4>
 <tr><td>Fixed</td><td class="f">3: H, V, M</td><td class="f">0</td></tr>
 <tr><td>Cable or link</td><td class="f">1: along it, pulling</td><td class="f">—</td></tr>
 </tbody></table></div>
-<p>In a plane, for each support, <b>reactions + degrees of freedom = 3</b> (PW, Internal Forces in Structures). Every restrained movement creates a reaction.</p>
-<h4>Two-force and three-force members</h4>
-<ul class="plain"><li>A body loaded at only two points is in equilibrium only if the two forces are equal, opposite and <b>collinear</b> (along the line joining the points). Every ideal truss member is one (1.6).</li><li>If three non-parallel forces keep a body in equilibrium, they must be <b>concurrent</b>; otherwise the third force would have a moment about the intersection of the other two.</li></ul>
-<h4>Lami's theorem</h4>
-<p>If three concurrent coplanar forces are in equilibrium, each is proportional to the sine of the angle between the other two (derivation below): P/sin α = Q/sin β = R/sin γ.</p>
-<h4>When things move: Newton and D'Alembert</h4>
-<p>Newton's second law: ΣF = m a. D'Alembert's principle: adding the inertia force −m a to the FBD turns the dynamics problem into an equilibrium problem, ΣF − m a = 0, so the same tools apply.</p>
-<div class="eq"><div>Lift accelerating upward at a: R = m(g + a)<br>downward: R = m(g − a)<br>free fall: R = 0</div><div>Atwood machine (masses m₁ > m₂ over a light frictionless pulley): a = (m₁ − m₂)g/(m₁ + m₂)<br>T = 2m₁m₂g/(m₁ + m₂)</div></div>`,
+<p>What a support gives and what it leaves free always make 3.</p>
+<h4>Two or three forces</h4>
+<ul class="plain"><li>Two forces in balance: equal, opposite, on one line.</li>
+<li>Three forces in balance: they meet in one point or are parallel.</li>
+<li>Lami: P/sin α = Q/sin β = R/sin γ. α is the angle between the two other forces.</li></ul>
+<h4>When it moves</h4>
+<p>F = ma. Add the force −ma, and you may use the rules of balance again (D'Alembert).</p>
+<div class="eq">lift, speeding up: R = m(g + a)<br>lift, speeding down: R = m(g − a)<br>two weights over a pulley, m₂ the heavier: a = (m₂ − m₁)g/(m₁ + m₂)<br>pull in the rope: T = 2m₁m₂g/(m₁ + m₂)</div>
+<p class="trap"><b>Where people slip in the exam.</b> In Lami's rule take the angle between the forces, not the angle to the ceiling. And draw only what acts on the body, not what the body does to others.</p>`,
 deriv:[
 {t:"Lami's theorem from the triangle of forces",open:true,
  pre:"Three concurrent forces P, Q, R in equilibrium; α is the angle between Q and R, β between R and P, γ between P and Q.",
@@ -209,25 +213,25 @@ deriv:[
  res:"a = (m₁ − m₂)g/(m₁ + m₂)<br>T = 2m₁m₂g/(m₁ + m₂)",check:"a: [kg][m/s²]/[kg] = m/s²; T: [kg²][m/s²]/[kg] = N."}],
 sim:{name:"lami",title:"hang the bell",cap:"Change how steep each rope is. Watch the shallow rope's tension climb as it flattens."},
 solved:[
-{t:"The temple bell",level:"basic",given:"Weight W = 200 N; rope 1 at 30° to the ceiling, rope 2 at 60°.",req:"Tensions T₁ and T₂.",assume:"Weightless ropes; knot is a point; ceiling horizontal.",eq:"Lami: T₁/sin(∠ between T₂ and W) = T₂/sin(∠ between T₁ and W) = W/sin(∠ between T₁ and T₂)",
- rows:[["Angle between ropes","180° − 30° − 60°","90°"],["Angle between T₂ and W","90° + 60°","150°"],["Angle between T₁ and W","90° + 30°","120°"],["T₁","200 sin 150°/sin 90°","100 N"],["T₂","200 sin 120°/sin 90°","173.2 N"],["Check ΣF_x","100 cos 30° − 173.2 cos 60°","0 ✓"]],
- answer:"T₁ = 100 N (shallow rope), T₂ = 173.2 N (steep rope).",meaning:"Here the steep rope carries more because it is nearer vertical. Now flatten both ropes to 10°: each carries W/(2 sin 10°) = 576 N, nearly three times the bell's weight. Washing lines sag for this reason.",mistakes:"Using the rope's angle to the ceiling directly in Lami instead of the angle between forces."},
-{t:"A ring on a string (PW practice sheet)",level:"pre",given:"A smooth 5 N ring slides on a string tied to two points at the same level; a horizontal force P holds it where the two portions make 60° and 30° with the vertical.",req:"P and the tension.",assume:"Smooth ring: the tension is the same in both portions.",eq:"ΣF_y = 0<br>ΣF_x = 0",
- rows:[["Vertical","T cos 60° + T cos 30° = 5","T = 3.66 N"],["Horizontal","P = T sin 60° − T sin 30°","1.34 N"]],
- answer:"P = 1.34 N, T = 3.66 N (PW option a: 1.34 N and 3.7 N).",meaning:"A smooth ring cannot hold different tensions on its two sides; that one fact makes the problem solvable.",mistakes:"Giving the two portions different tensions."},
-{t:"Sphere against a wall",level:"pre",given:"A smooth sphere of weight W hangs against a smooth vertical wall by a string, attached to its surface, whose length equals the radius r.",req:"Tension T and wall reaction R.",assume:"The string's line passes through the centre (three-force body: W, T, R concurrent at the centre).",eq:"Geometry: sin α = r/2r<br>ΣF = 0",
- rows:[["String angle with the wall","sin α = r/(2r)","α = 30°"],["Vertical","T cos 30° = W","T = 2W/√3"],["Horizontal","R = T sin 30° = W tan 30°","R = W/√3"]],
- answer:"T = 2W/√3 ≈ 1.155 W; R = W/√3 ≈ 0.577 W.",meaning:"The three-force rule (concurrency) fixes the string's line before any calculation.",mistakes:"Taking the string length (r) as the distance from the wall point to the centre; that distance is 2r."},
-{t:"Beam with an inclined load",level:"pre",given:"AB = 6 m, hinge at A, roller at B. 30 kN vertical at 2 m from A; 20 kN at 4 m from A, inclined at 60° to the beam.",req:"Reactions.",assume:"Roller reaction vertical; beam weight ignored.",eq:"ΣM_A = 0<br>ΣF_y = 0<br>ΣF_x = 0",
- rows:[["Components of 20 kN","V = 20 sin 60°; H = 20 cos 60°","17.32 kN; 10 kN"],["ΣM_A = 0","R_B × 6 = 30 × 2 + 17.32 × 4","R_B = 21.55 kN"],["ΣF_y = 0","V_A = 30 + 17.32 − 21.55","25.77 kN"],["ΣF_x = 0","only the hinge resists","H_A = 10 kN"],["Resultant at A","√(25.77² + 10²)","27.64 kN"]],
- answer:"R_B = 21.55 kN ↑; at A: 25.77 kN ↑ and 10 kN horizontal (27.64 kN resultant).",meaning:"A roller can't take horizontal force, so all of it goes to the hinge. That is why a bridge has one fixed bearing and one sliding bearing.",mistakes:"Putting part of the horizontal component on the roller."},
-{t:"Two buckets over a pulley, and connected blocks",level:"basic",given:"(a) 5 kg and 3 kg over a light frictionless pulley, g = 9.81 m/s². (b) 7 kg and 2 kg blocks joined by a string on a smooth floor, 27 N pulling the 7 kg block.",req:"(a) acceleration and tension; (b) string force on the 2 kg block.",assume:"Light inextensible strings; no friction.",eq:"two weights over a pulley: a = (m₂ − m₁) g/(m₁ + m₂), T = m₁ (g + a)<br>connected blocks: F = (m₁ + m₂) a, string = m × a of the block it pulls",
- rows:[["(a) a","(5 − 3) × 9.81/8","2.45 m/s²"],["(a) T","2 × 5 × 3 × 9.81/8","36.8 N"],["(a) sense check","3g = 29.4 N < T < 5g = 49.1 N","✓"],["(b) a","27/(7 + 2)","3 m/s²"],["(b) T","2 × 3","6 N"]],
- answer:"(a) 2.45 m/s², 36.8 N. (b) 6 N (PW key b).",meaning:"The string force is just what the trailing block needs to accelerate.",mistakes:"Taking T = m₁g in (a): the heavier mass is accelerating, so the string carries less than its weight."}],
+{t:"The bell of the temple",level:"basic",given:"200 N. One rope at 30° to the ceiling, the other at 60°.",req:"The pull in both ropes.",assume:"The ropes weigh nothing.",eq:"T₁/sin 150° = T₂/sin 120° = W/sin 90°",
+rows:[["<b>Angle between the ropes</b> ([[knot]])","180 − 30 − 60","90°"],["<b>Between the steep rope and the weight</b>","90 + 60","150°"],["<b>Between the flat rope and the weight</b>","90 + 30","120°"],["<b>Flat rope</b>","200 × sin 150°/sin 90°","100 N"],["<b>Steep rope</b>","200 × sin 120°/sin 90°","173.2 N"],["<b>Check</b> sideways","100 × cos 30° − 173.2 × cos 60°","0 ✓"]],
+answer:"100 N and 173.2 N.",meaning:"The steep rope carries more. If both get flat, both get into trouble ([[ropeflat]]).",mistakes:"People put 30° and 60° into the rule. Those are the angles to the ceiling."},
+{t:"A ring on a string",level:"pre",given:"A smooth ring of 5 N. A level force P holds it where the two parts of the string make 60° and 30° with the upright line.",req:"P and the pull T.",assume:"The ring is smooth, so the pull is the same on both sides.",eq:"ΣF<sub>y</sub> = 0<br>ΣF<sub>x</sub> = 0",
+rows:[["<b>Up and down</b> ([[geom13]])","5/(cos 60° + cos 30°)","T = 3.66 N"],["<b>Sideways</b>","3.66 × (sin 60° − sin 30°)","P = 1.34 N"]],
+answer:"P = 1.34 N, T = 3.66 N.",meaning:"A string that runs through a smooth ring has only one pull.",mistakes:"People give the two sides different pulls. Then there are three unknowns and only two equations."},
+{t:"A ball against a wall",level:"pre",given:"A smooth ball of the weight W. The string is fixed to its surface and is as long as the radius r.",req:"The pull T and the push R of the wall.",assume:"Three forces, so all of them point to the centre.",eq:"ΣF<sub>y</sub> = 0<br>ΣF<sub>x</sub> = 0",
+rows:[["<b>From the hook to the centre</b> ([[geom13]])","r + r = 2r","2r"],["<b>Angle of the string to the wall</b>","sin α = r/(2r) = 1/2","30°"],["<b>Up and down</b>","T = W/cos 30°","1.155 W"],["<b>Sideways</b>","R = 1.155 W × sin 30°","0.577 W"]],
+answer:"T = 1.155 W, R = 0.577 W.",meaning:"The rule of the three forces gives the line of the string before you calculate anything.",mistakes:"People take r for the way from the hook to the centre. It's the string and the radius, 2r."},
+{t:"A beam with a slanted load",level:"pre",given:"6 m, hinge at A, roller at B. 30 kN straight down at 2 m, 20 kN at 4 m, at 60° to the beam.",req:"The reactions.",assume:"The beam weighs nothing.",eq:"ΣM<sub>A</sub> = 0<br>ΣF<sub>y</sub> = 0<br>ΣF<sub>x</sub> = 0",
+rows:[["<b>Upright part of the 20 kN</b> ([[slant13]])","20 × sin 60°","17.32 kN"],["<b>Level part</b>","20 × cos 60°","10 kN"],["<b>About A</b>","(30 × 2 + 17.32 × 4)/6","R<sub>B</sub> = 21.55 kN"],["<b>Up and down</b>","30 + 17.32 − 21.55","V<sub>A</sub> = 25.77 kN"],["<b>Sideways:</b> only the hinge can hold it","10","H<sub>A</sub> = 10 kN"],["<b>Together at A</b>","√(25.77² + 10²)","27.6 kN"]],
+answer:"21.55 kN at B. At A 25.77 kN up and 10 kN sideways.",meaning:"That's why a bridge has one bearing that holds and one that slides.",mistakes:"People give the roller a part of the 10 kN. It would just roll away."},
+{t:"Two buckets, and two carts",level:"basic",given:"(a) 5 kg and 3 kg over a pulley. (b) 7 kg and 2 kg on a string, 27 N pull the 7 kg.",req:"(a) Acceleration and pull. (b) Pull in the string.",assume:"No friction.",eq:"a = (m₂ − m₁)g/(m₁ + m₂)<br>T = m₁(g + a)",
+rows:[["<b>(a) Acceleration</b>","(5 − 3) × 9.81/(5 + 3)","2.45 m/s²"],["<b>(a) Pull,</b> from the lighter one","3 × (9.81 + 2.45)","36.8 N"],["<b>(b) Both together</b>","27/(7 + 2)","3 m/s²"],["<b>(b) Pull</b> behind the first","2 × 3","6 N"]],
+answer:"(a) 2.45 m/s², 36.8 N. (b) 6 N.",meaning:"The pull in (a) lies between the two weights, 29 and 49 N. That's a good check.",mistakes:"People take the heavy weight for the pull. But it's falling, so the rope holds less than that."}],
 apply:`<div class="apply">
-<p><span class="tag mand">Code requires</span>Load take-down is equilibrium repeated: each slab is in equilibrium under its dead load and imposed load, beams answer slabs, columns answer beams, and footings answer columns. IS 875 (Part 2) sets the imposed floor loads; the residential value is summarised below.</p>
-<p><span class="tag rec">Good practice</span>Bearings for bridges and long-span roofs are arranged as one fixed (hinge) and one free (roller) so that temperature movement doesn't create forces. That is the beam-with-inclined-load example on a grand scale.</p>
-<p><span class="tag acad">Academic simplification</span>Pulleys are frictionless and ropes weightless here. Real slings have angles limited by riggers, and real pulleys have bearing friction (1.4).</p></div>`,
+<p><span class="tag mand">Code requires</span>A building is balance, repeated: the slab rests on the beams, the beams on the columns, the columns on the footings, and each one alone must be in balance. How much a floor carries stands in IS 875, Part 2.</p>
+<p><span class="tag rec">Good practice</span>One bearing of a bridge or a long roof holds, the other slides. Then heat can't push the walls apart.</p>
+<p><span class="tag acad">Where it is simplified</span>Pulleys without friction and ropes without weight exist only in problems. How a real rope rubs comes in 1.4.</p></div>`,
 code:[{cite:"IS 875 (Part 2):1987, imposed floor loads, as summarised in the Building Code Companion",kind:"summary",text:`<p>"Imposed load on home floors is 2.0 kN/m²; it may be reduced by up to 50 % for columns and foundations carrying many floors."</p><p class="small">Limitation: the Table 1 page of the IS 875 (Part 2) PDF on disk renders blank below its heading, so this value could not be checked against the code text here.</p>`}],
 codeNote:`The reduction exists because it is unlikely that every floor is fully loaded at the same time.`,
 stops:`A person can be at peace and still carry a great deal inside. A body in equilibrium can be under large internal stress (Act 5): equilibrium says it doesn't move, not that it is comfortable. And "every pull is answered" is exact. ΣF = 0 to the last newton; equilibrium allows no "mostly".`,
@@ -240,7 +244,7 @@ practice:[
 {level:"pre",q:"6 kg and 4 kg masses hang over a smooth pulley. The acceleration is:",o:["0.981 m/s²","1.962 m/s²","2.45 m/s²","4.9 m/s²"],a:1,w:"a = (6 − 4)g/10 = 1.962 m/s²."},
 {level:"pre",q:"Three blocks of 1, 8 and 27 kg are pulled in a line on a smooth floor. The string pulling all three carries 36 N. The string pulling the first two (1 + 8 kg) carries:",o:["6 N","4 N","9 N","10 N"],a:2,w:"a = 36/36 = 1 m/s²; T₂ = 9 × 1 = 9 N.",src:"PW DPP, Introduction…, Q8 (key c)"},
 {level:"main",ar:true,q:"Assertion (A): If three non-parallel forces hold a body in equilibrium, their lines meet at one point. Reason (R): Otherwise the third force would have a non-zero moment about the intersection of the other two.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Take moments about the intersection of two lines: only the third force could have a moment, so it must pass through that point."}],
-remember:["Equilibrium: ΣF_x = 0, ΣF_y = 0, ΣM = 0. Concurrent forces need only the first two.","Lami: each force ∝ sine of the angle between the other two.","Supports: roller 1, hinge 2, guided roller 2 (V, M), fixed 3. Reactions + freedoms = 3 per support in a plane.","Two-force member: equal, opposite, collinear. Three-force body: concurrent or parallel.","A flatter rope pulls harder: T = W/(2 sin θ) for a symmetric hang.","Lift: R = m(g ± a). Atwood: a = (m₁ − m₂)g/(m₁ + m₂), T = 2m₁m₂g/(m₁ + m₂)."],
+remember:["Balance: ΣF_x = 0, ΣF_y = 0, ΣM = 0.", "Lami: each force/sine of the angle between the two others.", "Roller 1, hinge 2, fixed 3. What it gives + what stays free = 3.", "Three forces in balance meet in one point or are parallel.", "Flat ropes pull hard: T = W/(2 sin θ).", "Lift: m(g ± a). Pulley: a = (m₂ − m₁)g/(m₁ + m₂)."],
 formulas:[["Equilibrium","ΣFx = 0, ΣFy = 0, ΣM = 0"],["Lami","P/sin α = Q/sin β = R/sin γ"],["Symmetric hang","T = W/(2 sin θ), θ to horizontal"],["Supports (plane)","reactions + DOF = 3"],["Lift","R = m(g ± a)"],["Atwood","a = (m₁−m₂)g/(m₁+m₂), T = 2m₁m₂g/(m₁+m₂)"]],
 sources:["PW; Engineering Mechanics; Equilibrium of Forces; Internal Forces in Structures 02 pp. 4–5 (supports and DOF, page images read); DPP 01 'Introduction…' Q4, Q5, Q7, Q8 with key","IS 875 (Part 2):1987 via Building Code Companion (Table 1 page on disk is blank)","Derivations written out above; numbers recomputed in qa/act1_checks.py"]
 });

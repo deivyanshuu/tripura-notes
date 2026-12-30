@@ -71,7 +71,7 @@ N = newton
 ! s
 ΣM = sum of all moments
 
-## 1.1$@The two stay wires
+## 1.1$@The two wires on the pole
 ! A B
 
 ## 1.1@A·B = A B cos θ @@ size of A × B
@@ -102,6 +102,7 @@ F_y = part of the force along y
 ! A B C D AB BC CD DA ABCD
 ΣM_pivot = sum of the moments about the support
 W_B = weight hung at B
+! Up
 
 ## 1.2%
 M_DL = moment of the dead load
@@ -110,6 +111,8 @@ DL = dead load
 
 ## 1.2&
 R = resultant force, N
+! N
+! m
 
 ## 1.2~
 P | Q = two forces that act at the same point, N
@@ -150,6 +153,7 @@ R_B = upward push at B, kN
 V_A = upward push at A, kN
 H_A = sideways push at A, kN
 V = upright part of the slanted load
+! Up
 
 ## 1.3%
 θ = angle of the ropes with the level
@@ -161,16 +165,16 @@ T = tension in the rope
 F = each force, N
 ΣF = sum of all forces
 
-## 1.3$@A ring on a string
-P = the level force on the ring, N
-
-## 1.3$@Sphere against a wall
+## 1.3$@A ball against a wall
 R = push of the wall, N
 W = weight of the sphere, N
 α = angle of the string with the wall
 
-## 1.3$@inclined load
+## 1.3$@A beam with a slanted load
 W = weight
+
+## 1.3$@A ring on a string
+P = the level force on the ring, N
 
 ## 1.3~
 FBD = free body diagram: the body alone, with all its forces
@@ -199,6 +203,8 @@ P = push
 M | m = masses of the two blocks
 μk = friction number while sliding
 a = acceleration
+p = pitch, the step from one thread to the next, mm
+η = share of the work that arrives at the load
 
 ## 1.4$
 F_max = the most friction that the ground can give
@@ -208,13 +214,29 @@ H = sideways push on the wall
 DL = dead load
 
 ## 1.4&
-p = pitch of the screw: how far it rises in one turn
 d_m = average diameter of the thread
 η = efficiency
 P = force that you need, N
+πd = once round the screw, mm
+p = pitch of the screw, mm
+d = diameter of the screw, mm
+
+## 1.4^
+d = diameter of the screw, mm
 
 ## 1.4$@pressed against a wall
 F = level force that presses the block, N
+
+## 1.4@p = 10 mm, d = 50
+d = diameter of the screw, mm
+p = pitch, mm
+
+## 1.4@tan α = p/(π d)
+d = diameter of the screw, mm
+p = pitch, the step from one thread to the next, mm
+α = slope of the thread
+P = push at the edge of the screw
+W = load on the screw
 
 ## 1.4~
 β = angle of the pull above the horizontal
@@ -252,6 +274,7 @@ M_A | M_B | M_C = bending moment at that point
 M_H = moment at the hinge, always zero
 M_max = largest bending moment
 R_A | R_B | R_C | R_H = push at that point, kN
+! Up
 
 ## 1.5%
 c/c = distance from centre to centre of the supports
@@ -260,6 +283,11 @@ d = effective depth of the beam
 ## 1.5&
 SFD = shear force diagram
 a | b = distances of the load from the two supports, m
+
+## 1.5$@Two loads on a beam
+F = each force on one side of the cut, kN
+ΣF = all forces on one side of the cut, kN
+x = distance of the force from the cut, m
 
 ## 1.5~
 A = the left support
@@ -285,6 +313,7 @@ F_L1L2 = force in the bottom bar
 F_U1U2 = force in the top bar
 F_U1L2 = force in the diagonal
 ! C T
+! Up
 
 ## 1.6%
 KL = effective length of the member
@@ -293,6 +322,19 @@ r = number of reactions; in KL/r, the radius of gyration
 DL = dead load
 IL = imposed load
 EQ = earthquake load
+
+## 1.6$@Three members of a longer
+! L₀
+! L₁
+! L₂
+! L₃
+! U₁
+! U₂
+! L₀U₁
+! U₁L₂
+! U₂L₃
+! U₁U₂
+! L₁L₂
 
 ## 1.6~
 ΣF_x = sum of the forces sideways
@@ -413,6 +455,7 @@ t = time
 s = second
 d = a very small change of what follows: dx/dt is the speed, d²x/dt² the acceleration
 # 0.4985 = √9.81/(2π); the sag must be in metres
+x₁ | x₂ = size of one swing and of the next
 
 ## 1.9$
 v = speed, m/s
@@ -433,7 +476,10 @@ X = greatest distance from the middle
 F₀ = size of the repeating force, N
 ω = rhythm of the force, rad/s
 
-## 1.9$@Quick SDOF facts
+## 1.9^
+x_1 | x_2 | x₁ | x₂ = size of one swing and of the next
+
+## 1.9$@Three short ones
 δ = sag under its own weight, m
 ω = natural frequency, rad/s
 
