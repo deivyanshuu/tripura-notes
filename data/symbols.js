@@ -551,7 +551,10 @@ w = weight in each observation
 a = factor in each observation
 l = reading in each observation
 
-## 2.1$@Four PW numbers
+## 2.1^
+# 24 = comes from the curve in which the tape hangs
+
+## 2.1$@Three short ones about lengths
 P = the angle that is measured
 a | b = the two measured sides
 
@@ -588,9 +591,17 @@ BB = back bearing
 TB = true bearing
 MB = magnetic bearing
 δ = declination, plus to the east
+! N
 
 ## 2.2&
 ! N25
+! N
+
+## 2.2$@Turning the needle right
+! N
+T = true bearing
+M = magnetic bearing, what the needle shows
+D = declination, east plus
 
 ## 2.3
 n = number of sides
@@ -615,6 +626,13 @@ WCB = bearing counted clockwise from north, 0 to 360°
 ## 2.3%
 cL = correction of the latitude
 Σl = whole length of the way
+
+## 2.3$@The gap after going round
+c = correction of one side, m
+
+## 2.3$@Three short ones on a traverse
+ΔL = difference of the two north values, m
+ΔD = difference of the two east values, m
 
 ## 2.4
 HI = height of instrument: level of the telescope's line of sight
@@ -670,7 +688,16 @@ O_others = all offsets between the first and the last
 even = offsets with even numbers
 odd = offsets with odd numbers
 
-## 2.4$@Levels across the river
+## 2.4^
+Σeven = sum of the second, fourth, sixth ... offset, m
+Σodd = sum of the third, fifth, seventh ... offset, m
+
+## 2.4$@Four short ones on heights
+c = correction for round earth and bending of light, m
+Σeven = sum of the second, fourth ... offset, m
+Σodd = sum of the third, fifth ... offset, m
+
+## 2.4$@Heights across a river
 ! A B P Q
 
 ## 2.4@angle for one mark = d/R @@ 6 marks of 2 mm
@@ -712,6 +739,11 @@ s = distance between the two targets on the staff, or length of the bar, m
 ## 2.5@same height of the instrument: D = d
 d = distance between the two places of the instrument, m
 
+## 2.6$@How exact is a map
+L = length on the ground
+l = length on paper
+n = second number of the scale 1 : n
+
 ## 2.7
 S = scale of the photograph
 f = focal length of the camera
@@ -732,6 +764,7 @@ L = length of the land
 W = width of the land
 l = length of a photograph
 w = width of a photograph
+! N
 
 ## 2.7$
 ! a c
@@ -744,6 +777,11 @@ p_l = overlap along the flight, as a share
 p_w = overlap across the flight, as a share
 L = length covered by one photograph
 W = width covered by one photograph
+
+## 2.7$@Four numbers from the air
+A = whole area, km²
+A₁ = new ground in one photograph, km²
+n = number of photographs
 
 ## 2.8
 T = tangent length: from the intersection point back to the start of the curve
@@ -771,12 +809,36 @@ g₁ | g₂ = the two slopes
 P | Q = two points on the two straight lines that can be reached
 # 180 = degrees in half a turn, which is π radians
 
+## 2.8$@Chord and middle
+C = long chord, m
+M = from the chord to the middle of the curve, m
+
+## 2.8$@Pegging out the new curve
+L_s = length of the transition, m
+
 ## 2.8@below the tangent: y
 L = length of the vertical curve, m
 y = how far the curve lies below the tangent, m
 
 ## 2.8@shift = L²/(24 R) @@ angle turned at its end @@ whole tangent = @@ true spiral @@ length for comfort
 L = length of the transition curve, m
+
+## 2.9
+! A
+! B
+
+## 2.9$@Is the rectangle right
+a = longer side, m
+b = shorter side, m
+d = diagonal, m
+d₁ | d₂ = the two diagonals, m
+x = push of the upper side, m
+
+## 2.9$@Setting out the pier
+AB = base line, m
+AP = from A to the pier, m
+A | B = angle at the end of the base line
+P = angle at the pier
 
 ## 2.10
 RQD = rock quality designation
