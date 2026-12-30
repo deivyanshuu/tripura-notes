@@ -12,21 +12,31 @@ talk:[
 ["v","Exactly. Let's compute what one well can yield, and how far its influence reaches."]],
 feeling:`<p>Groundwater moves slowly through pores (Darcy, 3.4). Confined aquifers lie under impermeable layers and are pressurised; unconfined aquifers have a free water table. A pumped well creates a cone of depression; at steady state, the yield is set by the permeability, aquifer thickness, drawdown and the radius of influence. Many wells close together interfere and lower the table for all.</p>`,
 voice:{who:"The aquifer speaks",text:`<p>I am a slow river under your feet. Each of you drank from me as fast as you could, and I could not flow to you fast enough. Space your wells, recharge me in the monsoon, and I will last.</p>`},
-theory:`<h4>Aquifer properties</h4>
-<p>Porosity n = specific yield S<sub>y</sub> + specific retention S<sub>r</sub>. Storativity S (confined, small: 10⁻⁵–10⁻³; unconfined ≈ S<sub>y</sub>). Transmissivity T = Kb. Types: confined, unconfined, perched; aquiclude, aquitard, aquifuge. Artesian (flowing) wells where the piezometric surface is above ground.</p>
-<h4>Steady flow to wells</h4>
-<div class="eq">Confined (Thiem): Q = 2πKb(s<sub>1</sub> − s<sub>2</sub>)/ln(r<sub>2</sub>/r<sub>1</sub>)<br>Unconfined (Dupuit): Q = πK(h<sub>2</sub>² − h<sub>1</sub>²)/ln(r<sub>2</sub>/r<sub>1</sub>)</div>
-<p>Radius of influence: Sichardt's R = 3000s√K (s at the well in m, K in m/s) is a rough empirical estimate for unconfined aquifers only. Don't use it for a confined aquifer, or to find K or s; take the R that is given. Specific capacity Q/s. Well losses (turbulent) add to aquifer drawdown.</p>
-<h4>Unsteady flow and tests</h4>
-<p>Theis: s = (Q/4πT)W(u), u = r²S/(4Tt); Jacob's approximation for small u: s = (2.303Q/4πT)log(2.25Tt/r²S). Open wells: recuperation test, K/A = (2.303/t)log(s<sub>1</sub>/s<sub>2</sub>), yield Q = (K/A)AH. Tube wells: strainer, slotted pipes, gravel pack, development. Recharge: check dams, percolation tanks, recharge wells, rooftop harvesting.</p>
-<p class="trap"><b>Exam traps.</b> Unconfined uses h², confined uses drawdown s. Specific yield + specific retention = porosity. Interference adds drawdowns (superposition in confined aquifers).</p>`,
+theory:`<p>This part is for looking things up. The lesson above shows where the formulas come from.</p>
+<h4>Words for the layers ([[zones115]])</h4>
+<ul class="plain"><li>Porosity = specific yield S<sub>y</sub> (what drains out) + specific retention S<sub>r</sub> (what clings to the grains).</li>
+<li>Storativity S: water from 1 m² if the level falls by 1 m. In a confined aquifer very small, in an unconfined one about S<sub>y</sub>.</li>
+<li>Transmissivity T = Kb: how well the whole layer of the thickness b carries water.</li>
+<li>If the pressure reaches above the ground, the well flows by itself. That's an artesian well.</li></ul>
+<h4>Pumping until the levels stay</h4>
+<div class="eq">confined (Thiem): Q = 2πKb(s₁ − s₂)/ln(r₂/r₁)<br>unconfined (Dupuit): Q = πK(h₂² − h₁²)/ln(r₂/r₁)</div>
+<p>s is how far the level has dropped, h the height of the water above the clay. Sichardt's R = 3000s√K is only a rough guess for unconfined aquifers. For a confined one take the R that's given.</p>
+<h4>Before the levels stay, and open wells</h4>
+<ul class="plain"><li>Theis: s = (Q/4πT)W(u) with u = r²S/(4Tt). W(u) is read from a table. Jacob, for u below 0.01: s = (2.303Q/4πT) log(2.25Tt/(r²S)).</li>
+<li>Open well: K/A = (2.303/t) log(s₁/s₂), and it gives Q = (K/A)AH.</li>
+<li>To fill the ground again: check dams, ponds, pits for roof water.</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> In an unconfined aquifer the height h stands squared, not the drop. In a confined one the drop is enough. And start at the wall of the well, so take half of the width.</p>`,
 deriv:[{t:"Thiem equation",open:true,steps:["At radius r, flow through a cylinder of height b: Q = 2πrbK dh/dr.","Separate: dh = (Q/2πKb)dr/r.","Integrate between r<sub>1</sub> and r<sub>2</sub>."],res:"Q = 2πKb(h_2 − h_1)/ln(r_2/r_1)"}],
 solved:[
-{t:"How much the colony's sand can give (PW sheet)",level:"main",given:"Sand stratum 14.5 m thick over clay; water table 2.2 m below ground; pumping 925 L/min; observation wells at 16 m and 34 m show drawdowns 2.45 m and 1.20 m.",req:"Permeability.",assume:"Unconfined, steady (Dupuit).",eq:"K = Q ln(r<sub>2</sub>/r<sub>1</sub>)/[π(h<sub>2</sub>² − h<sub>1</sub>²)]",rows:[["Saturated thickness","14.5 − 2.2","12.3 m"],["h<sub>1</sub>, h<sub>2</sub>","12.3 − 2.45; 12.3 − 1.20","9.85, 11.10 m"],["Q","925/60 000","0.01542 m³/s"],["K","0.01542 × ln(34/16)/[π × 26.19]","1.41 × 10⁻⁴ m/s = 12.2 m/day"]],answer:"K ≈ 12.2 m/day (PW key).",meaning:"A medium sand: good for a few well-spaced wells, not a forest of them.",mistakes:"Using drawdowns instead of heads in Dupuit's formula."},
-{t:"Three more PW well numbers",level:"pre",given:"(a) Confined aquifer 25 m thick, 2 km wide; heads 45 and 39.5 m in wells 2 km apart; K = 30 m/day. (b) Confined aquifer 10 m thick, K = 48 m/day, Q = 5000 m³/day, drawdown at well 12 m, R = 500 m. (c) Open well depressed 2.5 m recuperates 1.8 m in 80 min; well 4 m diameter, working head 3 m.",req:"(a) Daily flow and head 300 m downstream; (b) well diameter; (c) yield.",assume:"Steady flow.",eq:"Darcy: Q = K i A<br>Thiem: Q = 2π K b (h₂ − h₁)/ln(r₂/r₁)<br>recovery test: K/A = (2.303/t) log(s₁/s₂)",rows:[["(a) Q","30 × 25 × (5.5/2000) × 2000","4125 m³/day"],["(a) head","45 − 5.5 × 300/2000","44.18 m"],["(b) ln(R/r<sub>w</sub>)","2π × 48 × 10 × 12/5000","7.24 → r<sub>w</sub> = 0.36 m, D = 0.72 m"],["(c) K/A","(2.303/1.333)log(2.5/0.7)","0.955 per hour"],["(c) Q","0.955 × 12.57 × 3","36 m³/h = 10 L/s"]],answer:"4125 m³/day and 44.18 m; 0.72 m; 10 L/s (PW keys).",meaning:"(c): an open well's yield comes from how fast it refills.",mistakes:"(c) using the recuperated 1.8 m instead of the residual 0.7 m."}],
+{t:"How much the sand of the colony gives",level:"main",given:"14.5 m of sand on clay, the water stands 2.2 m below the ground. 925 litres a minute are pumped. In two wells, 16 and 34 m away, the level fell by 2.45 and 1.20 m.",req:"K.",assume:"Unconfined, the levels don't change any more.",eq:"K = Q ln(r₂/r₁)/[π(h₂² − h₁²)]",
+rows:[["<b>Height of the water</b> before pumping","14.5 − 2.2","12.3 m"],["<b>At 16 m</b> ([[dupuit115]])","12.3 − 2.45","h₁ = 9.85 m"],["<b>At 34 m</b>","12.3 − 1.20","h₂ = 11.10 m"],["<b>Flow</b> in m³/s","925/60 000","0.01542 m³/s"],["<b>K</b>","0.01542 × ln(34/16)/[π × (11.10² − 9.85²)]","1.41 × 10⁻⁴ m/s"]],
+answer:"K = 1.41 × 10⁻⁴ m/s, 12.2 m a day.",meaning:"This is good sand. It feeds a few wells far apart, but not twelve side by side.",mistakes:"People put the drops 2.45 and 1.20 into the formula. h is measured from the clay."},
+{t:"Three short ones about wells",level:"pre",given:"(a) Confined aquifer, 25 m thick and 2 km wide. In two wells 2 km apart the water stands at 45 and 39.5 m, K = 30 m a day. (b) Confined, 10 m thick, K = 48 m a day, 5000 m³ a day, 12 m of drop at the well, R = 500 m. (c) An open well, 4 m wide, pumped down by 2.5 m, comes up by 1.8 m in 80 minutes. H = 3 m.",req:"(a) Flow of a day, and the level after 300 m. (b) Width of the well. (c) What it gives.",assume:"The levels don't change any more in (a) and (b).",eq:"Q = KiA<br>Q = 2πKbs/ln(R/r<sub>w</sub>)<br>K/A = (2.303/t) log(s₁/s₂)",
+rows:[["<b>(a) Flow</b>","30 × (45 − 39.5)/2000 × 25 × 2000","4125 m³ a day"],["<b>(a) Level</b>","45 − 5.5 × 300/2000","44.2 m"],["<b>(b) The logarithm</b>","2π × 48 × 10 × 12/5000","ln(R/r<sub>w</sub>) = 7.24"],["<b>(b) Width</b>","2 × 500/e<sup>7.24</sup>","0.72 m"],["<b>(c) K/A,</b> 2.5 − 1.8 = 0.7 m are left ([[recup]])","(2.303/1.333) × log(2.5/0.7)","0.955 per hour"],["<b>(c) Flow</b>","0.955 × π × 4²/4 × 3","36 m³ an hour"]],
+answer:"4125 m³ a day and 44.2 m, 0.72 m, 36 m³ an hour.",meaning:"(c) says how much you can take without emptying the well.",mistakes:"In (c) people put in 1.8 m, by which the water came up. What counts is what's still missing, 0.7 m."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Minimum spacing between tube wells; licensing and metering of groundwater use where it is overdrawn (CGWB guidance); recharge structures in every new layout.</p>
-<p><span class="tag acad">Academic simplification</span>Homogeneous, isotropic aquifers of infinite extent; real ones are layered and bounded.</p></div>`,
+<p><span class="tag rec">Good practice</span>Keep wells far enough apart. Where too much is taken, wells need a licence and a meter. And build something in every new colony that lets rain into the ground.</p>
+<p><span class="tag acad">Academic simplification</span>The formulas take the same sand everywhere, without an end. Real ground has layers and borders.</p></div>`,
 code:[],
 stops:`The aquifer does not "fail to flow fast enough" by fatigue; Darcy's law limits flow to K × gradient × area, and overlapping cones reduce the gradient each well can create.`,
 practice:[
@@ -36,7 +46,7 @@ practice:[
 {level:"pre",q:"An aquifer that neither stores nor transmits water is an:",o:["Aquitard","Aquiclude","Aquifuge","Aquifer"],a:2,w:"Solid rock."},
 {level:"pre",q:"Jacob's method is an approximation of Theis valid for:",o:["Large u","Small u (large t)","Unconfined only","Steady flow"],a:1,w:"u < about 0.01."},
 {level:"main",ar:true,q:"Assertion (A): Closely spaced wells reduce each other's yield. Reason (R): Their cones of depression overlap, increasing the drawdown at each well for the same pumping.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Interference."}],
-remember:["n = S_y + S_r; T = Kb.","Thiem Q = 2πKb(s_1 − s_2)/ln(r_2/r_1).","Dupuit Q = πK(h_2² − h_1²)/ln(r_2/r_1).","Theis/Jacob for unsteady.","Recuperation K/A = (2.303/t)log(s_1/s_2)."],
+remember:["Porosity = specific yield + specific retention. T = K b.", "Confined: Q = 2π K b (s_1 − s_2)/ln(r_2/r_1).", "Unconfined: Q = π K (h_2² − h_1²)/ln(r_2/r_1), h from the clay upwards.", "Drops of several wells add up.", "Open well: K/A = (2.303/t) log(s_1/s_2), Q = (K/A) A H."],
 formulas:[["Confined","Q = 2πKbΔs/ln(r_2/r_1)"],["Unconfined","Q = πK(h_2² − h_1²)/ln(r_2/r_1)"],["Jacob","s = (2.303Q/4πT)log(2.25Tt/r²S)"],["Recuperation","K/A = (2.303/t)log(s_1/s_2)"]],
 sources:["PW; Hydrology; Well Hydraulics (class notes); HW-01 Q1–Q4 (typed key)","Numbers in qa/act11_checks.py"]
 });
@@ -54,23 +64,28 @@ talk:[
 ["v","Exactly. Let's find the capacity needed, and the life it would have."]],
 feeling:`<p>A reservoir stores surplus flow to meet demand in deficit periods. The required capacity is the largest cumulative deficit between demand and inflow (mass curve or sequent peak). Rivers also carry sediment, which settles in the reservoir and steadily reduces its capacity; catchment treatment slows this.</p>`,
 voice:{who:"The silted reservoir speaks",text:`<p>I was made to hold a season. Every flood brought me a little of the hills, and I could not refuse it. Green the hills and flush me, or I will become a field.</p>`},
-theory:`<h4>Storage zones</h4>
-<p>Dead storage (below the lowest outlet), live (useful) storage between minimum and full reservoir level, flood storage (surcharge) above FRL up to the maximum water level, and freeboard above.</p>
-<h4>Capacity and yield</h4>
-<ul class="plain"><li>Mass curve (Rippl): plot cumulative inflow; draw demand lines tangent at peaks; the largest vertical gap to the next trough is the storage needed.</li>
-<li>Sequent peak: K<sub>t</sub> = max(0, K<sub>t−1</sub> + D<sub>t</sub> − Q<sub>t</sub>) over two cycles; capacity = max K.</li>
-<li>Firm (safe) yield: maximum demand met in the driest period; secondary yield above it.</li></ul>
-<h4>Sedimentation</h4>
-<p>Trap efficiency (Brune's curve, versus capacity/inflow ratio); density of deposits; life = capacity to be lost/annual trapped sediment. Control: catchment treatment, check dams, sluicing and flushing, density-current venting.</p>
-<h4>Multipurpose reservoirs and basins</h4>
-<p>Conflicts (flood cushion vs conservation storage; irrigation vs power timing); rule curves. India's major basins (Ganga, Brahmaputra, Indus, Godavari, Krishna, Mahanadi, Narmada, Cauvery and others); interlinking of rivers transfers surplus to deficit basins (concept; thin PW coverage).</p>
-<p class="trap"><b>Exam traps.</b> Capacity from the mass curve is the largest deficit, not the total annual demand. Dead storage also absorbs sediment.</p>`,
+theory:`<p>This part is for looking things up. The lesson above shows how the numbers are found.</p>
+<h4>The parts of a reservoir ([[zones]])</h4>
+<p>From the bottom up: dead storage below the lowest outlet, live storage up to the full level, flood storage up to the highest level, and dry freeboard above it.</p>
+<h4>How large must it be?</h4>
+<ul class="plain"><li>Mass curve ([[mass116]]): plot all the water that has come. Where the river begins to give too little, draw a line with the slope of the demand. The largest gap is the storage.</li>
+<li>Sequent peak: K<sub>t</sub> = K<sub>t−1</sub> + D<sub>t</sub> − Q<sub>t</sub>, never less than 0, over two years. The largest K<sub>t</sub> is the storage.</li>
+<li>Safe yield: what you can take even in the driest time.</li></ul>
+<h4>Silt</h4>
+<p>Trap efficiency: the share of the silt that stays, from Brune's curve with storage/yearly inflow. Years = storage that may be lost/silt that stays in a year. It helps to plant the hills, to build check dams and to flush.</p>
+<h4>One reservoir for several uses</h4>
+<p>For floods it should be empty, for water supply full. A rule curve says how full it is in which month. India's large basins are those of the Ganga, Brahmaputra, Indus, Godavari, Krishna, Mahanadi, Narmada and Cauvery. Joining rivers would bring water from basins with much to basins with little.</p>
+<p class="trap"><b>Where people slip in the exam.</b> The storage is the largest gap, not the need of the whole year. And the silt fills a part of the live storage too, not only the dead one.</p>`,
 solved:[
-{t:"Sizing the hill reservoir (sequent peak)",level:"main",given:"Monthly inflows (units of 10⁶ m³): 50, 40, 30, 20, 10, 10, 20, 60, 120, 100, 80, 60; constant demand 50 per month.",req:"Storage needed.",assume:"Losses ignored; the year repeats.",eq:"K<sub>t</sub> = max(0, K<sub>t−1</sub> + D − Q<sub>t</sub>)",rows:[["Deficits, months 2–7","10, 20, 30, 40, 40, 30","running total"],["Maximum K","10 + 20 + 30 + 40 + 40 + 30","170 × 10⁶ m³"],["Refill","surpluses months 8–12 (10 + 70 + 50 + 30 + 10)","170 ✓ the reservoir refills each year"]],answer:"170 million m³ of live storage.",meaning:"Annual inflow is 600 and demand 600: without storage, half the year would be dry.",mistakes:"Taking total inflow minus demand (zero) as the storage."},
-{t:"How long before the silt takes half?",level:"pre",given:"Capacity 100 × 10⁶ m³; sediment inflow 0.5 × 10⁶ m³ per year; trap efficiency 90 %.",req:"Years to lose half the capacity.",assume:"Constant trap efficiency.",eq:"Life = lost volume/(trapped per year)",rows:[["Trapped per year","0.9 × 0.5","0.45 × 10⁶ m³"],["Years","50/0.45","111"]],answer:"About 111 years (shorter in reality, as trap efficiency changes and bare hills raise the inflow).",meaning:"Catchment treatment buys reservoir life.",mistakes:"Ignoring trap efficiency."}],
+{t:"How large must the lake in the hills be?",level:"main",given:"The river brings 50, 40, 30, 20, 10, 10, 20, 60, 120, 100, 80 and 60 million m³ in the twelve months. The town takes 50 each month.",req:"The storage.",assume:"Nothing dries up, and every year is the same.",eq:"K<sub>t</sub> = K<sub>t−1</sub> + D − Q<sub>t</sub>",
+rows:[["<b>What's missing</b> in months 2 to 7","50 − 40, 50 − 30, 50 − 20, 50 − 10, 50 − 10, 50 − 20","10, 20, 30, 40, 40, 30"],["<b>Together</b> ([[deficit]])","10 + 20 + 30 + 40 + 40 + 30","170 million m³"],["<b>Does it fill again?</b> Months 8 to 12 bring more","10 + 70 + 50 + 30 + 10","170 ✓"]],
+answer:"170 million m³.",meaning:"In the year 600 come and 600 are needed. Without the lake half the year would still be dry.",mistakes:"People compare the whole year, find 600 − 600 = 0 and build nothing."},
+{t:"How long until half of it is silt?",level:"pre",given:"100 million m³. Each year 0.5 million m³ of silt come, 90 % of it stay.",req:"The years until half is gone.",assume:"The share η that stays is always the same. ΔV is the storage that's lost, G the silt that comes in a year.",eq:"T = ΔV/(ηG)",
+rows:[["<b>Silt that stays</b>","0.9 × 0.5","0.45 million m³ a year"],["<b>Years</b>","50/0.45","111"]],
+answer:"111 years.",meaning:"If the hills lose their trees and three times as much silt comes, it's only 37 years ([[silting]]).",mistakes:"People forget the 90 %. A part of the silt runs through."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Size reservoirs with long synthetic or observed flow series; allot dead storage for sediment; treat the catchment; periodic capacity surveys (bathymetry, Act 2).</p>
-<p><span class="tag acad">Academic simplification</span>Evaporation and seepage losses are omitted here; in hot regions they are significant.</p></div>`,
+<p><span class="tag rec">Good practice</span>Use as many years of measured flow as you can get. Leave room for the silt, look after the hills, and measure the depth of the lake every few years (Act 2).</p>
+<p><span class="tag acad">Academic simplification</span>We left out what dries up and leaks away. In hot places that's a lot.</p></div>`,
 code:[],
 stops:`A reservoir "refuses" nothing: settling velocity (Stokes, 10.7) drops sediment wherever the flow slows, which is everywhere in a reservoir.`,
 practice:[
@@ -80,7 +95,7 @@ practice:[
 {level:"pre",q:"Firm yield is the:",o:["Maximum flood","Demand that can be met in the driest period","Average flow","Spill"],a:1,w:"Dependable."},
 {level:"pre",q:"The space between FRL and MWL is:",o:["Dead storage","Live storage","Flood (surcharge) storage","Freeboard"],a:2,w:"Zones."},
 {level:"main",ar:true,q:"Assertion (A): Catchment treatment extends reservoir life. Reason (R): Vegetation and check dams reduce sediment yield from the catchment.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Source control."}],
-remember:["Zones: dead, live, flood, freeboard.","Capacity = max cumulative deficit (mass curve, sequent peak).","K_t = max(0, K_{t−1} + D − Q).","Life = lost volume/trapped sediment per year.","Brune: trap efficiency vs C/I."],
+remember:["From the bottom: dead, live, flood storage, freeboard.", "Storage = the largest gap between what's needed and what has come.", "Sequent peak: K_t = K_{t−1} + D − Q, never below 0, over two years.", "Years = storage that may be lost/silt that stays in a year.", "Trap efficiency: from Brune's curve with storage/yearly inflow."],
 formulas:[["Sequent peak","K_t = max(0, K_{t−1} + D_t − Q_t)"],["Reservoir life","T = ΔV/(η × sediment inflow)"]],
 sources:["PW; Hydrology (mass curve, reservoirs) (class notes); river basins: thin PW coverage","Numbers in qa/act11_checks.py"]
 });
@@ -98,24 +113,30 @@ talk:[
 ["v","Field capacity, wilting point, root depth and consumptive use. From these, how much and how often."]],
 feeling:`<p>Soil holds water between field capacity (after free drainage) and permanent wilting point (when plants can no longer extract it). The difference over the root depth is the available water; irrigation refills it before the crop is stressed. Over a season, duty (area irrigated per unit discharge) and delta (total depth) express a crop's need; efficiencies account for losses.</p>`,
 voice:{who:"The salted field speaks",text:`<p>I asked for a drink, and was drowned. The water sank, the sea under me rose, and the sun drew it up through me and left the salt. Give me only what my wheat will drink.</p>`},
-theory:`<h4>Methods and quality</h4>
-<p>Surface (flooding, border strip, check basin, furrow), sprinkler (efficiency about 70–80 %), drip (about 90 %), subsurface. Water quality: salinity (EC classes C1–C4), sodium hazard SAR = Na/√[(Ca + Mg)/2] (meq/L) (classes S1–S4), boron toxicity.</p>
-<h4>Soil–moisture–plant</h4>
-<div class="eq">Depth of water to refill: d<sub>w</sub> = (γ<sub>d</sub>/γ<sub>w</sub>)d(F<sub>c</sub> − m)<br>available water = (γ<sub>d</sub>/γ<sub>w</sub>)d(F<sub>c</sub> − w<sub>p</sub>)<br>frequency = readily available water/consumptive use per day</div>
-<h4>Crop water requirement</h4>
-<ul class="plain"><li>Duty D (ha/cumec), delta Δ (depth), base period B (days): Δ = 8.64B/D (m with B in days, D in ha/cumec).</li>
-<li>Kor period and kor depth: the critical first watering after sowing.</li>
-<li>Consumptive use (ET) by Blaney–Criddle C<sub>u</sub> = kΣ(p(1.8t + 32)/100) inches (or metric form), Penman; effective rainfall; net irrigation requirement = C<sub>u</sub> − effective rain; field and gross requirements divide by efficiencies.</li>
-<li>Efficiencies: conveyance, application, storage, distribution.</li>
-<li>Areas: GCA, CCA (culturable), ICA; intensity of irrigation; time factor (days canal runs/days in the period) and capacity factor (mean/maximum discharge).</li></ul>
-<p class="trap"><b>Exam traps.</b> Duty increases downstream along the canal as losses are left behind (duty at field &gt; duty at head). Δ = 8.64B/D in metres.</p>`,
+theory:`<p>This part is for looking things up. The lesson above explains each word.</p>
+<h4>Water in the soil ([[soilwater]])</h4>
+<div class="eq">to fill up: d<sub>w</sub> = (γ<sub>d</sub>/γ<sub>w</sub>)d(F<sub>c</sub> − m)<br>for the plant: (γ<sub>d</sub>/γ<sub>w</sub>)d(F<sub>c</sub> − w<sub>p</sub>)<br>days between waterings = allowed depth/daily use</div>
+<p>d is the depth of the roots, m the water in the soil today, F<sub>c</sub> field capacity and w<sub>p</sub> wilting point, all as shares of the dry weight.</p>
+<h4>Water for the canal</h4>
+<ul class="plain"><li>Δ = 8.64B/D: delta in m, base period B in days, duty D in hectares for 1 m³/s.</li>
+<li>Kor watering: the first after sowing. It decides how large the canal must be.</li>
+<li>Use of the plants less useful rain = net need. Divide by the efficiency on the field, then by that of the canal.</li>
+<li>Time factor: days the canal runs/days of the season. Capacity factor: average flow/largest flow.</li></ul>
+<h4>Ways to water, and good water</h4>
+<ul class="plain"><li>Flooding, strips, basins, furrows, sprinklers (about 80 % is used), drip (about 90 %).</li>
+<li>SAR = Na/√[(Ca + Mg)/2], in milliequivalents. Up to 10 is good. Conductivity up to 250 µS/cm is good, above 2250 it can't be used.</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> At the field the duty is larger than at the head of the canal, because the losses are already over. So divide by the efficiency. And the percentages of water are by weight, so multiply by γ<sub>d</sub>/γ<sub>w</sub>.</p>`,
 deriv:[{t:"Duty–delta relation",open:true,steps:["1 cumec flowing for B days supplies 86 400B m³.","It irrigates D hectares = 10⁴D m².","Depth Δ = 86 400B/(10⁴D) = 8.64B/D metres."],res:"Δ = 8.64B/D"}],
 solved:[
-{t:"How much and how often for the wheat",level:"main",given:"Root zone 0.70 m; dry density 1.3; field capacity 28 %, wilting point 12 %; present moisture 18 %; consumptive use 5 mm/day; irrigate at 50 % depletion of available water.",req:"Depth to bring the soil to field capacity now; available water; interval.",assume:"Uniform root zone.",eq:"d<sub>w</sub> = (γ<sub>d</sub>/γ<sub>w</sub>)d(F<sub>c</sub> − m)",rows:[["Now","1.3 × 0.70 × (0.28 − 0.18)","91 mm (PW key)"],["Available water","1.3 × 0.70 × (0.28 − 0.12)","145.6 mm"],["Readily available (50 %)","0.5 × 145.6","72.8 mm"],["Interval","72.8/5","about 14.5 days"]],answer:"91 mm now; then about 73 mm every 14–15 days.",meaning:"The farmer's weekly flooding gave several times that: the excess raised the water table and salted the field.",mistakes:"Using volumetric water content where gravimetric is given (multiply by γ<sub>d</sub>/γ<sub>w</sub>)."},
-{t:"Discharge for the command (PW sheet)",level:"pre",given:"(a) CCA 50 000 ha, kharif intensity 50 %, duty at field 1000 ha/cumec, transmission loss 10 %. (b) CCA 2000 ha: gram 30 % (kor 18 days, 12 cm), wheat 50 % (kor 18 days, 15 cm). (c) Crop base period 120 days, duty 1500 ha/cumec.",req:"(a) Head discharge; (b) kor discharge; (c) delta.",assume:"As given.",eq:"Q = A/D<br>Q = Ad/t<br>Δ = 8.64B/D",rows:[["(a)","25 000/1000/0.9","27.78 m³/s"],["(b) gram","600 ha × 0.12 m/(18 × 86 400 s)","0.463 m³/s"],["(b) wheat","1000 ha × 0.15 m/(18 × 86 400 s)","0.965 m³/s"],["(b) total","0.463 + 0.965","1.428 m³/s"],["(c) Δ","8.64 × 120/1500","0.691 m"]],answer:"27.78; 1.428 m³/s (PW keys); Δ = 69 cm.",meaning:"Kor watering sets the canal's peak capacity.",mistakes:"(a) multiplying instead of dividing by efficiency."}],
+{t:"How much and how often for the wheat?",level:"main",given:"Roots 0.70 m deep, dry soil 1.3 times as heavy as water. Field capacity 28 %, wilting point 12 %, today 18 %. The field uses 5 mm a day, half of the available water may be used.",req:"How much today, and how often later.",assume:"The soil is the same all the way down.",eq:"d<sub>w</sub> = (γ<sub>d</sub>/γ<sub>w</sub>)d(F<sub>c</sub> − m)",
+rows:[["<b>Today:</b> back to 28 % ([[soilwater]])","1.3 × 0.70 × (0.28 − 0.18)","0.091 m = 91 mm"],["<b>All that the plant can use</b>","1.3 × 0.70 × (0.28 − 0.12)","145.6 mm"],["<b>Half of it</b>","0.5 × 145.6","72.8 mm"],["<b>Days</b>","72.8/5","14.6, so every 14 days"]],
+answer:"91 mm today, then about 70 mm every 14 days.",meaning:"The farmer gave 100 mm every week. The rest went down, lifted the water table and brought the salt.",mistakes:"People leave out the 1.3. Then the field gets a quarter too little."},
+{t:"How much must the canal bring?",level:"pre",given:"(a) 50 000 ha, half of it watered in summer, duty at the field 1000 ha for 1 m³/s, 10 % are lost on the way. (b) 2000 ha: 30 % gram with 12 cm, 50 % wheat with 15 cm, both within 18 days. (c) 120 days, duty 1500.",req:"(a) Flow at the head. (b) Flow for the first watering. (c) Delta.",assume:"Gram and wheat stand in the field at the same time.",eq:"Q = A/D<br>Q = Ad/t<br>Δ = 8.64B/D",
+rows:[["<b>(a) At the field</b> ([[duty117]])","25 000/1000","25 m³/s"],["<b>(a) At the head</b>","25/0.9","27.8 m³/s"],["<b>(b) Gram</b>","600 × 10 000 × 0.12/(18 × 86 400)","0.463 m³/s"],["<b>(b) Wheat</b>","1000 × 10 000 × 0.15/(18 × 86 400)","0.965 m³/s"],["<b>(b) Together</b>","0.463 + 0.965","1.43 m³/s"],["<b>(c)</b>","8.64 × 120/1500","0.69 m"]],
+answer:"27.8 m³/s, 1.43 m³/s, 0.69 m.",meaning:"The first watering needs the most in the shortest time, so the canal is built for it.",mistakes:"In (a) people multiply by 0.9. Then less flows at the head than at the field."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Volumetric water pricing and rotational supply (warabandi); drip and sprinkler for high-value crops; drainage with every irrigation project.</p>
-<p><span class="tag acad">Academic simplification</span>Uniform root-zone moisture; real profiles vary, and salinity needs a leaching requirement.</p></div>`,
+<p><span class="tag rec">Good practice</span>Let farmers take water in turns and pay for what they use. Use drip and sprinklers for fruit and vegetables. And never bring water to a field without drains.</p>
+<p><span class="tag acad">Academic simplification</span>We took the same moisture all the way down. In reality it changes, and salty water needs some extra for washing.</p></div>`,
 code:[],
 stops:`The field did not ask; the crop's demand is its consumptive use, and water beyond it percolates down, which raised the table and, through capillarity and evaporation, the salts.`,
 practice:[
@@ -125,7 +146,7 @@ practice:[
 {level:"pre",q:"Most efficient irrigation method:",o:["Flooding","Furrow","Sprinkler","Drip"],a:3,w:"About 90 %."},
 {level:"pre",q:"SAR measures:",o:["Salinity","Sodium hazard","Boron toxicity","pH"],a:1,w:"Na vs Ca + Mg."},
 {level:"main",ar:true,q:"Assertion (A): Over-irrigation can cause salinity. Reason (R): Excess water raises the water table, and capillary rise with evaporation deposits salts in the root zone.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The salted field."}],
-remember:["d_w = (γ_d/γ_w)d(F_c − m).","Available water: FC − PWP.","Δ = 8.64B/D.","Kor period sets peak demand.","SAR = Na/√[(Ca + Mg)/2]; drip ≈ 90 %."],
+remember:["To fill up: d_w = (γ_d/γ_w) d (F_c − m).", "For the plant: only the water between field capacity and wilting point.", "Δ = 8.64 B/D, in m, days and hectares for 1 m³/s.", "The first watering after sowing decides the size of the canal. Divide by the efficiency.", "SAR = Na/√[(Ca + Mg)/2]. Drip uses about 90 % of the water."],
 formulas:[["Irrigation depth","d_w = (γ_d/γ_w)d(F_c − m)"],["Duty–delta","Δ = 8.64B/D"],["SAR","Na/√[(Ca + Mg)/2]"]],
 sources:["PW; Irrigation; Water Requirement of Plants DPP Q9, Q10; Soil–Moisture–Plant DPP Q15 (typed keys)","Numbers in qa/act11_checks.py"]
 });
@@ -143,24 +164,29 @@ talk:[
 ["v","That is regime theory: Kennedy first, then Lacey."]],
 feeling:`<p>An earthen canal carrying silt reaches a 'regime' where it neither scours nor silts, with a shape set by its discharge and the sediment's size. Lacey's equations give that shape. Lined canals resist seepage and erosion and can run faster. Sediment begins to move when the bed shear exceeds a critical value (Shields). Seepage and poor drainage cause waterlogging.</p>`,
 voice:{who:"The earthen canal speaks",text:`<p>I carry the river to the fields, and through my sandy bed I give a third of it to the ground beside me. The fields drown while the tail starves. Line me, and dig drains beside me.</p>`},
-theory:`<h4>Kennedy (1895)</h4>
-<p>Critical (non-silting, non-scouring) velocity V<sub>0</sub> = 0.55mD<sup>0.64</sup> (m critical velocity ratio, D depth); design by trial with Kutter's/Manning's equation for the slope.</p>
-<h4>Lacey's regime theory</h4>
+theory:`<p>This part is for looking things up. The lesson above goes through one whole canal.</p>
+<h4>Kennedy</h4>
+<p>V₀ = 0.55mD<sup>0.64</sup>, the speed at which the canal neither digs nor fills up. D is the depth, m about 1. The width you find by trying.</p>
+<h4>Lacey ([[regime118]])</h4>
 <div class="eq">f = 1.76√d<sub>mm</sub><br>V = (Qf²/140)<sup>1/6</sup><br>A = Q/V<br>R = 2.5V²/f<br>P = 4.75√Q<br>S = f<sup>5/3</sup>/(3340Q<sup>1/6</sup>)</div>
-<p>Initial vs final regime; true regime rarely achieved in practice.</p>
-<h4>Lining</h4>
-<p>Types: concrete (cast in situ, precast tiles), brick, stone, asphalt, soil-cement, geomembranes. Benefits: seepage reduction, waterlogging prevention, higher velocity (smaller section), lower maintenance. Economics: savings in water vs cost; design sections (triangular with rounded bottom for small, trapezoidal for larger flows).</p>
-<h4>Sediment transport</h4>
-<p>Incipient motion: Shields parameter τ<sub>0</sub>/[(γ<sub>s</sub> − γ)d] ≈ 0.056 for coarse grains; bed forms (ripples, dunes, flat bed, antidunes) with Froude number; bed load (Du Boys, Meyer-Peter Müller) and suspended load (Rouse).</p>
-<h4>Waterlogging and drainage</h4>
-<p>Causes: canal seepage, over-irrigation, poor natural drainage, obstruction of drains by roads and railways. Effects: salinity and alkalinity, crop loss, malaria. Remedies: lining, intercepting drains, surface and tile drains (spacing by Hooghoudt's or ellipse equation), conjunctive use of groundwater, leaching for reclamation.</p>
-<p class="trap"><b>Exam traps.</b> Lacey's P = 4.75√Q is independent of silt. Kennedy's theory ignores width (B/D ratio) and silt grade except through m. Regime implies loose boundary and sediment-charged flow.</p>`,
+<p>f is the silt factor and d the size of the grains in mm. A canal in full regime has adjusted width, depth and slope. In reality it's seldom quite so.</p>
+<h4>When does the bed move?</h4>
+<p>τ₀/[(γ<sub>s</sub> − γ)d] = 0.056 for coarse grains (Shields), so d = 11RS. With more speed the bed shows ripples, dunes, a flat bed and antidunes ([[bed118]]). Some sand rolls along the bed, some floats.</p>
+<h4>Lining and drains</h4>
+<ul class="plain"><li>Concrete, tiles, bricks, stone or plastic sheets. Less leaks, the water runs faster, the canal gets smaller and needs less care.</li>
+<li>Up to about 55 m³/s a triangle with a round bottom, above that a trapezium with round corners ([[lined118]]).</li>
+<li>Fields get waterlogged when canals leak, when too much is watered, or when roads block the way out. What helps: lining, drains beside the canal, pipes under the field, and pumping ground water.</li></ul>
+<p class="trap"><b>Where people slip in the exam.</b> P = 4.75√Q doesn't depend on the silt. In f = 1.76√d the size d is in mm. And Kennedy says nothing about the width.</p>`,
 solved:[
-{t:"Designing the main canal (Lacey)",level:"main",given:"Q = 30 m³/s; silt d = 0.32 mm.",req:"f, V, A, R, P, S.",assume:"Lacey's regime equations.",eq:"f = 1.76 √d (d in mm)<br>V = (Q f²/140)<sup>(1/6)</sup><br>A = Q/V<br>P = 4.75 √Q<br>R = 2.5 V²/f<br>S = f<sup>(5/3)</sup>/(3340 Q<sup>(1/6)</sup>)",rows:[["f","1.76√0.32","0.996"],["V","(30 × 0.996²/140)<sup>1/6</sup>","0.773 m/s"],["A","30/0.773","38.8 m²"],["R","2.5 × 0.773²/0.996","1.50 m"],["P","4.75√30","26.0 m"],["S","0.996<sup>5/3</sup>/(3340 × 30<sup>1/6</sup>)","1 in 5930"]],answer:"Wetted perimeter 26 m, hydraulic mean depth 1.5 m, slope about 1 in 5900, velocity 0.77 m/s.",meaning:"An earthen canal in this sand: lining it would let a smaller, faster section carry the same flow with far less seepage.",mistakes:"Using d in metres in f = 1.76√d."},
-{t:"Kennedy's critical velocity",level:"basic",given:"Depth 2 m; m = 1.0.",req:"V<sub>0</sub>.",assume:"Kennedy.",eq:"V<sub>0</sub> = 0.55mD<sup>0.64</sup>",rows:[["V<sub>0</sub>","0.55 × 2<sup>0.64</sup>","0.86 m/s"]],answer:"0.86 m/s.",meaning:"Faster scours, slower silts.",mistakes:"Using total width."}],
+{t:"The main canal after Lacey",level:"main",given:"30 m³/s, grains of 0.32 mm.",req:"Silt factor, speed, area, R, P and slope.",assume:"The canal has shaped itself.",eq:"f = 1.76√d<br>V = (Qf²/140)<sup>1/6</sup><br>R = 2.5V²/f<br>P = 4.75√Q<br>S = f<sup>5/3</sup>/(3340Q<sup>1/6</sup>)",
+rows:[["<b>Silt factor,</b> d in mm","1.76 × √0.32","0.996"],["<b>Speed</b>","(30 × 0.996²/140)<sup>1/6</sup>","0.773 m/s"],["<b>Area</b>","30/0.773","38.8 m²"],["<b>R</b>","2.5 × 0.773²/0.996","1.50 m"],["<b>Wet edge</b> ([[lacey]])","4.75 × √30","26.0 m"],["<b>Slope</b>","0.996<sup>5/3</sup>/(3340 × 30<sup>1/6</sup>)","1 in 5930"],["<b>Check:</b> R once more, from the area","38.8/26.0","1.49 m ✓"]],
+answer:"P = 26 m, R = 1.5 m, 0.77 m/s, 1 m of fall in 5.9 km.",meaning:"That's the canal in [[regime118]], 22 m wide and 1.7 m deep.",mistakes:"People put d in metres. Then f is 30 times too small."},
+{t:"Kennedy's speed",level:"basic",given:"2 m deep, m = 1.",req:"V₀.",assume:"A canal like those in Punjab.",eq:"V₀ = 0.55mD<sup>0.64</sup>",
+rows:[["<b>Speed</b>","0.55 × 1 × 2<sup>0.64</sup>","0.86 m/s"]],
+answer:"0.86 m/s.",meaning:"Faster water digs, slower water drops its silt ([[silt]]).",mistakes:"People take the width for D. It's the depth."}],
 apply:`<div class="apply">
-<p><span class="tag rec">Good practice</span>Line main canals in permeable soils; intercepting drains along the canal; maintain cross-drainage under roads; monitor the water table.</p>
-<p><span class="tag acad">Academic simplification</span>Regime equations are empirical (Indo-Gangetic alluvium); other sediments need sediment-transport design.</p></div>`,
+<p><span class="tag rec">Good practice</span>Line the canal where the soil lets water through. Dig drains beside it, keep the pipes under roads open, and watch the water table.</p>
+<p><span class="tag acad">Academic simplification</span>Kennedy and Lacey measured canals in the plains of the north. In other soils their numbers don't fit.</p></div>`,
 code:[],
 stops:`The canal does not "give" its water; seepage is Darcy flow through its bed (3.4), proportional to permeability and head.`,
 practice:[
@@ -170,7 +196,7 @@ practice:[
 {level:"pre",q:"A main cause of waterlogging in canal commands:",o:["Drip irrigation","Seepage from unlined canals","Low rainfall","Deep water tables"],a:1,w:"Recharge."},
 {level:"pre",q:"Antidunes form when the Froude number is:",o:["Very low","Near or above 1","Zero","Negative"],a:1,w:"Upper regime."},
 {level:"main",ar:true,q:"Assertion (A): Lined canals can be designed for higher velocities than unlined ones. Reason (R): The lining resists erosion of the boundary.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Smaller section."}],
-remember:["Kennedy V_0 = 0.55mD^0.64.","Lacey: f = 1.76√d, V = (Qf²/140)^1/6, R = 2.5V²/f, P = 4.75√Q, S = f^5/3/(3340Q^1/6).","Lining: seepage, velocity, maintenance.","Shields ≈ 0.056 (coarse).","Waterlogging: drains, lining, conjunctive use."],
+remember:["Kennedy: V_0 = 0.55 m D^0.64.", "Lacey: f = 1.76 √d (d in mm), V = (Q f²/140)^(1/6), R = 2.5 V²/f.", "Lacey: P = 4.75 √Q, S = f^(5/3)/(3340 Q^(1/6)).", "Grains begin to move at 0.056 (Shields), about d = 11 R S.", "Waterlogged field: line the canal, dig drains, pump ground water."],
 formulas:[["Kennedy","V_0 = 0.55mD^0.64"],["Lacey velocity","V = (Qf²/140)^1/6"],["Lacey perimeter","P = 4.75√Q"],["Lacey slope","S = f^5/3/(3340Q^1/6)"]],
 sources:["PW; Irrigation; Canal Design, Sediment Transport and Lined Canals (class notes, DPP)","Numbers in qa/act11_checks.py"]
 });

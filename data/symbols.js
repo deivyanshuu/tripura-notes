@@ -4473,7 +4473,7 @@ n | m = number of the time step
 L_ca = length from the middle of the catchment, km
 S = only the shape of the curve
 
-## 11.3$@Four PW unit-hydrograph
+## 11.3$@Four short ones
 U2D = flow from the unit hydrograph of double length
 UD = flow from the given unit hydrograph
 
@@ -4569,15 +4569,18 @@ D = diameter of the well
 
 ## 11.5%
 Δs = difference of the drawdowns
+h = height of the water above the clay, m
 
 ## 11.5&
 S_y = share of the water that drains out
 S_r = share of the water that stays
 W(u) = Theis's well function, from a table
 
-## 11.5$@Three more PW well
+## 11.5$@Three short ones about wells
 t = time in which the level rises again
 A = area that the water passes through; for the open well, its area
+# 7.24 = the logarithm from the line above, e = 2.718 turns it back
+! e
 
 ## 11.5@K/A = (1/t)
 t = time in which the water rises from s₁ to s₂, h
@@ -4607,6 +4610,12 @@ T = years until the volume is full
 K = water missing so far
 D_t = demand in the month t
 Q_t = inflow in the month t
+
+## 11.6$@How long until half
+G = silt that the river brings in a year, million m³
+η = share of the silt that stays
+ΔV = storage that fills up with silt, million m³
+T = years
 
 ## 11.7
 Q = flow needed at the head of the canal, m³/s
@@ -4661,7 +4670,7 @@ p = share of the year's daylight, %
 t = average temperature, °C
 m = metres
 
-## 11.7$@Discharge for the command
+## 11.7$@How much must the canal bring
 A = area to be watered
 d = depth of one watering
 t = time for one watering
