@@ -71,7 +71,7 @@ builds:`<a href="#act1-q8">1.8 Moment of inertia</a>, <a href="#act5-q4">5.4 Ben
 walk:{place:"The panchayat hall",sk:"contbeam",why:["poor engineering","corruption"],sees:"On the long first-floor beam of the panchayat hall stands a brick partition wall. The wall has cracked in an arch shape over the beam's middle and its doors no longer close. The beam itself is not cracked: it sagged, and the brittle wall standing on it could not follow. The beam was made shallower than its drawing."},
 talk:[
 ["n","The panchayat hall. A crack runs in a shallow arch across the brick partition that stands on the long floor beam; the door in it scrapes the floor."],
-["d","Bhagavan, the beam isn't broken. It hasn't even cracked. But the wall standing on it has."],
+["d","Bhagavān, the beam isn't broken. It hasn't even cracked. But the wall standing on it has."],
 ["v","The beam is strong enough. It is not stiff enough. It sagged, perhaps three or four centimetres, and the wall standing on it was built to stay straight. A wall cannot bend; it cracks."],
 ["d","So a beam can pass every strength check and still hurt what it carries."],
 ["v","Strength decides whether it breaks. Stiffness decides whether it is fit to live under. Today we find the shape a beam bends into, and how far it moves."]],

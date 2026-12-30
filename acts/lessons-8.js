@@ -84,7 +84,7 @@ pull = push: A_st = σ_cbc b x/(2 × steel stress) = 7 × 400 × 162/(2 × 165) 
 NAGAR.scene(8,1,{
 talk:[
 ["n",`On the verandah of the old school lies a large piece of concrete that has fallen from the beam. On its underside is the brown print of a bar.`],
-["d",`Bhagavan, I always thought that concrete protects steel. These bars were inside concrete for forty years, and one of them is as thin as a wire. How did rust get in there?`],
+["d",`Bhagavān, I always thought that concrete protects steel. These bars were inside concrete for forty years, and one of them is as thin as a wire. How did rust get in there?`],
 ["v",`Through the concrete. Look how thin the layer under the bar was. Fifteen millimetres, and full of pores. Water and air took a few years to get through.`],
 ["d",`And the concrete fell off because the bar became thinner?`],
 ["v",`Because it became thicker. Rust takes up several times as much room as the steel that it came from. It pushed the concrete off from inside.`]
@@ -389,7 +389,7 @@ L alone: b_f = 0.5 l₀/(l₀/b + 4) + b_w`],
 NAGAR.scene(8,2,{
 talk:[
 ["n",`The main beam of the market hall has sagged so much that you can see it from the door. There are wide cracks on its underside. The town's engineer has drilled into it and found three steel bars of 16 mm diameter.`],
-["d",`Bhagavan, the drawing shows three bars of 20 mm and two of 16 mm. How much strength is missing? And was the drawing itself correct?`],
+["d",`Bhagavān, the drawing shows three bars of 20 mm and two of 16 mm. How much strength is missing? And was the drawing itself correct?`],
 ["v",`We'll answer both questions with numbers. First we'll design the beam from the beginning, as if it didn't exist yet. Then we'll calculate the strength of the beam that was built, and compare the two.`]
 ],
 feeling:`<p>A reinforced concrete beam resists bending with two equal forces: compression in the concrete at the top and tension in the steel at the bottom. Their distance apart is the lever arm, and force times lever arm is the moment of resistance. The steel must yield before the concrete is crushed. This is true if the neutral axis isn't deeper than x<sub>u,max</sub>, which depends only on the grade of steel. If the moment is too large, make the beam deeper, use the slab as a flange, or add steel at the top.</p>`,
@@ -485,7 +485,7 @@ if M_t is larger than M_u, put steel for M_t − M_u on the other side as well`]
 NAGAR.scene(8,3,{
 talk:[
 ["n",`In the cinema, a crack runs up from each end of the long balcony beam, leaning towards the middle. Where the plaster is gone, thin stirrups can be seen, almost half a metre apart.`],
-["d",`Bhagavan, I know why it leans. The pull near a support is at 45°. But I'd like to know how much the concrete can take by itself. If it could take all of it, we wouldn't need stirrups at all.`],
+["d",`Bhagavān, I know why it leans. The pull near a support is at 45°. But I'd like to know how much the concrete can take by itself. If it could take all of it, we wouldn't need stirrups at all.`],
 ["v",`It can take a part, and the code tells you how much. But you always need some stirrups, even when the sum says zero.`],
 ["d",`Even then? That sounds like a waste.`],
 ["v",`You'll see why when you know how such a beam fails.`]
@@ -592,7 +592,7 @@ M_u = 14 × 1.7²/8 = 5.06 kN·m`],
 NAGAR.scene(8,4,{
 talk:[
 ["n",`In a narrow lane, a balcony hangs down against the wall. In the broken edge, the bars can be seen. There are many of them.`],
-["d",`Bhagavan, I counted the bars, and there's more than enough steel. I was sure that some was missing, as in the market. Why did it fall?`],
+["d",`Bhagavān, I counted the bars, and there's more than enough steel. I was sure that some was missing, as in the market. Why did it fall?`],
 ["v",`Look where the bars are.`],
 ["d",`All near the bottom. And a balcony is pulled at the top! So this steel was lying where it did nothing.`],
 ["v",`The mason had laid a hundred floors, and in a floor the steel goes at the bottom. Nobody told them that a balcony is different. And the people who walked on it trusted it.`]
@@ -732,7 +732,7 @@ limits: at most 75 mm and 320/6 = 53 mm, at least 25 mm, so 50 mm is allowed`],
 NAGAR.scene(8,5,{
 talk:[
 ["n",`On the ground floor of the vegetable market, one column has burst in the middle. Its bars stand out like the ribs of an open basket.`],
-["d",`Bhagavan, columns are pressed, and concrete is good at that. So I'd expect it to be crushed slowly. But this looks as if something had exploded from inside.`],
+["d",`Bhagavān, columns are pressed, and concrete is good at that. So I'd expect it to be crushed slowly. But this looks as if something had exploded from inside.`],
 ["v",`In a way it did. Look at the long bars. Each of them is a thin steel rod under a heavy load. What does a thin rod do?`],
 ["d",`It bends out. So they buckled, and pushed the concrete off!`],
 ["v",`Yes. Something should have held them in line. Measure how far the ties are apart.`],
@@ -788,7 +788,7 @@ room from the face of the column = overhang − cover = 850 − 50 = 800 mm, eno
 NAGAR.scene(8,6,{
 talk:[
 ["n",`On the site of the new hall, the old footing has been dug out. In its middle is a hole, and around it lies a ring of broken concrete.`],
-["d",`Bhagavan, the ground under it was good rock-hard soil. The footing didn't sink. So it wasn't the ground that failed this time?`],
+["d",`Bhagavān, the ground under it was good rock-hard soil. The footing didn't sink. So it wasn't the ground that failed this time?`],
 ["v",`No. The column went through the footing. It pushed out a piece like a cork from a bottle.`],
 ["d",`So the footing was too thin. But how would anyone know how thick it must be? It's hidden in the ground, and nobody sees it bend.`],
 ["v",`We'll calculate it. You'll find that bending isn't what decides.`]
@@ -865,7 +865,7 @@ A_st = 309 mm², less than the least steel 0.12 % × 1000 × 450 = 540 mm², so 
 NAGAR.scene(8,7,{
 talk:[
 ["n",`The old leaning wall below the temple has been taken down. A long trench is open for the new one.`],
-["d",`Bhagavan, the old wall was almost two metres thick at its foot and still leaned. The new one is to be only 30 or 40 cm. How can such a thin wall do better?`],
+["d",`Bhagavān, the old wall was almost two metres thick at its foot and still leaned. The new one is to be only 30 or 40 cm. How can such a thin wall do better?`],
 ["v",`The old one fought with its weight. This one uses its shape. It's like an L. The hill itself stands on its foot and holds it down.`],
 ["d",`So the soil that pushes it over also helps to keep it standing?`],
 ["v",`Yes. That's the trick. And this time, the water gets a way out.`]
@@ -922,7 +922,7 @@ t = (130 800 − 13 500)/1000 = 117 mm`],
 NAGAR.scene(8,8,{
 talk:[
 ["n",`Damp streaks run down the side of the round tank on the hill. White lines of salt mark the cracks.`],
-["d",`Bhagavan, the tank has stood for thirty years. Nothing has broken. But it loses a little water every day. Would you call that a failure?`],
+["d",`Bhagavān, the tank has stood for thirty years. Nothing has broken. But it loses a little water every day. Would you call that a failure?`],
 ["v",`For a house, such fine cracks would be nothing. For a tank, they are. It has one job, to keep the water in.`],
 ["d",`And the water that comes out passes by the steel on its way.`],
 ["v",`Yes. So the leak of today is the rust of tomorrow. A tank has to be designed more carefully than a house.`]
@@ -982,7 +982,7 @@ M_u = w_u L²/8 = 15.5 × 2.324²/8 = 10.5 kN·m`],
 NAGAR.scene(8,9,{
 talk:[
 ["n",`Above a door in the row houses, cracks climb from both corners and meet in a point. The wooden lintel below them has rotted.`],
-["d",`Bhagavan, the cracks have drawn a triangle, as neatly as with a ruler. The lintel has almost no strength left. Why has only this triangle come down a little, and not the whole wall above it?`],
+["d",`Bhagavān, the cracks have drawn a triangle, as neatly as with a ruler. The lintel has almost no strength left. Why has only this triangle come down a little, and not the whole wall above it?`],
 ["v",`Because the rest of the wall doesn't need the lintel. The bricks lean on each other and carry themselves over the door.`],
 ["d",`Like an arch? But nobody built an arch here.`],
 ["v",`The wall made one by itself. Every good brick wall can do that. And it tells you how strong a lintel really has to be.`]
@@ -1008,10 +1008,10 @@ because it's off-centre: P e/Z = 1 000 000 × 150/(18 × 10⁶) = 8.33 N/mm²`],
 ["d",`At the bottom that makes 5.56 + 8.33 = 13.9, pressed. At the top 5.56 − 8.33 = −2.8. That's a pull!`],
 ["v",`But the girder has its own weight. As soon as it's pressed, it lifts itself in the middle, and its weight bends it down again by 3.13.`],
 ["b",`stress = P/A ± P e/Z ± M/Z
-top: 5.56 − 8.33 + 3.13 = 0.36
-bottom: 5.56 + 8.33 − 3.13 = 10.76`],
+top: 5.556 − 8.333 + 3.125 = 0.35
+bottom: 5.556 + 8.333 − 3.125 = 10.76`],
 ["b",`traffic 10 kN/m on 10 m: M = 10 × 10²/8 = 125 kN·m, M/Z = 125 × 10⁶/(18 × 10⁶) = 6.94
-with traffic: top 0.36 + 6.94 = 7.30
+with traffic: top 0.35 + 6.94 = 7.29
 bottom 10.76 − 6.94 = 3.82 N/mm²`],
 ["d",`All four numbers are positive. So there's never any pull, with or without traffic.`],
 ["v",`And that's why there are two moments to check. When it's just been pressed and is still empty, and when it's full. A girder can fail because it isn't loaded.`],
@@ -1077,7 +1077,7 @@ Z = b D²/6 gives D = 0.87 m, so 900 mm, with 2000 kN at 150 mm`]
 NAGAR.scene(8,10,{
 talk:[
 ["n",`They stand in the cool shade under the canal bridge. A line of rust runs along the bottom of one girder.`],
-["d",`Bhagavan, this girder is longer than the beam in the market and much thinner. It carries lorries, and the market beam couldn't even carry its own roof. What's different about it?`],
+["d",`Bhagavān, this girder is longer than the beam in the market and much thinner. It carries lorries, and the market beam couldn't even carry its own roof. What's different about it?`],
 ["v",`It was pressed together before the first lorry came. Inside are strong steel wires that were stretched and then let go. They pull the two ends together the whole time.`],
 ["d",`So when a lorry comes and tries to stretch the bottom, the concrete there is only pressed a little less?`],
 ["v",`That's the whole idea. The concrete never gets pulled, so it never cracks.`]
@@ -1144,7 +1144,7 @@ roof: 690 × 2500 × 13.2²/892 980 = 337 kN`],
 NAGAR.scene(8,11,{
 talk:[
 ["n",`By the bypass, a block of flats leans over its own ground floor. The four upper floors are almost unharmed. The columns below, where the cars stood, are crushed.`],
-["d",`Bhagavan, the earthquake was not a strong one. And it shook the whole building. Why was only the lowest floor destroyed? The upper ones don't even have broken windows.`],
+["d",`Bhagavān, the earthquake was not a strong one. And it shook the whole building. Why was only the lowest floor destroyed? The upper ones don't even have broken windows.`],
 ["v",`Because the lowest floor was different. The upper ones have brick walls between the columns. Below, the walls were left out, to make room for cars.`],
 ["d",`So the top was stiff, like a box, and it stood on thin legs.`],
 ["v",`And all of the movement went into the legs. Let's first see where the force comes from. Then you'll understand what a building needs.`]

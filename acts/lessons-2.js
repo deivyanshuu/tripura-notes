@@ -109,7 +109,7 @@ theodolite: s = 20′, n = 60: 20 × 60″/60 = 20″`],
 NAGAR.scene(2,1,{
 talk:[
 ["n",`Near the ghat, two boundary walls run side by side, with a metre of rubble between them. Each was built by a neighbour who was sure of the line.`],
-["d",`Bhagavan, both families measured the same boundary, and both had a steel chain. How can two honest people measure the same line and be a metre apart?`],
+["d",`Bhagavān, both families measured the same boundary, and both had a steel chain. How can two honest people measure the same line and be a metre apart?`],
 ["v",`Because no measurement is perfect. One chain had become longer through years of use. The other family measured down a slope and wrote down the length along the slope, not the flat distance.`],
 ["d",`So the mistake wasn't in the reading. They read their chains correctly. The chains and the method were wrong.`],
 ["v",`Yes. That's good news, because this kind of error can be calculated and removed. Let's see how, and then what to do about the errors that can't be.`]
@@ -173,7 +173,7 @@ the needle now shows 40° − 3°30′ = 36°30′`],
 NAGAR.scene(2,2,{
 talk:[
 ["n",`Deivyanshuu sets up a compass beside the transformer yard. The needle moves, stops, and moves again.`],
-["d",`Bhagavan, one corner of the market is drawn in the wrong place on the old map. The surveyor stood exactly here. Could the needle have been wrong?`],
+["d",`Bhagavān, one corner of the market is drawn in the wrong place on the old map. The surveyor stood exactly here. Could the needle have been wrong?`],
 ["v",`The needle wasn't broken. A compass needle follows the magnetic field around it. Near all this iron, the field isn't pointing north any more.`],
 ["d",`Then how would the surveyor have known? The needle looks perfectly normal. It points somewhere and stays there.`],
 ["v",`There is a simple check, and nobody did it. Look at the same line from both its ends.`]
@@ -248,7 +248,7 @@ east −(−920.5 + 88.9 + 1363.1) = −531.5`],
 NAGAR.scene(2,3,{
 talk:[
 ["n",`On the old survey sheet of the market, the boundary runs round the block and comes back to the start. Near the last corner, a pencil line closes a small gap.`],
-["d",`Bhagavan, this is strange. They walked round the block and measured every side, and they ended half a metre away from where they began. Then someone just joined the ends. Isn't that cheating?`],
+["d",`Bhagavān, this is strange. They walked round the block and measured every side, and they ended half a metre away from where they began. Then someone just joined the ends. Isn't that cheating?`],
 ["v",`The gap isn't cheating. Every survey has one. Hiding it is. The gap is the most useful thing on the whole sheet, because it tells you how good the work was.`],
 ["d",`So what should they have done with it?`],
 ["v",`First ask whether the gap is small enough. If it is, share it out fairly among all the sides. There's a rule for that.`]
@@ -354,7 +354,7 @@ with a rod of 3 m, the sight rail at B is at 203.75 + 3 = 206.75 m`]
 NAGAR.scene(2,4,{
 talk:[
 ["n",`Low on the ghat steps, an arrow and a line are cut into the stone. Deivyanshuu brushes off the moss.`],
-["d",`Bhagavan, what is this mark? And the new colony over there, why does it flood every year, when from here it looks as high as the old town?`],
+["d",`Bhagavān, what is this mark? And the new colony over there, why does it flood every year, when from here it looks as high as the old town?`],
 ["v",`The mark is a bench mark. Its exact height above sea level was measured long ago. And you've just done what the builders of the colony did. They looked, and it seemed high enough.`],
 ["d",`So the eye can't judge height?`],
 ["v",`Not over 200 m of ground. Half a metre is invisible to you, but not to water. They could have carried the height of this mark to every plot with a simple instrument. It's a morning's work.`],
@@ -428,7 +428,7 @@ height of the top: 400 + 2.24 + 101.27 tan 20°12′ = 439.50 m`]
 NAGAR.scene(2,5,{
 talk:[
 ["n",`Below the temple the ground drops into a deep gully full of thorns. The new drain has to cross it.`],
-["d",`Bhagavan, the old plan says the gully is 80 m wide. But nobody could have pulled a tape across this. How did they get that number?`],
+["d",`Bhagavān, the old plan says the gully is 80 m wide. But nobody could have pulled a tape across this. How did they get that number?`],
 ["v",`They guessed it. There's a better way, and you don't have to go down there. You only need someone on the other side to hold a staff.`],
 ["d",`And I measure the distance just by looking at the staff? How can looking give a distance?`],
 ["v",`You do it all the time. When a person walks away from you, they look smaller, and from that you know roughly how far they are. We'll do the same thing, but with numbers.`]
@@ -473,7 +473,7 @@ NAGAR.lesson(2,6,[
 NAGAR.scene(2,6,{
 talk:[
 ["n",`Early morning on the ghat. Deivyanshuu fixes a drawing board on a tripod and pins a clean sheet of paper to it.`],
-["d",`Bhagavan, I have three old maps of this town, and no two of them agree. One even shows a pond that was filled thirty years ago. How do mistakes like that get into a map?`],
+["d",`Bhagavān, I have three old maps of this town, and no two of them agree. One even shows a pond that was filled thirty years ago. How do mistakes like that get into a map?`],
 ["v",`Often at the desk. Someone measures in the field and fills a notebook. A week later someone else draws the map from it, far away from the place. If a number is wrong, nobody can see it.`],
 ["d",`So if the map were drawn right here, while I'm looking at the lane...`],
 ["v",`Then you'd see at once when a line goes the wrong way. That is what this board is for. It is called a plane table.`]
@@ -553,7 +553,7 @@ in all 29 × 14 = 406 photographs`],
 NAGAR.scene(2,7,{
 talk:[
 ["n",`At dawn they stand on the roof of the hill temple. The whole town lies below them.`],
-["d",`Bhagavan, from here I can see in one minute what took me a week to measure. Why don't we just take a photograph from above and call it a map?`],
+["d",`Bhagavān, from here I can see in one minute what took me a week to measure. Why don't we just take a photograph from above and call it a map?`],
 ["v",`Because a photograph isn't a map yet. On a map, 1 cm stands for the same distance everywhere. In a photograph, it doesn't. Things that are closer to the camera look larger, and tall things seem to lean over.`],
 ["d",`But if I know exactly how it's distorted, I could correct it.`],
 ["v",`Yes. That's how nearly all maps are made today. Let's see what goes wrong in a photograph, and how to put it right.`]
@@ -634,7 +634,7 @@ it begins 250 m before the corner, at 60 − 0.02 × 250 = 55 m`],
 NAGAR.scene(2,8,{
 talk:[
 ["n",`Back at the sharp curve near the rock. Deivyanshuu has put up a theodolite exactly where the straight road ends and the bend begins.`],
-["d",`Bhagavan, the new road should follow a circle with a radius of 600 m. On paper that's easy, I take a pair of compasses. But out here the centre of the circle would be somewhere behind that hill. How do I draw a circle when I can't reach its middle?`],
+["d",`Bhagavān, the new road should follow a circle with a radius of 600 m. On paper that's easy, I take a pair of compasses. But out here the centre of the circle would be somewhere behind that hill. How do I draw a circle when I can't reach its middle?`],
 ["v",`You don't need the middle. A circle can also be drawn from one of its own points, with angles and short lengths. It's done from just where you're standing.`],
 ["d",`So that each peg lands exactly on the circle, though nobody has ever seen its centre?`],
 ["v",`Yes. The old curve was pegged by eye. It gets tighter near the rock, and a driver can't know that. Let's do it properly.`]
@@ -681,7 +681,7 @@ NAGAR.lesson(2,9,[
 NAGAR.scene(2,9,{
 talk:[
 ["n",`The trenches for the new clinic are dug. Deivyanshuu lays a tape from corner to corner. Then across the other way.`],
-["d",`Bhagavan, one diagonal is 25.00 m and the other 25.31. And the whole building stands almost a metre too close to the drain. The mason worked carefully. The walls are straight and the trenches are clean. Where did it go wrong?`],
+["d",`Bhagavān, one diagonal is 25.00 m and the other 25.31. And the whole building stands almost a metre too close to the drain. The mason worked carefully. The walls are straight and the trenches are clean. Where did it go wrong?`],
 ["v",`Ask where they began to measure.`],
 ["d",`From the old compound wall, they say. It was there, and it looked straight.`],
 ["v",`And nobody had ever measured that wall. They passed its fault on to the clinic, very carefully.`]
@@ -732,7 +732,7 @@ NAGAR.lesson(2,10,[
 NAGAR.scene(2,10,{
 talk:[
 ["n",`A road has been cut into the hill. The bare rock lies open, grey slabs on top of each other, all leaning towards the valley.`],
-["d",`Bhagavan, the old tank stood on this hill, on solid rock. I thought there could be no better ground. And still it cracked when a whole block moved. How can rock move?`],
+["d",`Bhagavān, the old tank stood on this hill, on solid rock. I thought there could be no better ground. And still it cracked when a whole block moved. How can rock move?`],
 ["v",`Push against a stack of books that lies flat. Nothing happens. Now tilt the shelf.`],
 ["d",`They slide. Not because the books are weak, but because there's nothing between them.`],
 ["v",`Look at those lines in the rock. Each is a place where it has already parted. The stone between them is as hard as you think. The lines aren't.`]

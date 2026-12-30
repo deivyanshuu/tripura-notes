@@ -115,7 +115,7 @@ hills 8 × 300/1200 = 2`],
 NAGAR.scene(11,1,{
 talk:[
 ["n",`They climb to the roof of the school. An old rain gauge stands there, its funnel cracked and full of leaves. The register beside it has been blank for years.`],
-["d",`Bhagavan, the register stops eleven years ago. The flood wall was built six years ago. So what rainfall did they design it for?`],
+["d",`Bhagavān, the register stops eleven years ago. The flood wall was built six years ago. So what rainfall did they design it for?`],
 ["v",`They had no figure, so they guessed. The wall was built to hold back the river, but nobody knew how much water the river could bring. One monsoon it brought more than they had guessed, and the water went round the end of the wall and into the town.`],
 ["p",`g-floodwall`,`A flood wall: a raised wall along the river bank that keeps flood water out of the town.`],
 ["d",`But the river's water doesn't come from the rain on this roof. It comes from all those hills. Even if this register were complete, would one gauge have been enough?`],
@@ -170,7 +170,7 @@ runoff = 40 − 10 − 16.4 = 13.6 mm`],
 ["d",`Two blocks had only 2 mm/h. Shouldn't I subtract 1 for each of them?`],
 ["v",`No. The soil can't take in more rain than has fallen. Those blocks give zero, never a negative number.`],
 ["d",`And how do we find φ in the first place?`],
-["v",`You work backwards from a storm that was measured. You know the rain, and the river gauge tells you how much ran off. Suppose 3.5 cm ran off. Seven of the half-hour blocks had heavy rain, 6.8 cm in all. So those seven blocks lost 6.8 − 3.5 = 3.3 cm between them.`],
+["v",`You work backwards from a storm that was measured. You know the rain, and the river gauge tells you how much ran off. Suppose these are the half hours of a storm, in cm: 0.25, 0.25, 0.6, 0.5, 1.0, 0.9, 2.2, 0.8, 0.8 and 0.4. And 3.5 cm ran off. Leave out the three weakest. The other seven had 6.8 cm in all. So those seven blocks lost 6.8 − 3.5 = 3.3 cm between them.`],
 ["b",`φ = loss/number of half hours = 3.3/7 = 0.471 cm per half hour = 0.943 cm/h`],
 ["v",`Then check your guess. The blocks you left out must really have less than 0.471 cm of rain. They had 0.25 and 0.4 cm, so the guess was right. If one of them had more, you would include it and calculate again.`],
 ["v",`Do it in this order: guess that all blocks give runoff. Calculate φ. Throw out the blocks with less rain than φ. Calculate again, until nothing changes.`],
@@ -218,7 +218,7 @@ Meyer, in mm for a month: C (e_w − e_a)(1 + 0.062 V), C = 11 for deep lakes, 1
 NAGAR.scene(11,2,{
 talk:[
 ["n",`They walk down to the bazaar. Every metre of ground is paved. The gutters are still stained from the last flood.`],
-["d",`Bhagavan, the shopkeepers say the last storm was no heavier than the ones their grandparents remember. But the flood was much worse. How can the same rain make a bigger flood?`],
+["d",`Bhagavān, the shopkeepers say the last storm was no heavier than the ones their grandparents remember. But the flood was much worse. How can the same rain make a bigger flood?`],
 ["v",`Because a flood is made only by the rain that the ground does not take in. There used to be two ponds and a garden here. They held the first part of every storm. Now it's all paving, so nearly all the rain runs off, and it runs off quickly.`],
 ["d",`So if I want to predict a flood, knowing the rainfall isn't enough. I also have to know how much the ground will take.`],
 ["v",`Yes. Everything that is taken out of the rain before it can run off is called an abstraction, or simply a loss. We'll see what these losses are, and then how to put a number on them.`]
@@ -271,7 +271,7 @@ runoff = Σ flow × time step/area = 62 × 6 × 3600/(50 × 10⁶) = 0.0268 m = 
 ["b",`with 6 cm of rain in 4 hours, φ = 0.3 cm/h, base flow 10: 38.6 × (6 − 1.2) + 10 = 195 m³/s`],
 ["h",`What if my unit hydrograph is for a different duration?`],
 ["d",`Suppose I only have the pattern for a 2-hour storm, but my storm lasted 4 hours. What then?`],
-["v",`A 4-hour storm is two 2-hour storms, one after the other. Add the pattern to itself, shifted by 2 hours. That has 2 cm of rain in it, so divide by 2 to get back to 1 cm.`],
+["v",`A 4-hour storm is two 2-hour storms, one after the other. Add the pattern to itself, shifted by 2 hours. That has 2 cm of rain in it, so divide by 2 to get back to 1 cm. Say the 2-hour pattern gives 5 m³/s after 1 hour and 25 m³/s after 3 hours:`],
 ["b",`U₄(t) = [U₂(t) + U₂(t − 2)]/2 = (25 + 5)/2 = 15 m³/s at 3 hours`],
 ["d",`That works for 4 or 6 hours. What about a 3-hour storm?`],
 ["v",`Then you imagine rain that never stops. Keep adding the 2-hour pattern to itself, shifted each time, and the flow climbs until it stays constant. This is the S-curve. Shift the S-curve by 3 hours, subtract it from the original, and multiply the result by 2/3. Now you can have any duration you like.`],
@@ -298,6 +298,8 @@ Q_p = 2.78 C_p A/t_p`],
 ["b",`Q = C I A/3.6, because 1 mm per hour on 1 km² = 1000 m³ in 3600 s = 1/3.6 m³/s
 Q = 0.6 × 50 × 2/3.6 = 16.7 m³/s`],
 ["v",`C is the share of the rain that runs off. Here it is 0.6. I is in mm per hour and A in km².`],
+["d",`Why not use a shorter storm? Short storms are more intense.`],
+["v",`Because it would stop before the far corner had sent its water. Only part of the area would be adding to the flow. A longer storm is gentler. So the time of concentration gives the worst case.`],
 ["d",`And now I can say how large the drain must be. With Manning, from Act 10. The lane falls 1 m in 1000, and the drain is lined, so n is 0.015.`],
 ["v",`Do it. Take the best rectangle, twice as wide as deep. Then A = 2y² and R = y/2.`],
 ["b",`Q = (1/n) A R^(2/3) √S
@@ -311,8 +313,6 @@ mixed surfaces: C = (C₁A₁ + C₂A₂ + ...)/A`],
 2000 m at 1 in 100: 0.0195 × 2000^0.77/0.01^0.385 = 40 minutes`],
 ["v",`Lines from which the water needs the same time to the outlet are called isochrones. The rational method is good up to about 50 km². For larger ones there are formulas from experience:`],
 ["t",`<table><caption>Largest flood from the area A in km²</caption><thead><tr><th>Formula</th><th>Where</th></tr></thead><tbody><tr><td>Dickens: Q = C A^0.75, C = 6 to 30</td><td>north and central India</td></tr><tr><td>Ryves: Q = C A^0.67, C = 7 to 10</td><td>south India</td></tr><tr><td>Inglis: Q = 124 A/√(A + 10.4)</td><td>Western Ghats</td></tr></tbody></table>`],
-["d",`Why not use a shorter storm? Short storms are more intense.`],
-["v",`Because it would stop before the far corner had sent its water. Only part of the area would be adding to the flow. A longer storm is gentler. So the time of concentration gives the worst case.`],
 ["s",`tconc`,`The lane's drain with its 2 km², coloured where water is on its way to the drain. Try a rain of 20, 40 and 80 minutes.`],
 ["d",`Then paving is doubly bad. More of the rain runs off, so C goes up. And the water travels faster, so the time of concentration becomes shorter and the intensity goes up too.`],
 ["v",`Yes. That is what happened to this lane.`]
@@ -320,7 +320,7 @@ mixed surfaces: C = (C₁A₁ + C₂A₂ + ...)/A`],
 NAGAR.scene(11,3,{
 talk:[
 ["n",`In the lower lane there is a brown line on the whitewashed walls, as high as a child.`],
-["d",`Bhagavan, the mark was made within an hour of the storm, but people say the water took all night to go down. Why doesn't the flood simply start and stop with the rain?`],
+["d",`Bhagavān, the mark was made within an hour of the storm, but people say the water took all night to go down. Why doesn't the flood simply start and stop with the rain?`],
 ["v",`Because the rain has to travel. What falls near the lane arrives in minutes. What falls on the far hills takes hours. At any moment the river is carrying water that fell in different places at different times.`],
 ["d",`Then each catchment must have its own pattern. If I learned that pattern once, could I use it to predict the flood from any storm?`],
 ["v",`That is exactly the idea L. K. Sherman published in 1932, and engineers still use it. It is called the unit hydrograph. We'll build it up slowly.`]
@@ -397,7 +397,7 @@ O₂ = 0.048 × 60 + 0.429 × 20 + 0.524 × 20 = 21.9 m³/s`],
 NAGAR.scene(11,4,{
 talk:[
 ["n",`On the old ghat steps there are two painted lines with two dates. They are almost at the same height.`],
-["d",`Bhagavan, these two floods came twenty years apart, and both are called hundred-year floods. How can a hundred-year flood come twice in twenty years? Was someone's calculation wrong?`],
+["d",`Bhagavān, these two floods came twenty years apart, and both are called hundred-year floods. How can a hundred-year flood come twice in twenty years? Was someone's calculation wrong?`],
 ["v",`The calculation may be fine. The name is misleading. It doesn't mean that the flood comes once every hundred years. It means that in any one year there is a 1 in 100 chance of a flood that big or bigger.`],
 ["d",`And this year's chance doesn't go down because it came last year?`],
 ["v",`No. One year's flood doesn't change the chance for the next year. So two in twenty years is unlucky, but it isn't impossible. Let's find out how unlikely it is, and what that means for the height of your wall.`]
@@ -515,7 +515,7 @@ K/A = (2.303/1.333) log(2.5/0.7) = 0.955 per hour`],
 NAGAR.scene(11,5,{
 talk:[
 ["n",`In the new colony, a dozen rusty pump heads stand a few steps from each other.`],
-["d",`Bhagavan, every family here drilled its own well. They worked for years, and then all of them went dry in the same summer. One bad well I could understand, but why all together?`],
+["d",`Bhagavān, every family here drilled its own well. They worked for years, and then all of them went dry in the same summer. One bad well I could understand, but why all together?`],
 ["v",`Because they were all drawing from the same water. When you pump a well, the water level drops around it as well as inside it. These wells are so close that each one was lowering the water for all the others.`],
 ["d",`So twelve wells don't give twelve times the water.`],
 ["v",`No. Let's see what happens around one well first, and how to work out what it can give. Then you can decide how many this colony should have had.`]
@@ -565,7 +565,7 @@ K_t: water missing after month t, D: what the town takes in that month, Q: what 
 NAGAR.scene(11,6,{
 talk:[
 ["n",`The old reservoir in the hills is mostly mud. A thin stream crosses it.`],
-["d",`Bhagavan, the plaque says this reservoir was built to carry the town through the whole dry season. Now it is empty by February. Was it too small from the beginning, or has something happened to it?`],
+["d",`Bhagavān, the plaque says this reservoir was built to carry the town through the whole dry season. Now it is empty by February. Was it too small from the beginning, or has something happened to it?`],
 ["v",`Look at the mud. Every monsoon the river brings soil down from the hills, and the still water lets it drop. The space that was meant for water has filled with silt.`],
 ["d",`So there are two questions. How did they decide the size, and could they have known how long it would last?`],
 ["v",`Both can be worked out, and both should be done before a dam is built. Start with the size.`]
@@ -704,7 +704,7 @@ and on average only 0.8 full: 3.37/0.8 = 4.2 m³/s`],
 NAGAR.scene(11,7,{
 talk:[
 ["n",`A wheat field lies below the canal. White patches of salt crunch under their feet.`],
-["d",`Bhagavan, this farmer has more water than anyone else. The field is watered every week. How can a field with so much water be dying?`],
+["d",`Bhagavān, this farmer has more water than anyone else. The field is watered every week. How can a field with so much water be dying?`],
 ["v",`It is dying because of the water. The wheat used only part of it. The rest sank below the roots and filled the ground from underneath, until the water under the field was close to the surface. In the hot months that water climbed up, dried in the sun, and left its salt behind.`],
 ["d",`Then the farmer needed to know two things: how much water to give, and how many days to wait before giving it again.`],
 ["v",`Yes. And both can be worked out from the soil and the crop.`]
@@ -813,7 +813,7 @@ gain/cost = 1.03, just worth it`],
 NAGAR.scene(11,8,{
 talk:[
 ["n",`Reeds grow where there should be wheat. Beside them an earthen canal runs full to the brim.`],
-["d",`Bhagavan, these fields are not low-lying, and nobody is watering them. Why are they under water?`],
+["d",`Bhagavān, these fields are not low-lying, and nobody is watering them. Why are they under water?`],
 ["v",`The canal is watering them. It is cut through sand, and it has no lining. Water leaks through its bed and sides day and night, and the ground beside it has filled up.`],
 ["d",`So the fields here drown, and the farmers at the far end tell us the canal runs dry before it reaches them.`],
 ["v",`It is the same water. What leaks out here never gets there. There are two things to learn from this canal: how to give it a shape that lasts, and how to stop it from leaking.`]
@@ -891,7 +891,7 @@ G_E = (4/10)/(π × 1.842) = 0.069`],
 NAGAR.scene(11,9,{
 talk:[
 ["n",`Below the old weir, small fountains of sand bubble up through cracks in the floor. One slab has lifted and broken.`],
-["d",`Bhagavan, the water in front of this weir is held back by a wall. This floor is behind the wall, on the dry side. How did water get under it with enough force to break concrete?`],
+["d",`Bhagavān, the water in front of this weir is held back by a wall. This floor is behind the wall, on the dry side. How did water get under it with enough force to break concrete?`],
 ["v",`It went through the sand below the weir. The river stands 4 m higher on one side than on the other. Sand is full of tiny gaps, so water is always being pushed through from the high side to the low side.`],
 ["d",`Then the concrete never stopped the water completely. It only forced it to take a longer way round.`],
 ["v",`That's a good way to see it. And if the way is long enough, the water arrives with so little push that it does no harm. Here it was too short.`]
@@ -933,8 +933,12 @@ at the heel: (ΣV/B)(1 − 6e/B), not below zero, so e ≤ B/6`],
 ["b",`along the slanted face it's larger: σ₁ = σ_toe sec²α − p tan²α
 shear: τ = (σ_toe − p) tan α`],
 ["v",`α is the angle of the back face to the upright, p the water pressure at the toe. One whole dam from class: 84 m high, 80 m of water, base 56 m, top 6 m, 6 m of water at the toe, drains 8 m from the heel, concrete 23.5 kN/m³.`],
-["b",`ΣV = 43 000 kN for each metre
-the forces meet the base 18.1 m from the toe, so e = 28 − 18.1 = 9.9 m`],
+["v",`Go through the forces one by one, for 1 m of the dam. The lever arm is the distance from the toe. Moments that hold the dam are plus, those that tip it are minus.`],
+["t",`<table><caption>The forces on the class dam, for 1 m of its length</caption><thead><tr><th>Force</th><th>How</th><th>kN</th><th>Lever arm, m</th><th>Moment, kN·m</th></tr></thead><tbody><tr><td>Upright part, 6 m wide</td><td>6 × 84 × 23.5</td><td>11 844 down</td><td>53</td><td>+627 700</td></tr><tr><td>Slanted part, a triangle</td><td>½ × 50 × 75 × 23.5</td><td>44 063 down</td><td>33.3</td><td>+1 468 800</td></tr><tr><td>Water on the back slope</td><td>½ × 4 × 6 × 9.81</td><td>118 down</td><td>1.3</td><td>+200</td></tr><tr><td>Uplift</td><td>80 m at the heel, 30.7 m at the drains, 6 m at the toe</td><td>12 976 up</td><td>37.1</td><td>−482 100</td></tr><tr><td>Push of the lake</td><td>½ × 9.81 × 80²</td><td>31 392 sideways</td><td>26.7</td><td>−837 100</td></tr><tr><td>Push of the water at the toe</td><td>½ × 9.81 × 6²</td><td>177 sideways</td><td>2</td><td>+400</td></tr></tbody></table>`],
+["b",`uplift at the drains = 6 + (80 − 6)/3 = 30.7 m of water, because the drains take away two thirds of the difference
+ΣV = 11 844 + 44 063 + 118 − 12 976 = 43 049 kN, about 43 000
+ΣM = 627 700 + 1 468 800 + 200 − 482 100 − 837 100 + 400 = 777 900 kN·m`],
+["b",`the forces meet the base at ΣM/ΣV = 777 900/43 049 = 18.1 m from the toe, so e = 28 − 18.1 = 9.9 m`],
 ["b",`B/6 = 9.33 m. A little too far`],
 ["b",`toe: (43 000/56)(1 + 6 × 9.93/56) = 1587 kN/m²
 heel: −49 kN/m², a small pull`],
@@ -982,7 +986,7 @@ flow: Q = C L H^1.5, C about 2.2`],
 NAGAR.scene(11,10,{
 talk:[
 ["n",`The dam fills the valley. Its face is dark with water along one line near the bottom. Below it are the roofs of the town.`],
-["d",`Bhagavan, this dam has stood for sixty years without a single steel bar in it. What is holding all that water back?`],
+["d",`Bhagavān, this dam has stood for sixty years without a single steel bar in it. What is holding all that water back?`],
 ["v",`Only its weight. The water pushes it towards the town, and the dam is too heavy to be pushed over or to slide.`],
 ["d",`But water has found a way through that line. If it can get into the dam, can it also get under it?`],
 ["v",`It can, and it does, under every dam. And then it pushes the dam up. That is the danger people don't see. There is a passage inside, with drains that carry this water away. Here those drains have been blocked for years.`],
@@ -1049,7 +1053,7 @@ R = 0.473 × (3000/1.0)^(1/3) = 6.82 m below the highest flood level`],
 NAGAR.scene(11,11,{
 talk:[
 ["n",`At the outer bend of the river, a tree leans over, and slowly falls into the brown water.`],
-["d",`Bhagavan, the old road was here, and now it's in the river. They built a stone wall along this bank, and that has gone too. Why does the river keep attacking this side and not the other one?`],
+["d",`Bhagavān, the old road was here, and now it's in the river. They built a stone wall along this bank, and that has gone too. Why does the river keep attacking this side and not the other one?`],
 ["v",`Because it is turning here. In a bend, the fast water is thrown to the outside, and it cuts the bank. On the inside it is slow, and it drops its sand.`],
 ["d",`So the river isn't getting wider. It is moving sideways. And if we put a stronger wall here?`],
 ["v",`The water will run along the wall and dig at its foot until it falls, as it did before. It's better to push the fast water away from the bank. Let's see how.`]

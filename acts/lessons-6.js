@@ -59,7 +59,7 @@ space truss: D_s = m + r − 3j`],
 NAGAR.scene(6,1,{
 talk:[
 ["n",`The little footbridge lies in the canal, folded in the middle. Deivyanshuu finds one pin, eaten thin by rust and sheared through.`],
-["d",`Bhagavan, the bridge had eleven members and dozens of bolts. How can one small pin bring all of it down? When a brick falls out of a wall, the wall stays.`],
+["d",`Bhagavān, the bridge had eleven members and dozens of bolts. How can one small pin bring all of it down? When a brick falls out of a wall, the wall stays.`],
 ["v",`The wall has many ways to carry its load. If one brick is lost, the others take over. This bridge had exactly one way. When that was broken, there was nothing else.`],
 ["d",`Can I know this beforehand? If I look at a bridge, can I tell whether it has something to spare?`],
 ["v",`You can count it, in two minutes. Let's do it.`]
@@ -124,7 +124,7 @@ M = V_B²/(2 w) = 27.5²/(2 × 10) = 37.8 kN·m`],
 NAGAR.scene(6,2,{
 talk:[
 ["n",`The long canopy over the bazaar has a joint in the middle. Its pin has rusted solid. Right beside it, the beam has cracked.`],
-["d",`Bhagavan, two things puzzle me here. Why would anyone put a hinge into the middle of a beam? It seems to make it weaker. And why did it crack when the hinge got stuck? A stuck hinge should be stronger than a loose one.`],
+["d",`Bhagavān, two things puzzle me here. Why would anyone put a hinge into the middle of a beam? It seems to make it weaker. And why did it crack when the hinge got stuck? A stuck hinge should be stronger than a loose one.`],
 ["v",`The hinge was there on purpose. It lets the two halves turn freely, so there's no bending at that point. The beam beside it was made thin, because it was never meant to bend there.`],
 ["d",`And when the rust locked it, the bending came to a place that wasn't prepared for it.`],
 ["v",`Yes. A hinge is a decision about where the bending goes. Let's follow it.`]
@@ -206,7 +206,7 @@ down: (P a³/3 + P a² h)/(E I), first the arm bends, then the post
 NAGAR.scene(6,3,{
 talk:[
 ["n",`On the bank of the canal, Deivyanshuu draws the new footbridge in a notebook. On the other side the children of the school are waiting to see it.`],
-["d",`Bhagavan, the whole school will walk across this at once. I know how to find the forces in the members. But people are frightened when a bridge moves under them. How far will the middle go down?`],
+["d",`Bhagavān, the whole school will walk across this at once. I know how to find the forces in the members. But people are frightened when a bridge moves under them. How far will the middle go down?`],
 ["v",`You can't use the curve of a beam here, because a truss isn't one piece. But there's something that works for every structure, and that's energy.`],
 ["d",`How can energy tell me a distance?`],
 ["v",`I'll show you with one small trick. It's one of the most beautiful in engineering.`]
@@ -292,7 +292,7 @@ right: W a² b/L² = 60 × 2² × 4/6² = 26.7 kN·m`],
 NAGAR.scene(6,4,{
 talk:[
 ["n",`On the verandah of the school, a long beam lies on three columns. On top, above the middle one, there's a fine crack. The end column has sunk by a few millimetres.`],
-["d",`Bhagavan, I tried to calculate this beam and I got stuck. There are three reactions, but for vertical loads I have only two equations. However I turn it, one is missing.`],
+["d",`Bhagavān, I tried to calculate this beam and I got stuck. There are three reactions, but for vertical loads I have only two equations. However I turn it, one is missing.`],
 ["v",`Nothing is wrong with your calculation. Balance alone can't solve this beam. It has one support more than it needs.`],
 ["d",`Then where do I find the third equation?`],
 ["v",`From something that you know about the beam and haven't used yet. It's still lying on all three columns.`]
@@ -398,7 +398,7 @@ corners: 3 P L/14`],
 NAGAR.scene(6,5,{
 talk:[
 ["n",`In the panchayat hall, the long roof beam is built into the wall at one end and runs over two columns. It too is cracked on top, above the middle column.`],
-["d",`Bhagavan, this one is harder than the verandah. One end is fixed, the spans are different, and there's a water tank on one of them. I could write down the equations, but there are more and more of them. Is there another way to look at it?`],
+["d",`Bhagavān, this one is harder than the verandah. One end is fixed, the spans are different, and there's a water tank on one of them. I could write down the equations, but there are more and more of them. Is there another way to look at it?`],
 ["v",`Yes. Until now you've asked about forces. Ask about the joint over the column. How far does it turn? If you know that, you know everything around it.`],
 ["d",`So one single unknown, and not three or four?`],
 ["v",`Exactly. And there's a way to find it that feels more like thinking than like calculating. Hardy Cross invented it in 1930, and for forty years the world's buildings were designed with it.`]
@@ -468,7 +468,7 @@ R_C = −3.1 kN`],
 NAGAR.scene(6,6,{
 talk:[
 ["n",`In the site office of the hospital, a thick printout lies on the table, and beside it Deivyanshuu's notebook.`],
-["d",`Bhagavan, the computer says this beam has 12 kN·m. I did it by hand, twice, and got 60. A computer doesn't make mistakes in arithmetic. So I must be wrong, but I can't find where.`],
+["d",`Bhagavān, the computer says this beam has 12 kN·m. I did it by hand, twice, and got 60. A computer doesn't make mistakes in arithmetic. So I must be wrong, but I can't find where.`],
 ["v",`You're right that it doesn't make mistakes in arithmetic. But are you sure that it calculated the same beam as you?`],
 ["d",`I never thought about that. I assumed that the model was right.`],
 ["v",`Look at the first page, where the supports are listed. Compare it with the drawing.`],
@@ -548,7 +548,7 @@ under the 40 it would be 161`],
 NAGAR.scene(6,7,{
 talk:[
 ["n",`On the village culvert, two tracks are pressed into the slab, and between them runs a crack.`],
-["d",`Bhagavan, buses have crossed this culvert for years. On the night of the flood, one lorry with sand stopped on it, and it broke. The lorry was too heavy, I know. But would it have broken if the lorry had stopped two metres further on?`],
+["d",`Bhagavān, buses have crossed this culvert for years. On the night of the flood, one lorry with sand stopped on it, and it broke. The lorry was too heavy, I know. But would it have broken if the lorry had stopped two metres further on?`],
 ["v",`That's a very good question. Maybe not. With a moving load, it matters where it stands. At every point of the bridge there's one worst place for the lorry.`],
 ["d",`Then to check a bridge, I'd have to draw a bending moment diagram for every position. That could be hundreds.`],
 ["v",`You could. Or you turn the question round and draw just one.`]
@@ -639,7 +639,7 @@ V = 10 × 11.7 = 117 kN`],
 NAGAR.scene(6,8,{
 talk:[
 ["n",`There are two bridges above the town. An old stone arch, a hundred years old, stands without a crack. Next to it, a new concrete bridge has lost its middle part.`],
-["d",`Bhagavan, stone can't be pulled, and there's no steel in this arch. The new one is full of steel. How did the old one survive the flood and the new one not?`],
+["d",`Bhagavān, stone can't be pulled, and there's no steel in this arch. The new one is full of steel. How did the old one survive the flood and the new one not?`],
 ["v",`The arch doesn't need steel, because nothing in it is pulled. Its shape turns every load into a push, from stone to stone, down to the ground. And that push also keeps it in place.`],
 ["d",`And the new one?`],
 ["v",`Its deck only lay on its piers. Nobody had tied it down. The water rose, trees got caught on it, and the river pushed it off. It was strong, but it wasn't held.`]
@@ -718,7 +718,7 @@ T₂ = 2π/(1.618 × 20) = 0.19 s`],
 NAGAR.scene(6,9,{
 talk:[
 ["n",`In the rice mill, Deivyanshuu switches on the old huller for a moment. As it reaches full speed, the floor begins to hum and the windows rattle. When it slows down, everything is quiet.`],
-["d",`Bhagavan, at half speed I can hardly feel it, and at full speed the floor shakes so much that the plaster has fallen. If the machine pushed twice as hard, I'd understand. But this is much more than twice.`],
+["d",`Bhagavān, at half speed I can hardly feel it, and at full speed the floor shakes so much that the plaster has fallen. If the machine pushed twice as hard, I'd understand. But this is much more than twice.`],
 ["v",`It isn't because it pushes harder. It's because it pushes at the right moment. You remember the water tank on its four legs?`],
 ["d",`It had its own rhythm. So this floor has one too, and the machine happens to have the same?`],
 ["v",`Almost the same. Let's find out how close they are, and then how to separate them. Nobody has to break the floor for that.`]

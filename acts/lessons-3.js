@@ -119,7 +119,7 @@ NAGAR.lesson(3,1,[
 NAGAR.scene(3,1,{
 talk:[
 ["n",`Beside the sunken wing of the school, Deivyanshuu presses a lump of clay between two fingers. It smears like butter and keeps the print.`],
-["d",`Bhagavan, the other half of the school stands on ground that looks just the same to me. If I can't see the difference, how can I measure it?`],
+["d",`Bhagavān, the other half of the school stands on ground that looks just the same to me. If I can't see the difference, how can I measure it?`],
 ["v",`With a weighing scale and an oven. Soil isn't solid. It is grains with spaces between them, and the spaces hold water and air. How it behaves depends on how much of each there is.`],
 ["d",`So two soils with the same grains could be completely different, if one has more space inside?`],
 ["v",`Yes. The one with more space can be squeezed more. Let's find out how much space this clay has.`]
@@ -179,7 +179,7 @@ NAGAR.lesson(3,2,[
 ["v",`Use the two limits from the last chapter. Plot the plasticity index against the liquid limit. Arthur Casagrande found that clays lie above a certain line and silts below it. He called it the A-line.`],
 ["b",`PI of the A-line = 0.73 (wL − 20)`],
 ["g",FIG.achart,`Plasticity chart (Casagrande A-line chart). As used in IS 1498. The road's soil is the red dot.`],
-["v",`This is Casagrande's plasticity chart. The liquid limit w_L runs sideways, the plasticity index PI upwards. The slanted A-line parts clay above from silt below, and the vertical line at 50 parts low from high plasticity.`],
+["v",`This is Casagrande's plasticity chart. The liquid limit w_L runs sideways, the plasticity index PI upwards. The slanted A-line parts clay above from silt below, and the two upright lines at 35 and 50 part low, medium and high plasticity.`],
 ["v",`For the soil of the road, the liquid limit is 45 and the plastic limit 22.`],
 ["b",`PI = 45 − 22 = 23
 A-line: 0.73 × (45 − 20) = 18.25`],
@@ -209,7 +209,7 @@ A-line: 0.73 × (45 − 20) = 18.25`],
 NAGAR.scene(3,2,{
 talk:[
 ["n",`Long cracks run along the edges of the ring road. In some places a strip of the embankment has slid down.`],
-["d",`Bhagavan, the contractor's file says, "good soil, available locally, no cost". What did they mean by good?`],
+["d",`Bhagavān, the contractor's file says, "good soil, available locally, no cost". What did they mean by good?`],
 ["v",`That it was free. The soil of this region is black clay. It swells when it's wet and shrinks when it's dry. Every year the embankment grows and shrinks, and every year the cracks become longer.`],
 ["d",`Could they have known this before? Or do you only find out after ten years?`],
 ["v",`They could have known in two days. Soils are sorted into groups by simple tests. Once you know the group, you know what to expect.`]
@@ -301,7 +301,7 @@ NAGAR.lesson(3,3,[
 NAGAR.scene(3,3,{
 talk:[
 ["n",`Just behind a small culvert, the road has sunk into a shallow bowl. Every cart that passes drops into it with a thud.`],
-["d",`Bhagavan, the culvert hasn't moved, and the road further on is fine. Only this one place has gone down. It's the place where they filled in the soil after building the culvert.`],
+["d",`Bhagavān, the culvert hasn't moved, and the road further on is fine. Only this one place has gone down. It's the place where they filled in the soil after building the culvert.`],
 ["v",`Yes. They tipped it in from a truck and laid the road on top. Loose soil is full of air. Each wheel that passed has pressed out a bit of it.`],
 ["d",`So the traffic has done the work that a roller should have done before. But the papers say that they were paid for rolling it.`],
 ["v",`They were. Let's see how you can check such a thing, and how it is done properly.`]
@@ -406,7 +406,7 @@ k = 2.303 × (1 × 10)/(20 × 300) × log 2 = 1.16 × 10⁻³ cm/s`],
 NAGAR.scene(3,4,{
 talk:[
 ["n",`In the field behind the river bank there are rings of sand, like small volcanoes, each with a hole in the middle.`],
-["d",`Bhagavan, these weren't made by an animal. The sand came up from below. But how can water lift sand out of the ground? Sand is much heavier than water.`],
+["d",`Bhagavān, these weren't made by an animal. The sand came up from below. But how can water lift sand out of the ground? Sand is much heavier than water.`],
 ["v",`On the night of the flood, the river stood high on the other side of the bank. Water pushed its way under the bank and came up here. If it comes up fast enough, it carries the weight of the grains, and then they float.`],
 ["d",`And if the sand under the bank is floating, what is holding up the bank?`],
 ["v",`Nothing. That's how many river banks fail. They aren't washed away from above. They lose the ground under them.`]
@@ -479,7 +479,7 @@ k′ = √(kx kz) = √(9 × 1) × 10⁻⁶ = 3 × 10⁻⁶ m/s`],
 NAGAR.scene(3,5,{
 talk:[
 ["n",`Below the small irrigation weir, just after the concrete ends, a patch of wet sand trembles. Bubbles come up through it.`],
-["d",`Bhagavan, in the last field we saw what happens when water comes up too fast. Here it's happening now. Is the weir going to fall?`],
+["d",`Bhagavān, in the last field we saw what happens when water comes up too fast. Here it's happening now. Is the weir going to fall?`],
 ["v",`It will if nothing is done. The floor was made shorter than in the drawing, and so the water found a short way underneath.`],
 ["d",`I understand that it goes under. But I can't see its path. How do I find out where it's dangerous, and how close it is to the limit?`],
 ["v",`You can draw the path. Engineers have done it with paper and pencil for a hundred years. It's called a flow net.`]
@@ -558,7 +558,7 @@ ring = large circle − small circle, q = 200: 200 × (0.646 − 0.488) = 31.7 k
 NAGAR.scene(3,6,{
 talk:[
 ["n",`An old house stands next to the new water tower. A crack runs slantwise across the wall that faces the tower.`],
-["d",`Bhagavan, the owner says that the tower ruined the house. The contractor says that's impossible, because the two don't touch each other. Who is right?`],
+["d",`Bhagavān, the owner says that the tower ruined the house. The contractor says that's impossible, because the two don't touch each other. Who is right?`],
 ["v",`The owner. They don't touch above the ground, but both stand on the same soil. A load doesn't go straight down like a nail. It spreads out, and some of it reaches the soil under the house.`],
 ["d",`Then before building the tower, someone should have asked how far its load would spread.`],
 ["v",`Yes, and there are formulas for it. Let's find out how much the house felt.`]
@@ -662,7 +662,7 @@ S = 2000/2.4 × [0.05 log(75/50) + 0.25 log(90/75)] = 23.8 mm`],
 NAGAR.scene(3,7,{
 talk:[
 ["n",`Back in the school, Deivyanshuu puts a level on the classroom floor. The bubble runs to one side and stays there.`],
-["d",`Bhagavan, this wing is thirty years old, and the caretaker says that the doors had to be planed again last year. How can a building still be sinking after thirty years? What is taking so long?`],
+["d",`Bhagavān, this wing is thirty years old, and the caretaker says that the doors had to be planed again last year. How can a building still be sinking after thirty years? What is taking so long?`],
 ["v",`Water. This clay is full of it. The weight of the school wants to press the clay together, but first the water has to get out. And in clay, water moves extremely slowly.`],
 ["d",`So I have two questions. How far will it sink in all? And when will it stop?`],
 ["v",`Those are the two right questions. There's one formula for each.`]
@@ -685,7 +685,7 @@ NAGAR.lesson(3,8,[
 ["h",`What happens before it breaks?`],
 ["t",`<table><caption>Two ways of failing</caption><thead><tr><th>Soil</th><th>What the curve does</th><th>What you see</th></tr></thead><tbody><tr><td>Dense sand, stiff overconsolidated clay</td><td>goes up to a peak and then falls to a residual value</td><td>a clear slanting crack</td></tr><tr><td>Loose sand, soft or kneaded clay</td><td>rises slowly, no peak</td><td>the sample bulges like a barrel. You take 20 % strain as failure</td></tr></tbody></table>`],
 ["g",FIG.shear38,`Dense and loose sand while they're sheared (shape of the curves). Both end with the same void ratio.`],
-["v",`These are shear stress–displacement curves, and below them the void ratio. The movement runs sideways. The dense sand has a peak and then falls. The loose one only climbs. Both end at the same stress and the same critical void ratio.`],
+["v",`On the left are the shear stress–displacement curves, on the right the void ratio. The movement runs sideways. The dense sand has a peak and then falls. The loose one only climbs. Both end at the same stress and the same critical void ratio.`],
 ["d",`Why does dense sand get larger when I push it sideways?`],
 ["v",`Its grains sit in the hollows between others. To move, they must first climb out. Loose grains fall into the holes. In the end both reach the same void ratio, the critical void ratio. There, sand is sheared without changing its volume.`],
 ["h",`How deep can a trench be?`],
@@ -772,7 +772,7 @@ the start is c cos φ = 10√3 = 17.32, so c = 17.32/cos 30° = 20 kPa`],
 NAGAR.scene(3,8,{
 talk:[
 ["n",`The trench for the new drain has fallen in. One side has slid to the bottom in a curved slice.`],
-["d",`Bhagavan, the foreman says it stood for a whole week at 4 m. Then they dug one metre more, and it came down the same night. Is there really such a sharp limit?`],
+["d",`Bhagavān, the foreman says it stood for a whole week at 4 m. Then they dug one metre more, and it came down the same night. Is there really such a sharp limit?`],
 ["v",`There is. A wall of clay holds itself up by its own stickiness. The deeper you dig, the heavier it gets, but it doesn't get any stickier. At some depth the weight wins.`],
 ["d",`Someone could have been standing in it. Can I calculate this depth before digging?`],
 ["v",`Yes, if you know the strength of the clay. And even then you don't send people in without supports. I'll show you why.`]
@@ -857,7 +857,7 @@ NAGAR.lesson(3,9,[
 NAGAR.scene(3,9,{
 talk:[
 ["n",`In the record room, Deivyanshuu opens the file of the hospital. Under "soil report" there is one sheet with one sentence: "Soil is good. SBC assumed 150 kN/m²."`],
-["d",`Bhagavan, the whole building was designed on this one number. And the word is "assumed". Did anyone even look at the ground?`],
+["d",`Bhagavān, the whole building was designed on this one number. And the word is "assumed". Did anyone even look at the ground?`],
 ["v",`No. There was no borehole at all. It stands on the same pond clay as the school.`],
 ["d",`I want to do better than this. But if I have to plan it myself, I don't know where to begin. How many holes do I need? How deep? And what do I look for?`],
 ["v",`Those are the questions of a good engineer. The code answers the first two. Let's plan it for this hospital.`]
@@ -921,7 +921,7 @@ NAGAR.lesson(3,10,[
 NAGAR.scene(3,10,{
 talk:[
 ["n",`In the clinic, the floor has risen in the middle of the room. The tiles have split along the top of the hump.`],
-["d",`Bhagavan, I'm confused. The school's floor went down, and this one has gone up. What can push up a concrete floor?`],
+["d",`Bhagavān, I'm confused. The school's floor went down, and this one has gone up. What can push up a concrete floor?`],
 ["v",`The black clay from the ring road. It was dry when they laid the floor in May. Then the monsoon came, the clay took in water, and it swelled. It can push with more than the weight of a whole ground floor.`],
 ["d",`A large part of this country has such soil. We can't just tell everyone not to build there.`],
 ["v",`No, and you don't have to. There are good ways to deal with it. There are also ways to improve ground that's too soft or too loose. Let's go through them.`]

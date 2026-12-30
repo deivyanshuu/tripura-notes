@@ -66,7 +66,7 @@ A = 3i + 4j, B = −i + 4j: (−3 + 16)/√(1² + 4²) = 13/√17 = 3.15`],
 NAGAR.scene(1,1,{
 talk:[
 ["n",`Morning, the first walk. An electricity pole leans over the empty plot. Two stay wires hold its head, and both are pulled tight.`],
-["d",`Bhagavan, one wire pulls with about 400 N and the other with 300 N. Together that is 700 N holding the pole. Then why is it leaning, and why in a direction where there is no wire at all?`],
+["d",`Bhagavān, one wire pulls with about 400 N and the other with 300 N. Together that is 700 N holding the pole. Then why is it leaning, and why in a direction where there is no wire at all?`],
 ["v",`Because the two wires don't pull the same way. When two pulls have different directions, you can't just add their numbers. Together they act like one single pull, and its direction lies between the two wires. The pole leans that way.`],
 ["d",`Then if I can find that one pull, I'll know where to put a third wire to hold the pole straight.`],
 ["v",`Yes. The drawing had a third wire exactly there. The contractor was paid for three and put in two. Let's work out what the third one had to do.`]
@@ -117,7 +117,7 @@ NAGAR.lesson(1,2,[
 NAGAR.scene(1,2,{
 talk:[
 ["n",`The gate of the old cinema hangs on one rusted hinge. Deivyanshuu pushes near the hinge with both hands, and it hardly moves. Then a child runs up, pushes the far edge with one hand, and it swings open.`],
-["d",`Bhagavan, I pushed much harder than that child did. How can a smaller push do more?`],
+["d",`Bhagavān, I pushed much harder than that child did. How can a smaller push do more?`],
 ["v",`The child pushed farther from the hinge. A push on a gate doesn't move it along. It turns it. And the turning effect depends on two things, how hard you push and how far from the hinge.`],
 ["d",`So the two can be exchanged for each other? A small force far away can equal a big force close by?`],
 ["v",`Exactly. This is how a spanner works, and a lever, and a door handle. And every beam in this town is checked with the same idea.`]
@@ -197,7 +197,7 @@ string to the 2 kg: 2 × 3 = 6 N`]
 NAGAR.scene(1,3,{
 talk:[
 ["n",`In the temple, the bell lies on the floor. One of its ropes has rotted through. Deivyanshuu ties two new ropes to the beams above, one steep and one much flatter.`],
-["d",`Bhagavan, the bell weighs 200 N. I have two ropes, so I would expect 100 N in each. But one is steep and the other is flat. Surely they can't be carrying the same?`],
+["d",`Bhagavān, the bell weighs 200 N. I have two ropes, so I would expect 100 N in each. But one is steep and the other is flat. Surely they can't be carrying the same?`],
 ["v",`They aren't. Look at the knot where the ropes meet the hook. Two ropes pull it up and sideways, and the bell pulls it down. It stays where it is.`],
 ["d",`So the three pulls must cancel each other exactly. Can I find both ropes from that fact alone?`],
 ["v",`Yes, that one fact is enough. When everything that acts on a body adds up to zero, we say that it is in equilibrium. Almost every structure you will ever design is a question of equilibrium.`]
@@ -275,7 +275,7 @@ P = 1250/(0.866 + 0.167) = 1210 N`],
 NAGAR.scene(1,4,{
 talk:[
 ["n",`The first rain has turned the lane behind the cinema to mud. Deivyanshuu comes down the ramp with a crate of tiles, slips, and only just stays standing.`],
-["d",`Bhagavan, a moment ago I was walking normally. Then one step was a little longer, and my foot went all at once. Why doesn't it slip a little first, to warn me?`],
+["d",`Bhagavān, a moment ago I was walking normally. Then one step was a little longer, and my foot went all at once. Why doesn't it slip a little first, to warn me?`],
 ["v",`Because friction works in an unusual way. As long as you don't ask for more than it can give, it holds you completely. The moment you ask for a little more, it lets go.`],
 ["d",`So there is a limit. And on mud the limit is lower. That ladder by the wall slipped too, didn't it?`],
 ["v",`Yes. Nothing on it is broken. Its feet slid out. We'll find out how steep it should have been.`]
@@ -334,7 +334,7 @@ dV/dx = −w`],
 NAGAR.scene(1,5,{
 talk:[
 ["n",`A 3 m plank lies across the market drain. Deivyanshuu steps on it. It bends, creaks, and springs back. Underneath, near the middle, the wood has split.`],
-["d",`Bhagavan, the plank is equally thick everywhere, and people walk along the whole of it. Why did it split in the middle and not near the ends? And why underneath, when the feet press from above?`],
+["d",`Bhagavān, the plank is equally thick everywhere, and people walk along the whole of it. Why did it split in the middle and not near the ends? And why underneath, when the feet press from above?`],
 ["v",`Because the plank isn't working equally hard everywhere. What it feels inside changes from place to place. Near the ends it feels one thing, and in the middle another.`],
 ["d",`I can see the plank, but I can't see inside it. How can we know what it feels there?`],
 ["v",`We cut it, but only in our minds. Then we ask what must be acting at the cut to keep each half from falling.`]
@@ -389,7 +389,7 @@ NAGAR.lesson(1,6,[
 NAGAR.scene(1,6,{
 talk:[
 ["n",`Inside the cinema, light falls through the roof. One steel truss has a diagonal that is bent like a bow. All its other members are straight.`],
-["d",`Bhagavan, all these members carry the same roof. Why has only this one failed? It isn't even the longest.`],
+["d",`Bhagavān, all these members carry the same roof. Why has only this one failed? It isn't even the longest.`],
 ["v",`Because they don't all do the same work. In a truss, some members are pulled and some are pushed. A thin member can take a strong pull. But if you push it, it bends out sideways. Try it with a thin stick.`],
 ["d",`So this one was pushed. Then I need a way to find out, for every member, whether it is pulled or pushed, and how much.`],
 ["v",`There are two good ways. Before that, look at why a truss is made of triangles at all.`]
@@ -454,7 +454,7 @@ hollow cone: h/3`],
 NAGAR.scene(1,7,{
 talk:[
 ["n",`Evening at the temple. An old priest carries a wide brass plate of prasād through the crowd on one flat hand. Deivyanshuu tries the same, and the halwa begins to slide.`],
-["d",`Bhagavan, I held the plate exactly in the middle. Why did it tip?`],
+["d",`Bhagavān, I held the plate exactly in the middle. Why did it tip?`],
 ["v",`You held the middle of the plate. But the food isn't spread evenly. There is more on one side, so the balance point is nearer to that side. The priest felt where it was and put the hand under it.`],
 ["d",`The panchayat office has a T-shaped beam. It's heavy at the top and thin below. Then its balance point can't be at half its height.`],
 ["v",`No, it isn't. And whoever designed it took it at half the height. That's where its cracks come from. Let's find the right place.`]
@@ -518,7 +518,7 @@ flange: 40 × 10³/12 + 400 × (45 − 28.33)² = 3333 + 111 111`],
 NAGAR.scene(1,8,{
 talk:[
 ["n",`On the cinema roof, Deivyanshuu puts a bamboo slat flat across two bricks and sets a water pot on it. The slat sags almost to the floor. Then Deivyanshuu turns the slat on its edge and puts the pot back. Now it hardly bends.`],
-["d",`Bhagavan, it's the same slat and the same pot. I added nothing. How can it become so much stronger just by turning it?`],
+["d",`Bhagavān, it's the same slat and the same pot. I added nothing. How can it become so much stronger just by turning it?`],
 ["v",`Nothing was added, but the material is in a different place now. When a beam bends, there is a line in it that doesn't change its length. Material close to that line does almost no work. Material far from it does nearly all.`],
 ["d",`And on its edge, most of the bamboo is far from that line. So that purlin which sags, the one lying flat, is made of the same steel as the others.`],
 ["v",`The same steel, bolted the wrong way. Let's put a number on the difference.`]
@@ -608,7 +608,7 @@ f = ω/2π = 1.59 Hz`],
 NAGAR.scene(1,9,{
 talk:[
 ["n",`An afternoon wind is blowing. The old water tank stands on four thin legs and rocks slowly from side to side. When the wind drops, it keeps rocking for a while, and then it stops.`],
-["d",`Bhagavan, when the wind pushes hard it rocks more, but it doesn't rock faster. Why does it always keep the same time?`],
+["d",`Bhagavān, when the wind pushes hard it rocks more, but it doesn't rock faster. Why does it always keep the same time?`],
 ["v",`Every structure has its own time for one swing. It depends on how heavy it is and how stiff it is, not on how hard you push it. A swing in a playground does the same.`],
 ["d",`A child on a swing goes higher and higher if you push at the right moments. Could the wind do that to this tank?`],
 ["v",`Yes, and that's the danger here. The drawing has cross bracing between the legs, and it was never fitted. First find the tank's own time. Then we'll see what the bracing would have changed.`]

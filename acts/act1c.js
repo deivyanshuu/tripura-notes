@@ -142,7 +142,7 @@ builds:`<a href="#act1-q3">1.3 Newton and D'Alembert</a>, <a href="#act1-q8">1.8
 walk:{photo:"a1-tank",place:"The ward water tank",sk:"tanksway",why:["poor engineering"],sees:"The old ward water tank on four thin legs rocks in the afternoon wind, about once a second. Its bracing was never fitted."},
 talk:[
 ["n","Afternoon wind. The ward water tank on its four thin legs rocks, slowly, about once a second, then settles."],
-["d","Bhagavan, it shook and then stopped by itself. Why did it stop? And why does it rock at that speed and not another?"],
+["d","Bhagavān, it shook and then stopped by itself. Why did it stop? And why does it rock at that speed and not another?"],
 ["v","Every structure has a rhythm of its own, its natural period. Push it once and it sways at that rhythm, smaller each time, until the small frictions inside it have used up the energy."],
 ["d","And if something keeps pushing at exactly that rhythm?"],
 ["v","Then each push lands just as the last swing returns, and the swings grow. That is resonance, and it is why this tank needs its bracing. Let us find its rhythm first."]],

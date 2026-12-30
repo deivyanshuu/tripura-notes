@@ -60,7 +60,7 @@ NAGAR.lesson(4,1,[
 NAGAR.scene(4,1,{
 talk:[
 ["n",`Along the row houses, pale bricks are flaking off the walls. After last night's rain, a white powder has bloomed across them.`],
-["d",`Bhagavan, the oldest wall in the town is two hundred years old and still sharp at its edges. These houses are twelve years old, and I can scratch the bricks with my nail. How can both be called bricks?`],
+["d",`Bhagavān, the oldest wall in the town is two hundred years old and still sharp at its edges. These houses are twelve years old, and I can scratch the bricks with my nail. How can both be called bricks?`],
 ["v",`They were made from different earth, and burnt for a different time. The old ones were burnt until the clay melted a little and became hard like glass. These were taken out of the kiln too early.`],
 ["d",`And the white powder? It wasn't painted on.`],
 ["v",`It's salt. It was in the earth that they used. A good engineer can find both faults before a single brick is laid.`]
@@ -125,7 +125,7 @@ OPC 53: 27, 37, 53`],
 NAGAR.scene(4,2,{
 talk:[
 ["n",`In the municipal godown, Deivyanshuu tries to lift a bag of cement. It's one solid block.`],
-["d",`Bhagavan, this bag has never been opened. Nobody added any water. How did it become stone?`],
+["d",`Bhagavān, this bag has never been opened. Nobody added any water. How did it become stone?`],
 ["v",`It stood on a damp floor against a damp wall. The bag isn't waterproof. Over the months, enough moisture came in from the air and the floor to start the reaction.`],
 ["d",`So cement doesn't harden because it dries. It hardens because it gets wet!`],
 ["v",`You've just corrected one of the most common mistakes in building. People think that concrete dries. It doesn't. It reacts with water, and it can even harden under water.`]
@@ -182,7 +182,7 @@ NAGAR.lesson(4,3,[
 NAGAR.scene(4,3,{
 talk:[
 ["n",`At the sand pit by the river, Deivyanshuu rubs a handful of sand between both palms. A brown stain is left.`],
-["d",`Bhagavan, the mason told me that sand is only there to fill space, so any sand will do. But you made me look at it closely. What am I missing?`],
+["d",`Bhagavān, the mason told me that sand is only there to fill space, so any sand will do. But you made me look at it closely. What am I missing?`],
 ["v",`Three quarters of concrete is sand and stone. The cement has to hold on to every grain. If a grain is covered in mud, the cement holds on to the mud.`],
 ["d",`So this stain on my hand is what would lie between the cement and the sand.`],
 ["v",`Yes. And there's a second fault here that nobody notices. They measure this sand with a basket, when it's wet.`]
@@ -286,7 +286,7 @@ at 8 N/mm²: 1.6 × 8/25 000 = 0.00051`],
 NAGAR.scene(4,4,{
 talk:[
 ["n",`The roof slab of the new hall is two weeks old. Fine cracks run all over it, like those in the bed of a dried pond.`],
-["d",`Bhagavan, nobody has stood on this slab yet. There's been no load on it at all. How can concrete crack without being loaded?`],
+["d",`Bhagavān, nobody has stood on this slab yet. There's been no load on it at all. How can concrete crack without being loaded?`],
 ["v",`Because it shrinks. It was cast at noon in May. The sun took the water out of its surface within a few hours. The skin wanted to become smaller, but the concrete below didn't, and so the skin tore.`],
 ["d",`The foreman said they even added extra water to make it easier to spread. I thought at least it couldn't be too dry.`],
 ["v",`That made it worse. Extra water doesn't feed the concrete. It leaves holes. Let's see how much water concrete really needs.`]
@@ -361,7 +361,7 @@ cement : sand : stone : water = 1 : 1.66 : 2.70 : 0.40`],
 NAGAR.scene(4,5,{
 talk:[
 ["n",`In the batching yard, Deivyanshuu reads the register of cube tests. Half of the results are written in red.`],
-["d",`Bhagavan, the order was for M25, which means 25 N/mm². Their average is 25.3. They hit the number. Then why did half the cubes fail?`],
+["d",`Bhagavān, the order was for M25, which means 25 N/mm². Their average is 25.3. They hit the number. Then why did half the cubes fail?`],
 ["v",`Because an average is not a promise. If the average is 25, half of the results are above it and half below. And each of those cubes stands for a real column.`],
 ["d",`Then they should have aimed higher. But how much higher? If I aim for 40, it's safe, but I waste cement.`],
 ["v",`That is exactly the question, and statistics gives the answer. Then we'll design the whole mix, step by step.`]
@@ -436,7 +436,7 @@ harden: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O`],
 NAGAR.scene(4,6,{
 talk:[
 ["n",`At the boundary wall of the school, Deivyanshuu pulls a finger along a joint and the mortar falls out as sand. Not far away, a crack runs straight up through the wall.`],
-["d",`Bhagavan, I can understand weak mortar. But this crack puzzles me. It goes straight up, as if someone had drawn it with a ruler. Shouldn't a crack wander?`],
+["d",`Bhagavān, I can understand weak mortar. But this crack puzzles me. It goes straight up, as if someone had drawn it with a ruler. Shouldn't a crack wander?`],
 ["v",`Look at the joints along the crack.`],
 ["d",`They're all exactly above one another! So the crack didn't have to break a single brick. It only had to open the joints.`],
 ["v",`Yes. The mason laid the bricks in columns. It isn't one wall. It's many thin columns standing next to each other.`]
@@ -495,7 +495,7 @@ NAGAR.lesson(4,7,[
 NAGAR.scene(4,7,{
 talk:[
 ["n",`The doors of the temple are carved with lotuses. Deivyanshuu knocks on one. It sounds hollow.`],
-["d",`Bhagavan, from outside they look perfect. But when I press here, my finger almost goes through. What has happened inside?`],
+["d",`Bhagavān, from outside they look perfect. But when I press here, my finger almost goes through. What has happened inside?`],
 ["v",`Termites. They eat the wood from within and leave the surface, because they don't like light. You see nothing until it's too late.`],
 ["d",`But the pillars in the same temple are older, and nothing has touched them. Aren't they also wood?`],
 ["v",`They're from a different part of the tree. Let's look at what's inside a trunk.`]
@@ -584,7 +584,7 @@ shiny 25 to 35 %, half shiny 35 to 45, dull 50 to 75`],
 NAGAR.scene(4,8,{
 talk:[
 ["n",`Behind the market, bundles of steel bars lie in the mud. When Deivyanshuu lifts one, brown flakes fall off.`],
-["d",`Bhagavan, everyone tells me that a little rust is good for the bond with concrete. Others say all rust is bad. Who is right?`],
+["d",`Bhagavān, everyone tells me that a little rust is good for the bond with concrete. Others say all rust is bad. Who is right?`],
 ["v",`Both, a little. Wipe this bar with a cloth. If the brown stays on and the ribs are still sharp, it does no harm. But here it comes off in flakes. The concrete would hold on to the flake, and the flake would come off the bar.`],
 ["d",`And there's something else. I can't find any marks on these bars. How do I know what strength they have?`],
 ["v",`You don't. And that's worse than the rust.`]
@@ -681,7 +681,7 @@ for the ears: (R₀ − 2 R₄₅ + R₉₀)/2`],
 NAGAR.scene(4,9,{
 talk:[
 ["n",`Two railing posts lie side by side at the canal bridge. The same cart hit both. One is bent, and the other has snapped in two.`],
-["d",`Bhagavan, they have the same size, the same paint and the same maker. One bent and the other broke like a biscuit. How can steel do two such different things?`],
+["d",`Bhagavān, they have the same size, the same paint and the same maker. One bent and the other broke like a biscuit. How can steel do two such different things?`],
 ["v",`Look at the broken face. It's bright, with small flat grains that glitter. Now look at the bent one, where it stretched. It's dull and smooth.`],
 ["d",`So the difference is inside, in something too small for me to see.`],
 ["v",`It's in the way the atoms are arranged, and whether they can slip past each other. I'll show you, with oranges and a carpet.`]
@@ -784,7 +784,7 @@ R_H = 1/(n e)
 NAGAR.scene(4,10,{
 talk:[
 ["n",`The jetty, after sunset. The new solar lamp flickers and goes out. Deivyanshuu opens the box and finds a green, crumbling wire end.`],
-["d",`Bhagavan, there's sun all day, the panel is new, and the battery is full. And still it's dark. Look, somebody twisted a copper wire and an aluminium wire together and left the end in the salt air.`],
+["d",`Bhagavān, there's sun all day, the panel is new, and the battery is full. And still it's dark. Look, somebody twisted a copper wire and an aluminium wire together and left the end in the salt air.`],
 ["v",`You know from the post why that rots. But why did they choose copper at all, and why is the skin around it plastic?`],
 ["d",`Because copper lets the current through and plastic doesn't. But I don't know why.`],
 ["v",`It's all in one small thing: how firmly an atom holds its last electrons. If you know that, you understand the wire, its skin, the magnet in the pump and the panel up there.`]

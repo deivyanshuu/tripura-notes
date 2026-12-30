@@ -6,7 +6,7 @@ builds:`<a href="#act6-q4">6.4 Force method</a>, <a href="#act6-q5">6.5 Slope de
 walk:{place:"The hospital's design office",sk:"register",why:["poor engineering","corruption"],sees:"In the unfinished hospital's site office, the structural printout shows tiny beam moments. Deivyanshuu checks one beam by hand and gets five times more. The model had a support entered as fixed where the drawing shows a simple bearing, and nobody checked."},
 talk:[
 ["n","The hospital site office. A thick printout lies on the table; Deivyanshuu's notebook lies open beside it."],
-["d","Bhagavan, the computer says this beam carries 12 kN·m. My moment distribution says 60. The computer can't be wrong, can it?"],
+["d","Bhagavān, the computer says this beam carries 12 kN·m. My moment distribution says 60. The computer can't be wrong, can it?"],
 ["v","The computer solved exactly the structure it was told about. Look at what it was told. Here: this support was entered as fixed. On the drawing it is a bearing on a wall."],
 ["d","So it solved the wrong building perfectly."],
 ["v","Software is moment distribution done by matrices, a million times faster. It never makes arithmetic mistakes and never questions its input. That is your job: understand what it does, and check one beam by hand every time."]],

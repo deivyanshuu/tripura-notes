@@ -108,7 +108,7 @@ dry: 0.9 × 180 × 0.55/75 = 1.19, but the code asks for 1.4`],
 NAGAR.scene(7,1,{
 talk:[
 ["n",`Below the temple, the old retaining wall leans outward at the top. Deivyanshuu walks along it and finds a dark wet band near its foot, but not a single hole.`],
-["d",`Bhagavan, this wall has held the same soil for sixty years. The soil hasn't become heavier. Why is it giving way now?`],
+["d",`Bhagavān, this wall has held the same soil for sixty years. The soil hasn't become heavier. Why is it giving way now?`],
 ["v",`The soil is the same, but it's full of water now. It rains harder than it used to, and there's no way out for the water. Put your ear to the stone.`],
 ["d",`I can hear it trickling. So the wall is holding back soil and water together. How much more is that?`],
 ["v",`More than twice as much. Let's work it out, and you'll see why a few holes in a wall can save it.`]
@@ -201,11 +201,11 @@ raft: q = 0.88 C_w N S_a, in kN/m²`],
 ["v",`From class, in tonnes: a 2.2 m square, 1.6 m deep, γ = 1.65 t/m³, c = 1.1 t/m², φ = 20°, F = 2.5. φ is below 29°, so local shear, with N_c = 11.8, N_q = 3.8 and N_γ = 1.3:`],
 ["b",`q_nu = 1.3 × ⅔c × N_c + γ D (N_q − 1) + 0.4 B γ N_γ = 1.3 × 0.733 × 11.8 + 1.65 × 1.6 × 2.8 + 0.4 × 2.2 × 1.65 × 1.3 = 20.5 t/m²`],
 ["b",`safe load = 20.5/2.5 × 2.2² = 39.8 t`],
-["b",`local: 354 kN/m²
-general: 923 kN/m², for the same c and φ`],
+["b",`if it broke as general shear, with the full c and the values for φ = 20°, N_c = 17.7, N_q = 7.4, N_γ = 5.0: 1.3 × 1.1 × 17.7 + 1.65 × 1.6 × 6.4 + 0.4 × 2.2 × 1.65 × 5.0 = 49.5 t/m²
+49.5/20.5 = 2.4`],
+["d",`That's a factor of 2.4! Choosing the wrong case is worse than any error in the numbers.`],
 ["s",`giveway`,`Dense sand, loose sand, and the ground water.`],
 ["y",`HkjVWkyLfig`,`Classroom models of footings that push into the ground (3 minutes).`],
-["d",`That's a factor of 2.6! Choosing the wrong case is worse than any error in the numbers.`],
 ["h",`What happened to the tower?`],
 ["v",`Both. The raft was too small, so the pressure was too high. And then the wind pushed to one side. The load moved off-centre, so one edge was pressed more and sank more. And when a tower leans, its load moves further off-centre.`],
 ["d",`And then it leans even more. Can it still be saved?`],
@@ -214,7 +214,7 @@ general: 923 kN/m², for the same c and φ`],
 NAGAR.scene(7,2,{
 talk:[
 ["n",`At the bus stand, the new water tower leans. A plumb line from the edge of the tank falls well outside its base.`],
-["d",`Bhagavan, the concrete has no cracks. The columns are straight. The whole tower has tilted as one piece, so the fault must be in the ground. But this ground carries buses all day!`],
+["d",`Bhagavān, the concrete has no cracks. The columns are straight. The whole tower has tilted as one piece, so the fault must be in the ground. But this ground carries buses all day!`],
 ["v",`A bus has a small load spread over several wheels. This tower has 300 tonnes of water on one raft. And the raft was made smaller than in the drawing, to save concrete.`],
 ["d",`So there must be a limit to what a square metre of ground can carry. How do I find it? I'm about to design the footings for the kitchen, and I don't want to repeat this.`],
 ["v",`There are two limits. Let's find both.`]
@@ -299,9 +299,7 @@ together 295 kN, safe 295/2.5 = 118 kN`],
 ["d",`One pile isn't enough for a tower. How close together can I put them?`],
 ["v",`Not too close. Each pile needs the soil around it. If they're close, they ask the same soil for help. The usual distance is three times the diameter.`],
 ["v",`The code gives the least distances: 2 d for piles that stand on rock, 2.5 d for end bearing piles and 3 d for friction piles. With driven piles, use at least three under one column, because you can never drive a pile perfectly straight. Three can hold each other.`],
-["v",`There is a rough formula for the loss. For 20 piles of 0.4 m, 1 m apart:`],
-["s",`pilehold`,`One pile in the river, a pile in ground that sinks, and our 20 piles from above.`],
-["y",`rUypZOnOQsk`,`How a bored pile is made (2 minutes, animation).`],
+["v",`There is a rough formula for the loss. Take 20 piles of 0.4 m, 1 m apart. One of them alone could carry 380 kN:`],
 ["b",`Converse and Labarre: η = 1 − θ [(n − 1) m + (m − 1) n]/(90 m n)
 m = 4 rows with n = 5 piles each, θ = tan⁻¹(d/s) in degrees = tan⁻¹(0.4/1) = 21.8°, and 90 stands for 90°
 η = 1 − 21.8 × [4 × 4 + 3 × 5]/(90 × 20) = 0.6246`],
@@ -310,6 +308,8 @@ m = 4 rows with n = 5 piles each, θ = tan⁻¹(d/s) in degrees = tan⁻¹(0.4/1
 ["v",`And there's a second check in clay. The whole block, with all the piles and the soil between them, can go down as one piece. Calculate that as well and take the smaller value.`],
 ["d",`And in sand?`],
 ["v",`If you drive piles into loose sand, they shake it and it gets denser. So the group can even be stronger than the sum.`],
+["s",`pilehold`,`One pile in the river, a pile in ground that sinks, and our 20 piles from above.`],
+["y",`rUypZOnOQsk`,`How a bored pile is made (2 minutes, animation).`],
 ["h",`How do I know that a pile is good?`],
 ["d",`A pile is under the ground. How can anyone check it?`],
 ["v",`When you drive it, count how far it goes down with each blow. If it hardly moves, it has a lot of resistance. But these formulas are only rough. The best way is to load one pile with up to twice its load and measure. For bored piles, you can also tap on the top and listen to the echo. A break or a narrow place gives an echo too early.`],
@@ -341,7 +341,7 @@ m = 4 rows with n = 5 piles each, θ = tan⁻¹(d/s) in degrees = tan⁻¹(0.4/1
 NAGAR.scene(7,3,{
 talk:[
 ["n",`The water is low today. At the old jetty, the upper parts of the piles stand free. The river bed that used to surround them is gone.`],
-["d",`Bhagavan, these piles were driven into the bed. Now I can see two or three metres of each one. Did someone dig here?`],
+["d",`Bhagavān, these piles were driven into the bed. Now I can see two or three metres of each one. Did someone dig here?`],
 ["v",`The river did. In a flood it runs fast and takes the sand with it. When the water goes down, some sand comes back, but less each time.`],
 ["d",`And each metre that's free can't hold any more. So the piles have been losing strength with every flood, and nobody noticed, because it happened under water.`],
 ["v",`Yes. You need piles for the new water tower as well. So let's find out how a pile holds.`]
@@ -377,7 +377,7 @@ F = [(16 × 2 + 10.19 × 8)/(16 × 2 + 20 × 8)] × tan 35°/tan 30° = (113.5/1
 ["t",`<table><caption>Where the curve comes out</caption><thead><tr><th>Kind</th><th>When</th></tr></thead><tbody><tr><td>Through the slope itself (face failure)</td><td>steep, and the soil near the foot is stronger</td></tr><tr><td>Through the foot (toe failure)</td><td>the usual one, slopes above 53°</td></tr><tr><td>Below the foot (base failure)</td><td>flat slopes on soft ground</td></tr></tbody></table>`],
 ["g",FIG.slip,`Slip circle (Swedish circle). The slice of soil turns about a centre. Its weight drives it, and the clay along the curve resists.`],
 ["b",`F = cu × La × R/(W × x)`],
-["v",`La is the length of the curve, R its radius, W the weight of the slice, and x its distance from the centre. For a trial circle with R = 25 m and an arc of 60°:`],
+["v",`La is the length of the curve, R its radius, W the weight of the slice, and x its distance from the centre. For a trial circle with R = 25 m and an arc of 60°. The clay has c = 75 kN/m², and W x was measured on the drawing, 35 000 kN·m:`],
 ["b",`La = 25 × 1.047 = 26.2 m
 F = c La R/(W x) = 75 × 26.2 × 25/35 000 = 1.40`],
 ["d",`A trial circle? How do I know that it's the right one?`],
@@ -392,6 +392,7 @@ F = c La R/(W x) = 75 × 26.2 × 25/35 000 = 1.40`],
 ["v",`There's also a way with the whole slice in one piece, the friction circle. Along the curve, friction turns the push of the ground away from the straight line to the centre by the angle φ. All these pushes just touch a small circle around the centre, with the radius R sin φ. So you know three directions, the weight, the cohesion and this push, and you draw the triangle. For φ = 0 the small circle shrinks to a point.`],
 ["h",`Is there a quick way?`],
 ["v",`For a simple slope of clay, Donald Taylor made a chart. It gives one number, Sn, for each steepness.`],
+["v",`For example c = 30 kN/m², γ = 18 kN/m³, H = 8 m, and the table gives S_n = 0.18:`],
 ["b",`F = c/(Sn γ H) = 30/(0.18 × 18 × 8) = 1.16`],
 ["d",`Here the height does matter! If I cut twice as deep, the safety is halved.`],
 ["v",`Yes. That's the difference between clay and sand. Clay has cohesion, and it doesn't grow with depth, but the weight does.`],
@@ -422,7 +423,7 @@ years later: F = (c′ + σ′ tan φ′)/τ = (20 + 76.8 × 0.325)/50 = 0.90`],
 NAGAR.scene(7,4,{
 talk:[
 ["n",`A long piece of the canal bank has slid into the water. What's left is a curved scar, as if a giant spoon had scooped it out.`],
-["d",`Bhagavan, the watchman says that it happened two days after they let the water out of the canal. While the canal was full, the bank stood. I'd have thought that the water was the danger, not its absence.`],
+["d",`Bhagavān, the watchman says that it happened two days after they let the water out of the canal. While the canal was full, the bank stood. I'd have thought that the water was the danger, not its absence.`],
 ["v",`Most people would. But look at what the water was doing. It stood against the bank and pressed on it.`],
 ["d",`It was holding the bank up!`],
 ["v",`Yes. And at the same time it had soaked into the bank. When they emptied the canal in a day, the support was gone, but the water inside was still there. That's the worst moment in the life of a bank.`]
@@ -496,7 +497,7 @@ below the second column, 1.3 m stick out: M = 344.8 × 1.3²/2 = 291 kN·m`],
 NAGAR.scene(7,5,{
 talk:[
 ["n",`Evening on the ghat. The map of the town is held down by river stones. One lies on the sandy rise, one at the bus stand, and one on the old pond.`],
-["d",`Bhagavan, three buildings are waiting: the kitchen, the new water tower and the hall. I know footings, rafts and piles now. But I don't know how to choose. Every contractor I ask recommends the one that they always build.`],
+["d",`Bhagavān, three buildings are waiting: the kitchen, the new water tower and the hall. I know footings, rafts and piles now. But I don't know how to choose. Every contractor I ask recommends the one that they always build.`],
 ["v",`Then don't ask them. Ask the ground and ask the building.`],
 ["d",`What exactly do I ask?`],
 ["v",`The ground: how strong are you, and how far will you sink? The building: how much sinking can you bear, and how unevenly? If the answers fit together, you've found your foundation.`]

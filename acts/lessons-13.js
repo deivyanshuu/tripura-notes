@@ -44,7 +44,7 @@ so the slope may be 6 − 1.5 = 4.5 %`],
 NAGAR.scene(13,1,{
 talk:[
 ["n",`Between the fields, the link road simply stops. Twenty metres further on it begins again. In between there's only gravel.`],
-["d",`Bhagavan, they repair this spot every autumn, and every monsoon it's gone again. The rest of the road is fine. Is the surface here worse than elsewhere?`],
+["d",`Bhagavān, they repair this spot every autumn, and every monsoon it's gone again. The rest of the road is fine. Is the surface here worse than elsewhere?`],
 ["v",`The surface is the same. Look at where you're standing. What's to the left and the right of you?`],
 ["d",`Low fields. It's the deepest place far and wide. So all the water comes through here. And the road lies across it like a dam!`],
 ["v",`With one pipe under it, as wide as your arm is long. The water had no choice. This road was drawn on a map with a ruler.`]
@@ -177,7 +177,7 @@ highest or lowest point: x = n₁ L/N from the start`],
 NAGAR.scene(13,2,{
 talk:[
 ["n",`At the sharp curve above the ghat, the railing is torn away. Below, in the trees, something metallic still glitters.`],
-["d",`Bhagavan, the inquiry blamed the driver. Too fast, they wrote, and closed the file. But I've walked up from the other side. The road is straight for a kilometre, then there's a rock, and behind it, without any sign, this. Was it really only the driver?`],
+["d",`Bhagavān, the inquiry blamed the driver. Too fast, they wrote, and closed the file. But I've walked up from the other side. The road is straight for a kilometre, then there's a rock, and behind it, without any sign, this. Was it really only the driver?`],
 ["v",`What would you have done at the wheel?`],
 ["d",`The same, probably. The road told me that everything was fine, until it was too late.`],
 ["v",`So let's ask the question that the inquiry didn't ask. At what speed can this curve be driven?`]
@@ -207,6 +207,7 @@ NAGAR.lesson(13,3,[
 air: (G_mm − G_mb)/G_mm = (2.45 − 2.35)/2.45 = 4.1 %`],
 ["b",`room between the stones: 100 − G_mb × share of stones in %/G of the stones = 100 − 2.35 × 94.5/2.65 = 16.2 %`],
 ["b",`how much of it is filled: (room − air)/room = (16.2 − 4.1)/16.2 = 75 %`],
+["d",`So a quarter of the room stays empty, on purpose.`],
 ["v",`Where does the 2.45 come from? It's the density that the mix would have without any air. Weigh each part and divide by its own density:`],
 ["b",`G_mm = total mass/[M₁/G₁ + M₂/G₂ + ... + M_b/G_b]`],
 ["b",`from class: 900 g of 2.74, 680 of 2.68, 300 of 2.62, 120 g bitumen of 1.04: 2000/812 = 2.463`],
@@ -217,7 +218,6 @@ room between the stones 3.05 + 13.8 = 16.8 %
 filled 13.8/16.8 = 82 %`],
 ["t",`<table><caption>More bitumen, and what happens</caption><thead><tr><th>Strength (stability)</th><th>Sinks in (flow)</th><th>Air</th><th>Room filled</th></tr></thead><tbody><tr><td>grows, then falls</td><td>grows</td><td>falls</td><td>grows</td></tr></tbody></table>`],
 ["v",`You take the average of three amounts: the one with the greatest strength, the one with the greatest density, and the one with 4 % air. That's the best amount.`],
-["d",`So a quarter of the room stays empty, on purpose.`],
 ["h",`Is every stone good enough?`],
 ["v",`No. Ask what will happen to it. Wheels press on it: crush some in a machine. They rub on it: turn it in a drum with steel balls. They hit it: drop a weight on it. And look at its shape. Flat and needle-shaped stones break.`],
 ["g",FIG.stone133,`Three tests of the stones: slowly pressed, hit, and rubbed.`],
@@ -254,7 +254,7 @@ together 21 %`],
 NAGAR.scene(13,3,{
 talk:[
 ["n",`The highway at noon in May. In the wheel tracks, the road shines black and wet. Deivyanshuu's sandal sticks to it.`],
-["d",`Bhagavan, it looks as if the road were sweating. Is it melting in this heat?`],
+["d",`Bhagavān, it looks as if the road were sweating. Is it melting in this heat?`],
 ["v",`A little. But the next stretch is just as hot, and it's dry and grey. Compare the two.`],
 ["d",`There I can see stones. Here there's only black. So there's more tar in this one?`],
 ["v",`More bitumen, yes. Somebody thought that more glue makes a better road. Let's see why that isn't true.`]
@@ -323,7 +323,7 @@ between: a straight line on log paper`],
 NAGAR.scene(13,4,{
 talk:[
 ["n",`Past the quarry, the highway is one long row of holes. A lorry loaded high with stone sways through them.`],
-["d",`Bhagavan, this road is only four years old, and it was made for fifteen. I counted the lorries this morning. There are about as many as in the plan. The road was built properly, the cores prove it. What's left?`],
+["d",`Bhagavān, this road is only four years old, and it was made for fifteen. I counted the lorries this morning. There are about as many as in the plan. The road was built properly, the cores prove it. What's left?`],
 ["v",`You've counted them. Have you weighed them?`],
 ["d",`No. But the driver told me himself that he carries twice what's allowed. Twice the load, so twice the damage?`],
 ["v",`That's what everyone believes. If it were true, this road would be good for some years yet.`]
@@ -337,8 +337,11 @@ NAGAR.lesson(13,5,[
 ["v",`At the corner, the slab sticks out like a small balcony. H. M. Westergaard calculated it in 1926.`],
 ["b",`σ = (3P/h²) × [1 − (a√2/l)^0.6]`],
 ["v",`P is the wheel, h the thickness, a the size of the area where the tyre touches. And l tells you how far the slab spreads the load. It's larger for a thick slab on soft ground.`],
-["b",`l = [E h³/(12 (1 − μ²) k)]^(1/4) = 101.5 cm
+["b",`l = [E h³/(12 (1 − μ²) k)]^(1/4)
+our slab: E = 3.5 × 10⁵ kg/cm², h = 30 cm, k = 7.6: l = [3.5 × 10⁵ × 30³/(12 × 0.9775 × 7.6)]^(1/4) = 101.5 cm
 E: stiffness of the concrete, h: thickness of the slab, μ = 0.15, k: how hard the ground resists, in kg/cm² for each cm of sinking`],
+["b",`P = 5100 kg, h = 30 cm, a = 16 cm, so a√2 = 22.6 cm
+σ = (3 × 5100/30²) × [1 − (22.6/101.5)^0.6] = 10.1 kg/cm²`],
 ["v",`k is the spring of the soil. You press a plate of 75 cm until it sinks 1.25 mm, and divide the pressure by that. With a smaller plate you must correct:`],
 ["b",`k = p/0.125 in kg/cm³
 k₁ d₁ = k₂ d₂: 8 with a 30 cm plate is 8 × 30/75 = 3.2`],
@@ -358,8 +361,6 @@ corner: 3 × 15.7 × [1 − (21.2/70.6)^0.6] = 24.3 kg/cm²`],
 ["v",`L. W. Teller and E. C. Sutherland measured real slabs and changed two of them. IRC 58 used these:`],
 ["b",`edge: 0.529 (P/h²)(1 + 0.54 μ)[4 log(l/b) + log b − 0.4048] = 32.0
 corner: (3P/h²)[1 − (a√2/l)^1.2] = 36.1`],
-["b",`P = 5100 kg, h = 30 cm, a = 16 cm, so a√2 = 22.6 cm
-σ = (3 × 5100/30²) × [1 − (22.6/101.5)^0.6] = 10.1 kg/cm²`],
 ["h",`What does the night do?`],
 ["d",`You said that one reason comes at night.`],
 ["v",`In the afternoon, the sun heats the top of the slab. The bottom stays cool. What does the slab do?`],
@@ -367,11 +368,12 @@ corner: (3P/h²)[1 − (a√2/l)^1.2] = 36.1`],
 ["v",`And at night it's the other way round. The top gets cold and short.`],
 ["d",`Then the corners lift up! They hang in the air. And just then a lorry comes.`],
 ["g",FIG.curl,`A concrete slab by day and by night, much exaggerated.`],
-["b",`stress from the bending at night: 8.2 kg/cm² → together 10.1 + 8.2 = 18.3 kg/cm²`],
 ["v",`R. D. Bradbury gave the stress from heat for all three places. C_x and C_y depend on how long the slab is compared with l:`],
 ["b",`middle: (E α ΔT/2)(C_x + μ C_y)/(1 − μ²)
 edge: C E α ΔT/2, with the larger C
 corner: [E α ΔT/(3 (1 − μ))] √(a/l)`],
+["b",`our slab, 15 °C between top and bottom, corner: [3.5 × 10⁵ × 10⁻⁵ × 15/(3 × 0.85)] × √(16/101.5) = 8.2 kg/cm²
+at night, wheel and bending together: 10.1 + 8.2 = 18.3 kg/cm²`],
 ["b",`from class: E = 3 × 10⁵, α = 10⁻⁵, 15 °C, C = 0.8 and 0.45, a = 15, l = 108.7: middle 20
 edge 18
 corner 6.6 kg/cm²`],
@@ -421,7 +423,7 @@ length: 2 × d σ_s/(4 τ) + gap = 2 × 1.2 × 2000/(4 × 24.6) + 2.5 = 51 cm`],
 NAGAR.scene(13,5,{
 talk:[
 ["n",`On the concrete bypass, nearly every slab has a crack that cuts off one corner. At some joints, a step has formed.`],
-["d",`Bhagavan, the wheels run mostly along the middle of the lane. Only a few come near the corners. And still nearly all the cracks are there, and none in the middle. What's so special about a corner?`],
+["d",`Bhagavān, the wheels run mostly along the middle of the lane. Only a few come near the corners. And still nearly all the cracks are there, and none in the middle. What's so special about a corner?`],
 ["v",`Imagine standing on a frozen pond. Where would you rather stand, in the middle or at the edge?`],
 ["d",`In the middle. There the ice holds me from all sides. At a corner there's only ice on one side.`],
 ["v",`You've found the first reason. There are two more, and one of them comes only at night.`]
@@ -565,7 +567,7 @@ none at all: e^(−λt)`],
 NAGAR.scene(13,6,{
 talk:[
 ["n",`Evening at the bus stand. Buses, carts, scooters and people are locked into each other. In the middle a policeman waves both arms.`],
-["d",`Bhagavan, I counted for an hour. Only about 1500 vehicles came. The road behind the junction is wide and empty. There's room for everyone. Why can nobody move?`],
+["d",`Bhagavān, I counted for an hour. Only about 1500 vehicles came. The road behind the junction is wide and empty. There's room for everyone. Why can nobody move?`],
 ["v",`Because they all want the same few square metres at the same moment. Look at that one spot in the middle.`],
 ["d",`Four of them are standing there, and each one blocks the next. If one went back, all of them could go.`],
 ["v",`But nobody knows whose turn it is. So it isn't a question of space. It's a question of time.`]
@@ -616,7 +618,7 @@ NAGAR.lesson(13,7,[
 NAGAR.scene(13,7,{
 talk:[
 ["n",`The new bypass is one year old. On the high bank, the road dips like a hammock. Along its edges run long cracks.`],
-["d",`Bhagavan, I measured the black layer. It's exactly as thick as in the contract, and the stone below it too. The whole road is correct, and it has sunk by 20 cm. All at once, like a carpet when someone pulls away the floor.`],
+["d",`Bhagavān, I measured the black layer. It's exactly as thick as in the contract, and the stone below it too. The whole road is correct, and it has sunk by 20 cm. All at once, like a carpet when someone pulls away the floor.`],
 ["v",`A carpet is just the right word. What's the floor here?`],
 ["d",`The bank. Six metres of earth. But I can't look inside it.`],
 ["v",`You can ask the people who drove the lorries. Earth has a good memory, and so do they.`]
@@ -744,7 +746,7 @@ D = 8 m, 1 in 12: R = 1.676 × 289 = 484 m, √[8 × (1936 − 8)] = 124 m`],
 NAGAR.scene(13,8,{
 talk:[
 ["n",`Three in the afternoon at the market siding. Two rails run dead straight, and then, for ten metres, they curl like a snake.`],
-["d",`Bhagavan, no train has been here since yesterday. And the rails are made of the strongest steel in the whole town. What has the power to bend them like wire?`],
+["d",`Bhagavān, no train has been here since yesterday. And the rails are made of the strongest steel in the whole town. What has the power to bend them like wire?`],
 ["v",`Touch one. But quickly.`],
 ["d",`It's burning hot! So it's the sun again. Like the railing on the verandah. They got longer and couldn't.`],
 ["v",`The same law. Only here nobody held the two ends. The rail is a kilometre long. It holds itself.`]
@@ -799,7 +801,7 @@ NAGAR.lesson(13,9,[
 NAGAR.scene(13,9,{
 talk:[
 ["n",`The mouth of the old canal tunnel is dark and drips. A hundred metres inside, a heap of broken rock closes the way.`],
-["d",`Bhagavan, I've been to both ends. The rock there is beautiful, I could hardly scratch it. They didn't even line it, because it wasn't necessary. And in the middle it has come down like a pile of rubble. How can a hill be so different inside?`],
+["d",`Bhagavān, I've been to both ends. The rock there is beautiful, I could hardly scratch it. They didn't even line it, because it wasn't necessary. And in the middle it has come down like a pile of rubble. How can a hill be so different inside?`],
 ["v",`Did anybody tell you what's above it, up on the ridge?`],
 ["d",`No. I walked across it. There's a small valley there, with a spring.`],
 ["v",`A valley on a ridge, and a spring in it. The hill told everyone who was willing to look.`]
@@ -857,7 +859,7 @@ NAGAR.lesson(13,10,[
 NAGAR.scene(13,10,{
 talk:[
 ["n",`Low tide of the river. The end of the jetty stands on drying mud. Far out, in the channel, a boat waits for the water to come back.`],
-["d",`Bhagavan, we've repaired the piles. They're deeper than ever and will stand for a hundred years. And now there's no water. I feel a little foolish.`],
+["d",`Bhagavān, we've repaired the piles. They're deeper than ever and will stand for a hundred years. And now there's no water. I feel a little foolish.`],
 ["v",`Don't. You repaired what was broken. Now ask the next question. Where does the mud come from?`],
 ["d",`From the bare hills. I know that by now. But the river is long. Why does it leave it just here?`],
 ["v",`Because you've built something here that makes the water slow.`]
@@ -938,7 +940,7 @@ S = 6 + half the distance of the main wheels`],
 NAGAR.scene(13,11,{
 talk:[
 ["n",`On the plateau above the town lies a long strip of concrete, with grass in every crack. At its end hangs a torn windsock.`],
-["d",`Bhagavan, the old men say that planes used to land here. Only in winter, and only early in the morning. It's two kilometres long and perfectly flat. Why not in summer, and why not at noon?`],
+["d",`Bhagavān, the old men say that planes used to land here. Only in winter, and only early in the morning. It's two kilometres long and perfectly flat. Why not in summer, and why not at noon?`],
 ["v",`What's different at noon in summer?`],
 ["d",`The heat. But a plane isn't made of butter.`],
 ["v",`No. But it stands on air. And hot air is thin. Let's find out how much longer the strip would have to be.`]

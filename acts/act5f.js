@@ -75,7 +75,7 @@ builds:`<a href="#act5-q1">5.1 Stress, strain</a>, <a href="#act5-q6">5.6 Princi
 walk:{photo:"a5-burst-main",place:"Under the main road",sk:"pipeburst",why:["corruption","bad materials"],sees:"Where the road has caved in, the old cast-iron water main lies split along its length, not across it. Its wall is thinner than the specification; corrosion has eaten the rest."},
 talk:[
 ["n","The main road has caved in over the old water main. Deivyanshuu climbs into the pit: the pipe is split in a long, straight line along its length."],
-["d","Bhagavan, if pressure pushes equally in every direction, why didn't it break across? A cut across would be shorter."],
+["d","Bhagavān, if pressure pushes equally in every direction, why didn't it break across? A cut across would be shorter."],
 ["v","The pressure pushes equally, but the pipe's wall is not asked to resist it equally. Cut the pipe along its length, and the pressure tries to open it like a book: that is the hoop. Cut it across, and the pressure only tries to push the end off."],
 ["d","And the hoop is working harder?"],
 ["v","Exactly twice as hard. So it split where it was asked the most. Let us see why it is twice, and how thick a pipe must be."]],

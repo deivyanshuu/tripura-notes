@@ -63,7 +63,7 @@ allowed: span/300 = 20 mm, so it's fine`],
 NAGAR.scene(9,1,{
 talk:[
 ["n",`At the canal bridge, a railing post lies in the grass. It has broken off just above the deck. The broken face is grey and grainy.`],
-["d",`Bhagavan, in the polytechnic the steel bar stretched a long way before it broke. This post broke like a stick of chalk. Is it steel at all?`],
+["d",`Bhagavān, in the polytechnic the steel bar stretched a long way before it broke. This post broke like a stick of chalk. Is it steel at all?`],
 ["v",`It's iron with carbon in it, so yes. But it isn't steel that anyone has tested. It was melted from scrap and rolled again. Nobody knows what went in.`],
 ["d",`So if I calculate this post with the value for good steel, my calculation means nothing.`],
 ["v",`Nothing at all. All the formulas in this act begin with one assumption: that you know your steel.`]
@@ -193,7 +193,7 @@ T = 2π × 75² × 4.2 × 189 = 28 × 10⁶ N·mm = 28 kN·m`],
 NAGAR.scene(9,2,{
 talk:[
 ["n",`At the bus stand, the roof of the canopy lies across the benches. Deivyanshuu kneels by the plate that held it up.`],
-["d",`Bhagavan, there are four holes in this plate but only two bolts. And look at the holes. They were drilled round, and now they're oval. Did the bolts do that?`],
+["d",`Bhagavān, there are four holes in this plate but only two bolts. And look at the holes. They were drilled round, and now they're oval. Did the bolts do that?`],
 ["v",`Yes. Each bolt had to carry twice its load. It pushed against the edge of its hole until the steel gave way.`],
 ["d",`And the bolts themselves are bent as well. So two things were failing at the same time. How do I know which comes first?`],
 ["v",`You calculate both. A joint is only as strong as the weaker of the two.`]
@@ -278,7 +278,7 @@ block 335 kN`],
 NAGAR.scene(9,3,{
 talk:[
 ["n",`In the covered walkway of the school, a steel angle hangs from the roof. Its lower end is torn off, along a jagged line through the bolt holes.`],
-["d",`Bhagavan, the rest of this angle is as straight as on the day it was made. Only the end is torn. If I had calculated the strength with the full area, would I have got it wrong?`],
+["d",`Bhagavān, the rest of this angle is as straight as on the day it was made. Only the end is torn. If I had calculated the strength with the full area, would I have got it wrong?`],
 ["v",`Yes. A chain breaks at its weakest link, and here that was the last few centimetres. The holes take away steel, and the load is crowded into what's left.`],
 ["d",`The tear goes down along the bolts and then across to the edge. It looks as if a piece had been bitten out.`],
 ["v",`That's exactly what it's called in the code: a block. There are three ways in which such a member can fail, and this is the one that people forget.`]
@@ -366,7 +366,7 @@ this column: 500 × 500 mm, 20 mm thick`],
 NAGAR.scene(9,4,{
 talk:[
 ["n",`One leg of the old water tower is bent outward like a bow. On the ground beside it lies a thin brace, rusted through.`],
-["d",`Bhagavan, this brace weighs no more than a bicycle. The leg carries forty tonnes. Can the loss of something so small bend something so strong?`],
+["d",`Bhagavān, this brace weighs no more than a bicycle. The leg carries forty tonnes. Can the loss of something so small bend something so strong?`],
 ["v",`It can. The brace wasn't carrying the tank. It was only holding the leg in the middle. Do you remember the column of the bus shelter?`],
 ["d",`If you hold it at the middle, it's four times as strong. So when the brace rusted away, the leg lost that.`],
 ["v",`Yes. In Act 5 we used Euler's formula for a perfect column. Real columns are less than perfect. Now we'll see how the code deals with that.`]
@@ -385,13 +385,18 @@ NAGAR.lesson(9,5,[
 ["h",`How much strength is lost?`],
 ["v",`Take the I-section from the first chapter over 6 m. If the top flange is held all along, it can carry its full plastic moment.`],
 ["b",`held: Md = 145.7 kN·m`],
-["v",`If it's free, first find the moment at which a perfect beam would roll over. It depends on how stiff it is sideways and against twisting. For this one it's 84.8 kN·m. Then allow for imperfections, just as for a column.`],
+["v",`If it's free, first find the moment at which a perfect beam would roll over. It depends on how stiff it is sideways and against twisting. IS 800 gives a formula for it. In the first bracket stands the bending to the side, in the second the twisting:`],
+["b",`M_cr = √{(π² E I_y/L²) [G I_t + π² E I_w/L²]}
+our beam, L = 6 m: √[311 400 × (1.67 × 10¹⁰ + 0.64 × 10¹⁰)] = 84.8 × 10⁶ N·mm = 84.8 kN·m`],
+["v",`Then allow for imperfections, just as for a column:`],
 ["b",`λ_LT = √(Z_p f_y/M_cr) = √[641 300 × 250/(84.8 × 10⁶)] = 1.375
 the same curve as for a column, α = 0.21 for a rolled beam: φ = 0.5 × [1 + 0.21 × (1.375 − 0.2) + 1.375²] = 1.569
 share left = 1/[φ + √(φ² − λ²)] = 1/(1.569 + 0.756) = 0.43
 M_d = 0.43 × 145.7 = 62.7 kN·m`],
 ["d",`Less than half! It's the same steel and the same beam. And all it needs is a few clips.`],
-["b",`held every 2 m: Md = 130 kN·m, 89 %`],
+["b",`held every 2 m, L = 2 m: M_cr = 457 kN·m
+λ_LT = √(160.3/457) = 0.592, φ = 0.716, share left 0.893
+M_d = 0.893 × 145.7 = 130 kN·m, 89 %`],
 ["s",`rollover`,`Add clips one by one and see how the strength comes back.`],
 ["y",`jHRCv6Bc0x8`,`A cantilever beam sags, then goes sideways and twists. Red means that the steel yields (10 seconds, computer model).`],
 ["g",FIG.ltbcurve,`Lateral torsional buckling curve. What's left of the strength of this beam, depending on how far apart the top flange is held.`],
@@ -442,7 +447,7 @@ V = (375 + 150)/2 = 262.5 kN`],
 NAGAR.scene(9,5,{
 talk:[
 ["n",`In the grain store, a long steel beam has rolled over onto its side. The planks that lay on it are on the floor.`],
-["d",`Bhagavan, I checked this beam against the load. Bending is fine. Shear is fine. The sag is fine. By every formula I know, it should still be up there. And it didn't even break. It just turned over.`],
+["d",`Bhagavān, I checked this beam against the load. Bending is fine. Shear is fine. The sag is fine. By every formula I know, it should still be up there. And it didn't even break. It just turned over.`],
 ["v",`Then there's a formula that you don't know yet. Look at the top flange. What does it feel when the beam sags?`],
 ["d",`It's pressed, along its whole length. So it's like a long thin column, lying down!`],
 ["v",`And what does a long thin column do, if nobody holds it?`],
@@ -518,7 +523,7 @@ between: a straight line`],
 NAGAR.scene(9,6,{
 talk:[
 ["n",`In the old railway workshop, a crane hangs high above an empty pit. The girder on which it ran has a crack in its top flange, near a support.`],
-["d",`Bhagavan, the plate on the crane says 10 tonnes. I've checked the girder for the crane and 10 tonnes. It's strong enough. Was it overloaded?`],
+["d",`Bhagavān, the plate on the crane says 10 tonnes. I've checked the girder for the crane and 10 tonnes. It's strong enough. Was it overloaded?`],
 ["v",`Maybe never. You've calculated a crane that stands still. This one drove up and down for forty years.`],
 ["d",`So the movement itself is a load?`],
 ["v",`Yes, several. When it rolls over a gap in the rail, it hits. When the trolley stops, it pushes sideways. When the crane stops, it pushes along the girder. Let's add them up.`]
@@ -538,6 +543,7 @@ NAGAR.lesson(9,7,[
 ["b",`p_z = ½ ρ V_z² = 0.6 V_z², V_z in m/s and p_z in N/m²
 all factors 1: V_z = 47 × 1 = 47 m/s, p_z = 0.6 × 47² = 1325 N/m²
 with k₂ = 0.98: V_z = 47 × 0.98 = 46.1 m/s, p_z = 0.6 × 46.1² = 1273 N/m²`],
+["v",`The 0.98 isn't in the table. It comes from the older edition of 1987, for buildings 20 to 50 m long and up to 10 m high. Class questions still use it.`],
 ["d",`The speed is squared. So if storms get 10 % faster, the force grows by 21 %.`],
 ["v",`Yes. With the climate changing, that's an important sentence.`],
 ["v",`A gust never hits the whole roof with full force at the same moment. So you may reduce it, but not below 70 %.`],
@@ -592,7 +598,7 @@ M = P L/10 and H L/10`],
 NAGAR.scene(9,7,{
 talk:[
 ["n",`The columns of the market shed stand alone. The roof lies upside down in the next field, a hundred metres away.`],
-["d",`Bhagavan, I always calculated roofs for what lies on them. Their own weight, people, dust, rain. All of it presses down. But this roof went up!`],
+["d",`Bhagavān, I always calculated roofs for what lies on them. Their own weight, people, dust, rain. All of it presses down. But this roof went up!`],
 ["v",`The wind lifted it. A roof is like the wing of a bird. The air that flows over it has to go faster, and then it pulls.`],
 ["d",`And the trusses weren't made for that?`],
 ["v",`No. And they failed in a way you can now explain. Look at the bottom chord. It's a thin flat strip.`],
@@ -676,7 +682,7 @@ load on every metre: w = 16 Mp/L²`],
 NAGAR.scene(9,8,{
 talk:[
 ["n",`In the yard of the workshop stands a steel frame. Its beam is bent sharply in three places, like a folding ruler. Someone has piled old rails on it.`],
-["d",`Bhagavan, by my calculation this frame should have failed at little more than half of this load. The steel has clearly yielded. I can see it. And yet it stands.`],
+["d",`Bhagavān, by my calculation this frame should have failed at little more than half of this load. The steel has clearly yielded. I can see it. And yet it stands.`],
 ["v",`Your calculation stops when the first fibre yields. But the frame doesn't stop there. It has something in reserve.`],
 ["d",`Where does this reserve come from, if the steel is already at its limit?`],
 ["v",`At one place it is. But there are other places that still have something left. Let's see how the load moves to them.`]

@@ -6,7 +6,7 @@ builds:`<a href="#act5-q10">5.10 Propped cantilever</a>, <a href="#act6-q3">6.3 
 walk:{place:"The school verandah",sk:"contbeam",why:["poor engineering","corruption"],sees:"The school verandah beam runs over three supports. The end column, on the soft clay, has sunk a few millimetres, and the beam has cracked on its top surface over the middle column. A beam on three supports cannot ignore a sinking one."},
 talk:[
 ["n","The school verandah. The end column has sunk a little; over the middle column, the beam has a fine crack on its top."],
-["d","Bhagavan, the beam has three supports. Statics gives me only two equations for vertical loads. How do I find three reactions?"],
+["d","Bhagavān, the beam has three supports. Statics gives me only two equations for vertical loads. How do I find three reactions?"],
 ["v","Ask the beam what it can't do. It can't break and it can't jump off its supports: at every support its deflection must match. That condition, compatibility, gives you the missing equation."],
 ["d","And when a support sinks?"],
 ["v","Then the beam must bend to follow it, and bending costs moment. A determinate beam would just tilt. A continuous beam feels the settlement as stress. Let's measure how much."]],

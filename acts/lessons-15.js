@@ -62,7 +62,7 @@ NAGAR.lesson(15,1,[
 NAGAR.scene(15,1,{
 talk:[
 ["n",`Evening in the site office. On the table lies an envelope without a name. Under it is a sheet from the laboratory: the steel has failed the test.`],
-["d",`Bhagavan, the man who left it was very friendly. He said that the steel is only a little too weak. He said that everyone does it. And he asked whether my salary is enough. He knows that it isn't. If I sign, nobody will know for twenty years.`],
+["d",`Bhagavān, the man who left it was very friendly. He said that the steel is only a little too weak. He said that everyone does it. And he asked whether my salary is enough. He knows that it isn't. If I sign, nobody will know for twenty years.`],
 ["v",`And then?`],
 ["d",`Then a balcony comes down. I've seen one. I've seen the shoe that was lying under it.`],
 ["v",`You've put the envelope on the table, where I can see it. So you already know what you want to do. What do you still want to ask?`]
@@ -140,7 +140,7 @@ availability`],
 NAGAR.scene(15,2,{
 talk:[
 ["n",`The office for building permits. Files are piled up to the ceiling. On the wall hangs a new poster: "Apply on your phone."`],
-["d",`Bhagavan, a woman out there has been waiting for fourteen months for permission to build a bathroom. They told her that her file was "somewhere". For 500 rupees it was found within an hour. Can a computer change that?`],
+["d",`Bhagavān, a woman out there has been waiting for fourteen months for permission to build a bathroom. They told her that her file was "somewhere". For 500 rupees it was found within an hour. Can a computer change that?`],
 ["v",`What exactly did she pay for?`],
 ["d",`For someone to look. Or rather, so that someone would stop not looking.`],
 ["v",`And why could he not look, for fourteen months?`],
@@ -181,7 +181,7 @@ NAGAR.lesson(15,3,[
 NAGAR.scene(15,3,{
 talk:[
 ["n",`The small reading room at the ghat. Newspapers lie in a pile, still folded, yellow at the edges.`],
-["d",`Bhagavan, two years ago there was money for drains, for towns just like ours. Nobody here knew about it. It was in the newspaper, on page seven. It's lying over there. I feel bad about it. But if I read everything, I won't get anything else done.`],
+["d",`Bhagavān, two years ago there was money for drains, for towns just like ours. Nobody here knew about it. It was in the newspaper, on page seven. It's lying over there. I feel bad about it. But if I read everything, I won't get anything else done.`],
 ["v",`You needn't read everything. When you go to the market, do you look at every onion?`],
 ["d",`No. I know what I need.`],
 ["v",`Read like that.`]
@@ -491,7 +491,7 @@ backward: y₁ = y₀ + h f(x₁, y₁)`],
 NAGAR.scene(15,4,{
 talk:[
 ["n",`The steps of the ghat, early. Deivyanshuu has written a slate full and wipes it with a sleeve.`],
-["d",`Bhagavan, I've gone through all my notes. The truss, the beam, the swinging tank, the flood, the canal. And I've noticed something. It's always the same five or six tricks. At school I learned them for the exam, and I never knew what they were for.`],
+["d",`Bhagavān, I've gone through all my notes. The truss, the beam, the swinging tank, the flood, the canal. And I've noticed something. It's always the same five or six tricks. At school I learned them for the exam, and I never knew what they were for.`],
 ["v",`Which ones have you found?`],
 ["d",`Many equations at once. Adding up small pieces. How something changes. Chance. And groping forward when I can't solve it.`],
 ["v",`That's nearly the whole book. Let's go through it. You tell me where you met each one.`]
@@ -550,7 +550,7 @@ NAGAR.lesson(15,5,[
 NAGAR.scene(15,5,{
 talk:[
 ["n",`The school hall, set up for the examination. Forty desks stand in rows. Deivyanshuu sits at one of them and looks at a watch.`],
-["d",`Bhagavan, I'm not afraid of beams any more. But of this: "A is the brother of B's mother." Or two pipes fill a tank and a third one empties it. I can do it, if I have time. But when the watch is ticking, I read the question and I understand nothing.`],
+["d",`Bhagavān, I'm not afraid of beams any more. But of this: "A is the brother of B's mother." Or two pipes fill a tank and a third one empties it. I can do it, if I have time. But when the watch is ticking, I read the question and I understand nothing.`],
 ["v",`What do you do first when you come to a broken bridge?`],
 ["d",`I stand still and look. I don't calculate anything.`],
 ["v",`And what do you do here?`],
@@ -727,7 +727,7 @@ remainder 3 with 7, 16, 28: LCM 112 → 115`],
 NAGAR.scene(15,6,{
 talk:[
 ["n",`Market day. The old clock over the grain stall is wrong again, and the dealer's calendar still shows last year.`],
-["d",`Bhagavan, I've written a trial exam. With the beams I was fast. With the dealers I wasn't.`],
+["d",`Bhagavān, I've written a trial exam. With the beams I was fast. With the dealers I wasn't.`],
 ["v",`With which dealers?`],
 ["d",`One sells rice at a loss and still earns something. One mixes milk with water. And one wants to know what day of the week it was in 1947.`],
 ["v",`Then we've come to the right place. They're all here this morning.`]
@@ -857,7 +857,7 @@ without work 150° → 10 000`],
 NAGAR.scene(15,7,{
 talk:[
 ["n",`The ferry landing. Two boats, one going up and one down, a crew unloading bricks, and a tank that's just being filled.`],
-["d",`Everything here moves at the same time, Bhagavan. In the exam I always lose track of who started when.`],
+["d",`Everything here moves at the same time, Bhagavān. In the exam I always lose track of who started when.`],
 ["v",`What do you do when two loads act on a beam?`],
 ["d",`I look at one after the other. Then I add them.`],
 ["v",`Good. More than that you won't need today.`]
@@ -964,7 +964,7 @@ three groups: all = A + B + C − (AB + BC + CA) + ABC + none`],
 NAGAR.scene(15,8,{
 talk:[
 ["n",`A wedding in the street behind the school. Sixty guests are to sit in rows, and nobody knows who belongs to whom.`],
-["d",`Bhagavan, they asked me to help with the seating, because I'm an engineer. There's an aunt who says, "That's the only son of my mother's mother." I've been thinking about it for ten minutes.`],
+["d",`Bhagavān, they asked me to help with the seating, because I'm an engineer. There's an aunt who says, "That's the only son of my mother's mother." I've been thinking about it for ten minutes.`],
 ["v",`In your head?`],
 ["d",`Yes.`],
 ["v",`And how do you do that with a truss?`]
@@ -1058,7 +1058,7 @@ Where ignorance is bliss, it is folly to be wise`],
 NAGAR.scene(15,9,{
 talk:[
 ["n",`The office of the town newspaper. Tomorrow's front page hangs on the wall. The editor has gone home, and Deivyanshuu is reading the proof about the new bridge.`],
-["d",`"The committee has took their seats." "The news are good." Bhagavan, that hurts, but I can't say why.`],
+["d",`"The committee has took their seats." "The news are good." Bhagavān, that hurts, but I can't say why.`],
 ["v",`Then you have an ear for it. That's the bigger half. For the smaller half there are rules.`],
 ["d",`In the exam I only have the options, and all four sound right.`],
 ["v",`That's why we look for the reason today.`]
@@ -1093,7 +1093,7 @@ above 450: stage 4`],
 ["h",`Box 3: who gets what`],
 ["v",`Now the big one. Read it as an engineer: which ministry, since when, for whom?`],
 ["t",`<table><caption>Programmes, sorted by ministry</caption><thead><tr><th>Name</th><th>What for</th><th>Ministry, since</th></tr></thead><tbody><tr><td>PM-KISAN</td><td>6000 rupees a year in three parts, for farming families. Prolonged to 2031</td><td>agriculture, Dec 2018</td></tr><tr><td>PMFBY</td><td>crop insurance, before and after the harvest</td><td>agriculture, 2016</td></tr><tr><td>PM-AASHA</td><td>minimum prices: buying, paying the difference, or a pilot with private buyers</td><td>agriculture, 2018</td></tr><tr><td>PM Dhan-Dhaanya</td><td>100 districts with low yields</td><td>agriculture, 2025</td></tr><tr><td>AgriSURE</td><td>750 crore for start-ups</td><td>agriculture, NABARD, 2024</td></tr><tr><td>Ayushman Bharat</td><td>health centres, and 5 lakh a year for each family in hospital. Since 2024 for everybody over 70</td><td>health, 2018</td></tr><tr><td>PM-JANMAN</td><td>75 very vulnerable tribes, 24 104 crore</td><td>tribal affairs, 15 Nov 2023</td></tr><tr><td>Dharti Aaba (DA-JUGA)</td><td>63 843 tribal villages</td><td>tribal affairs with 16 others, 2 Oct 2024</td></tr><tr><td>PM-SYM</td><td>pension of 3000 a month for unorganised workers</td><td>labour, 2019</td></tr><tr><td>MUDRA</td><td>loans without security, now up to 20 lakh</td><td>finance, 2015</td></tr><tr><td>Jan Dhan</td><td>an account for everybody, from zero</td><td>finance, 2014</td></tr><tr><td>Sukanya Samriddhi</td><td>saving for daughters</td><td>finance, 2015</td></tr><tr><td>PM Vishwakarma</td><td>tools, training and loans for 18 crafts</td><td>small industry, 17 Sep 2023</td></tr><tr><td>PM Internship</td><td>a year in one of the 500 largest firms</td><td>corporate affairs, 2024</td></tr><tr><td>PM Vidyalaxmi</td><td>student loans without security</td><td>education, 2024</td></tr><tr><td>ULLAS</td><td>reading for grown-ups. Ladakh was first, 11 states and territories by Nov 2026</td><td>education, 2022</td></tr><tr><td>ASMITA</td><td>22 000 textbooks in Indian languages</td><td>education, UGC, 2024</td></tr><tr><td>Palna</td><td>day nurseries, part of Mission Shakti</td><td>women and children, 2022</td></tr></tbody></table>`],
-["d",`I like that there's one for the crafts. It bears your name, Bhagavan.`],
+["d",`I like that there's one for the crafts. It bears your name, Bhagavān.`],
 ["v",`It's meant for the hands that do the work. Go on.`],
 ["t",`<table><caption>Programmes near to our work</caption><thead><tr><th>Name</th><th>What for</th><th>Ministry, since</th></tr></thead><tbody><tr><td>VB-G RAM G</td><td>125 days of work a year for each rural home. Took the place of MGNREGA (2005 law, 2006 start, 100 days)</td><td>rural development, 1 July 2026</td></tr><tr><td>Smart Cities</td><td>100 cities. Closed on 31 March 2025, 97 % of about 8060 projects done by 2026</td><td>housing, 2015</td></tr><tr><td>M-CADWM</td><td>pressure pipes from the canal to the field, 1600 crore</td><td>Jal Shakti, 2025</td></tr><tr><td>Atal Bhujal</td><td>villages look after their groundwater</td><td>Jal Shakti, World Bank, 2019</td></tr><tr><td>Bhu-Neer</td><td>permits for groundwater online, with QR code</td><td>Jal Shakti (CGWA), Sep 2024</td></tr><tr><td>PM Surya Ghar</td><td>solar roofs for ten million homes, 75 lakh reached in Dec 2026</td><td>renewable energy, 2024</td></tr><tr><td>PM-KUSUM</td><td>solar pumps</td><td>renewable energy, 2019</td></tr><tr><td>Green hydrogen</td><td>5 million tonnes a year, 19 744 crore</td><td>renewable energy, 2023</td></tr><tr><td>Critical minerals</td><td>lithium, cobalt, nickel, rare earths; 1200 explorations</td><td>mines, 2025</td></tr><tr><td>PM E-Drive</td><td>after FAME II. No money for private cars</td><td>heavy industries, 2024</td></tr><tr><td>UDAN</td><td>small airports, the state fills the gap in the income</td><td>civil aviation, 2016</td></tr><tr><td>BharatNet</td><td>fast internet for every village council</td><td>communications, 2011</td></tr><tr><td>Industrial corridors</td><td>new industrial towns, Delhi to Mumbai with Japan's help</td><td>commerce, 2007 on</td></tr><tr><td>Vadhvan port</td><td>Palghar, 20 m deep, partly on new land</td><td>shipping, 2024</td></tr><tr><td>Green credits, Ecomark</td><td>points for planted land, a label for clean goods</td><td>environment, Oct 2023</td></tr></tbody></table>`],
 ["v",`One thing is in every exam: who pays?`],
@@ -1139,7 +1139,7 @@ above 450: stage 4`],
 NAGAR.scene(15,10,{
 talk:[
 ["n",`The reading room at the ghat again. The pile of old newspapers is gone. On the table stand eight shoeboxes with labels, and in each are cards.`],
-["d",`Bhagavan, I've done it your way. One card for each thing, and the same questions on all of them. It took me the whole autumn.`],
+["d",`Bhagavān, I've done it your way. One card for each thing, and the same questions on all of them. It took me the whole autumn.`],
 ["v",`And how many cards have you got?`],
 ["d",`Over two hundred. The class talked about them in spring 2025. When I looked them up again, a fifth wasn't true any more.`],
 ["v",`Good that you looked. Take out the boxes, one after the other. But don't read them to me. Tell me about them.`],

@@ -82,7 +82,7 @@ sub:"Pure bending assumptions; flexure formula; neutral axis; section modulus; e
 builds:`<a href="#act1-q8">1.8 Moment of inertia</a>, <a href="#act5-q3">5.3 SFD and BMD</a>`,leads:`8.1 Working stress (transformed section), 8.2 Limit state, 9.5 Steel beams`,
 walk:{photo:"a5-beam-cracks",place:"The school classroom",sk:"lintelcrack",why:["corruption","poor engineering"],sees:"The classroom beam carries a second floor that was never in the drawing: an illegal addition. An upright crack has opened at mid-span, on the underside."},
 talk:[
-["d","Bhagavan, tomorrow we place the beam for the community kitchen: 6 metres, resting only on its two ends. All that weight is in the middle, with nothing holding it up there. How does it not just give up?"],
+["d","Bhagavān, tomorrow we place the beam for the community kitchen: 6 metres, resting only on its two ends. All that weight is in the middle, with nothing holding it up there. How does it not just give up?"],
 ["v","Pass me that Parle-G. Hold it at both ends and press the middle with your thumb. Which side cracks first?"],
 ["n","The biscuit snaps. The crack opens at the bottom edge; the top edge crumbles a little."],
 ["d","The bottom. Same as the classroom beam."],

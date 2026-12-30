@@ -70,7 +70,7 @@ power = friction × speed = μ V² A/t = 0.1 × 1.31² × 0.0157/0.0005 = 5.4 W`
 NAGAR.scene(10,1,{
 talk:[
 ["n",`Inside the temple, a damp band runs along the wall, as high as a child. Its upper edge is white with salt.`],
-["d",`Bhagavan, water always runs down. I've never seen it do anything else. But this wall is wet from the bottom, and a metre above the floor. What carries the water up?`],
+["d",`Bhagavān, water always runs down. I've never seen it do anything else. But this wall is wet from the bottom, and a metre above the floor. What carries the water up?`],
 ["v",`The water itself. A brick is full of fine tubes, finer than a hair. In such a tube, water climbs.`],
 ["d",`Then it isn't enough to know that water is heavy and flows down. It has other properties that I know nothing about.`],
 ["v",`That's why this act begins with them. You have to know what water is like before you can lead it anywhere.`]
@@ -178,7 +178,7 @@ spilled: half of π × 0.075² × 0.322 = 2.8 litres`],
 NAGAR.scene(10,2,{
 talk:[
 ["n",`The wheel above the sluice gate doesn't turn. Deivyanshuu looks down through the clear water and sees the steel plate bent at its lower edge.`],
-["d",`Bhagavan, the gate worked for years. Then they raised the bank of the tank by one metre. Only one metre. How much difference can that make?`],
+["d",`Bhagavān, the gate worked for years. Then they raised the bank of the tank by one metre. Only one metre. How much difference can that make?`],
 ["v",`More than they thought. The gate is the same, but every point of it is now a metre deeper.`],
 ["d",`And the deeper, the more the water presses. That's why it's bent at the bottom and not at the top.`],
 ["v",`Good. Now let's find out how large the push was before and after. You'll want to know where it acts too, because the spindle has to pull it up against that.`]
@@ -249,7 +249,7 @@ v = −∂φ/∂y = ∂ψ/∂x`],
 NAGAR.scene(10,3,{
 talk:[
 ["n",`From the old bridge, Deivyanshuu drops a leaf into the river. It floats towards the pier, curves around it, spins and disappears in a whirl.`],
-["d",`Bhagavan, the water in front of the pier seems to go down. And behind it, it goes round in circles. How can anyone calculate something so wild?`],
+["d",`Bhagavān, the water in front of the pier seems to go down. And behind it, it goes round in circles. How can anyone calculate something so wild?`],
 ["v",`Not by following each drop. First describe what you see: where the water goes and how fast. Don't ask for the forces yet.`],
 ["d",`But every leaf takes a different way. Where do I begin?`],
 ["v",`By not following the leaf. Stay where you are.`]
@@ -362,7 +362,7 @@ F = 2 × 14.7 × 0.383 = 11.3 kN`],
 NAGAR.scene(10,4,{
 talk:[
 ["n",`On the upper lanes, Deivyanshuu opens a tap. It hisses and sucks in air.`],
-["d",`Bhagavan, I've just been to the tank on the hill. It's full, and it stands higher than this tap. So the water should come by itself. Why does it come in the morning at five and not at eight?`],
+["d",`Bhagavān, I've just been to the tank on the hill. It's full, and it stands higher than this tap. So the water should come by itself. Why does it come in the morning at five and not at eight?`],
 ["v",`At five, everyone is asleep. At eight, the whole town is drawing water. What changes in the pipe?`],
 ["d",`It flows faster. But the tank is still as high as before.`],
 ["v",`Then something must be lost on the way. Let's follow one litre from the tank to the tap and keep an account of its energy.`]
@@ -436,7 +436,7 @@ time: length scale/√(depth scale)`],
 NAGAR.scene(10,5,{
 talk:[
 ["n",`On the ghat stands a long tray of sand. Deivyanshuu has shaped the bend of the river in it and pours water from a jug.`],
-["d",`Bhagavan, the town built its flood wall without trying it first, and the river went around it. I'd like to try the new one here, in the tray. But can I trust it? The river is a hundred times larger. Maybe water in a tray behaves quite differently.`],
+["d",`Bhagavān, the town built its flood wall without trying it first, and the river went around it. I'd like to try the new one here, in the tray. But can I trust it? The river is a hundred times larger. Maybe water in a tray behaves quite differently.`],
 ["v",`That's the right doubt. In some ways it does. But if you know which forces are important, you can choose the speed in the tray so that it tells you the truth.`],
 ["d",`So it isn't enough to make everything smaller by the same factor.`],
 ["v",`No. That's only the beginning.`]
@@ -465,6 +465,7 @@ NAGAR.lesson(10,6,[
 ["b",`time there and back: 2 L/c = 2 × 2400/1200 = 4 s`],
 ["v",`So anything faster than 4 seconds is as bad as at once. Take ten times as long, and it's harmless.`],
 ["b",`closed slowly in the time T: Δp = ρ L V/T = 1000 × 2400 × 1.5/40 = 90 000 N/m², 9 m of water`],
+["v",`This is the average while the valve closes. The wave swings to both sides of it, so the peak can be twice as high, about 18 m. Beside 183 m that's still harmless.`],
 ["v",`Between the two, up to about 1.5 times the 4 seconds, my class takes ρ c V × 4/T. And the wall of the pipe must bear the normal pressure and the blow together: t = p D/(2 × allowed stress).`],
 ["s",`wave`,`The wave in our pipe, 2400 m long, slowed down. Friction is left out.`],
 ["y",`epkbpCwp_bU`,`Water hammer and a surge tank on a test bench (2 minutes).`],
@@ -512,9 +513,9 @@ Q = 0.103 m³/s`],
 ["t",`<table><caption>Smooth or rough? (J. Nikuradse)</caption><thead><tr><th>k/δ′</th><th>Wall</th><th>f</th></tr></thead><tbody><tr><td>below 0.25</td><td>smooth</td><td>0.316/Re^0.25, up to Re = 100 000</td></tr><tr><td>0.25 to 6</td><td>in between</td><td>from Moody's chart</td></tr><tr><td>above 6</td><td>rough</td><td>1/√f = 2 log(R/k) + 1.74, Re doesn't matter</td></tr></tbody></table>`],
 ["v",`And pipes get rougher with the years. The bumps grow evenly: k = k₀ + α t. From class: 300 mm, f was 0.020 when new and 0.025 after 10 years. After 25 years?`],
 ["b",`1/√f = 2 log(R/k) + 1.74, R = 150 mm
-new: 1/√0.020 = 7.07, so R/k = 463, k = 0.32 mm
-after 10 years: 1/√0.025 = 6.32, so R/k = 196, k = 0.77 mm
-α = (0.77 − 0.32)/10 = 0.044 mm a year
+new: 1/√0.020 = 7.07, so R/k = 463, k = 0.324 mm
+after 10 years: 1/√0.025 = 6.32, so R/k = 196, k = 0.765 mm
+α = (0.765 − 0.324)/10 = 0.044 mm a year
 after 25: k = 1.43 mm, R/k = 105, f = 0.030`],
 ["v",`On the board R/k itself was taken as a straight line, which gives 0.035. But it's k that grows evenly.`],
 ["d",`So an old pipe with rust on the inside loses more, though it has the same diameter on paper.`],
@@ -547,13 +548,14 @@ loss = (V₁ − V₂)²/2g = 5.97²/19.62 = 1.8 m`],
 ["b",`from class: tank 1 at 135 m, 1.5 m³/s through 1000 mm, 3000 m, f = 0.015
 h_f = 0.015 × 3000 × 1.5²/(12.1 × 1⁵) = 8.4 m
 H_J = 135 − 8.4 = 126.6 m`],
-["b",`tank 2 at 120 m, lower than J, so water runs into it: 0.42 m³/s
+["b",`tank 2 at 120 m, lower than J, so water runs into it, through 500 mm, 600 m, f = 0.024
+h_f = 126.6 − 120 = 6.6 m = 0.024 × 600 Q²/(12.1 × 0.5⁵), so Q = 0.42 m³/s
 for tank 3: 1.5 − 0.42 = 1.08 m³/s`]
 ]);
 NAGAR.scene(10,6,{
 talk:[
 ["n",`The rising main lies open along a metre of its length. Brown water drips from the split.`],
-["d",`Bhagavan, the gauge in the pump house never showed more than 40 m. This pipe was tested for 60. The night watchman says that there was a power cut, and they closed the valve as quickly as they could. They did it to protect the pump. How could that burst the pipe?`],
+["d",`Bhagavān, the gauge in the pump house never showed more than 40 m. This pipe was tested for 60. The night watchman says that there was a power cut, and they closed the valve as quickly as they could. They did it to protect the pump. How could that burst the pipe?`],
 ["v",`Think about what was in the pipe. 2400 m of water, all of it moving.`],
 ["d",`That's hundreds of tonnes! And they stopped it in one or two seconds.`],
 ["v",`Like a goods train that hits a wall. It had nowhere to go but outward.`]
@@ -638,7 +640,7 @@ up 10 + 21.2 = 31.2 N, so C_L = 31.2/42.6 = 0.73`],
 NAGAR.scene(10,7,{
 talk:[
 ["n",`At the ferry point, the motorboat creeps upstream. The engine roars, and black smoke hangs above the water.`],
-["d",`Bhagavan, on the lake this boat is fast. The engine turns just as quickly here. And the water in front of it isn't a wall. It lets the boat through. So what is holding it back?`],
+["d",`Bhagavān, on the lake this boat is fast. The engine turns just as quickly here. And the water in front of it isn't a wall. It lets the boat through. So what is holding it back?`],
 ["v",`The water beside it. Put your hand flat into the stream, along the flow. Nothing stands in front of it, and still you feel a pull.`],
 ["d",`Yes, along the whole of my hand. As if the water were sticking to it.`],
 ["v",`It is. The layer that touches your hand doesn't move at all. Let's start from there.`]
@@ -760,7 +762,7 @@ push = ½ γ (y₁² − y₂²) − ρ q (V₂ − V₁)
 NAGAR.scene(10,8,{
 talk:[
 ["n",`The canal is full to the brim. At one place the water runs over the bank into a field.`],
-["d",`Bhagavan, the gate at the head is open as far as always. They measure the same 7 m³/s as ten years ago. And ten years ago there was a metre of dry bank. Where does the extra water come from?`],
+["d",`Bhagavān, the gate at the head is open as far as always. They measure the same 7 m³/s as ten years ago. And ten years ago there was a metre of dry bank. Where does the extra water come from?`],
 ["v",`There's no extra water. It's the same amount. But look at the bottom.`],
 ["d",`There's mud and long weeds. So the water can't run as fast any more?`],
 ["v",`And if it's slower, but the same amount has to pass, what must it do?`],
@@ -837,7 +839,7 @@ M3: after a gate with a small opening`],
 NAGAR.scene(10,9,{
 talk:[
 ["n",`A kilometre above the weir, the fields are under water. Seedlings stand in a shallow lake.`],
-["d",`Bhagavan, the weir was raised by one metre last year, to store more water. But it's a whole kilometre away! I thought that raised water would be high at the weir and back to normal after a hundred metres or so.`],
+["d",`Bhagavān, the weir was raised by one metre last year, to store more water. But it's a whole kilometre away! I thought that raised water would be high at the weir and back to normal after a hundred metres or so.`],
 ["v",`Everyone thought so. Nobody calculated it, and nobody told the farmers here.`],
 ["d",`How far does it really reach?`],
 ["v",`Much farther than you'd believe. The river is nearly flat, and the water surface even more so.`]
@@ -869,7 +871,7 @@ the same formula works backward with y₂ and Fr₂`],
 ["v",`And that's beyond the concrete, on bare sand. Now think of a big flood. q is larger, so y₂ gets larger. The river rises as well, but not necessarily by the same amount.`],
 ["g",FIG.tail,`Jump height curve and tailwater rating curve. The depth that the jump needs, and the depth that the river has, at different flows. This is an example.`],
 ["v",`The first is called the jump height curve, JHC, and the second the tailwater rating curve, TWRC. The flow q runs sideways and the depth upwards. Which one lies higher decides what you have to build.`],
-["d",`So for small floods it fits and for large ones it doesn't. And nobody noticed, because they only checked one flood.`],
+["d",`So it fits at one flow only, where the curves cross, at 5 m³/s on each metre. In smaller floods the river is too low, in larger ones it's too high. And nobody noticed, because they only checked one flood.`],
 ["v",`That's the lesson. Check the whole range.`],
 ["h",`How can I hold the jump?`],
 ["v",`There are several ways. Make the basin deeper, so that there's more water above it. Put a sill at its end. Or place rows of concrete blocks in it that stop the water. A basin like this is called a stilling basin. It should be about 6 times y₂ long.`],
@@ -897,7 +899,7 @@ y₂ = 0.20 × [√(1 + 8 × 7.57²) − 1] = 4.08 m`],
 NAGAR.scene(10,10,{
 talk:[
 ["n",`Below the weir, the water shoots down and suddenly rises in a wall of foam. Behind it, where the concrete used to end, there is a deep hole.`],
-["d",`Bhagavan, the water comes down fast and smooth, and then it jumps up all by itself. I can see no stone and no step there. What makes it jump?`],
+["d",`Bhagavān, the water comes down fast and smooth, and then it jumps up all by itself. I can see no stone and no step there. What makes it jump?`],
 ["v",`It comes down shallow and very fast. Below, the river is deep and slow. Somewhere the two have to meet, and there's no gentle way from one to the other.`],
 ["d",`Because shooting water doesn't hear anything from below. So it runs on until it hits the slow water.`],
 ["v",`Very well put. And in that foam, a great deal of energy is destroyed. We want that. But we want it on the concrete, and not behind it.`]
@@ -1016,7 +1018,7 @@ P_m = 22 kW`],
 NAGAR.scene(10,11,{
 talk:[
 ["n",`The little water wheel of the mill stands still. Some of its cups are worn thin, and two are missing.`],
-["d",`Bhagavan, the miller wanted more flour in a dry year. So they put in a larger nozzle. More water, more power, it seemed obvious. But the wheel gave less, and then it broke. What was wrong with the idea?`],
+["d",`Bhagavān, the miller wanted more flour in a dry year. So they put in a larger nozzle. More water, more power, it seemed obvious. But the wheel gave less, and then it broke. What was wrong with the idea?`],
 ["v",`The power is in the water, but the wheel has to catch it. Let me ask you something. If the cups stood still, how much power would you get?`],
 ["d",`None. Nothing moves.`],
 ["v",`And if they ran as fast as the water?`],
@@ -1102,7 +1104,7 @@ real 7.36: slip = 1 − 7.36/7.85 = 6.3 %`],
 NAGAR.scene(10,12,{
 talk:[
 ["n",`In the pump house, the wheel of the pump lies on the floor. Near its centre, the metal is full of holes, like a sponge.`],
-["d",`Bhagavan, this looks as if acid had eaten it. But it has only ever touched river water. And the holes are only near the middle, not at the rim. What did this?`],
+["d",`Bhagavān, this looks as if acid had eaten it. But it has only ever touched river water. And the holes are only near the middle, not at the rim. What did this?`],
 ["v",`Bubbles. Tiny ones, millions of them. Do you remember what happens to water when the pressure gets very low?`],
 ["d",`It boils, even when it's cold. So at the middle of this wheel, the pressure was that low?`],
 ["v",`Yes. And when the bubbles were carried further out, where the pressure is high, they collapsed. Each one hits the metal like a tiny hammer.`]
@@ -1148,7 +1150,8 @@ missing in the evening: (10 − 8.34) × 6 = 10 MWh`],
 ["h",`What parts does such a plant have?`],
 ["v",`A small dam. A grating that holds back branches. A channel or a tunnel to the edge of the slope. There a small tank, so that the water can swing when the turbine closes. Then the steep steel pipe, the penstock, down to the power house. And at the end, a channel back to the stream.`],
 ["g",FIG.plant1013,`The way of the water through a plant with a great height.`],
-["t",`<table><caption>Plants by height</caption><thead><tr><th>Height</th><th>Name</th><th>Usual turbine</th></tr></thead><tbody><tr><td>up to about 15 to 60 m</td><td>low head, often in the river</td><td>Kaplan, propeller</td></tr><tr><td>60 to 400 m</td><td>medium head</td><td>Francis</td></tr><tr><td>above 400 m</td><td>high head</td><td>Pelton</td></tr></tbody></table>`],
+["t",`<table><caption>Plants by height</caption><thead><tr><th>Height</th><th>Name</th><th>Usual turbine</th></tr></thead><tbody><tr><td>up to about 60 m</td><td>low head, often in the river</td><td>Kaplan, propeller</td></tr><tr><td>60 to 300 m</td><td>medium head</td><td>Francis</td></tr><tr><td>above 300 m</td><td>high head</td><td>Pelton</td></tr></tbody></table>`],
+["v",`The borders aren't sharp. Between 200 and 400 m, for example, you find both Francis and Pelton turbines.`],
 ["t",`<table><caption>Plants by water</caption><thead><tr><th>Kind</th><th>Meaning</th></tr></thead><tbody><tr><td>Run-of-river</td><td>takes what comes</td></tr><tr><td>With pondage</td><td>a small pond for the day or the week</td></tr><tr><td>Storage</td><td>a large lake for the dry season</td></tr><tr><td>Pumped storage</td><td>two ponds</td></tr></tbody></table>`],
 ["t",`<table><caption>Good and bad</caption><thead><tr><th>For</th><th>Against</th></tr></thead><tbody><tr><td>no fuel, no smoke</td><td>costly to build</td></tr><tr><td>starts in minutes, follows the need</td><td>depends on the rain</td></tr><tr><td>also helps with floods and irrigation</td><td>land and villages go under water</td></tr><tr><td>cheap to run, lasts long</td><td>a broken dam is a catastrophe</td></tr></tbody></table>`],
 ["p",`g-penstock`,`Penstocks above a power station.`],
@@ -1164,7 +1167,7 @@ missing in the evening: (10 − 8.34) × 6 = 10 MWh`],
 NAGAR.scene(10,13,{
 talk:[
 ["n",`Above the mill lies a small pond, full of mud. From it a rusty pipe runs down the slope to a power house that has been dark for years.`],
-["d",`Bhagavan, an old sign says that this plant made light for the whole town. I've seen the stream in August, and I can believe it. But I've also seen it in May. How did they think it would work all year?`],
+["d",`Bhagavān, an old sign says that this plant made light for the whole town. I've seen the stream in August, and I can believe it. But I've also seen it in May. How did they think it would work all year?`],
 ["v",`They didn't think about May. They measured the stream in the monsoon and built the turbines for that.`],
 ["d",`Then what should I measure? The flow is different every day. If I take the average, it's too much for half of the year.`],
 ["v",`Don't look for one number. Look at all the days together.`]

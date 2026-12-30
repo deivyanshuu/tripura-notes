@@ -283,7 +283,7 @@ t = (0.25 + 1.18) × 750/(2 × 140) = 3.8 mm`],
 NAGAR.scene(12,1,{
 talk:[
 ["n",`In the colony, forty pots stand in a line by a dry tap. A tanker has just arrived, and people are running towards it.`],
-["d",`Bhagavan, the reason for this dry tap is easy to see. The works were built in 1991 for 30 000 people, and 62 000 live here now. So we need larger ones. But how large? If I build for 62 000, the same thing happens again in a few years. If I build for 200 000, the town pays for pipes and tanks that it may never need.`],
+["d",`Bhagavān, the reason for this dry tap is easy to see. The works were built in 1991 for 30 000 people, and 62 000 live here now. So we need larger ones. But how large? If I build for 62 000, the same thing happens again in a few years. If I build for 200 000, the town pays for pipes and tanks that it may never need.`],
 ["v",`How did they decide it in 1991?`],
 ["d",`In the old plans it's a single line: 30 000 people times 135 litres, so about 4 million litres a day. It doesn't say for which year that is. And there's nothing about the summer, about leaks or about fire.`],
 ["v",`Then you've already found what was missing. Today we'll do that calculation properly, from the number of people to the pump at the river.`]
@@ -480,7 +480,7 @@ temporary hardness = 3.00 × 50 = 150 mg/L`],
 NAGAR.scene(12,2,{
 talk:[
 ["n",`Behind the market is a well with a low wall. Four metres from it, a cracked concrete lid covers the pit of a toilet.`],
-["d",`Bhagavan, I've drawn a glass from this well. It's clear and it doesn't smell. People say that it tastes better than tap water. But last month half of this lane had cholera, and the doctor thinks that the well is to blame. How can I find out?`],
+["d",`Bhagavān, I've drawn a glass from this well. It's clear and it doesn't smell. People say that it tastes better than tap water. But last month half of this lane had cholera, and the doctor thinks that the well is to blame. How can I find out?`],
 ["v",`Take a sample and test it. A glass of this water can contain a million bacteria, and it would still look clear.`],
 ["d",`The laboratory has sent me a list of 40 possible tests. Which ones do I need, and what do the results mean?`],
 ["v",`We'll go through them in three groups: what you can see and smell, what is dissolved, and what is alive. Then you can judge this well yourself.`]
@@ -797,7 +797,7 @@ filtered: 15 × 23.5 × 40 = 14 100 m³`],
 NAGAR.scene(12,3,{
 talk:[
 ["n",`In the old treatment plant, brown water flows over the edge of the settling tank, as brown as it came in. The sand in the filters is hard and cracked.`],
-["d",`Bhagavan, I've found two faults. The plant was built for 4 million litres a day, and since they added a second pump, 8 million go through it. And nobody has washed the filters for years. What I can't judge is which fault does the damage. If I turn off the second pump tomorrow, will the water be clean? Or do we need a new plant?`],
+["d",`Bhagavān, I've found two faults. The plant was built for 4 million litres a day, and since they added a second pump, 8 million go through it. And nobody has washed the filters for years. What I can't judge is which fault does the damage. If I turn off the second pump tomorrow, will the water be clean? Or do we need a new plant?`],
 ["v",`To answer that, you must know what each tank can do, and what happens in it when twice as much water comes.`],
 ["d",`So I need to know how large each tank should be for a given flow, and what gets through when it's too small.`],
 ["v",`Yes. We'll go through the plant tank by tank, and size a new one on the way. At the end you can decide about the second pump yourself.`]
@@ -925,7 +925,7 @@ surplus at 5 o'clock = 5 × 1200 − 2.4 × 1200 = 3120 m³`],
 NAGAR.scene(12,4,{
 talk:[
 ["n",`At dawn the lane wakes up all at once. Buckets, drums and bottles stand under every tap. In an hour the water will stop.`],
-["d",`Bhagavan, the old works sends 8 million litres into the town every day. For 62 000 people that's almost 130 litres each. So why does this lane get water for only one hour, and why do the houses at the end get nothing at all?`],
+["d",`Bhagavān, the old works sends 8 million litres into the town every day. For 62 000 people that's almost 130 litres each. So why does this lane get water for only one hour, and why do the houses at the end get nothing at all?`],
 ["v",`Did anybody ever measure how much of the 8 million arrives?`],
 ["d",`No. There are no meters. They only know what leaves the works.`],
 ["v",`Then we'll start there. After that, you design the new network, from the reservoir down to the tap.`]
@@ -1070,7 +1070,7 @@ NAGAR.lesson(12,5,[
 NAGAR.scene(12,5,{
 talk:[
 ["n",`Evening on the main road. The lid of a manhole lifts a little and drops again. Grey water spreads over the street.`],
-["d",`Bhagavan, the shopkeepers know the time by it. It happens every evening at seven. At noon there's nothing. If the pipe were blocked, it would overflow all day.`],
+["d",`Bhagavān, the shopkeepers know the time by it. It happens every evening at seven. At noon there's nothing. If the pipe were blocked, it would overflow all day.`],
 ["v",`It isn't blocked completely. Lift the lid at noon and measure how deep the water is, and what lies below it.`],
 ["d",`I did. The pipe is 45 cm wide. The lower half is full of sand, and the water runs over it.`],
 ["v",`So the pipe has lost half of its space. Now you need two numbers: how much sewage comes at seven, and how much this pipe can still carry. And then you have to explain where the sand comes from.`]
@@ -1194,7 +1194,7 @@ today: 71 L × 0.80 = 57 L of sewage per person: 40 g/57 L = 700 mg/L`],
 NAGAR.scene(12,6,{
 talk:[
 ["n",`The big drain reaches the river. Its water is black. Bubbles rise from the mud, and there's a smell of rotten eggs.`],
-["d",`Bhagavan, near the houses the sewage is grey and smells of soap. Here it's black and smells of eggs. It's the same water, only a few hours later. What has happened on the way?`],
+["d",`Bhagavān, near the houses the sewage is grey and smells of soap. Here it's black and smells of eggs. It's the same water, only a few hours later. What has happened on the way?`],
 ["v",`Bacteria have eaten from it. For that they need oxygen, just as you do. When the oxygen in the water was used up, other bacteria took over that live without it.`],
 ["d",`So I should know how much there is to eat in the water. Then I'd know how much oxygen it will take from the river.`],
 ["v",`That's the most important number of sewage. Let's measure it.`]
@@ -1457,7 +1457,7 @@ digester = [V₁ − ⅔ (V₁ − V₂)] × t = [73 − ⅔ × 46.5] × 30 = 12
 NAGAR.scene(12,7,{
 talk:[
 ["n",`Far below the town, something glitters on the bank of the river. It's dead fish, thousands of them.`],
-["d",`Bhagavan, the water needs almost three days to get here from the drain. Yesterday, just below the drain, I saw fish swimming. Here the river already looks clean again, and they're all dead. I'd have expected it the other way round.`],
+["d",`Bhagavān, the water needs almost three days to get here from the drain. Yesterday, just below the drain, I saw fish swimming. Here the river already looks clean again, and they're all dead. I'd have expected it the other way round.`],
 ["v",`That would be right if someone had poured in poison. But these fish had no oxygen.`],
 ["d",`Why is there less oxygen here than right beside the drain?`],
 ["v",`Because the bacteria need time to eat. The sewage brought food for many days, and they use up the oxygen while the water flows on. Let's first calculate what happened in the river, and then build a plant where the bacteria do their work before the water gets there.`]
@@ -1577,7 +1577,7 @@ NAGAR.lesson(12,8,[
 NAGAR.scene(12,8,{
 talk:[
 ["n",`Behind the dyeing works, a pipe sticks out of the wall. The water that runs from it is bright blue, and it steams.`],
-["d",`Bhagavan, they have their own treatment plant, and it's switched off. A worker told me: "It all flows to the town's plant anyway. Let them clean it." Is he right?`],
+["d",`Bhagavān, they have their own treatment plant, and it's switched off. A worker told me: "It all flows to the town's plant anyway. Let them clean it." Is he right?`],
 ["v",`What does the town's plant clean with?`],
 ["d",`With bacteria. And they eat only what they can digest. I don't think they can eat blue dye.`],
 ["v",`Most of it they can't. And if the water is hot and very alkaline, it can even kill them. Then the sewage of the whole town isn't cleaned any more, because of one pipe.`],
@@ -1735,7 +1735,7 @@ q = 10⁻⁹ × 1.33 × 86 400 s × 17 000 m² = 1.95 m³ a day`],
 NAGAR.scene(12,9,{
 talk:[
 ["n",`At the edge of the town there's a hill of rubbish, as high as a house. It smokes in many places. A dog digs in the bags.`],
-["d",`Bhagavan, nobody sets it on fire. I asked the people who live beside it. Why does it burn anyway?`],
+["d",`Bhagavān, nobody sets it on fire. I asked the people who live beside it. Why does it burn anyway?`],
 ["v",`Dig a little into it. What do you find?`],
 ["d",`It's warm and wet inside, and it stinks. There's old food, and plastic everywhere.`],
 ["v",`Inside the hill, there's no air. Bacteria break down the food there and make methane, as in the digester. It rises through the hill. A cigarette end or hot ash from a stove is enough, and then paper and plastic burn with it.`],
@@ -1922,7 +1922,7 @@ average 2762/4 = 690.5, L_avg = 20 log 690.5 = 56.8 dB`],
 NAGAR.scene(12,10,{
 talk:[
 ["n",`It's a winter morning, half past six. The smoke of the brick kilns lies over the roofs like a flat grey blanket. Children cough on the way to school.`],
-["d",`Bhagavan, yesterday at noon I was standing here too. The same kilns were burning the same coal, and the sky was clear. So the amount of smoke can't be the reason. It must be the air. But I'd expect the opposite: smoke is warm, and in cold air it should rise even better.`],
+["d",`Bhagavān, yesterday at noon I was standing here too. The same kilns were burning the same coal, and the sky was clear. So the amount of smoke can't be the reason. It must be the air. But I'd expect the opposite: smoke is warm, and in cold air it should rise even better.`],
 ["v",`It does rise at first. Look at how far it gets.`],
 ["d",`Up to about twice the height of the chimneys. Then it stops and spreads to the side, as if there were a lid. What holds it down?`],
 ["v",`The air above it. So you have to know how warm the air is at each height, and that's different in the morning and at noon.`]
@@ -2019,7 +2019,7 @@ with 2 °C more: 1.07² = 1.14, so 14 % more rain in the worst hour`],
 NAGAR.scene(12,11,{
 talk:[
 ["n",`You climb up to the bare hills above the town. The ground is cracked, and gullies run down the slope. Below, the small lake beside the old temple is as green as paint.`],
-["d",`Bhagavan, an old shepherd told me that there was forest up here, that the springs ran all summer, and that the lake was clear. The springs I can explain: without trees, the rain runs off and doesn't sink in. But why did the lake turn green? Is that a second problem, or does it come from the same one?`],
+["d",`Bhagavān, an old shepherd told me that there was forest up here, that the springs ran all summer, and that the lake was clear. The springs I can explain: without trees, the rain runs off and doesn't sink in. But why did the lake turn green? Is that a second problem, or does it come from the same one?`],
 ["v",`What flows into the lake?`],
 ["d",`Soil from this slope, when it rains. And the drains of the houses beside the temple. But soil is brown, and so is sewage.`],
 ["v",`And still the two together make it green. You've learned about the parts one by one: water, soil, sewage, air. Today let's look at how they're connected.`]
@@ -2092,7 +2092,7 @@ NAGAR.lesson(12,12,[
 NAGAR.scene(12,12,{
 talk:[
 ["n",`The mangrove belt behind the harbour. Roots stand in the mud like fingers. Next to them, stakes with red ribbons mark a road.`],
-["d",`Bhagavan, they want to fill this up for a truck park. They say it's only mud and mosquitoes. The fishermen of the town live from this place. I'd like to say no, but I need reasons, not feelings.`],
+["d",`Bhagavān, they want to fill this up for a truck park. They say it's only mud and mosquitoes. The fishermen of the town live from this place. I'd like to say no, but I need reasons, not feelings.`],
 ["v",`What happened behind these trees in the last cyclone?`],
 ["d",`Nothing. The village on the left, where they'd cut them, lost forty houses.`],
 ["v",`That's one reason. Let's look for the others, and for who has promised what. Then write your letter.`]

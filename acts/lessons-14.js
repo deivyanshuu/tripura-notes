@@ -47,7 +47,7 @@ NAGAR.lesson(14,1,[
 NAGAR.scene(14,1,{
 talk:[
 ["n",`The site of the new community hall. Cement bags lie in the rain at the gate. A heap of sand blocks the only way in.`],
-["d",`Bhagavan, I counted everything. The cement is there, the steel, the sand, the bricks, twelve workers and a mixer. Nothing is missing. And nobody has laid a brick for three days. How can that be?`],
+["d",`Bhagavān, I counted everything. The cement is there, the steel, the sand, the bricks, twelve workers and a mixer. Nothing is missing. And nobody has laid a brick for three days. How can that be?`],
 ["v",`Follow one bag of cement. Where is it, and where does it have to go?`],
 ["d",`It's at the gate. The mixer is at the other end. In between there's the sand, and a trench that's half full of earth. So somebody would have to carry every bag over the heap and across the trench.`],
 ["v",`Then something is missing after all. Nobody thought about it before the first lorry came.`]
@@ -109,7 +109,9 @@ independent = E_j − L_i − t, at least 0`],
 ["v",`Then ask for three numbers. How long if everything goes well? How long normally? How long if everything goes wrong?`],
 ["b",`expected = (best + 4 × normal + worst)/6
 spread σ = (worst − best)/6`],
-["v",`Add up the expected times on the critical path. The spreads you must square first, then add, and then take the root. For this hall that gives 18 weeks and 1.2.`],
+["v",`Add up the expected times on the critical path. The spreads you must square first, then add, and then take the root. For the hall, in weeks: A 2-4-6, B 4-6-8, D 3-5-7, F 2-3-4.`],
+["b",`expected: 4 + 6 + 5 + 3 = 18 weeks
+σ = √[(4/6)² + (4/6)² + (4/6)² + (2/6)²] = √1.444 = 1.2 weeks`],
 ["t",`<table><caption>Two methods</caption><thead><tr><th>PERT</th><th>CPM</th></tr></thead><tbody><tr><td>three times for each piece</td><td>one time</td></tr><tr><td>something new, research</td><td>ordinary building work</td></tr><tr><td>asks for the moments</td><td>asks for the pieces of work</td></tr><tr><td>only time counts</td><td>time and cost</td></tr></tbody></table>`],
 ["v",`The time of one piece isn't spread evenly around the middle. It has a long tail on one side, and that's called a beta curve. But the sum of many pieces is a bell curve. Within one σ to both sides lie 68 % of all cases, within two 95 %, within three 99.7 %.`],
 ["b",`from class: S 3, T 8-14-17, Q 4-8-9, R 4-5-9
@@ -134,7 +136,7 @@ done in 32 days: z = (promised − expected)/σ = (32 − 29.5)/1.91 = 1.31, and
 NAGAR.scene(14,2,{
 talk:[
 ["n",`The walls of the hall stand without a roof. A painter's ladder leans against the bare bricks.`],
-["d",`Bhagavan, the painters were here twice. The first time the walls weren't plastered, the second time there was no roof, and the rain washed everything off. The roofers waited for the columns, and the columns waited for steel. Everyone worked hard, and everyone waited.`],
+["d",`Bhagavān, the painters were here twice. The first time the walls weren't plastered, the second time there was no roof, and the rain washed everything off. The roofers waited for the columns, and the columns waited for steel. Everyone worked hard, and everyone waited.`],
 ["v",`What would have happened if the painters had come a month later?`],
 ["d",`Nothing. Nobody was waiting for them.`],
 ["v",`And if the steel had come a month later?`],
@@ -194,7 +196,7 @@ C 6 days faster: 14 days
 NAGAR.scene(14,3,{
 talk:[
 ["n",`Clouds are building up over the hills. Beside the hall, a string marks where its side wing will stand.`],
-["d",`Bhagavan, for the side wing we have a plan from the first day. It's built just like the hall, so it takes eighteen weeks. But in sixteen the monsoon will be here. The contractor says that he'll do it, if everyone works overtime from today. It sounds reasonable, but the money wouldn't last for half of it. Do I have to choose between wet walls and an empty purse?`],
+["d",`Bhagavān, for the side wing we have a plan from the first day. It's built just like the hall, so it takes eighteen weeks. But in sixteen the monsoon will be here. The contractor says that he'll do it, if everyone works overtime from today. It sounds reasonable, but the money wouldn't last for half of it. Do I have to choose between wet walls and an empty purse?`],
 ["v",`Everyone, he says. Also those who lay the pipes?`],
 ["d",`They have six weeks to spare! If they work at night, the hall won't be finished one hour sooner.`],
 ["v",`But he'd be paid for it. So let's find out which overtime is worth its money.`]
@@ -269,7 +271,7 @@ in all 69 s`],
 NAGAR.scene(14,4,{
 talk:[
 ["n",`Two yellow excavators stand on the link road, their arms in the air, their engines running. Far away, a single lorry crawls towards the dump.`],
-["d",`Bhagavan, each of these excavators costs 2500 rupees an hour, and I've been sitting here for an hour. They worked for maybe five minutes. The drivers say that it isn't their fault. They're waiting for the lorry.`],
+["d",`Bhagavān, each of these excavators costs 2500 rupees an hour, and I've been sitting here for an hour. They worked for maybe five minutes. The drivers say that it isn't their fault. They're waiting for the lorry.`],
 ["v",`And what does the driver of the lorry say?`],
 ["d",`That he's driving as fast as he can.`],
 ["v",`So everybody is doing their job. Who isn't?`],
@@ -300,6 +302,7 @@ cement = 2.24/7 = 0.32 m³ × 1440 kg/m³ = 461 kg, so 9.2 bags of 50 kg`],
 ["s",`bendbar`,`A bar is cut and bent. Then a wall with a window of any width.`],
 ["p",`g-rebar`,`Bars being tied together.`],
 ["g",FIG.bbs,`A bar in a beam, and its line in the list.`],
+["v",`The bar is 5.00 m long from end to end. For each hook you add 9 times the diameter: 5.00 + 2 × 9 × 0.016 = 5.29 m.`],
 ["d",`With this list they can cut the bars, and I can check the bill. And if there's no list?`],
 ["v",`Then the 14 tonnes are only a number that somebody thought of.`],
 ["h",`How do I find out the price beforehand?`],
@@ -322,7 +325,7 @@ cement = 2.24/7 = 0.32 m³ × 1440 kg/m³ = 461 kg, so 9.2 bags of 50 kg`],
 NAGAR.scene(14,5,{
 talk:[
 ["n",`The municipal office. A thick, dusty book lies on the table. Deivyanshuu has a tape measure in one hand and turns the pages with the other.`],
-["d",`Bhagavan, it says here that the hall has 310 m³ of brickwork. I've just measured the walls outside. There are 160. And the steel: 14 tonnes, with no list of where it is. All of it has been signed and paid for.`],
+["d",`Bhagavān, it says here that the hall has 310 m³ of brickwork. I've just measured the walls outside. There are 160. And the steel: 14 tonnes, with no list of where it is. All of it has been signed and paid for.`],
 ["v",`Who measured it?`],
 ["d",`It only says "measured". I think that nobody did. They wrote, and someone else signed, and a third one paid.`],
 ["v",`And how long did you need to find it out?`],
@@ -376,7 +379,7 @@ cost plus: an emergency`],
 NAGAR.scene(14,6,{
 talk:[
 ["n",`A file as thick as a brick. On every second page there's the same stamp: "Extra work".`],
-["d",`Bhagavan, five firms made an offer for the hall. Four of them wanted about 60 lakh. One wanted 40, and they took that one. Everyone was proud to have saved so much. In the end they paid 78. How does the cheapest become the dearest?`],
+["d",`Bhagavān, five firms made an offer for the hall. Four of them wanted about 60 lakh. One wanted 40, and they took that one. Everyone was proud to have saved so much. In the end they paid 78. How does the cheapest become the dearest?`],
 ["v",`What did you think when you read 40, next to four times 60?`],
 ["d",`That something is wrong. Nobody can build it for that.`],
 ["v",`The firm knew it too. They hadn't made a mistake. They had read the drawings more carefully than the office had.`]
@@ -494,7 +497,7 @@ side by side: R = 1 − (1 − R₁)(1 − R₂)`],
 NAGAR.scene(14,7,{
 talk:[
 ["n",`The site laboratory is a small room with one window. On the shelf stand six steel moulds. They've rusted shut.`],
-["d",`Bhagavan, these are for the test cubes. They were never used. The columns in the hall were full of holes, and everyone was surprised when the formwork came off. Couldn't they have known before?`],
+["d",`Bhagavān, these are for the test cubes. They were never used. The columns in the hall were full of holes, and everyone was surprised when the formwork came off. Couldn't they have known before?`],
 ["v",`When can you find out whether the soup is too salty?`],
 ["d",`When I taste it, while it's cooking. Not when the guests are eating.`],
 ["v",`And here nobody tasted.`]
@@ -518,11 +521,6 @@ NAGAR.lesson(14,8,[
 ["b",`A = P × i(1 + i)ⁿ/((1 + i)ⁿ − 1)`],
 ["b",`sheets: 6 × 0.1168 = 0.70 lakh a year
 concrete: 10 × 0.0808 = 0.81 lakh a year`],
-["t",`<table><caption>All six, with q = 1 + i</caption><thead><tr><th>You know</th><th>You want</th><th>Multiply by</th></tr></thead><tbody><tr><td>P today</td><td>F later</td><td>qⁿ</td></tr><tr><td>F later</td><td>P today</td><td>1/qⁿ</td></tr><tr><td>A each year</td><td>P today</td><td>(qⁿ − 1)/(i qⁿ)</td></tr><tr><td>P today</td><td>A each year</td><td>i qⁿ/(qⁿ − 1)</td></tr><tr><td>A each year</td><td>F later</td><td>(qⁿ − 1)/i</td></tr><tr><td>F later</td><td>A each year</td><td>i/(qⁿ − 1)</td></tr></tbody></table>`],
-["v",`If interest is added more often than once a year, you pay more than it says.`],
-["b",`true rate = (1 + i/c)ᶜ − 1
-10 %, twice a year: 1.05² − 1 = 10.25 %`],
-["b",`loan of 5 lakh, 12 % a year, monthly, 5 years: i = 1 %, n = 60: A = 500 000 × 0.01 × 1.01⁶⁰/(1.01⁶⁰ − 1) = Rs 11 122 a month, 6.67 lakh in all`],
 ["d",`Now the sheet roof is cheaper! I'd have sworn that it was the other way round.`],
 ["v",`Is that everything that a roof costs?`],
 ["d",`The sheets have to be painted against rust. And the screws leak. That's about 25 000 a year. With the concrete, maybe 5000.`],
@@ -534,6 +532,11 @@ concrete: 0.81 + 0.05 = 0.86 lakh a year`],
 ["s",`moneyage`,`Change the interest and see which roof is cheaper.`],
 ["d",`And in a heavy rain nobody can hear a word under metal sheets. In a hall, that matters.`],
 ["v",`That isn't in any formula. Write it down beside it.`],
+["t",`<table><caption>All six, with q = 1 + i</caption><thead><tr><th>You know</th><th>You want</th><th>Multiply by</th></tr></thead><tbody><tr><td>P today</td><td>F later</td><td>qⁿ</td></tr><tr><td>F later</td><td>P today</td><td>1/qⁿ</td></tr><tr><td>A each year</td><td>P today</td><td>(qⁿ − 1)/(i qⁿ)</td></tr><tr><td>P today</td><td>A each year</td><td>i qⁿ/(qⁿ − 1)</td></tr><tr><td>A each year</td><td>F later</td><td>(qⁿ − 1)/i</td></tr><tr><td>F later</td><td>A each year</td><td>i/(qⁿ − 1)</td></tr></tbody></table>`],
+["v",`If interest is added more often than once a year, you pay more than it says.`],
+["b",`true rate = (1 + i/c)ᶜ − 1
+10 %, twice a year: 1.05² − 1 = 10.25 %`],
+["b",`loan of 5 lakh, 12 % a year, monthly, 5 years: i = 1 %, n = 60: A = 500 000 × 0.01 × 1.01⁶⁰/(1.01⁶⁰ − 1) = Rs 11 122 a month, 6.67 lakh in all`],
 ["h",`What if something is to last forever?`],
 ["v",`For the shrine, for example. It needs 5 lakh every year, and building it costs 100. How much must you put into the bank, so that the interest pays for everything?`],
 ["b",`price + yearly cost/i = 100 + 5/0.08 = 162.5 lakh`],
@@ -590,7 +593,7 @@ for 16 000 profit: 32 000/0.20 = 160 000`],
 NAGAR.scene(14,8,{
 talk:[
 ["n",`The room of the panchayat. Two drawings lie on the table. One roof is of metal sheets, the other of concrete.`],
-["d",`Bhagavan, the sheet roof costs 6 lakh and the concrete one 10. They want to vote now. Sheets last for 15 years and concrete for 60. So in 60 years I'd need four sheet roofs, that's 24 lakh. It's quite clear, isn't it?`],
+["d",`Bhagavān, the sheet roof costs 6 lakh and the concrete one 10. They want to vote now. Sheets last for 15 years and concrete for 60. So in 60 years I'd need four sheet roofs, that's 24 lakh. It's quite clear, isn't it?`],
 ["v",`When will you pay for the fourth one?`],
 ["d",`In 45 years.`],
 ["v",`And where is that money until then?`],
@@ -637,7 +640,7 @@ NAGAR.lesson(14,9,[
 NAGAR.scene(14,9,{
 talk:[
 ["n",`Wheat, knee-high. In the middle of it stands a row of pegs with red tops. At the edge of the field an old couple watch and say nothing.`],
-["d",`Bhagavan, the new line is good. It's dry, it's safe, it helps 60 000 people. And it goes right through their field. I greeted them, and they didn't answer. I don't think that they hate the road. I think that nobody has told them.`],
+["d",`Bhagavān, the new line is good. It's dry, it's safe, it helps 60 000 people. And it goes right through their field. I greeted them, and they didn't answer. I don't think that they hate the road. I think that nobody has told them.`],
 ["v",`Who should have told them?`],
 ["d",`The office, I thought. But the pegs are mine.`],
 ["v",`Then go over. The calculation can wait.`]
@@ -696,7 +699,7 @@ NAGAR.lesson(14,10,[
 NAGAR.scene(14,10,{
 talk:[
 ["n",`Broken bamboo lies beside the east wall. A helmet hangs on a nail, new, still with its label.`],
-["d",`Bhagavan, he fell three metres. He'll walk again, they say. In the report it says, "The worker was careless." I talked to him in the hospital. He said that he stepped on a board, as he'd done a hundred times, and it wasn't there any more.`],
+["d",`Bhagavān, he fell three metres. He'll walk again, they say. In the report it says, "The worker was careless." I talked to him in the hospital. He said that he stepped on a board, as he'd done a hundred times, and it wasn't there any more.`],
 ["v",`And do you believe the report?`],
 ["d",`I'd like to know how many others had to be careless before he could fall.`],
 ["v",`That's the right question. Count them.`]
@@ -778,7 +781,7 @@ R = 2r: 180°, half a circle`],
 NAGAR.scene(14,11,{
 talk:[
 ["n",`A torn sheet of paper with rings from tea glasses. It's the only drawing that was ever on the site of the hall.`],
-["d",`Bhagavan, I tried to build the hall from this, in my head. Here's the plan. But how high are the walls? What do the beams look like inside? And there are two drawings of the front, and in one there are four windows and in the other five!`],
+["d",`Bhagavān, I tried to build the hall from this, in my head. Here's the plan. But how high are the walls? What do the beams look like inside? And there are two drawings of the front, and in one there are four windows and in the other five!`],
 ["v",`And which one did they build?`],
 ["d",`Four on the left and then they noticed. The last one is narrower.`],
 ["v",`The mason did what a careful person does with a bad drawing. They guessed.`]
@@ -848,7 +851,7 @@ so B`],
 NAGAR.scene(14,12,{
 talk:[
 ["n",`The hall has a roof. Inside there's a smell of fresh paint. On the wall of the office hang four sheets of paper.`],
-["d",`Bhagavan, I'd like to show you something. After six months I was proud. We had planned to spend 50 lakh by then, and we'd spent only 45. I told everyone that we were saving money. And then I drew this third line, and I felt quite ill.`],
+["d",`Bhagavān, I'd like to show you something. After six months I was proud. We had planned to spend 50 lakh by then, and we'd spent only 45. I told everyone that we were saving money. And then I drew this third line, and I felt quite ill.`],
 ["v",`What does it show?`],
 ["d",`What we'd really built. It was worth 40.`],
 ["v",`And what did you do?`],

@@ -76,7 +76,7 @@ with h = 0 that's 2P/A again`],
 NAGAR.scene(5,1,{
 talk:[
 ["n",`An old testing machine still stands in the abandoned polytechnic. Deivyanshuu fixes a 10 mm steel bar in its jaws, cut from the same batch as the rod that held the fallen awning. The load climbs to 70 kN. A narrow waist forms in the bar. The load drops to 60 kN, and the bar breaks with a bang.`],
-["d",`Bhagavan, something here doesn't make sense to me. At 70 kN the bar was still holding. It broke at 60. How can it break under a smaller load than the one it had just carried?`],
+["d",`Bhagavān, something here doesn't make sense to me. At 70 kN the bar was still holding. It broke at 60. How can it break under a smaller load than the one it had just carried?`],
 ["v",`Because the waist was much thinner than the bar you started with. Less steel was carrying the load. If you measure the waist, you'll find that each square millimetre was working harder at 60 kN than at 70.`],
 ["d",`Then the load alone tells me nothing. I have to know how much steel is sharing it.`],
 ["v",`Yes. That is the idea of stress, and this whole act is built on it.`]
@@ -166,7 +166,7 @@ a cone hanging from its wide end: γ L²/(6E)`],
 NAGAR.scene(5,2,{
 talk:[
 ["n",`It's May. The steel railing of a verandah has bowed out like a drawn bow. Its paint has cracked where it's welded to the posts.`],
-["d",`Bhagavan, nobody has touched this railing, and it carries nothing. Yet it's bent as if someone had pressed it from both ends. Where did the force come from?`],
+["d",`Bhagavān, nobody has touched this railing, and it carries nothing. Yet it's bent as if someone had pressed it from both ends. Where did the force come from?`],
 ["v",`From the heat. The bar wanted to get longer, and the two posts didn't let it. So the posts pressed on the bar, just as if you had pushed it with your hands.`],
 ["d",`So if one end had been left loose, nothing would have happened?`],
 ["v",`Nothing at all. It would be a little longer in May and a little shorter in January.`]
@@ -192,11 +192,12 @@ RB = 400 kN`],
 ["b",`MB = −100 × 2²/2 = −200 kN·m
 MC = −100 × 1²/2 = −50 kN·m`],
 ["g",FIG.overhang,`Bending moment diagram of an overhanging beam. The moment never becomes positive. The whole beam is bent the balcony way.`],
+["v",`In these notes the moment is always drawn on the side that's pulled. Over the supports the top is pulled, so the curve lies above the line.`],
 ["d",`The largest moment is over a support, not in the span! If I had only looked at the middle, I'd have found nothing.`],
 ["v",`That's the trap. Always compare the peak in the span with the values over the supports.`],
 ["d",`The minus sign means that the top is pulled?`],
-["s",`walkbeam`,`A walk along this beam. Then a beam of 6 m whose supports you can move.`],
 ["v",`Yes. This is hogging. The steel has to be at the top there.`],
+["s",`walkbeam`,`A walk along this beam. Then a beam of 6 m whose supports you can move.`],
 ["h",`Can I choose where to put the supports?`],
 ["d",`If overhangs reduce the moment in the middle, then a little overhang must be good for a beam.`],
 ["v",`It is. If the overhang is too short, the middle suffers. If it's too long, the supports suffer. In between they're equal, and that's the best place.`],
@@ -223,7 +224,7 @@ M = w L²/(9√3) = 69.28 kN·m`],
 NAGAR.scene(5,3,{
 talk:[
 ["n",`In the school, a thin crack climbs from the underside of the lintel above the classroom door. Across the lane, a balcony has cracked too, but on its top side.`],
-["d",`Bhagavan, both of them carry their load from above, spread over their whole length. Why has one cracked below and the other above?`],
+["d",`Bhagavān, both of them carry their load from above, spread over their whole length. Why has one cracked below and the other above?`],
 ["v",`Because they're held differently. The lintel rests on a wall at each end, so it sags. The balcony is held at one end only, so it droops over the wall.`],
 ["d",`So if a builder just copies the steel from a lintel into a balcony...`],
 ["v",`Then the steel is on the wrong side, and that's what they did here. We cut beams open in Act 1. Now we'll learn to see quickly, for any beam, where it's pulled and how much.`]
@@ -307,7 +308,7 @@ M = σ Z, the timber may have 7.5 N/mm²: 7.5 × 8.25 × 10⁶ = 61.9 kN·m`],
 NAGAR.scene(5,4,{
 talk:[
 ["n",`In the classroom, one beam has an upright crack in the middle, on its underside. Above it there's another storey that was never in the drawing.`],
-["d",`Bhagavan, I know now that the bottom is pulled and that the middle suffers most. But how much is it pulled? Without a number I can't say whether this beam is close to failing or far from it.`],
+["d",`Bhagavān, I know now that the bottom is pulled and that the middle suffers most. But how much is it pulled? Without a number I can't say whether this beam is close to failing or far from it.`],
 ["v",`That's the right next step. You know the moment. Now we turn it into a stress at each height of the beam.`],
 ["d",`And then I could tell what would help more, making it wider or making it deeper?`],
 ["v",`Yes. And the answer will surprise the people who built this one.`]
@@ -349,7 +350,7 @@ neutral axis: Q = 122 700 + 30 × 25.9²/2 = 132 800, τ = 16.1 N/mm²`],
 ["h",`Why did the channel twist?`],
 ["d",`The tank presses exactly above the centroid of the channel. That should be the fairest place.`],
 ["v",`It would be if the section were the same on both sides. Follow the shear. It flows down the web, and along the two flanges, in opposite directions. These two flows in the flanges form a couple, and it turns the channel.`],
-["g",FIG.shearcentre,`Shear flow and shear centre. The shear flows out along one flange, down the web and back along the other.`],
+["g",FIG.shearcentre,`Shear flow and shear centre. The shear flows in along the top flange, down the web and out along the bottom flange.`],
 ["v",`You can cancel this couple by moving the load to the other side of the web. There is one point where they balance. It's called the shear centre. For this channel it's 30.5 mm outside the web.`],
 ["b",`e = t b² h²/(4I) = 8 × 80² × 172²/(4 × 12.41 × 10⁶) = 30.5 mm`],
 ["d",`But there's no steel there. How can I put a load on a place where there's nothing?`],
@@ -361,7 +362,7 @@ neutral axis: Q = 122 700 + 30 × 25.9²/2 = 132 800, τ = 16.1 N/mm²`],
 NAGAR.scene(5,5,{
 talk:[
 ["n",`On the terrace, a single steel channel carries the old tank stand. It hasn't only bent. It has twisted.`],
-["d",`Bhagavan, two things trouble me. In the school there is also a crack near the support, where the bending moment is almost zero. And this channel has turned, though nobody turned it. Bending alone can't explain either of them.`],
+["d",`Bhagavān, two things trouble me. In the school there is also a crack near the support, where the bending moment is almost zero. And this channel has turned, though nobody turned it. Bending alone can't explain either of them.`],
 ["v",`No. There's a second force inside a beam, the shear force, and it's largest near the supports. It doesn't pull. It makes one layer slide over the next.`],
 ["d",`And the twisting?`],
 ["v",`That comes from the same force, when the load is in the wrong place. Let's take them one after the other.`]
@@ -416,7 +417,7 @@ radius = √([(σx − σy)/2]² + τ²) = √(40² + 30²) = 50
 ["v",`That's what stirrups are for. They stand upright and cross the slanted cracks. You could also place bars at 45°, right across, but upright ones are easier to fix. When you design shear steel in Act 8, remember this little square.`],
 ["h",`Can I measure it in a real structure?`],
 ["d",`In an old bridge I don't know the loads. Could I find the stresses from outside?`],
-["v",`Glue three small strain gauges on it, at 0°, 45° and 90°. Each one tells you how much the surface stretches in its own direction. From the three you can find the two principal strains, and then the stresses.`],
+["v",`Glue three small strain gauges on it, at 0°, 45° and 90°. Each one tells you how much the surface stretches in its own direction. From the three you can find the two principal strains, and then the stresses. Suppose they read 600, 500 and 200 millionths.`],
 ["b",`γ = 2 × strain at 45° − (strain at 0° + strain at 90°) = 2 × 500 − (600 + 200) = 200
 strains: 400 ± √(200² + 100²) = 623.6 and 176.4 millionths`],
 ["v",`Strain has its own circle. Put ε in place of σ, and γ/2 in place of τ.`],
@@ -435,7 +436,7 @@ steel, E = 200 000, μ = 0.3: 200 000 × (623.6 + 0.3 × 176.4) × 10⁻⁶/0.91
 NAGAR.scene(5,6,{
 talk:[
 ["n",`Back in the classroom, Deivyanshuu follows a second crack with a finger. It starts low near the support and rises at a slant towards the middle of the beam.`],
-["d",`Bhagavan, in the middle of the beam the crack goes straight up. Here it leans at about 45°. The beam is the same, and the load is the same. What turns the crack?`],
+["d",`Bhagavān, in the middle of the beam the crack goes straight up. Here it leans at about 45°. The beam is the same, and the load is the same. What turns the crack?`],
 ["v",`The direction of the pull. Concrete always cracks across the direction in which it's pulled most. In the middle of the beam, the pull is along the beam, so the crack is upright. Here the pull itself is slanted.`],
 ["d",`But I've only ever calculated stresses along the beam and across it. How do I find the stress on a slant?`],
 ["v",`That's what we'll learn now. The material doesn't know which way you drew your axes.`]
@@ -493,7 +494,7 @@ part that changes the volume: (1 − 2μ)(σ₁ + σ₂ + σ₃)²/(6E)`],
 NAGAR.scene(5,7,{
 talk:[
 ["n",`On the terrace, one leg of the tank stand has lifted in a storm. Its bolt is stretched and bent.`],
-["d",`Bhagavan, from the testing machine I know when steel yields if I pull it. But this bolt was pulled up and pushed sideways at the same moment. I have two stresses now and only one number to compare them with. What do I do?`],
+["d",`Bhagavān, from the testing machine I know when steel yields if I pull it. But this bolt was pulled up and pushed sideways at the same moment. I have two stresses now and only one number to compare them with. What do I do?`],
 ["v",`You need a rule that turns the two into one. There are five famous ones, and for the same bolt they give five different answers.`],
 ["d",`How can there be five answers? Surely the steel itself knows when it yields.`],
 ["v",`It does. The rules are five guesses about what the steel can't bear. Tests show which guess is good for which material.`]
@@ -567,7 +568,7 @@ stretch = 8 W D³ n/(G d⁴)`],
 NAGAR.scene(5,8,{
 talk:[
 ["n",`The pump of the borewell has stopped. Deivyanshuu hauls it up. A straight line of paint along the shaft has turned into a spiral.`],
-["d",`Bhagavan, the shaft didn't break and it didn't bend. It's still straight. But the line shows that one end has turned further than the other. What kind of force does that?`],
+["d",`Bhagavān, the shaft didn't break and it didn't bend. It's still straight. But the line shows that one end has turned further than the other. What kind of force does that?`],
 ["v",`The motor at the top kept turning while the wheel at the bottom was stuck. Everything between them was wrung, like a wet cloth.`],
 ["d",`Then it's a new kind of load. I know pulling, pressing, bending and shear. How do I find the stress in a twisted shaft, and how thick should it have been?`],
 ["v",`This is torsion. You'll see that it's much like bending, only that it goes round.`]
@@ -637,7 +638,7 @@ d = [16 Te/(π τ)]^(1/3) = [16 × 0.806 × 10⁶/(π × 183.3)]^(1/3) = 28.2 mm
 NAGAR.scene(5,9,{
 talk:[
 ["n",`At the old brick kiln, the tall chimney has open cracks, one above the other. They are all on the side from which the storms come.`],
-["d",`Bhagavan, bricks are very strong when they're pressed, and a chimney carries nothing but itself. It should be able to stand for ever. How can it crack, and only on one side?`],
+["d",`Bhagavān, bricks are very strong when they're pressed, and a chimney carries nothing but itself. It should be able to stand for ever. How can it crack, and only on one side?`],
 ["v",`The wind leans on it and bends it. On the far side, the wind presses the bricks together even more. On this side it tries to pull them apart.`],
 ["d",`And the weight presses everywhere. So here the weight and the wind are fighting each other. As long as the weight wins, the joints stay closed?`],
 ["v",`You've said the whole chapter in one sentence. Now let's find the point where the wind begins to win.`]
@@ -742,7 +743,7 @@ sag under the load W: δ = dU/dW`],
 NAGAR.scene(5,10,{
 talk:[
 ["n",`In the panchayat hall, a brick wall stands on a long floor beam. The wall has cracked in the shape of an arch, and its door scrapes the floor.`],
-["d",`Bhagavan, I've looked at the beam from all sides and found no crack. It's strong enough. Yet the wall on top of it is ruined. How can a beam that hasn't failed do so much damage?`],
+["d",`Bhagavān, I've looked at the beam from all sides and found no crack. It's strong enough. Yet the wall on top of it is ruined. How can a beam that hasn't failed do so much damage?`],
 ["v",`It bent by three or four centimetres. For the beam that's nothing. But the wall stands on it, and bricks can't bend. The middle of the beam went down, and the wall was left hanging between its ends, like an arch.`],
 ["d",`So being strong isn't enough. A beam also has to be stiff. How much may it bend?`],
 ["v",`The code gives a limit. First let's find out how to calculate it.`]
@@ -807,7 +808,7 @@ Euler: π² × 100 000 × 11 310/35.14² = 9040 kN, far too much, because it wou
 NAGAR.scene(5,11,{
 talk:[
 ["n",`One thin steel column of the bus shelter has bent out sideways. Deivyanshuu pushes a long bamboo under the roof to hold it up. A gentle touch in the middle of the bamboo, and it suddenly springs out to the side.`],
-["d",`Bhagavan, a short piece of the same bamboo would carry a whole person. This long one gave way when it was barely touched. It's the same material and the same thickness. So strength can't be the reason.`],
+["d",`Bhagavān, a short piece of the same bamboo would carry a whole person. This long one gave way when it was barely touched. It's the same material and the same thickness. So strength can't be the reason.`],
 ["v",`It isn't. The bamboo wasn't crushed. It stopped being straight. That is a different way of failing, and it's called buckling.`],
 ["d",`And it came without any warning. One moment it stood, and the next it was gone.`],
 ["v",`That's what makes it dangerous. Let's see at which load it happens.`]
@@ -881,7 +882,7 @@ t = p d/(2 × allowed stress) = 0.589 × 300/(2 × 40) = 2.2 mm`],
 NAGAR.scene(5,12,{
 talk:[
 ["n",`The main road has caved in. In the pit lies the old water main, split open in a long straight line.`],
-["d",`Bhagavan, the water presses equally in all directions. A crack around the pipe would be much shorter than this one along it. Why did the pipe choose the long way?`],
+["d",`Bhagavān, the water presses equally in all directions. A crack around the pipe would be much shorter than this one along it. Why did the pipe choose the long way?`],
 ["v",`Because the wall isn't stressed equally in all directions. One direction has to work twice as hard.`],
 ["d",`Twice exactly? So it isn't by chance. Then every burst pipe should look like this.`],
 ["v",`Nearly every one, if it was the pressure that burst it. You can see it on a sausage in a frying pan. It also splits along its length.`]

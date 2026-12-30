@@ -3020,8 +3020,6 @@ P_b = load at which steel and concrete reach their limits together
 
 ## 8.6
 τ = shear stress, N/mm²
-q_u = factored upward pressure of the soil
-M_u = factored moment at the column face
 d = effective depth
 V_u = factored shear force
 τ_v = shear stress
@@ -3035,11 +3033,28 @@ L_d = development length: the bar must reach so far to be held, mm
 τ_bd = bond stress, N/mm²
 b = width of the footing, mm
 φ = diameter of the bar, mm
+P = working load of the column, kN
+P_u = factored load of the column, 1.5 P, kN
+B = side of the footing, m
+c = overhang: how far the footing sticks out beyond the column, m
+q_u = net pressure: factored load divided by the area of the footing, kN/m²
+M_u = factored moment at the face of the column, kN·m
+A_st = area of the steel, mm²
+f_ck = strength of the concrete, N/mm²
+f_y = yield stress of the steel, N/mm²
+A₁ = area over which the load has spread inside the footing
+A₂ = area of the column
+p = pressure on the ground at the edge, kN/m²
+A = area of the footing, m²
+M = moment that the column brings, kN·m
+Z = section modulus of the area of the footing, m³
+e = distance of the load from the middle, m
 
 ## 8.6$
 c = how far the footing sticks out beyond the column, m
 M_u,lim = the most the section can resist with steel on one side
 D = whole thickness of the footing, mm
+q_a = allowed pressure on the ground, kN/m²
 
 ## 8.6%
 B_c = how far the footing sticks out beyond the column
@@ -3443,13 +3458,6 @@ t_s = thickness of the base plate
 M_d = design bending strength
 Z_p = plastic section modulus
 γ_m0 = safety factor, 1.10
-M_cr = moment at which a perfect beam would roll over sideways
-E = Young's modulus
-I_y = second moment of area about the weak axis
-L = length between points where the flange is held
-G = shear modulus
-I_t = torsion constant: resistance to plain twisting
-I_w = warping constant: resistance of the flanges to bending apart
 λ_LT = slenderness for sideways buckling
 χ_LT = reduction factor for sideways buckling
 φ_LT = a step in the calculation
@@ -3479,6 +3487,13 @@ A_p = area of one plate
 c = the buckling curve to use (a, b, c or d)
 # 0.5 = from solving the quadratic equation behind the buckling curve
 # 0.2 = below this slenderness the code takes nothing off
+M_cr = moment at which a perfect beam would roll over, N·mm
+I_y = second moment of area for bending to the side, mm⁴
+G = shear modulus of steel, N/mm²
+I_t = torsion constant, mm⁴
+I_w = warping constant: resistance of the two flanges when the section twists, mm⁶
+L = length between two places where the top flange is held, mm
+E = Young's modulus of steel, N/mm²
 
 ## 9.5&
 ε = √(250/f_y)
