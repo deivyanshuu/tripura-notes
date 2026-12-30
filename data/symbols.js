@@ -1528,12 +1528,12 @@ L₁ | L₂ = lengths of the two parts
 μ = Poisson's ratio
 L_i = length of each part
 
-## 5.2$@The bored bar
+## 5.2$@How far must the bar
 A₁ = area of the whole part
 A₂ = area of the bored part
 x = length that is bored
 
-## 5.2$@The rails in summer
+## 5.2$@Rails in summer
 Δ = gap that is free
 
 ## 5.2@P = (α₁ − α₂)
@@ -1673,6 +1673,7 @@ y = distance from the neutral axis
 d = depth
 T = a beam shaped like the letter T
 # 1.5 = 6/4: the largest stress is one and a half times the average
+F = whole shear force in one flange, N
 
 ## 5.5$
 τ_c = shear stress that the concrete can take by itself
@@ -1867,6 +1868,7 @@ b = length of each thin strip
 k_t = stiffness against twisting: torque for one radian
 r_max = distance from the centre to the surface
 ! Σ1
+k₁ | k₂ = stiffness of each of two springs, N/mm
 
 ## 5.8~
 γ = shear strain at the surface
@@ -1951,6 +1953,9 @@ M = bending moment
 
 ## 5.10^
 θ = slope at a point
+
+## 5.10$@A load that isn't in the middle
+C₁ | C₂ = constants of integration, found from the supports
 
 ## 5.10$@Is the kitchen beam
 d = effective depth of the beam, mm
@@ -2058,6 +2063,14 @@ r₂ = outer radius
 p_i = pressure inside
 p_o = pressure outside
 σ_θ,max = largest hoop stress, at the inner face
+
+## 5.12$@The new water main
+p = pressure of the water, N/mm²
+γ_w = unit weight of water, 9.81 kN/m³
+h = height of the water in the tank above the main, m
+t = thickness of the wall, mm
+d = inner diameter, mm
+σ = allowed stress in the wall, N/mm²
 
 ## 5.12@with the strength η of the seam
 σ = allowed stress, N/mm²
