@@ -769,7 +769,7 @@ talk:[
 feeling:`<p>The speed in a canal depends on its slope, its roughness and how much of the bed it touches. If weeds make it rough, the water gets slower and has to stand higher to carry the same flow. Below a Froude number of 1 the flow is calm, above it, it's shooting. At the critical depth, a given flow passes with the least energy.</p>`,
 voice:{who:`The canal speaks`,text:`<p>I carry what I always did,<br>not one drop more, not one drop less.<br>But in my bed the weeds have hid,<br>and mud, and so I rise, and press</p><p>against the bank, and over it.<br>It's not the water that has grown.<br>Come clean my bed, a little bit<br>each year, and I will keep my own.</p>`},
 mistakes:[`The critical depth depends only on the flow, not on the roughness. Weeds change the normal depth.`],
-why:[`Then the water touches the least wall for its area.`,`At this depth V²/2g is half of the depth, so together it's 1.5 yc.`,`(2²/9.81)^(1/3) = 0.74 m.`,`Over the hump there's less energy, and on the calm branch less energy means less depth.`,`√[9.81 × 2.4 × (1.8 + 2.4)/(2 × 1.8)] = 5.24 m/s.`,`For the same area, it touches the least wall of all shapes with sloping sides.`]
+why:[`Then the water touches the least wall for its area.`,`At this depth V²/2g is half of the depth, so together it's 1.5 yc.`,`(2²/9.81)^(1/3) = 0.74 m.`,`Over the hump there's less energy, and on the calm branch less energy means less depth.`,`V = q/y = 3/1.2 = 2.5 m/s, and a small wave runs at √(9.81 × 1.2) = 3.43 m/s. So Fr = 2.5/3.43 = 0.73. The water is slower than the wave.`,`For the same area, it touches the least wall of all shapes with sloping sides.`]
 });
 NAGAR.lesson(10,9,[
 ["h",`Why does it reach so far?`],
@@ -905,7 +905,7 @@ talk:[
 feeling:`<p>When shooting water meets deep slow water, it jumps up and destroys a lot of energy in the foam. The depth after the jump follows from momentum, not from energy. The river below must be just that deep, or the jump moves off the concrete and digs a hole. So check it for small and large floods.</p>`,
 voice:{who:`The jump speaks`,text:`<p>I am the place where haste must end,<br>where shallow fast meets deep and slow.<br>I roar, I foam, I am your friend:<br>I take the strength before they go.</p><p>But give me floor on which to stand<br>and water deep enough to hold,<br>or I'll go roaming on the sand<br>and dig a pit, and be less bold.</p>`},
 mistakes:[`Energy is lost in the jump. You can't find y₂ with Bernoulli. Use momentum.`],
-why:[`The forces on both sides balance the change of momentum. Energy goes into the foam.`,`In this range it stays in place and destroys 45 to 70 % of the energy.`,`½ × (√(1 + 8 × 9) − 1) = 3.77.`,`There isn't enough water to hold the fast flow back.`,`(2.5 − 0.5)³/(4 × 0.5 × 2.5) = 1.6 m.`,`They swing back and forth and send waves that travel far and damage the banks.`]
+why:[`The forces on both sides balance the change of momentum. Energy goes into the foam.`,`In this range it stays in place and destroys 45 to 70 % of the energy.`,`½ × (√(1 + 8 × 9) − 1) = 3.77.`,`There isn't enough water to hold the fast flow back.`,`(2.5 − 0.5)³/(4 × 0.5 × 2.5) = 1.6 m.`,`They swing back and forth and send waves that travel far and damage the banks.`,`y₁ = 1.8 m and y₂ = 1.8 + 0.6 = 2.4 m: c = √[9.81 × 2.4 × (1.8 + 2.4)/(2 × 1.8)] = 5.24 m/s.`]
 });
 NAGAR.lesson(10,11,[
 ["h",`How hard does a jet push?`],

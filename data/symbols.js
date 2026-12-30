@@ -3929,7 +3929,7 @@ k = height of the bumps; K in valves, the loss factor
 K = loss factor of a bend or valve
 h_f = head lost to friction
 
-## 10.6$@Four PW pipe numbers
+## 10.6$@Three PW pipe numbers
 Δp = fall of the pressure along the pipe
 
 ## 10.6@time to empty a tank A through a pipe a
