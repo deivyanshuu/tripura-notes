@@ -6680,6 +6680,12 @@ Q = flood, m³/s
 f = silt factor
 T = return period, years
 n = number of years you look at
+O₂ = outflow at the end of the step, m³/s
+O₁ = outflow at its beginning, m³/s
+I₂ = inflow at the end of the step, m³/s
+I₁ = inflow at its beginning, m³/s
+C₀ | C₁ | C₂ = 0.048, 0.429 and 0.524, from K, x and the step (11.4)
+F = safety against sliding
 
 ## 16.1$
 x = weighting in the flood routing, 0 to 0.5
@@ -6696,4 +6702,8 @@ O₂ = outflow at the end of the step
 I₁ = inflow at the start of the step
 I₂ = inflow at the end of the step
 C₀ | C₁ | C₂ = routing coefficients
+
+## 16.1$@One flood through
+Q_m = average of the yearly floods, m³/s
+Qm = average of the yearly floods, m³/s
 `;
