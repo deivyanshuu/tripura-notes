@@ -6399,9 +6399,30 @@ EAC = estimate at completion
 BAC = budget at completion
 A | B = the two sellers
 
+## 15.1$@Is the weak steel
+p = chance that it fails in one year
+n = number of years
+K = cost of a new building, lakh
+D = expected damage, lakh
+! I
+
 ## 15.2
 OSI = Open Systems Interconnection, a standard seven-layer model
 n = number of computers
+
+## 15.2$@Cables, addresses
+n = number of computers
+N = number of cables
+M = size of the file, megabytes
+v = speed of the line, megabits a second
+t = time, s
+
+## 15.3$@A finished card
+Z = the aim, lakh homes
+N = reached so far, lakh homes
+m = months so far
+T = months still to go
+! PM
 
 ## 15.4
 y′ = how fast y changes
@@ -6555,6 +6576,18 @@ v₁ | v₂ = the two speeds
 ## 15.5$
 a | b = days that each of the two workers needs
 
+## 15.5$@A pole, a platform
+L = the way that the nose has to go, m
+v = speed, m/s
+t = time, s
+q = price afterwards, as a part of the old one
+q₁ | q₂ | q1 | q2 = the two changes as factors
+
+## 15.5$@Together, and there
+T = days together
+v = average speed, km/h
+v₁ | v₂ | v1 | v2 = the two speeds, km/h
+
 ## 15.6
 H = hours on the clock
 M = minutes on the clock
@@ -6566,6 +6599,20 @@ LCM = least common multiple
 
 ## 15.6$
 ! He
+
+## 15.6$@The bent hands
+φ = lead of the short hand, °
+θ = angle between the hands, °
+
+## 15.6$@The milkman
+C = what he paid, Rs
+S = what he gets, Rs
+p = profit, as a part of what he paid
+
+## 15.6$@What day was it
+d = number of days
+w = whole weeks in them
+r = days left over
 
 ## 15.7
 x | y = two speeds
@@ -6589,6 +6636,16 @@ LCM = least common multiple
 ! PIN PLEADING E I A
 ! m
 
+## 15.7$@Late once
+v₁ | v₂ | v1 | v2 = the two speeds, km/h
+t = difference of the two times, h
+d = distance, km
+
+## 15.7$@Three at the bank wall
+W = size of the work, stones
+s = stones a day of those who work
+T = days
+
 ## 15.8
 n = number of pieces along an edge; in the alphabet, a letter
 A | B | C = the groups
@@ -6598,11 +6655,23 @@ CA = those in C and A, whether or not they're in the third
 ABC = those in all three
 ! A E J O T Z B Y DIMPLE K P Q
 
+## 15.8$@The painted cake
+N₃ | N₂ | N₁ | N₀ | N3 | N2 | N1 | N0 = pieces with 3, 2, 1 and no painted sides
+
+## 15.8$@The way home
+a = way to the west, m
+b = way to the south, m
+c = straight way back, m
+
 ## 15.8@A 1, E 5
 A | B = letters of the alphabet
 
 ## 15.9
 ! I
+
+## 15.10$@Forest and trees
+A = area, km²
+s = share of the country
 
 ## 16.1
 K = how many standard deviations (σ) the flood lies above the average

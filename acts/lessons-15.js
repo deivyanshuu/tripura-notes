@@ -2,16 +2,21 @@
 NAGAR.lesson(15,1,[
 ["h",`Why is it wrong, if nobody is hurt today?`],
 ["d",`I want to be able to explain it. Not only feel it. Next time I'll be alone.`],
-["v",`Then ask four questions. The first: what comes of it, for everyone together?`],
+["v",`Then ask four questions. We'll put the envelope through each of them: a man offers you money, and you sign that his weak steel is good. The first: what comes of it, for everyone together?`],
 ["d",`The man earns a little, and I do too. And two hundred people live under weak beams, for fifty years.`],
 ["v",`This way of thinking comes from Bentham and Mill. The right thing is what brings the greatest good to the most people.`],
-["d",`But it can also go wrong. If I found that one person would have to suffer so that a thousand are better off?`],
+["v",`You can even calculate a part of it. Suppose the weak steel saves 2 lakh. It makes it likelier that the building fails, by 1 in 1000 each year. A new one costs 300 lakh, and it should stand for 50 years.`],
+["b",`expected damage = chance in a year × years × cost = 0.001 × 50 × 300 = 15 lakh
+against 2 lakh saved`],
+["d",`And the people aren't even in the sum.`],
+["v",`They can't be. That's the limit of this question.`],
+["d",`And it can also go wrong. If I found that one person would have to suffer so that a thousand are better off?`],
 ["v",`That's why there's a second question. What if everybody did that? Kant said: act only in a way that you could want as a law for all.`],
 ["d",`If every engineer signed for money, no signature would be worth anything. Then I couldn't even sell mine.`],
 ["v",`Third question: has someone a right that I'm breaking? The people who'll live there have a right not to be put in danger without knowing it.`],
 ["v",`And the fourth, from Aristotle: what kind of person do I become by it?`],
 ["d",`One who does it again next time. And then it's cheaper.`],
-["v",`Four different ways, and all of them lead to the same door. When that happens, you can be fairly sure.`],
+["v",`Four different ways, and all of them lead to the same door. Put the envelope through them in [[fourasks]], and then three other cases, for example the cousin who makes an offer. When that happens, you can be fairly sure.`],
 ["t",`<table><caption>The four questions in the books</caption><thead><tr><th>Question</th><th>Name</th><th>Who</th></tr></thead><tbody><tr><td>What comes of it?</td><td>consequences, teleology</td><td>Jeremy Bentham counts pleasure and pain, John Stuart Mill also asks which pleasure is better</td></tr><tr><td>Is it my duty?</td><td>duty, deontology</td><td>Immanuel Kant: a law for all, never use people only as a tool, and give yourself the law</td></tr><tr><td>Whose right?</td><td>rights, contract</td><td>Thomas Hobbes, John Locke, Jean-Jacques Rousseau</td></tr><tr><td>What do I become?</td><td>virtue</td><td>Plato: wisdom, courage, moderation, justice. Aristotle: the middle between too much and too little</td></tr></tbody></table>`],
 ["t",`<table><caption>More names from class</caption><thead><tr><th>Who</th><th>Idea</th></tr></thead><tbody><tr><td>John Rawls</td><td>justice is fairness. Judge a rule as if you didn't know who you'll be</td></tr><tr><td>W. D. Ross</td><td>seven duties, for example keeping promises and doing no harm. If two clash, weigh them</td></tr><tr><td>Richard Brandt</td><td>don't ask it for each deed but for each rule</td></tr><tr><td>John Dewey, William James</td><td>right is what works in practice</td></tr><tr><td>David Hume</td><td>reason serves feeling</td></tr><tr><td>G. E. Moore</td><td>good can't be explained by something else, you see it</td></tr><tr><td>Carol Gilligan</td><td>not only rules count, but also care for those near you</td></tr><tr><td>Bernard Williams</td><td>luck plays a part in guilt</td></tr></tbody></table>`],
 ["v",`You can ask in three ways. What do people do? That's descriptive. What should they do? That's normative. And what does "good" mean at all? That's metaethics. Engineering ethics is applied: the same questions for one kind of work.`],
@@ -23,7 +28,7 @@ NAGAR.lesson(15,1,[
 ["v",`Some say that all societies become more alike as they get modern, because factories, schools and towns are alike everywhere. That's called convergence.`],
 ["d",`So the man with the envelope was counting on me to be at the second step.`],
 ["v",`And if two duties clash, and each choice breaks one of them, that's a dilemma. Then write down both, and take the one you can explain to everybody.`],
-["s",`fourasks`,`Put any of four cases through the four questions.`],
+["s",`fourasks`,`Choose one of four cases and watch which door it comes to.`],
 ["h",`What does an engineer owe, and to whom?`],
 ["d",`I have a boss, and a contract, and a family.`],
 ["v",`And all of them count. But there's an order. Every code of engineers in the world begins with the same sentence: first comes the safety of the people.`],
@@ -69,6 +74,7 @@ talk:[
 ],
 feeling:`<p>Ask four questions: what comes of it for everyone, what if everybody did it, whose rights does it break, and what does it make of me? The safety of people comes first, before the employer and before yourself. Write down what you find. If it's ignored and people are in danger, go further, with proof.</p>`,
 voice:{who:`The envelope speaks`,text:`<p>I'm thin, I'm white, I have no name,<br>I weigh no more than any leaf.<br>And yet the beams, the crack, the blame<br>all fit in me, and all the grief.</p><p>You put me back into his hand<br>unopened, and your own was light.<br>I've been in every house in the land.<br>I seldom am sent home at night.</p>`},
+mistakes:[`People stop after the first question, and somebody finds a sum that suits him.`],
 why:[`It's the first sentence in the codes of engineers everywhere.`,`Kant said that you should act only as you'd want everyone to act.`,`It asks what comes of it for everyone together, and not what was meant.`,`If it could be solved inside, or if there's no proof, going outside does more harm than good.`,`Aristotle asked what kind of person someone becomes by acting like this.`,`Even if you stay honest, nobody can be sure of it any more.`]
 });
 NAGAR.lesson(15,2,[
@@ -84,23 +90,20 @@ NAGAR.lesson(15,2,[
 ["t",`<table><caption>Names from class</caption><thead><tr><th>Name</th><th>What it is</th></tr></thead><tbody><tr><td>DigiLocker</td><td>your papers, stored and valid</td></tr><tr><td>UMANG</td><td>many services in one app</td></tr><tr><td>BharatNet</td><td>glass fibre to the panchayats</td></tr><tr><td>MeghRaj</td><td>the cloud of the state</td></tr><tr><td>PRAGATI</td><td>the centre looks at late projects with the states</td></tr><tr><td>Bhoomi (Karnataka)</td><td>land records</td></tr><tr><td>e-Mitra (Rajasthan), FRIENDS (Kerala)</td><td>one counter for bills</td></tr><tr><td>SWAYAM, NPTEL, Virtual Labs</td><td>courses and experiments for everyone</td></tr></tbody></table>`],
 ["h",`How does her application get here?`],
 ["v",`It's cut into small pieces, packets. Each one carries the address, like a postcard. They travel from one machine to the next, and here they're put together again.`],
-["v",`So that all machines in the world understand each other, the work is divided into seven layers.`],
-["b",`cable and radio
-neighbour to neighbour
-finding the way
-nothing gets lost
-the conversation
-the language
-what you see`],
+["v",`See it in the first part of [[packetway]]. Let one router fail, and watch the packets find another way.`],
+["v",`So that all machines in the world understand each other, the work is divided into seven layers. Follow the message down and up again in the second part.`],
+["t",`<table><caption>Seven layers, from the cable up to you</caption><thead><tr><th>Layer</th><th>Name</th><th>What it does</th></tr></thead><tbody><tr><td>1</td><td>physical</td><td>cable and radio</td></tr><tr><td>2</td><td>data link</td><td>from neighbour to neighbour</td></tr><tr><td>3</td><td>network</td><td>finds the way</td></tr><tr><td>4</td><td>transport</td><td>sees that nothing gets lost</td></tr><tr><td>5</td><td>session</td><td>keeps the conversation going</td></tr><tr><td>6</td><td>presentation</td><td>the language, and the lock</td></tr><tr><td>7</td><td>application</td><td>what you see</td></tr></tbody></table>`],
 ["d",`And if one of them gets better, for example from cable to radio, the others don't have to change!`],
-["v",`That's the whole idea. In the books they're called physical, data link, network, transport, session, presentation and application. The machine that finds the way is the router. It works in the third layer.`],
+["v",`That's the whole idea. The machine that finds the way is the router. It works in the third layer.`],
+["d",`And how are the machines joined?`],
+["v",`In four ways, look at [[topo152]]. On one line, in a ring, all to one in the middle, or each to each. In the ring and on the line one break can stop many. In the star only the middle mustn't fail. The mesh is the safest, and it needs the most cables. How many? Each of n machines has n − 1 cables, and each cable has two ends, so divide by 2.`],
 ["g",FIG.topo152,`Network topologies. Four ways to connect computers.`],
 ["t",`<table><caption>How far a net reaches</caption><thead><tr><th>Name</th><th>About</th></tr></thead><tbody><tr><td>PAN</td><td>around you, 10 m</td></tr><tr><td>LAN</td><td>a building</td></tr><tr><td>MAN</td><td>a town</td></tr><tr><td>WAN</td><td>countries. The largest is the internet</td></tr></tbody></table>`],
-["b",`every one joined to every other: n (n − 1)/2 cables
+["b",`mesh: n (n − 1)/2 cables
 6 computers: 6 × 5/2 = 15`],
 ["t",`<table><caption>Boxes in the net</caption><thead><tr><th>Box</th><th>Layer</th><th>Does</th></tr></thead><tbody><tr><td>Repeater, hub</td><td>1</td><td>makes the signal fresh, sends it to all</td></tr><tr><td>Bridge, switch</td><td>2</td><td>knows the fixed number of each machine (MAC)</td></tr><tr><td>Router</td><td>3</td><td>finds the way by the address (IP)</td></tr><tr><td>Gateway</td><td>up to 7</td><td>translates between different nets</td></tr></tbody></table>`],
-["v",`An address like 192.149.252.76 has four parts of 8 bits, so 32 in all. That gives about 4.3 billion, too few for the world. The new kind has 128 bits. And because nobody remembers numbers, a phone book changes names into addresses, the DNS.`],
-["v",`Speed is given in bits, storage in bytes, and a byte is 8 bits. So at 40 megabits a second, you load 5 megabytes a second.`],
+["v",`An address like 192.149.252.76 has four parts of 8 bits, so 32 in all. That gives 2³² = about 4.3 billion, too few for the world. The new kind has 128 bits. And because nobody remembers numbers, a phone book changes names into addresses, the DNS.`],
+["v",`Speed is given in bits, storage in bytes, and a byte is 8 bits. So at 40 megabits a second, you load 40/8 = 5 megabytes a second.`],
 ["t",`<table><caption>Without a cable</caption><thead><tr><th>Name</th><th>Reach</th><th>For</th></tr></thead><tbody><tr><td>NFC</td><td>some cm</td><td>paying</td></tr><tr><td>RFID</td><td>cm to some metres</td><td>FASTag at the toll</td></tr><tr><td>Bluetooth</td><td>about 10 m</td><td>headphones</td></tr><tr><td>Wi-Fi</td><td>a house</td><td>2.4 and 5 GHz</td></tr><tr><td>Li-Fi</td><td>one room</td><td>with light</td></tr></tbody></table>`],
 ["v",`For a whole town there's WiMAX, up to about 50 km. And where no cable goes at all, a small dish looks at a satellite, a VSAT.`],
 ["d",`But the satellite flies! How does the dish keep looking at it?`],
@@ -108,7 +111,7 @@ what you see`],
 ["t",`<table><caption>Mobile phones</caption><thead><tr><th>Kind</th><th>What was new</th></tr></thead><tbody><tr><td>1G</td><td>speech, not digital</td></tr><tr><td>2G (GSM)</td><td>digital, short messages</td></tr><tr><td>3G</td><td>internet</td></tr><tr><td>4G (LTE)</td><td>video</td></tr><tr><td>5G</td><td>very fast, hardly any delay</td></tr></tbody></table>`],
 ["v",`Many phones share the same air. Each can get its own frequency, FDMA, its own moment, TDMA, or its own code, CDMA. 3G uses codes, 4G many small frequencies.`],
 ["v",`On one of your slides GSM stands under 1G. It's 2G. The first generation wasn't digital at all.`],
-["s",`packetway`,`Four packets on their way, also when a router fails. Then the seven layers.`],
+["s",`packetway`,`First part: packets. Second part: seven layers.`],
 ["h",`What is the cloud?`],
 ["d",`Everyone says that the data is in the cloud. Where is that?`],
 ["v",`In large halls with many computers that belong to someone else. You rent what you need. Only the bare machine, or a machine with tools, or a finished program, such as your e-mail.`],
@@ -148,19 +151,27 @@ talk:[
 ],
 feeling:`<p>Corruption lives where nobody can see anything. An online system shows when a file came, who has it and for how long. Messages travel through the net in small packets, and the work is divided into seven layers. Data must stay secret, unchanged and available. Computers can find a lot, but people have to answer for the decision.</p>`,
 voice:{who:`The tower of files speaks`,text:`<p>I'm paper, stacked from floor to beam,<br>and somewhere in me, pale and thin,<br>there lies a bathroom, like a dream.<br>For fourteen months they kept it in.</p><p>I wasn't lost. I never moved.<br>They knew the shelf, they knew the tray.<br>Put on a light, and it is proved.<br>She'd have been washing since last May.</p>`},
+mistakes:[`People divide 100 by 40 and get 2.5 s. Megabits aren't megabytes.`],
 why:[`It finds the way for each packet, from one network to the next.`,`You use a finished program and don't have to look after the machines.`,`Pumps, meters and lamps have sensors and report by themselves.`,`Nobody may read it, nobody may change it, and it must work.`,`It's for people who want something from an office, for example a permit.`,`Everyone can see when something came and where it's been lying.`]
 });
 NAGAR.lesson(15,3,[
 ["h",`What should I look for?`],
-["v",`Whenever you hear about a programme, ask six things. What's it for? Who runs it? For whom is it? Who pays, and how much? What has been reached so far? And what does it have to do with building?`],
+["v",`Whenever you hear about a programme, ask six things. What's it for? Who runs it? For whom is it? Who pays, and how much? What has been reached so far? And what does it have to do with building? [[card]] has a line for each.`],
 ["g",FIG.card,`The card for one programme. One is enough for each.`],
 ["d",`That fits on a small card. And then I have them all in the same order.`],
 ["h",`Why should I write down the date?`],
 ["d",`On your card there's a line for the date. Isn't the number enough?`],
 ["v",`Suppose that you read, "80 % of the homes have a tap." Is that true?`],
 ["d",`I don't know. When was it written?`],
-["v",`There you have it. A number like that is like milk. It was good when it was bottled.`],
-["s",`oldcard`,`Read the same card after some years.`],
+["v",`There you have it. Read the same card again after some years in [[oldcard]]. A number like that is like milk. It was good when it was bottled.`],
+["s",`oldcard`,`Move the years, and see which lines of the card are still right.`],
+["d",`And if I need today's number and have only the old one?`],
+["v",`Then estimate it, and write "estimated" beside it. Say a programme wants solar roofs for 100 lakh homes. After 34 months 75 lakh have one.`],
+["b",`in one month = 75/34 = 2.2 lakh homes
+still missing = 100 − 75 = 25 lakh
+time = 25/2.2 = about 11 months`],
+["d",`If it goes on like that.`],
+["v",`That's what the word "estimated" is for.`],
 ["h",`Whom can I believe?`],
 ["d",`Someone from the relief colony sends me ten messages every day. In half of them there's a number.`],
 ["v",`Where do they come from?`],
@@ -188,17 +199,22 @@ talk:[
 ],
 feeling:`<p>You don't have to read everything. For each programme ask: what for, who, for whom, who pays, what has been reached, and what does it have to do with building? Write down the date and the source of every number, because numbers get old. Go to the official source, and connect what's new with something that you already know.</p>`,
 voice:{who:`The unread newspaper speaks`,text:`<p>I came at dawn, I smelled of ink,<br>on seven there was news for you:<br>the money for your drains. I think<br>I'd have been glad if someone knew.</p><p>They wrapped a fish in page thirteen,<br>the rest of me went stiff and pale.<br>Don't read me all. But read between<br>the film star and the summer sale.</p>`},
+mistakes:[`People learn "75 %" and forget the date.`],
 why:[`It made the programme, and it publishes the latest numbers.`,`It collects what research around the world has found out about the climate.`,`It comes shortly before the budget and describes how the economy is doing.`,`Without a date nobody can tell whether the number is still true.`,`Many questions are about roads, water, housing and towns.`,`Every year the aims change, and what has been reached changes as well.`]
 });
 NAGAR.lesson(15,4,[
+["v",`This is the longest chapter, because it collects all the mathematics of the town in one place. Don't read it in one evening. There are five kinds of questions in it.`],
+["t",`<table><caption>Which of the five is it?</caption><thead><tr><th>You see</th><th>Kind</th><th>Where</th></tr></thead><tbody><tr><td>many unknowns at the same time</td><td>a table, a matrix</td><td>the first three questions</td></tr><tr><td>something changes, or adds up</td><td>slopes, integrals, differential equations</td><td>from "How things change" to "If it depends on two things?"</td></tr><tr><td>something flows or turns</td><td>fields and complex numbers</td><td>the two questions after that</td></tr><tr><td>something may happen or not</td><td>chance</td><td>from "Chance" to "What does a heap of numbers say?"</td></tr><tr><td>no formula gives the answer</td><td>groping forward</td><td>from "Groping forward" on</td></tr></tbody></table>`],
 ["h",`Many equations at once`],
 ["d",`At the truss: at every joint two equations. And with the frames it became a table, a matrix.`],
 ["v",`And what did you want to know about the swinging frame?`],
 ["d",`At which speeds it swings by itself. They were called eigenvalues.`],
-["v",`Such a table pushes most things in some new direction. But in a few directions it only makes them longer or shorter. By how much, that's the eigenvalue.`],
-["b",`table [2 1 ; 1 2]: λ² − 4λ + 3 = 0 → λ = 3 and λ = 1`],
+["v",`Such a table pushes most things in some new direction. Look at the arrows in [[eigen]]. But in a few directions it only makes them longer or shorter. By how much, that's the eigenvalue.`],
+["v",`The eigenvalue is called λ, lambda. You find it where the table, with λ taken off its diagonal, squashes everything flat. Then its determinant is 0.`],
+["b",`table [2 1 ; 1 2]: (2 − λ)(2 − λ) − 1 × 1 = 0 → λ² − 4λ + 3 = 0 → λ = 3 and λ = 1`],
 ["g",FIG.eigen,`Eigenvectors of a matrix. What the table does to some arrows. Only two keep their direction.`],
-["v",`And you can check it at once. The sum of both is the sum of the diagonal, 2 + 2. Their product is the determinant, 4 − 1.`],
+["y",`PFDu9oVAE-g`,`A longer look at eigenvalues, with moving pictures (17 minutes).`],
+["v",`[[PFDu9oVAE-g]] shows such arrows in motion. And you can check your two numbers at once. The sum of both is the sum of the diagonal, 2 + 2. Their product is the determinant, 4 − 1.`],
 ["b",`2 × 2: λ² − (sum of the diagonal) λ + det A = 0
 in general: det(A − λI) = 0`],
 ["t",`<table><caption>From the eigenvalues of A you get those of</caption><thead><tr><th>Table</th><th>Eigenvalue</th></tr></thead><tbody><tr><td>Aᵐ</td><td>λᵐ</td></tr><tr><td>A⁻¹</td><td>1/λ</td></tr><tr><td>Aᵀ</td><td>λ</td></tr><tr><td>A² − 3A + 5I</td><td>λ² − 3λ + 5</td></tr><tr><td>triangular table</td><td>the numbers on its diagonal</td></tr></tbody></table>`],
@@ -247,7 +263,7 @@ Cholesky L = (1, 0), (2, 3)`],
 ["v",`Adding up is integrating, and asking how fast something changes is differentiating. And where's the largest moment?`],
 ["d",`Where the shear force is zero. Because at the top of a hill it's flat.`],
 ["t",`<table><caption>Slopes to know</caption><thead><tr><th>Function</th><th>Slope</th></tr></thead><tbody><tr><td>xⁿ</td><td>n xⁿ⁻¹</td></tr><tr><td>eˣ</td><td>eˣ</td></tr><tr><td>aˣ</td><td>aˣ ln a</td></tr><tr><td>ln x</td><td>1/x</td></tr><tr><td>sin x</td><td>cos x</td></tr><tr><td>cos x</td><td>−sin x</td></tr><tr><td>tan x</td><td>1/cos² x</td></tr><tr><td>u v</td><td>u′ v + u v′</td></tr><tr><td>u/v</td><td>(u′ v − u v′)/v²</td></tr><tr><td>xˣ</td><td>xˣ (1 + ln x)</td></tr></tbody></table>`],
-["v",`A flat place is a top if the slope is falling there, f″ below 0, and a bottom if f″ is above 0. If f″ is 0 and changes its sign, the curve only changes the way it bends.`],
+["v",`Find them in [[turn154]]. A flat place is a top if the slope is falling there, f″ below 0, and a bottom if f″ is above 0. If f″ is 0 and changes its sign, the curve only changes the way it bends.`],
 ["g",FIG.turn154,`Curve with its maximum, minima and points of inflection. y = (x² − 4)². Three flat places, and two points where the bending changes.`],
 ["v",`In such a curve the flat places are the maximum and the minima. Where the bending changes its side lies a point of inflection.`],
 ["b",`f = (x² − 4)²: f′ = 4x (x² − 4) = 0 at −2, 0, 2
@@ -334,7 +350,7 @@ f″ becomes s² F − s f(0) − f′(0)`],
 ["h",`And something that repeats?`],
 ["v",`Joseph Fourier said: every repeating thing is a sum of sines and cosines, even one with corners.`],
 ["g",FIG.four154,`Partial sums of a Fourier series (square wave). A square wave made of one, three and ten sines.`],
-["v",`These are partial sums of a Fourier series. x runs sideways, f(x) upwards. The little overshoot at the jump never goes away. It's called the Gibbs phenomenon.`],
+["v",`[[four154]] shows partial sums of a Fourier series. x runs sideways, f(x) upwards. The little overshoot at the jump never goes away. It's called the Gibbs phenomenon.`],
 ["b",`f(x) = a₀/2 + Σ(aₙ cos nx + bₙ sin nx)
 aₙ = (1/π) ∫ f cos nx dx, bₙ = (1/π) ∫ f sin nx dx, from −π to π`],
 ["b",`−1, then +1: (4/π)(sin x + sin 3x/3 + sin 5x/5 + ...)`],
@@ -408,7 +424,7 @@ independent: P(A and B) = P(A) P(B)`],
 ["v",`Now a question where nearly everyone is wrong. One in ten people is ill. A test finds 95 % of the ill, and is right for 89 % of the healthy. Yours is positive. How sure is it that you're ill?`],
 ["d",`95 %?`],
 ["g",FIG.kit154,`A thousand people take the test.`],
-["v",`Count a thousand. 194 are positive, and only 95 of them are ill.`],
+["v",`Count a thousand people, as in [[kit154]]. One in ten is ill, that's 100, and the test finds 95 % of them, 95. The other 900 are healthy, and it's wrong for 11 % of them, 99. So 95 + 99 = 194 are positive, and only 95 of them are ill.`],
 ["b",`chance to be ill when the test is positive = ill and positive/all positive = 95/194 = 49 %`],
 ["d",`Only half! Because there are so many more healthy people.`],
 ["v",`Thomas Bayes wrote it down: P(cause, if you see it) = P(cause) × P(see it, if cause)/sum over all causes.`],
@@ -438,7 +454,8 @@ the two multiplied: r²`],
 ["b",`next = x − f(x)/f′(x)
 x³ − 2x − 5 = 0, f′ = 3x² − 2: start at 2 → 2 − (−1)/10 = 2.1 → 2.0946`],
 ["g",FIG.newton,`Newton–Raphson method. Follow the tangent down to zero.`],
-["v",`This picture shows the Newton–Raphson method. x runs sideways and f(x) upwards.`],
+["y",`OgQNXe03lh4`,`Newton's method in motion (21 seconds).`],
+["v",`[[newton]] shows the Newton–Raphson method. x runs sideways and f(x) upwards. Choose another start in the second part of [[arrowturn]], and see it move in [[OgQNXe03lh4]].`],
 ["d",`Two steps, and it's right to three places!`],
 ["v",`Each step doubles the number of correct places. But if the curve is nearly flat where you start, the tangent shoots off into nowhere.`],
 ["b",`from the same formula
@@ -450,10 +467,12 @@ x³ − 2x − 5 = 0, f′ = 3x² − 2: start at 2 → 2 − (−1)/10 = 2.1 �
 ["b",`false position: x = a − f(a) (b − a)/[f(b) − f(a)]`],
 ["v",`Many equations at once: solve each for its own unknown and go round until nothing changes. If you always use the old values, that's Jacobi. If you use each new one at once, that's Gauss–Seidel, and it's faster. It's safe if in every row the number on the diagonal is larger than the others together.`],
 ["h",`How do I add up something that can't be added up?`],
-["v",`Cut it into strips. If you give each strip a straight top, that's the trapezoidal rule. If you lay a parabola over two strips at a time, that's Simpson.`],
+["g",FIG.strips154,`The same area with two straight tops, and with one parabola.`],
+["v",`Cut it into strips, as in [[strips154]]. If you give each strip a straight top, that's the trapezoidal rule. If you lay a parabola over two strips at a time, that's Simpson.`],
 ["b",`Simpson, strips of the width h: (h/3)(first + 4 × middle + last)
 ∫ eˣ from 0 to 1, h = ½: (1 + 4 × 1.64872 + 2.71828)/6 = 1.71886
 exact 1.71828`],
+["v",`The 1.64872 is e to the power ½, the 2.71828 is e.`],
 ["d",`With only two strips! And that's why Simpson needs an even number. He always takes two at once.`],
 ["b",`straight tops: (h/2)[y₀ + yₙ + 2 (all others)]
 Simpson: (h/3)[y₀ + yₙ + 4 (odd ones) + 2 (even ones)]`],
@@ -463,13 +482,11 @@ Simpson: (h/3)[y₀ + yₙ + 4 (odd ones) + 2 (even ones)]`],
 Simpson (b − a) h⁴ M/180, M = largest fourth slope`],
 ["b",`x⁴ + 10 from 0 to 4, Simpson with four strips: (1/3)[10 + 266 + 4 (11 + 91) + 2 × 26] = 245.33
 exact 244.80`],
-["v",`And going forward step by step, as with the water behind the weir, has the same trick. If you look only at the beginning of the step, you go a little wrong each time. If you look four times within the step and take an average, you're almost exact.`],
-["s",`arrowturn`,`The arrows, the straight line that finds zero, and the strips.`],
-["y",`OgQNXe03lh4`,`Newton's method in motion (21 seconds).`],
-["y",`PFDu9oVAE-g`,`A longer look at eigenvalues, with moving pictures (17 minutes).`],
+["v",`Take more strips in the third part of [[arrowturn]]. And going forward step by step, as with the water behind the weir, has the same trick. If you look only at the beginning of the step, you go a little wrong each time. If you look four times within the step and take an average, you're almost exact.`],
 ["b",`y′ = y, one step of 0.1: simple 1.1
 Runge-Kutta 1.10517
 exact 1.10517`],
+["s",`arrowturn`,`First part: arrows and a table. Second part: groping forward. Third part: cut into strips.`],
 ["b",`simple (Euler): y₁ = y₀ + h f(x₀, y₀)
 backward: y₁ = y₀ + h f(x₁, y₁)`],
 ["b",`twice: k₁ = h f(x₀, y₀), k₂ = h f(x₀ + h, y₀ + k₁), y₁ = y₀ + (k₁ + k₂)/2`],
@@ -484,7 +501,7 @@ backward: y₁ = y₀ + h f(x₁, y₁)`],
 ["v",`If the points aren't at equal distances, take Lagrange: for each point a piece that's 1 there and 0 at all others.`],
 ["h",`How do I practise it?`],
 ["d",`In the exam I'll have two minutes for each.`],
-["v",`Then learn to recognise which of the five it is. After that, most of them are short. And check with something simple: the sum of the diagonal, the units, or whether the answer can be as large as that.`],
+["v",`Then learn to recognise which of the five it is, from the table at the beginning: a table, a change, a flow, a chance, or groping. After that, most of them are short. And check with something simple: the sum of the diagonal, the units, or whether the answer can be as large as that.`],
 ["d",`That's how you taught me everything else.`],
 ["v",`It isn't anything else. It was under everything the whole time.`]
 ]);
@@ -498,6 +515,7 @@ talk:[
 ],
 feeling:`<p>The same mathematics lies under everything. Matrices solve many equations at once, and eigenvalues tell how something swings. Integrals add up small pieces. Differential equations describe how things change. Probability deals with floods and strength. And if nothing can be solved exactly, you get closer step by step. Always check with something simple.</p>`,
 voice:{who:`The slate speaks`,text:`<p>I've carried trusses, carried rain,<br>a beam, a flood, a swinging tank.<br>You wiped me clean, and drew again,<br>and always it's the same few, ranked:</p><p>to add, to change, to solve in rows,<br>to weigh a chance, to take a guess.<br>Who knows these five is one who knows<br>the whole town in its working dress.</p>`},
+mistakes:[`People take the 2 and 2 of the diagonal. That's right only if there are zeros above or below it.`,`People take three strips for Simpson. The rule always takes two at once.`,`People use the old y for all four k. Each one needs the k before it.`,`People put the old x into the second row. That's Jacobi, and it takes longer.`,`People forget the 45. Then they've counted only one order.`],
 why:[`Add up the diagonal. That's a quick check.`,`∫ e^(at) e^(−st) dt from 0 to infinity gives just this, if s is larger than a.`,`With every step, the number of correct places about doubles.`,`It lays one parabola over two strips at a time.`,`That's typical of it, and you can recognise it by that.`,`In each row, the number on the diagonal is larger than the others together.`]
 });
 NAGAR.lesson(15,5,[
@@ -510,23 +528,25 @@ NAGAR.lesson(15,5,[
 ["v",`That's all. Nearly every trap is made of a word that you read over. Of what? From where? Counting whom?`],
 ["h",`Two people work together`],
 ["d",`One needs 10 days for a wall, and the other needs 15. Together?`],
-["v",`First guess. More than 10 or less?`],
+["v",`Watch them build in the third part of [[passby]]. But first guess. More than 10 or less?`],
 ["d",`Less, because the second one helps. So 25 and 12.5 are both wrong before I've calculated anything.`],
 ["b",`work of one day, added: 1/10 + 1/15 = 1/6 → 6 days`],
-["v",`You can't add days. But you can add what each does in one day. The pipes of the tank are the same, and so are machines.`],
+["v",`How do you get from 1/6 to 6? In one day they do a sixth of the wall, so they need six days. You can't add days. But you can add what each does in one day. The pipes of the tank are the same, and so are machines.`],
 ["h",`There and back`],
 ["v",`You walk to the next village at 40 km/h. Let's say, you ride. And back at 60. What's the average?`],
+["v",`Go along in the second part of [[passby]].`],
 ["d",`50 is the trap. I'm on the slow way for longer, so it must be less than 50.`],
 ["b",`same distance at v₁ and v₂: average = 2 v₁ v₂/(v₁ + v₂) = 2 × 40 × 60/(40 + 60) = 48 km/h`],
 ["h",`A train goes by`],
 ["d",`With trains I never know how far I have to count.`],
-["v",`Draw it. Where's its nose at the beginning, and where's its tail at the end?`],
+["v",`Draw it, as in [[train]], or let it run in the first part of [[passby]]. Where's its nose at the beginning, and where's its tail at the end?`],
 ["g",FIG.train,`How far the train has to go until it has passed.`],
 ["d",`Past a pole it's only its own length. Past a platform it's both lengths together.`],
+["v",`Divide km/h by 3.6 and you have m/s, because an hour has 3600 seconds and a kilometre 1000 metres.`],
 ["b",`time = distance/speed
 150 m at 54 km/h = 15 m/s → 10 s`],
 ["b",`200 m + 300 m at 72 km/h = 20 m/s → 25 s`],
-["s",`passby`,`The train, the way there and back, and the two at one wall.`],
+["s",`passby`,`First part: a train goes by. Second part: there and back. Third part: two at one wall.`],
 ["h",`In how many ways?`],
 ["d",`With choosing and arranging, I mix them up every time.`],
 ["v",`Ask, does it make a difference if two of them change places? If five people sit in a row, it does.`],
@@ -558,6 +578,7 @@ talk:[
 ],
 feeling:`<p>Read slowly and calculate fast. Ask for every per cent, "of what?". Add up what each does in a day, not the days. Guess roughly before you calculate, so that you notice when something is wrong. Draw everything that has an order or a direction. Do the easy ones first, let the hard ones go, and sleep the night before.</p>`,
 voice:{who:`The watch speaks`,text:`<p>They say I'm cruel. I only tick,<br>the same for you as for the rest.<br>I've never made a question thick,<br>I've never hurried any guest.</p><p>You run because you hear me run.<br>Sit still a moment. Read it through.<br>Two minutes, and the thing is done.<br>I've sixty more, and all for you.</p>`},
+mistakes:[`People take the middle: 12.5 days and 50 km/h.`,`People leave out the train in (b) and get 15 s.`,`People take 210 for the committee and count each one six times.`],
 why:[`The second 10 % are taken from 110: 1.1 × 1.1 = 1.21.`,`72 km/h are 20 m/s, and the train has to travel 200 + 300 m.`,`In one hour, 1/6 + 1/3 = 1/2 of the tank gets full.`,`6 × 5 = 30, and each pair was counted twice.`,`North, then east, then south, and left of south is east.`,`On the slow way you spend more time: 2 × 30 × 60/90 = 40.`]
 });
 NAGAR.lesson(15,6,[
@@ -565,11 +586,13 @@ NAGAR.lesson(15,6,[
 ["v",`Today is Monday. What day is it in 100 days?`],
 ["d",`98 days are fourteen whole weeks. Two days are left. So Wednesday.`],
 ["v",`That's the whole secret of the calendar. Whole weeks change nothing. Only the days that are left over count, and people call them odd days.`],
+["v",`Take the whole weeks out of a year.`],
 ["b",`365 days = 52 × 7 + 1 → 1 odd day
 leap year: 366 days → 2 odd days`],
 ["d",`So my birthday moves on by one day of the week each year, and by two if a 29 February lies in between.`],
 ["v",`Right. A year is a leap year if 4 divides it. The full centuries are stricter, there it has to be 400. So 2000 was one and 1900 wasn't.`],
 ["d",`And how do I count through hundreds of years?`],
+["v",`In 100 years there are 25 that 4 divides. The hundredth itself mostly isn't a leap year, so 24. They give 2 odd days each, the other 76 one each.`],
 ["b",`100 years: 24 leap years + 76 others = 48 + 76 = 124 = 17 × 7 + 5 → 5 odd days
 200 years → 10 → 3
 300 years → 15 → 1
@@ -594,12 +617,14 @@ January to May: 3 + 0 + 3 + 2 + 3 = 11 → 4
 2016: leap year → 2016 + 28 = 2044`],
 ["v",`The rule fails if a year like 1900 or 2100 lies in between. And for very old dates, ask which calendar was in use. Today's began in 1582.`],
 ["h",`When do the two hands meet?`],
+["v",`Look at [[clock156]], and turn the hands yourself in the first part of [[twohands]].`],
 ["d",`The dealer's clock says twenty to five, which it isn't. The hands look like a straight line that somebody has bent.`],
 ["g",FIG.clock156,`4:40. The small hand has moved on as well, by two thirds of the way to 5.`],
 ["v",`How far does each one go in a minute?`],
 ["b",`long hand: 360°/60 = 6° a minute
 short hand: 30°/60 = 0.5° a minute
 the long one gains 5.5° a minute`],
+["v",`From 12, the short hand stands at 30° for each hour and half a degree for each minute. The long one stands at 6° for each minute. Subtract: 30 H + 0.5 M − 6 M.`],
 ["b",`angle = 30 × hours − 5.5 × minutes
 4:40: 120 − 220 = −100 → 100°`],
 ["v",`The minus only says which hand is in front. And if you get more than 180°, take it away from 360.`],
@@ -608,7 +633,7 @@ the long one gains 5.5° a minute`],
 ["b",`minutes = lead in degrees/5.5 = 60/5.5 = 10 10/11 → 10 10/11 minutes past two`],
 ["v",`For a right angle it must gain 90° more or less than that, for a straight line 180.`],
 ["d",`So in every hour once. Twenty-four times a day.`],
-["v",`Try it between eleven and one.`],
+["v",`Try it between eleven and one, in the second part of [[twohands]].`],
 ["d",`They meet at twelve. Only once in two hours! So eleven times in twelve hours.`],
 ["b",`in 12 hours: 11 times together, 11 times opposite, 22 times at a right angle
 in a day: 22, 22, 44`],
@@ -619,6 +644,7 @@ in a day: 22, 22, 44`],
 ["v",`And the other way round: another one gains 10 minutes an hour, was set at 6, and shows 1. What time is it really?`],
 ["b",`7 hours on the clock = 420 min
 420/70 = 6 true hours → 12 o'clock`],
+["s",`twohands`,`First part: the angle at any time. Second part: twelve hours go by, and every meeting is counted.`],
 ["h",`Average means: go back to the sum`],
 ["v",`Twenty children are 14 years old on average. With their teacher it's 16. How old is the teacher?`],
 ["b",`before: 20 × 14 = 280
@@ -652,6 +678,7 @@ three discounts of 20, 10 and 5 %: 0.8 × 0.9 × 0.95 = 0.684 → 31.6 % off`],
 ["b",`lead = 12 % of the valid votes, and 80 % of all are valid: 0.12 × 0.8 × all = 48 000 → all = 500 000`],
 ["h",`He sells at a loss and still earns`],
 ["v",`Two words first. Profit and loss are always per cent of what the dealer paid. A discount is per cent of what's on the label.`],
+["v",`That gives two ways to the same price, one from the cost and one from the label.`],
 ["b",`price = cost × (1 + profit)
 price = label × (1 − discount)
 label × (1 − discount) = cost × (1 + profit)`],
@@ -668,7 +695,7 @@ price of one: 11/10
 ["v",`And the milkman pours in water and also fills the jug too low. Write down what he paid for the milk he really gives away, and what he gets for it. That's always enough.`],
 ["h",`How much of each goes into the mix?`],
 ["d",`Rice for 48 and rice for 60, and it should come to 52.`],
-["v",`Look how far each one is away from 52.`],
+["v",`Look in [[mix156]] how far each one is away from 52.`],
 ["g",FIG.mix156,`The one that lies closer has to give more.`],
 ["b",`cheap : dear = (dear − mean) : (mean − cheap)
 60 − 52 = 8 parts of the cheap one
@@ -734,13 +761,14 @@ talk:[
 ],
 feeling:`<p>With calendars only the days left over after whole weeks count. With clocks the long hand gains 5.5° a minute. Turn every average into a sum and every per cent into a factor. Profit belongs to the cost, discount to the label. When you mix, take the distances crosswise. Remainders and last digits go in circles. And with "to be sure", count the worst luck.</p>`,
 voice:{who:`The dealer's scales speak`,text:`<p>I have two pans. I don't know names,<br>nor who is poor nor who is proud.<br>I've seen the milk, I've seen the games,<br>and never said a word out loud.</p><p>Put on what's paid, put on what's sold,<br>and take your thumb off, if you may.<br>The rest is only being told<br>which side went down, and by which way.</p>`},
+mistakes:[`People count 1947 as a full year. It had only begun.`,`People leave the short hand on the 4 and get 120° for (a).`,`People compare 60 with 72 and pity him.`],
 why:[`Two thirds of an hour have passed, so the short hand has moved on by 20°.`,`1.2 × 0.8 = 0.96.`,`The distances are 8 and 4, and they're taken crosswise.`,`Each 5 meets one of the many twos, and 25 = 5 × 5 counts twice.`,`Cost 100, price with profit 120, and 120 are three quarters of the label.`,`The teacher brings 16 of his own and lifts twenty others by 2 each.`]
 });
 NAGAR.lesson(15,7,[
 ["h",`How much does each do in a day?`],
 ["v",`One needs 20 days for the bank wall, another 30, the third 60. They begin together. The first leaves after two days, the second three days before the end.`],
 ["d",`Tenths and thirtieths and sixtieths...`],
-["v",`Avoid the fractions. Say the wall has 60 stones. 60, because 20, 30 and 60 all divide it.`],
+["v",`Avoid the fractions. Nobody told us how large the wall is, so we may choose. Say the wall has 60 stones. 60, because 20, 30 and 60 all divide it.`],
 ["b",`1st: 60/20 = 3 stones a day
 2nd: 60/30 = 2
 3rd: 60/60 = 1`],
@@ -772,6 +800,7 @@ tank = 16 → 16/5 = 3.2 h`],
 1 part = 6 × 60 = 360 litres → 24 × 360 = 8640 litres`],
 ["h",`Same road, two speeds`],
 ["v",`Before anything else, bring the units together.`],
+["v",`1000 metres in 3600 seconds is 5/18.`],
 ["b",`km/h × 5/18 = m/s
 72 km/h = 20 m/s`],
 ["d",`There and back I know: 2xy/(x + y). But with a third of the road at 60 and the rest at 40?`],
@@ -798,11 +827,13 @@ at 7: 820 − 120 = 700 km left
 ["b",`road 14, both 1 an hour
 at 8: 12 left → 12/2 = 6 h → 14 o'clock`],
 ["d",`With trains I add the length. Past a man who walks along?`],
-["v",`Then he's a pole that runs. Take the train's speed as he sees it.`],
+["v",`Then he's a pole that runs. Let two meet or one catch the other in [[catchup]]. Take the train's speed as he sees it.`],
 ["b",`train 52 km/h, man 10 km/h, same way: 42 km/h = 35/3 m/s
 24 s: 35/3 × 24 = 280 m long`],
+["s",`catchup`,`First part: towards each other. Second part: one behind the other.`],
 ["h",`The river helps, and then it doesn't`],
 ["v",`The boat from up there makes 18 km/h downstream and 10 up. What would it do on a lake?`],
+["v",`Add both and the river drops out, because it helps once and holds back once. Subtract, and the boat drops out.`],
 ["b",`still water: (18 + 10)/2 = 14
 river: (18 − 10)/2 = 4 km/h`],
 ["d",`So down is boat plus river, and up is boat minus river. And the average is what the river can't change.`],
@@ -811,7 +842,7 @@ river: (18 − 10)/2 = 4 km/h`],
 ["h",`He wins by 100 metres`],
 ["v",`In a race over 1000 m, A beats B by 100. How far is B when A arrives?`],
 ["d",`900. So whenever A runs 1000, B runs 900.`],
-["v",`And B beats C by 50.`],
+["v",`And B beats C by 50. Look at all three in [[race157]].`],
 ["b",`B 1000 → C 950
 B 900 → C 950 × 0.9 = 855
 A beats C by 145 m`],
@@ -844,6 +875,7 @@ inside the parcel: 3! = 6
 ["d",`The highest bar.`],
 ["v",`The heading, the units, the little print. Then the question. Only then the bar.`],
 ["g",FIG.pie157,`Pie chart. A pie chart: the whole circle is 360°, so 1 % is 3.6°.`],
+["v",`In [[pie157]] the whole circle, 360°, stands for 24 000 working people.`],
 ["b",`24 000 people
 private 80°: 80/360 = 22.2 % → 5333
 without work 150° → 10 000`],
@@ -864,6 +896,7 @@ talk:[
 ],
 feeling:`<p>Choose a size for the work, the tank or the road that all numbers divide, and the fractions are gone. Leaks take away. Bring units together first. Towards each other speeds add up, one behind the other they're subtracted, and a river is added going down and taken away going up. In races ask where the loser stands. Count places box by box, the picky one first. With charts read the heading before the bars.</p>`,
 voice:{who:`The ferry speaks`,text:`<p>Down with the river, up against,<br>I've gone both ways since I was new.<br>It never pushed me out of spite.<br>It only had its own way too.</p><p>They ask how fast I really am.<br>Add what I did, and halve it. There.<br>What helps you once and holds you once<br>is not a part of you. It's fair.</p>`},
+mistakes:[`People add up twentieths, thirtieths and sixtieths and lose one on the way.`,`People take 5 minutes as the difference instead of 15.`,`People think that the river takes as much as it gives.`],
 why:[`20 stones: 2 + 1 a day are 3, and 20/3 days would be 6.67.`,`Behind each other the speeds are subtracted: 90 km/h are 25 m/s.`,`Half of 18 + 10.`,`Two slow boxes: 9 choices for the first digit, then 9 again with the zero, then 8.`,`C runs 855 m while A runs 1000.`,`150/360 of 24 000.`]
 });
 NAGAR.lesson(15,8,[
@@ -871,7 +904,7 @@ NAGAR.lesson(15,8,[
 ["v",`Take paper. Parents above, children below, a double line between husband and wife. A plus for a man, a minus for a woman.`],
 ["g",FIG.tree158,`One line for each sentence. Then you only have to read.`],
 ["d",`"The only son of my mother's mother." Mother's mother goes two steps up. Her son is one step down again, beside my mother. So he's my uncle, and the aunt is his niece.`],
-["v",`Two sentences save most of the work. "The only daughter of my father" is me, if I'm a woman, or else my sister. "The only son of my father's father" is my father.`],
+["v",`That's [[tree158]]. Two sentences save most of the work. "The only daughter of my father" is me, if I'm a woman, or else my sister. "The only son of my father's father" is my father.`],
 ["d",`And "the only daughter of my mother-in-law"?`],
 ["v",`Who's saying it?`],
 ["d",`Vishal. A man. So it's his wife. Then the girl he's introducing is his daughter.`],
@@ -895,6 +928,7 @@ seen from behind: 27 − number, A ↔ Z, B ↔ Y`],
 ["h",`Left, right, and how far from home`],
 ["v",`Draw north to the top. Turning right goes with the clock.`],
 ["d",`30 north, left, 40, left, 50. Then I'm 20 south and 40 west.`],
+["v",`The two ways stand at a right angle, so Pythagoras gives the straight way home.`],
 ["b",`straight back: √(west² + south²) = √(40² + 20²) = 44.7 m`],
 ["v",`Add up north against south, and east against west. Everything else drops out. In the evening the sun is in the west, so shadows fall to the east. In the morning it's the other way round.`],
 ["d",`"Two are talking face to face before sunset. Mohit's shadow falls to his right." So east is on Mohit's right. Then he looks north, and Sumit south.`],
@@ -913,7 +947,7 @@ seen from behind: 27 − number, A ↔ Z, B ↔ Y`],
 ["v",`Then you needn't find the answer, only whether it can be found. Try each one alone first, and forget the other.`],
 ["h",`The cake that was painted`],
 ["n",`The cake is a cube with green icing on all six sides. It's being cut.`],
-["d",`Three cuts along each edge. That's four pieces each way, so 64.`],
+["d",`Three cuts along each edge, as in [[cube158]]. That's four pieces each way, so 64.`],
 ["g",FIG.cube158,`Corners have three painted sides, edges two, the middle of a side one, and the heart none.`],
 ["b",`n pieces along an edge
 all: n³
@@ -922,6 +956,7 @@ two sides: 12(n − 2)
 one side: 6(n − 2)²
 none: (n − 2)³`],
 ["b",`n = 4: 64 = 8 + 24 + 24 + 8`],
+["v",`Take a larger cake in the first part of [[cutcube]], and let it show only the pieces with two painted sides, or with none. Where do the numbers come from? A cube has 8 corners. It has 12 edges, and each edge has n pieces without its two corners, n − 2. It has 6 sides, each with a square of n − 2 in the middle. And the heart is a smaller cube.`],
 ["v",`Check with the sum, it must come out. If the sides have different colours, go along the twelve edges and ask what meets there.`],
 ["h",`The children's dice`],
 ["v",`On an ordinary one, opposite sides make 7. In exams that's only true if they say so.`],
@@ -931,26 +966,29 @@ none: (n − 2)³`],
 picture 2: 4, 3, 6
 from 4 with the clock: 5, 1 and 3, 6 → 5 opposite 3, 1 opposite 6, 4 opposite 2`],
 ["v",`You can also collect neighbours. Whoever is a neighbour of four numbers has only one left.`],
+["v",`And if it's unfolded, look for a straight row in [[dice158]], or fold it up in the second part of [[cutcube]].`],
 ["g",FIG.dice158,`A die that's been unfolded. In a straight row, every second one is opposite.`],
+["s",`cutcube`,`First part: a painted cake. Second part: a die folds up.`],
 ["h",`Who eats what?`],
 ["v",`160 guests. 65 take tea, 75 take coffee, 30 neither. How many take both?`],
 ["d",`65 + 75 = 140, but only 130 are there. Ten were counted twice.`],
 ["g",FIG.venn158,`Venn diagram. Start in the middle and work your way out.`],
 ["b",`two groups: all = A + B − both + neither
 three groups: all = A + B + C − (AB + BC + CA) + ABC + none`],
-["v",`"Tea and coffee" includes those who take all three. "Only tea and coffee" doesn't. That one little word decides everything.`],
+["v",`For three groups begin in the middle of [[venn158]], with those who take everything. "Tea and coffee" includes those who take all three. "Only tea and coffee" doesn't. That one little word decides everything.`],
 ["v",`Sentences can be drawn as circles, too. "Some actors are dancers. All dancers are fat."`],
 ["d",`Then the dancers lie wholly in the fat ones, and some actors among them. So some actors are fat. All of them, I can't say.`],
 ["v",`Only what's true in every possible picture follows.`],
 ["h",`In the mirror`],
 ["n",`The bride stands in front of the mirror. On the wall behind her is the word MAGAZINE, and in the mirror it's the wrong way round.`],
 ["g",FIG.mirror158,`Mirror: left and right change. Water: top and bottom change.`],
+["v",`Compare the mirror with the water in [[mirror158]].`],
 ["d",`The order runs backwards, and every letter is turned as well.`],
 ["v",`Some don't mind. A, H, I, M, O, T, U, V, W, X, Y look the same in the mirror. In the water it's B, C, D, E, H, I, K, O, X.`],
 ["v",`Look for one letter that's different in all four answers. Don't read the whole word.`],
 ["h",`Folding, and cutting with scissors`],
 ["d",`The children are folding paper stars. They fold it twice, cut out a corner, and when they open it, there are four.`],
-["v",`Open it in your head just as they do, but backwards. The last fold first. Every fold is a mirror, and what's cut out appears on the other side again.`],
+["v",`Open it in your head just as they do, but backwards, step by step as in [[fold158]]. The last fold first. Every fold is a mirror, and what's cut out appears on the other side again.`],
 ["g",FIG.fold158,`Folded twice, cut once: four holes. The fold lines are the mirrors.`],
 ["v",`With see-through paper that's only folded and not cut, one half lands on the other, mirrored. Nothing disappears. So what doesn't lie on its twin must still be seen.`],
 ["h",`Which one doesn't belong?`],
@@ -971,6 +1009,7 @@ talk:[
 ],
 feeling:`<p>Never in your head, always on paper. Family: parents above, children below. Ways: north against south, east against west. Rows: left plus right minus one. Cubes: count corners, edges, sides and heart. Dice: go round from the common number. Groups: begin in the middle where all meet. Folds are mirrors. And if several pictures fit, only what's true in all of them follows.</p>`,
 voice:{who:`The bride's mirror speaks`,text:`<p>I show you all, and all reversed,<br>the parting on the other side.<br>You laughed at me, when you were first<br>too small to reach me, little bride.</p><p>I never lied. I only stand<br>across from you, and that is why.<br>Whoever faces you, their hand<br>moves to your left, and so do I.</p>`},
+mistakes:[`People take n = 3, because there are three cuts.`,`People take 105 as exactly two.`,`People turn left on the paper and not from the walker's side.`],
 why:[`Her mother-in-law's only daughter would be her husband's sister; for a man it's his wife.`,`East and west cancel, only 20 m remain.`,`14 + 4 + 7, if neither sits between.`,`6 × (4 − 2)² = 24.`,`65 + 75 − 130.`,`Folding shows each cut again on the other side of the fold.`]
 });
 NAGAR.lesson(15,9,[
@@ -1030,7 +1069,13 @@ aim at, a pretext for, averse to`],
 ["v",`At a point, in a big city or a country. The boat arrives at the jetty.`],
 ["h",`Words I've never seen`],
 ["d",`Benign. Callow. Taciturn. How am I to learn 3000 of them?`],
-["v",`Ten a day, each with a sentence of your own. And learn the parts. "Bene" is good, "mal" is bad, "phobia" is fear, "mis" and "anti" are against.`],
+["v",`Ten a day, each with a sentence of your own. Like this:`],
+["b",`The crack looked benign, but it was the first sign
+The callow helper trusted every rope
+The taciturn mason only nodded
+A garrulous clerk and a discrepancy in the bills
+Overtime exacerbates the mistakes`],
+["v",`And learn the parts. "Bene" is good, "mal" is bad, "phobia" is fear, "mis" and "anti" are against.`],
 ["t",`<table><caption>Words from class, A to C</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>abysmal, egregious</td><td>very bad</td></tr><tr><td>exacerbate</td><td>make worse</td></tr><tr><td>adamant</td><td>won't give way</td></tr><tr><td>admonish, reprimand, castigate, censure, chastise</td><td>scold, each harder than the last</td></tr><tr><td>alacrity</td><td>cheerful readiness</td></tr><tr><td>allure</td><td>attraction</td></tr><tr><td>antecedent</td><td>what goes before</td></tr><tr><td>apprise</td><td>inform</td></tr><tr><td>arduous</td><td>very hard</td></tr><tr><td>assiduous</td><td>hard-working</td></tr><tr><td>avarice</td><td>greed</td></tr><tr><td>bacchanalian</td><td>wild feasting</td></tr><tr><td>banal</td><td>ordinary</td></tr><tr><td>bane</td><td>what ruins</td></tr><tr><td>bastion</td><td>fortress</td></tr><tr><td>beget</td><td>bring forth</td></tr><tr><td>belabour</td><td>go over again and again</td></tr><tr><td>belligerent</td><td>hostile</td></tr><tr><td>benevolent</td><td>kind</td></tr><tr><td>benign</td><td>harmless</td></tr><tr><td>blasphemy</td><td>insult to what is holy</td></tr><tr><td>blithe</td><td>cheerful</td></tr><tr><td>bovine</td><td>like a cow</td></tr><tr><td>burgeon</td><td>grow fast</td></tr><tr><td>burlesque</td><td>mocking imitation</td></tr><tr><td>cacophony</td><td>harsh noise</td></tr><tr><td>cajole</td><td>persuade by flattery</td></tr><tr><td>callow</td><td>immature</td></tr><tr><td>candour</td><td>honesty</td></tr><tr><td>capitulate</td><td>surrender</td></tr><tr><td>capricious</td><td>changes without reason</td></tr><tr><td>categorical</td><td>without conditions</td></tr></tbody></table>`],
 ["t",`<table><caption>Words from class, C to E</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>chagrin</td><td>annoyed shame</td></tr><tr><td>charisma</td><td>power to attract people</td></tr><tr><td>charlatan</td><td>fraud, quack</td></tr><tr><td>chicanery</td><td>trickery</td></tr><tr><td>chimera</td><td>illusion</td></tr><tr><td>choleric</td><td>hot-tempered</td></tr><tr><td>chronic</td><td>lasting</td></tr><tr><td>circumlocution</td><td>talking around it</td></tr><tr><td>clandestine</td><td>secret</td></tr><tr><td>condone</td><td>overlook, tolerate</td></tr><tr><td>conjecture</td><td>guess</td></tr><tr><td>construe</td><td>interpret</td></tr><tr><td>contagion</td><td>spread of illness by touch</td></tr><tr><td>contrite</td><td>sorry for it</td></tr><tr><td>countenance</td><td>face</td></tr><tr><td>coup</td><td>sudden brilliant move, also seizing power</td></tr><tr><td>cringe</td><td>shrink with embarrassment</td></tr><tr><td>cue</td><td>signal</td></tr><tr><td>dauntless</td><td>fearless</td></tr><tr><td>delicacy</td><td>fineness</td></tr><tr><td>depict</td><td>show in a picture</td></tr><tr><td>desolate</td><td>lonely, empty</td></tr><tr><td>destitute</td><td>without the basic things</td></tr><tr><td>diabolical</td><td>devilish</td></tr><tr><td>discrepancy</td><td>two facts that don't agree</td></tr><tr><td>dismantle</td><td>take apart</td></tr><tr><td>edifice</td><td>large building</td></tr><tr><td>elegy</td><td>poem for the dead</td></tr><tr><td>endeavour</td><td>try hard</td></tr><tr><td>endure</td><td>bear</td></tr><tr><td>enigma</td><td>riddle</td></tr><tr><td>epitaph</td><td>words on a grave</td></tr><tr><td>extinction</td><td>dying out</td></tr><tr><td>extricate</td><td>free from a difficulty</td></tr></tbody></table>`],
 ["t",`<table><caption>Words from class, E to G</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>exculpate</td><td>clear of guilt</td></tr><tr><td>exigency</td><td>urgent need</td></tr><tr><td>extrapolation</td><td>carrying known facts on into the unknown</td></tr><tr><td>facetious</td><td>joking at the wrong time</td></tr><tr><td>facilitate</td><td>make easier</td></tr><tr><td>fallacious</td><td>based on false reasoning</td></tr><tr><td>fatuous</td><td>foolish</td></tr><tr><td>fawning</td><td>flattering</td></tr><tr><td>felicitous</td><td>well chosen</td></tr><tr><td>fervour</td><td>strong feeling</td></tr><tr><td>flag</td><td>cloth on a pole, also to grow tired</td></tr><tr><td>fledgling</td><td>young bird, beginner</td></tr><tr><td>flout</td><td>openly disregard</td></tr><tr><td>foment</td><td>stir up</td></tr><tr><td>forestall</td><td>prevent by acting first</td></tr><tr><td>frugality</td><td>not wasting</td></tr><tr><td>futile</td><td>useless</td></tr><tr><td>gainsay</td><td>contradict</td></tr><tr><td>garrulous</td><td>talks too much</td></tr><tr><td>goad</td><td>urge on</td></tr><tr><td>gouge</td><td>scoop out</td></tr><tr><td>grandiloquent</td><td>pompous</td></tr></tbody></table>`],
