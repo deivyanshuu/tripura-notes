@@ -33,7 +33,7 @@ theory:`<p>This part is for looking things up. The lesson above puts one envelop
 <p class="trap"><b>Where people slip in the exam.</b> In every code the safety of the public stands above loyalty to the employer. To go outside is right only if the harm is serious, you have proof, and the way inside has failed. And amoral isn't immoral.</p>`,
 solved:[
 {t:"Is the weak steel cheaper?",level:"basic",given:"It saves 2 lakh. The chance that the building fails rises by 1 in 1000 each year. It should stand for 50 years, and a new one costs 300 lakh. 200 people live in it.",req:"The answer of each of the four questions.",assume:"The chance is small, so the years can simply be added up. p is the chance in a year, n the years, K the cost of a new building, D the expected damage.",eq:"D = p × n × K",
-rows:[["<b>What comes of it?</b> Expected damage","0.001 × 50 × 300","15 lakh against 2 saved: no"],["<b>If everybody did it?</b> Of 1000 such buildings, fail in 50 years","1000 × 0.001 × 50","50: no"],["<b>Whose right?</b> People who don't know of it","200 of 200","no"],["<b>What do I become?</b> I'd sign again","the 2nd time is easier","no"]],
+rows:[["<b>What comes of it?</b> Expected damage","0.001 per year × 50 years × 300 lakh","15 lakh against 2 lakh saved: no"],["<b>If everybody did it?</b> Of 1000 such buildings, fail in 50 years","1000 × 0.001 × 50","50: no"],["<b>Whose right?</b> People who don't know of it","200 of 200","no"],["<b>What do I become?</b> I'd sign again","the 2nd time is easier","no"]],
 answer:"Four times no.",meaning:"If the first sum had come out the other way round, the other three would still say no. That's why one question isn't enough.",mistakes:"People stop after the first question, and somebody finds a sum that suits him."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Write down every test and every decision with its date. Take no gifts from anyone whose work you check. Say in writing when something isn't safe.</p>
@@ -80,7 +80,7 @@ theory:`<p>This part is for looking things up. The lesson above follows one appl
 <p class="trap"><b>Where people slip in the exam.</b> The router works in layer 3, the switch in layer 2. SaaS is the finished program, IaaS the bare machine. And bits aren't bytes: divide by 8.</p>`,
 solved:[
 {t:"Cables, addresses and a drawing",level:"basic",given:"(a) Six computers, each joined to each. (b) Addresses of 32 bits. (c) A drawing of 100 megabytes, 40 megabits a second.",req:"(a) The cables. (b) How many addresses. (c) The time.",assume:"The line is free for you alone. n is the number of computers, M the size of the file in megabytes, v the speed in megabits a second.",eq:"N = n(n − 1)/2<br>t = 8M/v",
-rows:[["<b>(a)</b> Each has 5, and each cable is counted twice","6 × 5/2","15 cables"],["<b>(b)</b> Each bit is 0 or 1","2³²","4.29 billion"],["<b>(c)</b> 1 byte = 8 bits","100 × 8/40","20 s"]],
+rows:[["<b>(a)</b> Each has 5, and each cable is counted twice","6 × 5/2","15 cables"],["<b>(b)</b> Each bit is 0 or 1","2³²","4.29 billion"],["<b>(c)</b> 1 byte = 8 bits","100 megabytes × 8 = 800 megabits; (800 megabits)/(40 megabits per second)","20 s"]],
 answer:"15 cables, 4.29 billion addresses, 20 seconds.",meaning:"With 60 computers the mesh would need 1770 cables ([[topo152]]). That's why offices use a star.",mistakes:"People divide 100 by 40 and get 2.5 s. Megabits aren't megabytes."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Show online where each application lies and by when it has to be done. Leave a counter for those without a phone. Keep the computers of the waterworks off the open net.</p>
@@ -122,7 +122,7 @@ theory:`<p>This part is for looking things up. The lesson above shows how to kee
 <p class="trap"><b>Where people slip in the exam.</b> Exams ask for the latest number, and books have an older one. Never learn a number without its date.</p>`,
 solved:[
 {t:"A finished card",level:"basic",given:"PM Surya Ghar, solar roofs for homes. Ministry of renewable energy, since February 2024. Aim: 1 crore homes. December 2026: 75 lakh.",req:"What has been reached, and when it could be finished.",assume:"It goes on at the same speed. Z is the aim, N what was reached, m the months so far, T the months still to go.",eq:"T = (Z − N)/(N/m)",
-rows:[["<b>The aim in lakh</b>","1 crore = 100 lakh","100 lakh homes"],["<b>Reached</b>","75/100","75 %"],["<b>Months since it began</b>","2 × 12 + 10","34"],["<b>In one month</b>","75/34","2.2 lakh homes"],["<b>Still to go</b>","(100 − 75)/2.2","11 months, so about the end of 2027"]],
+rows:[["<b>The aim in lakh</b>","1 crore = 100 lakh","100 lakh homes"],["<b>Reached</b>","(75 lakh)/(100 lakh)","75 %"],["<b>Months since it began</b>","2 × 12 + 10","34 months"],["<b>In one month</b>","(75 lakh)/(34 months)","2.2 lakh homes"],["<b>Still to go</b>","(100 lakh − 75 lakh)/(2.2 lakh a month)","11 months, so about the end of 2027"]],
 answer:"75 % in December 2026, finished about November 2027 (estimated).",meaning:"Write the date beside the 75, or in a year the card is wrong ([[oldcard]]).",mistakes:"People learn \"75 %\" and forget the date."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Keep the cards in one box, each with its date. Before every exam go once through all of them, with the ministry's page beside you.</p>
@@ -232,13 +232,13 @@ theory:`<p>This part is for looking things up. The lesson above shows how to fin
 <p class="trap"><b>Where people slip in the exam.</b> The average speed isn't the middle of the two speeds. 20 % up and 20 % down is 4 % less. And ask each time: 20 % of what?</p>`,
 solved:[
 {t:"Together, and there and back",level:"main",given:"(a) One needs 10 days for a wall, the other 15. (b) The same way at 40 and back at 60 km/h.",req:"(a) The days together. (b) The average speed.",assume:"Nobody stands in the other's way. a and b are the days of each alone, T the days together.",eq:"1/T = 1/a + 1/b<br>v = 2v<sub>1</sub>v<sub>2</sub>/(v<sub>1</sub> + v<sub>2</sub>)",
-rows:[["<b>(a) In one day</b>","1/10 + 1/15 = 3/30 + 2/30","1/6 of the wall"],["<b>(a) Days</b>","1/(1/6)","6"],["<b>(b)</b> Less than 50, because the slow way lasts longer","2 × 40 × 60/(40 + 60)","48 km/h"]],
+rows:[["<b>(a) In one day</b>","1/10 + 1/15 = 3/30 + 2/30","1/6 of the wall"],["<b>(a) Days</b>","1 wall/(1/6 of the wall in a day)","6 days"],["<b>(b)</b> Less than 50, because the slow way lasts longer","(2 × 40 km/h × 60 km/h)/(40 km/h + 60 km/h)","48 km/h"]],
 answer:"6 days, 48 km/h.",meaning:"Both answers were bounded before you calculated: less than 10, less than 50 ([[passby]]).",mistakes:"People take the middle: 12.5 days and 50 km/h."},
 {t:"A pole, a platform, a price",level:"basic",given:"(a) A train of 150 m at 54 km/h passes a pole. (b) One of 200 m at 72 km/h passes a platform of 300 m. (c) A price goes up by 20 % and down by 20 %.",req:"The two times, and the price.",assume:"From the nose at the beginning to the tail at the end. L is the way, v the speed, q each change as a factor.",eq:"t = L/v<br>q = q<sub>1</sub> × q<sub>2</sub>",
-rows:[["<b>(a) Speed</b>","54/3.6","15 m/s"],["<b>(a) Time</b>","150/15","10 s"],["<b>(b) Speed</b>","72/3.6","20 m/s"],["<b>(b) Time,</b> both lengths ([[train]])","(200 + 300)/20","25 s"],["<b>(c)</b>","1.2 × 0.8","0.96, so 4 % less"]],
+rows:[["<b>(a) Speed</b>","54/3.6, because 1 m/s = 3.6 km/h","15 m/s"],["<b>(a) Time</b>","(150 m)/(15 m/s)","10 s"],["<b>(b) Speed</b>","72/3.6","20 m/s"],["<b>(b) Time,</b> both lengths ([[train]])","(200 + 300)/20","25 s"],["<b>(c)</b>","1.2 × 0.8","0.96, so 4 % less"]],
 answer:"10 s, 25 s, 4 % less.",meaning:"A change in per cent is a factor, and factors are multiplied.",mistakes:"People leave out the train in (b) and get 15 s."},
 {t:"Does it matter who changes places?",level:"basic",given:"(a) Five people in a row. (b) A committee of three from seven.",req:"In how many ways?",assume:"Everybody is a different person.",eq:"n! = n(n − 1) … 1<br>nCr = n!/[r!(n − r)!]",
-rows:[["<b>(a)</b> Changing places makes a new row","5 × 4 × 3 × 2 × 1","120"],["<b>(b)</b> It doesn't make a new committee, so divide by 3!","7 × 6 × 5/(3 × 2 × 1)","35"]],
+rows:[["<b>(a)</b> Changing places makes a new row","5 × 4 × 3 × 2 × 1","120 rows"],["<b>(b)</b> It doesn't make a new committee, so divide by 3!","(7 × 6 × 5)/(3 × 2 × 1)","35 committees"]],
 answer:"120 rows, 35 committees.",meaning:"If the three also got different posts, it would be 7 × 6 × 5 = 210.",mistakes:"People take 210 for the committee and count each one six times."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Practise with a watch. Keep a list of the traps that caught you, and read it before the exam.</p>
@@ -246,12 +246,12 @@ apply:`<div class="apply">
 code:[],
 stops:`The watch does not "spend" itself; time allocation is a strategy you set before the paper.`,
 practice:[
-{level:"basic",q:"Successive changes of +10 % and +10 % give:",o:["20 %","21 %","19 %","22 %"],a:1,w:"10 + 10 + 1."},
-{level:"basic",q:"A train 200 m long at 72 km/h passes a 300 m platform in:",o:["10 s","15 s","25 s","30 s"],a:2,w:"500/20."},
-{level:"pre",q:"Pipes fill a tank in 6 h and 3 h; together:",o:["2 h","4.5 h","9 h","1.5 h"],a:0,w:"1/6 + 1/3 = 1/2."},
+{level:"basic",q:"Successive changes of +10 % and +10 % give:",o:["20 %","21 %","19 %","22 %"],a:1,w:"a + b + ab/100 = 10 + 10 + 10 × 10/100 = 21 %."},
+{level:"basic",q:"A train 200 m long at 72 km/h passes a 300 m platform in:",o:["10 s","15 s","25 s","30 s"],a:2,w:"It covers its own length and the platform: 200 m + 300 m = 500 m. 72 km/h = 20 m/s. (500 m)/(20 m/s) = 25 s."},
+{level:"pre",q:"Pipes fill a tank in 6 h and 3 h; together:",o:["2 h","4.5 h","9 h","1.5 h"],a:0,w:"In one hour they fill 1/6 + 1/3 = 1/2 of the tank, so 2 hours."},
 {level:"pre",q:"Number of ways to choose 2 from 6:",o:["12","15","30","36"],a:1,w:"⁶C₂."},
 {level:"pre",q:"Facing north, turn right, then right again, then left: now facing:",o:["North","South","East","West"],a:2,w:"N → E → S → E."},
-{level:"main",ar:true,q:"Assertion (A): The average speed for a round trip at 30 and 60 km/h is 40 km/h. Reason (R): Average speed over equal distances is the harmonic mean of the speeds.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"2 × 30 × 60/90."}],
+{level:"main",ar:true,q:"Assertion (A): The average speed for a round trip at 30 and 60 km/h is 40 km/h. Reason (R): Average speed over equal distances is the harmonic mean of the speeds.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"(2 × 30 km/h × 60 km/h)/(30 km/h + 60 km/h) = 40 km/h."}],
 remember:["20 % of what?", "Add the work of one day, never the days.", "Same way at two speeds: 2 v₁ v₂/(v₁ + v₂).", "Train: pole own length, platform both.", "Order matters: n!. Only choosing: divide.", "First everything that's easy, two minutes at most."],
 formulas:[["Successive change","a + b + ab/100"],["Average speed","2xy/(x + y)"],["Combinations","nCr = n!/[r!(n − r)!]"]],
 relief:"The hall is empty again. On the last desk lies the sheet with the trial exam, and beside the wrong answers stands, in small writing, what was read over.",
@@ -285,7 +285,7 @@ answer:"A Tuesday.",meaning:"You never had to know a calendar, only what's left 
 rows:[["<b>(a)</b> ([[clock156]])","30 × 4 − 5.5 × 40","−100°, so 100°"],["<b>(b) Lead of the short hand at 2</b>","2 × 30","60°"],["<b>(b)</b> The long one gains 5.5° a minute","60/5.5","10.9 min"]],
 answer:"100°, and at about 2:11.",meaning:"They don't meet at 2:10, because the short hand has moved on.",mistakes:"People leave the short hand on the 4 and get 120° for (a)."},
 {t:"The milkman",level:"main",given:"He pays Rs 72 for a litre of milk and sells at only Rs 60. But he pours 200 ml of water into each litre of milk, and his litre jug holds only 800 ml.",req:"The profit in per cent.",assume:"All of it is sold. Water costs nothing. C is what he paid, S what he gets, p the profit.",eq:"p = (S − C)/C",
-rows:[["<b>Out of 1 litre of milk he makes</b>","1000 + 200","1200 ml"],["<b>Jugs that he sells</b>","1200/800","1.5"],["<b>He gets</b>","1.5 × 60","Rs 90"],["<b>Profit,</b> per cent of what he paid","(90 − 72)/72","25 %"]],
+rows:[["<b>Out of 1 litre of milk he makes</b>","1000 ml + 200 ml","1200 ml"],["<b>Jugs that he sells</b>","(1200 ml)/(800 ml)","1.5 jugs"],["<b>He gets</b>","1.5 × Rs 60","Rs 90"],["<b>Profit,</b> per cent of what he paid","(Rs 90 − Rs 72)/(Rs 72)","25 %"]],
 answer:"25 % profit.",meaning:"He seems to lose 12 rupees on each litre and still earns.",mistakes:"People compare 60 with 72 and pity him."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>On the site too, turn every "per cent extra" of the contract into a factor, and write down of what it's taken.</p>
@@ -293,12 +293,12 @@ apply:`<div class="apply">
 code:[],
 stops:`Scales don't "know" anything. They compare two weights, and only as well as they're looked after.`,
 practice:[
-{level:"basic",q:"What's the angle between the hands at 4:40?",o:["80°","90°","100°","120°"],a:2,w:"120 − 5.5 × 40 = −100."},
-{level:"basic",q:"A price rises by 20 % and then falls by 20 %. In the end it is",o:["as before","4 % lower","4 % higher","2 % lower"],a:1,w:"1.2 × 0.8 = 0.96."},
-{level:"pre",q:"Rice at 48 and at 60 rupees is mixed to sell at 52. In which ratio?",o:["1 : 2","2 : 1","3 : 2","4 : 3"],a:1,w:"(60 − 52) : (52 − 48) = 8 : 4."},
-{level:"pre",q:"How many zeros stand at the end of 50!?",o:["10","11","12","14"],a:2,w:"50/5 + 50/25 = 10 + 2."},
-{level:"pre",q:"By how much must a dealer raise the label above the cost, so that he still gains 20 % after 25 % discount?",o:["45 %","50 %","60 %","75 %"],a:2,w:"1.2/0.75 = 1.6."},
-{level:"main",ar:true,q:"Assertion (A): When a 56-year-old teacher joins 20 children with an average age of 14, the average becomes 16. Reason (R): An average is the sum divided by the number.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"(280 + 56)/21 = 16."}],
+{level:"basic",q:"What's the angle between the hands at 4:40?",o:["80°","90°","100°","120°"],a:2,w:"30° × 4 − 5.5° × 40 = 120° − 220° = −100°, so 100°."},
+{level:"basic",q:"A price rises by 20 % and then falls by 20 %. In the end it is",o:["as before","4 % lower","4 % higher","2 % lower"],a:1,w:"1.2 × 0.8 = 0.96, so 4 % less."},
+{level:"pre",q:"Rice at 48 and at 60 rupees is mixed to sell at 52. In which ratio?",o:["1 : 2","2 : 1","3 : 2","4 : 3"],a:1,w:"(60 − 52) : (52 − 48) = 8 : 4 = 2 : 1, cheap to dear."},
+{level:"pre",q:"How many zeros stand at the end of 50!?",o:["10","11","12","14"],a:2,w:"Count the fives: 50/5 + 50/25 = 10 + 2 = 12."},
+{level:"pre",q:"By how much must a dealer raise the label above the cost, so that he still gains 20 % after 25 % discount?",o:["45 %","50 %","60 %","75 %"],a:2,w:"Label × 0.75 = cost × 1.2, so label = 1.2/0.75 = 1.6 times the cost, 60 % more."},
+{level:"main",ar:true,q:"Assertion (A): When a 56-year-old teacher joins 20 children with an average age of 14, the average becomes 16. Reason (R): An average is the sum divided by the number.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"20 children × 14 years = 280 years. (280 + 56)/21 = 16 years."}],
 remember:["Only the days left over count: year 1, leap year 2, centuries 5, 3, 1, 0.", "Angle = 30H − 5.5M.", "Average: go back to the sum. Per cent: make it a factor.", "Label × (1 − discount) = cost × (1 + profit).", "Mix crosswise, the closer one gives more.", "Zeros of n!: count the fives.", "\"To be sure\" means the worst luck, plus one."],
 formulas:[["Two changes in a row","a + b + ab/100"],["Clock","30H − 5.5M"],["Mixture","cheap : dear = (dear − mean) : (mean − cheap)"],["Label and cost","label = cost × (1 + profit)/(1 − discount)"]],
 relief:"A tested metre and a set of stamped weights hang at the entrance of the market. Anybody may check. The clock is still wrong.",
@@ -326,10 +326,10 @@ theory:`<p>This part is for looking things up. The lesson above shows where each
 <p class="trap"><b>Where people slip in the exam.</b> A train on a platform covers both lengths. In races don't add the leads ([[race157]]). A first digit can't be zero. And minutes and hours in one sum give nonsense.</p>`,
 solved:[
 {t:"Three at the bank wall",level:"main",given:"One needs 20 days alone, another 30, the third 60. They begin together. The first leaves after 2 days, the second 3 days before the end.",req:"How long it takes.",assume:"60 stones, because 20, 30 and 60 all divide 60. W is the size of the work, s the stones a day of those who work, T the days.",eq:"T = W/s",
-rows:[["<b>Stones a day:</b> first, second, third","60/20; 60/30; 60/60","3, 2, 1"],["<b>The first lays</b>","2 × 3","6 stones"],["<b>If the second had stayed,</b> there would be more","3 × 2","6 stones"],["<b>So the second and third together have</b>","60 − 6 + 6","60 stones"],["<b>Days</b>","60/(2 + 1)","20"]],
+rows:[["<b>Stones a day:</b> first, second, third","say the wall has 60 stones; 60/20; 60/30; 60/60","3, 2 and 1 stones"],["<b>The first lays</b>","2 × 3","6 stones"],["<b>If the second had stayed,</b> there would be more","3 × 2","6 stones"],["<b>So the second and third together have</b>","60 − 6 + 6","60 stones"],["<b>Days</b>","(60 stones)/(3 stones a day)","20 days"]],
 answer:"20 days.",meaning:"Check: 2 × 3 + 17 × 2 + 20 × 1 = 60 ✓.",mistakes:"People add up twentieths, thirtieths and sixtieths and lose one on the way."},
 {t:"Late once, early once",level:"main",given:"At 60 km/h a driver comes 10 min late, at 80 km/h 5 min early.",req:"The distance, and the speed that's just right.",assume:"Constant speeds, same start. d is the distance, v₁ and v₂ the two speeds, t the difference of the times.",eq:"d/v<sub>1</sub> − d/v<sub>2</sub> = t",
-rows:[["<b>Between late and early lie</b>","10 + 5","15 min"],["<b>Each km costs so much more time at 60</b>","1/60 − 1/80","1/240 h"],["<b>Distance</b>","15/60 × 240","60 km"],["<b>Time at 60:</b> 60 min, 10 too many","60 − 10","50 min"],["<b>Right speed</b>","60/(50/60)","72 km/h"]],
+rows:[["<b>Between late and early lie</b>","10 min + 5 min","15 min"],["<b>Each km costs so much more time at 60</b>","1/60 − 1/80","1/240 h"],["<b>Distance</b>","(15/60) h × 240 km/h","60 km"],["<b>Time at 60:</b> 60 min, 10 too many","60 min − 10 min","50 min"],["<b>Right speed</b>","(60 km)/(50/60 h)","72 km/h"]],
 answer:"60 km; 72 km/h.",meaning:"The right speed isn't the middle of the two, 70.",mistakes:"People take 5 minutes as the difference instead of 15."},
 {t:"Boat and river",level:"basic",given:"A boat makes 18 km/h downstream and 10 km/h up.",req:"Its speed on a lake, and that of the river.",assume:"Both stay the same. d is the speed down, u the speed up, b the boat, r the river.",eq:"b = (d + u)/2<br>r = (d − u)/2",
 rows:[["<b>Boat</b>","(18 + 10)/2","14 km/h"],["<b>River</b>","(18 − 10)/2","4 km/h"],["<b>Check</b>","14 + 4 = 18; 14 − 4 = 10","✓"]],
@@ -342,9 +342,9 @@ stops:`A river doesn't "help". Its water moves, and the boat moves with the wate
 practice:[
 {level:"basic",q:"One needs 10 days, the other 20. They take turns by the day, the faster one begins. How long does it take?",o:["6.67 days","13 days","13.5 days","15 days"],a:1,w:"After 12 days 18 of 20 parts are done, the faster one does 2 on day 13."},
 {level:"basic",q:"A thief drives 80 km/h, the police 170 km/h, 800 m behind. When do they catch the thief?",o:["16 s","32 s","36 s","45 s"],a:1,w:"800 m at 25 m/s."},
-{level:"pre",q:"A boat makes 18 km/h down the river and 10 up. In still water it makes",o:["8 km/h","12.9 km/h","14 km/h","28 km/h"],a:2,w:"(18 + 10)/2."},
-{level:"pre",q:"How many three-digit numbers have three different digits?",o:["504","648","720","900"],a:1,w:"9 × 9 × 8."},
-{level:"pre",q:"Over 1000 m, A beats B by 100 m and B beats C by 50 m. By how much does A beat C?",o:["140 m","145 m","150 m","155 m"],a:1,w:"0.9 × 0.95 = 0.855."},
+{level:"pre",q:"A boat makes 18 km/h down the river and 10 up. In still water it makes",o:["8 km/h","12.9 km/h","14 km/h","28 km/h"],a:2,w:"(18 km/h + 10 km/h)/2 = 14 km/h."},
+{level:"pre",q:"How many three-digit numbers have three different digits?",o:["504","648","720","900"],a:1,w:"The first can't be 0: 9 × 9 × 8 = 648."},
+{level:"pre",q:"Over 1000 m, A beats B by 100 m and B beats C by 50 m. By how much does A beat C?",o:["140 m","145 m","150 m","155 m"],a:1,w:"When A has run 1000 m, B has run 900 m and C 900 m × 0.95 = 855 m. 1000 m − 855 m = 145 m."},
 {level:"main",ar:true,q:"Assertion (A): In a pie chart of 24 000 people, a slice of 150° stands for 10 000 people. Reason (R): A slice's angle is to 360° as its number is to the whole.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"24 000 × 150/360 = 10 000."}],
 remember:["Give the wall as many stones as all days divide. A leak counts minus.", "km/h × 5/18 = m/s.", "Towards each other add, behind each other subtract.", "Still water = half of (down + up).", "Races: ask where the loser stands.", "Counting: fill the picky box first."],
 formulas:[["Together","ab/(a + b)"],["There and back","2xy/(x + y)"],["Meeting on a round track","L/(u ± v)"],["Parcel","(n − k + 1)! × k!"]],
@@ -372,13 +372,13 @@ theory:`<p>This part is for looking things up. The lesson above has a drawing fo
 <p class="trap"><b>Where people slip in the exam.</b> A name doesn't say man or woman. "Four between them" allows two cases if they may overlap. A paper that's only folded shows both halves. And three cuts make four pieces.</p>`,
 solved:[
 {t:"The painted cake",level:"basic",given:"A cube with green icing on all six sides. Three cuts along each edge.",req:"How many pieces have three, two, one and no painted side?",assume:"Equal pieces.",eq:"N<sub>3</sub> = 8<br>N<sub>2</sub> = 12(n − 2)<br>N<sub>1</sub> = 6(n − 2)²<br>N<sub>0</sub> = (n − 2)³",
-rows:[["<b>Pieces along an edge</b>","3 + 1","4"],["<b>Three sides:</b> the corners","8","8"],["<b>Two:</b> 12 edges without their corners","12 × (4 − 2)","24"],["<b>One:</b> the middle of 6 sides","6 × 2²","24"],["<b>None:</b> the heart","2³","8"],["<b>Check</b> ([[cube158]])","8 + 24 + 24 + 8 = 4³","64 ✓"]],
+rows:[["<b>Pieces along an edge</b>","3 cuts make 3 + 1","4 pieces"],["<b>Three sides:</b> the corners","8","8"],["<b>Two:</b> 12 edges without their corners","12 × (4 − 2)","24"],["<b>One:</b> the middle of 6 sides","6 × 2²","24"],["<b>None:</b> the heart","2³","8"],["<b>Check</b> ([[cube158]])","8 + 24 + 24 + 8 = 4³","64 ✓"]],
 answer:"8, 24, 24, 8.",meaning:"For larger cakes most pieces have no icing at all.",mistakes:"People take n = 3, because there are three cuts."},
 {t:"Three games",level:"main",given:"160 children. 65 play cricket, 70 hockey, 90 football. Cricket and hockey 30, cricket and football 40, hockey and football 35. 15 play nothing.",req:"How many play all three, and how many exactly one?",assume:"The pairs include those who play all three.",eq:"A + B + C − (AB + BC + CA) + ABC = all − none",
-rows:[["<b>Playing something</b>","160 − 15","145"],["<b>Sum of the three</b>","65 + 70 + 90","225"],["<b>Sum of the pairs</b>","30 + 40 + 35","105"],["<b>All three</b> ([[venn158]])","145 − 225 + 105","25"],["<b>Exactly two:</b> these 25 are in each of the three pairs","105 − 3 × 25","30"],["<b>Exactly one</b>","145 − 30 − 25","90"]],
+rows:[["<b>Playing something</b>","160 − 15","145 children"],["<b>Sum of the three</b>","65 + 70 + 90","225"],["<b>Sum of the pairs</b>","30 + 40 + 35","105"],["<b>All three</b> ([[venn158]])","145 − 225 + 105","25"],["<b>Exactly two:</b> these 25 are in each of the three pairs","105 − 3 × 25","30"],["<b>Exactly one</b>","145 − 30 − 25","90"]],
 answer:"25 play all three, 90 exactly one.",meaning:"Whoever plays all three is counted three times in the sum of the three and three times in the pairs, so you have to add them once more.",mistakes:"People take 105 as exactly two."},
 {t:"The way home",level:"basic",given:"30 m north, then left 40 m, then left 50 m.",req:"How far is it straight back?",assume:"Draw north to the top.",eq:"c = √(a² + b²)",
-rows:[["<b>North against south</b>","50 − 30","20 m south"],["<b>West</b>","40","40 m west"],["<b>Straight back</b>","√(40² + 20²)","44.7 m"]],
+rows:[["<b>North against south</b>","50 m − 30 m","20 m south"],["<b>West</b>","40 m","40 m west"],["<b>Straight back</b>","√((40 m)² + (20 m)²)","44.7 m"]],
 answer:"44.7 m, to the north-east.",meaning:"You walked 120 m for it.",mistakes:"People turn left on the paper and not from the walker's side."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Seeing a body from its unfolded sheet is what a bar bender and a carpenter for formwork do every day.</p>
@@ -388,9 +388,9 @@ stops:`A mirror doesn't swap left and right. It swaps front and back, and we tur
 practice:[
 {level:"basic",q:"Vishal says of a girl: \"Her mother is the only daughter of my mother-in-law.\" He is the girl's",o:["uncle","brother","father","cousin"],a:2,w:"The only daughter of his mother-in-law is his wife."},
 {level:"basic",q:"10 m south, 20 m west, 10 m south, 20 m north. How far from the start?",o:["10 m","20 m","40 m","60 m"],a:1,w:"North and south cancel, 20 m west are left."},
-{level:"pre",q:"P is 14th from the left, Q 7th from the right, and four sit between them, P to the left of Q. How many in the row?",o:["21","23","25","27"],a:2,w:"14 + 4 + 7."},
+{level:"pre",q:"P is 14th from the left, Q 7th from the right, and four sit between them, P to the left of Q. How many in the row?",o:["21","23","25","27"],a:2,w:"14 + 4 + 7 = 25."},
 {level:"pre",q:"A painted cube is cut into 64 equal ones. How many have just one painted side?",o:["8","16","24","32"],a:2,w:"Four in the middle of each side."},
-{level:"pre",q:"Of 160 students 65 speak English, 75 Hindi, 30 neither. How many speak both?",o:["5","10","15","20"],a:1,w:"65 + 75 − 130."},
+{level:"pre",q:"Of 160 students 65 speak English, 75 Hindi, 30 neither. How many speak both?",o:["5","10","15","20"],a:1,w:"160 − 30 = 130 speak at least one. 65 + 75 − 130 = 10 speak both."},
 {level:"main",ar:true,q:"Assertion (A): A paper folded twice and cut through once away from the folds has four holes when it's opened. Reason (R): Each fold is a mirror and doubles what was cut.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"1 → 2 → 4."}],
 remember:["Always draw it.", "First ask who's speaking.", "Row: from the left + from the right − 1.", "Cube: 8, 12(n − 2), 6(n − 2)², (n − 2)³.", "Dice: go round from the number that's in both pictures.", "\"Only\" decides in circles.", "Unfold backwards, each fold is a mirror."],
 formulas:[["Row","all = left + right − 1"],["Two groups","A + B − both + neither"],["Three groups","A + B + C − (AB + BC + CA) + ABC + none"]],
@@ -456,7 +456,7 @@ theory:`<p>This part is for looking things up. Checked in December 2026. The cla
 <li>1 lakh = 100 000. 1 crore = 10 million = 100 lakh.</li></ul>
 <p class="trap"><b>Where people slip in the exam.</b> Squad isn't Quad. The Maitree power station is at Rampal, in the district of Bagerhat. The report years and the years they describe differ by one. NITI Aayog isn't in the Constitution, the Election Commission is.</p>`,
 solved:[
-{t:"Forest and trees in per cent",level:"main",given:"Forest 715 343 km², trees outside the forest 112 014 km². Area of India 3 287 263 km².",req:"Each share, and what's missing to a third",assume:"Forest report 2023. A is the area, s its share.",eq:"s = A/3 287 263",rows:[["<b>Forest</b>","715 343/3 287 263","21.76 %"],["<b>Trees outside</b>","112 014/3 287 263","3.41 %"],["<b>Together</b>","827 357/3 287 263","25.17 %"],["<b>Missing to 33 %,</b> the goal of 1988","(0.33 − 0.2517) × 3 287 263","257 000 km²"]],answer:"25.17 %. About 257 000 km² are missing, more than the whole of Uttar Pradesh.",meaning:"The report also counts tree plantations as forest, so real forest is less.",mistakes:"People call the 25.17 % forest. That's 21.76 %, the rest are single trees."}],
+{t:"Forest and trees in per cent",level:"main",given:"Forest 715 343 km², trees outside the forest 112 014 km². Area of India 3 287 263 km².",req:"Each share, and what's missing to a third",assume:"Forest report 2023. A is the area, s its share.",eq:"s = A/3 287 263",rows:[["<b>Forest</b>","(715 343 km²)/(3 287 263 km²)","21.76 %"],["<b>Trees outside</b>","(112 014 km²)/(3 287 263 km²)","3.41 %"],["<b>Together</b>","(827 357 km²)/(3 287 263 km²)","25.17 %"],["<b>Missing to 33 %,</b> the goal of 1988","(0.33 − 0.2517) × 3 287 263 km²","257 000 km²"]],answer:"25.17 %. About 257 000 km² are missing, more than the whole of Uttar Pradesh.",meaning:"The report also counts tree plantations as forest, so real forest is less.",mistakes:"People call the 25.17 % forest. That's 21.76 %, the rest are single trees."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Before you ask for money for a town, look up on the ministry's own page whether the programme is still running, who may apply, and until when.</p>
 <p><span class="tag acad">Academic simplification</span>One line on a card is never the whole programme.</p></div>`,

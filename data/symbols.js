@@ -637,6 +637,7 @@ c = correction of one side, m
 ΔD = difference of the two east values, m
 
 ## 2.4
+! m
 HI = height of instrument: level of the telescope's line of sight
 RL = reduced level: height above the datum
 BM = bench mark, a point whose level is already known
@@ -960,6 +961,7 @@ H = high liquid limit
 ! U
 
 ## 3.3
+! J
 OMC = optimum moisture content: the water content that gives the densest packing
 MDD = maximum dry density
 ZAV = zero air voids: the density if no air at all were left
@@ -1046,6 +1048,7 @@ a = area of the thin pipe
 z = height of the soil column
 
 ## 3.5
+! B
 q = seepage for each metre length of weir, m³/s
 k = permeability, m/s
 H = total head lost, m
@@ -1405,6 +1408,7 @@ A | B = two numbers from tests with your own cement
 θσ = creep coefficient × stress, N/mm²
 
 ## 4.5
+! m
 f′_ck = target mean strength: the average to aim for
 s = standard deviation: how much the cube results scatter
 w/c = water–cement ratio by weight
@@ -3970,7 +3974,7 @@ d = diameter of the cylinder, m
 ## 10.2@U-tube between two pipes
 h = difference of the two pressures, as a height of water
 
-## 10.2@at tan θ = 496/530
+## 10.2@direction: tan θ
 θ = angle of the whole force with the level
 
 ## 10.2@tan θ = a/g @@ from class: 3 m long, 1 m high
@@ -3982,6 +3986,7 @@ b = width of the strip
 I₀ = second moment of the area about the water surface
 
 ## 10.3
+Q = flow, m³/s
 V₁ = speed of the water at the first place, m/s
 V₂ = speed of the water at the second place, m/s
 A₁ = area of the pipe at the first place, m²
@@ -4156,6 +4161,7 @@ f = "depends on"
 π₁ | π₂ = the two groups without units
 
 ## 10.6
+! s
 Δp = sudden rise in pressure
 ρ = density of water
 c = speed of the pressure wave in the pipe
@@ -4267,6 +4273,7 @@ V = speed of the body through the water or air, m/s; for a grain, the speed at w
 A = area that counts, m²: for a hull the wet surface, for a chimney the front, for a wing or kite its own area
 
 ## 10.7$
+! s
 cP = centipoise: 0.001 N·s/m²
 
 ## 10.7&
@@ -4515,6 +4522,7 @@ N₁ | N₂ = turns in a minute of the first and the second pump
 D₁ | D₂ = diameter of the first and the second wheel, m
 
 ## 10.13
+! m
 P = power
 η = efficiency
 ρ = density of water
@@ -4558,6 +4566,7 @@ n = number of neighbouring gauges; in the last formula, a number from the rain r
 ! A
 
 ## 11.2
+! m
 f = rate at which the soil takes in water at time t, mm/h
 f_c = final steady rate, once the soil is wet
 f₀ = rate at the very start, when the soil is dry
@@ -4759,7 +4768,7 @@ A = area that the water passes through; for the open well, its area
 ## 11.5@K/A = (1/t)
 t = time in which the water rises from s₁ to s₂, h
 
-## 11.5@Q = K s @@ K s dt = @@ K/A = @@ the time is 80 minutes @@ K = 0.955 × @@ Q = (K/A)
+## 11.5@Q = K s @@ K s dt = @@ K/A = @@ the time is 80 minutes @@ K = 0.955 per hour @@ Q = (K/A)
 K = water that the well gives in an hour for each metre of drawdown, m³/h for each m
 
 ## 11.5~
@@ -5855,7 +5864,7 @@ h = height of the object on the road
 ## 13.2@4.4 = (√ @@ dip: 1 in 30 @@ below the tangent at the distance x @@ 1 in 30 up, 1 in 20 down
 L = length of the vertical curve, m
 
-## 13.2@SSD = v t @@ at 80 km/h = 22.2 @@ 90 km/h, down to 30 @@ 12.2 m of marks
+## 13.2@SSD = v t @@ at 80 km/h = 22.2 @@ from class: 90 km/h = 25 m/s @@ 12.2 m of marks
 f = friction of the tyres along the road
 
 ## 13.2@V = (α/β)(1
@@ -5864,7 +5873,7 @@ t = time since the start, s
 V = speed at the time t
 α | β = numbers of the car
 
-## 13.2@curve shorter: α/2 @@ from class: R = 400, L = 200
+## 13.2@curve shorter: α/2 @@ from class: R = 400 m, L = 200 m
 L = length of the curve, m
 
 ## 13.2~
@@ -6006,7 +6015,7 @@ t_w = time with the traffic
 y_i = flow divided by capacity in each phase
 C₀ = best length of the cycle, s
 
-## 13.6@Q = 280 w (1 @@ from class: 180, 720
+## 13.6@Q = 280 w (1 @@ from class, vehicles an hour
 e = average width of the entry, m
 
 ## 13.6@the queue is gone after @@ C = 60 s, red R
@@ -6105,6 +6114,7 @@ F = push on the wall, N
 s = way by which the fender gives, m
 
 ## 13.11
+! m
 ART = airport reference temperature
 T_a = monthly average of the daily mean temperature
 T_m = monthly average of the daily maximum temperature
@@ -6235,6 +6245,7 @@ C = price of the machine, rupees
 Q = output in an hour, m³
 
 ## 14.5
+! m
 d = bar diameter, mm
 
 ## 14.5$
@@ -6248,6 +6259,7 @@ t = thickness of the wall
 w = weight of 1 m of the bar, kg
 
 ## 14.6
+! a m
 EPC = engineering, procurement and construction: one company designs and builds everything
 BOT = build, operate, transfer: a company builds it, runs it for some years, then hands it over
 PPP = public–private partnership
@@ -6379,6 +6391,9 @@ C = running cost of one piece
 i = interest rate per month
 n = number of months
 A = equal amount paid every month
+
+## 14.9
+! a
 
 ## 14.9$@Through the field
 A = land taken, ha

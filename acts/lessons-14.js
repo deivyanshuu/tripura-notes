@@ -41,10 +41,10 @@ NAGAR.lesson(14,1,[
 ["s",`tidyyard`,`First part: as it was. Second part: laid out well.`],
 ["d",`Can one calculate what a bad place costs?`],
 ["v",`Yes. Count the walks. The sand lies 60 m from the mixer, and each day 80 barrows go there and back. A person with a barrow walks about 3 km in an hour.`],
-["b",`way in a day = 80 × 2 × 60 = 9600 m
-time = 9600/3000 = 3.2 hours
-with the sand 15 m away: 80 × 2 × 15/3000 = 0.8 hours
-saved: 2.4 hours of work every day`],
+["b",`way in a day = 80 × 2 × 60 m = 9600 m
+time = (9600 m)/(3000 m/h) = 3.2 hours
+with the sand 15 m away: (80 × 2 × 15 m)/(3000 m/h) = 0.8 hours
+saved: 3.2 h − 0.8 h = 2.4 hours of work every day`],
 ["h",`What do I do tomorrow morning?`],
 ["d",`First the cement. It's getting wet.`],
 ["v",`Good. And then?`],
@@ -68,11 +68,11 @@ NAGAR.lesson(14,2,[
 ["h",`How do I write down who waits for whom?`],
 ["v",`Take six pieces of work. For each, write how long it takes and what must be finished before.`],
 ["b",`A foundations, 4 weeks
-B columns, 6, after A
-C walls, 3, after A`],
-["b",`D roof, 5, after B and C
-E pipes, 2, after C
-F painting, 3, after D and E`],
+B columns, 6 weeks, after A
+C walls, 3 weeks, after A`],
+["b",`D roof, 5 weeks, after B and C
+E pipes, 2 weeks, after C
+F painting, 3 weeks, after D and E`],
 ["g",FIG.net14,`Precedence network (activity on node). The network of the hall. In each box: the earliest start and finish above, the latest below.`],
 ["v",`[[net14]] shows it. Begin at A and follow the arrows.`],
 ["d",`The arrows show who waits for whom. That's just what the bar chart didn't have. Altogether it's 23 weeks.`],
@@ -86,17 +86,17 @@ F painting, 3, after D and E`],
 ["h",`How long will it take?`],
 ["v",`Go through it from the left. Each piece starts when everything before it is finished.`],
 ["b",`A: week 0 to 4
-B: 4 to 10
-C: 4 to 7`],
-["d",`D needs B and C. B is finished after 10 weeks and C after 7. So D can only start at 10.`],
+B: week 4 to 4 + 6 = 10
+C: week 4 to 4 + 3 = 7`],
+["d",`D needs B and C. B is finished after 10 weeks and C after 7. So D can only start in week 10.`],
 ["v",`Always take the later one. Go on.`],
-["b",`D: week 10 to 15
-E: 7 to 9
-F: 15 to 18
+["b",`D: week 10 to 10 + 5 = 15
+E: week 7 to 7 + 2 = 9
+F: week 15 to 15 + 3 = 18
 the whole hall: 18 weeks`],
 ["h",`What can wait?`],
 ["v",`Now go backward. The hall shall be finished in week 18. When must each piece be finished at the latest?`],
-["d",`F must start at 15. So D must be finished by 15 and start at 10. And E too must be finished by 15, but it's already done at 9. It has 6 weeks to spare!`],
+["d",`F must start in week 15. So D must be finished by week 15 and start in week 10. And E too must be finished by week 15, but it's already done in week 9. It has 15 − 9 = 6 weeks to spare!`],
 ["b",`spare time in weeks: A 0, B 0, C 3, D 0, E 6, F 0`],
 ["v",`The spare time is called float. Make something late in the first part of [[lateweeks]] and see what happens to the end. Four pieces have none: A, B, D, F. If one of them gets a day late, the whole hall gets a day late. That chain is the critical path.`],
 ["d",`So the columns were on it, and that's why the steel was so important. And the pipes could have waited.`],
@@ -104,14 +104,17 @@ the whole hall: 18 weeks`],
 ["h",`Can everyone use up the spare time?`],
 ["d",`C has 3 weeks. If the bricklayers use them all, does anyone notice?`],
 ["v",`Yes, the pipes. E can't start before C is finished. So the 3 weeks don't belong to C alone, they share them. This is the total float. What a piece may use without anyone noticing is its free float.`],
-["b",`C: total 3, free 0
-E: total 6, free 6`],
+["b",`C: total 3 weeks, free 0
+E: total 6 weeks, free 6 weeks`],
 ["v",`With circles you write two times beside each one: how early it can be reached, and how late it may be. The difference is its slack. From those you get all the floats of an arrow from i to j, which takes t:`],
 ["b",`total = L_j − E_i − t
 free = E_j − E_i − t
 independent = E_j − L_i − t, at least 0`],
 ["b",`interfering = total − free = slack of j`],
-["b",`i: 6 and 8, j: 11 and 13, t = 4: total 13 − 6 − 4 = 3, free 11 − 6 − 4 = 1, independent 11 − 8 − 4 = −1, so 0`],
+["b",`in days: E_i = 6 and L_i = 8, E_j = 11 and L_j = 13, t = 4
+total = 13 − 6 − 4 = 3 days
+free = 11 − 6 − 4 = 1 day
+independent = 11 − 8 − 4 = −1, so 0 days`],
 ["v",`A negative total float means that you're already too late for the promised date.`],
 ["h",`What if I don't know how long it takes?`],
 ["d",`All these numbers sound so certain. But it can rain, or the lorry can break down.`],
@@ -119,19 +122,21 @@ independent = E_j − L_i − t, at least 0`],
 ["b",`expected = (best + 4 × normal + worst)/6
 spread σ = (worst − best)/6`],
 ["v",`Add up the expected times on the critical path. The spreads you must square first, then add, and then take the root. For the hall, in weeks: A 2-4-6, B 4-6-8, D 3-5-7, F 2-3-4.`],
-["b",`expected: 4 + 6 + 5 + 3 = 18 weeks
+["b",`expected, for A: (2 + 4 × 4 + 6)/6 = 4 weeks, in the same way B 6, D 5 and F 3 weeks
+together: 4 + 6 + 5 + 3 = 18 weeks
 σ = √[(4/6)² + (4/6)² + (4/6)² + (2/6)²] = √1.444 = 1.2 weeks`],
 ["t",`<table><caption>Two methods</caption><thead><tr><th>PERT</th><th>CPM</th></tr></thead><tbody><tr><td>three times for each piece</td><td>one time</td></tr><tr><td>something new, research</td><td>ordinary building work</td></tr><tr><td>asks for the moments</td><td>asks for the pieces of work</td></tr><tr><td>only time counts</td><td>time and cost</td></tr></tbody></table>`],
 ["v",`The time of one piece isn't spread evenly around the middle. It has a long tail on one side, and that's called a beta curve. But the sum of many pieces is a bell curve. Within one σ to both sides lie 68 % of all cases, within two 95 %, within three 99.7 %.`],
-["b",`from class: S 3, T 8-14-17, Q 4-8-9, R 4-5-9
-T: (8 + 4 × 14 + 17)/6 = 13.5, in the same way Q 7.5 and R 5.5
-3 + 13.5 + 7.5 + 5.5 = 29.5 days`],
-["b",`σ = √[Σ(spread of each)²] = √[(9/6)² + (5/6)² + (5/6)²] = 1.91
+["b",`from class, in days: S 3, T 8-14-17, Q 4-8-9, R 4-5-9
+T: (8 + 4 × 14 + 17)/6 = 13.5 days, in the same way Q 7.5 and R 5.5 days
+together: 3 + 13.5 + 7.5 + 5.5 = 29.5 days`],
+["b",`σ = √[Σ(spread of each)²] = √[(9/6)² + (5/6)² + (5/6)²] = 1.91 days
 done in 32 days: z = (promised − expected)/σ = (32 − 29.5)/1.91 = 1.31, and the table of the bell curve gives 90 %`],
 ["v",`If two chains are equally long, watch the one with the larger σ.`],
 ["d",`So 18 weeks is only the middle. It could just as well take longer!`],
 ["v",`Exactly half and half. So what do you tell the panchayat?`],
-["b",`z = (promised − expected)/σ = (20 − 18)/1.20 = 1.67 → 95 %`],
+["b",`z = (promised − expected)/σ = (20 − 18)/1.20 = 1.67
+the table of the bell curve gives 95 % for that`],
 ["g",FIG.bell14,`Normal distribution curve of the project duration. The chance that the hall is finished within 20 weeks.`],
 ["v",`[[bell14]] is the normal distribution curve again. In the second part of [[lateweeks]] three hundred halls are built, and you can count them. The duration T runs sideways. The area to the left of a day is the chance to be finished by then.`],
 ["d",`I tell them 20 weeks. And that I'm 95 % sure.`],
@@ -162,33 +167,33 @@ NAGAR.lesson(14,3,[
 ["d",`So the foundations, the columns, the roof and the painting. The foundations can't be hurried, because the concrete needs its time. Which of the three others?`],
 ["v",`For each, ask how many weeks you can save and what one week costs. This is the cost slope.`],
 ["b",`cost slope = (fast cost − normal cost)/(weeks saved)`],
-["b",`columns: 2 weeks at Rs 4000
-roof: 1 week at Rs 7000
-painting: 1 week at Rs 15 000`],
+["b",`columns: 2 weeks shorter, Rs 4000 for each
+roof: 1 week shorter, Rs 7000
+painting: 1 week shorter, Rs 15 000`],
 ["d",`Then first the cheapest. Two weeks on the columns, for 8000 rupees.`],
 ["h",`Doesn't a shorter time also save money?`],
 ["v",`What does the site cost on a day when nobody does anything?`],
 ["d",`The watchman, the rent for the mixer, the office, the interest. That runs on every day.`],
-["v",`Here it's 10 000 rupees a week. So each week that you save brings you 10 000.`],
+["v",`Here it's 10 000 rupees a week. So each week that you save brings you 10 000 rupees.`],
 ["b",`saved = weeks × (gain of a week − cost slope)
-columns: 2 × (10 000 − 4000) = Rs 12 000 saved`],
-["d",`So we finish sooner and it's cheaper! Then I go on. The roof costs 7000 and brings 10 000.`],
-["b",`roof: 10 000 − 7000 = Rs 3000 saved`],
-["d",`And the painting costs 15 000 and brings 10 000. There I stop.`],
+columns: 2 × (Rs 10 000 − Rs 4000) = Rs 12 000 saved`],
+["d",`So we finish sooner and it's cheaper! Then I go on. The roof costs 7000 rupees and brings 10 000 rupees.`],
+["b",`roof: Rs 10 000 − Rs 7000 = Rs 3000 saved`],
+["d",`And the painting costs 15 000 rupees and brings 10 000 rupees. There I stop.`],
 ["g",FIG.crash,`Time–cost curve (crashing). The cost of the wing for different building times.`],
 ["v",`[[crash]] is the time–cost curve. Save one week after the other in the first part of [[hurryup]]. The duration runs sideways and the cost upwards. On the left you pay for hurrying, the direct cost. On the right you pay for waiting, the indirect cost. The lowest point is the optimum duration.`],
 ["v",`15 weeks. That's where the sum is smallest. If you take longer, you pay for waiting. If you go faster, you pay for hurrying.`],
-["d",`And 15 is less than the 16 that we have! So the overtime for everyone would have been the worst way to do the right thing.`],
-["v",`Try one from your class. A 8 days, B 4, then C 10, and D 6 after A and C. The site costs 1000 a day.`],
+["d",`And 15 weeks is less than the 16 weeks that we have! So the overtime for everyone would have been the worst way to do the right thing.`],
+["v",`Try one from your class. A 8 days, B 4 days, then C 10 days, and D 6 days after A and C. The work itself costs 16 000 rupees, and the site 1000 rupees a day.`],
 ["t",`<table><caption>What each can save</caption><thead><tr><th>Piece</th><th>Days</th><th>At the fastest</th><th>Cost for each day</th></tr></thead><tbody><tr><td>A</td><td>8</td><td>4</td><td>1500</td></tr><tr><td>B</td><td>4</td><td>2</td><td>6000</td></tr><tr><td>C</td><td>10</td><td>4</td><td>667</td></tr><tr><td>D</td><td>6</td><td>4</td><td>2000</td></tr></tbody></table>`],
 ["b",`whole cost = cost of the work + days × cost of a day
-B–C–D: 20 days
-16 000 + 20 × 1000 = 36 000`],
+B–C–D: 4 + 10 + 6 = 20 days
+Rs 16 000 + 20 × Rs 1000 = Rs 36 000`],
 ["b",`new cost = old cost − days saved × cost of a day + days saved × cost slope
-C 6 days faster: 14 days
-36 000 − 6 × 1000 + 6 × 667 = 34 000. Now A is critical too`],
-["b",`D 2 days faster: 12 days
-34 000 − 2000 + 4000 = 36 000. So stop at 14`],
+C 6 days faster, at Rs 667 a day: 14 days
+Rs 36 000 − 6 × Rs 1000 + 6 × Rs 667 = Rs 34 000. Now A is critical too`],
+["b",`D 2 days faster, at Rs 2000 a day: 12 days
+Rs 34 000 − 2 × Rs 1000 + 2 × Rs 2000 = Rs 36 000. So stop at 14 days`],
 ["h",`What must I be careful about?`],
 ["v",`The path can jump. If you shorten the columns by more than 3 weeks, the walls take just as long. Then both chains are critical, and you have to shorten both.`],
 ["d",`So after every step, calculate again.`],
@@ -219,11 +224,11 @@ why:[`It's the extra money divided by the time that you save with it.`,`Each day
 NAGAR.lesson(14,4,[
 ["h",`How many lorries do I need?`],
 ["v",`Look at one lorry. It's loaded, it drives, it empties, it comes back. Measure that.`],
-["b",`loading 4 minutes
-driving, emptying and coming back 20 minutes
-24 minutes in all`],
+["b",`loading: 4 minutes
+driving, emptying and coming back: 20 minutes
+one round: 4 + 20 = 24 minutes`],
 ["d",`And while it's away for 20 minutes, the excavator could fill five others.`],
-["b",`lorries for one excavator = whole round/loading time = 24/4 = 6`],
+["b",`lorries for one excavator = whole round/loading time = (24 min)/(4 min) = 6`],
 ["g",FIG.fleet,`Cycle chart of excavator and lorries. One excavator with one lorry, and with six.`],
 ["v",`Compare one lorry with six in [[fleet]], and send as many as you like in [[lorryloop]].`],
 ["d",`For two excavators that's twelve. And there's one! So they work for 4 minutes out of 48.`],
@@ -234,12 +239,12 @@ driving, emptying and coming back 20 minutes
 ["h",`How much does a machine really do?`],
 ["v",`Don't believe the brochure. Take a stopwatch. This bulldozer pushes earth for 30 m.`],
 ["b",`time = 30 m/speed, and 3 km/h = 0.833 m/s
-there at 3 km/h: 30/0.833 = 36 s
-back at 6 km/h: 30/1.667 = 18 s
+there at 3 km/h: (30 m)/(0.833 m/s) = 36 s
+back at 6 km/h: (30 m)/(1.667 m/s) = 18 s
 changing gear: 15 s
-in all 69 s`],
+in all: 36 + 18 + 15 = 69 s`],
 ["b",`in an hour = load × rounds in an hour × share of the hour that it really works, 50 minutes of 60
-3 m³ × 3600/69 × 50/60 = 130 m³ an hour`],
+3 m³ × (3600 s)/(69 s) × 50/60 = 130 m³ an hour`],
 ["d",`Why 50/60?`],
 ["v",`Because nobody works for 60 minutes in an hour. They drink water, they refuel, someone asks them something. 50 is a good value.`],
 ["d",`And this is loose earth, isn't it? In the ground it takes up less space.`],
@@ -247,11 +252,17 @@ in all 69 s`],
 ["h",`Can the machine get up that slope?`],
 ["v",`Two things hold it back. The wheels press into the ground, that's the rolling resistance, given in kg for each tonne. And uphill, it's 10 kg for each tonne and each per cent.`],
 ["b",`pull needed = weight × (rolling resistance + 10 × slope in %)`],
-["b",`45 t on level ground, 70 kg/t: 45 × 70 = 3150 kg
-10 t, 4 % uphill: 10 × 10 × 4 = 400 kg more, 5 % downhill: 10 × 10 × 5 = 500 kg less`],
+["b",`45 t on level ground, 70 kg/t: 45 t × 70 kg/t = 3150 kg
+10 t, 4 % uphill: 10 t × 10 kg/t × 4 = 400 kg more
+10 t, 5 % downhill: 10 t × 10 kg/t × 5 = 500 kg less`],
 ["v",`The maker gives the pull of a crawler for 55 kg/t. On worse ground, take the difference away. And count on only 85 %.`],
-["b",`from class: pull 14.8 t, tractor 18.5 t, scraper 31.5 t, 90 and 105 kg/t: 0.85 × 14 800 = 12 580`],
-["b",`12 580 − (90 − 55) × 18.5 − 105 × 31.5 = 8625 kg → 8625/(50 × 10) = 17 % slope`],
+["b",`from class: the maker's pull is 14.8 t, the tractor weighs 18.5 t on 90 kg/t, the scraper 31.5 t on 105 kg/t
+pull that you count on: 0.85 × 14 800 kg = 12 580 kg`],
+["b",`tractor, only the difference: (90 − 55) kg/t × 18.5 t = 648 kg
+scraper: 105 kg/t × 31.5 t = 3308 kg
+left for the slope: 12 580 − 648 − 3308 = 8625 kg
+both weigh 18.5 t + 31.5 t = 50 t, and each per cent takes 50 t × 10 kg/t = 500 kg
+slope = 8625/500 = 17 %`],
 ["b",`thin or hot air makes an engine weaker: H = H₀ (760/p₀) √[(273 + t₀)/288.5]`],
 ["h",`Which machine for what?`],
 ["t",`<table><caption>Chains or tyres</caption><thead><tr><th>Crawler</th><th>On wheels</th></tr></thead><tbody><tr><td>up to 10 km/h</td><td>up to 50 km/h</td></tr><tr><td>soft and steep ground, rock</td><td>good roads</td></tr><tr><td>strong pull, short ways</td><td>long ways</td></tr><tr><td>dear to run</td><td>cheaper</td></tr></tbody></table>`],
@@ -267,16 +278,18 @@ in all 69 s`],
 ["p",`g-padfoot`,`A roller with feet, for clay.`],
 ["h",`Should I buy or hire?`],
 ["v",`What does it cost if you own it? 50 lakh today, and after 10 years you get 5 lakh for it.`],
-["b",`loss in value: (price − value at the end)/years = (50 − 5)/10 = Rs 4.5 lakh a year`],
+["b",`loss in value: (price − value at the end)/years = (50 lakh − 5 lakh)/(10 years) = Rs 4.5 lakh a year`],
 ["d",`And interest, insurance and a garage. All that even if it doesn't move.`],
 ["v",`For the interest, take the average of what's tied up in it over the years:`],
 ["b",`average = [P (n + 1) + S (n − 1)]/(2n)
-25 lakh, 5 years, 5 lakh left: (150 + 20)/10 = 17 lakh`],
-["b",`40 000, 8 years, nothing left, 15 %: loss 40 000/8 = 5000, average tied up 40 000 × 9/16 = 22 500
-5000 + 0.15 × 22 500 = Rs 8375 a year`],
-["v",`Back to our machine of 50 lakh. It loses 4.5 lakh a year. The average tied up in it is about 30 lakh, at 12 % that's 3.6 lakh of interest. With insurance and a garage say 9 lakh a year. Working costs another 1500 rupees an hour, for diesel, the driver and repairs. Hiring costs 2500, with everything.`],
-["b",`hours = fixed cost/(hire for an hour − running cost for an hour) = 900 000/(2500 − 1500) = 900 hours a year`],
-["d",`So if I need it for more than 900 hours a year, I buy it. If less, I hire it. The town needs it for maybe 300.`],
+P = 25 lakh, n = 5 years, S = 5 lakh left: (25 × 6 + 5 × 4)/(2 × 5) = 170/10 = Rs 17 lakh`],
+["b",`Rs 40 000, 8 years, nothing left, 15 %
+loss in value: (Rs 40 000)/(8 years) = Rs 5000 a year
+average tied up: Rs 40 000 × 9/16 = Rs 22 500
+each year: Rs 5000 + 0.15 × Rs 22 500 = Rs 8375`],
+["v",`Back to our machine of 50 lakh. It loses 4.5 lakh a year. The average tied up in it is about 30 lakh, at 12 % that's 3.6 lakh of interest. With insurance and a garage say 9 lakh a year. Working costs another 1500 rupees an hour, for diesel, the driver and repairs. Hiring costs 2500 rupees an hour, with everything.`],
+["b",`hours = fixed cost/(hire for an hour − running cost for an hour) = (Rs 900 000)/(Rs 2500 − Rs 1500) = 900 hours a year`],
+["d",`So if I need it for more than 900 hours a year, I buy it. If less, I hire it. The town needs it for maybe 300 hours.`],
 ["v",`Then hire it. And pay by the cubic metre and not by the hour.`],
 ["d",`Then they'd bring the lorries themselves!`]
 ]);
@@ -297,30 +310,34 @@ why:[`Its feet press into the clay and knead it.`,`It stands on firm ground and 
 NAGAR.lesson(14,5,[
 ["h",`How do I measure a building?`],
 ["v",`Each thing in its own unit. What's thick, you measure by volume. What's thin, by area. What's long, by length. Steel by weight.`],
-["b",`one wall: length × height × thickness = 10 × 3 × 0.23 = 6.9 m³ → at 500 bricks each: 3450 bricks`],
+["b",`one wall: length × height × thickness = 10 m × 3 m × 0.23 m = 6.9 m³
+500 bricks for each m³: 6.9 × 500 = 3450 bricks`],
 ["d",`And the cement for its mortar? About a quarter of the wall is mortar, say 1 part of cement to 6 of sand.`],
-["b",`wet mortar = 0.25 × 6.9 = 1.73 m³
-dry it takes a third more room: 1.73 × 1.3 = 2.24 m³
-cement = 2.24/7 = 0.32 m³ × 1440 kg/m³ = 461 kg, so 9.2 bags of 50 kg`],
+["b",`wet mortar = 0.25 × 6.9 m³ = 1.73 m³
+dry it takes about a third more room: 1.73 m³ × 1.3 = 2.24 m³
+cement is 1 part of 7: (2.24 m³)/7 = 0.32 m³
+0.32 m³ × 1440 kg/m³ = 461 kg
+(461 kg)/(50 kg) = 9.2 bags`],
 ["d",`And the windows?`],
 ["v",`You take them away. Move a window in the second part of [[bendbar]] and see how the bricks change. Not the very small ones, under 0.1 m², because it isn't worth the trouble. All that's fixed in IS 1200, so that both sides count alike.`],
 ["h",`How do I weigh steel that's already in the concrete?`],
 ["d",`The walls I can measure. But I can't look into a column.`],
 ["v",`That's why you measure it before. And you need not weigh it. You can calculate it from the diameter.`],
-["b",`weight of 1 m = d²/162 kg → 16 mm: 256/162 = 1.58 kg`],
+["b",`weight of 1 m = d²/162 in kg, with d in mm
+16 mm: 16²/162 = 256/162 = 1.58 kg`],
 ["d",`Where does 162 come from?`],
 ["v",`From the density of steel. Calculate it once yourself.`],
-["b",`area × 7850 kg/m³, for a bar of 1 mm: π/4 × (0.001)² × 7850 = 1/162`],
+["b",`area × 7850 kg/m³ × 1 m, for a bar of 1 mm: π/4 × (0.001 m)² × 7850 kg/m³ × 1 m = 0.00617 kg = 1/162 kg`],
 ["v",`And for each bar, such as those in [[g-rebar]], you write down the shape, the length with its hooks and bends, and how many there are. This list is called a bar bending schedule.`],
 ["s",`bendbar`,`First part: a bar with two hooks. Second part: a wall with a window.`],
 ["p",`g-rebar`,`Bars being tied together.`],
 ["g",FIG.bbs,`A bar in a beam, and its line in the list.`],
-["v",`Bend one in the first part of [[bendbar]], and read its line in [[bbs]]. The bar is 5.00 m long from end to end. For each hook you add 9 times the diameter: 5.00 + 2 × 9 × 0.016 = 5.29 m. The 9 comes from the length of the bent piece with its straight end, after IS 2502.`],
+["v",`Bend one in the first part of [[bendbar]], and read its line in [[bbs]]. The bar is 5.00 m long from end to end. For each hook you add 9 times the diameter, 9 × 16 mm = 144 mm. Two hooks make 0.29 m, so the bar is cut 5.29 m long. The 9 comes from the length of the bent piece with its straight end, after IS 2502.`],
 ["d",`With this list they can cut the bars, and I can check the bill. And if there's no list?`],
 ["v",`Then the 14 tonnes are only a number that somebody thought of.`],
 ["h",`How do I find out the price beforehand?`],
 ["v",`That depends on how much you know. At the very beginning you have only an idea. Then take the area.`],
-["b",`area × price of 1 m² = 200 m² × Rs 25 000 = Rs 50 lakh`],
+["b",`area × price of 1 m² = 200 m² × Rs 25 000 for each m² = Rs 50 lakh`],
 ["d",`That's very rough.`],
 ["v",`It's good enough to decide whether you go on. When the drawings are finished, you calculate each item exactly: how much of it there is and what one unit costs.`],
 ["h",`And what does one unit cost?`],
@@ -338,7 +355,7 @@ cement = 2.24/7 = 0.32 m³ × 1440 kg/m³ = 461 kg, so 9.2 bags of 50 kg`],
 NAGAR.scene(14,5,{
 talk:[
 ["n",`The municipal office. A thick, dusty book lies on the table. Deivyanshuu has a tape measure in one hand and turns the pages with the other.`],
-["d",`Bhagavān, it says here that the hall has 310 m³ of brickwork. I've just measured the walls outside. There are 160. And the steel: 14 tonnes, with no list of where it is. All of it has been signed and paid for.`],
+["d",`Bhagavān, it says here that the hall has 310 m³ of brickwork. I've just measured the walls outside. There are 160 m³. And the steel: 14 tonnes, with no list of where it is. All of it has been signed and paid for.`],
 ["v",`Who measured it?`],
 ["d",`It only says "measured". I think that nobody did. They wrote, and someone else signed, and a third one paid.`],
 ["v",`And how long did you need to find it out?`],
@@ -390,10 +407,11 @@ cost plus: an emergency`],
 ["d",`How do I compare two offers with prices for each unit?`],
 ["v",`Multiply each price by your own amounts and add. And then ask what happens if the amounts change.`],
 ["b",`digging 400 m³, brickwork 100 m³
-firm A: 300 and 6000 rupees: 400 × 300 + 100 × 6000 = 720 000
-firm B: 600 and 5000: 400 × 600 + 100 × 5000 = 740 000`],
-["b",`if the rock lies deeper and it's 800 m³: A: 800 × 300 + 600 000 = 840 000
-B: 800 × 600 + 500 000 = 980 000`],
+firm A wants Rs 300 and Rs 6000 for a m³: 400 × 300 + 100 × 6000 = Rs 720 000
+firm B wants Rs 600 and Rs 5000: 400 × 600 + 100 × 5000 = Rs 740 000`],
+["b",`if the rock lies deeper and it's 800 m³ of digging
+A: 800 × 300 + 600 000 = Rs 840 000
+B: 800 × 600 + 500 000 = Rs 980 000`],
 ["d",`B has a high price just where the amount is uncertain.`],
 ["v",`That's an unbalanced offer. Ask why.`],
 ["h",`What do we do now with the hall?`],
@@ -404,8 +422,8 @@ B: 800 × 600 + 500 000 = 980 000`],
 NAGAR.scene(14,6,{
 talk:[
 ["n",`A file as thick as a brick. On every second page there's the same stamp: "Extra work".`],
-["d",`Bhagavān, five firms made an offer for the hall. Four of them wanted about 60 lakh. One wanted 40, and they took that one. Everyone was proud to have saved so much. In the end they paid 78. How does the cheapest become the dearest?`],
-["v",`What did you think when you read 40, next to four times 60?`],
+["d",`Bhagavān, five firms made an offer for the hall. Four of them wanted about 60 lakh. One wanted 40 lakh, and they took that one. Everyone was proud to have saved so much. In the end they paid 78 lakh. How does the cheapest become the dearest?`],
+["v",`What did you think when you read 40 lakh, next to four times 60 lakh?`],
 ["d",`That something is wrong. Nobody can build it for that.`],
 ["v",`The firm knew it too. They hadn't made a mistake. They had read the drawings more carefully than the office had.`]
 ],
@@ -421,10 +439,11 @@ NAGAR.lesson(14,7,[
 ["v",`No. But you can watch whether the work stays the same. Take five cubes from each day's concrete, in moulds like those in [[g-cubes]]. Note their average, and how far apart the best and the worst are.`],
 ["p",`g-cubes`,`Moulds for test cubes.`],
 ["h",`When should I worry?`],
-["d",`One day it's 24, the next day 26. Is that already bad?`],
+["d",`One day it's 24 N/mm², the next day 26 N/mm². Is that already bad?`],
 ["v",`No. Nothing is ever exactly equal. The question is how much is normal. You can calculate that from the first weeks.`],
-["b",`limits: average ± 0.577 × range = 25.3 ± 0.577 × 4.0 → 23.0 to 27.6 N/mm²`],
-["v",`The average of the first weeks was 25.3, and the best and the worst cube of a day lay 4.0 apart on average. The 0.577 belongs to groups of five. It turns this range into three times the spread of an average. As long as nothing has changed, nearly every average lies between these limits.`],
+["b",`limits: average ± 0.577 × range = 25.3 ± 0.577 × 4.0 = 25.3 ± 2.3 N/mm²
+so from 23.0 to 27.6 N/mm²`],
+["v",`The average of the first weeks was 25.3 N/mm², and the best and the worst cube of a day lay 4.0 N/mm² apart on average. The 0.577 belongs to groups of five. It turns this range into three times the spread of an average. As long as nothing has changed, nearly every average lies between these limits.`],
 ["g",FIG.xbar,`Control chart (x̄ chart). Averages of the concrete. On day 13, something has changed.`],
 ["v",`[[xbar]] is a control chart. Let it grow day by day in the first part of [[dailycubes]]. The days run sideways and the averages x̄ upwards. The two outer lines are the upper and the lower control limit, UCL and LCL.`],
 ["d",`On day 13 one is outside. So on that day I stop and look: new sand, a different worker, too much water?`],
@@ -432,13 +451,13 @@ NAGAR.lesson(14,7,[
 ["v",`Two kinds of reasons make the numbers jump. Chance: a little of everything, always there, you never get rid of it completely. And assignable causes: something definite, a new sand, a worn blade. Those you can find and remove. The chart separates the two.`],
 ["t",`<table><caption>Stop and look, if</caption><thead><tr><th>What you see</th></tr></thead><tbody><tr><td>One point outside the limits</td></tr><tr><td>Two of three beyond 2σ on the same side</td></tr><tr><td>Four of five beyond 1σ on the same side</td></tr><tr><td>Nine in a row on one side of the middle</td></tr><tr><td>Six in a row rising or falling</td></tr></tbody></table>`],
 ["v",`And don't mix up two kinds of limits. The control limits come from the process itself. What's allowed, the customer or the drawing says.`],
-["v",`The average alone can lie. 52, 51, 50, 49, 48 have the average 50, and yet no single shaft of 50 ± 0.02 mm is good. So watch the range or the spread as well.`],
+["v",`The average alone can lie. Shafts of 52, 51, 50, 49 and 48 mm have the average 50 mm, and yet no single shaft of 50 ± 0.02 mm is good. So watch the range or the spread as well.`],
 ["t",`<table><caption>Charts</caption><thead><tr><th>What you count</th><th>Chart</th><th>Upper limit</th></tr></thead><tbody><tr><td>Size, weight, strength</td><td>average and range</td><td>average + 3σ</td></tr><tr><td>Share of bad ones</td><td>p</td><td>p̄ + 3 √[p̄ (1 − p̄)/n]</td></tr><tr><td>Number of bad ones, same sample size</td><td>np</td><td>n p̄ + 3 √[n p̄ (1 − p̄)]</td></tr><tr><td>Faults on one piece</td><td>c</td><td>c̄ + 3 √c̄</td></tr><tr><td>Faults for each unit, any size</td><td>u</td><td>ū + 3 √(ū/n)</td></tr></tbody></table>`],
 ["v",`If a lower limit comes out below zero, take zero.`],
 ["h",`Can this machine do it at all?`],
 ["v",`Compare what's allowed with what the machine scatters.`],
 ["b",`Cp = (upper − lower limit)/(6σ)
-50 ± 0.02 mm, σ = 0.005: 0.04/0.03 = 1.33`],
+50 ± 0.02 mm, σ = 0.005 mm: Cp = (50.02 mm − 49.98 mm)/(6 × 0.005 mm) = 0.04/0.03 = 1.33`],
 ["b",`if it isn't centred: Cpk = the smaller of (upper − average)/(3σ) and (average − lower)/(3σ)`],
 ["v",`From 1.33 it's good, from 1 it's just enough, below that you'll get rejects.`],
 ["b",`within ±1σ 68.3 %, ±2σ 95.4 %, ±3σ 99.73 %, so 2700 bad ones in a million`],
@@ -470,30 +489,39 @@ bad ones that still slip through = P_a p (N − n)/N`],
 ["b",`both costs together = √(2 × 12 000 × 500 × 20) = Rs 15 492 a year`],
 ["t",`<table><caption>The best order, if something is different</caption><thead><tr><th>What's different</th><th>Multiply √(2 D C_o/C_h) by</th></tr></thead><tbody><tr><td>It comes slowly, p a day, while you use c</td><td>√[p/(p − c)]</td></tr><tr><td>It may run out, and that costs C_s</td><td>√[(C_h + C_s)/C_s]</td></tr></tbody></table>`],
 ["v",`And if there's a discount for large orders, calculate the whole cost at each step of the price.`],
-["b",`2500 a year, 100 for each order, storing 25 % of the price, 10 rupees, from 500 pieces 9:`],
-["b",`at 9: √(2 × 2500 × 100/2.25) = 471, but that isn't 500
-at 10: √(2 × 2500 × 100/2.50) = 447, costs 25 000 + 559 + 559 = 26 118 a year
-with 500 at 9: 5 orders × 100 = 500, storing 250 × 2.25 = 562.5, goods 2500 × 9 = 22 500, together 23 563. So order 500`],
+["b",`from class: 2500 pieces a year, Rs 100 for each order, storing one for a year costs 25 % of its price
+a piece costs Rs 10, and Rs 9 if you order 500 or more`],
+["b",`at Rs 9, storing costs 0.25 × 9 = Rs 2.25: √(2 × 2500 × 100/2.25) = 471 pieces, but that's fewer than 500, so the price isn't Rs 9`],
+["b",`at Rs 10, storing costs Rs 2.50: √(2 × 2500 × 100/2.50) = 447 pieces
+goods 2500 × 10 = Rs 25 000, orders Rs 559, storing Rs 559
+together: 25 000 + 559 + 559 = Rs 26 118 a year`],
+["b",`500 pieces at Rs 9: 5 orders × Rs 100 = Rs 500
+storing: on average 250 pieces × Rs 2.25 = Rs 562.5
+goods: 2500 × Rs 9 = Rs 22 500
+together: Rs 23 563 a year. So order 500`],
 ["v",`When do you order again? When what's left just lasts until the lorry comes: use in a day × days of waiting, and some more for safety.`],
 ["t",`<table><caption>Which things need your eye?</caption><thead><tr><th>Sorted by</th><th>Groups</th></tr></thead><tbody><tr><td>Money in a year (ABC)</td><td>A: few things, about 70 % of the money, count them often. C: many things, little money</td></tr><tr><td>Need (VED)</td><td>vital, essential, desirable</td></tr><tr><td>Getting it (SDE)</td><td>scarce, difficult, easy</td></tr><tr><td>Movement (FSN)</td><td>fast, slow, not moving</td></tr></tbody></table>`],
 ["b",`how often the store is turned over = cost of what you sold/average stock
-70 000/5000 = 14 times`],
+(Rs 70 000)/(Rs 5000) = 14 times a year`],
 ["s",`dailycubes`,`First part: five cubes a day. Second part: the cement store.`],
 ["h",`When does the mixer break down?`],
 ["v",`In 4000 hours it stood still five times.`],
 ["v",`Divide, and you have the average time from one breakdown to the next. In English mean time between failures, MTBF.`],
-["b",`MTBF = running time/breakdowns = 4000/5 = 800 hours from one breakdown to the next, on average`],
+["b",`MTBF = running time/breakdowns = (4000 hours)/5 = 800 hours from one breakdown to the next, on average`],
 ["d",`So after 600 or 700 hours I take it apart and oil it, before it breaks down in the middle of a slab.`],
 ["v",`New machines often fail at the beginning, then rarely for a long time, and then more and more when they're old. If you draw that, it looks like a bathtub.`],
 ["b",`chance of no breakdown in the time t: R = e^(−t/MTBF)
-800 hours, after 200: e^(−0.25) = 78 %`],
+MTBF 800 hours, after 200 hours: t/MTBF = 200/800 = 0.25, e^(−0.25) = 0.78 = 78 %`],
 ["v",`If several things must all work, multiply. If one of several is enough, multiply the chances of failure.`],
 ["b",`one after the other: R = R₁ R₂ R₃
 side by side: R = 1 − (1 − R₁)(1 − R₂)`],
-["b",`from class: 0.8, then 0.9, 0.8 and 0.7 side by side, then 0.7 and 0.9 side by side: 0.8 × 0.994 × 0.97 = 0.77`],
+["b",`from class: 0.8, then 0.9, 0.8 and 0.7 side by side, then 0.7 and 0.9 side by side
+the three: 1 − 0.1 × 0.2 × 0.3 = 0.994
+the two: 1 − 0.3 × 0.1 = 0.97
+together: 0.8 × 0.994 × 0.97 = 0.77`],
 ["t",`<table><caption>When to repair</caption><thead><tr><th>Way</th><th>Meaning</th></tr></thead><tbody><tr><td>When it breaks</td><td>cheap until that day</td></tr><tr><td>On fixed days</td><td>no surprise, but you throw away good parts</td></tr><tr><td>When it shows signs</td><td>listen, measure heat and shaking</td></tr></tbody></table>`],
 ["b",`how well a machine is used = time running × speed × good pieces
-0.908 × 0.802 × 0.974 = 71 %`],
+0.908 × 0.802 × 0.974 = 0.71 = 71 %`],
 ["v",`And before anything breaks, ask for each part: how bad would it be, how often might it happen, how hard is it to notice? Give 1 to 10 for each and multiply. Begin with the largest number. That's called FMEA.`],
 ["h",`What does quality really mean?`],
 ["d",`Is it when something is especially good?`],
@@ -503,7 +531,7 @@ side by side: R = 1 − (1 − R₁)(1 − R₂)`],
 ["t",`<table><caption>What others said</caption><thead><tr><th>Who</th><th>Idea</th></tr></thead><tbody><tr><td>Joseph Juran</td><td>quality is no accident. Plan it, control it, improve it</td></tr><tr><td>Philip Crosby</td><td>do it right the first time. The aim is zero faults</td></tr><tr><td>Genichi Taguchi</td><td>there's a loss as soon as you miss the aim, not only beyond the limit: L = k (y − m)²</td></tr><tr><td>W. Edwards Deming</td><td>drive out fear, train people, don't buy by price alone, don't rely on checking at the end</td></tr><tr><td>Noriaki Kano</td><td>some things people expect, some they ask for, some delight them</td></tr></tbody></table>`],
 ["d",`Within the limits, isn't it good?`],
 ["v",`That's how it's often seen: like a goal in football, in or out. For Taguchi it's a loss as soon as you miss the middle, and it grows with the square.`],
-["b",`from class: L = 8500 (y − 6.00)², y = 6.30 cm: 8500 × 0.3² = 765`],
+["b",`from class: L = 8500 (y − 6.00)², y = 6.30 cm: L = 8500 × (6.30 − 6.00)² = 8500 × 0.3² = Rs 765 for each piece`],
 ["v",`Deming also named what makes a firm ill: no lasting aim, looking only at the next quarter, yearly marks for people, managers who keep changing jobs, and trusting only the numbers that one can see.`],
 ["t",`<table><caption>What quality costs</caption><thead><tr><th>Kind</th><th>Example</th></tr></thead><tbody><tr><td>Preventing</td><td>training, planning</td></tr><tr><td>Checking</td><td>tests, audits</td></tr><tr><td>Fault found inside</td><td>doing it again, waste</td></tr><tr><td>Fault found by the customer</td><td>repairs, complaints, lost trust</td></tr></tbody></table>`],
 ["v",`The first two are small, and they make the last two small.`],
@@ -513,7 +541,7 @@ side by side: R = 1 − (1 − R₁)(1 − R₂)`],
 ["h",`What can I learn from a factory?`],
 ["t",`<table><caption>How a factory is laid out</caption><thead><tr><th>Way</th><th>For</th></tr></thead><tbody><tr><td>In a line, in the order of the work</td><td>many of one thing</td></tr><tr><td>By kind of machine</td><td>few of many things</td></tr><tr><td>In groups</td><td>something in between</td></tr><tr><td>The thing stays, people and machines come</td><td>ships, aeroplanes, buildings</td></tr></tbody></table>`],
 ["v",`In a line, the slowest place decides. If four places need 5, 8, 10 and 2 minutes, one piece comes every 10 minutes.`],
-["b",`how well it's balanced = sum of the times/(places × time for one piece) = (5 + 8 + 10 + 2)/(4 × 10) = 62.5 %`],
+["b",`how well it's balanced = sum of the times/(places × time for one piece) = (5 + 8 + 10 + 2) min/(4 × 10 min) = 25/40 = 62.5 %`],
 ["v",`Toyota does it like this: nothing is made before the next one asks for it. A card goes back and says "I need ten more". The card is called kanban, and the whole idea just in time. So hardly anything lies around, but one late lorry stops everything.`],
 ["v",`And five steps for every workplace, 5S: sort out, set in order, shine, standardise, and keep it up. You did the first two in 14.1. And if a plug fits only the right way round, nobody can do it wrong. That's poka-yoke.`],
 ["b",`value = what it does/what it costs. Ask that before you build, not afterwards`],
@@ -538,23 +566,24 @@ why:[`There you find the smallest sum of the costs for ordering and for storing.
 NAGAR.lesson(14,8,[
 ["h",`What is a rupee worth that comes later?`],
 ["v",`Put one rupee into the bank at 8 %. After a year it's 1.08. After two years, 1.08 times 1.08. So the other way round:`],
-["b",`P = F/(1 + i)ⁿ → 10 lakh in 10 years, at 8 %: 10/1.08¹⁰ = 4.63 lakh today`],
+["b",`P = F/(1 + i)ⁿ, with F the money later, i the interest and n the years
+10 lakh in 10 years, at 8 %: P = (10 lakh)/1.08¹⁰ = 4.63 lakh today`],
 ["g",FIG.worth,`Present worth curves. What 10 lakh are worth today, if they're paid later.`],
 ["v",`[[worth]] shows present worth curves. Turn the interest in the first part of [[moneyage]]. The years run sideways and the value today upwards.`],
 ["d",`And in 45 years?`],
-["b",`P = F/(1 + i)ⁿ = 10/1.08⁴⁵ = 0.31 lakh`],
+["b",`P = F/(1 + i)ⁿ = (10 lakh)/1.08⁴⁵ = 0.31 lakh`],
 ["d",`Only 31 000 rupees! Then what happens in 45 years hardly counts today.`],
 ["v",`For the money, yes. Whether that's also right for a forest or for our grandchildren is another question. Keep it in mind.`],
 ["h",`How do I compare something for 15 years with something for 60?`],
 ["v",`Imagine that you take a loan for each roof and pay back the same amount each year, as long as it lasts. Then compare the yearly payments.`],
 ["b",`A = P × i(1 + i)ⁿ/((1 + i)ⁿ − 1)`],
 ["v",`The sheets cost 6 lakh and last 15 years, the concrete 10 lakh and 60 years. Interest 8 %. The factor for 15 years is 0.08 × 1.08¹⁵/(1.08¹⁵ − 1) = 0.1168, for 60 years 0.0808.`],
-["b",`sheets: 6 × 0.1168 = 0.70 lakh a year
-concrete: 10 × 0.0808 = 0.81 lakh a year`],
+["b",`sheets: 6 lakh × 0.1168 = 0.70 lakh a year
+concrete: 10 lakh × 0.0808 = 0.81 lakh a year`],
 ["d",`Now the sheet roof is cheaper! I'd have sworn that it was the other way round.`],
 ["v",`Is that everything that a roof costs?`],
-["d",`The sheets have to be painted against rust. And the screws leak. That's about 25 000 a year. With the concrete, maybe 5000.`],
-["b",`sheets: 0.70 + 0.25 = 0.95
+["d",`The sheets have to be painted against rust. And the screws leak. That's about 25 000 rupees a year, 0.25 lakh. With the concrete, maybe 5000 rupees, 0.05 lakh.`],
+["b",`sheets: 0.70 + 0.25 = 0.95 lakh a year
 concrete: 0.81 + 0.05 = 0.86 lakh a year`],
 ["g",FIG.roofs,`The cost of both roofs in each year.`],
 ["v",`Now compare the bars in [[roofs]].`],
@@ -566,52 +595,61 @@ concrete: 0.81 + 0.05 = 0.86 lakh a year`],
 ["t",`<table><caption>All six, with q = 1 + i</caption><thead><tr><th>You know</th><th>You want</th><th>Multiply by</th></tr></thead><tbody><tr><td>P today</td><td>F later</td><td>qⁿ</td></tr><tr><td>F later</td><td>P today</td><td>1/qⁿ</td></tr><tr><td>A each year</td><td>P today</td><td>(qⁿ − 1)/(i qⁿ)</td></tr><tr><td>P today</td><td>A each year</td><td>i qⁿ/(qⁿ − 1)</td></tr><tr><td>A each year</td><td>F later</td><td>(qⁿ − 1)/i</td></tr><tr><td>F later</td><td>A each year</td><td>i/(qⁿ − 1)</td></tr></tbody></table>`],
 ["v",`If interest is added more often than once a year, you pay more than it says.`],
 ["b",`true rate = (1 + i/c)ᶜ − 1
-10 %, twice a year: 1.05² − 1 = 10.25 %`],
-["b",`loan of 5 lakh, 12 % a year, monthly, 5 years: i = 1 %, n = 60: A = 500 000 × 0.01 × 1.01⁶⁰/(1.01⁶⁰ − 1) = Rs 11 122 a month, 6.67 lakh in all`],
+10 %, twice a year: (1 + 0.10/2)² − 1 = 1.05² − 1 = 0.1025 = 10.25 %`],
+["b",`loan of 5 lakh, 12 % a year, monthly, 5 years: i = 1 % a month, n = 60 months
+A = Rs 500 000 × 0.01 × 1.01⁶⁰/(1.01⁶⁰ − 1) = Rs 11 122 a month
+60 × Rs 11 122 = Rs 6.67 lakh in all`],
 ["h",`What if something is to last forever?`],
-["v",`For the shrine, for example. It needs 5 lakh every year, and building it costs 100. How much must you put into the bank, so that the interest pays for everything?`],
-["b",`price + yearly cost/i = 100 + 5/0.08 = 162.5 lakh`],
+["v",`For the shrine, for example. It needs 5 lakh every year, and building it costs 100 lakh. How much must you put into the bank, so that the interest pays for everything?`],
+["b",`price + yearly cost/i = 100 lakh + (5 lakh)/0.08 = 162.5 lakh`],
 ["d",`The 62.5 lakh are never touched, only their interest. That's beautiful.`],
 ["v",`And if something comes only every k years, for example a new roof, you need:`],
 ["b",`P = A/[(1 + i)ᵏ − 1]
-25 000 every 10 years at 8 %: 25 000/(1.08¹⁰ − 1) = Rs 21 570`],
+Rs 25 000 every 10 years at 8 %: P = (Rs 25 000)/(1.08¹⁰ − 1) = Rs 21 570`],
 ["h",`How do I know whether it's worth it at all?`],
 ["v",`Put on one side everything that it brings, also what can't be seen at once: hours saved, fewer accidents. On the other side what it costs. Both in today's money.`],
-["b",`benefit/cost = 150/120 = 1.25 → more than 1, so it's worth it`],
+["b",`benefit/cost = (150 lakh)/(120 lakh) = 1.25, more than 1, so it's worth it`],
 ["d",`And if there are two, and both are above 1?`],
 ["v",`Then don't simply take the larger ratio. Ask what the extra money for the larger one brings. And you can also look for the interest at which both sides are just equal. That's the rate of return. If it's higher than the bank's, it's worth it.`],
 ["t",`<table><caption>Five ways to judge</caption><thead><tr><th>Name</th><th>How</th><th>Mind</th></tr></thead><tbody><tr><td>Payback time</td><td>cost/yearly gain</td><td>forgets interest, and all that comes later</td></tr><tr><td>Average return</td><td>average profit/average money in it</td><td>forgets interest</td></tr><tr><td>Net present value</td><td>all gains today − all costs today</td><td>good if above 0</td></tr><tr><td>Profitability index</td><td>gains today/costs today</td><td>good if above 1</td></tr><tr><td>Internal rate of return</td><td>the interest at which the net value is 0</td><td>good if above the bank's</td></tr></tbody></table>`],
 ["b",`value today = Σ F/(1 + i)ⁿ − what you pay now
-100 now, 20 after one year, 120 after two, 10 %: 20/1.1 + 120/1.1² − 100 = 18.2 + 99.2 − 100 = +17.4`],
+pay 100 lakh now, get 20 lakh after one year and 120 lakh after two, 10 %
+after one year: (20 lakh)/1.1 = 18.2 lakh
+after two: (120 lakh)/1.1² = 99.2 lakh
+value today = 18.2 + 99.2 − 100 = +17.4 lakh`],
 ["h",`Where does the money come from?`],
 ["v",`Some you borrow, some belongs to the owners. If too much is borrowed, one bad year can finish you. Between 1.5 and 2 times the owners' share is usual.`],
 ["t",`<table><caption>Borrowed and own money</caption><thead><tr><th>Name</th><th>Meaning</th></tr></thead><tbody><tr><td>Term loan</td><td>from a bank, for fixed years</td></tr><tr><td>Bond, debenture</td><td>many people lend, with fixed interest</td></tr><tr><td>Treasury bill</td><td>the state borrows for less than a year</td></tr><tr><td>Share</td><td>a piece of the firm, no promise</td></tr><tr><td>Overdraft</td><td>more taken out than there is</td></tr></tbody></table>`],
-["b",`interest lowers the tax: 10 million at 5 % and 2 at 6 %: 0.62/12 = 5.17 %
-at 30 % tax: 5.17 × 0.7 = 3.6 %`],
+["b",`10 million at 5 % and 2 million at 6 %: interest = 10 × 0.05 + 2 × 0.06 = 0.62 million
+share: 0.62/(10 + 2) = 0.0517 = 5.17 %
+interest lowers the tax, at 30 % tax: 5.17 % × (1 − 0.30) = 3.6 %`],
 ["b",`what shares cost = dividend/price + growth of the dividend`],
-["b",`from class: price 125, dividend 12, growing 8 %: 12/125 + 0.08 = 17.6 %`],
+["b",`from class: price Rs 125, dividend Rs 12, growing by 8 % a year: 12/125 + 0.08 = 0.176 = 17.6 %`],
 ["v",`For a bond, look at everything you pay each year, after tax: the interest, and the share of what you must give back in excess of what you got.`],
-["b",`from class: 100 at 12 %, 95 received, 105 paid back after 10 years, tax 40 %`],
+["b",`from class: a bond of Rs 100 at 12 %, Rs 95 received, Rs 105 paid back after 10 years, tax 40 %`],
 ["b",`cost = [interest × (1 − tax) + (paid back − received)/years]/[average of both]
-[12 × 0.6 + (105 − 95)/10]/[(105 + 95)/2] = 8.2/100 = 8.2 %`],
+above: Rs 12 × (1 − 0.40) + (Rs 105 − Rs 95)/10 = Rs 8.2 a year
+below: (Rs 105 + Rs 95)/2 = Rs 100
+cost = 8.2/100 = 8.2 %`],
 ["v",`In a young firm, first a private person may put in money, an angel investor. Later come funds, venture capital.`],
 ["d",`And during the work? I pay for the bricks today, but the bill is paid in two months.`],
 ["v",`That gap you must be able to bridge yourself. It's the working capital. Many firms with full order books die of it.`],
 ["h",`When does a machine begin to pay for itself?`],
-["v",`A block machine costs 2 lakh a year. A block costs 300 rupees to make, and you sell it for 500.`],
-["b",`blocks = fixed cost/(price − cost of one) = 200 000/(500 − 300) = 1000 blocks`],
+["v",`A block machine costs 2 lakh a year. A block costs 300 rupees to make, and you sell it for 500 rupees.`],
+["b",`blocks = fixed cost/(price − cost of one) = (Rs 200 000)/(Rs 500 − Rs 300) = 1000 blocks a year`],
 ["d",`With the first thousand, I only pay for the machine. From then on I earn.`],
 ["b",`Q₀ = F/(S − C)
 profit = (S − C) Q − F`],
 ["v",`The share of each rupee that's left after the running cost is the P/V ratio.`],
-["b",`from class: sales 120 000, running cost 96 000, fixed 16 000: P/V = 24 000/120 000 = 0.20`],
+["b",`from class: sales Rs 120 000, running cost Rs 96 000, fixed cost Rs 16 000
+P/V = (120 000 − 96 000)/120 000 = 24 000/120 000 = 0.20`],
 ["b",`sales needed = (fixed cost + profit)/(P/V)
-break-even at 16 000/0.20 = 80 000
-for 16 000 profit: 32 000/0.20 = 160 000`],
+break-even: (Rs 16 000)/0.20 = Rs 80 000
+for a profit of Rs 16 000: (Rs 16 000 + Rs 16 000)/0.20 = Rs 160 000`],
 ["b",`two machines: the dearer one pays from Q = (F₂ − F₁)/(C₁ − C₂)`],
 ["h",`How does a machine lose its value?`],
 ["v",`The simplest way is the same amount each year. Or a fixed share of what's left, so more at the beginning. A car loses most on the day you drive it home.`],
-["v",`Let's do it for something that costs 1100, lasts 5 years and then brings 100:`],
+["v",`Let's do it for something that costs 1100 rupees, lasts 5 years and then brings 100 rupees:`],
 ["t",`<table><caption>What it's worth after each year</caption><thead><tr><th>Way</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody><tr><td>The same each year: (C − S)/n</td><td>900</td><td>700</td><td>500</td><td>300</td><td>100</td></tr><tr><td>A fixed share: 1 − (S/C)^(1/n) = 38.1 %</td><td>681</td><td>421</td><td>261</td><td>162</td><td>100</td></tr><tr><td>Double: 2/n = 40 %</td><td>660</td><td>396</td><td>238</td><td>143</td><td>100, not less</td></tr><tr><td>By years left: 5, 4, 3, 2, 1 of 15 parts</td><td>767</td><td>500</td><td>300</td><td>167</td><td>100</td></tr><tr><td>Savings book at 8 %</td><td>930</td><td>745</td><td>547</td><td>332</td><td>100</td></tr></tbody></table>`],
 ["g",FIG.deprec148,`Depreciation curves (book value–time). The five ways to write down a value of 1100.`],
 ["v",`[[deprec148]] shows depreciation curves. The years run sideways, the book value upwards. The steeper a line begins, the more you write down in the first years.`],
@@ -624,7 +662,7 @@ for 16 000 profit: 32 000/0.20 = 160 000`],
 NAGAR.scene(14,8,{
 talk:[
 ["n",`The room of the panchayat. Two drawings lie on the table. One roof is of metal sheets, the other of concrete.`],
-["d",`Bhagavān, the sheet roof costs 6 lakh and the concrete one 10. They want to vote now. Sheets last for 15 years and concrete for 60. So in 60 years I'd need four sheet roofs, that's 24 lakh. It's quite clear, isn't it?`],
+["d",`Bhagavān, the sheet roof costs 6 lakh and the concrete one 10 lakh. They want to vote now. Sheets last for 15 years and concrete for 60. So in 60 years I'd need four sheet roofs, that's 24 lakh. It's quite clear, isn't it?`],
 ["v",`When will you pay for the fourth one?`],
 ["d",`In 45 years.`],
 ["v",`And where is that money until then?`],
@@ -658,7 +696,7 @@ NAGAR.lesson(14,9,[
 ["v",`A kilometre of this road costs 1 crore, so 100 metres cost 10 lakh.`],
 ["d",`Then 140 m are 14 lakh. But the first one makes two small pieces of land that nobody can plough any more. If I count that too, the difference is small.`],
 ["v",`And the third?`],
-["d",`It follows the old cart track. It's 300 m longer, but it takes nearly nothing from anyone. Only the bend is tight there, so people would have to drive at 50.`],
+["d",`It follows the old cart track. It's 300 m longer, but it takes nearly nothing from anyone. Only the bend is tight there, so people would have to drive at 50 km/h.`],
 ["v",`Now you have three true possibilities. Before, there was only one, and it was called necessary.`],
 ["h",`What's the engineer's part in this?`],
 ["v",`You're the first who comes. You have the map and the pegs. Nobody else sees so early what will happen. So look for the line that takes least. Measure exactly, so that nobody loses a strip that isn't written down anywhere. And say what's true, even if it's unpleasant.`],
@@ -730,9 +768,9 @@ NAGAR.lesson(14,10,[
 ["v",`Now you've found something that you can change. And write down the near misses too. For each bad accident there were dozens of times when it went well by luck. Those are the cheapest lessons that you can get.`],
 ["d",`Is our site worse than others? How do I compare a small one with a large one?`],
 ["v",`By the hours that were worked. Count the accidents for each million hours, and the days that were lost for each million hours.`],
-["b",`60 people, 8 hours, 300 days: 60 × 8 × 300 = 144 000 hours
-3 accidents, 45 days lost
-frequency = 3 × 1 000 000/144 000 = 21
+["b",`60 people, 8 hours a day, 300 days: 60 × 8 × 300 = 144 000 hours of work
+3 accidents, 45 days lost, both counted for a million hours
+frequency = 3 × 1 000 000/144 000 = 21 accidents
 severity = 45 × 1 000 000/144 000 = 312 days`],
 ["h",`Who may stop the work?`],
 ["d",`If I see something like this tomorrow, and the foreman says that there's no time?`],
@@ -791,8 +829,9 @@ through the tip: a triangle`],
 ["g",FIG.unfold1411,`A pipe and a cone, unfolded.`],
 ["b",`angle = 360° × r/R, with r the radius of the base and R the slanted side
 R = 2r: 180°, half a circle`],
-["b",`the cone in the drawing: r = 30, height 120: R = √(30² + 120²) = 123.7
-360° × 30/123.7 = 87°`],
+["b",`the cone in the drawing: r = 30 mm, height 120 mm
+R = √((30 mm)² + (120 mm)²) = 123.7 mm
+angle = 360° × (30 mm)/(123.7 mm) = 87°`],
 ["s",`unfoldbox`,`First part: three views. Second part: cut it open.`],
 ["y",`uF-VUr28FJA`,`First angle in a computer animation (2 minutes).`],
 ["h",`What about a picture for people who can't read drawings?`],
@@ -841,24 +880,24 @@ NAGAR.lesson(14,12,[
 ["d",`If I compare only what I planned and what I spent, I can't tell whether I'm good or just slow. Who builds nothing spends nothing. So I need a third number: what is the finished work worth, at the prices of the plan?`],
 ["g",FIG.evm,`S-curves of earned value management. Planned, earned and spent. After six months the hall was late and too dear.`],
 ["v",`[[evm]] shows three S-curves. In the first part of [[threesums]] they grow month by month. The months run sideways and the money upwards: planned value PV, earned value EV, actual cost AC. The gap EV − PV is the delay, EV − AC the overspending.`],
-["b",`planned 50
-earned 40
-spent 45 (lakh)`],
+["b",`planned: Rs 50 lakh
+earned: Rs 40 lakh
+spent: Rs 45 lakh`],
 ["h",`What do the three tell you?`],
-["d",`The hall should cost 100 lakh. After six months half of it should have stood, 50. Four tenths did stand, and that's 40 at the prices of the plan. We had paid 45. Earned against planned tells me whether I'm on time.`],
-["b",`on time? earned/planned = 40/50 = 0.80 → behind the plan`],
+["d",`The hall should cost 100 lakh. After six months half of it should have stood, 50 lakh. Four tenths did stand, and that's 40 lakh at the prices of the plan. We had paid 45 lakh. Earned against planned tells me whether I'm on time.`],
+["b",`on time? earned/planned = (40 lakh)/(50 lakh) = 0.80, below 1, so behind the plan`],
 ["d",`We've done only 80 % of what we wanted to. And earned against spent tells me what I get for my money.`],
-["b",`worth its money? earned/spent = 40/45 = 0.89 → for each rupee, 89 paise of work`],
+["b",`worth its money? earned/spent = (40 lakh)/(45 lakh) = 0.89, so for each rupee you get 89 paise of work`],
 ["v",`What does your class call them?`],
 ["d",`They have short names: planned value PV, earned value EV, actual cost AC. EV/PV is the schedule index SPI, and EV/AC the cost index CPI. Above 1 is good for both.`],
 ["v",`And how do the three look over the whole time?`],
 ["d",`Each is an S: slow at the beginning, fast in the middle, slow at the end. If the end lies too high, it got too dear. If it lies too far right, it got too late.`],
 ["v",`And if it goes on like this? Try it in the second part of [[threesums]].`],
-["b",`cost at the end = whole budget/(earned/spent) = 100/0.89 = 112.5 lakh, and not 100`],
-["b",`earned − spent = −5 lakh: too dear
-earned − planned = −10 lakh: too late
-time in all: 12/0.80 = 15 months`],
-["v",`Take the whole budget here, 100. On one slide of your class the planned sum up to now stands in its place. That works only on the last day.`],
+["b",`cost at the end = whole budget × spent/earned = 100 lakh × 45/40 = 112.5 lakh, and not 100 lakh`],
+["b",`earned − spent = 40 − 45 = −5 lakh: too dear
+earned − planned = 40 − 50 = −10 lakh: too late
+time in all: (12 months)/0.80 = 15 months`],
+["v",`Take the whole budget here, 100 lakh. On one slide of your class the planned sum up to now stands in its place. That works only on the last day.`],
 ["d",`That's what made me feel ill. But it was only the sixth month. There was still time to do something. If I'd noticed it in the eleventh, there'd have been nothing left but excuses.`],
 ["s",`threesums`,`First part: six months. Second part: what if it goes on?`],
 ["h",`What did you do about it?`],
@@ -869,9 +908,11 @@ time in all: 12/0.80 = 15 months`],
 ["h",`What could still have gone wrong?`],
 ["d",`In the first week we sat together and wrote down everything that we were afraid of. For each we asked: how likely is it, and how bad would it be? Then we multiplied.`],
 ["b",`expected money = Σ(chance × gain or loss)`],
-["b",`from class: seller A 60 % on time +10 000, else −4000: 0.6 × 10 000 − 0.4 × 4000 = 4400
-seller B 70 %, +9000, else −3000: 0.7 × 9000 − 0.3 × 3000 = 5400
-so B`],
+["b",`from class: seller A is on time in 60 % of the cases, that brings Rs 10 000, otherwise you lose Rs 4000
+A: 0.6 × 10 000 − 0.4 × 4000 = Rs 4400
+seller B: 70 %, Rs 9000, otherwise you lose Rs 3000
+B: 0.7 × 9000 − 0.3 × 3000 = Rs 5400
+so take B`],
 ["t",`<table><caption>Chance × damage, each from 1 to 5</caption><thead><tr><th>Points</th><th>What to do</th></tr></thead><tbody><tr><td>up to 6</td><td>keep an eye on it</td></tr><tr><td>8 to 12</td><td>have a plan ready</td></tr><tr><td>15 and more</td><td>act before you begin</td></tr></tbody></table>`],
 ["v",`And then?`],
 ["d",`There are four things you can do with a danger. Avoid it: we didn't build in the monsoon. Make it smaller: we had two suppliers for steel. Pass it on: we insured the workers. Or accept it, if it's small, and keep some money for it.`],
@@ -901,9 +942,9 @@ so B`],
 NAGAR.scene(14,12,{
 talk:[
 ["n",`The hall has a roof. Inside there's a smell of fresh paint. On the wall of the office hang four sheets of paper.`],
-["d",`Bhagavān, I'd like to show you something. After six months I was proud. We had planned to spend 50 lakh by then, and we'd spent only 45. I told everyone that we were saving money. And then I drew this third line, and I felt quite ill.`],
+["d",`Bhagavān, I'd like to show you something. After six months I was proud. We had planned to spend 50 lakh by then, and we'd spent only 45 lakh. I told everyone that we were saving money. And then I drew this third line, and I felt quite ill.`],
 ["v",`What does it show?`],
-["d",`What we'd really built. It was worth 40.`],
+["d",`What we'd really built. It was worth 40 lakh.`],
 ["v",`And what did you do?`],
 ["d",`I went to the panchayat and told them, before they could ask.`],
 ["v",`Then this chapter is yours. You teach, and I'll ask if something isn't clear.`]

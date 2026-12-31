@@ -88,7 +88,7 @@ answer:"Tilt it by 7 %, make it 0.8 m wider, and allow at most 75 km/h.",meaning
 rows:[["<b>(a)</b> 120 km/h = 33.3 m/s ([[stopping]])","33.33 × 2.5 + 33.33²/(2 × 9.81 × (0.37 + 0.05))","218 m"],["<b>(b) Speed at the start:</b> twice the average","2 × 11.2/3","7.47 m/s"],["<b>(b) Friction</b>","7.47/(3 × 9.81)","0.254"],["<b>(c) Mode</b>","80 + 10 × (30 − 18)/[(30 − 18) + (30 − 10)]","83.75 km/h"],["<b>(c) SSD</b>","83.75/3.6 × 2.4 + 83.75²/(254 × 0.35)","134.7 m"],["<b>(d) C</b>","80/(75 + 82)","0.51"],["<b>(d) Length,</b> 82 km/h = 22.8 m/s","22.78³/(0.51 × 200)","116 m, say 120 m"]],
 answer:"218 m, 0.254, 135 m, 120 m.",meaning:"Uphill the slope helps to brake, downhill it works against you.",mistakes:"In (b) people take 11.2/3 as the speed. That's the average, at the start it was twice as fast."},
 {t:"A hilltop on the hill road",level:"pre",given:"3 % up meets 2.5 % down at 1000 m, 100 m high. SSD = 180 m.",req:"The length of the curve, its start and its end.",assume:"Eye 1.2 m, obstacle 0.15 m high.",eq:"L = NS²/4.4",
-rows:[["<b>Change of the slope</b>","0.03 + 0.025","0.055"],["<b>Length</b> ([[vert132]])","0.055 × 180²/4.4","405 m, longer than 180 ✓"],["<b>Start:</b> half of it before the corner","1000 − 405/2; 100 − 0.03 × 202.5","at 797.5 m, 93.93 m high"],["<b>End</b>","1000 + 405/2; 100 − 0.025 × 202.5","at 1202.5 m, 94.94 m high"]],
+rows:[["<b>Change of the slope</b>","3 % + 2.5 % = 0.03 + 0.025","0.055"],["<b>Length</b> ([[vert132]])","0.055 × 180²/4.4","405 m, longer than 180 ✓"],["<b>Start:</b> half of it before the corner","1000 − 405/2; 100 − 0.03 × 202.5","at 797.5 m, 93.93 m high"],["<b>End</b>","1000 + 405/2; 100 − 0.025 × 202.5","at 1202.5 m, 94.94 m high"]],
 answer:"405 m, from 797.5 to 1202.5 m.",meaning:"A shorter one would hide a stopped car behind the top.",mistakes:"People take 0.03 − 0.025. One goes up and one goes down, so the change is the sum."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Don't put a sharp bend after a long straight. Warn in time, with signs and arrows. Cut back the rock, and put a barrier where it goes down.</p>
@@ -137,7 +137,7 @@ solved:[
 rows:[["<b>Air</b>","(2.45 − 2.35)/2.45 × 100","4.1 %"],["<b>Room between the stones</b>","100 − 2.35 × 94.5/2.65","16.2 %"],["<b>Filled</b>","(16.2 − 4.1)/16.2 × 100","75 %"]],
 answer:"4.1 % of air, 16.2 % of room, 75 % filled.",meaning:"That's a good mix ([[marshall]]). The road that bled had almost no air left.",mistakes:"People use 2.45 for the room. The sample weighs 2.35, with its air."},
 {t:"How strong is the soil below?",level:"pre",given:"The piston needs 79 kg for 2.5 mm and 113 kg for 5 mm.",req:"CBR.",assume:"P is the load on this soil, P<sub>s</sub> the one on crushed stone: 1370 and 2055 kg.",eq:"CBR = P/P<sub>s</sub> × 100",
-rows:[["<b>At 2.5 mm</b>","79/1370 × 100","5.77 %"],["<b>At 5 mm</b>","113/2055 × 100","5.50 %"]],
+rows:[["<b>At 2.5 mm</b>","(79 kg)/(1370 kg) × 100","5.77 %"],["<b>At 5 mm</b>","(113 kg)/(2055 kg) × 100","5.50 %"]],
 answer:"The larger one, 5.8 %.",meaning:"That's weak. The road above it must be thick (chapter 13.4).",mistakes:"People take the average. The larger value counts."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Find the mix in the laboratory, and then check at the plant that it's really made like that. Dissolve the bitumen out of a sample and weigh it. Choose the grade for the heat of the place.</p>
@@ -226,10 +226,10 @@ theory:`<p>This part is for looking things up. The lesson above goes through one
 <p class="trap"><b>Where people slip in the exam.</b> In the wheel formula stands a√2/l to the power 0.6, in the heat formula √(a/l). For the friction use half the length. And dowels are smooth, tie bars are ribbed.</p>`,
 solved:[
 {t:"The slab of the bypass at night",level:"main",given:"h = 30 cm, E = 3.5 × 10⁵ kg/cm², μ = 0.15, α = 10⁻⁵ for 1 °C, k = 7.6 kg/cm³, a = 16 cm, 5100 kg of wheel, 0.5 °C for each cm of thickness.",req:"l, and the stress in the corner from heat and wheel.",assume:"The slab lies on the ground everywhere.",eq:"l = [Eh³/(12(1 − μ²)k)]<sup>1/4</sup><br>heat: σ = [EαΔT/(3(1 − μ))]√(a/l)<br>wheel: σ = (3P/h²)[1 − (a√2/l)<sup>0.6</sup>]",
-rows:[["<b>l</b>","[3.5 × 10⁵ × 30³/(12 × 0.9775 × 7.6)]<sup>1/4</sup>","101.5 cm"],["<b>Top colder than the bottom by</b>","0.5 × 30","15 °C"],["<b>Heat</b> ([[curl]])","[3.5 × 10⁵ × 10⁻⁵ × 15/(3 × 0.85)] × √(16/101.5)","8.2 kg/cm²"],["<b>Wheel</b> ([[slab135]])","(3 × 5100/30²) × [1 − (16 × √2/101.5)<sup>0.6</sup>]","10.1 kg/cm²"],["<b>Together</b>","8.2 + 10.1","18.3 kg/cm²"]],
+rows:[["<b>l</b>","[3.5 × 10⁵ × 30³/(12 × 0.9775 × 7.6)]<sup>1/4</sup>","101.5 cm"],["<b>Top colder than the bottom by</b>","0.5 °C/cm × 30 cm","15 °C"],["<b>Heat</b> ([[curl]])","[3.5 × 10⁵ × 10⁻⁵ × 15/(3 × 0.85)] × √(16/101.5)","8.2 kg/cm²"],["<b>Wheel</b> ([[slab135]])","(3 × 5100/30²) × [1 − (16 × √2/101.5)<sup>0.6</sup>]","10.1 kg/cm²"],["<b>Together</b>","8.2 + 10.1","18.3 kg/cm²"]],
 answer:"18.3 kg/cm² in the corner.",meaning:"The concrete breaks at about 42. But with water below, the corner hangs in the air, and the formula isn't true any more.",mistakes:"People take the wheel alone. At night the heat adds almost as much."},
 {t:"Friction in winter",level:"basic",given:"A slab of 5 m, 2400 kg/m³, friction f = 1.5.",req:"The stress in the middle.",assume:"The slab gets shorter from both ends.",eq:"σ = γLf/2",
-rows:[["<b>Stress,</b> 2400 kg/m³ = 0.0024 kg/cm³","0.0024 × 500 × 1.5/2","0.9 kg/cm²"]],
+rows:[["<b>Stress,</b> 2400 kg/m³ = 0.0024 kg/cm³","(0.0024 kg/cm³ × 500 cm × 1.5)/2","0.9 kg/cm²"]],
 answer:"0.9 kg/cm².",meaning:"It's little here. But for a slab of 40 m it would be eight times as much, and it would crack.",mistakes:"People take the whole length. Each half is pulled only by its own friction."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Put in the dowels, and check them before the concrete comes. Keep the joints sealed. And lay the slab on lean concrete or gravel that lets water out.</p>
@@ -279,10 +279,10 @@ deriv:[{t:"Maximum flow (Greenshields)",open:true,steps:["q = kv = v<sub>f</sub>
 sim:{name:"webster",title:"time the junction",cap:"Webster's optimum cycle for a two-phase signal: change the critical flow ratios and the lost time. Watch the cycle explode as Y approaches 1."},
 solved:[
 {t:"The light at the bus stand",level:"main",given:"Main road 0.35, side road 0.25 of what could pass. 8 s are lost in one round. Empty road 80 km/h, jam 120 vehicles on a km.",req:"The length of a round, the green times, and the most the road can carry.",assume:"Webster, Greenshields.",eq:"C₀ = (1.5L + 5)/(1 − Y)<br>q<sub>max</sub> = v<sub>f</sub>k<sub>j</sub>/4",
-rows:[["<b>How full?</b>","0.35 + 0.25","Y = 0.60"],["<b>One round</b>","(1.5 × 8 + 5)/(1 − 0.60)","42.5 s"],["<b>Green to share out</b>","42.5 − 8","34.5 s"],["<b>Main road</b>","34.5 × 0.35/0.60","20 s"],["<b>Side road</b>","34.5 × 0.25/0.60","14 s"],["<b>Most cars</b> ([[green]])","80 × 120/4","2400 an hour, at 40 km/h"]],
+rows:[["<b>How full?</b>","0.35 + 0.25","Y = 0.60"],["<b>One round</b>","(1.5 × 8 + 5)/(1 − 0.60)","42.5 s"],["<b>Green to share out</b>","42.5 s − 8 s","34.5 s"],["<b>Main road</b>","34.5 s × 0.35/0.60","20 s"],["<b>Side road</b>","34.5 s × 0.25/0.60","14 s"],["<b>Most cars</b> ([[green]])","80 × 120/4","2400 an hour, at 40 km/h"]],
 answer:"43 s, with 20 and 14 s of green. The road carries at most 2400 an hour.",meaning:"If Y gets close to 1, no light helps any more. Then the junction needs more lanes.",mistakes:"People share out all 42.5 s. 8 of them are lost when the light changes."},
 {t:"A gap for the old woman",level:"basic",given:"360 vehicles an hour. She needs 10 s.",req:"How often a gap is long enough.",assume:"The vehicles come by chance.",eq:"P(h ≥ t) = e<sup>−λt</sup>",
-rows:[["<b>Vehicles in a second</b>","360/3600","λ = 0.1"],["<b>Gaps of at least 10 s</b>","e<sup>−0.1 × 10</sup>","0.37"]],
+rows:[["<b>Vehicles in a second</b>","360/(3600 s)","λ = 0.1 per second"],["<b>Gaps of at least 10 s</b>","λt = 0.1 per second × 10 s = 1; e<sup>−1</sup>","0.37"]],
 answer:"37 % of the gaps.",meaning:"With four times as many cars it's only 2 %. Then she needs a light.",mistakes:"People say that one comes every 10 s, so every gap is long enough. Most gaps are shorter than the average."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Count before you build a light. Put islands in the middle for people on foot. And repair the lights that are there.</p>
@@ -291,9 +291,9 @@ code:[],
 stops:`The junction does not "refuse"; conflicting movements occupying the same space need a rule (time or space separation), and without one, flow collapses toward zero.`,
 practice:[
 {level:"basic",q:"Fundamental relation of traffic flow:",o:["q = k/v","q = kv","q = v/k","q = k + v"],a:1,w:"Flow = density × speed."},
-{level:"basic",q:"Number of conflict points at a 4-arm two-way unsignalised intersection:",o:["16","24","32","48"],a:2,w:"16 + 8 + 8."},
+{level:"basic",q:"Number of conflict points at a 4-arm two-way unsignalised intersection:",o:["16","24","32","48"],a:2,w:"16 crossings + 8 joinings + 8 partings = 32."},
 {level:"pre",q:"Greenshields: maximum flow occurs at a density of:",o:["k<sub>j</sub>","k<sub>j</sub>/2","k<sub>j</sub>/4","0"],a:1,w:"Derived above."},
-{level:"pre",q:"Webster's optimum cycle for L = 10 s and Y = 0.5:",o:["20 s","40 s","50 s","60 s"],a:1,w:"(15 + 5)/0.5."},
+{level:"pre",q:"Webster's optimum cycle for L = 10 s and Y = 0.5:",o:["20 s","40 s","50 s","60 s"],a:1,w:"C = (1.5 L + 5)/(1 − Y) = (1.5 × 10 + 5)/(1 − 0.5) = 40 s."},
 {level:"pre",q:"Speed limits are usually set at the:",o:["15th percentile","50th percentile","85th percentile","98th percentile"],a:2,w:"Most drivers comply."},
 {level:"main",ar:true,q:"Assertion (A): Space-mean speed is less than or equal to time-mean speed. Reason (R): Time-mean speed weights faster vehicles more, since more of them pass a point in a given time.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"vt = vs + σ²/vs."}],
 remember:["q = k v, v = v_f (1 − k/k_j), most: v_f k_j/4 at half the density.", "A gap of at least t: e^(−λ t).", "Two roads: 32 places, 16 of them real crossings.", "Webster: C_0 = (1.5 L + 5)/(1 − Y), green in the same shares.", "98th percentile for the design, 85th and 15th for the limits."],

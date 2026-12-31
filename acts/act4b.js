@@ -27,7 +27,7 @@ theory:`<p>This part is for looking things up. The lesson above shows why walls 
 <p class="trap"><b>Where people slip in the exam.</b> English is stronger, Flemish is prettier. The queen closer is a brick cut along, not across. And a mortar that's too strong lets the bricks crack.</p>`,
 solved:[
 {t:"Bricks, cement and sand for a wall",level:"pre",given:"A wall 5 m long, 3 m high and 0.2 m thick, mortar 1 : 6.",req:"Bricks, bags of cement and sand.",assume:"V is the wall, v one brick, D the dry mortar. A fifth is mortar, dry powder 1.33 times as much, bricks 0.19 × 0.09 × 0.09 m, a bag has 0.035 m³.",eq:"N = 0.8V/v<br>D = 0.2V × 1.33",
-rows:[["<b>Wall</b>","5 × 3 × 0.2","3.0 m³"],["<b>Bricks</b>","0.8 × 3.0/(0.19 × 0.09 × 0.09)","1559, say 1600"],["<b>Dry mortar</b>","0.2 × 3.0 × 1.33","0.80 m³"],["<b>Cement:</b> 1 part of 7","0.80/7/0.035","3.3 bags"],["<b>Sand</b>","0.80 × 6/7","0.69 m³"]],
+rows:[["<b>Wall</b>","5 m × 3 m × 0.2 m","3.0 m³"],["<b>Bricks</b>","a fifth is mortar: 0.8 × 3.0 m³ = 2.4 m³ of brick; (2.4 m³)/(0.19 m × 0.09 m × 0.09 m)","1559 bricks, say 1600"],["<b>Dry mortar</b>","0.2 × 3.0 m³ × 1.33","0.80 m³"],["<b>Cement:</b> 1 part of 7","(0.80 m³)/7 = 0.114 m³; a bag has 0.035 m³: (0.114 m³)/(0.035 m³)","3.3 bags"],["<b>Sand</b>","0.80 m³ × 6/7","0.69 m³"]],
 answer:"1600 bricks, 4 bags, 0.7 m³ of sand.",meaning:"For 1 : 3 you'd need 6 bags, and the wall would crack through its bricks.",mistakes:"People divide by 6. 1 : 6 are seven parts."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Measure cement and sand in the same box. Use the mortar before it stiffens. Soak the bricks, fill every joint, and keep the wall wet for seven days.</p>
@@ -74,7 +74,7 @@ theory:`<p>This part is for looking things up. The lesson above shows why the do
 <p class="trap"><b>Where people slip in the exam.</b> The water is compared with the dry weight, so it can be more than 100 %. Always wet or always dry wood doesn't rot, but wood that's sometimes wet does.</p>`,
 solved:[
 {t:"How wet is the wood?",level:"basic",given:"120 g as it came, 100 g after the oven.",req:"Its moisture, and whether it's ready.",assume:"Compared with the dry weight.",eq:"MC = (W − W<sub>d</sub>)/W<sub>d</sub> × 100",
-rows:[["<b>Water</b>","120 − 100","20 g"],["<b>Compared with the dry wood</b> ([[woodmc]])","20/100 × 100","20 %"]],
+rows:[["<b>Water</b>","120 g − 100 g","20 g"],["<b>Compared with the dry wood</b> ([[woodmc]])","20/100 × 100","20 %"]],
 answer:"20 %. Too wet for a door, it needs 10 to 12 %.",meaning:"A door of 1 m, that shrinks by 2.5 % when it dries, gets a gap of 25 mm.",mistakes:"People divide by 120."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Ask for seasoned and treated heartwood. Keep it off wet floors. Treat the soil below the house against termites, and let air in.</p>
@@ -122,10 +122,10 @@ theory:`<p>This part is for looking things up. The lesson above has a table for 
 <p class="trap"><b>Where people slip in the exam.</b> Thermo<em>plastics</em> can be melted again, thermo<em>sets</em> can't. Linseed oil is the vehicle, turpentine only the thinner. And toughened glass can't be cut any more.</p>`,
 solved:[
 {t:"Can the rusty bars be used?",level:"basic",given:"A bar of 12 mm. 1 m of it, brushed clean, weighs 0.84 kg.",req:"What it should weigh, and how much is gone.",assume:"Steel 7850 kg/m³. About 5 % less is still allowed for this size.",eq:"m = d²/162",
-rows:[["<b>It should weigh</b>","12²/162","0.889 kg"],["<b>Missing</b>","(0.889 − 0.84)/0.889 × 100","5.5 %"]],
+rows:[["<b>It should weigh</b>","12²/162, with the thickness in mm","0.889 kg for each metre"],["<b>Missing</b>","(0.889 kg − 0.84 kg)/(0.889 kg) × 100","5.5 %"]],
 answer:"5.5 % is missing, a little too much. Send some to be tested.",meaning:"The bars at the bottom of the heap, in the water, are worse. Weigh those first.",mistakes:"People judge by the colour. Brown skin alone does no harm, missing steel does."},
 {t:"A bar of glass fibre",level:"pre",given:"60 % of glass (70 000 N/mm²) in resin (3500 N/mm²).",req:"Its stiffness along and across the fibres.",assume:"The fibres all run one way.",eq:"along: E = E<sub>f</sub>V<sub>f</sub> + E<sub>m</sub>V<sub>m</sub><br>across: 1/E = V<sub>f</sub>/E<sub>f</sub> + V<sub>m</sub>/E<sub>m</sub>",
-rows:[["<b>Along</b>","70 000 × 0.60 + 3500 × 0.40","43 400 N/mm²"],["<b>Across</b>","1/(0.60/70 000 + 0.40/3500)","8140 N/mm²"]],
+rows:[["<b>Along</b>","70 000 N/mm² × 0.60 + 3500 N/mm² × 0.40","43 400 N/mm²"],["<b>Across</b>","1/(0.60/70 000 + 0.40/3500)","8140 N/mm²"]],
 answer:"43 400 along, 8140 across.",meaning:"Along it has a fifth of the stiffness of steel. So a beam with such bars bends more, though they're stronger.",mistakes:"People use the first formula in both directions. Across, the soft resin decides."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Keep steel on blocks and under a roof, sorted by size. Read the marks on the bars and ask for the certificate. Brush off loose rust.</p>
@@ -217,10 +217,10 @@ theory:`<p>This part is for looking things up. The lesson above explains each le
 <p class="trap"><b>Where people slip in the exam.</b> A hot metal conducts worse, a hot pure semiconductor better. A doped one is still neutral as a whole. And everything ferroelectric is also pyroelectric and piezoelectric, but not the other way round.</p>`,
 solved:[
 {t:"How strong is this magnet?",level:"main",given:"M = 3300 A/m, B = 0.0044 T.",req:"H and μ<sub>r</sub>.",assume:"M and H point the same way.",eq:"B = μ₀(H + M)<br>μ<sub>r</sub> = 1 + M/H",
-rows:[["<b>H and M together</b>","0.0044/(4π × 10⁻⁷)","3501 A/m"],["<b>H alone</b>","3501 − 3300","201 A/m"],["<b>How many times stronger</b> than in air","1 + 3300/201","17.4"]],
+rows:[["<b>H and M together</b>","0.0044/(4π × 10⁻⁷)","3501 A/m"],["<b>H alone</b>","3501 A/m − 3300 A/m","201 A/m"],["<b>How many times stronger</b> than in air","1 + (3300 A/m)/(201 A/m)","17.4"]],
 answer:"H = 201 A/m, μ<sub>r</sub> = 17.4.",meaning:"Nearly all of the field comes from the material itself.",mistakes:"People forget to take away M and get μ<sub>r</sub> = 1."},
 {t:"How much voltage is lost on the way to the lamp?",level:"basic",given:"A copper wire of 2.5 mm², 100 m there and 100 m back, 10 A. ρ = 1.72 × 10⁻⁸ ohm·m at 20 °C, α = 0.0039. In the sun it has 60 °C.",req:"The voltage that's lost.",assume:"The joints are good.",eq:"R = ρL/A<br>ρ₂ = ρ₁(1 + αΔT)<br>V = IR",
-rows:[["<b>Copper at 60 °C</b>","1.72 × 10⁻⁸ × (1 + 0.0039 × 40)","1.99 × 10⁻⁸ ohm·m"],["<b>Resistance,</b> there and back","1.99 × 10⁻⁸ × 200/(2.5 × 10⁻⁶)","1.59 ohm"],["<b>Lost</b>","10 × 1.59","15.9 V"]],
+rows:[["<b>Copper at 60 °C</b>","1.72 × 10<sup>−8</sup> ohm·m × (1 + 0.0039 per °C × 40 °C)","1.99 × 10⁻⁸ ohm·m"],["<b>Resistance,</b> there and back","(1.99 × 10<sup>−8</sup> ohm·m × 200 m)/(2.5 × 10<sup>−6</sup> m²)","1.59 ohm"],["<b>Lost</b>","10 A × 1.59 ohm","15.9 V"]],
 answer:"16 V of 230, that's 7 %.",meaning:"That's more than you should lose. Take 4 mm², and it's 10 V.",mistakes:"People count the wire only once. The current also has to come back."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Never twist copper and aluminium together. Take a clamp made for both, keep it dry and seal it. Choose the wire by the current and by its length.</p>

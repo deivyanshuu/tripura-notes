@@ -6,7 +6,7 @@ NAGAR.lesson(15,1,[
 ["d",`The man earns a little, and I do too. And two hundred people live under weak beams, for fifty years.`],
 ["v",`This way of thinking comes from Bentham and Mill. The right thing is what brings the greatest good to the most people.`],
 ["v",`You can even calculate a part of it. Suppose the weak steel saves 2 lakh. It makes it likelier that the building fails, by 1 in 1000 each year. A new one costs 300 lakh, and it should stand for 50 years.`],
-["b",`expected damage = chance in a year × years × cost = 0.001 × 50 × 300 = 15 lakh
+["b",`expected damage = chance in a year × years × cost = 0.001 per year × 50 years × 300 lakh = 15 lakh
 against 2 lakh saved`],
 ["d",`And the people aren't even in the sum.`],
 ["v",`They can't be. That's the limit of this question.`],
@@ -103,7 +103,7 @@ NAGAR.lesson(15,2,[
 6 computers: 6 × 5/2 = 15`],
 ["t",`<table><caption>Boxes in the net</caption><thead><tr><th>Box</th><th>Layer</th><th>Does</th></tr></thead><tbody><tr><td>Repeater, hub</td><td>1</td><td>makes the signal fresh, sends it to all</td></tr><tr><td>Bridge, switch</td><td>2</td><td>knows the fixed number of each machine (MAC)</td></tr><tr><td>Router</td><td>3</td><td>finds the way by the address (IP)</td></tr><tr><td>Gateway</td><td>up to 7</td><td>translates between different nets</td></tr></tbody></table>`],
 ["v",`An address like 192.149.252.76 has four parts of 8 bits, so 32 in all. That gives 2³² = about 4.3 billion, too few for the world. The new kind has 128 bits. And because nobody remembers numbers, a phone book changes names into addresses, the DNS.`],
-["v",`Speed is given in bits, storage in bytes, and a byte is 8 bits. So at 40 megabits a second, you load 40/8 = 5 megabytes a second.`],
+["v",`Speed is given in bits, storage in bytes, and a byte is 8 bits. So at 40 megabits a second, you load 5 megabytes a second.`],
 ["t",`<table><caption>Without a cable</caption><thead><tr><th>Name</th><th>Reach</th><th>For</th></tr></thead><tbody><tr><td>NFC</td><td>some cm</td><td>paying</td></tr><tr><td>RFID</td><td>cm to some metres</td><td>FASTag at the toll</td></tr><tr><td>Bluetooth</td><td>about 10 m</td><td>headphones</td></tr><tr><td>Wi-Fi</td><td>a house</td><td>2.4 and 5 GHz</td></tr><tr><td>Li-Fi</td><td>one room</td><td>with light</td></tr></tbody></table>`],
 ["v",`For a whole town there's WiMAX, up to about 50 km. And where no cable goes at all, a small dish looks at a satellite, a VSAT.`],
 ["d",`But the satellite flies! How does the dish keep looking at it?`],
@@ -167,9 +167,9 @@ NAGAR.lesson(15,3,[
 ["s",`oldcard`,`Move the years, and see which lines of the card are still right.`],
 ["d",`And if I need today's number and have only the old one?`],
 ["v",`Then estimate it, and write "estimated" beside it. Say a programme wants solar roofs for 100 lakh homes. After 34 months 75 lakh have one.`],
-["b",`in one month = 75/34 = 2.2 lakh homes
-still missing = 100 − 75 = 25 lakh
-time = 25/2.2 = about 11 months`],
+["b",`in one month = (75 lakh homes)/(34 months) = 2.2 lakh homes
+still missing = 100 − 75 = 25 lakh homes
+time = (25 lakh homes)/(2.2 lakh homes a month) = about 11 months`],
 ["d",`If it goes on like that.`],
 ["v",`That's what the word "estimated" is for.`],
 ["h",`Whom can I believe?`],
@@ -402,10 +402,10 @@ twice: the slope of (z − a)² f(z) there`],
 ["h",`Chance`],
 ["d",`The hundred-year flood. The strength of the cubes. And how long the hall would take.`],
 ["v",`For the last two you used the bell curve. From the middle up to 1.65 times the spread, and everything below it: 95 %.`],
-["d",`So the 1.65 in the concrete and the 1.67 for the hall are the same trick!`],
+["d",`So the 1.65 in the concrete, in [[4.5#How high do I have to aim?|chapter 4.5]], and the 1.67 for the hall, in [[14.2#What if I don't know how long it takes?|chapter 14.2]], are the same trick!`],
 ["v",`And when you only count how often something rare happens, such as floods or cars at a crossing, that's Poisson. There the mean and the variance are equal.`],
 ["b",`Poisson: P(r) = e^(−λ) λʳ/r!
-240 cars an hour, none in 30 s: λ = 2, e^(−2) = 0.135`],
+240 cars an hour, none in 30 s: λ = 240 × 30/3600 = 2 cars on average, e^(−2) = 0.135 = 13.5 %`],
 ["t",`<table><caption>Which one do I take?</caption><thead><tr><th>Question</th><th>Name</th><th>Formula</th><th>Mean</th><th>Variance</th></tr></thead><tbody><tr><td>r good ones of n tries</td><td>binomial</td><td>nCr pʳ (1 − p)ⁿ⁻ʳ</td><td>n p</td><td>n p (1 − p)</td></tr><tr><td>how many in an hour</td><td>Poisson</td><td>e^(−λ) λʳ/r!</td><td>λ</td><td>λ</td></tr><tr><td>how long until the next</td><td>exponential</td><td>μ e^(−μt)</td><td>1/μ</td><td>1/μ²</td></tr><tr><td>which try is the first good one</td><td>geometric</td><td>(1 − p)ʳ⁻¹ p</td><td>1/p</td><td>(1 − p)/p²</td></tr><tr><td>anywhere between a and b</td><td>uniform</td><td>1/(b − a)</td><td>(a + b)/2</td><td>(b − a)²/12</td></tr><tr><td>many small causes</td><td>normal, the bell</td><td>z = (x − mean)/σ</td><td>mean</td><td>σ²</td></tr></tbody></table>`],
 ["b",`green 2 minutes, red 3: average wait = (1/5) ∫ (5 − x) dx from 2 to 5 = 0.9 minutes = 54 s`],
 ["h",`How do I count without counting?`],
@@ -522,30 +522,32 @@ NAGAR.lesson(15,5,[
 ["h",`Why do I fall into the traps?`],
 ["v",`Try one. A price goes up by 20 %, and then down by 20 %. Where is it?`],
 ["d",`Where it was be— no. The second 20 % are taken from more.`],
-["b",`price × 1.2, then × 0.8: 1.2 × 0.8 = 0.96 → 4 % less`],
+["b",`price × 1.2, then × 0.8: 1.2 × 0.8 = 0.96, so 96 % are left, 4 % less`],
 ["v",`What saved you?`],
 ["d",`I asked, 20 % of what?`],
 ["v",`That's all. Nearly every trap is made of a word that you read over. Of what? From where? Counting whom?`],
 ["h",`Two people work together`],
 ["d",`One needs 10 days for a wall, and the other needs 15. Together?`],
 ["v",`Watch them build in the third part of [[passby]]. But first guess. More than 10 or less?`],
-["d",`Less, because the second one helps. So 25 and 12.5 are both wrong before I've calculated anything.`],
-["b",`work of one day, added: 1/10 + 1/15 = 1/6 → 6 days`],
+["d",`Less, because the second one helps. So 25 days and 12.5 days are both wrong before I've calculated anything.`],
+["b",`work of one day, added: 1/10 + 1/15 = 1/6 of the wall, so 6 days`],
 ["v",`How do you get from 1/6 to 6? In one day they do a sixth of the wall, so they need six days. You can't add days. But you can add what each does in one day. The pipes of the tank are the same, and so are machines.`],
 ["h",`There and back`],
-["v",`You walk to the next village at 40 km/h. Let's say, you ride. And back at 60. What's the average?`],
+["v",`You walk to the next village at 40 km/h. Let's say, you ride. And back at 60 km/h. What's the average?`],
 ["v",`Go along in the second part of [[passby]].`],
-["d",`50 is the trap. I'm on the slow way for longer, so it must be less than 50.`],
-["b",`same distance at v₁ and v₂: average = 2 v₁ v₂/(v₁ + v₂) = 2 × 40 × 60/(40 + 60) = 48 km/h`],
+["d",`50 km/h is the trap. I'm on the slow way for longer, so it must be less than 50 km/h.`],
+["b",`same distance at v₁ and v₂: average = 2 v₁ v₂/(v₁ + v₂) = (2 × 40 km/h × 60 km/h)/(40 km/h + 60 km/h) = 48 km/h`],
 ["h",`A train goes by`],
 ["d",`With trains I never know how far I have to count.`],
 ["v",`Draw it, as in [[train]], or let it run in the first part of [[passby]]. Where's its nose at the beginning, and where's its tail at the end?`],
 ["g",FIG.train,`How far the train has to go until it has passed.`],
 ["d",`Past a pole it's only its own length. Past a platform it's both lengths together.`],
 ["v",`Divide km/h by 3.6 and you have m/s, because an hour has 3600 seconds and a kilometre 1000 metres.`],
-["b",`time = distance/speed
-150 m at 54 km/h = 15 m/s → 10 s`],
-["b",`200 m + 300 m at 72 km/h = 20 m/s → 25 s`],
+["b",`a pole: the train must pass with its own length
+time = distance/speed
+150 m at 54 km/h = 15 m/s: (150 m)/(15 m/s) = 10 s`],
+["b",`a platform: its own length and the platform
+200 m + 300 m = 500 m at 72 km/h = 20 m/s: (500 m)/(20 m/s) = 25 s`],
 ["s",`passby`,`First part: a train goes by. Second part: there and back. Third part: two at one wall.`],
 ["h",`In how many ways?`],
 ["d",`With choosing and arranging, I mix them up every time.`],
@@ -627,11 +629,11 @@ the long one gains 5.5° a minute`],
 ["v",`From 12, the short hand stands at 30° for each hour and half a degree for each minute. The long one stands at 6° for each minute. Subtract: 30 H + 0.5 M − 6 M.`],
 ["b",`angle = 30 × hours − 5.5 × minutes
 4:40: 120 − 220 = −100 → 100°`],
-["v",`The minus only says which hand is in front. And if you get more than 180°, take it away from 360.`],
+["v",`The minus only says which hand is in front. And if you get more than 180°, take it away from 360°.`],
 ["d",`Between two and three, when do they lie on each other?`],
-["v",`At two o'clock the long one is 60° behind. It gains 5.5 a minute.`],
-["b",`minutes = lead in degrees/5.5 = 60/5.5 = 10 10/11 → 10 10/11 minutes past two`],
-["v",`For a right angle it must gain 90° more or less than that, for a straight line 180.`],
+["v",`At two o'clock the long one is 60° behind. It gains 5.5° a minute.`],
+["b",`minutes = lead/(gain in a minute) = (60°)/(5.5° a minute) = 10.9 minutes past two, exactly 10 and 10/11`],
+["v",`For a right angle it must gain 90° more or less than that, for a straight line 180°.`],
 ["d",`So in every hour once. Twenty-four times a day.`],
 ["v",`Try it between eleven and one, in the second part of [[twohands]].`],
 ["d",`They meet at twelve. Only once in two hours! So eleven times in twelve hours.`],
@@ -643,13 +645,13 @@ in a day: 22, 22, 44`],
 5 am to 1 pm: 8 × 65 = 520 min = 8 h 40 min → it shows 1:40`],
 ["v",`And the other way round: another one gains 10 minutes an hour, was set at 6, and shows 1. What time is it really?`],
 ["b",`7 hours on the clock = 420 min
-420/70 = 6 true hours → 12 o'clock`],
+in a true hour it runs 70 min: (420 min)/(70 min) = 6 true hours, so it's 12 o'clock`],
 ["s",`twohands`,`First part: the angle at any time. Second part: twelve hours go by, and every meeting is counted.`],
 ["h",`Average means: go back to the sum`],
-["v",`Twenty children are 14 years old on average. With their teacher it's 16. How old is the teacher?`],
-["b",`before: 20 × 14 = 280
-after: 21 × 16 = 336
-teacher: 336 − 280 = 56`],
+["v",`Twenty children are 14 years old on average. With their teacher it's 16 years. How old is the teacher?`],
+["b",`all years added, before: 20 × 14 = 280 years
+after: 21 × 16 = 336 years
+teacher: 336 − 280 = 56 years`],
 ["d",`I'd have fiddled about with the averages.`],
 ["v",`An average can't be added. A sum can. So always turn it into the sum first. Or do it like this: the teacher brings his own 16, and 2 for each of the twenty.`],
 ["d",`16 + 40. Also 56.`],
@@ -675,7 +677,8 @@ three discounts of 20, 10 and 5 %: 0.8 × 0.9 × 0.95 = 0.684 → 31.6 % off`],
 ["d",`Elections come up often too. "20 % of the votes were invalid, A got 56 % and won by 48 000."`],
 ["v",`Of what does he get 56 %?`],
 ["d",`Of the valid ones. 56 against 44, that's 12 %.`],
-["b",`lead = 12 % of the valid votes, and 80 % of all are valid: 0.12 × 0.8 × all = 48 000 → all = 500 000`],
+["b",`lead = 12 % of the valid votes, and 80 % of all are valid: 0.12 × 0.8 × all = 48 000
+all = 48 000/0.096 = 500 000 votes`],
 ["h",`He sells at a loss and still earns`],
 ["v",`Two words first. Profit and loss are always per cent of what the dealer paid. A discount is per cent of what's on the label.`],
 ["v",`That gives two ways to the same price, one from the cost and one from the label.`],
@@ -685,29 +688,31 @@ label × (1 − discount) = cost × (1 + profit)`],
 ["d",`So if he wants 20 % profit after 25 % discount?`],
 ["b",`label = 1.2/0.75 × cost = 1.6 × cost → write 60 % more on it`],
 ["v",`Now the cloth dealer. He says he sells with 4 % loss, but gains 25 %. How long is his metre?`],
-["d",`He charges 96 for what cost 100. And he really earns 25 %. So what he hands over cost him only 96/1.25.`],
-["b",`what he gives = price/(1 + profit) = 96/1.25 = 76.8 → his metre is 76.8 cm long`],
+["d",`He charges 96 rupees for a metre that cost 100 rupees. And he really earns 25 %. So what he hands over cost him less than 96 rupees, by the factor 1.25.`],
+["b",`what he gives = price/(1 + profit) = (Rs 96)/1.25 = Rs 76.8
+100 cm cost Rs 100, so for Rs 76.8 you get 76.8 cm. That's his metre`],
 ["d",`That's a crook.`],
 ["v",`And you've found him with one division. The same with fruit: he buys 11 for 10 rupees and sells 10 for 11.`],
-["b",`cost of one: 10/11
-price of one: 11/10
-11/10 ÷ 10/11 = 121/100 → 21 % profit`],
+["b",`cost of one: Rs 10/11
+price of one: Rs 11/10
+price for each rupee of cost = 11/10 × 11/10 = 121/100, so 21 % profit`],
 ["v",`And the milkman pours in water and also fills the jug too low. Write down what he paid for the milk he really gives away, and what he gets for it. That's always enough.`],
 ["h",`How much of each goes into the mix?`],
-["d",`Rice for 48 and rice for 60, and it should come to 52.`],
+["d",`Rice for 48 rupees and rice for 60 rupees, and it should come to 52 rupees.`],
 ["v",`Look in [[mix156]] how far each one is away from 52.`],
 ["g",FIG.mix156,`The one that lies closer has to give more.`],
 ["b",`cheap : dear = (dear − mean) : (mean − cheap)
-60 − 52 = 8 parts of the cheap one
-52 − 48 = 4 parts of the dear one
+of the cheap one: 60 − 52 = 8 parts
+of the dear one: 52 − 48 = 4 parts
 8 : 4 = 2 : 1`],
 ["d",`Crosswise. Like a seesaw!`],
 ["v",`It is one. The heavier child sits closer to the middle. That's why it also works with boys and girls and their averages, with two speeds, and with two gains.`],
 ["b",`brown : white = (40 − 25) : (25 − 20)
 25 % of the horses were sold, 20 % of the brown and 40 % of the white ones: 15 : 5 = 3 : 1`],
 ["v",`With milk and water, look for the thing that doesn't change. If only water is poured in, the milk stays the same.`],
-["b",`40 litres, milk to water 4 : 1 → 32 and 8
-wanted 2 : 3 → water = 32 × 3/2 = 48 → pour in 40 litres`],
+["b",`40 litres, milk to water 4 : 1, so 32 litres of milk and 8 litres of water
+wanted 2 : 3, so water = 32 litres × 3/2 = 48 litres
+pour in 48 − 8 = 40 litres of water`],
 ["h",`What's left when I divide?`],
 ["v",`3 to the power 193, divided by 8. What's left?`],
 ["d",`I can't even write that down.`],
@@ -736,8 +741,8 @@ multiples of 25 have a second one: 50/25 = 2
 12 zeros`],
 ["v",`For any other number, take it apart into primes first, and count the one that's scarce.`],
 ["v",`And two old friends from school. If you want the longest stick that measures several lengths exactly, take the greatest common divisor. If things should meet again, or a number should leave the same remainder with several others, take the least common multiple and add the remainder.`],
-["b",`7 m, 3.85 m, 12.95 m → 35 cm
-remainder 3 with 7, 16, 28: LCM 112 → 115`],
+["b",`the longest measure that fits into 7 m, 3.85 m and 12.95 m: 700, 385 and 1295 cm have the largest common divisor 35, so 35 cm
+a number that leaves 3 when divided by 7, 16 and 28: their smallest common multiple is 112, so 112 + 3 = 115`],
 ["d",`And a number like 42.444..., that never stops?`],
 ["b",`x = 42.444... → 10x = 424.444...
 10x − x = 382 → x = 382/9`],
@@ -769,11 +774,11 @@ NAGAR.lesson(15,7,[
 ["v",`One needs 20 days for the bank wall, another 30, the third 60. They begin together. The first leaves after two days, the second three days before the end.`],
 ["d",`Tenths and thirtieths and sixtieths...`],
 ["v",`Avoid the fractions. Nobody told us how large the wall is, so we may choose. Say the wall has 60 stones. 60, because 20, 30 and 60 all divide it.`],
-["b",`1st: 60/20 = 3 stones a day
-2nd: 60/30 = 2
-3rd: 60/60 = 1`],
+["b",`1st: (60 stones)/(20 days) = 3 stones a day
+2nd: 60/30 = 2 stones a day
+3rd: 60/60 = 1 stone a day`],
 ["d",`That's nice. The first does 2 × 3 = 6. If the second had stayed to the end, he'd have done 3 × 2 = 6 more. So the second and third together would have 60 − 6 + 6 = 60 stones to lay, 3 a day.`],
-["b",`days = stones/stones a day = 60/3 = 20 days`],
+["b",`days = stones/(stones a day) = 60/3 = 20 days`],
 ["v",`If they take turns, add up two days and see how often that fits in.`],
 ["b",`10 days and 20 days: 20 stones, 2 and 1 a day
 two days: 3 stones, twelve days: 18
@@ -783,69 +788,82 @@ the first lays the last 2 → 13 days`],
 day 13: 1 more, 19
 then half a day of the faster one → 13.5 days`],
 ["v",`Whoever is paid, is paid for his stones and not for his days. And with many workers count worker-days, or worker-hours.`],
-["b",`12 men × 15 days × 8 h = 1440
-9 men × 10 h = 90 a day → 16 days`],
+["b",`12 men × 15 days × 8 h = 1440 hours of work
+9 men × 10 h = 90 hours a day
+1440/90 = 16 days`],
 ["d",`And if after a while people are missing? "Food for 600 students for 210 days, after 30 days 240 leave."`],
-["b",`left: 600 × 180 = 108 000 portions
+["b",`left: 600 × (210 − 30) = 600 × 180 = 108 000 portions
+students: 600 − 240 = 360
 108 000/360 = 300 days`],
 ["h",`A tank with a hole`],
 ["v",`The pipes are workers too. What's the leak?`],
 ["d",`One who takes stones away again.`],
-["b",`fills in 4 h: +4
-fills in 8 h: +2
-empties in 16 h: −1
-tank = 16 → 16/5 = 3.2 h`],
+["b",`say the tank has 16 parts
+fills in 4 h: +4 parts an hour
+fills in 8 h: +2 parts an hour
+empties in 16 h: −1 part an hour
+together: 4 + 2 − 1 = 5 parts an hour
+time = 16/5 = 3.2 hours`],
 ["v",`And here's one where you learn how big the tank is. A leak alone empties it in 8 hours. If a tap brings 6 litres a minute, it takes 12 hours.`],
-["b",`tank of 24 parts: leak 3 a hour, together 2 a hour → tap 1 part an hour
-1 part = 6 × 60 = 360 litres → 24 × 360 = 8640 litres`],
+["b",`tank of 24 parts: the leak takes 24/8 = 3 parts an hour, leak and tap together 24/12 = 2 parts an hour, so the tap brings 1 part an hour
+1 part = 6 litres a minute × 60 minutes = 360 litres
+tank = 24 × 360 litres = 8640 litres`],
 ["h",`Same road, two speeds`],
 ["v",`Before anything else, bring the units together.`],
-["v",`1000 metres in 3600 seconds is 5/18.`],
+["v",`1 km/h is 1000 metres in 3600 seconds, and that's 5/18 of a metre in a second.`],
 ["b",`km/h × 5/18 = m/s
-72 km/h = 20 m/s`],
-["d",`There and back I know: 2xy/(x + y). But with a third of the road at 60 and the rest at 40?`],
+72 × 5/18 = 20, so 72 km/h = 20 m/s`],
+["d",`There and back I know: 2xy/(x + y). But with a third of the road at 60 km/h and the rest at 40 km/h?`],
 ["v",`Give the road a length that suits you. 120 km.`],
 ["b",`average speed = whole distance/whole time
-40 km at 60, 80 km at 40: 40/60 h + 80/40 h = 0.667 + 2 = 2.667 h
-120/2.667 = 45 km/h`],
-["v",`Now the most common one of all. At 60 you come 10 minutes late, at 80 you come 5 minutes early. How far is it?`],
+40 km at 60 km/h: (40 km)/(60 km/h) = 0.667 h
+80 km at 40 km/h: (80 km)/(40 km/h) = 2 h
+together 2.667 h
+average = (120 km)/(2.667 h) = 45 km/h`],
+["v",`Now the most common one of all. At 60 km/h you come 10 minutes late, at 80 km/h you come 5 minutes early. How far is it?`],
 ["d",`Between the two lie 15 minutes.`],
-["b",`difference of the times: d/60 − d/80 = 15/60
-d/240 = 1/4 → d = 60 km`],
-["v",`If he needs a certain time at one speed, then at 4/5 of the speed he needs 5/4 of the time. That's the quick way: one quarter more is 16 minutes, so the usual time is 64.`],
+["b",`difference of the times in hours: d/60 − d/80 = 15/60
+d/240 = 1/4
+d = 240/4 = 60 km`],
+["v",`If he needs a certain time at one speed, then at 4/5 of the speed he needs 5/4 of the time. That's the quick way: one quarter more is 16 minutes, so the usual time is 64 minutes.`],
 ["h",`When will they meet?`],
-["d",`A thief runs with 80 km/h, 800 m ahead. The police drive 170.`],
+["d",`A thief runs with 80 km/h, 800 m ahead. The police drive 170 km/h.`],
 ["v",`Sit down in the thief's car and look back. What do you see?`],
-["d",`They're coming closer at 90.`],
+["d",`They're coming closer at 170 − 80 = 90 km/h.`],
 ["b",`90 km/h = 25 m/s
-800/25 = 32 s`],
+time = (800 m)/(25 m/s) = 32 s`],
 ["v",`Towards each other the speeds add up, behind each other they're subtracted. If one starts later, let the first drive alone for that long.`],
-["b",`820 km between the two towns. One goes at 60 from 5 o'clock, the other at 80 from 7
-at 7: 820 − 120 = 700 km left
-700/140 = 5 h → noon`],
+["b",`820 km between the two towns. One goes at 60 km/h from 5 o'clock, the other at 80 km/h from 7 o'clock
+at 7: 820 km − 2 h × 60 km/h = 700 km left
+they come closer at 60 + 80 = 140 km/h
+(700 km)/(140 km/h) = 5 h, so at noon`],
 ["v",`If you're only told the hours, invent a road again. One train goes from 6 till 20 o'clock, the other comes from 8 till 22. Each takes 14 hours.`],
-["b",`road 14, both 1 an hour
-at 8: 12 left → 12/2 = 6 h → 14 o'clock`],
+["b",`say the road has 14 parts, and each goes 1 part an hour
+at 8 o'clock: 14 − 2 = 12 parts left
+they come closer by 2 parts an hour: 12/2 = 6 h, so at 14 o'clock`],
 ["d",`With trains I add the length. Past a man who walks along?`],
 ["v",`Then he's a pole that runs. Let two meet or one catch the other in [[catchup]]. Take the train's speed as he sees it.`],
-["b",`train 52 km/h, man 10 km/h, same way: 42 km/h = 35/3 m/s
-24 s: 35/3 × 24 = 280 m long`],
+["b",`train 52 km/h, man 10 km/h, same way: 52 − 10 = 42 km/h = 35/3 m/s
+it passes him in 24 s: 35/3 m/s × 24 s = 280 m long`],
 ["s",`catchup`,`First part: towards each other. Second part: one behind the other.`],
 ["h",`The river helps, and then it doesn't`],
-["v",`The boat from up there makes 18 km/h downstream and 10 up. What would it do on a lake?`],
+["v",`The boat from up there makes 18 km/h downstream and 10 km/h up. What would it do on a lake?`],
 ["v",`Add both and the river drops out, because it helps once and holds back once. Subtract, and the boat drops out.`],
-["b",`still water: (18 + 10)/2 = 14
+["b",`still water: (18 + 10)/2 = 14 km/h
 river: (18 − 10)/2 = 4 km/h`],
 ["d",`So down is boat plus river, and up is boat minus river. And the average is what the river can't change.`],
-["v",`Whoever wants there and back in still water at 7.5, with 1.5 of current, in 5 hours?`],
-["b",`down at 7.5 + 1.5 = 9, up at 7.5 − 1.5 = 6: d/9 + d/6 = 5 → 5d/18 = 5 → d = 18 km`],
+["v",`Someone rows at 7.5 km/h in still water. The river flows at 1.5 km/h, and going there and back takes 5 hours. How far is it?`],
+["b",`down at 7.5 + 1.5 = 9 km/h, up at 7.5 − 1.5 = 6 km/h
+hours: d/9 + d/6 = 5
+5d/18 = 5
+d = 18 km`],
 ["h",`He wins by 100 metres`],
-["v",`In a race over 1000 m, A beats B by 100. How far is B when A arrives?`],
-["d",`900. So whenever A runs 1000, B runs 900.`],
-["v",`And B beats C by 50. Look at all three in [[race157]].`],
-["b",`B 1000 → C 950
-B 900 → C 950 × 0.9 = 855
-A beats C by 145 m`],
+["v",`In a race over 1000 m, A beats B by 100 m. How far is B when A arrives?`],
+["d",`At 900 m. So whenever A runs 1000 m, B runs 900 m.`],
+["v",`And B beats C by 50 m. Look at all three in [[race157]].`],
+["b",`when B has run 1000 m, C has run 950 m
+when B has run 900 m, C has run 950 m × 0.9 = 855 m
+A beats C by 1000 m − 855 m = 145 m`],
 ["g",FIG.race157,`Don't add 100 and 50. While B runs only 900, C loses only 45.`],
 ["v",`And if somebody wins by "150 m or 3 seconds", what does that tell you?`],
 ["d",`That the loser needs 3 seconds for the last 150 metres. 50 m a second!`],
@@ -865,11 +883,12 @@ inside the parcel: 3! = 6
 ["t",`<table><caption>Flat figures</caption><thead><tr><th>Figure</th><th>Area</th><th>Around it</th></tr></thead><tbody><tr><td>Triangle</td><td>half base × height, or √(s(s − a)(s − b)(s − c)) with s = (a + b + c)/2</td><td>a + b + c</td></tr><tr><td>Triangle with equal sides</td><td>(√3/4)a²</td><td>3a</td></tr><tr><td>Parallelogram</td><td>base × height</td><td>2(a + b)</td></tr><tr><td>Rhombus</td><td>half of diagonal × diagonal</td><td>4a</td></tr><tr><td>Trapezium</td><td>(a + b)/2 × height</td><td>all four sides</td></tr><tr><td>Circle</td><td>πr²</td><td>2πr</td></tr><tr><td>Slice of a circle</td><td>half arc × r</td><td>arc + 2r</td></tr></tbody></table>`],
 ["t",`<table><caption>Bodies</caption><thead><tr><th>Body</th><th>Volume</th><th>Outside</th></tr></thead><tbody><tr><td>Cube</td><td>a³</td><td>6a²</td></tr><tr><td>Box</td><td>lbh</td><td>2(lb + bh + hl)</td></tr><tr><td>Cylinder</td><td>πr²h</td><td>2πr(r + h)</td></tr><tr><td>Cone</td><td>πr²h/3</td><td>πr(r + l), l = slanted side</td></tr><tr><td>Ball</td><td>4πr³/3</td><td>4πr²</td></tr><tr><td>Half a ball</td><td>2πr³/3</td><td>3πr²</td></tr></tbody></table>`],
 ["v",`Don't only learn them. A cube of 6 cm is cut into cubes of 2 cm.`],
-["d",`216/8 = 27. Three along each edge.`],
+["d",`Three along each edge, so 3 × 3 × 3 = 27 cubes.`],
 ["v",`And the longest line inside a room goes from the corner at the bottom to the opposite one at the ceiling: root of l² + b² + h².`],
-["v",`And one that you can only solve with a pencil: two circles with the same centre. A line 80 long goes from edge to edge of the big one and just touches the small one. The small radius is 9.`],
+["v",`And one that you can only solve with a pencil: two circles with the same centre. A line 80 cm long goes from edge to edge of the big one and just touches the small one. The small radius is 9 cm.`],
 ["d",`I draw the radius to the point where it touches. It stands square on the line and cuts it in half.`],
-["b",`R² = (half the line)² + (its distance from the centre)² = 40² + 9² = 1681 → R = 41`],
+["b",`R² = (half the line)² + (its distance from the centre)² = (40 cm)² + (9 cm)² = 1681 cm²
+R = 41 cm`],
 ["h",`Reading a picture full of numbers`],
 ["v",`Now the newspaper with its charts. What do you read first?`],
 ["d",`The highest bar.`],
@@ -877,11 +896,12 @@ inside the parcel: 3! = 6
 ["g",FIG.pie157,`Pie chart. A pie chart: the whole circle is 360°, so 1 % is 3.6°.`],
 ["v",`In [[pie157]] the whole circle, 360°, stands for 24 000 working people.`],
 ["b",`24 000 people
-private 80°: 80/360 = 22.2 % → 5333
-without work 150° → 10 000`],
+private, 80°: (80°)/(360°) × 24 000 = 5333 people, that's 22.2 %
+without work, 150°: (150°)/(360°) × 24 000 = 10 000 people`],
 ["v",`Watch out for charts that show only per cent. "60 % profit" doesn't tell you how much money. You need one more number: the income or the cost.`],
-["b",`profit = 60 % of the cost → income 600: cost = 600/1.6 = 375`],
-["d",`And if the income in two firms is the same, one with 35 % and one with 30?`],
+["b",`profit = 60 % of the cost, so income = 1.6 × cost
+income Rs 600: cost = (Rs 600)/1.6 = Rs 375`],
+["d",`And if the income in two firms is the same, one with 35 % profit and one with 30 %?`],
 ["b",`costs = 1/1.35 : 1/1.3 = 1.30 : 1.35 = 26 : 27`],
 ["v",`The one with more profit had less cost. That's sense, isn't it? Ask yourself that each time before you put down the pen.`],
 ["n",`The ferry comes in. Deivyanshuu has written on the back of the ticket: road = something that suits me.`]
@@ -927,14 +947,14 @@ seen from behind: 27 − number, A ↔ Z, B ↔ Y`],
 ["d",`Air.`],
 ["h",`Left, right, and how far from home`],
 ["v",`Draw north to the top. Turning right goes with the clock.`],
-["d",`30 north, left, 40, left, 50. Then I'm 20 south and 40 west.`],
+["d",`30 m north, left, 40 m, left, 50 m. Then I'm 20 m south and 40 m west.`],
 ["v",`The two ways stand at a right angle, so Pythagoras gives the straight way home.`],
-["b",`straight back: √(west² + south²) = √(40² + 20²) = 44.7 m`],
+["b",`straight back: √(west² + south²) = √((40 m)² + (20 m)²) = 44.7 m`],
 ["v",`Add up north against south, and east against west. Everything else drops out. In the evening the sun is in the west, so shadows fall to the east. In the morning it's the other way round.`],
 ["d",`"Two are talking face to face before sunset. Mohit's shadow falls to his right." So east is on Mohit's right. Then he looks north, and Sumit south.`],
 ["h",`Who sits where?`],
 ["v",`A row. Someone is 14th from the left. Another is 7th from the right, with four between them. How many are there?`],
-["b",`from the left + between them + from the right = 14 + 4 + 7 = 25`],
+["b",`from the left + between them + from the right = 14 + 4 + 7 = 25 people`],
 ["v",`And if it's the same person?`],
 ["b",`from the left + from the right − 1 = all`],
 ["d",`Because otherwise I'd count them twice. But what if the two overlap, so the first sits to the right of the second?`],

@@ -32,7 +32,7 @@ theory:`<p>This part is for looking things up. The lesson above shows how a bric
 <p class="trap"><b>Where people slip in the exam.</b> The white powder comes from salts, not from lime. Divide the water by the dry weight. A clamp goes out after each burning, Bull's trench and Hoffmann's kiln never do.</p>`,
 solved:[
 {t:"How much does the brick drink?",level:"basic",given:"2.90 kg dry, 3.42 kg after a day in water.",req:"Water absorption, and its class.",assume:"Dried in an oven first.",eq:"w = (W₂ − W₁)/W₁ × 100",
-rows:[["<b>Water taken in</b>","3.42 − 2.90","0.52 kg"],["<b>Compared with the dry brick</b> ([[brickabs]])","0.52/2.90 × 100","17.9 %"]],
+rows:[["<b>Water taken in</b>","3.42 kg − 2.90 kg","0.52 kg"],["<b>Compared with the dry brick</b> ([[brickabs]])","0.52/2.90 × 100","17.9 %"]],
 answer:"17.9 %, below 20: first class.",meaning:"The bricks of the row houses drank much more. The water carried their salt to the face.",mistakes:"People divide by the wet weight and get 15 %. Then a bad brick may pass."},
 {t:"Bricks for a path",level:"pre",given:"10 m², bricks of 20 × 10 cm laid flat, joints of 1.2 cm, 1 % breaks.",req:"The number of bricks.",assume:"Each brick has a joint on all sides.",eq:"N = A/(l + j)(b + j)",
 rows:[["<b>Room for one,</b> with its joint ([[count41]])","(0.20 + 0.012) × (0.10 + 0.012)","0.02374 m²"],["<b>Number</b>","10/0.02374","421"],["<b>With the broken ones</b>","421 × 1.01","425"]],
@@ -131,7 +131,7 @@ answer:"2.71, medium sand.",meaning:"Its average grain lies between 0.3 and 0.6 
 rows:[["<b>From the mix to the stone</b> ([[blend43]])","7.82 − 6.14","1.68"],["<b>From the mix to the sand</b>","6.14 − 2.78","3.36"],["<b>Sand for each part of stone</b>","1.68/3.36","0.5"]],
 answer:"Half a part of sand for one of stone.",meaning:"Check: (0.5 × 2.78 + 7.82)/1.5 = 6.14 ✓.",mistakes:"People turn the fraction round. Look: the mix lies nearer to the stone, so there must be more stone."},
 {t:"How many boxes of damp sand?",level:"basic",given:"The mix needs 0.5 m³ of dry sand. The damp sand takes up 25 % more room.",req:"The volume to measure.",assume:"Measured in a box, not weighed.",eq:"V = V₀(1 + b)",
-rows:[["<b>Damp volume</b>","0.5 × (1 + 0.25)","0.625 m³"],["<b>What the masons really put in,</b> with 0.5 m³","0.5/1.25","0.4 m³"]],
+rows:[["<b>Damp volume</b>","0.5 m³ × (1 + 0.25)","0.625 m³"],["<b>What the masons really put in,</b> with 0.5 m³","(0.5 m³)/1.25","0.4 m³"]],
 answer:"0.625 m³.",meaning:"They put in a fifth less sand than they thought. That's where the holes in the columns come from ([[a4-honeycomb]]).",mistakes:"People take less, because the sand is wet. It's the other way round."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Wash sand that's muddy. Shake some in a glass of water to see. Weigh it, don't measure it in baskets. If the river sand is bad, take sand from a crusher.</p>
@@ -184,7 +184,7 @@ solved:[
 rows:[["<b>With 0.5</b> ([[abrams]])","100/7<sup>0.5</sup>","37.8 N/mm²"],["<b>With 0.6</b>","100/7<sup>0.6</sup>","31.1 N/mm²"],["<b>Lost</b>","(37.8 − 31.1)/37.8 × 100","18 %"]],
 answer:"37.8 and 31.1 N/mm².",meaning:"Five litres of water in each bag, and nearly a fifth of the strength is gone.",mistakes:"People think that 0.1 is little. Compared with 0.5 it's a fifth more water."},
 {t:"What the jelly could carry",level:"pre",given:"Water–cement ratio 0.5, 70 % of the cement has reacted.",req:"The strength after Powers.",assume:"For 1 g of cement 0.5 g of water.",eq:"x = 0.657αc/(0.319αc + w)<br>S = 240x³",
-rows:[["<b>Jelly</b>","0.657 × 0.7 × 1","0.460 cm³"],["<b>Room for it</b>","0.319 × 0.7 × 1 + 0.5","0.723 cm³"],["<b>Filled</b>","0.460/0.723","0.636"],["<b>Strength</b>","240 × 0.636³","61.7 N/mm²"]],
+rows:[["<b>Jelly</b>","0.657 cm³/g × 0.7 × 1 g","0.460 cm³"],["<b>Room for it</b>","0.319 cm³/g × 0.7 × 1 g + 0.5 cm³","0.723 cm³"],["<b>Filled</b>","(0.460 cm³)/(0.723 cm³)","0.636"],["<b>Strength</b>","240 N/mm² × 0.636³","61.7 N/mm²"]],
 answer:"62 N/mm², if there were no other holes.",meaning:"Real concrete has less, because of air and of weak places around the stones.",mistakes:"People leave out α. The cement that hasn't reacted gives no jelly."},
 {t:"Pulling, stiffness and creep",level:"main",given:"(a) A cylinder of 150 × 300 mm splits at 100 kN. (b) M25. (c) 8 N/mm² on M25 for years, beginning after 28 days.",req:"(a) The strength. (b) E<sub>c</sub> and f<sub>cr</sub>. (c) The strain by creep.",assume:"IS 456, cl. 6.2.2, 6.2.3.1 and 6.2.5.1.",eq:"f = 2P/(πDL)<br>E<sub>c</sub> = 5000√f<sub>ck</sub><br>f<sub>cr</sub> = 0.7√f<sub>ck</sub><br>ε = θσ/E<sub>c</sub>",
 rows:[["<b>(a)</b> ([[conctests44]])","2 × 100 000/(π × 150 × 300)","1.41 N/mm²"],["<b>(b) Stiffness</b>","5000 × √25","25 000 N/mm²"],["<b>(b) Bending</b>","0.7 × √25","3.5 N/mm²"],["<b>(c)</b> After 28 days θ = 1.6","1.6 × 8/25 000","0.00051"]],
@@ -235,7 +235,7 @@ solved:[
 rows:[["<b>Aim</b> ([[bell]])","25 + 1.65 × 4","31.6 N/mm²"],["<b>Durability:</b> at most 0.50","0.45 < 0.50","✓"],["<b>Cement</b>","186/0.45","413 kg, more than 300 ✓"],["<b>Room for sand and stone</b> ([[mixbox]])","1 − 0.01 − 413/3150 − 186/1000","0.673 m³"],["<b>Sand</b>","0.673 × 0.35 × 2600","612 kg"],["<b>Stone</b>","0.673 × 0.65 × 2700","1181 kg"]],
 answer:"413 kg of cement, 186 of water, 612 of sand, 1181 of stone: 1 : 1.48 : 2.86.",meaning:"It's a good guess. Now make a trial mix and cubes.",mistakes:"People aim at 25. Then half of the cubes fall short."},
 {t:"The same mix after rain",level:"pre",given:"The sand holds 5 % of free water.",req:"What to weigh for 1 m³.",assume:"The stones are dry on the surface. S is the weight of the sand.",eq:"W<sub>s</sub> = 0.05S",
-rows:[["<b>Water in the sand</b>","0.05 × 612","31 kg"],["<b>Weigh this much sand</b>","612 + 31","643 kg"],["<b>Add this much water</b>","186 − 31","155 kg"],["<b>If nobody thinks of it</b>","(186 + 31)/413","w/c = 0.53"]],
+rows:[["<b>Water in the sand</b>","0.05 × 612 kg","31 kg"],["<b>Weigh this much sand</b>","612 kg + 31 kg","643 kg"],["<b>Add this much water</b>","186 kg − 31 kg","155 kg"],["<b>If nobody thinks of it</b>","(186 kg + 31 kg)/(413 kg)","w/c = 0.53"]],
 answer:"643 kg of sand and 155 of water.",meaning:"0.53 and not 0.45 costs 5 to 6 N/mm². That's the bad cubes of July.",mistakes:"People take away the water but forget to weigh more sand."}],
 apply:`<div class="apply">
 <p><span class="tag mand">Code requires</span>IS 456: the aim in cl. 9.2.2 with Table 8, durability in Table 5, whether the cubes are good enough in cl. 16.</p>
@@ -244,7 +244,7 @@ apply:`<div class="apply">
 code:[{cite:"IS 456:2000, cl. 9.2.2, Table 8, Table 5 (page images, pp. 20, 22–23)",kind:"mandatory",text:`<p>9.2.2: "The target mean strength of concrete mix should be equal to the characteristic strength plus 1.65 times the standard deviation." Table 8 (assumed standard deviation): M10–M15 3.5; M20–M25 4.0; M30–M50 5.0 N/mm². Table 5, reinforced concrete, moderate exposure: minimum cement 300 kg/m³, maximum free water–cement ratio 0.50, minimum grade M25.</p>`}],
 stops:`The cube does not "pass" or "fail" by luck alone; its strength is one draw from a distribution whose mean and spread the mix design controls.`,
 practice:[
-{level:"basic",q:"Target mean strength for M20 with s = 4:",o:["20","24.0","26.6","28.0 N/mm²"],a:2,w:"20 + 6.6."},
+{level:"basic",q:"Target mean strength for M20 with s = 4:",o:["20","24.0","26.6","28.0 N/mm²"],a:2,w:"Target = f<sub>ck</sub> + 1.65 s = 20 N/mm² + 1.65 × 4 N/mm² = 26.6 N/mm²."},
 {level:"basic",q:"Assumed standard deviation for M30 (IS 456 Table 8):",o:["3.5","4.0","5.0","6.0"],a:2,w:"Table 8.",src:"IS 456:2000 Table 8"},
 {level:"pre",q:"Maximum w/c for RCC in severe exposure (IS 456 Table 5):",o:["0.55","0.50","0.45","0.40"],a:2,w:"With 320 kg cement, M30.",src:"IS 456:2000 Table 5"},
 {level:"pre",q:"Nominal mixes are permitted up to:",o:["M15","M20","M25","M30"],a:1,w:"cl. 9.3."},

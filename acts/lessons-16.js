@@ -2,16 +2,18 @@
 NAGAR.lesson(16,1,[
 ["h",`Hour 0: how much is coming?`],
 ["n",`In the office, the numbers from six rain gauges come in every hour.`],
-["d",`The gauge on the ridge has the most. If I take the simple average, I get too little. So I weight each one by the land around it, with the polygons of chapter 11.1.`],
+["d",`The gauge on the ridge has the most. If I take the simple average, I get too little. So I weight each one by the land around it, with the polygons of [[11.1#How do we get one figure for the whole catchment?|chapter 11.1]].`],
 ["v",`And what's that for?`],
 ["d",`So that I know how much water lies on the hills and will come down to us.`],
 ["h",`Hour 3: how high will it get?`],
-["d",`The unit hydrograph of chapter 11.3 tells me what one centimetre of rain does. For our river, each centimetre that runs off brings 130 m³/s at the highest point. Tonight 20 cm will run off, and the river had 200 before.`],
-["b",`highest flow at the dam = 20 × 130 + 200 = 2800 m³/s`],
-["d",`And we planned for 2455, the hundred-year flood of chapter 11.4.`],
+["d",`The unit hydrograph of [[11.3#How do I predict a real flood with it?|chapter 11.3]] tells me what one centimetre of rain does. For our river, each centimetre that runs off brings 130 m³/s at the highest point. Tonight 20 cm will run off, and the river had 200 m³/s before the rain.`],
+["b",`highest flow at the dam = rain that runs off × flow for each cm + flow before = 20 cm × 130 m³/s for each cm + 200 m³/s = 2800 m³/s`],
+["d",`And we planned for 2455 m³/s, the hundred-year flood of [[11.4#How big is the hundred-year flood?|chapter 11.4]].`],
 ["v",`How rare is this one?`],
-["d",`There I had the average of the yearly floods, 1200, and their spread σ = 400.`],
-["b",`K = (flood − average)/σ = (2800 − 1200)/400 = 4.0 → about once in 300 years`],
+["d",`There I had the average of the yearly floods, 1200 m³/s, and their spread σ = 400 m³/s.`],
+["b",`K = (flood − average)/σ = (2800 m³/s − 1200 m³/s)/(400 m³/s) = 4.0
+K counts how many spreads the flood lies above the average, so it has no unit
+4.0 belongs to a flood that comes about once in 300 years`],
 ["d",`The hundred-year flood was only 3.14 spreads above the average. Gumbel's curve gives 300 years for 4.0.`],
 ["v",`And what does that mean for tonight?`],
 ["d",`Nothing that helps me. It's here. But the low colony must be empty before it gets dark. I've already sent the message.`],
@@ -20,45 +22,50 @@ NAGAR.lesson(16,1,[
 ["v",`What was said about those fields at the time?`],
 ["d",`That it was a waste of good land.`],
 ["v",`How much do they take off tonight?`],
-["d",`I sent the flood through them step by step, as in chapter 11.4. It needs K = 12 hours for the way, it spreads with x = 0.2, and I count in steps of 6 hours. With these, each new outflow is 0.048 of the inflow now, 0.429 of the inflow before and 0.524 of the outflow before.`],
+["d",`I sent the flood through them step by step, as in [[11.4#Does a flood stay the same as it travels?|chapter 11.4]]. It needs K = 12 hours for the way, it spreads with x = 0.2, and I count in steps of 6 hours. With these, each new outflow is 0.048 of the inflow now, 0.429 of the inflow before and 0.524 of the outflow before.`],
 ["t",`<table><caption>The flood on its way, in m³/s</caption><thead><tr><th>Hour</th><th>Comes in</th><th>Goes out</th></tr></thead><tbody><tr><td>0</td><td>200</td><td>200</td></tr><tr><td>6</td><td>1400</td><td>257</td></tr><tr><td>12</td><td>2800</td><td>868</td></tr><tr><td>18</td><td>2200</td><td>1759</td></tr><tr><td>24</td><td>1500</td><td>1936</td></tr><tr><td>30</td><td>900</td><td>1700</td></tr><tr><td>36</td><td>500</td><td>1300</td></tr></tbody></table>`],
-["b",`O₂ = C₀ I₂ + C₁ I₁ + C₂ O₁
-at hour 12: 0.048 × 2800 + 0.429 × 1400 + 0.524 × 257 = 868
-at hour 24: 0.048 × 1500 + 0.429 × 2200 + 0.524 × 1759 = 1936 m³/s`],
+["b",`outflow now: O₂ = C₀ I₂ + C₁ I₁ + C₂ O₁
+at hour 12: 2800 m³/s come in now, 1400 m³/s came in 6 hours before, and 257 m³/s went out then
+O₂ = 0.048 × 2800 + 0.429 × 1400 + 0.524 × 257 = 868 m³/s
+at hour 24, in the same way: O₂ = 0.048 × 1500 + 0.429 × 2200 + 0.524 × 1759 = 1936 m³/s`],
 ["v",`[[route16]] shows both curves. Where do they cross?`],
 ["d",`At about hour 21. Until then more comes in than goes out, and the fields fill up. After that they empty again.`],
 ["g",FIG.route16,`Flood routing: inflow and outflow hydrographs. The flood above and below the stretch of river where it can spread.`],
-["b",`highest flow: 2800 m³/s at hour 12, up at the dam → 1936 m³/s at hour 24, in the town`],
+["b",`highest flow up at the dam: 2800 m³/s at hour 12
+highest flow in the town: 1936 m³/s at hour 24`],
 ["v",`It lay down in the fields and got tired. And you've won half a day.`],
 ["h",`Hour 9: does the bridge stand?`],
-["d",`The water is digging around the piers. I can't see it, but I've calculated it. I used Lacey's rule from chapter 11.11. The silt factor f of our sand is 1, and at a pier the water swirls and digs twice as deep. To be safe I did it without the fields, with the full 2800.`],
+["d",`The water is digging around the piers. I can't see it, but I've calculated it. I used Lacey's rule from [[11.11#How wide and how deep will the river be at the new bridge?|chapter 11.11]]. The silt factor f of our sand is 1, and at a pier the water swirls and digs twice as deep. To be safe I did it without the fields, with the full 2800 m³/s.`],
 ["b",`Lacey, twice as deep at a pier: depth = 2 × 0.473 × (Q/f)^(1/3), f = 1
-2 × 0.473 × ∛2800 = 13.3 m below the water level`],
+Q in m³/s gives the depth in m
+depth = 2 × 0.473 × 2800^(1/3) = 13.3 m below the water level`],
 ["v",`And how deep do your foundations go?`],
-["d",`18.2 m, a third deeper than the hole we planned for, so that they can hold on. We planned for 3000 m³/s there, and that dug 13.6. The old jetty would be standing in the air now.`],
+["d",`18.2 m, a third deeper than the hole we planned for, so that they can hold on. We planned for 3000 m³/s there, and that dug 13.6 m. The old jetty would be standing in the air now.`],
 ["h",`Hour 12: do the banks hold?`],
 ["n",`The river stands half a metre below the top of the bank. Deivyanshuu walks along its foot with a lamp and looks at the ground.`],
 ["v",`What are you looking for?`],
 ["d",`Clear water is all right. If it's muddy, it's carrying the bank away from the inside.`],
-["b",`the slope, from chapter 7.4: dry F = tan 38°/tan 30° = 1.35
-with water seeping through: (8/18) × 1.35 = 0.60`],
+["d",`It's the slope from [[7.4#How steep can a slope of sand be?|chapter 7.4]]. The sand has a friction angle of 38°, and the bank rises at 30°. A cubic metre of it weighs 18 kN, and under water only 8 kN press the grains together.`],
+["b",`dry: F = tan 38°/tan 30° = 1.35
+with water seeping through: F = (8 kN/m³)/(18 kN/m³) × 1.35 = 0.60
+F is what holds the bank divided by what pulls it down`],
 ["v",`Below 1 it slides.`],
 ["d",`That's why we put in the drains. They're running. And it's clear.`],
 ["h",`Hour 15: what about the houses?`],
-["d",`In the low colony the ground is now full of water up to the foundations. Water lifts the grains, so the sand carries less. In chapter 7.2 it was 1003 kN/m² dry and 819 like this.`],
-["b",`819/1003 = 82 % of what it was`],
+["d",`In the low colony the ground is now full of water up to the foundations. Water lifts the grains, so the sand carries less. In [[7.2#What does ground water change?|chapter 7.2]] it was 1003 kN/m² dry and 819 kN/m² like this.`],
+["b",`(819 kN/m²)/(1003 kN/m²) = 0.82 = 82 % of what it was`],
 ["v",`Are you worried?`],
 ["d",`No. We reckoned with that. And the houses are empty.`],
 ["h",`Hour 18: the temple wall`],
 ["n",`From forty holes in the long wall, water shoots out in arcs.`],
-["d",`Back then I thought that they'd forgotten to close them. Now I know that they're the most important thing about it. Without them the soil and the water would push together, as in chapter 7.1.`],
+["d",`Back then I thought that they'd forgotten to close them. Now I know that they're the most important thing about it. Without them the soil and the water would push together, as in [[7.1#What does the water do?|chapter 7.1]].`],
 ["b",`dry: 75 kN on each metre of wall
-full of water: 42.5 from the soil + 122.6 from the water = 165 kN
-165/75 = 2.2 times as hard`],
+full of water: 42.5 kN from the soil + 122.6 kN from the water = 165 kN on each metre
+(165 kN)/(75 kN) = 2.2 times as hard`],
 ["v",`The old wall was thicker than this one.`],
 ["d",`And it's lying down there in the river.`],
 ["h",`Hour 21: can people drink?`],
-["d",`At the treatment plant the water is like cocoa. They're adding more alum, and they've let the flow go down, so that the mud has time to sink, as in chapter 12.3. And more chlorine, chapter 12.5. Ten years ago, the cholera came after the flood.`],
+["d",`At the treatment plant the water is like cocoa. They're adding more alum, and they've let the flow go down, so that the mud has time to sink, as in [[12.3#How large must the settling tank be?|chapter 12.3]]. And [[12.3#How much chlorine do I add?|more chlorine]]. Ten years ago, the cholera came after the flood.`],
 ["v",`And this time?`],
 ["d",`The water stays clean. I'll drink the first glass myself.`],
 ["h",`Hour 24: the lane to the school`],
@@ -66,10 +73,10 @@ full of water: 42.5 from the soil + 122.6 from the water = 165 kN
 ["d",`No one was on it? Nobody?`],
 ["n",`The boy shakes his head.`],
 ["n",`Deivyanshuu sits down on the steps and says nothing for a while.`],
-["d",`That was mine. The others wanted it larger. I said that for such a small lane, a 25-year flood is enough. It saved 80 000 rupees. I even calculated the risk, as in chapter 11.4. A 25-year flood comes in any one year with a chance of 1 in 25, so a year goes well with 0.96. And ten years in a row go well with 0.96 multiplied ten times.`],
-["b",`risk = 1 − (1 − 1/T)ⁿ
-T = 25: 1 − 0.96¹⁰ = 33.5 % in ten years
-with a 100-year flood: 1 − 0.99¹⁰ = 9.6 %`],
+["d",`That was mine. The others wanted it larger. I said that for such a small lane, a 25-year flood is enough. It saved 80 000 rupees. I even calculated the risk, as in [[11.4#What is the chance during the life of my bridge?|chapter 11.4]]. A 25-year flood comes in any one year with a chance of 1 in 25, so a year goes well with 0.96. And ten years in a row go well with 0.96 multiplied ten times.`],
+["b",`risk = 1 − (1 − 1/T)ⁿ, with T = years between such floods on average and n = years that it stands
+T = 25 years, n = 10 years: 1 − 0.96¹⁰ = 0.335 = 33.5 %
+with a 100-year flood: 1 − 0.99¹⁰ = 0.096 = 9.6 %`],
 ["g",FIG.risk16,`Hydrologic risk curve. How likely it is that the design flood is exceeded at least once.`],
 ["v",`Look at [[risk16]] at ten years. The upper curve is yours.`],
 ["d",`One in three. I'd written it down and I didn't see it. Children walk there every morning.`],

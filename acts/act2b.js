@@ -25,7 +25,7 @@ theory:`<p>This part is for looking things up. The lesson above shows how to dra
 <p class="trap"><b>Where people slip in the exam.</b> Lehmann: inside the great triangle, inside the small one. Outside, always on the same side of all three lines. And on the circle through the three places there's no answer.</p>`,
 solved:[
 {t:"How exact is a map from the table?",level:"basic",given:"Scale 1 : 1000. A pencil line can be placed to 0.25 mm. The table stands 5 cm beside the point.",req:"How much both are on the ground, and on the paper.",assume:"Nothing else is wrong. L is the length on the ground, l the one on paper, 1 : n the scale.",eq:"L = l × n",
-rows:[["<b>The pencil,</b> on the ground","0.25 × 1000/1000","0.25 m"],["<b>The table beside the point,</b> on the paper","50/1000","0.05 mm"]],
+rows:[["<b>The pencil,</b> on the ground","0.25 mm × 1000 = 250 mm","0.25 m"],["<b>The table beside the point,</b> on the paper","(50 mm)/1000","0.05 mm"]],
 answer:"The pencil is wrong by 25 cm. The table 5 cm off the point can't be seen on paper.",meaning:"So don't spend ten minutes on the plumbing fork at this scale. At 1 : 100 it would be 0.5 mm, and that you see.",mistakes:"People work equally hard on everything. Ask first what the pencil can show."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Take the table for quick maps with many details. For exact maps today there are total stations, satellites and drones (chapter 2.7).</p>
@@ -120,7 +120,7 @@ solved:[
 rows:[["<b>By how much the road turns</b> ([[curve]])","180 − 140","40°"],["<b>Tangent</b>","600 × tan 20°","218.4 m"],["<b>Length</b>","π × 600 × 40/180","418.9 m"],["<b>Start</b>","1585.60 − 218.38","1367.22 m"],["<b>End</b>","1367.22 + 418.88","1786.10 m"],["<b>Angle for 20 m</b>","1718.9 × 20/600","57.3′"],["<b>Shift</b>","100²/(24 × 600)","0.69 m"]],
 answer:"From 1367.22 to 1786.10 m. A peg every 57.3′. The circle moves inward by 0.69 m.",meaning:"The last peg must come out at 20°. That's the check.",mistakes:"People put in 140° for Δ. Then T is 1649 m."},
 {t:"Chord and middle of a curve",level:"pre",given:"Two straights meet at 120°, R = 600 m.",req:"The long chord, and how far the middle of the curve lies from it.",assume:"A plain circle.",eq:"C = 2R sin(Δ/2)<br>M = R[1 − cos(Δ/2)]",
-rows:[["<b>By how much it turns</b>","180 − 120","60°"],["<b>Chord</b>","2 × 600 × sin 30°","600 m"],["<b>Middle</b>","600 × (1 − cos 30°)","80.4 m"]],
+rows:[["<b>By how much it turns</b>","180° − 120°","60°"],["<b>Chord</b>","2 × 600 m × sin 30°","600 m"],["<b>Middle</b>","600 m × (1 − cos 30°)","80.4 m"]],
 answer:"600 m and 80.4 m.",meaning:"With these two you can check a finished curve with a tape.",mistakes:"People take 120° again. Always make a small drawing first."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Calculate the coordinates and set them out with a total station. Check with the long chord and its middle.</p>

@@ -32,7 +32,7 @@ answer:"23.0 to 27.6 N/mm².",meaning:"On day 13 the average lies below 23. Stop
 rows:[["<b>Best order</b> ([[eoq]])","√(2 × 12 000 × 500/20)","775 bags"],["<b>Orders in a year</b>","12 000/775","15.5, one every 3 to 4 weeks"],["<b>Cost of ordering and storing</b>","√(2 × 12 000 × 500 × 20)","Rs 15 500"]],
 answer:"775 bags, about 15 times a year.",meaning:"With 1500 bags at a time you'd pay 19 000 rupees, and the lowest bags get hard.",mistakes:"People order a whole year at once, because then the lorry comes only once."},
 {t:"When does the mixer break down?",level:"basic",given:"4000 hours, five breakdowns.",req:"The average time between two, and the chance to get through 200 hours.",assume:"The breakdowns come by chance.",eq:"MTBF = T/n<br>R = e<sup>−t/MTBF</sup>",
-rows:[["<b>Average time</b>","4000/5","800 hours"],["<b>Chance for 200 hours</b>","e<sup>−200/800</sup>","0.78"]],
+rows:[["<b>Average time</b>","(4000 hours)/5","800 hours"],["<b>Chance for 200 hours</b>","t/MTBF = 200/800 = 0.25; e<sup>−0.25</sup>","0.78"]],
 answer:"800 hours, 78 %.",meaning:"One time in five it stops during the next 200 hours. So have a second one near when you cast a slab.",mistakes:"People think that it surely runs for 800 hours. The chance for that is only 37 %."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Draw the cubes into a chart, don't only file them. Let somebody from outside test now and then. Write a plan beforehand: what is tested, how often, by whom.</p>
@@ -83,13 +83,13 @@ solved:[
 rows:[["<b>(a)</b> ([[worth]])","10/1.08<sup>10</sup>","4.63 lakh"],["<b>(b) To feed the yearly 5 lakh</b>","5/0.08","62.5 lakh"],["<b>(b) With the building</b>","100 + 62.5","162.5 lakh"]],
 answer:"4.63 lakh, 162.5 lakh.",meaning:"Money for ever isn't endless money. Its interest does the work.",mistakes:"In (b) people multiply 5 by many years. The interest makes it much less."},
 {t:"Paying back a loan",level:"pre",given:"50 lakh at 10 %, 10 equal payments, one each year.",req:"The yearly payment.",assume:"The first payment comes after a year.",eq:"A = P × iq<sup>n</sup>/(q<sup>n</sup> − 1)<br>q = 1 + i",
-rows:[["<b>Growth in 10 years</b>","1.10<sup>10</sup>","2.594"],["<b>Factor</b>","0.10 × 2.594/(2.594 − 1)","0.1627"],["<b>Payment</b>","50 × 0.1627","8.14 lakh a year"]],
+rows:[["<b>Growth in 10 years</b>","1.10<sup>10</sup>","2.594"],["<b>Factor</b>","0.10 × 2.594/(2.594 − 1)","0.1627"],["<b>Payment</b>","50 lakh × 0.1627","8.14 lakh a year"]],
 answer:"8.14 lakh a year.",meaning:"In all 81 lakh, so 31 lakh of interest.",mistakes:"People divide 50 by 10 and add 10 %. That's 5.5, and the bank would be cheated."},
 {t:"What is the machine still worth?",level:"pre",given:"10 lakh new, 1 lakh after 5 years.",req:"The loss in the first two years by years left, and the fixed share.",assume:"5 + 4 + 3 + 2 + 1 = 15 parts.",eq:"D<sub>t</sub> = (C − S)(n − t + 1)/[n(n + 1)/2]<br>r = 1 − (S/C)<sup>1/n</sup>",
-rows:[["<b>First year:</b> 5 of 15 parts","(10 − 1) × 5/15","3.0 lakh"],["<b>Second year:</b> 4 of 15","(10 − 1) × 4/15","2.4 lakh"],["<b>Fixed share</b>","1 − (1/10)<sup>1/5</sup>","36.9 %"]],
+rows:[["<b>First year:</b> 5 of 15 parts","(10 lakh − 1 lakh) × 5/15","3.0 lakh"],["<b>Second year:</b> 4 of 15","(10 lakh − 1 lakh) × 4/15","2.4 lakh"],["<b>Fixed share</b>","1 − (1/10)<sup>1/5</sup>","36.9 %"]],
 answer:"3.0 and 2.4 lakh, 36.9 % each year.",meaning:"Both take much at first, as a car really does ([[deprec148]]).",mistakes:"People take 5/15 of the full 10 lakh. What's left at the end isn't lost."},
 {t:"Is it worth it, and from when?",level:"basic",given:"(a) Gains of 150 and costs of 120 lakh, both in today's money. (b) A block machine costs 2 lakh a year, a block costs 300 and sells for 500.",req:"(a) Benefit/cost. (b) The number of blocks.",assume:"All blocks are sold. B is what it brings. In the second line F is the fixed cost, S the price and C the cost of one block.",eq:"n = B/C<br>Q₀ = F/(S − C)",
-rows:[["<b>(a)</b>","150/120","1.25 > 1 ✓"],["<b>(b)</b>","200 000/(500 − 300)","1000 blocks"]],
+rows:[["<b>(a)</b>","(150 lakh)/(120 lakh)","1.25 > 1 ✓"],["<b>(b)</b>","(Rs 200 000)/(Rs 500 − Rs 300)","1000 blocks"]],
 answer:"1.25, and 1000 blocks.",meaning:"From block 1001 on it earns 200 rupees with each.",mistakes:"In (b) people divide by 500. The first 300 are gone for sand and cement."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>For public buildings compare the whole life, with repairs. Try two other interest rates and say how close it is.</p>
@@ -99,7 +99,7 @@ stops:`The roof does not "cost dear to keep" by nature; its repeated replacement
 practice:[
 {level:"basic",q:"Present worth of F due in n years at rate i:",o:["F(1 + i)ⁿ","F/(1 + i)ⁿ","F/i","Fi"],a:1,w:"Discounting."},
 {level:"basic",q:"Capitalised cost of a perpetual work:",o:["P","A/i","P + A/i","P × i"],a:2,w:"Infinite life."},
-{level:"pre",q:"Straight-line depreciation for C = 12, S = 2, n = 5:",o:["2","2.4","2.5","1"],a:0,w:"(12 − 2)/5."},
+{level:"pre",q:"Straight-line depreciation for C = 12, S = 2, n = 5:",o:["2","2.4","2.5","1"],a:0,w:"(C − S)/n = (12 − 2)/5 = 2 a year."},
 {level:"pre",q:"A project is economically acceptable if B/C is:",o:["< 1","= 0","> 1","Negative"],a:2,w:"Benefits exceed costs."},
 {level:"pre",q:"The internal rate of return is the rate at which:",o:["Benefits are maximum","Present worth is zero","Costs are minimum","Depreciation is zero"],a:1,w:"Definition."},
 {level:"main",ar:true,q:"Assertion (A): A cheaper option can be more expensive over its life. Reason (R): Repeated replacement and maintenance costs, discounted, may exceed the higher first cost of a durable option.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Life-cycle cost."}],
@@ -131,7 +131,7 @@ theory:`<p>This part is for looking things up. The lesson above asks whether the
 <p class="trap"><b>Where people slip in the exam.</b> The study comes before the taking, not after it. Also those who only work on the land must be asked. And the money comes before the machine.</p>`,
 solved:[
 {t:"Through the field or around it?",level:"basic",given:"The straight line takes 0.6 ha of a field, worth 20 lakh for a hectare, paid at 4 times its price. It also leaves a corner of 0.2 ha that nobody can plough. The line along the edge is 140 m longer, takes 0.2 ha, and the road costs 1 crore for a kilometre.",req:"What each one costs more.",assume:"The useless corner must be paid too. A is the land taken, p its price, L the extra length, r the price of the road.",eq:"K = 4 × A × p + L × r",
-rows:[["<b>Straight:</b> land and corner","(0.6 + 0.2) × 20 × 4","64 lakh"],["<b>Along the edge:</b> land","0.2 × 20 × 4","16 lakh"],["<b>Along the edge:</b> longer road","0.140 × 100","14 lakh"],["<b>Together</b> ([[fields]])","16 + 14","30 lakh"]],
+rows:[["<b>Straight:</b> land and corner","(0.6 ha + 0.2 ha) × 20 lakh for a hectare × 4","64 lakh"],["<b>Along the edge:</b> land","0.2 ha × 20 lakh for a hectare × 4","16 lakh"],["<b>Along the edge:</b> longer road","1 crore = 100 lakh; 0.140 km × 100 lakh for a km","14 lakh"],["<b>Together</b> ([[fields]])","16 + 14","30 lakh"]],
 answer:"64 against 30 lakh. The longer way is cheaper.",meaning:"And a family keeps its field. That isn't in the sum.",mistakes:"People compare only the metres of road."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Talk to people before the first peg. Hang the map in the village. Pay before the machine comes, and look a year later how they live.</p>
@@ -179,7 +179,7 @@ theory:`<p>This part is for looking things up. The lesson above asks why the mas
 <p class="trap"><b>Where people slip in the exam.</b> Helmet and belt are the last line, not the first. A house is taken down from the top. And look whether a question counts by a million hours or by 100 000.</p>`,
 solved:[
 {t:"How safe is the site?",level:"basic",given:"60 people, 8 hours a day, 300 days. Three accidents, 45 days lost.",req:"Frequency and severity for a million hours.",assume:"Everybody worked all days. H is all hours worked, n the accidents, d the days lost.",eq:"F = n × 10⁶/H<br>S = d × 10⁶/H",
-rows:[["<b>Hours worked</b>","60 × 8 × 300","144 000"],["<b>Frequency</b>","3 × 1 000 000/144 000","20.8"],["<b>Severity</b>","45 × 1 000 000/144 000","312 days"]],
+rows:[["<b>Hours worked</b>","60 × 8 × 300","144 000 hours"],["<b>Frequency</b>","3 × 1 000 000/144 000","20.8 accidents"],["<b>Severity</b>","45 × 1 000 000/144 000","312 days"]],
 answer:"20.8 accidents and 312 lost days in a million hours.",meaning:"Now you can compare it with a site ten times as large.",mistakes:"People compare three accidents here with five there. The other site had 600 people."}],
 apply:`<div class="apply">
 <p><span class="tag mand">Code requires</span>IS 4130 for taking houses down, IS 4014 for scaffolds, IS 3764 for trenches. The law for building workers asks for water, toilets, first aid and a place for small children.</p>
@@ -227,7 +227,7 @@ theory:`<p>This part is for looking things up. The lesson above goes from the fi
 <p class="trap"><b>Where people slip in the exam.</b> In first angle the view from above lies below. Never measure in a drawing, read the number. And R in the formula of the cone is the slanted side, not the height.</p>`,
 solved:[
 {t:"A roof cone from sheet metal",level:"basic",given:"A round roof over the well: 1.2 m across, 0.8 m high.",req:"The radius of the sheet and the angle to cut out.",assume:"No overlap.",eq:"R = √(r² + h²)<br>φ = 360° × r/R",
-rows:[["<b>Slanted side</b>","√(0.6² + 0.8²)","1.00 m"],["<b>Angle of the sheet that you need</b> ([[unfold1411]])","360 × 0.6/1.00","216°"],["<b>What's cut out</b>","360 − 216","144°"],["<b>Check:</b> the arc is as long as the round edge","2π × 1.00 × 216/360 = 2π × 0.6","3.77 m ✓"]],
+rows:[["<b>Slanted side</b>","√((0.6 m)² + (0.8 m)²)","1.00 m"],["<b>Angle of the sheet that you need</b> ([[unfold1411]])","360 × 0.6/1.00","216°"],["<b>What's cut out</b>","360 − 216","144°"],["<b>Check:</b> the arc is as long as the round edge","2π × 1.00 × 216/360 = 2π × 0.6","3.77 m ✓"]],
 answer:"A disc of 1 m radius, 144° cut out.",meaning:"Leave 5 cm more on one side for the rivets.",mistakes:"People take the height 0.8 m for R. Then the roof is too small."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Finish all drawings and compare them with each other before the tender. Number every change. Show them to a mason.</p>
@@ -236,7 +236,7 @@ code:[],
 stops:`The drawing did not "tell different stories"; its inconsistencies left each reader to fill gaps differently.`,
 practice:[
 {level:"basic",q:"In first-angle projection, the top view is placed:",o:["Above the front view","Below the front view","Left of it","Right of it"],a:1,w:"India uses first angle."},
-{level:"basic",q:"Isometric scale is about what fraction of true length?",o:["0.5","0.707","0.816","1.0"],a:2,w:"√(2/3)."},
+{level:"basic",q:"Isometric scale is about what fraction of true length?",o:["0.5","0.707","0.816","1.0"],a:2,w:"√(2/3) = 0.816."},
 {level:"pre",q:"Development of surfaces is used for:",o:["Making patterns for sheet metal and formwork","Levelling","Traversing","Estimating"],a:0,w:"Unfolding."},
 {level:"pre",q:"BIM enables:",o:["Only 2-D drafting","Coordinated models with clash detection and quantities","Only rendering","Only cost"],a:1,w:"Information model."},
 {level:"pre",q:"The first step in the design process:",o:["Detailed drawing","Identifying the need","Analysis","Construction"],a:1,w:"Problem definition."},

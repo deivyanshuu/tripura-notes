@@ -26,7 +26,7 @@ NAGAR.lesson(4,1,[
 ["g",FIG.brickabs,`How much water a brick takes in 24 hours tells you how well it was burnt.`],
 ["h",`How is water absorption measured?`],
 ["v",`Dry the brick in an oven, so that you know it's empty, and weigh it. Put it in water for a day, because the water needs time to get into the fine pores, and weigh it again.`],
-["b",`absorption = (wet − dry)/dry = (3.42 − 2.90)/2.90 = 0.179 = 17.9 %`],
+["b",`absorption = (wet − dry)/dry = (3.42 kg − 2.90 kg)/(2.90 kg) = 0.179 = 17.9 %`],
 ["v",`A first-class brick may take up to 20 %. This one passes. Compare the others in [[brickabs]], and burn one yourself in the first part of [[firing]].`],
 ["d",`Why does it matter so much? The bricks will be plastered anyway.`],
 ["v",`A brick that drinks takes the water out of the fresh mortar, and then the mortar can't harden. That's why bricks are soaked before they are laid. Later it draws in rain, and the rain carries the salt.`],
@@ -40,9 +40,10 @@ NAGAR.lesson(4,1,[
 ["h",`How do I order bricks?`],
 ["d",`The town needs bricks for a path of 10 m². How many is that?`],
 ["g",FIG.count41,`Four bricks laid flat, seen from above. Each one takes its own room and half of the joints around it.`],
-["v",`Count the room in [[count41]]. A standard brick is 190 × 90 × 90 mm. Laid flat with mortar joints of 12 mm between them, each one covers 0.212 × 0.112 m, taking the older size of 200 × 100.`],
-["b",`bricks = 10 m²/area of one with its joint = 10/(0.212 × 0.112) = 421 bricks, and with 1 % for breakage about 425`],
-["b",`in a wall: 1 m³ needs 1/(0.2 × 0.1 × 0.1) = 500 bricks, and if a fifth is mortar, 0.8 m³ is real brick: 0.8/(0.19 × 0.09 × 0.09) = 520`],
+["v",`Count the room in [[count41]]. A standard brick is 190 × 90 × 90 mm. Laid flat with mortar joints of 12 mm between them, each one covers 0.212 × 0.112 m, taking the older size of 200 × 100 mm.`],
+["b",`bricks = area of the path/area of one with its joint = (10 m²)/(0.212 m × 0.112 m) = 421 bricks, and with 1 % for breakage about 425`],
+["b",`in a wall, counted with the joints: (1 m³)/(0.2 m × 0.1 m × 0.1 m) = 500 bricks
+if a fifth is mortar, 0.8 m³ is real brick: (0.8 m³)/(0.19 m × 0.09 m × 0.09 m) = 520 bricks`],
 ["v",`The hollow on the top is called the frog, 10 × 4 × 1 cm. The mortar fills it and holds the next brick. So lay it upwards.`],
 ["h",`And stone?`],
 ["v",`Choose it by its job. For steps, use granite, because feet wear it down very slowly. For a carved front, choose a fine sandstone or marble. Laterite is soft when it's cut and gets harder in the air, so it suits simple walls. And always lay a stone the way it lay in the ground, with its layers flat.`],
@@ -123,8 +124,8 @@ final set: not after 600 minutes`],
 ["v",`If some lime in it wasn't burnt in properly, it will take in water months later and swell. Your wall would crack from inside. The Le Chatelier test finds this in one day, by boiling. The gap may not open by more than 10 mm.`],
 ["v",`Fineness: not more than 10 % may stay on the 90 micron sieve. Or you press air through a small bed of cement. The finer it is, the harder the air gets through. OPC has at least 225 m² of surface in a kg.`],
 ["b",`strength of OPC 33: 16, 22, 33 N/mm² after 3, 7, 28 days
-OPC 43: 23, 33, 43
-OPC 53: 27, 37, 53`],
+OPC 43: 23, 33, 43 N/mm²
+OPC 53: 27, 37, 53 N/mm²`],
 ["b",`a bag is 50 kg and 0.035 m³
 1440 kg/m³ loose, 3150 kg/m³ solid`],
 ["h",`Which cement for which job?`],
@@ -160,13 +161,13 @@ NAGAR.lesson(4,3,[
 ["v",`[[bulking]] is the bulking curve. The moisture runs sideways, the increase in volume upwards. The peak lies at about 4 to 6 % of water.`],
 ["v",`Pour in the water little by little in the first part of [[bulk]]. At about 5 % moisture, sand can take up 25 % more room. If the mix needs 0.5 m³ of dry sand, you need this much of the damp sand:`],
 ["s",`bulk`,`First part: the same sand with a little water. Second part: large and small together.`],
-["b",`damp volume = dry volume × (1 + bulking) = 0.5 × 1.25 = 0.625 m³`],
+["b",`damp volume = dry volume × (1 + bulking) = 0.5 m³ × (1 + 0.25) = 0.625 m³`],
 ["d",`And the workers took 0.5 m³. So they put in only 0.4 m³ of real sand, and the mix was too rich in cement and short of filling.`],
 ["v",`And short of sand means gaps between the stones, and that's what you see in those columns: honeycombing, [[a4-honeycomb]]. Weigh your sand, and the problem disappears. If you can't, measure the bulking every morning.`],
 ["p",`a4-honeycomb`,`Honeycombing: gaps between the stones that the mortar didn't fill.`],
 ["h",`Which sizes should the sand have?`],
 ["v",`A mixture, as with soil. Add sand to the stones in the second part of [[bulk]]. The small grains fill the gaps between the large ones, so less cement paste is needed. To describe it with one number, shake the sand through six standard sieves and add up the percentages that stay on them and above.`],
-["b",`FM = sum of the percentages kept/100 = (2 + 10 + 28 + 55 + 80 + 96)/100 = 2.71`],
+["b",`FM = sum of the percentages kept/100 = (2 + 10 + 28 + 55 + 80 + 96)/100 = 2.71, a pure number`],
 ["d",`And what does 2.71 tell me?`],
 ["v",`It's called the fineness modulus. The larger it is, the coarser the sand. Fine sand has about 2.2 to 2.6, medium 2.6 to 2.9, and coarse 2.9 to 3.2. Very fine sand needs more water, and more water makes concrete weaker.`],
 ["d",`Can I mix two bad sands and get a good one?`],
@@ -215,8 +216,8 @@ NAGAR.lesson(4,4,[
 ["v",`[[abrams]] is Abrams' curve. The water–cement ratio runs sideways, the strength upwards.`],
 ["b",`Abrams: S = A/B^(w/c), A and B come from tests with your cement
 this curve has A = 100 N/mm² and B = 7
-w/c = 0.5: 100/7^0.5 = 37.8 N/mm²
-w/c = 0.6: 100/7^0.6 = 31.1 N/mm²`],
+w/c = 0.5: S = (100 N/mm²)/7^0.5 = 37.8 N/mm²
+w/c = 0.6: S = (100 N/mm²)/7^0.6 = 31.1 N/mm²`],
 ["d",`The ratio rises by only 0.1, and 18 % of the strength is gone. And nobody can see it from outside.`],
 ["v",`No. That is why it's done so often. Water costs nothing, and it makes the work easy.`],
 ["d",`But stiff concrete is hard to push between the bars. If it doesn't fill the form, I get honeycombing. So what should I do?`],
@@ -225,10 +226,13 @@ w/c = 0.6: 100/7^0.6 = 31.1 N/mm²`],
 ["b",`x = volume of jelly/(volume of the cement + water) = 0.657 C/(0.319 C + W₀)
 C cement in g, W₀ water in g, 1 g of cement fills 0.319 cm³ and becomes 2.06 times as much jelly: 0.657 cm³
 strength about 240 x³, where 240 N/mm² would be the jelly without any gaps (Powers)`],
-["b",`500 g cement, 300 g water: x = 0.657 × 500/(0.319 × 500 + 300) = 328.5/459.5 = 0.715
-240 × 0.715³ = 240 × 0.365 = 88 N/mm², if all the cement has reacted`],
+["b",`500 g cement, 300 g water: jelly = 0.657 cm³/g × 500 g = 328.5 cm³
+cement + water = 0.319 cm³/g × 500 g + 300 cm³ = 459.5 cm³
+x = (328.5 cm³)/(459.5 cm³) = 0.715
+strength = 240 N/mm² × 0.715³ = 88 N/mm², if all the cement has reacted`],
 ["v",`And it needs time and warmth. Multiply the two, and you have the maturity. The temperature is counted from −11 °C, because tests showed that below that the cement doesn't harden at all. 28 days at 18 °C:`],
-["b",`maturity = hours × (temperature + 11) = 28 × 24 × (18 + 11) = 19 488 °C·h`],
+["b",`28 days = 28 × 24 = 672 hours
+maturity = hours × (temperature + 11 °C) = 672 h × (18 °C + 11 °C) = 19 488 °C·h`],
 ["h",`How do I measure how stiff it is?`],
 ["v",`With the slump test. Fill a steel cone, 300 mm high, with fresh concrete, in four layers. Lift the cone off. The concrete sinks a little. The distance it sinks is the slump, [[g-slump]]. Do it in the first part of [[slump]], or watch it on a site in [[bH98q8HUj54]].`],
 ["p",`g-slump`,`The cone has been lifted. The distance from its top down to the concrete is the slump.`],
@@ -237,8 +241,8 @@ strength about 240 x³, where 240 N/mm² would be the jelly without any gaps (Po
 ["t",`<table><caption>Four ways to measure how easy it is to place</caption><thead><tr><th>How easy</th><th>Slump</th><th>Compacting factor</th><th>Vee-Bee</th><th>For</th></tr></thead><tbody><tr><td>Very stiff</td><td>0 to 25 mm</td><td>0.78</td><td>10 to 5 s</td><td>roads, with machines</td></tr><tr><td>Stiff</td><td>25 to 75 mm</td><td>0.85</td><td>5 to 3 s</td><td>foundations with little steel</td></tr><tr><td>Medium</td><td>50 to 100 mm</td><td>0.92</td><td>3 to 0 s</td><td>beams and slabs</td></tr><tr><td>Soft</td><td>100 to 150 mm</td><td>0.95</td><td>–</td><td>much steel, pumping</td></tr></tbody></table>`],
 ["v",`For the compacting factor, let the concrete fall from two funnels into a cylinder and weigh it. Then divide by the weight when it's fully pressed. For Vee-Bee, you shake the cone and count the seconds until it's flat. For very soft concrete you measure how far it spreads.`],
 ["b",`flow in % = (width − 25)/25 × 100, where 25 cm is the width at the start`],
-["v",`For a road you need very little, about 25 mm. For a normal slab 75 to 100, and for a column full of steel 100 to 150. It takes five minutes, and you should do it with every truck.`],
-["d",`So if the third truck suddenly gives 180, I know someone has added water.`],
+["v",`For a road you need very little, about 25 mm. For a normal slab 75 to 100 mm, and for a column full of steel 100 to 150 mm. It takes five minutes, and you should do it with every truck.`],
+["d",`So if the third truck suddenly gives 180 mm, I know someone has added water.`],
 ["v",`That's its best use.`],
 ["s",`slump`,`First part: the slump test, with values as examples. Second part: where the extra water goes. Third part: wet or dry.`],
 ["y",`bH98q8HUj54`,`A slump test on a site, step by step (2 minutes).`],
@@ -254,7 +258,7 @@ strength about 240 x³, where 240 N/mm² would be the jelly without any gaps (Po
 ["h",`Does concrete keep moving after it's hard?`],
 ["v",`In three ways. Under load it gets shorter at once, like everything else. How much depends on its modulus of elasticity.`],
 ["b",`E_c = 5000 √f_ck, both in N/mm² (IS 456, cl. 6.2.3.1)
-M25: 5000 × √25 = 25 000 N/mm²`],
+M25: E_c = 5000 × √25 = 25 000 N/mm²`],
 ["h",`And how strong is it in pulling?`],
 ["g",FIG.conctests44,`Two tests for the pull: bend a beam, or split a cylinder.`],
 ["v",`Concrete is pulled in both tests of [[conctests44]]. The beam cracks at its bottom, the cylinder along its middle.`],
@@ -262,7 +266,7 @@ M25: 5000 × √25 = 25 000 N/mm²`],
 3 P a/(b d²) if the crack is a = 170 to 200 mm from the support
 below that, throw the result away`],
 ["b",`splitting: f = 2P/(π D L)
-100 kN on a cylinder of 150 × 300 mm: 2 × 100 000/(π × 150 × 300) = 1.41 N/mm²`],
+100 kN on a cylinder of 150 × 300 mm: f = (2 × 100 000 N)/(π × 150 mm × 300 mm) = 1.41 N/mm²`],
 ["b",`IS 456, cl. 6.2.2: f_cr = 0.7 √f_ck
 M25: 0.7 × √25 = 3.5 N/mm²`],
 ["v",`Pulled straight it's weakest, then splitting, then bending, and by far the strongest is pressing. And a cube gives more than a cylinder, because the steel plates hold it at both ends, and in a cube that reaches everywhere.`],
@@ -271,12 +275,12 @@ test cubes 150 mm, three for a sample, 140 kg/cm² each minute`],
 ["v",`If the load stays, it keeps getting shorter slowly, for years. This is called creep. Loaded at 28 days, creep adds 1.6 times the first shortening.`],
 ["b",`creep strain = creep coefficient × stress/E_c
 loaded after 28 days the coefficient is 1.6 (IS 456, cl. 6.2.5.1)
-at 8 N/mm²: 1.6 × 8/25 000 = 0.00051`],
+at 8 N/mm² in M25: 1.6 × (8 N/mm²)/(25 000 N/mm²) = 0.00051`],
 ["d",`So a beam that bends by 5 mm when the props are removed could bend by 13 mm in the end.`],
 ["v",`Roughly, yes. And if you remove the props too early, it creeps much more. The third movement is drying shrinkage. It goes on for months, even without a load. That's why long walls and floors need joints.`],
 ["d",`You used one value for Young's modulus. But the curve of concrete is bent. Where do you take the slope?`],
 ["v",`Good question. The slope at the very start is the initial tangent modulus. The slope at any later point is the tangent modulus. A line from zero to a point on the curve, usually at a third of the strength, gives the secant modulus. That one is used for design. Sound pulses give the dynamic modulus, which is close to the initial one.`],
-["v",`And if the load stays for years, divide by (1 + creep coefficient). For 1.6 that leaves 25 000/2.6 = 9615 N/mm².`],
+["v",`And if the load stays for years, divide by (1 + creep coefficient). For 1.6 that's 2.6, and 25 000 N/mm² become 9615 N/mm².`],
 ["h",`How do you concrete under water?`],
 ["d",`One pier stands in the river. If I pour concrete into water, the cement washes out.`],
 ["v",`So let only one surface touch the water. Take a steel pipe of 200 to 300 mm with a funnel on top, down to the bottom. This is a tremie, [[tremie44]]. A plug keeps the water out while you fill it. Then lift the pipe a little. The concrete runs out below and pushes up what came before. Keep the end at least 1 m deep in the fresh concrete, all the time.`],
@@ -319,56 +323,63 @@ NAGAR.lesson(4,5,[
 ["g",FIG.bell,`Normal distribution curve (Gaussian curve). To have only 5 % of the cubes below 25, the average must be 31.6.`],
 ["v",`[[bell]] shows the normal distribution curve. The strength runs sideways, and the height tells how often it comes. The middle is the average. f_ck lies 1.65 s below it.`],
 ["v",`The code accepts that 5 % of the results fall below fck. For a bell curve, that point lies 1.65 standard deviations below the average.`],
-["b",`target = fck + 1.65 s = 25 + 1.65 × 4 = 31.6 N/mm²`],
+["v",`s is the standard deviation of their cubes. It says how far the results spread. Here it's 4 N/mm².`],
+["b",`target = fck + 1.65 s = 25 N/mm² + 1.65 × 4 N/mm² = 31.6 N/mm²`],
 ["d",`s tells how much the results scatter. If my work is more careful, s is smaller, and I can aim lower. So good control saves cement!`],
-["v",`Yes. Cast 200 cubes in the first part of [[cubes]] and change s. Careless work costs money every day. If you have no records yet, the code tells you to take 4 for M20 and M25 and 5 for M30 and above.`],
+["v",`Yes. Cast 200 cubes in the first part of [[cubes]] and change s. Careless work costs money every day. If you have no records yet, the code tells you to take 4 N/mm² for M20 and M25 and 5 N/mm² for M30 and above.`],
 ["h",`How do I choose the water–cement ratio?`],
-["v",`You have two limits. The first is strength. From trial mixes with your own cement you know which ratio gives 31.6. Say that it's 0.45. The second is durability. IS 456 says that reinforced concrete in moderate exposure may have 0.50 at most.`],
+["v",`You have two limits. The first is strength. From trial mixes with your own cement you know which ratio gives 31.6 N/mm². Say that it's 0.45. The second is durability. IS 456 says that reinforced concrete in moderate exposure may have 0.50 at most.`],
 ["d",`And I take the smaller one, 0.45, because both must be satisfied.`],
 ["v",`Yes. Near the sea it's often the other way round. There, durability decides, and the concrete becomes stronger than you need.`],
 ["h",`How much of everything?`],
 ["v",`First the water. For stone of 20 mm and a slump of 100 mm, 186 kg for a cubic metre is usual. Then the cement follows.`],
-["b",`cement = water/(w/c) = 186/0.45 = 413 kg`],
+["b",`cement = water/(w/c) = (186 kg)/0.45 = 413 kg for each m³ of concrete`],
 ["v",`Check it against the least amount for durability, 300 kg. It's more, so it's fine.`],
 ["d",`Now I need the sand and the stone. How do I know how much fits in?`],
 ["v",`Think of one cubic metre as a box. Put in the air that always stays, about 1 %. Put in the cement and the water. What's left must be sand and stone. The weight divided by the density gives the room that something takes.`],
 ["b",`densities in kg/m³: cement 3150, water 1000
-aggregate = 1 − air − cement/3150 − water/1000 = 1 − 0.01 − 413/3150 − 186/1000 = 0.673 m³`],
+air: 1 % = 0.01 m³
+cement: (413 kg)/(3150 kg/m³) = 0.131 m³
+water: (186 kg)/(1000 kg/m³) = 0.186 m³`],
+["b",`sand and stone get the rest of 1 m³: 1 − 0.01 − 0.131 − 0.186 = 0.673 m³`],
 ["g",FIG.mixbox,`One cubic metre of the mix by volume.`],
 ["v",`[[mixbox]] shows how the box fills up, and in the second part of [[cubes]] you can fill it yourself. Let 35 % of the rest be sand and 65 % stone.`],
 ["s",`cubes`,`First part: 200 cubes around our target. Second part: fill one cubic metre.`],
 ["b",`weight = volume × share × density, sand 2600 and stone 2700 kg/m³
-sand = 0.673 × 0.35 × 2600 = 612 kg
-stone = 0.673 × 0.65 × 2700 = 1181 kg`],
+sand = 0.673 m³ × 0.35 × 2600 kg/m³ = 612 kg
+stone = 0.673 m³ × 0.65 × 2700 kg/m³ = 1181 kg`],
 ["d",`So for each kg of cement, 1.48 kg of sand and 2.86 kg of stone.`],
 ["v",`And 0.45 kg of water. But don't use it yet. This is a good guess, not a result. Make a trial mix, check the slump, cast cubes, and change it if you need to.`],
 ["d",`On the site nobody weighs a cubic metre. They open one bag.`],
-["b",`for a bag of 50 kg: sand 50 × 1.48 = 74 kg
-stone 50 × 2.86 = 143 kg
-water 50 × 0.45 = 22.5 kg`],
+["b",`for a bag of 50 kg: sand = 50 kg × 1.48 = 74 kg
+stone = 50 kg × 2.86 = 143 kg
+water = 50 kg × 0.45 = 22.5 kg`],
 ["h",`And a stronger one, near the sea?`],
 ["v",`M40, severe exposure, 20 mm stone, slump 100 mm, coarse sand of zone I, with a plasticiser:`],
-["b",`target: the larger of f_ck + 1.65 s = 40 + 1.65 × 5 = 48.25 and f_ck + X = 40 + 6.5 = 46.5 N/mm²
-s = 5 and X = 6.5 for M40 are from the tables of IS 10262
-48.25 is larger, so it counts
-w/c = 0.40 from the curve for this strength, durability allows 0.45, so 0.40`],
-["b",`water: 186 for a slump of 50 mm, 3 % more for each 25 mm: 186 × 1.06 = 197
-14 % less with the plasticiser: 197 × 0.86 = 170 kg`],
-["b",`cement = water/(w/c) = 170/0.40 = 425 kg, at least 320
-plasticiser 1 %: 0.01 × 425 = 4.25 kg`],
+["b",`target, the larger of two: f_ck + 1.65 s = 40 + 1.65 × 5 = 48.25 N/mm²
+f_ck + X = 40 + 6.5 = 46.5 N/mm²
+s = 5 N/mm² and X = 6.5 N/mm² for M40 are from the tables of IS 10262
+48.25 N/mm² is larger, so it counts`],
+["b",`w/c = 0.40 from the curve for this strength, durability allows 0.45, so 0.40`],
+["b",`water: 186 kg for a slump of 50 mm, and 3 % more for each 25 mm, so 6 % more for 100 mm: 186 kg × 1.06 = 197 kg
+14 % less with the plasticiser: 197 kg × 0.86 = 170 kg`],
+["b",`cement = water/(w/c) = (170 kg)/0.40 = 425 kg, and the least is 320 kg
+plasticiser 1 %: 0.01 × 425 kg = 4.25 kg`],
 ["b",`share of the stone 0.60 for w/c 0.5, 0.01 more for each 0.05 less
 w/c = 0.40 is 2 × 0.05 less: 0.60 + 2 × 0.01 = 0.62`],
 ["b",`sand and stone = 1 m³ − air 1.5 % − cement − water − plasticiser (1145 kg/m³)
-1 − 0.015 − 425/3150 − 0.170 − 4.25/1145 = 0.676 m³`],
+cement: (425 kg)/(3150 kg/m³) = 0.135 m³
+plasticiser: (4.25 kg)/(1145 kg/m³) = 0.004 m³
+rest: 1 − 0.015 − 0.135 − 0.170 − 0.004 = 0.676 m³`],
 ["b",`both weigh 2740 kg/m³
-stone 0.676 × 0.62 × 2740 = 1149 kg
-sand 0.676 × 0.38 × 2740 = 704 kg
+stone = 0.676 m³ × 0.62 × 2740 kg/m³ = 1149 kg
+sand = 0.676 m³ × 0.38 × 2740 kg/m³ = 704 kg
 cement : sand : stone : water = 1 : 1.66 : 2.70 : 0.40`],
 ["t",`<table><caption>How rough is the place? (IS 456, with steel)</caption><thead><tr><th>Exposure</th><th>Example</th><th>w/c at most</th><th>Cement at least</th><th>Grade</th></tr></thead><tbody><tr><td>Mild</td><td>dry inside</td><td>0.55</td><td>300 kg</td><td>M20</td></tr><tr><td>Moderate</td><td>always under water, normal soil</td><td>0.50</td><td>300 kg</td><td>M25</td></tr><tr><td>Severe</td><td>wet and dry, coast, in sea water</td><td>0.45</td><td>320 kg</td><td>M30</td></tr><tr><td>Very severe</td><td>sea spray, bad ground water</td><td>0.45</td><td>340 kg</td><td>M35</td></tr><tr><td>Extreme</td><td>between the tides, chemicals</td><td>0.40</td><td>360 kg</td><td>M40</td></tr></tbody></table>`],
 ["h",`What about the water in the sand?`],
 ["d",`It rained last night. The sand in the yard is wet. Doesn't that add water to the mix?`],
 ["v",`You've thought of something they forgot every monsoon. If the sand has 5 % of free water in it, 612 kg brings about 30 kg of water with it. So you add 30 kg less water, and weigh 30 kg more sand.`],
-["d",`And if they don't? Then the ratio isn't 0.45 but (186 + 30)/413, about 0.52!`],
+["d",`And if they don't? Then there are 186 + 30 = 216 kg of water for 413 kg of cement. The ratio isn't 0.45 but about 0.52!`],
 ["v",`And there go four or five newtons of strength. The red numbers in this register are nearly all from July and August.`],
 ["h",`Can I still use 1 : 2 : 4?`],
 ["d",`Every mason knows 1 : 1½ : 3. Is that wrong?`],
@@ -380,8 +391,8 @@ NAGAR.scene(4,5,{
 talk:[
 ["n",`In the batching yard, Deivyanshuu reads the register of cube tests. Half of the results are written in red.`],
 ["d",`Bhagavān, the order was for M25, which means 25 N/mm². Their average is 25.3. They hit the number. Then why did half the cubes fail?`],
-["v",`Because an average is not a promise. If the average is 25, half of the results are above it and half below. And each of those cubes stands for a real column.`],
-["d",`Then they should have aimed higher. But how much higher? If I aim for 40, it's safe, but I waste cement.`],
+["v",`Because an average is not a promise. If the average is 25 N/mm², half of the results are above it and half below. And each of those cubes stands for a real column.`],
+["d",`Then they should have aimed higher. But how much higher? If I aim for 40 N/mm², it's safe, but I waste cement.`],
 ["v",`That is exactly the question, and statistics gives the answer. Then we'll design the whole mix, step by step.`]
 ],
 feeling:`<p>Test results always scatter, so aim higher than the strength you need: fck + 1.65 times the standard deviation. Choose the water–cement ratio that satisfies both strength and durability. The water gives the cement, and what's left of the cubic metre is sand and stone. Allow for the water in wet sand, and try the mix before you use it.</p>`,
@@ -429,9 +440,10 @@ harden: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O`],
 ["d",`How much mortar do I need?`],
 ["v",`A fifth of the wall is mortar, a little more is lost. And the dry powder takes up about a third more room than the mortar, because water and sand fill its gaps.`],
 ["b",`1 m³ of wall: 0.2 m³ of mortar
-dry: 0.2 × 1.33 = 0.266 m³
-1 : 6, so 7 parts: cement 0.266/7 = 0.038 m³, sand 6 × 0.038 = 0.228 m³
-a bag has 0.035 m³: 0.038/0.035 = 1.1 bags`],
+the dry powder takes up a third more: 0.2 m³ × 1.33 = 0.266 m³
+1 : 6, so 7 parts: cement = (0.266 m³)/7 = 0.038 m³
+sand = 6 × 0.038 m³ = 0.228 m³
+a bag has 0.035 m³: (0.038 m³)/(0.035 m³) = 1.1 bags`],
 ["h",`How do I check a mason's work?`],
 ["v",`Are the bricks soaked? Are the joints full and no more than 10 mm thick? Is the wall upright, with a plumb line? Is it raised by no more than 1.5 m in one day? And is it kept wet for a week?`],
 ["d",`Why only 1.5 m?`],
@@ -455,7 +467,7 @@ a bag has 0.035 m³: 0.038/0.035 = 1.1 bags`],
 ["t",`<table><caption>Floors</caption><thead><tr><th>Floor</th><th>Good</th><th>Bad</th><th>For</th></tr></thead><tbody><tr><td>Brick</td><td>cheap, not slippery</td><td>drinks water</td><td>yards, stores</td></tr><tr><td>Terrazzo</td><td>hard, smooth, lasts</td><td>slow and dear</td><td>halls, hospitals</td></tr><tr><td>Tiles</td><td>quick, clean</td><td>slippery when wet</td><td>houses, bathrooms</td></tr><tr><td>PVC</td><td>soft, quiet</td><td>burns, hates damp</td><td>offices</td></tr><tr><td>Mastic asphalt</td><td>no joints, tight</td><td>soft in heat</td><td>terraces, dairies</td></tr></tbody></table>`],
 ["v",`Terrazzo is marble chips in cement: 34 mm of concrete below, 6 mm of chips on top, metal or glass strips between the panels, a week under water, and then three grindings, each finer.`],
 ["v",`For stairs, use this rule: twice the rise plus the tread is about 600 mm.`],
-["b",`2 × rise + tread = 2 × 150 + 300 = 600 mm`],
+["b",`2 × rise + tread = 2 × 150 mm + 300 mm = 600 mm`],
 ["v",`All steps equal, at most 12 to 15 in one flight, 2.1 m of headroom, and a handrail at 0.9 m. People fall at the one step that differs.`]
 ]);
 NAGAR.scene(4,6,{
@@ -485,7 +497,7 @@ NAGAR.lesson(4,7,[
 ["t",`<table><caption>Faults in wood</caption><thead><tr><th>You see</th><th>Name</th></tr></thead><tbody><tr><td>Cracks along the rings</td><td>cup shake, all the way round: ring shake</td></tr><tr><td>Cracks wide in the middle</td><td>heart shake</td></tr><tr><td>Cracks wide at the bark</td><td>star shake</td></tr><tr><td>A hard dark spot where a branch was</td><td>knot</td></tr><tr><td>Fibres that turn like a rope</td><td>twisted by the wind</td></tr><tr><td>Swelling where a branch was cut badly</td><td>rind gall</td></tr><tr><td>Crushed fibres</td><td>upset</td></tr><tr><td>Red or yellow stain near the middle</td><td>foxiness</td></tr><tr><td>Curved along, or across</td><td>bow, or cup</td></tr></tbody></table>`],
 ["d",`The carpenter says that wood must "rest" before you use it. Is that superstition?`],
 ["v",`No, it's experience. A fresh tree can hold its own weight in water. We measure it against the dry weight, as we did with soil.`],
-["b",`moisture = (wet − dry)/dry = (120 − 100)/100 = 0.20 = 20 %`],
+["b",`moisture = (wet − dry)/dry = (120 g − 100 g)/(100 g) = 0.20 = 20 %`],
 ["g",FIG.woodmc,`Shrinkage curve of timber, with the fibre saturation point. What happens to wood as it dries.`],
 ["v",`[[woodmc]] is the shrinkage curve of timber. The moisture runs sideways and the size upwards. The corner, at about 28 %, is the fibre saturation point.`],
 ["v",`First the water in the hollow cells leaves. Nothing changes in size. Below about 25 to 30 %, the water in the cell walls starts to leave, and now the wood shrinks and becomes stronger. That point is called the fibre saturation point. Dry a piece in the first part of [[timber]].`],
@@ -560,7 +572,7 @@ NAGAR.lesson(4,8,[
 ["d",`They've been paid for. Can we still use them?`],
 ["v",`Brush off the loose rust, and measure and weigh them. A 12 mm bar should weigh 0.888 kg a metre. If it's more than a few per cent less, too much has gone. Then send a few pieces to be pulled in a machine. If the results are good, use them. If they aren't, they go back.`],
 ["b",`weight of 1 m = area × density = (π d²/4) mm² × 7850 kg/m³ = d²/162 in kg, with d in mm
-12 mm bar: 144/162 = 0.889 kg`],
+12 mm bar: 12²/162 = 144/162 = 0.889 kg for each metre`],
 ["d",`That's a useful formula. I can check a bar with a tape and a scale.`],
 ["v",`And store the next ones on blocks, under a cover, sorted by size.`],
 ["h",`What other metals do we use?`],
@@ -589,7 +601,7 @@ NAGAR.lesson(4,8,[
 ["b",`along the fibres: E = E_f V_f + E_m V_m
 across them, or with grains: 1/E = V_f/E_f + V_m/E_m`],
 ["b",`a fibre must be long enough, or it slips out before it breaks: l_c = σ_f d/(2 τ)`],
-["b",`glass, 3500 N/mm², 0.01 mm thick, grip 35 N/mm²: l_c = 3500 × 0.01/(2 × 35) = 0.5 mm`],
+["b",`glass, 3500 N/mm², 0.01 mm thick, grip 35 N/mm²: l_c = (3500 N/mm² × 0.01 mm)/(2 × 35 N/mm²) = 0.5 mm`],
 ["v",`Long fibres in the direction of the pull use all their strength. Short ones, mixed in every direction, only about a fifth.`],
 ["h",`And ceramics and glass?`],
 ["v",`Tiles, fire bricks and porcelain are ceramics. Hard, good in heat, no rust, and brittle: strong when pressed, weak when pulled. Fired once to harden, then glazed and fired again.`],
@@ -658,15 +670,16 @@ cuts at 1, ½, ∞: (1 2 0)`],
 ["v",`There are two kinds. An edge dislocation is a half layer that ends in the middle. It moves the way the crystal slides, at right angles to its own line. A screw dislocation is like a spiral staircase. The step by which the crystal shifts is called the Burgers vector. For the edge it's at right angles to the line, for the screw it's along it.`],
 ["b",`energy of a dislocation for each metre = G b²/2`],
 ["b",`from class, iron, BCC with a = 2.87 × 10⁻¹⁰ m: b = half the diagonal of the cube = (√3/2) × 2.87 = 2.486 × 10⁻¹⁰ m
-G = 80.2 × 10⁹ N/m²: 80.2 × 10⁹ × (2.486 × 10⁻¹⁰)²/2 = 2.48 × 10⁻⁹ J/m`],
+G = 80.2 × 10⁹ N/m²
+energy = (80.2 × 10⁹ N/m² × (2.486 × 10⁻¹⁰ m)²)/2 = 2.48 × 10⁻⁹ N = 2.48 × 10⁻⁹ J for each metre`],
 ["t",`<table><caption>Faults in a crystal</caption><thead><tr><th>Kind</th><th>Examples</th></tr></thead><tbody><tr><td>Point</td><td>a missing atom (vacancy), a foreign one in its place, a small one squeezed in between. In salts: a missing pair (Schottky), an atom moved to a wrong place (Frenkel)</td></tr><tr><td>Line</td><td>dislocations</td></tr><tr><td>Surface</td><td>borders between grains, mirror layers (twins), a wrong layer (stacking fault)</td></tr></tbody></table>`],
 ["v",`A plane with a direction in it is a slip system. FCC has 12 easy ones, so it bends in any direction. HCP has only 3, so zinc is rather brittle.`],
 ["d",`So a perfect metal without faults would be much harder to bend?`],
 ["v",`Very much. And what makes real metal strong is anything that stops these folds from moving. Other atoms, or the borders between grains. That's why fine-grained steel is stronger. It has more borders. E. O. Hall and N. J. Petch measured it: the yield stress grows with 1/√d, d being the size of the grains.`],
 ["b",`σ_y = σ₀ + k/√d
 σ₀ = 70 N/mm², k = 0.74 N/mm² × √m
-grains of 0.04 mm: 70 + 0.74/√(4 × 10⁻⁵) = 187 N/mm²
-of 0.01 mm: 70 + 0.74/√(1 × 10⁻⁵) = 304 N/mm²`],
+d in metres: grains of 0.04 mm = 4 × 10⁻⁵ m: σ_y = 70 + 0.74/√(4 × 10⁻⁵) = 187 N/mm²
+grains of 0.01 mm = 1 × 10⁻⁵ m: σ_y = 70 + 0.74/√(1 × 10⁻⁵) = 304 N/mm²`],
 ["v",`You can also let tiny hard particles grow inside the grains. That's precipitation, and it makes aluminium with copper strong enough for aeroplanes.`],
 ["h",`Then why did this post snap?`],
 ["v",`Because there the folds couldn't move at all. If they can't move, the stress can't be relieved, and a crack runs through. Three things do this: too much carbon, coarse grains, and cold.`],
@@ -691,7 +704,7 @@ with the speed as well: σ = K εⁿ ε̇ᵐ`],
 ["t",`<table><caption>Hammer tests</caption><thead><tr><th>Charpy</th><th>Izod</th></tr></thead><tbody><tr><td>lies on two supports, 55 mm</td><td>stands clamped below, 75 mm</td></tr><tr><td>notch away from the hammer</td><td>notch towards it</td></tr></tbody></table>`],
 ["v",`Is there a crack already? Then ask how much stress it can bear before it runs.`],
 ["b",`K_c = Y σ √(π a)
-a crack of a = 4 mm, K_c = 50 MPa√m, Y = 1: σ = 50/√(π × 0.004) = 446 N/mm²`],
+a crack of a = 4 mm = 0.004 m, K_c = 50 MPa√m, Y = 1: σ = 50/√(π × 0.004) = 446 MPa = 446 N/mm²`],
 ["v",`What's energy up to the yield point is resilience, for a spring. The whole area under the curve is toughness, for a railing.`],
 ["v",`A rolled sheet isn't the same in every direction. Then a pressed cup gets ears at its rim. You compare how it gets narrower and thinner.`],
 ["b",`R = strain across/strain through the thickness
@@ -736,10 +749,10 @@ NAGAR.lesson(4,10,[
 R = ρ L/A
 for each area and each metre: J = σ E, with σ = 1/ρ`],
 ["v",`Copper resists very little. Its ρ was measured as 1.72 × 10⁻⁸ ohm times metre.`],
-["b",`100 m of copper, 2.5 mm²: 1.72 × 10⁻⁸ × 100/(2.5 × 10⁻⁶) = 0.69 ohm`],
+["b",`100 m of copper wire of 2.5 mm² = 2.5 × 10⁻⁶ m²: R = ρ L/A = (1.72 × 10⁻⁸ ohm·m × 100 m)/(2.5 × 10⁻⁶ m²) = 0.69 ohm`],
 ["d",`How fast does it drift? At the speed of light?`],
 ["b",`J = n e v_d
-10 A in 2.5 mm²: J = 10/(2.5 × 10⁻⁶) = 4 × 10⁶ A/m²
+10 A in 2.5 mm²: J = (10 A)/(2.5 × 10⁻⁶ m²) = 4 × 10⁶ A/m²
 n = 8.5 × 10²⁸ electrons in a cubic metre, each with e = 1.6 × 10⁻¹⁹ C
 v_d = 4 × 10⁶/(8.5 × 10²⁸ × 1.6 × 10⁻¹⁹) = 0.00029 m/s = 0.29 mm in a second`],
 ["d",`That's slower than a snail! But the lamp goes on at once.`],
@@ -750,7 +763,7 @@ v_d = 4 × 10⁶/(8.5 × 10²⁸ × 1.6 × 10⁻¹⁹) = 0.00029 m/s = 0.29 mm i
 ["h",`Why does a hot wire conduct worse?`],
 ["v",`The hotter, the more the atoms shake, and the more often something bumps into them.`],
 ["b",`ρ₂ = ρ₁ (1 + α ΔT)
-copper, α = 0.0039 for each degree, from 20 to 70 °C: 0.0039 × 50 = 0.195, so 19.5 % more`],
+copper, α = 0.0039 for each degree, from 20 °C to 70 °C: α ΔT = 0.0039 per °C × 50 °C = 0.195, so 19.5 % more`],
 ["v",`And every foreign atom and every fault is in the way as well, also in the cold. So an alloy always conducts worse than its pure metals. What comes from the heat and what comes from the faults you simply add (Augustus Matthiessen).`],
 ["v",`Join two different metals and heat one joint, and a voltage appears. Thomas Seebeck found this, and it's used to measure the heat of furnaces. Send a current through instead, and one joint gets cold and the other hot, which is the effect of Jean Peltier.`],
 ["h",`Can the resistance disappear?`],

@@ -31,16 +31,16 @@ deriv:[{t:"Principal stress relation at failure",open:true,steps:["Mohr circle c
 sim:{name:"mcoul",title:"load the sample to failure",cap:"A triaxial test: set the cell pressure and the soil's c and φ; the Mohr circle grows with the deviator stress until it touches the failure line. The readouts give the failure deviator stress and the angle of the failure plane."},
 solved:[
 {t:"The friction angle of our sand",level:"basic",given:"Triaxial test: 380 kN/m² around the sample, 570 more on top at failure, 100 in the water.",req:"φ′.",assume:"Sand, so c′ = 0.",eq:"sin φ′ = (σ′₁ − σ′₃)/(σ′₁ + σ′₃)",
-rows:[["<b>Around it,</b> without the water","380 − 100","280 kN/m²"],["<b>From the top,</b> without the water","380 + 570 − 100","850 kN/m²"],["<b>From the circle</b> ([[mohr]])","(850 − 280)/(850 + 280)","0.504"],["<b>Angle</b>","sin⁻¹ 0.504","30.3°"]],
+rows:[["<b>Around it,</b> without the water","380 kN/m² − 100 kN/m²","280 kN/m²"],["<b>From the top,</b> without the water","(380 + 570 − 100) kN/m²","850 kN/m²"],["<b>From the circle</b> ([[mohr]])","(850 − 280)/(850 + 280)","0.504"],["<b>Angle</b>","sin⁻¹ 0.504","30.3°"]],
 answer:"φ′ = 30.3°.",meaning:"Radius divided by the distance of the centre: that's the sine you see in the drawing.",mistakes:"People leave the 100 in. With total stresses the angle would come out as 25.4°."},
 {t:"The same sand, pressed harder",level:"pre",given:"Dry sand breaks at σ₃ = 200 with 438 kN/m² more on top.",req:"The extra push at σ₃ = 300 kN/m².",assume:"c = 0, so σ₁/σ₃ stays the same.",eq:"σ₁/σ₃ = tan²(45° + φ/2)",
-rows:[["<b>Ratio at failure</b>","(200 + 438)/200","3.19"],["<b>σ₁</b> at 300","3.19 × 300","957 kN/m²"],["<b>Extra push</b>","957 − 300","657 kN/m²"]],
+rows:[["<b>Ratio at failure</b>","(200 kN/m² + 438 kN/m²)/(200 kN/m²)","3.19"],["<b>σ₁</b> at 300","3.19 × 300 kN/m²","957 kN/m²"],["<b>Extra push</b>","957 kN/m² − 300 kN/m²","657 kN/m²"]],
 answer:"657 kN/m².",meaning:"Sand is as strong as you press it together. One and a half times the pressure gives one and a half times the strength.",mistakes:"People keep the 438. That's only true for clay in a UU test."},
 {t:"Strength at a point where water is trapped",level:"main",given:"From above 300, from the side 170 kN/m². The water has 30 at rest and 94.5 more at failure. c′ = 0, φ′ = 36°.",req:"The shear stress on the plane where it breaks.",assume:"Both stresses are principal stresses.",eq:"τ = ½(σ′₁ − σ′₃) cos φ′",
-rows:[["<b>Pressure of the water</b>","30 + 94.5","124.5 kN/m²"],["<b>For the grains</b>","300 − 124.5; 170 − 124.5","175.5 and 45.5 kN/m²"],["<b>Shear stress</b> on the plane of failure","½ × (175.5 − 45.5) × cos 36°","52.6 kN/m²"]],
+rows:[["<b>Pressure of the water</b>","30 kN/m² + 94.5 kN/m²","124.5 kN/m²"],["<b>For the grains</b>","(300 − 124.5) kN/m²; (170 − 124.5) kN/m²","175.5 kN/m² and 45.5 kN/m²"],["<b>Shear stress</b> on the plane of failure","½ × (175.5 − 45.5) kN/m² × cos 36°","52.6 kN/m²"]],
 answer:"52.6 kN/m².",meaning:"The largest shear stress is 65, at the top of the circle. But it breaks where the line touches the circle, a little lower.",mistakes:"People give the 65. On that plane the pressure is larger too, so it holds."},
 {t:"How deep can the trench be?",level:"basic",given:"Clay full of water, c<sub>u</sub> = 20 kN/m², 18 kN/m³.",req:"The depth of the cracks and the depth at which it falls.",assume:"Dug quickly, φ<sub>u</sub> = 0.",eq:"z = 2c<sub>u</sub>/γ<br>H<sub>c</sub> = 4c<sub>u</sub>/γ",
-rows:[["<b>Cracks</b>","2 × 20/18","2.2 m"],["<b>It falls at</b>","4 × 20/18","4.4 m"]],
+rows:[["<b>Cracks</b>","(2 × 20 kN/m²)/(18 kN/m³)","2.2 m"],["<b>It falls at</b>","(4 × 20 kN/m²)/(18 kN/m³)","4.4 m"]],
 answer:"2.2 m and 4.4 m.",meaning:"The trench stood at 4 m and fell at 5. At 4.4 m there's no safety at all. Whoever works in a trench deeper than about 1.5 m needs supports.",mistakes:"People put q<sub>u</sub> in for c<sub>u</sub>. Then the depth comes out twice as large, and somebody may die."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Hold the sides of a trench with struts, or cut them back to steps or a slope. Nobody goes into a deep trench without supports (Act 14).</p>
@@ -51,7 +51,7 @@ stops:`The wall did not "hold its weight" by effort; its cohesion is a material 
 practice:[
 {level:"basic",q:"For a saturated clay in an unconfined compression test, the undrained cohesion is:",o:["q<sub>u</sub>","q<sub>u</sub>/2","2q<sub>u</sub>","q<sub>u</sub>/4"],a:1,w:"φ<sub>u</sub> = 0: c<sub>u</sub> = q<sub>u</sub>/2."},
 {level:"basic",q:"The failure plane in a triaxial test is inclined to the major principal plane at:",o:["45°","45° + φ/2","45° − φ/2","φ"],a:1,w:"From Mohr's circle tangency."},
-{level:"pre",q:"A saturated sand (φ = 30°), γ<sub>sat</sub> = 18 kN/m³, water table at the surface. Shear strength at 6 m depth on a horizontal plane:",o:["28.37 kPa","62.35 kPa","49.14 kPa","36.0 kPa"],a:0,w:"σ′ = 6(18 − 9.81) = 49.14; τ = 49.14 tan 30°.",src:"PW DPP, Shear Strength Q8 (key 28.37)"},
+{level:"pre",q:"A saturated sand (φ = 30°), γ<sub>sat</sub> = 18 kN/m³, water table at the surface. Shear strength at 6 m depth on a horizontal plane:",o:["28.37 kPa","62.35 kPa","49.14 kPa","36.0 kPa"],a:0,w:"σ′ = 6 m × (18 kN/m³ − 9.81 kN/m³) = 49.1 kN/m². τ = σ′ tan φ = 49.1 kN/m² × tan 30° = 28.4 kN/m².",src:"PW DPP, Shear Strength Q8 (key 28.37)"},
 {level:"pre",q:"In a UU test on a saturated clay, Mohr circles at different cell pressures:",o:["Grow with cell pressure","Have equal diameters","Shrink with cell pressure","Coincide"],a:1,w:"Undrained: added cell pressure goes into pore pressure."},
 {level:"pre",q:"Liquefaction is most likely in:",o:["Dense dry gravel","Loose saturated fine sand","Stiff clay","Dense sand above the water table"],a:1,w:"Contractive, saturated, low permeability for rapid drainage."},
 {level:"main",ar:true,q:"Assertion (A): Dense sands show a peak strength followed by a drop. Reason (R): Dense sands dilate during shear, and the interlocking is lost at large strain.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Peak then critical-state strength."}],
@@ -90,13 +90,13 @@ theory:`<p>This part is for looking things up. The lesson above explains the met
 deriv:[],
 solved:[
 {t:"Is this a good sampler?",level:"basic",given:"First tube: 48 mm inside, 52 outside. Second: cutting edge 100 mm outside, tube 90.",req:"The area ratio of the first and the outside clearance of the second.",assume:"The cutting edge decides.",eq:"A<sub>r</sub> = (D₂² − D₁²)/D₁²<br>C<sub>o</sub> = (D₂ − D₄)/D₄",
-rows:[["<b>Area ratio</b>","(52² − 48²)/48²","17.4 %"],["<b>Outside clearance</b>","(100 − 90)/90","11.1 %"]],
+rows:[["<b>Area ratio</b>","((52 mm)² − (48 mm)²)/(48 mm)²","17.4 %"],["<b>Outside clearance</b>","(100 mm − 90 mm)/(90 mm)","11.1 %"]],
 answer:"17.4 % and 11.1 %.",meaning:"The first is good enough for stiff soil and too thick for soft clay. The second cuts a hole that's much too wide, 0 to 2 % would be right.",mistakes:"People divide by the outer diameter. You compare the steel with the soil that comes in."},
 {t:"Where to drill for the hospital",level:"pre",given:"A building of 45 × 18 m with four floors on 0.3 hectares. Footings up to 2.5 m wide, 1.5 m deep.",req:"Number, places and depth of the holes.",assume:"IS 1892, Table 2 and cl. 5.6.3.",eq:"depth = depth of the footing + 2B to 3B",
-rows:[["<b>Number</b>","site up to 0.4 hectares","4 corners and the middle: 5"],["<b>Depth below the footing</b>","2 × 2.5 to 3 × 2.5","5 to 7.5 m"],["<b>Depth below the ground</b>","1.5 + 7.5","9 m"]],
+rows:[["<b>Number</b>","site up to 0.4 hectares","4 corners and the middle: 5"],["<b>Depth below the footing</b>","2 × 2.5 m to 3 × 2.5 m","5 to 7.5 m"],["<b>Depth below the ground</b>","1.5 m + 7.5 m","9 m"]],
 answer:"Five holes, 9 m deep, and deeper if the soft clay goes on.",meaning:"The first hole would have shown the old pond.",mistakes:"People stop at 9 m although the bit is still in soft clay. The 9 m are the least. Never end in a bad layer."},
 {t:"Correcting the number of blows",level:"basic",given:"Fine sand under the water, N = 25, already corrected for the depth.",req:"The value to use.",assume:"N is above 15.",eq:"N′ = 15 + (N − 15)/2",
-rows:[["<b>Corrected</b>","15 + (25 − 15)/2","20"]],
+rows:[["<b>Corrected</b>","15 + (25 − 15)/2","20 blows"]],
 answer:"20.",meaning:"During the blow the water is sucked in and holds the grains. So the sand seems stronger than it is.",mistakes:"People also correct a value of 12. Below 15 nothing is changed."}],
 apply:`<div class="apply">
 <p><span class="tag mand">Code requires</span>IS 1892, cl. 5.6.3.1: go at least so deep that the building adds less than 10 % of the stress that's already there.</p>
@@ -151,10 +151,10 @@ theory:`<p>This part is for looking things up. The lesson above explains why eac
 deriv:[],
 solved:[
 {t:"Does the soil of the clinic swell?",level:"basic",given:"10 g of dry soil fill 18 cm³ in water and 10 cm³ in kerosene after a day.",req:"The free swell index.",assume:"The usual test.",eq:"FSI = (V<sub>d</sub> − V<sub>k</sub>)/V<sub>k</sub>",
-rows:[["<b>Index</b>","(18 − 10)/10","80 %"]],
+rows:[["<b>Index</b>","(18 cm³ − 10 cm³)/(10 cm³)","80 %"]],
 answer:"80 %. That's very high.",meaning:"Above 50 % you must expect that floors and light walls are lifted.",mistakes:"People divide by the volume in water. Kerosene shows the soil as it is, so it stands below the line."},
 {t:"Pressing the clay before the new wing is built",level:"pre",given:"The clay of chapter 3.7, 4 m thick, would sink 190 mm, with 90 % after 9 years. A heap of earth as heavy as the wing is put on it. Drains of 0.3 m stand 1.5 m apart in triangles.",req:"How far it must sink before the heap is taken away, and about how long that takes.",assume:"Water moves as easily sideways as upward.",eq:"S = U × final sinking<br>d<sub>e</sub> = 1.05s<br>t = T<sub>v</sub>d²/c<sub>v</sub>",
-rows:[["<b>Wait until it has sunk</b> by 90 %","0.9 × 190","171 mm"],["<b>Each drain works for a circle of</b>","1.05 × 1.5","1.58 m"],["<b>Longest way of the water</b> now","1.58/2","0.79 m instead of 4 m"],["<b>Time,</b> roughly","9 × (0.79/4)²","0.35 years, about 4 months"]],
+rows:[["<b>Wait until it has sunk</b> by 90 %","0.9 × 190 mm","171 mm"],["<b>Each drain works for a circle of</b>","1.05 × 1.5 m","1.58 m"],["<b>Longest way of the water</b> now","(1.58 m)/2","0.79 m instead of 4 m"],["<b>Time,</b> roughly","9 years × ((0.79 m)/(4 m))²","0.35 years, about 4 months"]],
 answer:"171 mm, after about 4 months instead of 9 years.",meaning:"You see the difference in the second part of [[improve]]. The exact time comes from Barron's theory for water that moves in circles.",mistakes:"People think that the clay sinks less with drains. It sinks just as far, only sooner."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>On black cotton soil: take out the top 0.5 to 1 m below the floors and fill in sand or a clay that doesn't swell. Make a wide apron around the house, plant no trees beside it, and use piles with a bulb that reach below the active zone.</p>
@@ -165,7 +165,7 @@ blessing:"Bhūmi Devī, the earth: the ground accepts the load.",
 stops:`Soil has no spite; montmorillonite swells because water enters between its sheets. The respect Bhagavān Viśvakarmā asks for is engineering respect: measure the swell, and design for it.`,
 practice:[
 {level:"basic",q:"Vertical sand drains in a soft clay:",o:["Reduce the final settlement","Speed up consolidation","Increase the void ratio","Prevent swelling"],a:1,w:"They shorten the drainage path."},
-{level:"basic",q:"The free swell index of a soil whose 10 g sample occupies 18 cm³ in water and 10 cm³ in kerosene is:",o:["8 %","44 %","80 %","180 %"],a:2,w:"(18 − 10)/10."},
+{level:"basic",q:"The free swell index of a soil whose 10 g sample occupies 18 cm³ in water and 10 cm³ in kerosene is:",o:["8 %","44 %","80 %","180 %"],a:2,w:"(18 cm³ − 10 cm³)/(10 cm³) = 0.80 = 80 %."},
 {level:"pre",q:"Adding lime to an expansive clay generally:",o:["Increases plasticity","Reduces plasticity and swell","Increases swell","Has no effect"],a:1,w:"Cation exchange and flocculation."},
 {level:"pre",q:"The geosynthetic used mainly as an impermeable barrier is a:",o:["Geotextile","Geogrid","Geomembrane","Geocell"],a:2,w:"Containment function."},
 {level:"pre",q:"A suitable foundation for a light building on deep black cotton soil is:",o:["Raft on the surface","Under-reamed piles","Isolated footings at 0.5 m","Strip footing on the surface"],a:1,w:"They anchor below the active zone."},

@@ -31,7 +31,7 @@ theory:`<p>This part is for looking things up. The lesson above goes through one
 <p class="trap"><b>Where people slip in the exam.</b> The work breakdown structure cuts up the work, not the time. And a bar chart can't tell what gets late if one thing gets late.</p>`,
 solved:[
 {t:"What does a long way cost?",level:"basic",given:"80 barrows a day, 60 m from the sand to the mixer. A person walks 3 km in an hour and costs 60 rupees an hour. The building work takes 100 days.",req:"The hours lost each day, and the cost, compared with 15 m.",assume:"They walk there and back. n is the number of barrows, x the way, v the speed.",eq:"t = 2nx/v",
-rows:[["<b>Hours with 60 m</b>","80 × 2 × 60/3000","3.2 h a day"],["<b>Hours with 15 m</b> ([[sitelay]])","80 × 2 × 15/3000","0.8 h a day"],["<b>Lost in 100 days</b>","(3.2 − 0.8) × 100 × 60","Rs 14 400"]],
+rows:[["<b>Hours with 60 m</b>","80 × 2 × 60 m = 9600 m; (9600 m)/(3000 m/h)","3.2 h a day"],["<b>Hours with 15 m</b> ([[sitelay]])","80 × 2 × 15/3000","0.8 h a day"],["<b>Lost in 100 days</b>","(3.2 − 0.8) × 100 × 60","Rs 14 400"]],
 answer:"2.4 hours a day, 14 400 rupees.",meaning:"For one material only. Moving the heap once takes a day.",mistakes:"People say that nobody sees a cost there. It's hidden in the wages."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Draw the site before the first lorry comes. Let an engineer calculate scaffolds and props. Tidy up every evening.</p>
@@ -81,7 +81,7 @@ solved:[
 rows:[["<b>Forward</b> ([[net14]]): A, B, C","0 + 4 = 4; 4 + 6 = 10; 4 + 3 = 7","weeks 4, 10, 7"],["<b>D waits for the later one</b>","10 + 5","week 15"],["<b>E, then F</b>","7 + 2 = 9; 15 + 3 = 18","18 weeks in all"],["<b>Critical chain</b> A–B–D–F","4 + 6 + 5 + 3","18 ✓"],["<b>C:</b> must be ready at 10, so it may begin at 7","7 − 4; 7 − 7","total 3, free 0"],["<b>E:</b> must be ready at 15, so it may begin at 13","13 − 7; 15 − 9","total 6, free 6"]],
 answer:"18 weeks, A–B–D–F. C has 3 weeks, but E notices it. E has 6 weeks of its own.",meaning:"The steel for the columns was critical. The pipes could have waited.",mistakes:"People take the total float for free. If C uses it, E starts later."},
 {t:"Finished within 20 weeks?",level:"main",given:"Best, normal and worst times in weeks: A 2, 4, 6. B 4, 6, 8. D 3, 5, 7. F 2, 3, 4.",req:"The expected time, σ and the chance.",assume:"The sum of the pieces is a bell curve.",eq:"t<sub>e</sub> = (t<sub>o</sub> + 4t<sub>m</sub> + t<sub>p</sub>)/6<br>σ² = Σ[(t<sub>p</sub> − t<sub>o</sub>)/6]²<br>Z = (T<sub>s</sub> − T<sub>e</sub>)/σ",
-rows:[["<b>Expected</b>","4 + 6 + 5 + 3","18 weeks"],["<b>Squares of the spreads,</b> added","(4/6)² + (4/6)² + (4/6)² + (2/6)²","1.444"],["<b>Spread of the whole</b>","√1.444","1.20 weeks"],["<b>How many σ away are 20 weeks?</b>","(20 − 18)/1.20","1.67"],["<b>Chance,</b> from the table of the bell curve ([[bell14]])","Φ(1.67) = 0.95","95 %"]],
+rows:[["<b>Expected</b>","A 4, B 6, D 5 and F 3 weeks; 4 + 6 + 5 + 3","18 weeks"],["<b>Squares of the spreads,</b> added","(4/6)² + (4/6)² + (4/6)² + (2/6)²","1.444"],["<b>Spread of the whole</b>","√1.444","1.20 weeks"],["<b>How many σ away are 20 weeks?</b>","(20 weeks − 18 weeks)/(1.20 weeks)","1.67"],["<b>Chance,</b> from the table of the bell curve ([[bell14]])","Φ(1.67) = 0.95","95 %"]],
 answer:"95 %.",meaning:"With 18 weeks the chance would be only 50 %.",mistakes:"People add the four σ and get 2.33. Then the chance comes out too small."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Calculate the network again every Monday. Order things that take long, such as steel and lifts, first. And the float belongs to the whole project, not to whoever takes it first.</p>
@@ -92,7 +92,7 @@ practice:[
 {level:"basic",q:"PERT expected time t<sub>e</sub> =",o:["(t<sub>o</sub> + t<sub>m</sub> + t<sub>p</sub>)/3","(t<sub>o</sub> + 4t<sub>m</sub> + t<sub>p</sub>)/6","(t<sub>o</sub> + 2t<sub>m</sub> + t<sub>p</sub>)/4","t<sub>m</sub>"],a:1,w:"Beta distribution."},
 {level:"basic",q:"Activities on the critical path have total float:",o:["Maximum","Zero","Negative always","Equal to duration"],a:1,w:"No slack."},
 {level:"pre",q:"A dummy activity:",o:["Takes time","Shows logic only, zero time","Has cost","Is critical always"],a:1,w:"AOA networks."},
-{level:"pre",q:"Variance of an activity with t<sub>o</sub> = 4, t<sub>p</sub> = 10:",o:["1","2","1.5","6"],a:0,w:"(6/6)²."},
+{level:"pre",q:"Variance of an activity with t<sub>o</sub> = 4, t<sub>p</sub> = 10:",o:["1","2","1.5","6"],a:0,w:"Spread σ = (t<sub>p</sub> − t<sub>o</sub>)/6 = (10 − 4)/6 = 1. The variance is its square, 1² = 1."},
 {level:"pre",q:"Free float of an activity is:",o:["LS − ES","min ES(successors) − EF","LF − EF − TF","Always zero"],a:1,w:"Delay without affecting successors."},
 {level:"main",ar:true,q:"Assertion (A): PERT is suited to research and development projects. Reason (R): Their activity durations are uncertain and better described probabilistically.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Originated for Polaris."}],
 remember:["Forward: take the latest. Backward: take the earliest.", "Total float LS − ES. Free float: what nobody after it notices.", "Critical: no float. Late there, late everywhere.", "t_e = (t_o + 4 t_m + t_p)/6, σ = (t_p − t_o)/6. Add the squares.", "Z = (promised − expected)/σ."],
@@ -126,7 +126,7 @@ theory:`<p>This part is for looking things up. The lesson above shows how far it
 <p class="trap"><b>Where people slip in the exam.</b> To hurry something that isn't critical only costs money. And smoothing keeps the date, levelling keeps the people.</p>`,
 solved:[
 {t:"What does hurrying cost, and what does it bring?",level:"main",given:"(a) A piece takes 10 days and costs 350 rupees. It can be done in 8 days, each day saved costs 75. (b) A critical piece can be made 2 days shorter for 400 a day. The site costs 1000 a day.",req:"(a) The cost at the fastest. (b) The gain.",assume:"In (b) no other chain gets critical. s is the cost slope, I the cost of the site for one day, G the gain.",eq:"C<sub>c</sub> = C<sub>n</sub> + s(T<sub>n</sub> − T<sub>c</sub>)<br>G = Δt(I − s)",
-rows:[["<b>(a)</b>","350 + 75 × (10 − 8)","Rs 500"],["<b>(b)</b> Each day brings 1000 and costs 400","2 × (1000 − 400)","Rs 1200"]],
+rows:[["<b>(a)</b>","Rs 350 + Rs 75 × (10 − 8)","Rs 500"],["<b>(b)</b> Each day brings 1000 and costs 400","2 × (Rs 1000 − Rs 400)","Rs 1200"]],
 answer:"500 rupees, and a gain of 1200.",meaning:"As long as a day costs less than 1000, it's worth going on ([[crash]]).",mistakes:"People pay overtime everywhere. Only the critical piece makes the end come sooner."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Before you hurry, calculate whether it pays. Keep the number of people even, so that nobody waits and nobody is sent home.</p>
@@ -171,10 +171,10 @@ theory:`<p>This part is for looking things up. The lesson above shows how to cho
 <p class="trap"><b>Where people slip in the exam.</b> Say whether the earth is in the ground, loose or rolled: 1 m³ becomes 1.25 and then 0.9. Round the number of lorries up. And count 50 minutes for an hour.</p>`,
 solved:[
 {t:"How much does the bulldozer push?",level:"main",given:"3 m³ of loose earth, 30 m there at 3 km/h, back at 6 km/h, 15 s for changing gear, 50 minutes in each hour.",req:"The output in an hour.",assume:"Loose earth. Q is the output, q one load, t the time of a round, E the share of the hour at work.",eq:"Q = q × 3600/t × E",
-rows:[["<b>There:</b> 3 km/h = 0.833 m/s","30/0.833","36 s"],["<b>Back</b>","30/1.667","18 s"],["<b>One round</b>","36 + 18 + 15","69 s"],["<b>In an hour</b>","3 × 3600/69 × 50/60","130 m³ loose"],["<b>Measured in the ground</b>","130/1.25","104 m³"]],
+rows:[["<b>There:</b> 3 km/h = 0.833 m/s","(30 m)/(0.833 m/s)","36 s"],["<b>Back</b>","6 km/h = 1.667 m/s; (30 m)/(1.667 m/s)","18 s"],["<b>One round</b>","36 s + 18 s + 15 s","69 s"],["<b>In an hour</b>","3 m³ × (3600 s)/(69 s) × 50/60","130 m³ loose"],["<b>Measured in the ground</b>","1 m³ becomes 1.25 m³ when it's loose; (130 m³)/1.25","104 m³"]],
 answer:"130 m³ of loose earth, 104 m³ in the ground.",meaning:"For 5000 m³ in the ground it needs 48 hours, six days.",mistakes:"People pay for the loose volume. Agree beforehand which one is measured."},
 {t:"Buy or hire?",level:"basic",given:"A machine costs 50 lakh and brings 5 lakh after 10 years. With interest and insurance it costs 9 lakh a year. Running it costs 1500 an hour, hiring one 2500.",req:"The loss in value each year, and from how many hours on it's worth buying.",assume:"The value falls by the same amount each year. F is the fixed cost, H the price of hiring, R the running cost.",eq:"D = (C − S)/n<br>h = F/(H − R)",
-rows:[["<b>Loss in value</b>","(50 − 5)/10","Rs 4.5 lakh a year"],["<b>Hours</b>","900 000/(2500 − 1500)","900 a year"]],
+rows:[["<b>Loss in value</b>","(50 lakh − 5 lakh)/(10 years)","Rs 4.5 lakh a year"],["<b>Hours</b>","(Rs 900 000)/(Rs 2500 − Rs 1500)","900 hours a year"]],
 answer:"4.5 lakh a year. Buy it from 900 hours on.",meaning:"The town needs it for 300 hours. So hire it.",mistakes:"People compare only 1500 with 2500. The machine costs money also when it stands still."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Measure one round with a watch before you order lorries. Write down the hours of every machine, also those in which it waits. Oil it before it breaks.</p>
@@ -219,7 +219,7 @@ theory:`<p>This part is for looking things up. The lesson above shows how a wall
 <p class="trap"><b>Where people slip in the exam.</b> By the floor area you count the whole house, walls included. In the formula d²/162 the d is in mm. And dry mortar takes a third more room than wet.</p>`,
 solved:[
 {t:"One wall, one bar, one hall",level:"main",given:"(a) A wall of 10 × 3 m, 230 mm thick, without openings. (b) Two bars of 16 mm, 5.00 m long, a hook at each end. (c) A hall of 200 m² at 25 000 rupees for each m².",req:"(a) Volume and bricks, 500 for each m³. (b) The weight. (c) A rough price.",assume:"9 diameters for each hook.",eq:"V = Lht<br>w = d²/162",
-rows:[["<b>(a) Volume</b>","10 × 3 × 0.23","6.9 m³"],["<b>(a) Bricks</b>","6.9 × 500","3450"],["<b>(b) Length of one bar</b> ([[bbs]])","5.00 + 2 × 9 × 0.016","5.29 m"],["<b>(b) Weight of both</b>","2 × 5.29 × 16²/162","16.7 kg"],["<b>(c)</b>","200 × 25 000","Rs 50 lakh"]],
+rows:[["<b>(a) Volume</b>","10 m × 3 m × 0.23 m","6.9 m³"],["<b>(a) Bricks</b>","6.9 m³ × 500 for each m³","3450 bricks"],["<b>(b) Length of one bar</b> ([[bbs]])","5.00 + 2 × 9 × 0.016","5.29 m"],["<b>(b) Weight of both</b>","2 × 5.29 × 16²/162","16.7 kg"],["<b>(c)</b>","200 × 25 000","Rs 50 lakh"]],
 answer:"6.9 m³ and 3450 bricks, 16.7 kg, 50 lakh.",meaning:"Measure every wall and bar like this, and nobody can invent 14 tonnes.",mistakes:"People forget the hooks. On a whole house that's some hundred kilos."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Let a second person measure as well. Check the list of bars before they're cut. Compare the prices in the book with those on the market.</p>
@@ -227,7 +227,7 @@ apply:`<div class="apply">
 code:[],
 stops:`The book does not "lie"; people entered quantities that were never checked against drawings and site measurement.`,
 practice:[
-{level:"basic",q:"Weight of a 10 mm bar per metre is about:",o:["0.395 kg","0.617 kg","0.888 kg","1.58 kg"],a:1,w:"100/162."},
+{level:"basic",q:"Weight of a 10 mm bar per metre is about:",o:["0.395 kg","0.617 kg","0.888 kg","1.58 kg"],a:1,w:"d²/162 with d in mm: 10²/162 = 100/162 = 0.617 kg for each metre."},
 {level:"basic",q:"Plinth area estimate is based on:",o:["Volume","Built-up area","Number of rooms","Height"],a:1,w:"Preliminary."},
 {level:"pre",q:"Brickwork is measured in:",o:["m","m²","m³","Number of bricks only"],a:2,w:"Volume."},
 {level:"pre",q:"A supplementary estimate is prepared when:",o:["Work is completed","Additional work is required beyond the original estimate","Tender is opened","Land is acquired"],a:1,w:"Extra items."},

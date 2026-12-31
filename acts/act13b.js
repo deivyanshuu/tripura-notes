@@ -77,7 +77,7 @@ solved:[
 rows:[["<b>Degree</b>","1750/875","2°"],["<b>Tilt</b> ([[cant138]])","1750 × 80²/(127 × 875)","101 mm"],["<b>Greatest speed</b>","√[127 × 875 × (100.8 + 75)/1750]","106 km/h"]],
 answer:"2°, 101 mm, 106 km/h.",meaning:"A slow goods train has too much tilt here and wears the inner rail.",mistakes:"People put in the gauge, 1676. The train stands on the middles of the rails."},
 {t:"Pull, angle and sleepers",level:"basic",given:"(a) An engine with 6 driving axles of 22 t, μ = 0.2. (b) A turnout 1 in 12. (c) Rails of 13 m, M + 7 sleepers.",req:"(a) The pull. (b) The angle. (c) Sleepers under one rail.",assume:"Dry rails.",eq:"T = μW<br>N = cot α",
-rows:[["<b>(a)</b>","0.2 × 6 × 22","26.4 t"],["<b>(b)</b>","tan⁻¹(1/12)","4.8°"],["<b>(c)</b>","13 + 7","20"]],
+rows:[["<b>(a)</b>","0.2 × 6 × 22 t","26.4 t"],["<b>(b)</b>","tan⁻¹(1/12)","4.8°"],["<b>(c)</b>","13 + 7","20 sleepers"]],
 answer:"26.4 t, 4.8°, 20 sleepers.",meaning:"On wet or oily rails μ falls to a half. Then sand is blown under the wheels.",mistakes:"In (a) people take the whole engine. Wheels that only roll along don't pull."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Fix the rails at the right temperature. Keep enough stones at the sides, and spring clips on every sleeper. Let someone walk along the track on hot days.</p>
@@ -87,7 +87,7 @@ stops:`The rail did not "step aside"; the compressive force EαΔT·A exceeded t
 practice:[
 {level:"basic",q:"Broad gauge in India:",o:["1000 mm","1435 mm","1676 mm","762 mm"],a:2,w:"Most of the network."},
 {level:"basic",q:"Coning of wheels helps to:",o:["Reduce weight","Keep the wheelset centred and negotiate curves","Increase friction","Reduce noise"],a:1,w:"Self-centring."},
-{level:"pre",q:"Equilibrium cant for BG (G 1750 mm), V 60 km/h, R 600 m:",o:["52 mm","83 mm","100 mm","120 mm"],a:1,w:"1750 × 3600/(127 × 600) = 82.7."},
+{level:"pre",q:"Equilibrium cant for BG (G 1750 mm), V 60 km/h, R 600 m:",o:["52 mm","83 mm","100 mm","120 mm"],a:1,w:"e = G V²/(127 R) = 1750 × 60²/(127 × 600) = 82.7 mm."},
 {level:"pre",q:"Creep of rails is:",o:["Vertical wear","Longitudinal movement of rails","Lateral buckling","Corrosion"],a:1,w:"Anchors resist it."},
 {level:"pre",q:"Interlocking ensures:",o:["Rails are welded","Signals and points cannot set conflicting routes","Sleepers are spaced","Trains are cleaned"],a:1,w:"Safety."},
 {level:"main",ar:true,q:"Assertion (A): Long welded rails need adequate ballast shoulders. Reason (R): The ballast provides the lateral resistance against buckling under thermal compression.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The siding."}],
@@ -121,7 +121,7 @@ theory:`<p>This part is for looking things up. The lesson above goes through one
 <p class="trap"><b>Where people slip in the exam.</b> In NATM the rock is allowed to move a little, and you measure it. And an open trench is only for shallow tunnels.</p>`,
 solved:[
 {t:"Do the two teams meet, and when?",level:"basic",given:"A tunnel of 1000 m is dug from both ends. Each round gives 3 m, two rounds a day at each end. One team is wrong by one minute.",req:"How far it misses the middle, and how many days it takes.",assume:"The rock is good all the way. x is the shift, δ the error of the angle, L the way.",eq:"x = L tan δ",
-rows:[["<b>Way of each team</b>","1000/2","500 m"],["<b>Shift in the middle</b> ([[meet139]])","500 × tan(1/60°)","0.145 m"],["<b>Way in one day,</b> each end","2 × 3","6 m"],["<b>Days</b>","500/6","84 days"]],
+rows:[["<b>Way of each team</b>","(1000 m)/2","500 m"],["<b>Shift in the middle</b> ([[meet139]])","500 × tan(1/60°)","0.145 m"],["<b>Way in one day,</b> each end","2 × 3","6 m"],["<b>Days</b>","500/6","84 days"]],
 answer:"14.5 cm, 84 days.",meaning:"With a boring machine it would be faster. But it needs months before it can start.",mistakes:"People take one minute for nothing. A minute is 29 cm in a kilometre."}],
 apply:`<div class="apply">
 <p><span class="tag rec">Good practice</span>Drill thin holes ahead. In weak rock put in the support at once. Measure how the walls move. And plan the air for the smoke of a fire, not only for exhaust.</p>
@@ -223,7 +223,7 @@ practice:[
 {level:"basic",q:"The ICAO elevation correction is:",o:["1 % per 100 m","7 % per 300 m","10 % per 300 m","20 % per 1 %"],a:1,w:"PW notes."},
 {level:"basic",q:"Runways are oriented using:",o:["Mass curve","Wind rose","Rating curve","S-curve"],a:1,w:"Wind coverage."},
 {level:"pre",q:"Airport reference temperature =",o:["T<sub>a</sub> + (T<sub>m</sub> − T<sub>a</sub>)/3","(T<sub>a</sub> + T<sub>m</sub>)/2","T<sub>m</sub>","T<sub>a</sub>"],a:0,w:"Hottest month."},
-{level:"pre",q:"Standard temperature at 1000 m elevation:",o:["15 °C","8.5 °C","21.5 °C","0 °C"],a:1,w:"15 − 6.5."},
+{level:"pre",q:"Standard temperature at 1000 m elevation:",o:["15 °C","8.5 °C","21.5 °C","0 °C"],a:1,w:"15 °C − 0.0065 °C/m × 1000 m = 8.5 °C."},
 {level:"pre",q:"Gradient correction:",o:["7 % per 1 %","20 % per 1 % effective gradient","1 % per 1 %","35 %"],a:1,w:"Applied last."},
 {level:"main",ar:true,q:"Assertion (A): Airports at high elevation need longer runways. Reason (R): Lower air density reduces lift and engine thrust.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Elevation correction."}],
 remember:["Height: 7 % for each 300 m. Heat: 1 % for each °C. Slope: 20 % for each per cent.", "Planning temperature T_a + (T_m − T_a)/3, normal one 15 − 0.0065h.", "Height and heat together at most 35 %.", "Against the wind, usable on 95 % of the days.", "Number on the runway: direction divided by ten."],
