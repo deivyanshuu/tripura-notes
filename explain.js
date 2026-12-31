@@ -138,9 +138,15 @@ function words(note,act){
    if(f){f.append(s.slice(last));n.replaceWith(f)}})})};
  if(talk.length)run(talk);areas.forEach(a=>run([a]));
 }
+/* "IS 456, cl. 31.6.3" opens a card with the name of the code and the clause; also in formula boxes and questions */
+const CODE={};(window.NAGAR_CODES||"").split("\n").forEach(l=>{const m=l.match(/^(\d+) = (.+?) \| (.+?) \| (.+)$/);if(m)CODE[m[1]]={y:m[2],n:m[3],w:m[4]}});
+const CITE=/IS (\d{3,5})(?!\d)(?::\d{4})?(?: \(?Part \d\)?)?(?:,? cl(?:auses?|\.) (\d+(?:\.\d+)*))?/g;
+N.codes=root=>{if(!root)return;root.querySelectorAll(".sy").forEach(e=>{if(e.textContent==="IS"&&/^ \d{3}/.test(e.nextSibling&&e.nextSibling.data||"")){const p=e.parentNode;e.replaceWith("IS");p.normalize()}});const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=w.nextNode()){CITE.lastIndex=0;if(CITE.test(n.data)&&!n.parentElement.closest("a,button,h1,h2,h3,h4,svg,.sim,.yt,.gl,label,input,select,summary"))ns.push(n)}
+ ns.forEach(n=>{const s=n.data,f=document.createDocumentFragment();let last=0;for(const m of s.matchAll(CITE)){if(!CODE[m[1]])continue;const e=document.createElement("span");e.className="gl";e.tabIndex=0;e.setAttribute("role","button");e.dataset.is=m[1];if(m[2])e.dataset.cl=m[2];e.textContent=m[0];f.append(s.slice(last,m.index),e);last=m.index+m[0].length}
+  if(last){f.append(s.slice(last));n.replaceWith(f)}})};
 const tip=document.createElement("div");tip.id="gltip";tip.hidden=true;tip.setAttribute("role","tooltip");document.body.append(tip);
 let cur=null,tm;
-function show(e){const d=DEF[e.dataset.t];if(!d)return;clearTimeout(tm);cur=e;e.setAttribute("aria-describedby","gltip");const P=(window.NAGAR_PHOTOS||{})[(window.NAGAR_GLPIC||{})[d.t.toLowerCase()]];tip.classList.toggle("pic",!!P);tip.innerHTML=(P?`<img src="${P.src}" alt="${esc(P.shows)}">`:"")+`<b>${esc(d.t[0].toUpperCase()+d.t.slice(1))}</b>${esc(d.m)}`+(P?`<small>Photo: ${esc(P.author)}, ${esc(P.lic)}, Wikimedia Commons</small>`:"");tip.hidden=false;
+function show(e){const c=CODE[e.dataset.is],d=c?{t:"IS "+e.dataset.is+(e.dataset.cl?", clause "+e.dataset.cl:""),m:`${c.n}. Edition: ${c.y}. ${c.w}`}:DEF[e.dataset.t];if(!d)return;clearTimeout(tm);cur=e;e.setAttribute("aria-describedby","gltip");const P=(window.NAGAR_PHOTOS||{})[(window.NAGAR_GLPIC||{})[d.t.toLowerCase()]];tip.classList.toggle("pic",!!P);tip.innerHTML=(P?`<img src="${P.src}" alt="${esc(P.shows)}">`:"")+`<b>${esc(d.t[0].toUpperCase()+d.t.slice(1))}</b>${esc(d.m)}`+(P?`<small>Photo: ${esc(P.author)}, ${esc(P.lic)}, Wikimedia Commons</small>`:"");tip.hidden=false;
  const r=e.getClientRects()[0],w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(r.left,document.documentElement.clientWidth-w-8))+"px";tip.style.top=(r.top-h-8>64?r.top-h-8:r.bottom+8)+"px"}
 function off(){clearTimeout(tm);if(cur)cur.removeAttribute("aria-describedby");cur=null;tip.hidden=true}
 const gl=e=>e.target.closest&&e.target.closest(".gl");
@@ -194,7 +200,7 @@ const FN=/^Δ?(?:sin|cos|tan|cot|sec|log|ln|exp|sinh|cosh|tanh|max|min|log₁₀
 /* slashes that belong to a unit (kN/m²) or a year (2024/25) */
 const U2="(?:mm|cm|m|km|kN|kg|g|mg|µg|μg|L|mL|s|h|hr|min|day|days|d|year|yr|month|week|ha|J|kWh|kW|veh|person|head|lane|t|K|°C|N|mol|bag|piece|unit|hour|trip|truck|capita|storey|worker|point|side)";
 const UNITS=[
- new RegExp("(?<![\\p{L}\\d])(?:mm|cm|km|kN(?:·m)?|MN|N·m|N·s|kg|mg|µg|μg|meq|mol|mL|ML|MLD|kJ|MJ|kW|MW|kWh|veh|rad|Rs|dB|kV|mW|Gt|equivalents?|µS|μS|mS|persons?|people|vehicles?|lorries|trucks|pcu|PCU|kPa|MPa|ha|lakh|million|cal|bar)[²³⁴]?\\^?/(?="+U2+"(?![\\p{L}₀-₉_]))","gu"),
+ new RegExp("(?<![\\p{L}\\d])(?:mm|cm|km|kN(?:·m)?|MN|N·m|N·s|kg|mg|µg|μg|meq|mol|mL|ML|MLD|kJ|MJ|kW|MW|kWh|veh|rad|Rs|dB|kV|mW|Gt|equivalents?|µmol|mmol|litres?|l|GN|GPa|Wb|atoms|electrons|µm|μm|µS|μS|mS|persons?|people|vehicles?|lorries|trucks|pcu|PCU|kPa|MPa|ha|lakh|million|cal|bar)[²³⁴]?\\^?/(?="+U2+"(?![\\p{L}₀-₉_]))","gu"),
  new RegExp("(?<=[\\d½¼¾)⁰¹²³⁴⁵⁶⁷⁸⁹] ?|\\bin |\\bper |^|\\(|\\[|= )(?:m/(?=s)|(?<!= )m[²³⁴]?/(?=(?:s|h|min|day|m|km|year|kg|g|ha|t|kN|month|week|person|N)(?![\\p{L}₀-₉_]))|N/(?=(?:mm|m|cm)(?![\\p{L}₀-₉_]))|(?<!\\()[gLJt]/(?=(?:s|h|m|cm|L|mol|day|kg|min|year|g|ha|km|person|head|mL|K)(?![\\p{L}₀-₉_]))|[VWA]/(?=m(?![\\p{L}₀-₉_]))|°/(?=(?:m|min|s|h)(?!\\p{L})))","gu"),
  /\b(?:and|he)\/(?=or|she)/g,/\bN\/(?=A\b)/g,/(?<!\p{L})[²³m]*m[²³]\/(?=(?:s|h|day|year)(?!\p{L}))/gu,/(?<!\p{L})N\/(?=(?:mm|cm)[²³]?(?!\p{L}))/gu,/%\/(?=°|\d)/g,/(?<=\bN|θ E|Face L|\bE\s?S|\bL\s?S)\/(?=(?:S|W|R|EF|LF)\b)/g,/(?<=[ ≤]\d\s?d)\/(?=(?:300|450)\b)/g,/(?<=\/(?:kg|m|L|day|person|head)[²³]?)\/(?=\p{L})/gu];
 const el=(c,...k)=>{const e=document.createElement("span");e.className=c;e.append(...k);return e};
@@ -245,14 +251,14 @@ function fractions(L){
   if(a>0&&L[a-1].c==="/"&&!L[a-1].unit)continue;/* 1.2/1.4/1.5 is a list */
   if(word(L,a,i)||word(L,i+1,b)){
    const dt=txt(L.slice(i+1,b)),dn=/^[\d.]+$/.test(dt)||!word(L,i+1,b)&&!/^Σ ?[a-z]{3,}$/.test(dt)&&!/^ of /.test(txt(L.slice(b,b+4)));
-   let s=i-1;while(s>=0&&!(L[s].c&&/[=+−×÷±<>≤≥≈,;:→?]/.test(L[s].c))&&!L[s].fr)s--;s++;while(L[s].c===" ")s++;
+   let s=i-1;while(s>=0&&!(L[s].c&&(/[=+−×÷±<>≤≥≈,;:→?]/.test(L[s].c)||L[s].c==="."&&L[s+1].c===" "))&&!L[s].fr)s--;s++;while(L[s].c===" ")s++;
    let e=b;if(!dn){e=i+1;while(e<L.length&&!(L[e].c&&(/[=+−×÷±<>≤≥≈,;:→/]/.test(L[e].c)||L[e].c==="."&&!isCh(L[e+1])))&&!(L[e].c===" "&&L[e+1]&&L[e+1].br))e++;while(L[e-1].c===" ")e--}
    const n=txt(L.slice(s,i)),d=txt(L.slice(i+1,e)),W=(n+" "+d).replace(/\([^)]*\)/g,"").split(/\s+/),pre=txt(L.slice(0,s)).trim().slice(-1),aft=txt(L.slice(e,e+3)).trim()[0]||"";
    const math=/[=×+−≈≤≥÷]/.test(pre)||!pre&&(L.sub||!aft)||/[=+×−<>≤≥]/.test(aft)||pre===":"&&!aft;
    if(!n||!d||!math||/^[/]/.test(aft)||W.some(w=>STOPW.test(w)&&!SMALL.test(w))||n.split(" ").length>10||d.split(" ").length>15)continue;a=s;b=e}
   else{
    for(;;){/* the product to the left */
-    if(a>1&&L[a-1].c===" "){const p=L[a-2];if(isCh(p)||isPost(p)||p.br||p.rt){const q=back(L,a-2);if(q>a-2||word(L,q,a-1)||q>0&&(L[q-1].c==="/"&&!L[q-1].unit||/['’∫]/.test(L[q-1].c||"")&&/^(?:['’]|∫$)/.test((L[q-1].c||"")+(L[q-1].c==="∫"&&!/^[₀-₉ʰᴸ]/.test(txt([L[q]]))?"x":"")))||/^(?:∂|d)[²³⁴]?\p{L}/u.test(txt(L.slice(a,i)))&&/^(?:∂|d)\p{L}/u.test(txt(L.slice(i+1,b)))||q>0&&L[q-1].c==="|")break;if(/^\d[\d.]*$/.test(txt(L.slice(q,a-1)))&&/^[\d]/.test(txt(L.slice(a,i))))break;if(/^(?:a|A|I)$/.test(txt(L.slice(q,a-1)))&&!L[q].n&&/^[a-z]{3}/.test(txt(L.slice(a,i))))break;a=q;continue}
+    if(a>1&&L[a-1].c===" "){const p=L[a-2];if(p.c==="."||p.br&&p.o==="("&&/^[a-g]$/.test(txt(p.k)))break;if(isCh(p)||isPost(p)||p.br||p.rt){const q=back(L,a-2);if(q>a-2||word(L,q,a-1)||q>0&&(L[q-1].c==="/"&&!L[q-1].unit||/['’∫]/.test(L[q-1].c||"")&&/^(?:['’]|∫$)/.test((L[q-1].c||"")+(L[q-1].c==="∫"&&!/^[₀-₉ʰᴸ]/.test(txt([L[q]]))?"x":"")))||/^(?:∂|d)[²³⁴]?\p{L}/u.test(txt(L.slice(a,i)))&&/^(?:∂|d)\p{L}/u.test(txt(L.slice(i+1,b)))||q>0&&L[q-1].c==="|")break;if(/^\d[\d.]*$/.test(txt(L.slice(q,a-1)))&&/^[\d]/.test(txt(L.slice(a,i))))break;if(/^(?:a|A|I)$/.test(txt(L.slice(q,a-1)))&&!L[q].n&&/^[a-z]{3}/.test(txt(L.slice(a,i))))break;a=q;continue}
      if(p.c==="×"&&!(L[a].br&&/\p{L}{4}/u.test(txt([L[a]])))&&a>3&&L[a-3].c===" "&&txt(L.slice(a,i))!=="1"){const q=back(L,a-4);if(q>a-4||L[q].fr||word(L,q,a-3)||q>0&&/[/|^]/.test(L[q-1].c||"")&&!L[q-1].unit||q>1&&L[q-1].c===" "&&/[/]/.test(txt(L.slice(Math.max(0,q-9),q-1)))&&!/[=+−×]/.test(txt(L.slice(Math.max(0,q-9),q-1))))break;if(txt(L.slice(q,i)).length>44)break;a=q;continue}}
     else if(a>0&&(L[a-1].br||L[a-1].rt)){a=back(L,a-1);continue}
     break}
@@ -297,6 +303,6 @@ function chain(e){
  if(!e.querySelector(".fr"))return;const N=[...e.childNodes],cut=[];let since="",n=0;
  N.forEach((x,i)=>{if(x.nodeType===3){let s=x.data,o=0;for(const m of s.matchAll(/ (?==)/g)){const b=since+s.slice(o,m.index);if(n>0&&b.replace(/\s/g,"").length>11&&!/[,;:]|\p{L}{4,}/u.test(b))cut.push([x,m.index+1]);n++;since="";o=m.index+2}const c=s.slice(o);if(/[,;:]/.test(c)){n=0}since+=c}else since+=x.textContent});
  cut.reverse().forEach(([x,i])=>{const b=x.splitText(i),w=el("fstep");let k=b;while(k){const nx=k.nextSibling;if(k.classList&&k.classList.contains("fstep"))break;w.append(k);k=nx}x.after(w)})}
-const WHERE=".lesson .board,.part .eq:not([data-own]),.deriv li,.deriv>p,td.f,dd.f,.remember li";
+const WHERE=".lesson .board,.part .eq:not([data-own]),.deriv li,.deriv>p,td.f,dd.f,.remember li,.pqa li,.pqnote,.opts i,.pq>p:not(.pqh)";
 N.stackWhere=WHERE;N.stack=root=>{if(!root)return;root.querySelectorAll(WHERE).forEach(e=>{if(e.dataset.fr)return;e.dataset.fr=1;const before=e.textContent;lines(e);(e.matches(".board")&&e.querySelector(".bl")?[...e.querySelectorAll(".bl")]:e.matches(".board,.eq,td.f,dd.f")?[e,...e.querySelectorAll(":scope>div")]:[]).forEach(chain);if(e.textContent.replace(/\s/g,"")!==before.replace(/\s/g,""))console.error("fraction.js changed the text:",before,"→",e.textContent)})};
 })();

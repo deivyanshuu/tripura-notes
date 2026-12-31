@@ -239,7 +239,7 @@ together 21 %`],
 ["b",`angularity number = 67 − 100 W/(C G), where 67 is the share in % that round stones fill
 5.19 kg of stones (G = 2.7) in a pot that holds 3 kg of water: 67 − 100 × 5.19/(2.7 × 3) = 3`],
 ["d",`And does bitumen stick to every stone?`],
-["v",`You've asked something that many forget. Put coated stones in warm water for a day. If the bitumen comes off, the rain will do it on the road too. Then you add a little lime.`],
+["v",`You've asked something that many forget. Put coated stones in warm water for a day. If the bitumen comes off, the rain will do it on the road too. Then you add a little lime. Stones with a lot of quartz like water better than bitumen, and lime changes their surface so that the bitumen holds on.`],
 ["h",`Is all bitumen the same?`],
 ["v",`Push a needle into it for 5 seconds. How deep it goes tells you how hard it is. Then warm it up until a steel ball sinks through. That's its softening point. For hot plains, you need a harder one than for Kashmir.`],
 ["t",`<table><caption>Tests for bitumen</caption><thead><tr><th>Test</th><th>Shows</th><th>Result</th></tr></thead><tbody><tr><td>Penetration, 100 g, 5 s, 25 °C</td><td>hardness</td><td>in tenths of a mm. 80/100 means 8 to 10 mm</td></tr><tr><td>Softening point, ring and ball</td><td>what heat does</td><td>°C</td></tr><tr><td>Ductility, pulled at 27 °C</td><td>how far it stretches</td><td>at least about 75 cm</td></tr><tr><td>Viscosity</td><td>how thick it is</td><td>since 2006 the grades are called after it: VG 10, 20, 30, 40</td></tr><tr><td>Flash and fire point (Pensky–Martens)</td><td>when it may burn</td><td>above 220 °C</td></tr><tr><td>Thin film oven</td><td>how it ages</td><td>loss of mass</td></tr></tbody></table>`],

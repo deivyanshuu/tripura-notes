@@ -161,7 +161,7 @@ T₁ = 0.577 × 173.2 = 100 N`],
 ["d",`At 10° each rope pulls with 576 N, almost three times the weight of the bell!`],
 ["v",`Pull the ropes flat yourself in the first part of [[balance]]. Only a small part of a flat rope's pull is upward. That is why a clothes line pulled perfectly straight snaps when you hang one wet cloth on it. It's also why crane slings must not be spread too wide.`],
 ["h",`Is there a quicker way for three forces?`],
-["v",`When exactly three forces meet at a point and balance, there is a short rule called Lami's theorem. Divide each force by the sine of the angle between the other two. All three answers are equal.`],
+["v",`When exactly three forces meet at a point and balance, there is a short rule called Lami's theorem. Divide each force by the sine of the angle between the other two. All three answers are equal. Why? Draw the three arrows one after the other, tip to tail. If nothing moves, they close to a triangle, and in a triangle each side divided by the sine of the angle opposite gives the same number.`],
 ["b",`P/sin α = Q/sin β = R/sin γ`],
 ["b",`T₁ = 200 sin 150°/sin 90° = 100 N
 T₂ = 200 sin 120°/sin 90° = 173.2 N`],

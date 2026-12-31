@@ -2574,6 +2574,8 @@ x = place of the load
 B = the other support
 w = load on each metre, kN/m
 R_A = upward push of the support at A, kN
+W = whole load of the lorry, kN
+e = distance from the axle to the centre of the whole load, m
 
 ## 6.7$
 ! A

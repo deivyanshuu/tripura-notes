@@ -559,6 +559,11 @@ it's a triangle, 6 m long and 1 − a/L = 1 − 4/10 = 0.6 high
 ["h",`Where is the worst place on the whole bridge?`],
 ["d",`I've found the worst position for C. But which C is the worst?`],
 ["v",`For a lorry with several axles, there's a nice rule. The largest moment is always under one of the axles. Put that axle and the centre of the whole lorry at equal distances on both sides of the middle of the bridge.`],
+["d",`Why just there?`],
+["v",`Let the axle stand at x from A, and the centre of the load W at the distance e behind it. Take moments about B, and you have R_A. Multiply it by x:`],
+["b",`R_A = W (L − x − e)/L
+moment under the axle = R_A x − (what the axles before it take off) = W x (L − e − x)/L − a fixed number`],
+["v",`x times (L − e − x) is largest when both are equal, so x = (L − e)/2. That's half of e before the middle.`],
 ["g",FIG.lorry,`Two axles on a bridge of 10 m in the worst position.`],
 ["v",`[[lorry]] shows the place. The axles have 100 and 60 kN and are 2 m apart. The centre of the load is 0.75 m from the heavy one.`],
 ["b",`heavy axle at 5 − 0.375 = 4.625 m

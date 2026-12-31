@@ -76,7 +76,7 @@ NAGAR.lesson(3,1,[
 ["b",`G = (W₂ − W₁)/[(W₄ − W₁) − (W₃ − W₂)]`],
 ["v",`The bottom line is the weight of the water that the grains push aside. G is 2.6 to 2.7 for most soils, and 1.5 to 2.0 if there's much plant matter.`],
 ["d",`And the volume of a lump that has no regular shape?`],
-["v",`Cover it with a thin coat of wax and push it under water. The water that runs over is the volume of lump and wax. From class: 650 g of soil, 700 g with wax, 400 cm³ of water run over, and wax has G = 0.9.`],
+["v",`Cover it with a thin coat of wax, so that no water gets into the pores, and push it under water. The water that runs over is the volume of lump and wax. From class: 650 g of soil, 700 g with wax, 400 cm³ of water run over, and wax has G = 0.9.`],
 ["b",`volume of the soil = 400 − 50/0.9 = 344 cm³`],
 ["b",`bulk density = 650/344 = 1.89 g/cm³`],
 ["h",`How is the liquid limit measured?`],
