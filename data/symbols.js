@@ -3,6 +3,7 @@
    An underscore marks where the subscript starts (C_v is printed as C with a small v and matches "Cv" in the text). */
 window.NAGAR_SYM=String.raw`
 ## *
+! N W
 Σ = "add up all of them"
 g = acceleration due to gravity, 9.81 m/s²
 f_ck = characteristic cube strength of concrete, N/mm²: the strength that 95 % of test cubes reach
@@ -3001,6 +3002,7 @@ q_a = allowed pressure on the ground, kN/m²
 P = load of each column, kN
 
 ## 8.1
+D = depth of the whole section, mm
 σ_cbc = permissible bending stress in concrete, N/mm²
 σ_st = permissible tension in steel, N/mm²
 m = modular ratio: how many times stiffer steel is than concrete
@@ -3085,7 +3087,7 @@ w = load on each metre, kN/m
 ## 8.2%
 A_sc = area of the top steel
 
-## 8.2@b = 1000, l₀ = 6000
+## 8.2@T with b = 1000 mm
 b = width of the slab that is really there, mm
 
 ## 8.2@beam at the edge (L)
@@ -3286,6 +3288,7 @@ A₂ = area of the column
 k_s = factor for the shape of the column
 
 ## 8.7
+p = pressure of the ground, kN/m²
 M = moment at the base of the stem
 M_u = the same with the 1.5 load factor
 K_a = active earth pressure coefficient
@@ -3314,11 +3317,11 @@ q = load on the ground behind the wall
 M | M_u = moment at the stem that bends the heel, for each metre of wall, kN·m
 d = depth of the steel in the base slab, mm
 
-## 8.7@d = 450 − 50 − 8
+## 8.7@d = thickness − cover
 d = effective depth of the base, mm
 M_u = factored moment in the base, kN·m
 
-## 8.7@load on the heel @@ pressure from below: 106 at the end
+## 8.7@load from above: M @@ pressure from below: M @@ left over: M @@ even part: M
 M = moment in the base beside the stem, kN·m
 M_u = the same with the 1.5 load factor
 

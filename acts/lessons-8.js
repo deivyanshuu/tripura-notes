@@ -12,11 +12,11 @@ NAGAR.lesson(8,1,[
 ["s",`rusting`,`The same race with any cover, in dense concrete and in concrete full of pores.`],
 ["v",`With pores, the air needs only about 11 years for 20 mm. In dense concrete it needs 64. And twice the cover makes the time four times as long, because the air gets slower the deeper it goes.`],
 ["v",`That's why the code gives a least thickness for the concrete outside the steel. It's called the nominal cover.`],
-["b",`mild 20
-moderate 30
-severe 45
-very severe 50
-extreme 75 mm`],
+["b",`mild: 20 mm
+moderate: 30 mm
+severe: 45 mm
+very severe: 50 mm
+extreme: 75 mm`],
 ["d",`Is the distance measured to the main bars?`],
 ["v",`To the outermost steel, so usually to the stirrups. Many people measure to the main bars, and then the stirrups rust first.`],
 ["d",`Then just give every beam 75 mm, and it will last for ever.`],
@@ -25,57 +25,76 @@ extreme 75 mm`],
 ["v",`A slab may have 5 mm less in mild surroundings if its bars are 12 mm or thinner. A column gets at least 40 mm, a footing at least 50 mm.`],
 ["h",`How was this beam designed?`],
 ["d",`The old drawing says "working stress method". What is that?`],
-["v",`It was the way to design before limit states. You calculate the stresses under the everyday load and keep them below allowed values. For M20 concrete that was 7 N/mm², and for Fe415 steel 230.`],
+["v",`It was the way to design before limit states. You calculate the stresses under the everyday load and keep them below allowed values. For M20 concrete that was 7 N/mm², and for Fe415 steel 230 N/mm².`],
 ["v",`The beam has two materials, so you replace the steel with concrete that has the same stiffness. One mm² of steel counts as m mm² of concrete. This m is called the modular ratio.`],
 ["b",`m = 280/(3 σ_cbc), σ_cbc is the allowed bending stress of the concrete in N/mm² (IS 456, Annex B)
 M20: 280/(3 × 7) = 13.3`],
-["d",`Steel is 200 000 and this concrete 22 400. That makes 8.9, not 13.3.`],
+["d",`The stiffness E of steel is 200 000 N/mm², and that of this concrete is 22 400 N/mm². Steel is 200 000/22 400 = 8.9 times as stiff, not 13.3 times.`],
 ["v",`You've noticed something that many copy without asking. Over the years concrete creeps, so it gives way more and more. It behaves as if it were softer. The 13.3 already includes a part of that.`],
 ["v",`Creep is measured with the number θ: how many times the first shortening is added later. It's 2.2 if you load the concrete after 7 days, 1.6 after 28 days and 1.1 after a year.`],
-["b",`E in the long run = 5000 √f_ck/(1 + θ) = 5000 × 5/2.6 = 9615 N/mm² for M25 loaded after 28 days`],
-["b",`m at first = 200 000/25 000 = 8
-m in the long run = 200 000/9615 = 20.8
-the code's m = 280/(3 × 8.5) = 11`],
+["b",`M25 has f_ck = 25 N/mm², so √f_ck = 5. Loaded after 28 days, θ = 1.6.`],
+["b",`E at first = 5000 √f_ck = 5000 × 5 = 25 000 N/mm²`],
+["b",`E in the long run = 5000 √f_ck/(1 + θ) = (25 000 N/mm²)/(1 + 1.6) = 9615 N/mm²`],
+["b",`m = E of steel/E of concrete
+at first: m = (200 000 N/mm²)/(25 000 N/mm²) = 8
+in the long run: m = (200 000 N/mm²)/(9615 N/mm²) = 20.8
+the code's value, with σ_cbc = 8.5 N/mm² for M25: m = 280/(3 × 8.5) = 11`],
 ["t",`<table><caption>Allowed stresses in the working stress method, N/mm²</caption><thead><tr><th>Concrete</th><th>M15</th><th>M20</th><th>M25</th><th>M30</th><th>M35</th><th>M40</th></tr></thead><tbody><tr><td>Bending σ_cbc</td><td>5.0</td><td>7.0</td><td>8.5</td><td>10.0</td><td>11.5</td><td>13.0</td></tr><tr><td>Straight compression σ_cc</td><td>4.0</td><td>5.0</td><td>6.0</td><td>8.0</td><td>9.0</td><td>10.0</td></tr></tbody></table>`],
 ["t",`<table><caption>Allowed stress in the steel, N/mm²</caption><thead><tr><th>Steel</th><th>Pull σ_st</th><th>Push σ_sc</th></tr></thead><tbody><tr><td>Fe250 up to 20 mm</td><td>140</td><td>130</td></tr><tr><td>Fe250 above 20 mm</td><td>130</td><td>130</td></tr><tr><td>Fe415</td><td>230</td><td>190</td></tr><tr><td>Fe500</td><td>275</td><td>190</td></tr></tbody></table>`],
-["d",`230 out of 415 is a safety of 1.8. And for concrete 20 against 7 is almost 3. Why so different?`],
+["d",`The steel yields at 415 N/mm² and may take 230 N/mm². That's a safety of 1.8. The concrete has 20 N/mm² and may take 7 N/mm². That's almost 3. Why so different?`],
 ["v",`Steel comes from a factory. Concrete is mixed on the site by whoever is there that day.`],
 ["h",`How much could it carry?`],
 ["v",`The beam is 230 mm wide and the steel lies at 410 mm, three bars of 16 mm, which is 603 mm². First find the neutral axis. In [[ws81]] you see the real section on the left. In the middle the steel is replaced by a strip of concrete, and the cracked concrete below the axis is left out. It's cracked, so it carries nothing.`],
 ["g",FIG.ws81,`The beam as if it were concrete only. Left the section, in the middle the steel replaced by m times its area, right the stresses.`],
 ["v",`The blue area above the axis and the strip below it must balance, like two children on a seesaw:`],
 ["b",`moment of the pressed area about the neutral axis = moment of the steel area: b x²/2 = m A_st (d − x)
-230 x²/2 = 13.3 × 603 × (410 − x) → x = 138 mm`],
-["v",`If both materials reached their limits at the same time, x would be k d = 0.289 × 410 = 118 mm. The k comes from the table below. Ours is deeper.`],
+with b = 230 mm, A_st = 603 mm² and d = 410 mm: 230 x²/2 = 13.3 × 603 × (410 − x), so x = 138 mm`],
+["v",`If both materials reached their limits at the same time, x would be k d = 0.289 × 410 mm = 118 mm. The k comes from the table below. Ours is deeper.`],
 ["d",`So the concrete reaches its limit first, and the steel isn't fully used?`],
-["v",`Yes. This is called over-reinforced. The moment is the push in the concrete times its distance from the steel. On the right of [[ws81]] the stress is a triangle, so the push is ½ × 7 × 230 × 138, and it acts x/3 below the top:`],
-["b",`M = ½ σ_cbc b x (d − x/3) = ½ × 7 × 230 × 138 × (410 − 138/3) = 40.4 × 10⁶ N·mm = 40.4 kN·m`],
-["b",`stress in the steel at that moment: M/[A_st (d − x/3)] = 40.4 × 10⁶/(603 × 364) = 184 N/mm², less than 230`],
+["v",`Yes. This is called over-reinforced. The moment is the push in the concrete times its distance from the steel. On the right of [[ws81]] the stress is a triangle, so the push is half of the largest stress times the pressed area. It acts x/3 below the top:`],
+["b",`push = ½ σ_cbc b x = ½ × 7 N/mm² × 230 mm × 138 mm = 111 000 N = 111 kN`],
+["b",`lever arm = d − x/3 = 410 mm − (138 mm)/3 = 364 mm`],
+["b",`M = push × lever arm = 111 000 N × 364 mm = 40.4 × 10⁶ N·mm = 40.4 kN·m`],
+["b",`stress in the steel at that moment = M/[A_st (d − x/3)]
+= (40.4 × 10⁶ N·mm)/(603 mm² × 364 mm) = 184 N/mm², less than the allowed 230 N/mm²`],
 ["h",`And before the concrete cracks?`],
 ["v",`Under a small load the whole section works, the lower half as well. Here's one from class: 300 mm wide, 600 mm deep, three bars of 16 mm at 550 mm, M20. The steel counts as (m − 1) times its area, because the concrete that was there is already counted.`],
-["b",`extra area for the steel: (m − 1) A_st = 12.33 × 603
-neutral axis: ȳ = Σ(area × depth)/Σ area = [300 × 600²/2 + 12.33 × 603 × 550]/[300 × 600 + 12.33 × 603] = 310 mm`],
+["b",`area of the concrete = 300 mm × 600 mm = 180 000 mm², its middle lies 300 mm below the top`],
+["b",`extra area for the steel = (m − 1) A_st = (13.33 − 1) × 603 mm² = 7435 mm², 550 mm below the top`],
+["b",`neutral axis: ȳ = Σ(area × depth)/Σ area
+= (180 000 mm² × 300 mm + 7435 mm² × 550 mm)/(180 000 mm² + 7435 mm²) = 310 mm`],
+["v",`The concrete's middle is 310 − 300 = 10 mm from the axis, the steel is 550 − 310 = 240 mm from it.`],
 ["b",`I = own part + areas × (distance from the axis)²
-I = 300 × 600³/12 + 180 000 × 10² + 12.33 × 603 × 240² = 58.5 × 10⁸ mm⁴`],
-["b",`it cracks at f_cr = 0.7 √f_ck = 0.7 √20 = 3.13 N/mm²
-M_cr = f_cr I/y, with y = 600 − 310 = 290 mm down to the lower edge
-3.13 × 58.5 × 10⁸/290 = 63.1 kN·m`],
+I = b D³/12 + 180 000 mm² × (10 mm)² + 7435 mm² × (240 mm)²
+with b D³/12 = 300 mm × (600 mm)³/12 = 54 × 10⁸ mm⁴
+I = 58.5 × 10⁸ mm⁴`],
+["b",`it cracks at f_cr = 0.7 √f_ck = 0.7 √20 = 3.13 N/mm²`],
+["b",`down to the lower edge: y = 600 mm − 310 mm = 290 mm`],
+["b",`M_cr = f_cr I/y
+= (3.13 N/mm² × 58.5 × 10⁸ mm⁴)/(290 mm) = 63.1 × 10⁶ N·mm = 63.1 kN·m`],
 ["d",`And how much is there in the steel at that moment?`],
 ["v",`Almost nothing, about 28 N/mm². The steel begins to work only when the concrete has cracked. After that, the neutral axis of this beam jumps up to 147 mm.`],
 ["b",`cracked: b x²/2 = m A_st (d − x)
-150 x² = 13.33 × 603 × (550 − x), so x = 147 mm`],
+with b = 300 mm, A_st = 603 mm² and d = 550 mm: 150 x² = 13.33 × 603 × (550 − x), so x = 147 mm`],
 ["b",`limit: x_c = k d, with k = 0.289 for Fe415 from the table below
-0.289 × 550 = 159 mm, so the steel reaches its limit first (under-reinforced)`],
-["b",`M = σ_st A_st (d − x/3) = 230 × 603 × (550 − 147/3) = 69.5 kN·m`],
+x_c = 0.289 × 550 mm = 159 mm
+147 mm is less, so the steel reaches its limit first (under-reinforced)`],
+["b",`lever arm = d − x/3 = 550 mm − (147 mm)/3 = 501 mm`],
+["b",`M = σ_st A_st (d − x/3)
+= 230 N/mm² × 603 mm² × 501 mm = 69.5 × 10⁶ N·mm = 69.5 kN·m`],
 ["t",`<table><caption>The balanced section in the working stress method</caption><thead><tr><th>Steel</th><th>k = 280/(280 + 3 σ_st)</th><th>j = 1 − k/3</th><th>M = Q b d², with Q</th></tr></thead><tbody><tr><td>Fe250, thick bars</td><td>0.418</td><td>0.861</td><td>0.180 σ_cbc</td></tr><tr><td>Fe250, up to 20 mm</td><td>0.400</td><td>0.867</td><td>0.173 σ_cbc</td></tr><tr><td>Fe415</td><td>0.289</td><td>0.904</td><td>0.130 σ_cbc</td></tr><tr><td>Fe500</td><td>0.253</td><td>0.916</td><td>0.116 σ_cbc</td></tr></tbody></table>`],
 ["d",`The grade of the concrete isn't in k. So it depends only on the steel?`],
 ["v",`Yes, just as in the new method. The moment itself is ½ σ_cbc b x (d − x/3) if the concrete decides, and σ_st A_st (d − x/3) if the steel decides. Take the smaller one.`],
 ["v",`When you design, do it in this order. Is M less than Q b d²? Then the steel decides, and A_st = M/(σ_st j d). If M is larger, the concrete decides. Find x from it and then the smaller stress in the steel. From class: 400 × 450 mm, M20, Fe415, 90 kN·m.`],
-["b",`Q b d² = 0.131 × 7 × 400 × 450² = 74 kN·m, less than 90`],
+["b",`Q = 0.131 σ_cbc = 0.131 × 7 N/mm² = 0.917 N/mm²`],
+["b",`Q b d² = 0.917 N/mm² × 400 mm × (450 mm)² = 74 × 10⁶ N·mm = 74 kN·m
+that's less than 90 kN·m, so the concrete decides`],
 ["b",`½ σ_cbc b x (d − x/3) = M
-½ × 7 × 400 x (450 − x/3) = 90 × 10⁶, so x = 162 mm`],
-["b",`steel stress = m σ_cbc (d − x)/x = 13.33 × 7 × (450 − 162)/162 = 165 N/mm²
-pull = push: A_st = σ_cbc b x/(2 × steel stress) = 7 × 400 × 162/(2 × 165) = 1375 mm²`],
+in N and mm: ½ × 7 × 400 x (450 − x/3) = 90 × 10⁶, so x = 162 mm`],
+["b",`steel stress = m σ_cbc (d − x)/x
+= 13.33 × 7 N/mm² × (450 mm − 162 mm)/(162 mm) = 165 N/mm²`],
+["b",`push in the concrete = ½ σ_cbc b x = ½ × 7 N/mm² × 400 mm × 162 mm = 226 800 N`],
+["b",`the steel must pull just as much: A_st = (226 800 N)/(165 N/mm²) = 1375 mm²`],
 ["d",`With more depth I'd need far less steel.`],
 ["v",`That's the lesson of it. And if there's steel in the pressed part too, count it with 1.5 m, because creep and shrinkage push more and more load into it.`],
 ["h",`Why was this method given up?`],
@@ -126,16 +145,18 @@ NAGAR.lesson(8,2,[
 ["g",FIG.strip82,`The strip of floor that one beam carries, and the layers of the floor.`],
 ["v",`The dead load is the weight of everything that stays there. Multiply the thickness of each layer by its unit weight. That gives the weight of one square metre.`],
 ["b",`weight of 1 m² = thickness × unit weight
-slab: 0.12 × 25 = 3.0 kN/m²`],
-["b",`screed and stone floor: 0.05 × 24 = 1.2 kN/m²`],
-["b",`plaster below: 0.012 × 20.4 = 0.25 kN/m²`],
-["b",`weight of the floor: 3.0 + 1.2 + 0.25 = 4.45 kN/m²`],
+slab: 0.12 m × 25 kN/m³ = 3.0 kN/m²`],
+["b",`screed and stone floor: 0.05 m × 24 kN/m³ = 1.2 kN/m²`],
+["b",`plaster below: 0.012 m × 20.4 kN/m³ = 0.25 kN/m²`],
+["b",`weight of the floor = 3.0 kN/m² + 1.2 kN/m² + 0.25 kN/m² = 4.45 kN/m²`],
 ["v",`One metre of the beam carries 3.75 square metres of this floor. Add the weight of one metre of the beam itself, below the slab.`],
-["b",`from the floor: weight × distance between the beams = 4.45 × 3.75 = 16.7 kN/m`],
-["b",`the beam itself: 0.30 × 0.43 × 25 = 3.2 kN/m`],
-["b",`dead load = 16.7 + 3.2 = 19.9 kN/m, rounded to 20 kN/m`],
+["b",`from the floor: weight × distance between the beams
+= 4.45 kN/m² × 3.75 m = 16.7 kN/m`],
+["v",`The beam is 0.30 m wide and 0.55 m deep. The slab takes up 0.12 m of that, so 0.43 m are left below it.`],
+["b",`the beam itself: 0.30 m × 0.43 m × 25 kN/m³ = 3.2 kN/m`],
+["b",`dead load = 16.7 kN/m + 3.2 kN/m = 19.9 kN/m, rounded to 20 kN/m`],
 ["v",`The imposed load is people and goods. IS 875 Part 2 gives 4 kN/m² for retail shops.`],
-["b",`imposed load = 4 × 3.75 = 15 kN/m`],
+["b",`imposed load = 4 kN/m² × 3.75 m = 15 kN/m`],
 ["d",`So "20 kN/m" means that every metre of the beam's length carries 20 kN, which is about the weight of two tonnes. Now I know what I'm calculating with.`],
 ["h",`Why is the load multiplied by 1.5?`],
 ["v",`The calculated load isn't certain. The slab may be poured thicker than planned, and on a festival day the hall may be fuller than the code assumes. The strength isn't certain either. So IS 456 uses two sets of safety factors. The loads are multiplied by a load factor, and the strengths are divided by a material factor.`],
@@ -145,11 +166,12 @@ slab: 0.12 × 25 = 3.0 kN/m²`],
 ["d",`And why is the factor only 1.2 when all three act together?`],
 ["v",`Because it's unlikely that the hall is completely full at the same moment as the strongest storm. The chance that all the loads reach their largest values together is small, so a smaller factor gives the same safety.`],
 ["v",`The material factors are 1.5 for concrete and 1.15 for steel. Steel is made in a factory, and its strength varies little. Concrete is mixed, poured and compacted on the site, so its strength varies more and needs the larger factor.`],
-["b",`factored load wu = 1.5 × (20 + 15) = 52.5 kN/m`],
+["b",`factored load wu = 1.5 × (dead load + imposed load)
+= 1.5 × (20 kN/m + 15 kN/m) = 52.5 kN/m`],
 ["v",`Loads and strengths are both spread out, some lower and some higher. So the code takes a strength that only 5 % of the tests fall below, and a load that is only exceeded in 5 % of the cases:`],
 ["b",`f_ck = mean − 1.65 σ
 load = mean + 1.65 σ`],
-["v",`From class: 70, 80, 90, 100 and 110 kN were measured. The mean is 90, σ is 15.8, so the load to use is 90 + 1.65 × 15.8 = 116 kN.`],
+["v",`From class: 70, 80, 90, 100 and 110 kN were measured. The mean is 90 kN and the spread σ is 15.8 kN, so the load to use is 90 + 1.65 × 15.8 = 116 kN.`],
 ["d",`Then how sure is the whole thing? Two times 95 %?`],
 ["v",`Yes, that's a question from GATE 2015. Both must be all right: 0.95 × 0.95 = 0.9025. So the chance that one of them isn't is 9.75 %. That isn't the chance of collapse, because the safety factors come on top.`],
 ["v",`For sagging and cracks, use the loads of daily life:`],
@@ -157,18 +179,21 @@ load = mean + 1.65 σ`],
 ["h",`How long is the span?`],
 ["v",`The opening between the two walls is 5.70 m, and each wall is 300 mm thick. The beam doesn't rest on the edge of the wall. Its reaction acts somewhere inside the wall, so the span for the calculation is a little more than 5.70 m.`],
 ["v",`IS 456 cl. 22.2 gives two values for a beam on two supports, and you take the smaller one. The first is the clear span plus the effective depth d. The second is the distance between the centres of the supports. The effective depth is the distance from the top of the beam to the centre of the steel. We don't know d yet, so we start with a guess. A beam on two supports is usually chosen with d between span/15 and span/12, because then it's stiff enough and the steel isn't wasted. The span is about 6000 mm, so d lies between 400 and 500 mm. We try 500 mm and check it later in this chapter.`],
-["b",`clear span + d = 5.70 + 0.50 = 6.20 m`],
-["b",`centre to centre of the walls = 5.70 + 2 × 0.15 = 6.00 m`],
+["b",`clear span + d = 5.70 m + 0.50 m = 6.20 m`],
+["b",`half of each wall is 0.15 m
+centre to centre of the walls = 5.70 m + 2 × 0.15 m = 6.00 m`],
 ["v",`Both lengths are drawn in [[span82]]. The upper one ends d beyond the clear span, the lower one in the middle of the walls.`],
 ["g",FIG.span82,`The two lengths from which the effective span is chosen.`],
 ["d",`So the effective span is 6.00 m, because it's the smaller one.`],
 ["t",`<table><caption>Effective span in other cases</caption><thead><tr><th>Beam or slab</th><th>Effective span</th></tr></thead><tbody><tr><td>On two supports</td><td>clear span + d, or centre to centre, the smaller</td></tr><tr><td>Continuous, supports narrower than 1/12 of the clear span</td><td>the same</td></tr><tr><td>Continuous, wide supports: inner spans</td><td>clear span</td></tr><tr><td>Continuous, wide supports: end span with a free end</td><td>clear span + d/2, or + half the width of the free support, the smaller</td></tr><tr><td>Cantilever</td><td>clear length + d/2</td></tr><tr><td>Cantilever at the end of a continuous beam</td><td>clear length + half the support</td></tr><tr><td>Fixed at both ends</td><td>clear span</td></tr></tbody></table>`],
 ["h",`How large is the bending moment?`],
 ["v",`The load is the same on every metre, so each wall carries half of the total. Now cut the beam in the middle and look at the left half. The reaction turns it one way, and the load on this half turns it the other way.`],
-["b",`reaction = 52.5 × 6/2 = 157.5 kN`],
-["b",`moment in the middle = 157.5 × 3 − 52.5 × 3 × 1.5 = 236.25 kN·m`],
-["d",`The load on the left half is 52.5 × 3, and it acts at the middle of this half, 1.5 m from the cut. So that's where wl²/8 comes from.`],
-["b",`Mu = wu l²/8 = 52.5 × 6²/8 = 236.25 kN·m`],
+["b",`reaction = half of the total load = (52.5 kN/m × 6 m)/2 = 157.5 kN`],
+["b",`load on the left half = 52.5 kN/m × 3 m = 157.5 kN, and it acts 1.5 m from the cut`],
+["b",`moment in the middle = reaction × 3 m − load on the half × 1.5 m
+= 157.5 kN × 3 m − 157.5 kN × 1.5 m = 236.25 kN·m`],
+["d",`The 3 m are half of the span, and the 1.5 m are a quarter of it. So that's where wl²/8 comes from.`],
+["b",`Mu = wu l²/8 = (52.5 kN/m × (6 m)²)/8 = 236.25 kN·m`],
 ["g",FIG.bmd82,`Bending moment diagram (BMD). The factored load, the reactions and the bending moment along the beam.`],
 ["v",`This is the bending moment diagram, BMD. At every place of the beam its height is the moment M there. For an even load it's a parabola.`],
 ["v",`The letter u stands for "ultimate". The beam must be able to resist this moment just before it fails. The moment is largest in the middle, so the middle section decides the design.`],
@@ -176,9 +201,11 @@ load = mean + 1.65 σ`],
 ["v",`To find the strength of the section, you need the stress in each material for a given strain. Strain is the change of length divided by the original length. If 1000 mm of concrete become 998 mm, the strain is 0.002.`],
 ["v",`The site orders M25 concrete. This means that a cube of 150 mm, tested after 28 days, has a strength of 25 N/mm². Not more than 5 % of the cubes may be weaker. The symbol for this strength is f<sub>ck</sub>.`],
 ["g",FIG.concurve,`Stress–strain curves of concrete (cylinder, cube in the beam, design). The same concrete in the testing machine, in a beam, and in the calculation.`],
-["d",`Why does the concrete reach only 16.8 in a beam, if the cube reaches 25?`],
+["d",`Why does the concrete reach only 16.8 N/mm² in a beam, if the cube reaches 25 N/mm²?`],
 ["v",`The steel plates of the testing machine hold the ends of the cube, so it can't spread sideways, and this makes it look stronger. In a beam nothing holds the concrete in this way, and the load stays for years instead of minutes. So IS 456 takes 0.67 of the cube strength. Then it divides by the material factor 1.5.`],
-["b",`design strength = 0.67 × 25/1.5 = 11.2 N/mm², in general 0.446 fck`],
+["b",`strength in the beam = 0.67 × 25 N/mm² = 16.8 N/mm²`],
+["b",`design strength = (16.8 N/mm²)/1.5 = 11.2 N/mm²
+in general: 0.67 fck/1.5 = 0.446 fck`],
 ["v",`Now look at the lowest curve alone.`],
 ["g",FIG.concdes82,`Design stress–strain curve of concrete (IS 456, Fig. 21). M25. It has two parts.`],
 ["v",`The curve has two parts. From strain 0 to 0.002 it's a parabola, and the stress grows from 0 to 11.2 N/mm². From 0.002 to 0.0035 it's level, so the stress stays at 11.2 N/mm² although the concrete is compressed further. At 0.0035 the concrete is crushed. These two strains are the same for all the usual grades of concrete.`],
@@ -187,8 +214,10 @@ load = mean + 1.65 σ`],
 ["v",`Both curves start on the same straight line, because all steels have the same modulus of elasticity, E<sub>s</sub> = 200 000 N/mm². Mild steel, Fe250, yields at one clear point. Fe415 and Fe500 don't have such a point, because their curve bends gradually.`],
 ["d",`Then how do I know when Fe500 has yielded?`],
 ["v",`The code uses a fixed rule. The bar counts as yielded when 0.002 of its strain is permanent, which means that it doesn't go back when the load is removed. In the drawing you find this point by moving the straight part to the right by 0.002, until it meets the curve.`],
-["b",`design yield stress = 500/1.15 = 435 N/mm², in general 0.87 fy`],
-["b",`yield strain = 435/200000 + 0.002 = 0.0042`],
+["b",`design yield stress = (500 N/mm²)/1.15 = 435 N/mm²
+in general: fy/1.15 = 0.87 fy`],
+["b",`elastic part = stress/Es = (435 N/mm²)/(200 000 N/mm²) = 0.0022
+yield strain = 0.0022 + 0.002 = 0.0042. A strain has no unit.`],
 ["v",`The first part is the elastic strain, stress divided by E<sub>s</sub>. The second part is the permanent strain. Remember 0.0042 for Fe500. It decides whether a beam is safe.`],
 ["h",`How is the strain spread over the depth of the beam?`],
 ["v",`Draw vertical lines on the side of a beam, 100 mm apart, and bend the beam. Tests show that these lines stay straight. They only turn towards each other at the top and away from each other at the bottom, as in [[plane82]].`],
@@ -196,7 +225,7 @@ load = mean + 1.65 σ`],
 ["d",`So "plane sections remain plane" means that these lines stay straight?`],
 ["v",`Yes. Each line is a flat cross-section of the beam, seen from the side. At the top, the two lines have come closer together, so the concrete there is shorter. At the bottom they've moved apart. In between there's one height where the distance is still 100 mm. This height is called the neutral axis.`],
 ["v",`Because the lines are straight, the change of length grows evenly with the distance from the neutral axis. So the strain diagram is a straight line. If you know the strain at the top and the depth of the neutral axis, you can calculate the strain at every other height.`],
-["b",`at failure the top is compressed by 0.0035 × 100 mm = 0.35 mm, from 100 to 99.65 mm`],
+["b",`at failure the top is compressed by 0.0035 × 100 mm = 0.35 mm, from 100 mm to 99.65 mm`],
 ["h",`How large are the forces in the section?`],
 ["g",FIG.stressblock,`Strain diagram and stress block. The section at failure: the strain at each height, the stress it causes, and the two forces.`],
 ["v",`Read the drawing from left to right. The strain is 0.0035 at the top and zero at the neutral axis, whose depth is called x<sub>u</sub>. The material curves turn each strain into a stress. The stresses in the concrete add up to one compressive force C. The bars carry the tensile force T. The cracked concrete below the neutral axis carries nothing.`],
@@ -206,8 +235,9 @@ load = mean + 1.65 σ`],
 ["v",`From the shape of the stress diagram. The strain is 0.0035 at the top. It falls to 0.002 at a certain height, and there the level part of the curve ends. The strain diagram is a straight line, so this height is 0.002/0.0035 = 4/7 of x<sub>u</sub> above the neutral axis.`],
 ["g",FIG.blockparts,`The stress diagram consists of a rectangle and a parabola.`],
 ["v",`So the upper 3/7 is a rectangle with the full stress, and the lower 4/7 is a parabola. A parabola covers two thirds of the rectangle around it. Add the two areas:`],
-["b",`covered part = 3/7 + 2/3 × 4/7 = 0.81`],
-["b",`C = 0.446 fck × 0.81 × b × xu = 0.36 fck b xu`],
+["b",`covered part of the full rectangle = 3/7 + 2/3 × 4/7 = 0.81`],
+["b",`C = stress × covered part × width × depth
+= 0.446 fck × 0.81 × b × xu = 0.36 fck b xu`],
 ["v",`C acts at the centre of this area. The centre of the rectangle is 3/14 of x<sub>u</sub> below the top, and the centre of the parabola is 9/14 below it. Weigh them with their areas:`],
 ["b",`distance from the top = (3/7 × 3/14 + 8/21 × 9/14)/0.81 = 0.42, so 0.42 xu`],
 ["d",`So 0.36 is a stress and an area together, and 0.42 is only a centre. I don't have to learn them by heart any more.`],
@@ -222,7 +252,7 @@ load = mean + 1.65 σ`],
 ["d",`In the left drawing the steel strain is 0.0145, much more than 0.0042. So the steel yielded long before. In the right drawing it's 0.0016, so the steel is still elastic when the concrete is crushed.`],
 ["v",`Now you can see what the two names mean. The middle drawing is the limit between them. There the steel reaches 0.0042 at the same moment as the concrete reaches 0.0035. This is called a balanced section. The two triangles of the strain diagram have the same angles, so:`],
 ["b",`xu,max/d = 0.0035/(0.0035 + 0.0042) = 0.456`],
-["b",`for d = 500 mm: xu,max = 0.456 × 500 = 228 mm`],
+["b",`for d = 500 mm: xu,max = 0.456 × 500 mm = 228 mm`],
 ["v",`The section is under-reinforced if x<sub>u</sub> is less than x<sub>u,max</sub>. This is the check that IS 456 asks for.`],
 ["d",`The strength of the concrete isn't in this formula. So the limit is the same for M20 and M40?`],
 ["v",`Yes. The limit comes only from the two strains, and the strain 0.0035 is the same for both. The steel grade does matter, because a stronger steel yields at a larger strain.`],
@@ -233,10 +263,11 @@ load = mean + 1.65 σ`],
 ["h",`How do I choose the size of the beam?`],
 ["d",`In the exam the size is always given. But on a site I start with an empty sheet. How do I find b and d?`],
 ["v",`You assume a size, and then you check it. The depth is chosen so that the beam won't sag too much. For a beam on two supports, d is usually between 1/15 and 1/12 of the span. We'll see the reason when we check the sag.`],
-["b",`d = span/12 = 6000/12 = 500 mm`],
+["b",`d = span/12 = (6000 mm)/12 = 500 mm`],
 ["v",`Below the centre of the bars you need half a bar, the stirrup and the concrete cover, together about 50 mm. So the total depth D is 550 mm. The width is usually between half and two thirds of d. Here it's 300 mm, the same as the wall, so the bars will have enough room.`],
 ["v",`Now check whether this size can resist the moment:`],
-["b",`Mu,lim = 0.1327 × 25 × 300 × 500² = 248.8 × 10⁶ N·mm = 248.8 kN·m`],
+["b",`Mu,lim = 0.133 fck b d², more exactly 0.1327
+= 0.1327 × 25 N/mm² × 300 mm × (500 mm)² = 248.8 × 10⁶ N·mm = 248.8 kN·m`],
 ["d",`The moment is 236.25 kN·m, which is less. So the size is enough. If it weren't, would I make the beam wider or deeper?`],
 ["v",`Deeper. M<sub>u,lim</sub> grows with b, but with the square of d. If you add 10 % to the width, you gain 10 %. If you add 10 % to the depth, you gain 21 %. A larger depth increases both the concrete area and the lever arm.`],
 ["h",`How much steel does it need?`],
@@ -247,37 +278,48 @@ load = mean + 1.65 σ`],
 ["b",`Mu = 0.87 fy Ast d [1 − Ast fy/(fck b d)]`],
 ["v",`This is a quadratic equation for A<sub>st</sub>. Its solution contains 4/0.87, which is 4.6:`],
 ["b",`Ast = 0.5 (fck/fy) [1 − √(1 − 4.6 Mu/(fck b d²))] b d`],
-["d",`I'll put in our numbers, with M<sub>u</sub> in N·mm.`],
-["b",`4.6 × 236.25 × 10⁶/(25 × 300 × 500²) = 0.5796`],
-["b",`Ast = 0.5 × 25/500 × [1 − √(1 − 0.5796)] × 300 × 500 = 1318 mm²`],
+["d",`I'll put in our numbers. M<sub>u</sub> is 236.25 × 10⁶ N·mm, f<sub>ck</sub> is 25 N/mm², b is 300 mm and d is 500 mm.`],
+["b",`4.6 Mu/(fck b d²) = (4.6 × 236.25 × 10⁶ N·mm)/(25 N/mm² × 300 mm × (500 mm)²) = 0.5796, a pure number`],
+["b",`fck/fy = (25 N/mm²)/(500 N/mm²) = 0.05`],
+["b",`Ast = 0.5 × 0.05 × [1 − √(1 − 0.5796)] × 300 mm × 500 mm = 1318 mm²`],
 ["v",`Compare this with the largest allowed area. It belongs to x<sub>u,max</sub> = 228 mm, and you get it from C = T:`],
-["b",`Ast,lim = 0.36 × 25 × 300 × 228/(0.87 × 500) = 1415 mm²`],
-["d",`1318 is less than 1415, so the steel yields first. And the smallest area?`],
-["b",`Ast,min = 0.85 b d/fy = 0.85 × 300 × 500/500 = 255 mm²`],
+["b",`Ast,lim = 0.36 fck b xu,max/(0.87 fy)
+= (0.36 × 25 N/mm² × 300 mm × 228 mm)/(0.87 × 500 N/mm²) = 1415 mm²`],
+["d",`1318 mm² is less than 1415 mm², so the steel yields first. And the smallest area?`],
+["b",`Ast,min = 0.85 b d/fy, the 0.85 is in N/mm²
+= (0.85 N/mm² × 300 mm × 500 mm)/(500 N/mm²) = 255 mm²`],
 ["d",`Why is there a smallest area? If the moment is small, I need little steel.`],
 ["v",`Think of the moment when the first crack opens. Just before it, the concrete itself carries the tension. In bending, M25 can carry a tensile stress of 0.7 √f<sub>ck</sub> = 3.5 N/mm². The section cracks at this moment:`],
-["b",`moment at the first crack = strength of the concrete in pull × b D²/6 = 3.5 × 300 × 550²/6 = 52.9 × 10⁶ N·mm = 52.9 kN·m`],
+["b",`b D²/6 = 300 mm × (550 mm)²/6 = 15.1 × 10⁶ mm³`],
+["b",`moment at the first crack = strength of the concrete in pull × b D²/6
+= 3.5 N/mm² × 15.1 × 10⁶ mm³ = 52.9 × 10⁶ N·mm = 52.9 kN·m`],
 ["v",`When the crack opens, the steel suddenly has to take over the whole tension. With 255 mm² of steel, the beam can resist this:`],
-["b",`0.87 fy Ast (d − 0.42 xu) = 0.87 × 500 × 255 × (500 − 0.42 × 41) = 53.6 × 10⁶ N·mm = 53.6 kN·m`],
+["b",`xu = 0.87 fy Ast/(0.36 fck b)
+= (0.87 × 500 N/mm² × 255 mm²)/(0.36 × 25 N/mm² × 300 mm) = 41 mm`],
+["b",`lever arm = d − 0.42 xu = 500 mm − 0.42 × 41 mm = 483 mm`],
+["b",`moment = 0.87 fy Ast × lever arm
+= 0.87 × 500 N/mm² × 255 mm² × 483 mm = 53.6 × 10⁶ N·mm = 53.6 kN·m`],
 ["d",`The two values are almost the same! So with less steel, the beam would break at the moment when it cracks.`],
 ["v",`That's exactly why the code sets this limit.`],
 ["v",`There's also a most: 4 % of b D, for the bottom and for the top steel. More bars than that, and the concrete can't flow between them.`],
 ["v",`A long thin beam can also tip over sideways. So hold it from the side often enough. The distance between such holds may be no more than:`],
 ["b",`beam on supports: 60 b or 250 b²/d, the smaller
 cantilever: 25 b or 100 b²/d, the smaller`],
-["b",`our beam: 60 × 0.3 = 18 m
-or 250 × 0.3²/0.5 = 45 m
+["b",`our beam: 60 × 0.3 m = 18 m
+or 250 × (0.3 m)²/(0.5 m) = 45 m
 the smaller one counts, 18 m, and the beam is only 6 m long`],
 ["h",`Which bars do I choose, and do they fit?`],
 ["t",`<table><caption>Area of one bar</caption><thead><tr><th>Diameter in mm</th><th>12</th><th>16</th><th>20</th><th>25</th><th>28</th><th>32</th></tr></thead><tbody><tr><td>Area in mm²</td><td>113</td><td>201</td><td>314</td><td>491</td><td>616</td><td>804</td></tr></tbody></table>`],
-["d",`Three bars of 25 mm have 1473 mm². That's more than 1318, so it should be safe.`],
+["d",`Three bars of 25 mm have 1473 mm². That's more than the 1318 mm² we need, so it should be safe.`],
 ["v",`Compare it with the upper limit, 1415 mm². With 1473 mm² the beam would be over-reinforced. Extra steel isn't always safer.`],
 ["d",`Then I'll take three bars of 20 mm and two of 16 mm.`],
-["b",`A_st = number × area of one bar = 3 × 314 + 2 × 201 = 1344 mm²`],
-["d",`This lies between 1318 and 1415. So the drawing was correct. But do five bars fit into a beam of 300 mm?`],
-["v",`Subtract the cover and the stirrup on both sides. Then divide the rest between the four gaps.`],
-["b",`width inside the stirrup = 300 − 2 × 30 − 2 × 8 = 224 mm`],
-["b",`gap = (224 − 3 × 20 − 2 × 16)/4 = 33 mm`],
+["b",`one bar of 20 mm: (π/4) × (20 mm)² = 314 mm²
+one bar of 16 mm: (π/4) × (16 mm)² = 201 mm²`],
+["b",`A_st = 3 × 314 mm² + 2 × 201 mm² = 1344 mm²`],
+["d",`This lies between 1318 mm² and 1415 mm². So the drawing was correct. But do five bars fit into a beam of 300 mm?`],
+["v",`Subtract the cover of 30 mm and the stirrup of 8 mm on both sides. Then take away the bars and divide the rest between the four gaps.`],
+["b",`width inside the stirrup = 300 mm − 2 × 30 mm − 2 × 8 mm = 224 mm`],
+["b",`gap = (224 mm − 3 × 20 mm − 2 × 16 mm)/4 = 33 mm`],
 ["v",`IS 456 cl. 26.3.2 gives two conditions. The gap must be at least the diameter of the thickest bar, here 20 mm. It must also be at least 5 mm more than the largest stone in the concrete, here 20 + 5 = 25 mm. Otherwise the stones get stuck between the bars, and hollow places form below them.`],
 ["g",FIG.barsfit,`The finished section with all its dimensions.`],
 ["v",`So the section is finished. [[barsfit]] shows it with all its sizes. Check there where the 33 mm lie, and that d ends in the middle of the bars.`],
@@ -285,36 +327,43 @@ the smaller one counts, 18 m, and the beam is only 6 m long`],
 ["v",`Yes, one bar exactly above the other, so that the concrete can flow down. But the centre of the steel is then higher, so d is smaller. You have to calculate the steel again with the new d.`],
 ["h",`Will the beam sag too much?`],
 ["v",`This is a separate check, because a beam can be strong enough and still sag too much. It uses the real loads without the factor 1.5, since sagging happens in daily use. IS 456 allows a total sag of span/250. After the walls and the plaster are finished, only span/350 or 20 mm may be added, whichever is less, because plaster cracks easily.`],
-["b",`allowed total sag = 6000/250 = 24 mm`],
-["v",`The sag depends on how strongly the beam curves. The curvature is the strain in the steel divided by its distance from the neutral axis. In daily use the stress in our steel is about 284 N/mm², and the neutral axis lies about 178 mm below the top. (This value comes from the elastic calculation of chapter 8.1.)`],
-["b",`steel strain = f_s/E_s = 284/200000 = 0.00142`],
-["b",`curvature = steel strain/(d − x) = 0.00142/(500 − 178) = 4.4 × 10⁻⁶ per mm`],
+["b",`allowed total sag = span/250 = (6000 mm)/250 = 24 mm`],
+["v",`The sag depends on how strongly the beam curves. The curvature is the strain in the steel divided by its distance from the neutral axis. In daily use the stress in our steel is about 284 N/mm², and the neutral axis lies about 178 mm below the top. (You get this value as in [[8.1#How much could it carry?|chapter 8.1]], with the steel replaced by concrete.)`],
+["b",`steel strain = f_s/E_s = (284 N/mm²)/(200 000 N/mm²) = 0.00142`],
+["b",`curvature = steel strain/(d − x) = 0.00142/(500 mm − 178 mm) = 4.4 × 10⁻⁶ per mm`],
 ["b",`sag = (5/48) × l² × curvature, 5/48 belongs to an even load on two supports
-(5/48) × 6000² × 4.4 × 10⁻⁶ = 16.5 mm`],
-["d",`16.5 is less than 24. But concrete keeps shortening under a load that stays for years. Doesn't the sag grow?`],
+= (5/48) × (6000 mm)² × 4.4 × 10⁻⁶ per mm = 16.5 mm`],
+["d",`16.5 mm is less than 24 mm. But concrete keeps shortening under a load that stays for years. Doesn't the sag grow?`],
 ["v",`Yes, this is creep, and the 24 mm must also cover it. The full calculation is in Annex C of the code. For ordinary beams the code gives a shorter way. The formula above shows that sag divided by span grows with span divided by depth. So it's enough to limit span/depth.`],
 ["t",`<table><caption>Largest span/effective depth for spans up to 10 m (IS 456, cl. 23.2.1)</caption><thead><tr><th>Cantilever</th><th>Simply supported</th><th>Continuous</th></tr></thead><tbody><tr><td>7</td><td>20</td><td>26</td></tr></tbody></table>`],
 ["v",`These values are multiplied by a factor from Fig. 4 of the code. The factor becomes smaller when the stress in the steel is high, because then the steel stretches more.`],
-["b",`stress in daily use fs = 0.58 fy × (steel needed/steel provided) = 0.58 × 500 × 1318/1344 = 284 N/mm²`],
-["b",`percentage of steel = 100 × 1344/(300 × 500) = 0.90 %`],
+["b",`stress in daily use fs = 0.58 fy × (steel needed/steel provided)
+= 0.58 × 500 N/mm² × (1318 mm²)/(1344 mm²) = 284 N/mm²`],
+["b",`percentage of steel = 100 × (1344 mm²)/(300 mm × 500 mm) = 0.90 %`],
 ["v",`For these two values the chart gives about 0.9.`],
-["b",`allowed span/depth = 20 × 0.9 = 18`],
-["b",`our beam: 6000/500 = 12`],
+["b",`allowed span/depth for a beam on two supports = 20 × 0.9 = 18`],
+["b",`our beam: span/depth = (6000 mm)/(500 mm) = 12`],
 ["d",`12 is less than 18. So a beam built like the drawing wouldn't have sagged visibly.`],
 ["v",`For spans above 10 m, multiply the ratio by 10/span as well. For slabs of short span (up to 3.5 m) and light load you may use the total depth, and take 35 on two supports and 40 for continuous ones with Fe250. For Fe415 use 0.8 times that, so 28 and 32.`],
 ["v",`Cracks are checked in the same spirit. They may be 0.3 mm wide where they harm nobody, 0.2 mm in damp places and 0.1 mm in bad surroundings. You get there by the largest gaps between bars that the code allows, without calculating the width.`],
 ["h",`How strong is the beam that was built?`],
 ["v",`It has three bars of 16 mm. Calculate x<sub>u</sub> first and compare it with x<sub>u,max</sub>. You may use the yield stress only if the steel really yields.`],
-["b",`Ast = 3 × 201 = 603 mm²`],
-["b",`xu = 0.87 × 500 × 603/(0.36 × 25 × 300) = 97 mm, less than 228 mm`],
-["b",`Mu = 0.87 × 500 × 603 × (500 − 0.42 × 97) = 120.5 × 10⁶ N·mm = 120.5 kN·m`],
-["d",`It needs 236.25 kN·m and has 120.5. That's about half. Why hasn't the beam collapsed?`],
+["b",`Ast = 3 × 201 mm² = 603 mm²`],
+["b",`xu = 0.87 fy Ast/(0.36 fck b)
+= (0.87 × 500 N/mm² × 603 mm²)/(0.36 × 25 N/mm² × 300 mm) = 97 mm, less than 228 mm`],
+["b",`lever arm = d − 0.42 xu = 500 mm − 0.42 × 97 mm = 459 mm`],
+["b",`Mu = 0.87 fy Ast × lever arm
+= 0.87 × 500 N/mm² × 603 mm² × 459 mm = 120.5 × 10⁶ N·mm = 120.5 kN·m`],
+["d",`It needs 236.25 kN·m and has 120.5 kN·m. That's about half. Why hasn't the beam collapsed?`],
 ["v",`Because these numbers contain the safety factors. To find out what really happens, leave them out. The steel then yields at 500 N/mm², and the concrete carries 0.67 × 0.81 f<sub>ck</sub> = 0.54 f<sub>ck</sub>.`],
-["b",`xu = fy Ast/(0.54 fck b) = 500 × 603/(0.54 × 25 × 300) = 74 mm`],
-["b",`real strength = 500 × 603 × (500 − 0.42 × 74) = 141 × 10⁶ N·mm = 141 kN·m`],
-["b",`moment in the empty hall = w l²/8 = 20 × 6²/8 = 90 kN·m`],
-["b",`moment in the full hall = 35 × 6²/8 = 157.5 kN·m`],
-["d",`So the beam can carry the empty hall. But if the hall were full, the moment would be 157.5, and the beam would fail at 141. It's still standing only because the hall was never completely full.`],
+["b",`xu = fy Ast/(0.54 fck b)
+= (500 N/mm² × 603 mm²)/(0.54 × 25 N/mm² × 300 mm) = 74 mm`],
+["b",`real strength = fy Ast (d − 0.42 xu)
+= 500 N/mm² × 603 mm² × (500 mm − 0.42 × 74 mm) = 141 × 10⁶ N·mm = 141 kN·m`],
+["v",`Now the real loads, without the 1.5. The empty hall has only the dead load of 20 kN/m. The full hall has 20 + 15 = 35 kN/m.`],
+["b",`moment in the empty hall = w l²/8 = (20 kN/m × (6 m)²)/8 = 90 kN·m`],
+["b",`moment in the full hall = w l²/8 = (35 kN/m × (6 m)²)/8 = 157.5 kN·m`],
+["d",`So the beam can carry the empty hall. But if the hall were full, the moment would be 157.5 kN·m, and the beam would fail at 141 kN·m. It's still standing only because the hall was never completely full.`],
 ["v",`Yes. The hall must be closed today, and the beam must be supported with props. After that, steel plates or carbon fibre can be glued to its underside, or the beam can be replaced.`],
 ["p",`a5-beam-cracks`,`Cracks in a beam that was tested in a laboratory. Near the middle they stand upright, as in the market beam. Near the supports they lean over, which is the subject of 8.3.`],
 ["h",`What if there's more steel than the limit?`],
@@ -325,28 +374,36 @@ the smaller one counts, 18 m, and the beam is only 6 m long`],
 ["d",`So I can't use 0.87 f<sub>y</sub> there. What do I write in an exam?`],
 ["v",`If x<sub>u</sub> is larger than x<sub>u,max</sub>, IS 456 tells you to redesign the section. If the question only asks for the strength, use x<sub>u</sub> = x<sub>u,max</sub>, so M<sub>u</sub> = M<sub>u,lim</sub>. Here that's 248.8 kN·m.`],
 ["h",`What if the moment is larger than M<sub>u,lim</sub>?`],
-["d",`Suppose a machine is placed on the floor, and M<sub>u</sub> becomes 350 kN·m. The section can resist 248.8. There's a door below, so the beam can't be made deeper.`],
+["d",`Suppose a machine is placed on the floor, and M<sub>u</sub> becomes 350 kN·m. The section can resist 248.8 kN·m. There's a door below, so the beam can't be made deeper.`],
 ["v",`Then put steel into the compressed part as well. The bars at the top help the concrete to carry the compression. This is called a doubly reinforced beam. You calculate it as the sum of two parts, as in [[doubly]].`],
 ["g",FIG.doubly,`Part 1 is the balanced beam. Part 2 consists only of steel.`],
 ["v",`Part 1 is the balanced beam, with 1415 mm² of steel. It carries 248.8 kN·m. Part 2 carries the rest with two steel forces, one at the top and one at the bottom.`],
-["b",`rest = 350 − 248.8 = 101.2 kN·m`],
+["b",`rest = 350 kN·m − 248.8 kN·m = 101.2 kN·m`],
 ["v",`Now you need the stress in the top bars. Their centre is d′ = 50 mm below the top. The strain there follows from the strain diagram with x<sub>u</sub> = 228 mm.`],
-["b",`strain in the top bars = 0.0035 × (228 − 50)/228 = 0.00273`],
+["b",`strain in the top bars = 0.0035 × (228 mm − 50 mm)/(228 mm) = 0.00273`],
 ["d",`That's less than 0.0042. So the top bars haven't yielded, and I can't use 435 N/mm².`],
-["v",`Right. Read the stress from the steel curve at this strain.`],
+["v",`Right. Read the stress from the steel curve at this strain. It's 412 N/mm².`],
 ["g",FIG.fsc82,`Reading the design stress–strain curve of Fe500. How to read the stress in the top bars from the curve of Fe500.`],
 ["t",`<table><caption>Points of the Fe500 design curve (from IS 456, Fig. 23A)</caption><thead><tr><th>Strain</th><th>0.00174</th><th>0.00195</th><th>0.00226</th><th>0.00277</th><th>0.00312</th><th>0.00417</th></tr></thead><tbody><tr><td>Stress in N/mm²</td><td>347.8</td><td>369.6</td><td>391.3</td><td>413.0</td><td>423.9</td><td>434.8</td></tr></tbody></table>`],
 ["v",`The top bars also fill a space where there would have been concrete with a stress of 11.2 N/mm². This stress must be subtracted, because part 1 has already counted it. The two steel forces are 500 − 50 = 450 mm apart.`],
-["b",`Asc = 101.2 × 10⁶/[(412 − 11.2) × 450] = 561 mm²`],
+["b",`Asc = rest of the moment/[(steel stress − concrete stress) × distance]
+= (101.2 × 10⁶ N·mm)/[(412 − 11.2) N/mm² × 450 mm] = 561 mm²`],
 ["v",`The bottom needs the same force. There the steel yields, so its stress is 435 N/mm².`],
-["b",`extra steel at the bottom = 561 × (412 − 11.2)/435 = 517 mm²`],
-["b",`Ast = 1415 + 517 = 1932 mm²`],
+["b",`force in the top bars = 561 mm² × (412 − 11.2) N/mm² = 224 800 N`],
+["b",`extra steel at the bottom = (224 800 N)/(435 N/mm²) = 517 mm²`],
+["b",`Ast = 1415 mm² + 517 mm² = 1932 mm²`],
 ["d",`So two bars of 20 mm at the top, 628 mm², and four bars of 25 mm at the bottom, 1963 mm². Is this a good solution?`],
 ["v",`It works, but it needs a lot of steel. Part 1 carries 248.8 kN·m with 1415 mm². Part 2 carries only 101.2 kN·m and needs 1078 mm². If there's room, a deeper beam is cheaper. But steel at the top has other advantages. It reduces the sag from creep, and it's needed where the moment can change its direction, as in an earthquake.`],
-["v",`The other way round, when the beam is given and you want its strength: from class, 350 × 600 mm, three bars of 16 mm at the top (d′ = 38), five of 20 mm at the bottom (d = 560), M25 and Fe500. Take the stress in the top steel from the table: d′/d = 0.07 gives 419, between 424 and 412.`],
+["v",`The other way round, when the beam is given and you want its strength: from class, 350 × 600 mm, three bars of 16 mm at the top (d′ = 38 mm), five of 20 mm at the bottom (d = 560 mm), M25 and Fe500. Take the stress in the top steel from the table: d′/d = 38/560 = 0.07 gives 419 N/mm², between 424 and 412 N/mm².`],
 ["t",`<table><caption>Stress f_sc in the top steel, N/mm²</caption><thead><tr><th>d′/d</th><th>0.05</th><th>0.10</th><th>0.15</th><th>0.20</th></tr></thead><tbody><tr><td>Fe250</td><td>217.5</td><td>217.5</td><td>217.5</td><td>217.5</td></tr><tr><td>Fe415</td><td>355</td><td>353</td><td>342</td><td>329</td></tr><tr><td>Fe500</td><td>424</td><td>412</td><td>395</td><td>370</td></tr></tbody></table>`],
-["b",`x_u = [0.87 × 500 × 1571 − (419 − 11.25) × 603]/(0.36 × 25 × 350) = 139 mm, less than 0.46 × 560`],
-["b",`M_u = 0.36 × 25 × 350 × 139 × (560 − 58) + 408 × 603 × (560 − 38) = 348 × 10⁶ N·mm = 348 kN·m`],
+["b",`pull of the bottom steel = 0.87 × 500 N/mm² × 1571 mm² = 683 400 N`],
+["b",`push of the top steel = (419 − 11.25) N/mm² × 603 mm² = 245 900 N`],
+["b",`the concrete pushes the rest: x_u = (683 400 N − 245 900 N)/(0.36 × 25 N/mm² × 350 mm) = 139 mm
+limit: 0.456 × 560 mm = 255 mm, so the steel yields first`],
+["b",`concrete part: 0.36 × 25 N/mm² × 350 mm × 139 mm × (560 mm − 58 mm) = 220 × 10⁶ N·mm
+the push acts 0.42 × 139 mm = 58 mm below the top`],
+["b",`top steel part: 245 900 N × (560 mm − 38 mm) = 128 × 10⁶ N·mm`],
+["b",`M_u = 220 × 10⁶ N·mm + 128 × 10⁶ N·mm = 348 × 10⁶ N·mm = 348 kN·m`],
 ["h",`Does the slab help the beam?`],
 ["d",`The slab and the beam were poured together. When the beam bends, its top is compressed. Then the slab beside it must be compressed too.`],
 ["v",`Yes. The section then has the shape of a T. The slab is called the flange, and the part below it is the web. The wide flange gives much more concrete for the compression.`],
@@ -357,34 +414,43 @@ the smaller one counts, 18 m, and the beam is only 6 m long`],
 ["b",`beam with slab on both sides (T): bf = l0/6 + bw + 6 Df`],
 ["b",`beam at the edge (L): bf = l0/12 + bw + 3 Df`],
 ["v",`Here l<sub>0</sub> is the distance between the points of zero moment. For a beam on two supports, it's the whole span. For a continuous beam, take 0.7 of the span. b<sub>f</sub> may not be larger than the distance between the beams, because no part of the slab can work for two beams at once.`],
-["b",`bf = l0/6 + bw + 6 Df = 6000/6 + 300 + 6 × 120 = 2020 mm, less than 3750 mm`],
+["b",`bf = l0/6 + bw + 6 Df
+= (6000 mm)/6 + 300 mm + 6 × 120 mm = 2020 mm, less than the 3750 mm between the beams`],
 ["v",`If the T stands alone, without neighbours, its flange is narrower than you'd like. With b as the real width of the flange:`],
 ["b",`T alone: b_f = l₀/(l₀/b + 4) + b_w
 L alone: b_f = 0.5 l₀/(l₀/b + 4) + b_w`],
-["b",`b = 1000, l₀ = 6000, b_w = 300: b_f = 6000/(6 + 4) + 300 = 900 mm`],
+["b",`T with b = 1000 mm, l₀ = 6000 mm, b_w = 300 mm: l₀/b = 6
+b_f = (6000 mm)/(6 + 4) + 300 mm = 900 mm`],
 ["v",`The neutral axis can lie in three places, and each has its own formula. [[tcases]] shows them. So first find the axis with this width:`],
-["b",`xu = 0.87 fy Ast/(0.36 fck bf) = 0.87 × 500 × 1344/(0.36 × 25 × 2020) = 32 mm`],
+["b",`xu = 0.87 fy Ast/(0.36 fck bf)
+= (0.87 × 500 N/mm² × 1344 mm²)/(0.36 × 25 N/mm² × 2020 mm) = 32 mm`],
 ["g",FIG.tcases,`Three possible positions of the neutral axis.`],
 ["d",`32 mm is less than the slab thickness of 120 mm. So this is case 1. The compressed part is a rectangle 2020 mm wide, and I can use the usual formula.`],
-["b",`Mu = 0.87 fy Ast (d − 0.42 xu) = 0.87 × 500 × 1344 × (500 − 0.42 × 32) = 284 × 10⁶ N·mm = 284 kN·m`],
+["b",`Mu = 0.87 fy Ast (d − 0.42 xu)
+= 0.87 × 500 N/mm² × 1344 mm² × (500 mm − 0.42 × 32 mm) = 284 × 10⁶ N·mm = 284 kN·m`],
 ["d",`Without the slab it was 239 kN·m. Why is it more, if the steel is the same?`],
-["v",`The force is the same, but the lever arm is longer. In the wide flange the compression needs only a small depth, so C lies closer to the top. The lever arm grows from 409 to 487 mm.`],
+["v",`The force is the same, but the lever arm is longer. In the wide flange the compression needs only a small depth, so C lies closer to the top. The lever arm grows from 409 mm to 487 mm.`],
 ["h",`What if the neutral axis lies below the slab?`],
 ["v",`This happens when the slab is thin or narrow, and there's a lot of steel. Take a beam with b<sub>f</sub> = 800 mm, D<sub>f</sub> = 100 mm, b<sub>w</sub> = 300 mm and d = 550 mm. It has five bars of 25 mm in two rows, 2454 mm².`],
-["b",`T = 0.87 × 500 × 2454 = 1067 × 10³ N`],
-["b",`first assumption, xu inside the slab: xu = 1067000/(0.36 × 25 × 800) = 148 mm`],
+["b",`pull of the steel: T = 0.87 fy Ast = 0.87 × 500 N/mm² × 2454 mm² = 1 067 000 N`],
+["b",`first assumption, xu inside the slab: xu = T/(0.36 fck bf)
+= (1 067 000 N)/(0.36 × 25 N/mm² × 800 mm) = 148 mm`],
 ["d",`148 mm is more than 100 mm. So the assumption was wrong, and this value of x<sub>u</sub> is wrong too.`],
 ["v",`Right. The compressed area is now the web and the two sides of the slab. Calculate two forces. The web has the usual stress block. For the two sides, you have to look at the stress in the slab.`],
 ["v",`The upper 3/7 of x<sub>u</sub>, which is 0.43 x<sub>u</sub>, has the full stress. If the slab isn't thicker than this, the whole slab has the full stress. That's case 3. If the slab is thicker, its lowest part has less stress. That's case 2. Then the code uses a smaller thickness y<sub>f</sub> with the full stress:`],
 ["b",`yf = 0.15 xu + 0.65 Df, but not more than Df`],
 ["v",`Assume case 2, and write C = T with both compressive forces:`],
 ["b",`0.87 fy Ast = 0.36 fck bw xu + 0.446 fck (bf − bw) yf`],
-["b",`1067000 = 2700 xu + 5575 × (0.15 xu + 65)`],
-["d",`The solution is x<sub>u</sub> = 199 mm. Then y<sub>f</sub> = 0.15 × 199 + 65 = 95 mm. Let me check the assumption: 0.43 × 199 is 86 mm, and the slab is 100 mm. So it really is case 2. And the limit is 0.456 × 550 = 251 mm, so the steel yields.`],
+["b",`web: 0.36 × 25 N/mm² × 300 mm = 2700 N for each mm of xu`],
+["b",`slab: 0.446 × 25 N/mm² × (800 mm − 300 mm) = 5575 N for each mm of yf, and yf = 0.15 xu + 0.65 × 100 mm = 0.15 xu + 65 mm`],
+["b",`in N and mm: 1 067 000 = 2700 xu + 5575 × (0.15 xu + 65)`],
+["d",`The solution is x<sub>u</sub> = 199 mm. Then y<sub>f</sub> = 0.15 × 199 + 65 = 95 mm. Let me check the assumption: 0.43 × 199 mm is 86 mm, and the slab is 100 mm. So it really is case 2. And the limit is 0.456 × 550 mm = 251 mm, so the steel yields.`],
 ["v",`Each force has its own lever arm to the steel. The force of the web acts 0.42 x<sub>u</sub> below the top, and the force of the slab acts y<sub>f</sub>/2 below the top.`],
-["b",`web: 2700 × 199.4 × (550 − 0.42 × 199.4) = 251 × 10⁶ N·mm`],
-["b",`slab: 5575 × 94.9 × (550 − 94.9/2) = 266 × 10⁶ N·mm`],
-["b",`Mu = 251 + 266 = 517 kN·m`],
+["b",`web: force = 2700 N/mm × 199.4 mm = 538 400 N, lever arm = 550 mm − 0.42 × 199.4 mm = 466 mm
+moment = 538 400 N × 466 mm = 251 × 10⁶ N·mm`],
+["b",`slab: force = 5575 N/mm × 94.9 mm = 529 100 N, lever arm = 550 mm − (94.9 mm)/2 = 503 mm
+moment = 529 100 N × 503 mm = 266 × 10⁶ N·mm`],
+["b",`Mu = 251 kN·m + 266 kN·m = 517 kN·m`],
 ["d",`A plain beam of 300 × 550 mm could resist at most 301 kN·m. So the slab matters a lot here.`],
 ["h",`What changes when the beam runs over a column?`],
 ["g",FIG.support82,`A beam over three supports. The side in tension changes from the bottom to the top.`],
@@ -394,7 +460,7 @@ L alone: b_f = 0.5 l₀/(l₀/b + 4) + b_w`],
 ["v",`If the spans are nearly equal, Table 12 of IS 456 gives the moments directly. For example, the dead load causes wl²/12 near the middle of the end span and wl²/10 at the first inner support.`],
 ["h",`In which order do I design a beam?`],
 ["t",`<table><caption>The steps, and what to do if a check fails</caption><thead><tr><th>Step</th><th>Calculate</th><th>If the check fails</th></tr></thead><tbody><tr><td>1</td><td>Load per metre, times 1.5</td><td>–</td></tr><tr><td>2</td><td>Effective span and M<sub>u</sub></td><td>–</td></tr><tr><td>3</td><td>Trial size, d = span/12 to span/15</td><td>–</td></tr><tr><td>4</td><td>M<sub>u,lim</sub>, must be at least M<sub>u</sub></td><td>Deeper beam, or steel at the top</td></tr><tr><td>5</td><td>A<sub>st</sub>, between A<sub>st,min</sub> and A<sub>st,lim</sub></td><td>Change the size</td></tr><tr><td>6</td><td>Bars and the gaps between them</td><td>Two rows and a new d</td></tr><tr><td>7</td><td>Span/depth, for the sag</td><td>Deeper beam</td></tr><tr><td>8</td><td>Shear and anchorage (chapter 8.3)</td><td>More stirrups, longer bars</td></tr></tbody></table>`],
-["d",`Now I can answer both questions. The drawing was correct. It gives 239 kN·m, and 236 are needed. The beam that was built has only 45 % of the steel, and half of the strength.`],
+["d",`Now I can answer both questions. The drawing was correct. It gives 239 kN·m, and 236 kN·m are needed. The beam that was built has only 45 % of the steel, and half of the strength.`],
 ["v",`And the beam sagged because its steel had yielded. It was under-reinforced, and that's the reason why the people were warned in time.`]
 ]);
 NAGAR.scene(8,2,{
@@ -414,41 +480,51 @@ NAGAR.lesson(8,3,[
 ["g",FIG.stirrups,`Stirrups far apart and close together. A crack can slip between them if they're too far apart.`],
 ["v",`On the left the stirrups are 450 mm apart. The crack runs from the bottom to the top and meets none of them. On the right they're 300 mm apart, and at least one always stands in its way.`],
 ["h",`How much does the concrete take?`],
-["v",`Take the market beam from the last chapter. It carries 52.5 kN on each metre over 6 m. [[shear83]] shows one half of it.`],
+["v",`Take the market beam from [[8.2#How large is the bending moment?|chapter 8.2]]. It carries 52.5 kN on each metre over 6 m. That's the load with the factor 1.5. [[shear83]] shows one half of it.`],
 ["g",FIG.shear83,`Shear force of the market beam. The code takes the value at the distance d from the support, where the red line stands.`],
 ["v",`At the support the shear is half of the load. Going inward, it falls by 52.5 kN on each metre. At the distance d = 0.5 m that leaves:`],
-["b",`V_u = 52.5 × 6/2 − 52.5 × 0.5 = 157.5 − 26.25 = 131.25 kN`],
-["b",`τv = Vu/(b d) = 131 250/(300 × 500) = 0.875 N/mm²`],
+["b",`shear at the support = (52.5 kN/m × 6 m)/2 = 157.5 kN`],
+["b",`load on the first 0.5 m = 52.5 kN/m × 0.5 m = 26.25 kN`],
+["b",`V_u = 157.5 kN − 26.25 kN = 131.25 kN`],
+["v",`Spread this force over the section, 300 mm wide and 500 mm deep:`],
+["b",`τv = Vu/(b d) = (131 250 N)/(300 mm × 500 mm) = 0.875 N/mm²`],
 ["d",`Why at a distance d, and not right at the support, where it's largest?`],
 ["v",`The crack starts at about that distance. The load that's nearer to the support goes straight down into it.`],
 ["v",`That's only true if the support pushes from below. If the beam hangs on another one, or if a heavy load stands within 2d of the support, take the shear right at the face.`],
 ["d",`And what in the concrete resists it, without stirrups?`],
 ["v",`Three things. The pressed part at the top, which isn't cracked. The stones along the crack, which hook into each other. And the long bars, which act like a dowel. Together they give τ_c.`],
 ["v",`How much the concrete can take depends on the steel at the bottom. The more there is, the tighter it holds the crack closed. Our beam has 1345 mm². Look up the table below for M25, between 0.75 and 1.00 %:`],
-["b",`share of steel = 100 × 1345/(300 × 500) = 0.90 %
-τ_c = 0.57 + (0.64 − 0.57) × (0.90 − 0.75)/(1.00 − 0.75) = 0.61 N/mm²`],
-["b",`left for the stirrups: V_us = (τ_v − τ_c) b d = (0.875 − 0.611) × 300 × 500 = 39 600 N = 39.6 kN`],
+["b",`share of steel = 100 × (1345 mm²)/(300 mm × 500 mm) = 0.90 %`],
+["v",`The table gives 0.57 N/mm² for 0.75 % and 0.64 N/mm² for 1.00 %. 0.90 % lies 0.15 of the 0.25 further, so take 0.6 of the difference:`],
+["b",`τ_c = 0.57 N/mm² + 0.6 × (0.64 − 0.57) N/mm² = 0.61 N/mm²`],
+["b",`left for the stirrups: V_us = (τ_v − τ_c) b d
+= (0.875 − 0.611) N/mm² × 300 mm × 500 mm = 39 600 N = 39.6 kN`],
 ["t",`<table><caption>Shear strength τ_c of the concrete, N/mm² (from Table 19)</caption><thead><tr><th>Steel 100 A_st/(b d)</th><th>M20</th><th>M25</th><th>M30</th></tr></thead><tbody><tr><td>up to 0.15</td><td>0.28</td><td>0.29</td><td>0.29</td></tr><tr><td>0.25</td><td>0.36</td><td>0.36</td><td>0.37</td></tr><tr><td>0.50</td><td>0.48</td><td>0.49</td><td>0.50</td></tr><tr><td>0.75</td><td>0.56</td><td>0.57</td><td>0.59</td></tr><tr><td>1.00</td><td>0.62</td><td>0.64</td><td>0.66</td></tr><tr><td>1.25</td><td>0.67</td><td>0.70</td><td>0.71</td></tr><tr><td>1.50</td><td>0.72</td><td>0.74</td><td>0.76</td></tr></tbody></table>`],
 ["t",`<table><caption>What to do</caption><thead><tr><th>Shear stress</th><th>Stirrups</th></tr></thead><tbody><tr><td>below 0.5 τ_c</td><td>none needed in unimportant parts, slabs, footings</td></tr><tr><td>0.5 τ_c to τ_c</td><td>the least amount</td></tr><tr><td>τ_c to τ_c,max</td><td>calculate them</td></tr><tr><td>above τ_c,max</td><td>none can help, make the beam bigger</td></tr></tbody></table>`],
-["b",`least amount: A_sv/(b s_v) = 0.4/(0.87 f_y)`],
+["b",`least amount that the code asks for: A_sv/(b s_v) = 0.4/(0.87 f_y), the 0.4 is in N/mm²`],
 ["h",`How far apart should the stirrups be?`],
-["v",`Each crack is crossed by several stirrups. If they're closer, more of them help. With 8 mm bars in two legs, 100.5 mm²:`],
-["b",`sv = 0.87 fy Asv d/Vus = 0.87 × 415 × 100.5 × 500/39 600 = 459 mm`],
-["d",`459? That's what the cinema has! Was that right, then?`],
+["v",`Each crack is crossed by several stirrups. If they're closer, more of them help. Take 8 mm bars. A stirrup has two legs, and each leg has 50.3 mm², so A_sv = 100.5 mm²:`],
+["b",`sv = 0.87 fy Asv d/Vus
+= (0.87 × 415 N/mm² × 100.5 mm² × 500 mm)/(39 600 N) = 459 mm`],
+["d",`459 mm? That's nearly what the cinema has! Was that right, then?`],
 ["v",`Wait. If the stirrups are more than 0.75d apart, a crack can pass between two of them without touching either. So the code sets limits: no more than 0.75d, and never more than 300 mm. And there's a least amount of steel.`],
-["b",`0.75 d = 0.75 × 500 = 375 mm at most
-least steel: s_v = 0.87 f_y A_sv/(0.4 b) = 0.87 × 415 × 100.5/(0.4 × 300) = 302 mm at most
+["b",`0.75 d = 0.75 × 500 mm = 375 mm at most
+least steel: s_v = 0.87 f_y A_sv/(0.4 b) = (0.87 × 415 N/mm² × 100.5 mm²)/(0.4 N/mm² × 300 mm) = 302 mm at most
 the code: 300 mm at most
 take the smallest: 300 mm`],
-["d",`So the calculation gave 459, but the limits say 300. If someone stops after the calculation, they get a cinema.`],
-["v",`Do a whole one, from class: 300 × 650 mm, d = 600, a span of 6.5 m, 35 kN/m of imposed load, four bars of 25 mm, M20. Stirrups of 8 mm, Fe415.`],
-["b",`V_u = 1.5 × (load + own weight) × span/2 = 1.5 × (35 + 0.3 × 0.65 × 25) × 6.5/2 = 194.4 kN, τ_v = V_u/(b d) = 194 400/(300 × 600) = 1.08 N/mm²`],
-["b",`steel 1963/180 000 = 1.09 %, so τ_c = 0.638
-largest allowed 2.8, fine`],
-["b",`V_us = V_u − τ_c b d = 194.4 − 0.638 × 180 = 79.5 kN`],
-["b",`s_v = 0.87 f_y A_sv d/V_us = 0.87 × 415 × 100.5 × 600/79 500 = 274 mm
+["d",`So the calculation gave 459 mm, but the limits say 300 mm. If someone stops after the calculation, they get a cinema.`],
+["v",`Do a whole one, from class: 300 × 650 mm, d = 600 mm, a span of 6.5 m, 35 kN/m of imposed load, four bars of 25 mm, M20. Stirrups of 8 mm, Fe415.`],
+["b",`own weight = 0.3 m × 0.65 m × 25 kN/m³ = 4.9 kN/m`],
+["b",`V_u = 1.5 × (load + own weight) × span/2
+= 1.5 × (35 kN/m + 4.9 kN/m) × (6.5 m)/2 = 194.4 kN`],
+["b",`τ_v = V_u/(b d) = (194 400 N)/(300 mm × 600 mm) = 1.08 N/mm²`],
+["b",`share of steel = 100 × (1963 mm²)/(300 mm × 600 mm) = 1.09 %, and the table for M20 gives τ_c = 0.638 N/mm²
+the largest allowed τ_v is 2.8 N/mm², so 1.08 N/mm² is fine`],
+["b",`the concrete carries τ_c b d = 0.638 N/mm² × 300 mm × 600 mm = 114 900 N = 114.9 kN`],
+["b",`V_us = V_u − τ_c b d = 194.4 kN − 114.9 kN = 79.5 kN`],
+["b",`s_v = 0.87 f_y A_sv d/V_us = (0.87 × 415 N/mm² × 100.5 mm² × 600 mm)/(79 500 N) = 274 mm
 least steel: 302 mm at most
-0.75 d = 0.75 × 600 = 450 mm at most
+0.75 d = 0.75 × 600 mm = 450 mm at most
 the code: 300 mm at most
 take the smallest: 274 mm`],
 ["v",`So 270 mm near the supports. From about 1.3 m inward the concrete could carry it alone, and there you go to 300.`],
@@ -472,12 +548,13 @@ one group of bent bars: V_us = 0.87 f_y A_sv sin α`],
 ["v",`By its ribs. Each millimetre of its surface can pass on a certain force. If the bar is too short, it's pulled out like a nail. Open the second part of [[stitches]] and make the bar shorter and shorter, until it slips.`],
 ["v",`The length it needs is called the development length. The force in the bar is its area times the stress. The grip is its surface times the bond stress τ_bd. Set both equal, and the length follows:`],
 ["b",`(π φ²/4) × 0.87 f_y = π φ L_d × τ_bd
-L_d = φ × 0.87 f_y/(4 τ_bd) = 20 × 435/(4 × 2.24) = 971 mm`],
+L_d = φ × 0.87 f_y/(4 τ_bd)`],
+["b",`a bar of 20 mm, Fe500, in M25: L_d = (20 mm × 435 N/mm²)/(4 × 2.24 N/mm²) = 971 mm`],
 ["d",`Almost a metre, for one bar of 20 mm! So where two bars overlap, they have to lie side by side for a metre?`],
 ["v",`Yes, at least. And don't put all the overlaps in one place, and not where the moment is largest. In a short support, bend the bar up or make a hook.`],
 ["v",`Three things hold a bar: the cement sticks to it, its rough skin rubs, and its ribs hook into the concrete. The last one is the strongest.`],
 ["t",`<table><caption>Bond stress τ_bd for smooth bars in tension</caption><thead><tr><th>Grade</th><th>M20</th><th>M25</th><th>M30</th><th>M35</th><th>M40 and above</th></tr></thead><tbody><tr><td>N/mm²</td><td>1.2</td><td>1.4</td><td>1.5</td><td>1.7</td><td>1.9</td></tr></tbody></table>`],
-["v",`For ribbed bars take 1.6 times as much, and for pressed bars another 1.25 times. So a pressed, ribbed bar has just twice the value. That's where the 2.24 came from: 1.4 × 1.6.`],
+["v",`For ribbed bars take 1.6 times as much, and for pressed bars another 1.25 times. So a pressed, ribbed bar has just twice the value. That's where the 2.24 N/mm² came from: 1.4 N/mm² × 1.6.`],
 ["t",`<table><caption>Development length</caption><thead><tr><th>Bar</th><th>L_d</th></tr></thead><tbody><tr><td>Smooth, pulled</td><td>φ σ_s/(4 τ_bd)</td></tr><tr><td>Smooth, pressed</td><td>φ σ_s/(5 τ_bd)</td></tr><tr><td>Ribbed, pulled</td><td>φ σ_s/(6.4 τ_bd)</td></tr><tr><td>Ribbed, pressed</td><td>φ σ_s/(8 τ_bd)</td></tr></tbody></table>`],
 ["d",`If there's no room for so much length, what else can I do?`],
 ["v",`Use more thin bars in place of a few thick ones. For the same area, thin bars have more surface. A stronger concrete helps too. And a bend of 90° counts for 8 φ, a U-hook for 16 φ.`],
@@ -486,19 +563,21 @@ L_d = φ × 0.87 f_y/(4 τ_bd) = 20 × 435/(4 × 2.24) = 971 mm`],
 ["v",`At the support the moment is zero, but the shear is large. So the force in the bar changes quickly there. The code asks:`],
 ["b",`L_d ≤ 1.3 M₁/V + L₀`],
 ["v",`M₁ is the moment that the bars at the support can take, and L₀ the length beyond the middle of the support. The 1.3 is allowed because the support presses the bar. Without this pressure it's 1.`],
-["v",`From class: 300 mm wide, d = 500, three bars of 12 mm, V = 120 kN. The class checked it with L_d for 20 mm bars, 940 mm.`],
-["b",`M₁ = 58.3 kN·m, 1.3 M₁/V = 1.3 × 58.3 × 10⁶/120 000 = 632 mm, so L₀ must be at least 940 − 632 = 308 mm`],
+["v",`From class: 300 mm wide, d = 500 mm, three bars of 12 mm, V = 120 kN. They can take M₁ = 58.3 kN·m. The class checked it with L_d for 20 mm bars, 940 mm.`],
+["b",`1.3 M₁/V = (1.3 × 58.3 × 10⁶ N·mm)/(120 000 N) = 632 mm`],
+["b",`L₀ must be at least 940 mm − 632 mm = 308 mm`],
 ["v",`But the bars at the support are only 12 mm thick. With the 47 φ that belong to M20 and Fe415, they need less:`],
-["b",`L_d = 47 × 12 = 564 mm, less than 632, so they're held without any extra length`],
+["b",`L_d = 47 × 12 mm = 564 mm, less than 632 mm, so they're held without any extra length`],
 ["h",`And if a beam is twisted?`],
 ["d",`The cinema has a canopy that hangs only on one side of a beam. It must be twisting it.`],
 ["v",`It is. The code makes it simple for you. Turn the twist into some extra shear and some extra moment, and design for those. The numbers 1.6 and 1.7 in the next two formulas aren't derived. They were chosen so that the result fits tests of twisted beams.`],
 ["b",`V_e = V_u + 1.6 T_u/b (IS 456, cl. 41.3.1), here V_u = 60 kN, T_u = 15 kN·m, b = 0.25 m
-60 + 1.6 × 15/0.25 = 156 kN`],
+V_e = 60 kN + 1.6 × (15 kN·m)/(0.25 m) = 156 kN`],
 ["v",`And the stirrups must be closed all around, because twisting makes cracks on all four sides, as in [[twist83]]. An open stirrup is useless there.`],
 ["g",FIG.twist83,`A twisted beam. Left its closed stirrup with the distances b₁ and d₁, right the cracks that wind around it.`],
 ["v",`The extra moment is this, and you add it to M_u:`],
-["b",`M_t = T_u (1 + D/b)/1.7 = 15 × (1 + 0.5/0.25)/1.7 = 26.5 kN·m`],
+["b",`M_t = T_u (1 + D/b)/1.7, with D = 0.5 m and D/b = 2
+= (15 kN·m × (1 + 2))/1.7 = 26.5 kN·m`],
 ["b",`M_e = M_u + M_t
 if M_t is larger than M_u, put steel for M_t − M_u on the other side as well`],
 ["v",`And the closed stirrups. b₁ and d₁ are the distances between the corner bars, as on the left of [[twist83]]:`],
@@ -528,23 +607,27 @@ NAGAR.lesson(8,4,[
 ["h",`How do I design a simple slab?`],
 ["d",`A slab is wide and has no clear width. What do I put in for b?`],
 ["v",`Cut out a strip 1 m wide and treat it as a beam. Here is a verandah of 3.6 m with a slab of 160 mm.`],
-["b",`own weight: 0.16 × 25 = 4 kN/m²
-floor: 1 kN/m²
+["b",`own weight: 0.16 m × 25 kN/m³ = 4 kN/m²
+floor finish: 1 kN/m²
 people: 3 kN/m²
-together 4 + 1 + 3 = 8 kN/m²
-with the factor 1.5: 1.5 × 8 = 12 kN/m²`],
-["b",`M_u = w_u l²/8 = 12 × 3.6²/8 = 19.4 kN·m for each metre
-A_st = 0.5 (f_ck/f_y) [1 − √(1 − 4.6 M_u/(f_ck b d²))] b d, with d = 135 mm and Fe415
-A_st = 427 mm²`],
-["v",`A 10 mm bar has 78.5 mm². So one every 170 mm gives 78.5 × 1000/170 = 462 mm². [[slab84]] shows how the bars lie.`],
+together: 4 + 1 + 3 = 8 kN/m²
+with the factor 1.5: w_u = 1.5 × 8 kN/m² = 12 kN/m²`],
+["v",`The strip is 1 m wide, so each metre of its length carries 12 kN.`],
+["b",`M_u = w_u l²/8 = (12 kN/m × (3.6 m)²)/8 = 19.4 kN·m for each metre of width`],
+["v",`Put this into the formula for the steel from [[8.2#How much steel does it need?|chapter 8.2]], with M20 concrete, Fe415 steel, b = 1000 mm and d = 135 mm.`],
+["b",`4.6 M_u/(f_ck b d²) = (4.6 × 19.4 × 10⁶ N·mm)/(20 N/mm² × 1000 mm × (135 mm)²) = 0.245`],
+["b",`A_st = 0.5 (f_ck/f_y) [1 − √(1 − 4.6 M_u/(f_ck b d²))] b d
+= 0.5 × (20/415) × [1 − √(1 − 0.245)] × 1000 mm × 135 mm = 427 mm² for each metre`],
+["v",`A 10 mm bar has 78.5 mm². If one lies every 170 mm, 1000/170 = 5.9 bars lie in each metre. Together they have 5.9 × 78.5 = 462 mm². [[slab84]] shows how the bars lie.`],
 ["g",FIG.slab84,`The verandah slab cut through. The main bars run along the span at the bottom, the thinner ones lie across them.`],
 ["d",`And across them there are thinner bars. What are those for, if the slab only spans one way?`],
 ["v",`They spread a load that stands on one spot. And they hold the concrete together when it shrinks or gets hot. At least 0.12 % of the section. Here 8 mm bars every 250 mm.`],
 ["h",`How thick should a slab be?`],
 ["d",`The steel came out quite small. Could I make the slab thinner?`],
-["v",`Then it would sag. For slabs, the sag decides, nearly always. The span divided by the depth is 3600/135 = 26.7. The code allows 20, times a factor. It's large if the slab has little steel and if the stress in the steel is low, because then it cracks less. First the stress in the steel under the everyday load:`],
-["b",`f_s = 0.58 f_y × (steel needed/steel provided) = 0.58 × 415 × 427/462 = 222 N/mm²
-share of steel: 100 × 462/(1000 × 135) = 0.34 %`],
+["v",`Then it would sag. For slabs, the sag decides, nearly always. The span is 3600 mm and the depth 135 mm, so the span is 26.7 times the depth. The code allows 20, times a factor. It's large if the slab has little steel and if the stress in the steel is low, because then it cracks less. First the stress in the steel under the everyday load:`],
+["b",`f_s = 0.58 f_y × (steel needed/steel provided)
+= 0.58 × 415 N/mm² × (427 mm²)/(462 mm²) = 222 N/mm²`],
+["b",`share of steel = 100 × (462 mm²)/(1000 mm × 135 mm) = 0.34 %`],
 ["v",`With these two numbers you go into [[mf84]]. Go up from 0.34 to the red curve and then to the left. There you read about 1.5.`],
 ["g",FIG.mf84,`Graph of the factor for the span/depth ratio. It depends on the share of steel and on the stress in it. The curves follow the formula of SP 24 for Fig. 4 of IS 456.`],
 ["b",`allowed l/d = 20 × factor for the steel stress (IS 456, cl. 23.2.1) = 20 × 1.5 = 30, more than 26.7, so the slab is thick enough`],
@@ -552,9 +635,11 @@ share of steel: 100 × 462/(1000 × 135) = 0.34 %`],
 ["t",`<table><caption>Rules for bars in a slab</caption><thead><tr><th>Rule</th><th>Main bars</th><th>Bars across</th></tr></thead><tbody><tr><td>Thickest bar</td><td>slab thickness/8</td><td>the same</td></tr><tr><td>Largest distance</td><td>3 d or 300 mm</td><td>5 d or 450 mm</td></tr><tr><td>Least steel, Fe415 and Fe500</td><td>0.12 % of b D</td><td>0.12 % of b D</td></tr><tr><td>Least steel, Fe250</td><td>0.15 %</td><td>0.15 %</td></tr></tbody></table>`],
 ["v",`Shear is rarely a problem in a slab, and there are no stirrups. A thin slab is even a bit better than a beam. Multiply τ_c by 1.3 if it's 150 mm or thinner, falling to 1.0 at 300 mm.`],
 ["d",`Let me check it for our verandah, as I did for the market beam.`],
-["b",`V_u at d from the wall = w_u (l/2 − d) = 12 × (1.8 − 0.135) = 20 kN
-τ_v = V_u/(b d) = 20 000/(1000 × 135) = 0.15 N/mm²
-steel 462/(1000 × 135) = 0.34 %, so τ_c = 0.40, × 1.28 for a slab of 160 mm = 0.51 N/mm², far more than 0.15`],
+["b",`V_u at d from the wall = w_u (l/2 − d)
+= 12 kN/m × (1.8 m − 0.135 m) = 20 kN`],
+["b",`τ_v = V_u/(b d) = (20 000 N)/(1000 mm × 135 mm) = 0.15 N/mm²`],
+["b",`for 0.34 % of steel the table in 8.3 gives τ_c = 0.40 N/mm²
+the slab is 160 mm thick, so times 1.28: 1.28 × 0.40 N/mm² = 0.51 N/mm², far more than 0.15 N/mm²`],
 ["v",`So no stirrups. That's how it nearly always ends in a slab.`],
 ["v",`If the slab runs over several beams, use the ready moments of Table 12:`],
 ["t",`<table><caption>Moments of a continuous slab or beam, as a share of w l²</caption><thead><tr><th>Load</th><th>Middle of the end span</th><th>Middle of an inner span</th><th>Over the first inner support</th><th>Over the others</th></tr></thead><tbody><tr><td>Dead</td><td>+1/12</td><td>+1/16</td><td>−1/10</td><td>−1/12</td></tr><tr><td>Imposed</td><td>+1/10</td><td>+1/12</td><td>−1/9</td><td>−1/9</td></tr></tbody></table>`],
@@ -563,9 +648,10 @@ steel 462/(1000 × 135) = 0.34 %, so τ_c = 0.40, × 1.28 for a slab of 160 mm =
 ["v",`Both ways. Think of two strips that cross in the middle, as in [[twoway]]. Both sag by the same amount there, because they're one slab. The short strip is stiffer, so it takes more.`],
 ["g",FIG.twoway,`Two strips crossing in a room of 4 m by 5 m. The short one carries more of the load.`],
 ["v",`The short strip is 4 m long, the long one 5 m. For an even load w on a strip, the sag is 5 w l⁴/(384 E I). Set the two sags equal, and the loads must share like the fourth powers of the lengths:`],
-["b",`share of the short way = ly⁴/(lx⁴ + ly⁴) = 5⁴/(4⁴ + 5⁴) = 0.71`],
+["b",`share of the short way = ly⁴/(lx⁴ + ly⁴)
+= (5 m)⁴/((4 m)⁴ + (5 m)⁴) = 625/(256 + 625) = 0.71, so 71 %`],
 ["d",`And if the room is 4 m by 10 m?`],
-["b",`l_y⁴/(l_x⁴ + l_y⁴) = 10⁴/(4⁴ + 10⁴) = 0.975`],
+["b",`l_y⁴/(l_x⁴ + l_y⁴) = (10 m)⁴/((4 m)⁴ + (10 m)⁴) = 0.975, so 97.5 %`],
 ["d",`Then nearly everything goes the short way. So that's why a slab counts as one-way when it's more than twice as long as it's wide!`],
 ["v",`Open the second part of [[slabways]] and make the room longer. Watch the share of the short way grow.`],
 ["s",`slabways`,`Two balconies, and a slab on four walls. First part: the balconies with the steel at the bottom and at the top. Second part: a room of any length.`],
@@ -574,9 +660,13 @@ steel 462/(1000 × 135) = 0.34 %, so τ_c = 0.40, × 1.28 for a slab of 160 mm =
 ["b",`α_x = r⁴/[8 (1 + r⁴)]
 α_y = r²/[8 (1 + r⁴)]
 M = α w l_x²`],
-["v",`From class: 4.73 m × 7.73 m, w = 17.8 kN/m² with the factor 1.5. r is 1.634.`],
-["b",`α_x = 0.110, M_x = 0.110 × 17.8 × 4.73² = 43.7 kN·m
-α_y = 0.041, M_y = 0.041 × 17.8 × 4.73² = 16.4 kN·m`],
+["v",`From class: 4.73 m × 7.73 m, w = 17.8 kN/m² with the factor 1.5. r is 7.73/4.73 = 1.634.`],
+["b",`r² = 2.67 and r⁴ = 7.13
+α_x = 7.13/[8 × (1 + 7.13)] = 0.110
+α_y = 2.67/[8 × (1 + 7.13)] = 0.041`],
+["b",`w l_x² = 17.8 kN/m² × (4.73 m)² = 398 kN
+M_x = 0.110 × 398 kN = 43.7 kN·m on each metre
+M_y = 0.041 × 398 kN = 16.4 kN·m on each metre`],
 ["d",`So the short way gets the stronger steel. And which bars lie lower?`],
 ["v",`The short ones, because they need the larger depth. The others lie on top of them, so their d is one bar smaller.`],
 ["h",`How does a slab really break?`],
@@ -584,10 +674,11 @@ M = α w l_x²`],
 ["v",`Load a slab until all the steel along some lines has yielded. Along these lines it folds, like stiff cardboard. The parts between stay flat and turn about their supports. [[yield84]] shows three such patterns. K. W. Johansen worked this out, and A. Ingerslev before him.`],
 ["g",FIG.yield84,`Yield line patterns. Yield lines for slabs that rest on all sides, on three sides, and on two.`],
 ["v",`On the left, the slab rests on all four sides and folds into four parts. In the middle, one side is free, and the lines run to it. On the right it rests on two sides only and folds along one line, like a beam that breaks in the middle.`],
-["v",`Take a square of side L, resting on four sides. It breaks into four triangles. Each carries wL²/4, with its centre L/6 from the wall. The steel along the slanted lines gives a moment m on each metre, and it acts on the full length L:`],
+["v",`Take a square of side L, resting on four sides. It breaks into four triangles. Each carries a quarter of the load, wL²/4, with its centre L/6 from the wall. The steel along the slanted lines gives a moment m on each metre, and it acts on the full length L:`],
 ["b",`m L = (w L²/4) × (L/6), so m = w L²/24`],
-["b",`4 m × 4 m with 1.5 × 12 = 18 kN/m²: m = 18 × 16/24 = 12 kN·m on each metre
-push on the wall 18 × 4/4 = 18 kN on each metre`],
+["b",`4 m × 4 m with w = 1.5 × 12 kN/m² = 18 kN/m²
+m = (18 kN/m² × (4 m)²)/24 = 12 kN·m on each metre`],
+["b",`each wall carries a quarter of the load: (18 kN/m² × 4 m × 4 m)/4 = 72 kN, and on each metre of wall (72 kN)/(4 m) = 18 kN`],
 ["d",`A strip that spans only one way would need wL²/8. That's three times as much!`],
 ["v",`Yes, that's what four walls are worth. If the edges are also held and have the same steel at the top, it's wL²/48. For a round slab of radius R it's wR²/6.`],
 ["t",`<table><caption>How to draw yield lines</caption><thead><tr><th>Rule</th></tr></thead><tbody><tr><td>They're straight and end at an edge or at another line</td></tr><tr><td>They pass through the point where the axes of the two neighbouring parts meet; a supported edge is such an axis</td></tr><tr><td>A single heavy load draws lines out from itself</td></tr><tr><td>The slab must have so little steel that it yields and doesn't crush</td></tr></tbody></table>`],
@@ -599,11 +690,13 @@ push on the wall 18 × 4/4 = 18 kN on each metre`],
 ["v",`That's a flat slab. It carries in strips, as you see in [[flat84]]. The strips over the columns do most of the work.`],
 ["g",FIG.flat84,`One panel of a flat slab from above. The yellow strips run over the columns.`],
 ["v",`Take a panel of 6 m × 6 m between columns 0.5 m wide, with 15 kN/m² including the factor 1.5. One direction must carry the whole load, as if the panel were a wide beam. The clear span is l_n = 6 − 0.5 = 5.5 m:`],
-["b",`W = w_u × width × l_n = 15 × 6 × 5.5 = 495 kN
-M₀ = W l_n/8 = 495 × 5.5/8 = 340 kN·m`],
+["b",`W = w_u × width × l_n = 15 kN/m² × 6 m × 5.5 m = 495 kN
+M₀ = W l_n/8 = (495 kN × 5.5 m)/8 = 340 kN·m`],
 ["v",`That's w l²/8 again, only written with the whole load W. The code shares it out: 65 % over the columns, where the top is pulled, and 35 % in the middle. Of these, the column strips get 75 % and 60 %.`],
-["b",`over the columns: 0.65 × 340 = 221, of which 0.75 × 221 = 166 kN·m go to the column strip
-in the middle: 0.35 × 340 = 119, of which 0.60 × 119 = 71 kN·m go to the column strip`],
+["b",`over the columns: 0.65 × 340 kN·m = 221 kN·m
+of that to the column strip: 0.75 × 221 kN·m = 166 kN·m`],
+["b",`in the middle: 0.35 × 340 kN·m = 119 kN·m
+of that to the column strip: 0.60 × 119 kN·m = 71 kN·m`],
 ["d",`And the same again in the other direction?`],
 ["v",`Yes, with the full load again. Without beams, each direction must bring everything to the columns. It works, but the columns want to punch through it, like a pencil through paper. So you make it thicker around the columns or put in special steel. And in an earthquake such a building is soft. It needs walls to help it.`],
 ["v",`Such a slab is at least 125 mm thick. The thicker part around the column is called a drop, and the wide top of the column a capital. Check the punching at d/2 around the column, as in [[footpunch]] in chapter 8.6.`],
@@ -614,24 +707,26 @@ in the middle: 0.35 × 340 = 119, of which 0.60 × 119 = 71 kN·m go to the colu
 ["g",FIG.stair84,`The parts of a stair.`],
 ["v",`Then the steps. They must fit a person's stride, so the usual rules are:`],
 ["b",`tread + 2 × riser = about 600 mm
-for houses, riser 150 to 180 and tread 250 to 300
-public buildings: riser 120 to 150, tread 300`],
-["v",`Make it 1 m wide in a house and 2 m in a public building, with 3 to 12 steps in one flight. My class wrote tread + 2 × riser = 500, but 300 + 2 × 150 is already 600, and most books say 550 to 700.`],
+houses: riser 150 to 180 mm, tread 250 to 300 mm
+public buildings: riser 120 to 150 mm, tread 300 mm`],
+["v",`Make it 1 m wide in a house and 2 m in a public building, with 3 to 12 steps in one flight. My class wrote tread + 2 × riser = 500 mm, but 300 + 2 × 150 is already 600 mm, and most books say 550 to 700 mm.`],
 ["t",`<table><caption>Words for stairs</caption><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>Flight</td><td>steps between two landings, without a break</td></tr><tr><td>Landing</td><td>flat place to rest and turn</td></tr><tr><td>Going</td><td>length of the flight on the plan</td></tr><tr><td>Nosing</td><td>edge of a step that sticks out</td></tr><tr><td>Soffit</td><td>underside</td></tr><tr><td>Waist slab</td><td>the slanted slab below the steps</td></tr><tr><td>Stringer</td><td>slanted beam that carries the steps</td></tr><tr><td>Baluster, newel</td><td>posts of the handrail, the one at its end</td></tr><tr><td>Headroom</td><td>free height above the steps, at least 2.1 m</td></tr></tbody></table>`],
 ["t",`<table><caption>Shapes</caption><thead><tr><th>Stair</th><th>Where</th></tr></thead><tbody><tr><td>Straight</td><td>little width, enough length</td></tr><tr><td>Quarter turn</td><td>at a corner</td></tr><tr><td>Dog-legged</td><td>two flights side by side, houses</td></tr><tr><td>Open well</td><td>the same with a gap, public buildings and lifts</td></tr><tr><td>Bifurcated</td><td>one wide flight that splits in two, halls and footbridges</td></tr><tr><td>Spiral</td><td>around a post, emergency and factories</td></tr><tr><td>Helical</td><td>curved without a post, for its looks</td></tr></tbody></table>`],
 ["v",`The slab can span two ways. Across, from wall to wall or out of one wall: then every step is a little beam. Or along the flight: then it's a one-way slab. If the landings span across, count only half of each landing, but no more than 1 m.`],
-["v",`From class: steps of 300 and 150 mm, waist 150 mm, going 1.25 m, landings of 0.5 and 0.4 m, 3 kN/m² of people, 0.5 of finish. For one step, 1 m wide:`],
-["b",`span = 1.25 + 0.25 + 0.20 = 1.70 m`],
-["b",`waist: 25 × 0.15 × √(0.3² + 0.15²) = 1.26
-steps: 22 × ½ × 0.15 × 0.3 = 0.50
-finish: 0.15
-people: 0.90
-together: 1.26 + 0.50 + 0.15 + 0.90 = 2.81 kN`],
-["b",`w_u = 1.5 × 2.81/0.3 = 14 kN/m²
-M_u = 14 × 1.7²/8 = 5.06 kN·m`],
+["v",`From class: steps of 300 and 150 mm, waist 150 mm, going 1.25 m, landings of 0.5 and 0.4 m, 3 kN/m² of people, 0.5 kN/m² of finish. Half of each landing counts to the span. Then add up what lies on one step, 0.3 m long and 1 m wide:`],
+["b",`span = 1.25 m + (0.5 m)/2 + (0.4 m)/2 = 1.70 m`],
+["b",`slanted length under one step = √((0.3 m)² + (0.15 m)²) = 0.335 m
+waist: 25 kN/m³ × 0.15 m × 0.335 m × 1 m = 1.26 kN`],
+["b",`the step itself is a triangle: 22 kN/m³ × ½ × 0.15 m × 0.3 m × 1 m = 0.50 kN`],
+["b",`finish: 0.5 kN/m² × 0.3 m × 1 m = 0.15 kN
+people: 3 kN/m² × 0.3 m × 1 m = 0.90 kN`],
+["b",`together: 1.26 + 0.50 + 0.15 + 0.90 = 2.81 kN on 0.3 m of the plan`],
+["b",`w_u = 1.5 × (2.81 kN)/(0.3 m) = 14 kN on each metre
+M_u = (14 kN/m × (1.70 m)²)/8 = 5.06 kN·m`],
 ["v",`With M20, Fe415 and d = 125 mm:`],
-["b",`A_st = 0.5 × (20/415) × [1 − √(1 − 4.6 × 5.06 × 10⁶/(20 × 1000 × 125²))] × 1000 × 125 = 114 mm²
-least steel: 0.12 % × 1000 × 150 = 180 mm²`],
+["b",`4.6 M_u/(f_ck b d²) = (4.6 × 5.06 × 10⁶ N·mm)/(20 N/mm² × 1000 mm × (125 mm)²) = 0.0745`],
+["b",`A_st = 0.5 × (20/415) × [1 − √(1 − 0.0745)] × 1000 mm × 125 mm = 114 mm²`],
+["b",`least steel: 0.12 % of the section = 0.0012 × 1000 mm × 150 mm = 180 mm²`],
 ["v",`So the least steel decides. So 10 mm bars every 300 mm. Where people crowd, count 5 kN/m².`]
 ]);
 NAGAR.scene(8,4,{
@@ -669,75 +764,84 @@ the smallest is 256 mm, rounded down: 250 mm`],
 ["v",`Take the new hall: 400 × 400 mm, 3.2 m high, with 8 bars of 20 mm. First ask whether it's short or slender.`],
 ["v",`Slenderness compares the effective length l_e with the least width D. Effective length is the part that bends like a column with two ends that can turn. Here I take both ends as able to turn, so all of the 3.2 m counts: l_e = 1.00 × 3200 mm. For other ends the factor stands in the second table below.`],
 ["b",`slenderness = l_e/D (both in mm, short if it's less than 12, IS 456 cl. 25.1.2)`],
-["b",`3200/400 = 8, less than 12 → short`],
+["b",`slenderness = (3200 mm)/(400 mm) = 8, less than 12 → short`],
 ["v",`A slender column bends sideways, and then the load makes an extra moment. A short one doesn't do that in any amount that matters.`],
 ["t",`<table><caption>Names by slenderness (effective length/least width)</caption><thead><tr><th>Up to 3</th><th>3 to 12</th><th>Above 12</th></tr></thead><tbody><tr><td>pedestal, no steel needed for strength</td><td>short column, is crushed</td><td>slender column, bends out and is crushed. Never above 60</td></tr></tbody></table>`],
 ["t",`<table><caption>Effective length, as a share of the free length</caption><thead><tr><th>Ends</th><th>Theory</th><th>Code</th></tr></thead><tbody><tr><td>both held and fixed</td><td>0.50</td><td>0.65</td></tr><tr><td>one fixed, one can turn</td><td>0.70</td><td>0.80</td></tr><tr><td>both can turn</td><td>1.00</td><td>1.00</td></tr><tr><td>one fixed, the other can move sideways but not turn</td><td>1.00</td><td>1.20</td></tr><tr><td>one fixed, the other free</td><td>2.00</td><td>2.00</td></tr></tbody></table>`],
 ["v",`For a slender column, add the moment that comes from its own bending out:`],
 ["b",`M_add = P_u D (l_e/D)²/2000`],
 ["v",`For example 1200 kN on our 400 mm column, but 6 m long, so l_e/D = 15:`],
-["b",`M_add = 1200 × 0.4 × 15²/2000 = 54 kN·m`],
+["b",`M_add = P_u D (l_e/D)²/2000
+= (1200 kN × 0.4 m × 15²)/2000 = 54 kN·m`],
 ["v",`This is a little too much, because a column with less load bends less. So the code lets you multiply by k. P_uz is the load that the column can take without any moment, and P_b is the load at the balanced point of its curve. You'll meet both further down, in [[interact]]:`],
-["b",`k = (P_uz − P_u)/(P_uz − P_b) = (2714 − 1200)/(2714 − 383) = 0.65
-0.65 × 54 = 35 kN·m`],
+["b",`k = (P_uz − P_u)/(P_uz − P_b)
+= (2714 kN − 1200 kN)/(2714 kN − 383 kN) = 0.65
+M_add = 0.65 × 54 kN·m = 35 kN·m`],
 ["v",`In the old method you reduced the load instead, by the factor 1.25 − l_e/(48 b).`],
 ["v",`No load is ever exactly in the middle. The code wants you to assume at least 20 mm off-centre.`],
 ["b",`e_min = l/500 + D/30, but at least 20 mm (IS 456 cl. 25.4)`],
 ["v",`l is the free length between the floors, 3200 mm. D is the width of the column, 400 mm. The 500 and the 30 are fixed numbers of the code. The first part stands for a column that isn't quite straight, the second for a load that isn't quite in the middle.`],
-["b",`3200/500 = 6.4 mm
-400/30 = 13.3 mm
-together 19.7 mm, less than 20, so e_min = 20 mm`],
+["b",`l/500 = (3200 mm)/500 = 6.4 mm
+D/30 = (400 mm)/30 = 13.3 mm
+together: 6.4 + 13.3 = 19.7 mm, less than 20 mm, so e_min = 20 mm`],
 ["v",`Now a second question. Is this small enough for the simple formula? It already contains an offset of 0.05 of the width, so ours may not be larger.`],
-["b",`0.05 D = 0.05 × 400 = 20 mm
+["b",`0.05 D = 0.05 × 400 mm = 20 mm
 e_min = 20 mm, not more than that → the simple formula may be used (cl. 39.3)`],
 ["d",`And what goes into it?`],
 ["v",`The two areas. A_sc is the steel, eight round bars. A_c is what's left of the square for the concrete.`],
-["b",`A_sc = 8 × π × 20²/4 = 2513 mm²
-A_c = 400 × 400 − 2513 = 157 487 mm²`],
+["b",`one bar of 20 mm: (π/4) × (20 mm)² = 314.2 mm²
+A_sc = 8 × 314.2 mm² = 2513 mm²
+A_c = 400 mm × 400 mm − 2513 mm² = 157 487 mm²`],
 ["b",`P_u = 0.4 f_ck A_c + 0.67 f_y A_sc
-= 0.4 × 25 × 157 487 + 0.67 × 500 × 2513
-= 1 574 900 + 841 900 N = 2417 kN`],
-["d",`The concrete gives 1575 and the steel 842. So 1.6 % of the area carries a third of the load!`],
+concrete: 0.4 × 25 N/mm² × 157 487 mm² = 1 574 900 N = 1575 kN
+steel: 0.67 × 500 N/mm² × 2513 mm² = 841 900 N = 842 kN
+P_u = 1575 kN + 842 kN = 2417 kN`],
+["d",`The concrete gives 1575 kN and the steel 842 kN. So 1.6 % of the area carries a third of the load!`],
 ["v",`Over the years it's even more. Concrete creeps and passes its load on to the steel. That's one reason why the code wants at least 0.8 % of steel, even if the concrete alone would be enough.`],
 ["v",`Where do 0.4 and 0.67 come from? Under a perfectly central load the whole section is shortened by 0.002. There the concrete gives 0.45 f_ck and the steel about 0.75 f_y. For the 5 % off-centre, take away about 10 %.`],
 ["b",`exactly central: P_uz = 0.45 f_ck A_c + 0.75 f_y A_sc
-our column: 0.45 × 25 × 157 487 + 0.75 × 500 × 2513 = 2714 kN`],
-["b",`GATE 2018: 250 × 300 mm, four bars of 16 mm, M20, Fe415: 0.45 × 20 × 74 196 + 0.75 × 415 × 804 = 918 kN`],
+our column: 0.45 × 25 N/mm² × 157 487 mm² + 0.75 × 500 N/mm² × 2513 mm² = 2 714 000 N = 2714 kN`],
+["b",`GATE 2018: 250 × 300 mm, four bars of 16 mm, M20, Fe415
+steel: 4 × 201 mm² = 804 mm², concrete: 250 mm × 300 mm − 804 mm² = 74 196 mm²
+P_uz = 0.45 × 20 N/mm² × 74 196 mm² + 0.75 × 415 N/mm² × 804 mm² = 918 000 N = 918 kN`],
 ["v",`And if you don't know the size yet, choose 1 % of steel:`],
 ["v",`Put 1 % of steel into the formula from above. Then 99 % is concrete: 0.4 × 0.99 = 0.396, and 0.67 × 0.01 = 0.0067.`],
 ["b",`A_g = P_u/(0.396 f_ck + 0.0067 f_y)`],
-["b",`1000 kN × 1.5, M25, Fe415: A_g = 1 500 000/(0.396 × 25 + 0.0067 × 415) = 1 500 000/(9.9 + 2.78) = 118 300 mm², so 350 × 350 mm`],
-["b",`steel: 1 % of 350 × 350 = 1225 mm²
-four bars of 20 mm: 4 × 314 = 1257 mm², enough`],
-["b",`thickness of the ties: at least 20/4 = 5 mm and at least 6 mm, so 6 mm
-spacing, the smallest of: width 350 mm, 16 × 20 = 320 mm, limit of the code 300 mm
+["v",`Say the column carries 1000 kN. With the factor 1.5 that's 1500 kN. Take M25 and Fe415.`],
+["b",`0.396 f_ck + 0.0067 f_y = 0.396 × 25 + 0.0067 × 415 = 9.9 + 2.78 = 12.68 N/mm²
+A_g = (1 500 000 N)/(12.68 N/mm²) = 118 300 mm²
+√118 300 = 344 mm, so 350 × 350 mm`],
+["b",`steel: 1 % of 350 mm × 350 mm = 1225 mm²
+four bars of 20 mm: 4 × 314.2 mm² = 1257 mm², enough`],
+["b",`thickness of the ties: at least (20 mm)/4 = 5 mm and at least 6 mm, so 6 mm
+spacing, the smallest of: width 350 mm, 16 × 20 mm = 320 mm, limit of the code 300 mm
 the smallest is 300 mm`],
 ["t",`<table><caption>Rules for the steel in a column</caption><thead><tr><th>What</th><th>Rule</th></tr></thead><tbody><tr><td>Least steel</td><td>0.8 % (pedestal 0.15 %)</td></tr><tr><td>Most steel</td><td>6 %, but 4 % where bars overlap</td></tr><tr><td>Bars</td><td>at least 12 mm; 4 in a rectangle, 6 in a circle; no more than 300 mm apart</td></tr><tr><td>Ties</td><td>at least a quarter of the thickest bar, and 6 mm</td></tr><tr><td>Cover</td><td>40 mm, or the diameter of the bar. 25 mm if the column is 200 mm or less</td></tr></tbody></table>`],
-["v",`My class adds one more limit for the ties, 48 times their own thickness. Here that's 48 × 6 = 288, so it wrote 280 mm. It comes from an older version of the code. Closer is never wrong, but today 300 mm is enough.`],
+["v",`My class adds one more limit for the ties, 48 times their own thickness. Here that's 48 × 6 mm = 288 mm, so it wrote 280 mm. It comes from an older version of the code. Closer is never wrong, but today 300 mm is enough.`],
 ["h",`And which ties does this column get?`],
 ["d",`Let me try. The thickness first. At least a quarter of the thickest bar, and at least 6 mm.`],
-["b",`diameter of the tie ≥ thickest long bar/4 = 20/4 = 5 mm, and at least 6 mm → take 8 mm`],
+["b",`diameter of the tie ≥ thickest long bar/4 = (20 mm)/4 = 5 mm, and at least 6 mm → take 8 mm`],
 ["d",`Then the spacing, the smallest of three.`],
 ["b",`width of the column: 400 mm
-16 × diameter: 16 × 20 = 320 mm
+16 × diameter: 16 × 20 mm = 320 mm
 limit of the code: 300 mm
 the smallest is 300 mm`],
 ["d",`Last time the 16 mm bar decided. This time the bars are thicker, so the fixed 300 mm decides.`],
 ["v",`Right. Now count the bars. Eight in a square: one in each corner, and one in the middle of each side. The tie bends around the corners. Who holds the ones in the middle?`],
 ["d",`Nobody. The tie runs straight past them.`],
 ["v",`If a middle bar is more than 75 mm from its neighbour, it needs a tie of its own. So how far apart are they? Take 40 mm of cover to the tie.`],
-["b",`from the edge to the middle of a corner bar: 40 + 8 + 20/2 = 58 mm
-corner bar to corner bar: 400 − 2 × 58 = 284 mm
-to the middle bar: 284/2 = 142 mm, more than 75 mm`],
+["b",`from the edge to the middle of a corner bar = cover + tie + half a bar = 40 mm + 8 mm + 10 mm = 58 mm
+corner bar to corner bar = 400 mm − 2 × 58 mm = 284 mm
+to the middle bar = (284 mm)/2 = 142 mm, more than 75 mm`],
 ["v",`So two single bars go across, each hooked around two middle bars that face each other. The code calls them open ties. That's allowed as long as the bars held by the closed tie are no more than 48 tie diameters apart.`],
-["b",`48 × 8 = 384 mm, more than 284 mm → one closed tie and two open cross ties at each level (cl. 26.5.3.2 b)`],
+["b",`48 × 8 mm = 384 mm, more than 284 mm → one closed tie and two open cross ties at each level (cl. 26.5.3.2 b)`],
 ["d",`And how long must I cut the steel for one closed tie?`],
 ["v",`The code doesn't give that. On site they add up the four sides and the two hooks, and take something away for each bend, because the steel stretches a little there. Hooks are 10 times the thickness, a 90° bend takes away 2, a 135° bend 3.`],
-["b",`outer side of the tie: 400 − 2 × 40 = 320 mm
-4 sides: 4 × 320 = 1280 mm
-2 hooks: 2 × 10 × 8 = 160 mm
-3 bends of 90°: 3 × 2 × 8 = 48 mm
-2 bends of 135°: 2 × 3 × 8 = 48 mm
+["b",`outer side of the tie: 400 mm − 2 × 40 mm = 320 mm
+4 sides: 4 × 320 mm = 1280 mm
+2 hooks of 10 × 8 mm: 2 × 80 mm = 160 mm
+3 bends of 90°, each 2 × 8 mm: 3 × 16 mm = 48 mm
+2 bends of 135°, each 3 × 8 mm: 2 × 24 mm = 48 mm
 cut 1280 + 160 − 48 − 48 = 1344 mm`],
 ["v",`That's a rule of thumb from the site, and some use hooks of 9 times the thickness. The drawing of your own job decides.`],
 ["h",`What if there is bending as well?`],
@@ -745,30 +849,32 @@ cut 1280 + 160 − 48 − 48 = 1344 mm`],
 ["v",`Then you can't look at one number. For each axial load there's a moment that the column can just bear. Plot them all, and you get a curve. Its name is the P–M interaction diagram, P for the axial load and M for the moment. Ready-made ones stand in SP 16, the book of design aids.`],
 ["g",FIG.interact,`P–M interaction diagram (column interaction curve). 400 × 400 mm, M25, Fe500, eight bars of 20 mm in rows of 3, 2 and 3, 58 mm from the edge to the middle of the bar: the column with the ties from above. It looks the same from both sides, so the curve holds for both directions. The column is safe for every point inside the curve.`],
 ["v",`Read it like this. At the top end there's only load and no moment: P_uz = 2714 kN. At the bottom end there's only bending and no load: about 159 kN·m. The dot inside is the corner column of the hall. I give you its values: P_u = 1200 kN and M_u = 100 kN·m.`],
-["d",`Then I go up to 1200 kN and across to the curve. There it says about 168 kN·m. Our 100 is less, so it's safe.`],
+["d",`Then I go up to 1200 kN and across to the curve. There it says about 168 kN·m. Our 100 kN·m is less, so it's safe.`],
 ["d",`That's strange. With some load on it, the column can take more bending than with none at all!`],
 ["v",`Yes, up to a point. A little pressure closes the cracks. That's like the chimney: the weight helps against the wind. Above the nose of the curve, the concrete has enough to do with the load alone.`],
 ["v",`Below the nose lies the balanced point. The moment there is nearly as large. There the concrete reaches 0.0035 just when the outer steel yields. Above it the concrete is crushed first, below it the steel yields first.`],
 ["b",`nose, the largest moment: 190 kN·m at 643 kN
 balanced point: 184 kN·m at 383 kN`],
 ["v",`To use such a curve, divide by the size of the column. Then one chart fits all: P_u/(f_ck b D) on one axis and M_u/(f_ck b D²) on the other. Each chart in SP 16 has many curves, one for each amount of steel, given as p/f_ck, where p is the steel in per cent. So you need three numbers: the load, the steel, and out comes the moment. In this class question the steel was fixed, and its curve gave 0.30: 400 × 400 mm, M20, 640 kN.`],
-["b",`P_u/(f_ck b D) = 640 000/(20 × 400 × 400) = 0.20, and for this steel the chart gives 0.30`],
-["b",`M_u = 0.30 f_ck b D² = 0.30 × 20 × 400 × 400² = 384 × 10⁶ N·mm = 384 kN·m
-off the middle: e = M_u/P_u = 384/640 = 0.6 m`],
+["b",`P_u/(f_ck b D) = (640 000 N)/(20 N/mm² × 400 mm × 400 mm) = 0.20, a pure number
+for this steel the chart then gives M_u/(f_ck b D²) = 0.30`],
+["b",`M_u = 0.30 f_ck b D²
+= 0.30 × 20 N/mm² × 400 mm × (400 mm)² = 384 × 10⁶ N·mm = 384 kN·m
+off the middle: e = M_u/P_u = (384 kN·m)/(640 kN) = 0.6 m`],
 ["d",`When the whole section is pressed, but not evenly, how much can the concrete bear? 0.0035 or 0.002?`],
 ["v",`Something between, depending on the strain at the edge that is pressed least:`],
 ["b",`0.0035 − 0.75 × (least strain)`],
 ["v",`The strain is a straight line that's 0 at the neutral axis. If that lies 1.1 D from the edge, then the other edge is 0.1 D away from it and has 0.1/1.1 = 1/11 of the largest strain.`],
 ["b",`GATE 2024, neutral axis at 1.1 D: least = ε/11, so ε = 0.0035/(1 + 0.75/11) = 0.00328`],
-["v",`Our corner column is really bent in both directions, by 80 kN·m from one beam and 60 from the other. The 100 from before is both together:`],
-["b",`√(80² + 60²) = 100 kN·m`],
+["v",`Our corner column is really bent in both directions, by 80 kN·m from one beam and 60 kN·m from the other. The 100 kN·m from before is both together:`],
+["b",`M_u = √((80 kN·m)² + (60 kN·m)²) = 100 kN·m`],
 ["v",`The code compares each one with what the column can take in that direction alone, and joins the two. From the curve at 1200 kN, that's 168 kN·m, here for both directions:`],
 ["b",`(Mux/Mux1)^α + (Muy/Muy1)^α ≤ 1 → (80/168)^1.4 + (60/168)^1.4 = 0.59`],
 ["d",`0.59 is less than 1, so it's safe.`],
 ["v",`The power α depends on how full the column is. [[alpha85]] shows it.`],
 ["g",FIG.alpha85,`Graph of the power α for bending in two directions. It grows from 1 to 2 as the column gets fuller.`],
 ["v",`The fuller the column, the larger the power, and the more it helps that the two moments don't act on the same corner in full. P_u/P_uz up to 0.2 gives 1, from 0.8 on it's 2, and a straight line between. So the 1.4 comes from this:`],
-["b",`P_u/P_uz = 1200/2714 = 0.44
+["b",`P_u/P_uz = (1200 kN)/(2714 kN) = 0.44
 α = 1 + (0.44 − 0.2)/0.6 = 1.4`],
 ["h",`Round columns with a spiral?`],
 ["d",`In old palaces I've seen round columns with a steel spiral inside. Is that better than single ties?`],
@@ -778,10 +884,12 @@ off the middle: e = M_u/P_u = 384/640 = 0.6 m`],
 ["b",`pitch: no more than 75 mm and 1/6 of the core
 no less than 25 mm and 3 times its bar`],
 ["v",`Take a 400 mm column with 40 mm of cover, so the core is 320 mm wide. The spiral is a bar of 8 mm, 50.3 mm², and its middle runs on a circle of 320 − 8 = 312 mm. M25, Fe415.`],
-["b",`needed: 0.36 × (400²/320² − 1) × 25/415 = 0.0122
-in one turn: spiral π × 312 × 50.3 = 49 300 mm³, core (π/4) × 320² × pitch = 80 420 × pitch
-49 300/(80 420 × pitch) = 0.0122, so pitch = 50 mm
-limits: at most 75 mm and 320/6 = 53 mm, at least 25 mm, so 50 mm is allowed`],
+["b",`A_g/A_core = (400 mm)²/(320 mm)² = 1.5625
+needed: 0.36 × (1.5625 − 1) × 25/415 = 0.0122`],
+["b",`steel in one turn = length × area of the bar = π × 312 mm × 50.3 mm² = 49 300 mm³`],
+["b",`core in one turn = area × pitch = (π/4) × (320 mm)² × pitch = 80 420 mm² × pitch`],
+["b",`(49 300 mm³)/(80 420 mm² × pitch) = 0.0122, so pitch = (49 300 mm³)/(80 420 mm² × 0.0122) = 50 mm`],
+["b",`limits: at most 75 mm and (320 mm)/6 = 53 mm, at least 25 mm, so 50 mm is allowed`],
 ["h",`What would you check first on a building site?`],
 ["d",`I'd look at the ties before the concrete is poured: the spacing, and whether the ends are bent inward.`],
 ["v",`Bent into the core by 135°. If they're bent only by 90°, they open as soon as the outer concrete falls off. Then you have no ties at all.`]
@@ -806,20 +914,20 @@ NAGAR.lesson(8,6,[
 ["d",`Which one is right for the footing?`],
 ["v",`Both, but for different questions. [[footloads]] shows them side by side.`],
 ["g",FIG.footloads,`Two loads for one footing. Left the working load, for the ground. Right the factored load, for the concrete and the steel.`],
-["v",`On the left you ask whether the ground can carry it. The ground engineer gives you 250 kN/m², and the safety is already inside this number (chapter 7.2). If you also took 1.5 times the load, you'd count the safety twice.`],
+["v",`On the left you ask whether the ground can carry it. The ground engineer gives you 250 kN/m², and the safety is already inside this number ([[7.2#How much can the kitchen's footing carry?|chapter 7.2]]). If you also took 1.5 times the load, you'd count the safety twice.`],
 ["v",`On the right you ask whether the concrete or the steel breaks. Their safety comes from two factors: 1.5 on the load, and the factors on the materials. So there you take 1500 kN.`],
 ["h",`How large must the footing be?`],
 ["v",`The new column is 0.4 m × 0.4 m. The footing and the soil on top of it also press on the ground. You don't know their weight yet, so add 10 % for them.`],
-["b",`area = 1.1 × P/allowed pressure = 1.1 × 1000/250 = 4.4 m²
-side: B = √4.4 = 2.10 m, so 2.1 m × 2.1 m`],
+["b",`area = 1.1 × P/allowed pressure = (1.1 × 1000 kN)/(250 kN/m²) = 4.4 m²
+side: B = √(4.4 m²) = 2.10 m, so 2.1 m × 2.1 m`],
 ["d",`And how far does it stick out beyond the column? I need that for the bending, don't I?`],
 ["v",`Yes. [[footplan]] shows the footing from above.`],
 ["g",FIG.footplan,`Size of the footing. Seen from above, with the column in the middle.`],
 ["v",`Take the width of the column away from the width of the footing. What's left is shared by the two sides:`],
-["b",`overhang: c = (B − column)/2 = (2.1 − 0.4)/2 = 0.85 m`],
+["b",`overhang: c = (B − column)/2 = (2.1 m − 0.4 m)/2 = 0.85 m`],
 ["h",`How hard does the ground press back?`],
 ["v",`Now we go over to the concrete, so we use 1500 kN. The ground presses back evenly over the whole area:`],
-["b",`q_u = P_u/B² = 1500/(2.1 × 2.1) = 340 kN/m²`],
+["b",`q_u = P_u/B² = (1500 kN)/(2.1 m × 2.1 m) = 340 kN/m²`],
 ["d",`You left out the 10 % this time.`],
 ["v",`Because the weight of the footing doesn't bend it. It presses down at every point, and the ground presses back at the same point with the same force. The two cancel. Only the load of the column bends the footing, because it comes down in the middle and is pushed back everywhere. This q_u is called the net pressure.`],
 ["h",`In which ways can the footing break?`],
@@ -833,84 +941,94 @@ side: B = √4.4 = 2.10 m, so 2.1 m × 2.1 m`],
 ["g",FIG.footbend,`The overhang as a cantilever. Above, the piece that sticks out, shaded. Below, its bending moment.`],
 ["d",`So it's the cantilever from chapter 5.3, with w L²/2 at the wall. L is the overhang.`],
 ["v",`Right, and the wall is the face of the column. The load on each metre is the pressure times the width of the footing. That gives the moment at the red line:`],
-["b",`M_u = q_u B c²/2 = 340 × 2.1 × 0.85²/2 = 258 kN·m`],
+["b",`load on each metre of the overhang: q_u B = 340 kN/m² × 2.1 m = 714 kN/m`],
+["b",`M_u = q_u B c²/2 = (714 kN/m × (0.85 m)²)/2 = 258 kN·m`],
 ["v",`The bars belong at the bottom, because that side is pulled. In a balcony they'd be at the top.`],
 ["h",`How thick must it be for the bending?`],
 ["v",`That's the question from chapter 8.2. A section with steel on one side only can take at most the moment of the balanced section. For Fe500 this was 0.133 f_ck b d². Set it equal to the moment and solve for d:`],
 ["b",`M_u = 0.133 f_ck B d², so d = √[M_u/(0.133 f_ck B)]
-d = √[258 × 10⁶/(0.133 × 25 × 2100)] = 192 mm`],
+d = √[(258 × 10⁶ N·mm)/(0.133 × 25 N/mm² × 2100 mm)] = 192 mm`],
 ["d",`So 25 cm of concrete would be enough?`],
 ["v",`For the bending. The old footing was about that thick. Now check the other two.`],
 ["h",`Will the column punch through?`],
 ["v",`Follow the crack in [[footpunch]]. It starts at the edge of the column and runs outward as it goes down.`],
 ["g",FIG.footpunch,`Punching. Left cut through, with the cone shaded. Right from above, with the ring at the distance d/2 around the column.`],
 ["v",`A slanted cone is hard to calculate. So the code replaces it by a straight cut halfway down the slope, at the distance d/2 from the column. From above, the cut is the red square. Let's try a footing 500 mm thick. The cover and half of the bars take about 60 mm, so d = 440 mm.`],
-["b",`side of the ring = column + half of d on each side = 400 + 220 + 220 = 840 mm`],
+["b",`side of the ring = column + half of d on each side
+= 400 mm + 220 mm + 220 mm = 840 mm`],
 ["d",`Why isn't the full load of 1500 pushing the cone out?`],
 ["v",`Part of it goes straight down through the shaded square, and the ground under the square carries it. Only the rest has to get across the red ring:`],
-["b",`force = P_u − q_u × area inside the ring = 1500 − 340 × 0.84² = 1260 kN`],
+["b",`force = P_u − q_u × area inside the ring
+= 1500 kN − 340 kN/m² × (0.84 m)² = 1260 kN`],
 ["v",`The ring is four sides long and d deep. This is the surface that has to tear:`],
-["b",`τ = force/(length of the ring × d) = 1 260 000/(4 × 840 × 440) = 0.85 N/mm²
+["b",`τ = force/(length of the ring × d) = (1 260 000 N)/(4 × 840 mm × 440 mm) = 0.85 N/mm²
 allowed: 0.25 √f_ck = 0.25 × √25 = 1.25 N/mm² (IS 456, cl. 31.6.3)`],
 ["d",`That's fine. And with the 192 mm that the bending needs?`],
-["b",`ring: 400 + 192 = 592 mm
-force = 1500 − 340 × 0.592² = 1381 kN
-τ = 1 381 000/(4 × 592 × 192) = 3.0 N/mm²`],
-["d",`Nearly two and a half times too much! So that's what happened to the old footing. Someone designed it for bending and stopped.`],
+["b",`side of the ring = 400 mm + 192 mm = 592 mm
+force = 1500 kN − 340 kN/m² × (0.592 m)² = 1381 kN
+τ = (1 381 000 N)/(4 × 592 mm × 192 mm) = 3.0 N/mm²`],
+["d",`1.25 N/mm² are allowed, so that's nearly two and a half times too much! So that's what happened to the old footing. Someone designed it for bending and stopped.`],
 ["v",`Yes. A thicker footing helps twice. The surface gets deeper, and the ring gets longer.`],
 ["h",`Will it crack across the whole width?`],
 ["v",`This is the shear that you know from beams (chapter 8.3). The crack in [[footshear]] starts at the column and reaches the bars at the distance d. Only the ground beyond that point pushes the outer piece up. It's the shaded strip.`],
 ["g",FIG.footshear,`Shear across the width. The shaded strip lies outside the cut at the distance d from the column.`],
 ["v",`On the left you see the crack. The right side shows what you need for the sum: the red line runs across the full 2.1 m, and outside it 0.41 m are left.`],
-["b",`length of the strip = c − d = 0.85 − 0.44 = 0.41 m
-force = q_u × B × strip = 340 × 2.1 × 0.41 = 293 kN`],
-["b",`τ = force/(B d) = 293 000/(2100 × 440) = 0.317 N/mm²`],
+["b",`length of the strip = c − d = 0.85 m − 0.44 m = 0.41 m
+force = q_u × B × strip = 340 kN/m² × 2.1 m × 0.41 m = 293 kN`],
+["b",`τ = force/(B d) = (293 000 N)/(2100 mm × 440 mm) = 0.317 N/mm²`],
 ["v",`How much the concrete can take depends on the steel, as in a beam. So first find the steel that the bending needs, with the formula from chapter 8.2:`],
 ["b",`A_st = 0.5 (f_ck/f_y) [1 − √(1 − 4.6 M_u/(f_ck B d²))] B d
-= 0.5 × (25/500) × [1 − √(1 − 4.6 × 258 × 10⁶/(25 × 2100 × 440²))] × 2100 × 440 = 1390 mm²
-share of steel: 100 × 1390/(2100 × 440) = 0.15 %`],
-["v",`For 0.15 % and M25, Table 19 gives 0.29 N/mm². That's less than 0.317.`],
+4.6 M_u/(f_ck B d²) = (4.6 × 258 × 10⁶ N·mm)/(25 N/mm² × 2100 mm × (440 mm)²) = 0.1168
+A_st = 0.5 × (25/500) × [1 − √(1 − 0.1168)] × 2100 mm × 440 mm = 1390 mm²`],
+["b",`share of steel = 100 × (1390 mm²)/(2100 mm × 440 mm) = 0.15 %`],
+["v",`For 0.15 % and M25, Table 19 gives 0.29 N/mm². That's less than 0.317 N/mm².`],
 ["d",`So it isn't enough, though the footing is already half a metre thick? Must it get even thicker?`],
-["v",`You can do that. Or you add steel, because more steel holds the crack closed. The table has 0.29 at 0.15 % and 0.36 at 0.25 %. Between them you go along a straight line:`],
-["b",`needed: 0.15 + (0.25 − 0.15) × (0.317 − 0.29)/(0.36 − 0.29) = 0.19 %
-A_st = 0.19 × 2100 × 440/100 = 1756 mm²
-12 bars of 14 mm: 12 × 154 = 1847 mm², enough`],
+["v",`You can do that. Or you add steel, because more steel holds the crack closed. The table has 0.29 N/mm² at 0.15 % and 0.36 N/mm² at 0.25 %. Between them you go along a straight line:`],
+["b",`how far along the line: (0.317 − 0.29)/(0.36 − 0.29) = 0.39
+steel needed = 0.15 % + 0.39 × (0.25 % − 0.15 %) = 0.19 %`],
+["b",`A_st = 0.19 % of the section = 0.0019 × 2100 mm × 440 mm = 1756 mm²
+12 bars of 14 mm: 12 × 154 mm² = 1847 mm², enough`],
 ["d",`So the bars aren't there for the bending. They're there for the shear.`],
-["v",`Here, yes. Now try it yourself in [[punchfoot]]. The slider moves the depth d. Start at 180 mm and make it larger. Watch which of the three checks is met first and which one last. The limit for the shear, 0.32, holds for the 0.19 % of steel that we've just chosen.`],
+["v",`Here, yes. Now try it yourself in [[punchfoot]]. The slider moves the depth d. Start at 180 mm and make it larger. Watch which of the three checks is met first and which one last. The limit for the shear, 0.32 N/mm², holds for the 0.19 % of steel that we've just chosen.`],
 ["s",`punchfoot`,`The footing with any depth d. All three checks at the same time.`],
 ["v",`At 180 mm all three fail. The bending is satisfied first, from d = 200 mm. The punching follows at d = 350 mm, and the shear across the width only at d = 440 mm, with a footing 500 mm thick. That's the usual order. So the thickness of a footing is nearly always decided by shear.`],
 ["h",`Where do the bars go, and are they long enough?`],
 ["v",`They lie at the bottom in both directions, because the footing bends both ways. You see them in [[footbars]].`],
 ["g",FIG.footbars,`The finished footing. Left the bars from above, right the footing cut through with the starter bars of the column.`],
 ["v",`The red bars run one way, the blue ones the other. They end 50 mm before the edge. So beside the column there are 800 mm in which a bar can be held.`],
-["b",`spacing: from the first bar to the last 2100 − 2 × 50 − 14 = 1986 mm, 11 gaps: 1986/11 = 180 mm`],
-["v",`A bar must be held on both sides of the place where it's pulled hardest, the face of the column. The length it needs is the development length from chapter 8.3:`],
-["b",`L_d = φ × 0.87 f_y/(4 τ_bd) = 14 × 435/(4 × 2.24) = 680 mm
-room: overhang − cover = 850 − 50 = 800 mm, enough`],
+["b",`from the middle of the first bar to the middle of the last: 2100 mm − 2 × 50 mm − 14 mm = 1986 mm
+12 bars have 11 gaps: spacing = (1986 mm)/11 = 180 mm`],
+["v",`A bar must be held on both sides of the place where it's pulled hardest, the face of the column. The length it needs is the development length from [[8.3#How long does a bar have to be?|chapter 8.3]]. With Fe500 the stress is 435 N/mm², and in M25 the grip is 2.24 N/mm²:`],
+["b",`L_d = φ × 0.87 f_y/(4 τ_bd) = (14 mm × 435 N/mm²)/(4 × 2.24 N/mm²) = 680 mm
+room: overhang − cover = 850 mm − 50 mm = 800 mm, enough`],
 ["h",`How does the load get from the column into the footing?`],
 ["d",`The column stands on a small area. Can the concrete below it take that?`],
-["b",`pressure under the column = P_u/(400 × 400) = 1 500 000/160 000 = 9.4 N/mm²`],
+["b",`pressure under the column = P_u/area = (1 500 000 N)/(400 mm × 400 mm) = 9.4 N/mm²`],
 ["v",`Normally concrete may take 0.45 f_ck there, 11.25 N/mm². And in the footing it's held by the concrete around it, which can't move away. So the code allows more: times √(A₁/A₂), but not more than 2. A₂ is the area of the column. A₁ is the area over which the load has spread inside the footing.`],
-["b",`√(A₁/A₂) = √(2100²/400²) = 5.25, so 2 counts
-allowed: 0.45 × 25 × 2 = 22.5 N/mm², enough`],
+["b",`√(A₁/A₂) = √((2100 mm)²/(400 mm)²) = 5.25, but not more than 2 counts
+allowed: 2 × 0.45 f_ck = 2 × 0.45 × 25 N/mm² = 22.5 N/mm², enough`],
 ["v",`The concrete alone could carry the load down. Still, the code wants bars across the joint, so that the column can't slide off or open on one side. These are the starter bars in [[footbars]]: at least four, and at least 0.5 % of the column's area.`],
-["b",`0.005 × 400 × 400 = 800 mm²
-four bars of 16 mm: 4 × 201 = 804 mm²`],
+["b",`0.5 % of the column = 0.005 × 400 mm × 400 mm = 800 mm²
+four bars of 16 mm: 4 × 201 mm² = 804 mm²`],
 ["h",`What if the column also brings a moment?`],
 ["d",`You promised to come back to the tipping.`],
 ["v",`Suppose the wind bends the column and brings M = 100 kN·m down to the footing. Then the ground is pressed more on one side and less on the other, as in [[footmoment]]. You know this from chapter 5.9:`],
 ["g",FIG.footmoment,`Pressure under a footing with and without a moment. Both footings are 2.4 m wide.`],
-["v",`On the left the pressure is the same everywhere. On the right the moment adds to it at one edge and takes the same amount away at the other. The larger value must stay below 250.`],
+["v",`On the left the pressure is the same everywhere. On the right the moment adds to it at one edge and takes the same amount away at the other. The larger value must stay below 250 kN/m². P is 1.1 × 1000 = 1100 kN here, with the footing and the soil.`],
 ["b",`p = P/A ± M/Z, with Z = B³/6 for a square`],
-["b",`2.1 m: A = 4.41 m², Z = 2.1³/6 = 1.54 m³
-p = 1100/4.41 + 100/1.54 = 249 + 65 = 314 kN/m², more than 250`],
-["b",`2.4 m: A = 5.76 m², Z = 2.4³/6 = 2.30 m³
-p = 1100/5.76 + 100/2.30 = 191 + 43 = 234 kN/m²
-on the other side: 191 − 43 = 148 kN/m²`],
+["b",`B = 2.1 m: A = (2.1 m)² = 4.41 m², Z = (2.1 m)³/6 = 1.54 m³
+P/A = (1100 kN)/(4.41 m²) = 249 kN/m²
+M/Z = (100 kN·m)/(1.54 m³) = 65 kN/m²
+larger side: p = 249 + 65 = 314 kN/m², more than 250 kN/m²`],
+["b",`B = 2.4 m: A = (2.4 m)² = 5.76 m², Z = (2.4 m)³/6 = 2.30 m³
+P/A = (1100 kN)/(5.76 m²) = 191 kN/m²
+M/Z = (100 kN·m)/(2.30 m³) = 43 kN/m²
+larger side: p = 191 + 43 = 234 kN/m², allowed
+other side: p = 191 − 43 = 148 kN/m²`],
 ["v",`So it must be 2.4 m wide. And as long as both numbers are positive, the whole footing is pressed on the ground and nothing lifts off. That's true if the load stands in the middle third:`],
-["b",`distance from the middle, with the same 1100 kN: e = M/P = 100/1100 = 0.09 m
-limit: B/6 = 2.4/6 = 0.40 m`],
-["v",`And don't stop at the size. The footing now sticks out 1.0 m instead of 0.85, and the pressure at one edge is higher. So bending, punching and shear must be checked again for the 2.4 m. You'll see the shear in the second worked example.`],
+["b",`distance from the middle: e = M/P = (100 kN·m)/(1100 kN) = 0.09 m
+limit: B/6 = (2.4 m)/6 = 0.40 m`],
+["v",`And don't stop at the size. The footing now sticks out 1.0 m instead of 0.85 m, and the pressure at one edge is higher. So bending, punching and shear must be checked again for the 2.4 m. You'll see the shear in the second worked example.`],
 ["d",`Then it's far from tipping over. What else have we left out?`],
 ["v",`Sliding, if something pushes from the side, as with a retaining wall (chapter 8.7). And the sinking. A footing can be strong enough and still go down too far. That check comes from chapter 7.2, and often it decides the size.`],
 ["h",`In which order do I design a footing?`],
@@ -950,30 +1068,41 @@ NAGAR.lesson(8,7,[
 ["h",`How thick must the stem be?`],
 ["v",`It's 4.5 m high. The push grows with the depth, so the moment at the bottom grows with the third power of the height.`],
 ["b",`push on the stem: ½ K_a γ h², acting h/3 above its foot
-M = ½ K_a γ h² × h/3 = K_a γ h³/6
-Mu = 1.5 × ⅓ × 18 × 4.5³/6 = 136.7 kN·m for each metre`],
+M = ½ K_a γ h² × h/3 = K_a γ h³/6`],
+["v",`For this soil K_a is ⅓ and γ is 18 kN/m³. The wall is held above its base, so h = 4.5 m. The load factor is 1.5.`],
+["b",`M = K_a γ h³/6 = (⅓ × 18 kN/m³ × (4.5 m)³)/6 = 91.1 kN·m for each metre of wall
+Mu = 1.5 × 91.1 kN·m = 136.7 kN·m`],
 ["b",`the section must be able to take it: M_u = 0.138 f_ck b d², where 0.138 belongs to Fe415
-d = √[M_u/(0.138 f_ck b)] = √(136.7 × 10⁶/(0.138 × 20 × 1000)) = 223 → 250 mm`],
-["b",`A_st = 0.5 (f_ck/f_y) [1 − √(1 − 4.6 M_u/(f_ck b d²))] b d = 0.5 × (20/415) × [1 − √(1 − 4.6 × 136.7 × 10⁶/(20 × 1000 × 250²))] × 1000 × 250 = 1776 mm²
-a 16 mm bar has 201 mm²: 201 × 1000/1776 = 113, so one every 110 mm`],
+d = √[M_u/(0.138 f_ck b)], with M20 and b = 1000 mm
+= √[(136.7 × 10⁶ N·mm)/(0.138 × 20 N/mm² × 1000 mm)] = 223 mm, so take 250 mm`],
+["b",`A_st = 0.5 (f_ck/f_y) [1 − √(1 − 4.6 M_u/(f_ck b d²))] b d
+4.6 M_u/(f_ck b d²) = (4.6 × 136.7 × 10⁶ N·mm)/(20 N/mm² × 1000 mm × (250 mm)²) = 0.503
+A_st = 0.5 × (20/415) × [1 − √(1 − 0.503)] × 1000 mm × 250 mm = 1776 mm² for each metre`],
+["b",`a 16 mm bar has 201 mm²
+distance between the bars = 1000 mm × (201 mm²)/(1776 mm²) = 113 mm, so one every 110 mm`],
 ["v",`The second part of [[bendwall]] draws this moment. Raise the wall from 3 m to 6 m and look at the number at the foot.`],
 ["d",`It becomes eight times as much! So half of the height has only an eighth of the moment. So higher up most of the steel isn't needed!`],
 ["v",`Yes. You can stop every second bar where the moment has fallen to half.`],
-["b",`M goes with h³. For half the moment, h³ must be half as large, so h is divided by the cube root of 2: height/∛2 = 4.5/1.26 = 3.57 m below the top`],
+["b",`M goes with h³. For half the moment, h³ must be half as large, so h is divided by the cube root of 2: height/∛2 = (4.5 m)/1.26 = 3.57 m below the top`],
 ["v",`From there let them go on for their development length, as you learned with the stirrups.`],
 ["d",`And the stem can get thinner towards the top as well.`],
 ["h",`Will the whole wall stay in place?`],
 ["v",`The same checks as for the old one: sliding, tipping over, and the pressure on the ground. The base is usually about half to two thirds of the height.`],
 ["v",`Let's do it with numbers. The wall is 5 m high with its base. The base is 3.2 m long and 0.45 m thick, the toe 0.8 m, the stem 0.3 m, the heel 2.1 m. Soil 18 kN/m³, φ = 30°, friction 0.5 under the base. For each metre:`],
 ["t",`<table><caption>Weights, and moments about the tip of the toe</caption><thead><tr><th>Part</th><th>Weight in kN</th><th>Distance in m</th><th>Moment in kN·m</th></tr></thead><tbody><tr><td>Stem 0.3 × 4.55 × 25</td><td>34.1</td><td>0.95</td><td>32.4</td></tr><tr><td>Base 3.2 × 0.45 × 25</td><td>36.0</td><td>1.60</td><td>57.6</td></tr><tr><td>Soil on the heel 2.1 × 4.55 × 18</td><td>172.0</td><td>2.15</td><td>369.8</td></tr><tr><td>Sum</td><td>242.1</td><td>–</td><td>459.8</td></tr></tbody></table>`],
-["b",`push: ½ K_a γ H² = ½ × ⅓ × 18 × 5² = 75 kN
-tipping moment = push × H/3 = 75 × 5/3 = 125 kN·m`],
-["b",`tipping: 0.9 × holding moment/tipping moment = 0.9 × 459.8/125 = 3.3
-sliding: 0.9 × weight × friction/push = 0.9 × 242.1 × 0.5/75 = 1.45
+["b",`push = ½ K_a γ H² = ½ × ⅓ × 18 kN/m³ × (5 m)² = 75 kN
+tipping moment = push × H/3 = 75 kN × (5 m)/3 = 125 kN·m`],
+["b",`tipping: 0.9 × holding moment/tipping moment = (0.9 × 459.8 kN·m)/(125 kN·m) = 3.3
+sliding: 0.9 × weight × friction/push = (0.9 × 242.1 kN × 0.5)/(75 kN) = 1.45
 both must be at least 1.4 (IS 456, cl. 20.1 and 20.2)`],
 ["v",`For tipping, the code uses 1.2 for loads that always stay the same and 1.4 for loads that can change. The push of the soil changes with the water in it and with what stands on top. So take 1.4.`],
-["b",`the load acts at (459.8 − 125)/242.1 = 1.38 m from the toe, so 0.22 m off the middle`],
-["b",`pressure on the ground: (W/B) × (1 ± 6e/B) = 242.1/3.2 × (1 ± 6 × 0.217/3.2) = 106 at the toe and 45 kN/m² at the heel`],
+["b",`the load acts at (459.8 kN·m − 125 kN·m)/(242.1 kN) = 1.38 m from the toe
+the middle is at (3.2 m)/2 = 1.6 m, so it's 0.22 m off the middle`],
+["b",`pressure on the ground: p = (W/B) × (1 ± 6e/B), for 1 m of wall`],
+["b",`W/B = (242.1 kN)/(3.2 m) = 75.7 kN/m²
+6e/B = (6 × 0.217 m)/(3.2 m) = 0.407`],
+["b",`at the toe: p = 75.7 kN/m² × (1 + 0.407) = 106 kN/m²
+at the heel: p = 75.7 kN/m² × (1 − 0.407) = 45 kN/m²`],
 ["g",FIG.base87,`Base pressure diagram. The pressure under the base. It's largest at the toe.`],
 ["v",`This is the base pressure diagram. The load acts a little towards the toe, so the ground is pressed harder there.`],
 ["d",`Both numbers are positive, so the heel doesn't lift.`],
@@ -983,18 +1112,28 @@ both must be at least 1.4 (IS 456, cl. 20.1 and 20.2)`],
 ["v",`Right. Use the pressure from [[base87]]. Then take each side as a balcony, and count the load minus the pressure. [[heel87]] shows both.`],
 ["g",FIG.heel87,`Heel and toe as two balconies. The arrows from above are the soil and the concrete, the ones from below are the ground.`],
 ["v",`At the heel, 2.1 m long, the soil and the concrete win. So it bends down, and its steel lies at the top.`],
-["b",`load on the heel: 4.55 × 18 + 0.45 × 25 = 93.2 kN/m²
-pressure from below: 45 at the end, 45 + (106 − 45) × 2.1/3.2 = 85 at the stem
-M = 93.2 × 2.1²/2 − (45 × 2.1²/2 + 40 × 2.1²/6) = 205.4 − 128.6 = 76.8 kN·m
-M_u = 1.5 × 76.8 = 115 kN·m`],
-["b",`d = 450 − 50 − 8 = 392 mm
+["b",`load from above: 4.55 m of soil × 18 kN/m³ + 0.45 m of concrete × 25 kN/m³ = 93.2 kN/m²`],
+["b",`pressure from below at the end of the heel: 45 kN/m²
+at the stem: 45 + (106 − 45) × 2.1/3.2 = 85 kN/m²`],
+["v",`The load from above is even, so its middle lies 2.1/2 m from the stem. The pressure from below is an even part of 45 kN/m² and a triangle of 85 − 45 = 40 kN/m², and the triangle's middle lies a third of the 2.1 m from the stem.`],
+["b",`load from above: M = (93.2 kN/m² × (2.1 m)²)/2 = 205.4 kN·m on each metre`],
+["b",`pressure from below: M = (45 kN/m² × (2.1 m)²)/2 + (40 kN/m² × (2.1 m)²)/6 = 99.2 + 29.4 = 128.6 kN·m`],
+["b",`left over: M = 205.4 − 128.6 = 76.8 kN·m
+M_u = 1.5 × 76.8 kN·m = 115 kN·m`],
+["b",`d = thickness − cover − half a bar = 450 mm − 50 mm − 8 mm = 392 mm
 A_st = 0.5 (f_ck/f_y) [1 − √(1 − 4.6 M_u/(f_ck b d²))] b d = 852 mm², so 12 mm every 130 mm, at the top`],
 ["v",`At the toe the ground wins, and the steel lies at the bottom.`],
-["b",`pressure from below: 106 at the end, 106 − (106 − 45) × 0.8/3.2 = 91 at the stem
-the even part: 91 less the base's own weight 0.45 × 25 = 11.25, its middle is 0.8/2 from the stem
-the triangle on top of it: 106 − 91 = 15 at the end, its middle is ⅔ × 0.8 from the stem, so ½ × 15 × 0.8 × ⅔ × 0.8 = 15 × 0.8²/3
-M = (91 − 11.25) × 0.8²/2 + 15 × 0.8²/3 = 28.7 kN·m, M_u = 43
-A_st = 309 mm², less than the least steel 0.12 % × 1000 × 450 = 540 mm², so 12 mm every 200 mm`],
+["b",`pressure from below at the end of the toe: 106 kN/m²
+at the stem: 106 − (106 − 45) × 0.8/3.2 = 91 kN/m²`],
+["b",`the base's own weight pushes down: 0.45 m × 25 kN/m³ = 11.25 kN/m²`],
+["v",`Again there's an even part and a triangle. The even part is 91 − 11.25 = 79.75 kN/m², and its middle is 0.8/2 m from the stem. The triangle is 106 − 91 = 15 kN/m² at the end, and its middle is two thirds of the 0.8 m from the stem.`],
+["b",`even part: M = (79.75 kN/m² × (0.8 m)²)/2 = 25.5 kN·m
+triangle: force = ½ × 15 kN/m² × 0.8 m = 6 kN on each metre, M = 6 kN × ⅔ × 0.8 m = 3.2 kN·m
+together: M = 25.5 + 3.2 = 28.7 kN·m
+M_u = 1.5 × 28.7 kN·m = 43 kN·m`],
+["b",`the same formula gives A_st = 309 mm²
+least steel: 0.12 % of the section = 0.0012 × 1000 mm × 450 mm = 540 mm², which is more
+so 12 mm bars every 200 mm`],
 ["d",`Sliding was the problem last time. If it's still not enough?`],
 ["v",`Make the heel longer, so that there's more soil on it. Or add a step below the base, a shear key. It has to push the soil in front of it away, and passive soil is strong.`],
 ["h",`When is this kind of wall not enough?`],
@@ -1027,7 +1166,8 @@ NAGAR.lesson(8,8,[
 ["d",`It's round, like the water main that burst. So the wall is pulled around, as by a hoop.`],
 ["v",`Right. Think of a ring 1 m high at the bottom of the tank. The tank is 10 m wide and the water 4 m deep.`],
 ["v",`Cut the ring in two halves. The water pushes them apart with its pressure γ_w H on the width D. Two cuts hold them together, so each one gets half:`],
-["b",`T = γw H D/2 = 9.81 × 4 × 10/2 = 196 kN`],
+["b",`pressure at the bottom = γw H = 9.81 kN/m³ × 4 m = 39.2 kN/m²`],
+["b",`T = γw H D/2 = (39.2 kN/m² × 10 m)/2 = 196 kN on each metre of height`],
 ["g",FIG.tankring,`Hoop tension diagram. The pull in the ring grows with the depth of the water.`],
 ["v",`This is the hoop tension diagram. The depth runs downwards and the ring pull T sideways, a triangle. In the first part of [[ringpull]] you can fill the tank and watch the pull grow.`],
 ["d",`And the cracks run up and down, because the pull goes around. That's just what I see.`],
@@ -1036,17 +1176,21 @@ NAGAR.lesson(8,8,[
 ["v",`Because the cracks of a beam would let water through. The width of a crack depends on how much the steel stretches, and that depends on its stress. So we keep the stress low.`],
 ["b",`in a normal building: up to 435 N/mm² at the limit
 here: only 130 N/mm² in daily use`],
-["b",`steel = T/allowed stress = 196 200/130 = 1509 mm² for each metre of height → 12 mm bars every 140 mm on both faces`],
+["b",`steel = T/allowed stress = (196 200 N)/(130 N/mm²) = 1509 mm² for each metre of height`],
+["b",`a 12 mm bar has 113 mm². Every 140 mm on both faces gives 2 × 113 mm² × (1000 mm)/(140 mm) = 1616 mm², enough`],
 ["d",`About twice as much steel as I'd need for strength alone.`],
 ["v",`Yes. Here you pay for tightness, not for strength.`],
 ["h",`How thick must the wall be?`],
 ["v",`The concrete shouldn't crack at all if possible. So calculate as if it had no cracks, and keep the pull in it below 1.5 N/mm² for M30.`],
-["b",`area needed: T/allowed pull = 196 200/1.5 = 130 800 mm²
-the steel counts for (m − 1) A_st, because it does the work of m A_st of concrete but takes the place of A_st
-for M30 m = 280/(3 × 10) = 9.33: 8.33 × 1616 = 13 500 mm²
-t = (130 800 − 13 500)/1000 = 117 mm`],
-["v",`That's the least. Use 150 to 200, so that the concrete can be poured well between two layers of steel.`],
-["b",`we take 170 mm: T/[1000 t + (m − 1) A_st] = 196 200/(170 000 + 13 500) = 1.07 N/mm², below 1.5`],
+["b",`area needed: T/allowed pull = (196 200 N)/(1.5 N/mm²) = 130 800 mm²`],
+["b",`the steel counts for (m − 1) A_st, because it does the work of m A_st of concrete but takes the place of A_st
+for M30: m = 280/(3 × 10) = 9.33
+(m − 1) A_st = 8.33 × 1616 mm² = 13 500 mm²`],
+["b",`the concrete must give the rest: 130 800 mm² − 13 500 mm² = 117 300 mm²
+the ring is 1000 mm high, so t = (117 300 mm²)/(1000 mm) = 117 mm`],
+["v",`That's the least. Use 150 to 200 mm, so that the concrete can be poured well between two layers of steel.`],
+["b",`we take t = 170 mm: 1000 mm × 170 mm = 170 000 mm²
+stress = T/[1000 t + (m − 1) A_st] = (196 200 N)/(170 000 mm² + 13 500 mm²) = 1.07 N/mm², below 1.5 N/mm²`],
 ["d",`If the wall were thicker, the stress would be lower. Then why not 400 mm?`],
 ["v",`A thick wall gets hot inside when the cement reacts, and then it cools and shrinks. It's held by the base and cracks. So neither too thin nor too thick.`],
 ["h",`What happens at the bottom?`],
@@ -1057,13 +1201,15 @@ t = (130 800 − 13 500)/1000 = 117 mm`],
 ["v",`Put the wall on a rubber strip, so that it can slide. Then there's only the ring pull. But the joint must stay watertight for fifty years. Each way has its price.`],
 ["v",`If the wall is fixed at the base, the lowest part works as a cantilever. For a round tank that's about the lowest third of the height, for a rectangular one a quarter, and at least 1 m. This share isn't exact. It's a rule for a quick design, and IS 3370, Part 4, has tables for the exact values. [[tankfoot]] shows our tank.`],
 ["g",FIG.tankfoot,`A wall that's fixed at the floor. The lowest third bends like a cantilever, the rings above carry the rest.`],
-["v",`Only the yellow triangle of the pressure bends the foot. At the floor the water presses with 9.81 × 4 = 39.2 kN/m²:`],
-["b",`length: 4/3 = 1.33 m
-M = ½ × 39.2 × 1.33 × 1.33/3 = 11.6 kN·m on each metre, so upright bars on the wet side
-largest ring pull, at 4 − 1.33 = 2.67 m: T = 9.81 × 2.67 × 10/2 = 131 kN instead of 196`],
-["v",`In a rectangular tank there's no ring. Its walls bend like slabs, and pull on each other at the corners. A long wall works as a cantilever from the floor, a short one spans between the long walls. For example 3 m of water: the long wall gets M = 9.81 × 3³/6 = 44 kN·m at its foot, as in a retaining wall. If the tank is less than twice as long as wide, all four walls bend sideways as a frame, down to the lowest quarter.`],
+["v",`Only the yellow triangle of the pressure bends the foot. At the floor the water presses with 39.2 kN/m², as we found above:`],
+["b",`length of the cantilever: a third of 4 m = 1.33 m`],
+["b",`push of the triangle = ½ × 39.2 kN/m² × 1.33 m = 26.1 kN on each metre, and it acts a third of 1.33 m above the floor
+M = 26.1 kN × (1.33 m)/3 = 11.6 kN·m on each metre, so upright bars on the wet side`],
+["b",`the ring pull is largest above that, 4 m − 1.33 m = 2.67 m below the water level
+T = γ_w × depth × D/2 = (9.81 kN/m³ × 2.67 m × 10 m)/2 = 131 kN instead of 196 kN`],
+["v",`In a rectangular tank there's no ring. Its walls bend like slabs, and pull on each other at the corners. A long wall works as a cantilever from the floor, a short one spans between the long walls. For example 3 m of water: the long wall gets M = γ_w h³/6 = 9.81 × 27/6 = 44 kN·m on each metre at its foot, as in a retaining wall. If the tank is less than twice as long as wide, all four walls bend sideways as a frame, down to the lowest quarter.`],
 ["h",`How do I make concrete that doesn't let water through?`],
-["v",`At least M30, with a water–cement ratio of no more than 0.45 and at least 320 kg of cement. Pour without a break if you can. If you have to stop, put a water bar in the joint. Cure it for two weeks. Then fill it slowly and watch the level for seven days.`],
+["v",`At least M30, with a water–cement ratio of no more than 0.45 and at least 320 kg of cement in each m³. Pour without a break if you can. If you have to stop, put a water bar in the joint. Cure it for two weeks. Then fill it slowly and watch the level for seven days.`],
 ["t",`<table><caption>Rules of IS 3370</caption><thead><tr><th>What</th><th>Value</th></tr></thead><tbody><tr><td>Concrete</td><td>at least M30, 320 to 400 kg cement, water not above 0.45</td></tr><tr><td>Cover</td><td>45 mm on the wet side</td></tr><tr><td>Cracks</td><td>not above 0.2 mm</td></tr><tr><td>Allowed pull in the concrete, M25</td><td>1.3 straight, 1.8 N/mm² in bending</td></tr><tr><td>Allowed pull in the concrete, M30</td><td>1.5 straight, 2.0 N/mm² in bending</td></tr><tr><td>Allowed stress in the steel</td><td>Fe250: 115, ribbed bars: 130 N/mm²</td></tr><tr><td>Walls above 200 mm</td><td>two layers of steel, one on each face</td></tr><tr><td>First filling</td><td>not more than 1 m in a day</td></tr><tr><td>Curing</td><td>at least 14 days</td></tr></tbody></table>`],
 ["v",`Calculate it full and empty. Full, it's heavy in an earthquake. Empty, the wind can move it, and if it stands in wet ground, the ground water can lift it out.`],
 ["v",`The thickness must satisfy this, because the steel helps to carry the pull:`],
@@ -1091,32 +1237,37 @@ NAGAR.lesson(8,9,[
 ["h",`How much does a lintel carry?`],
 ["v",`Only the bricks inside the yellow triangle of [[archtri]]. Its sides rise at about 60°. The door is 1.5 m wide, and the wall 230 mm thick.`],
 ["g",FIG.archtri,`The wall carries itself around the door. Only the triangle rests on the lintel.`],
-["b",`height = side × sin 60° = 1.5 × sin 60° = 1.30 m`],
-["b",`weight = area of the triangle × thickness × 19 kN/m³ = ½ × 1.5 × 1.30 × 0.23 × 19 = 4.26 kN`],
+["b",`height = side × sin 60° = 1.5 m × 0.866 = 1.30 m`],
+["b",`area of the triangle = ½ × 1.5 m × 1.30 m = 0.975 m²`],
+["b",`weight = area × thickness × unit weight of bricks
+= 0.975 m² × 0.23 m × 19 kN/m³ = 4.26 kN`],
 ["d",`That's only as much as five or six people. I'd have designed it for the whole wall.`],
 ["v",`Then you'd have wasted steel. The moment of a triangular load is W L/6.`],
 ["v",`You can see why in [[tri89]]. Cut the lintel in the middle. The left support pushes up with W/2, at the distance L/2. The left half of the triangle weighs W/2 as well, and its middle is only L/6 away from the cut, a third of its length.`],
 ["g",FIG.tri89,`The triangle on the lintel. Left of the cut there are only two forces, the support and half of the load.`],
 ["b",`M = W/2 × L/2 − W/2 × L/6 = W L (1/4 − 1/12) = W L/6`],
-["b",`M = W L/6 = 4.26 × 1.5/6 = 1.06 kN·m`],
+["b",`M = W L/6 = (4.26 kN × 1.5 m)/6 = 1.06 kN·m`],
 ["d",`Then I can finish it. That's the beam from the second chapter, only very small.`],
-["b",`M_u = 1.5 × 1.06 = 1.59 kN·m
+["b",`M_u = 1.5 × 1.06 kN·m = 1.59 kN·m
 lintel 230 × 150 mm, d = 120 mm, M20, Fe415: A_st = 38 mm²
-least steel = 0.85 b d/f_y = 0.85 × 230 × 120/415 = 57 mm²
+least steel = 0.85 b d/f_y = (0.85 N/mm² × 230 mm × 120 mm)/(415 N/mm²) = 57 mm²
 two bars of 8 mm have 100 mm², enough`],
 ["d",`Is it always allowed to count on this arch?`],
 ["v",`No. Try the first part of [[brickarch]] and make the door wider. The triangle grows upward, and at some width the wall isn't high enough for it. It needs enough wall above, at least as high as the triangle and a bit more. And it needs wall on both sides, because an arch pushes outward. If the door is right at the corner of the house, there's nothing to push against. And if a floor slab rests on the wall just above the door, add its load.`],
 ["t",`<table><caption>How much wall a lintel carries (L = its span, h = height of the triangle)</caption><thead><tr><th>Wall above</th><th>Walls beside the door</th><th>Count</th></tr></thead><tbody><tr><td>at least 1.25 h</td><td>at least L/2 on both sides</td><td>the triangle</td></tr><tr><td>less than 1.25 h</td><td>at least L/2 on both sides</td><td>all bricks above, as an even load</td></tr><tr><td>at least 1.25 h</td><td>one side is too short</td><td>a block as high as L or as the wall, the lower one</td></tr><tr><td>any</td><td>both sides too short</td><td>all bricks above</td></tr></tbody></table>`],
 ["v",`The sides of the triangle rise at 45° in good brickwork and at 60° in poor. If there's a window or a slab inside the triangle, its load comes on the lintel as well.`],
 ["v",`From class: a door of 2 m, 1 m of wall on each side, 1.65 m of wall above. The span is 2.32 m, so 1 m is less than half of it. All bricks count.`],
-["b",`w_u = 1.5 × (weight of the wall + weight of the lintel) = 1.5 × (22 × 1.65 × 0.23 + 25 × 0.35 × 0.23) = 15.5 kN/m
-M_u = w_u L²/8 = 15.5 × 2.324²/8 = 10.5 kN·m`],
+["b",`the wall: 22 kN/m³ × 1.65 m × 0.23 m = 8.35 kN/m
+the lintel, 0.35 m deep: 25 kN/m³ × 0.35 m × 0.23 m = 2.01 kN/m`],
+["b",`w_u = 1.5 × (8.35 kN/m + 2.01 kN/m) = 15.5 kN/m`],
+["b",`M_u = w_u L²/8 = (15.5 kN/m × (2.324 m)²)/8 = 10.5 kN·m`],
 ["h",`How thick must a brick wall be?`],
 ["d",`These houses have walls of one brick, 230 mm. Is that enough?`],
 ["v",`A wall can buckle like a column. So compare its height with its thickness. If it's held by concrete slabs at the top and bottom, three quarters of the height count.`],
-["b",`effective height = 0.75 × height = 0.75 × 3.2 = 2.4 m → height/thickness = 2.4/0.23 = 10.4, and the code allows 27`],
+["b",`effective height = 0.75 × height = 0.75 × 3.2 m = 2.4 m
+effective height/thickness = (2.4 m)/(0.23 m) = 10.4, and the code allows 27`],
 ["d",`Far below. And a wall of half a brick, 115 mm?`],
-["b",`effective height/thickness = 2.4/0.115 = 20.9`],
+["b",`effective height/thickness = (2.4 m)/(0.115 m) = 20.9`],
 ["d",`Also below 27. So could it carry a floor?`],
 ["v",`The higher this number, the less stress you may use. At 10 it's about 0.89 of the full value, and at 20 about 0.6. And a thin wall is easily loaded off-centre. So use it only inside, to divide rooms.`],
 ["t",`<table><caption>Effective height of a wall</caption><thead><tr><th>Held how?</th><th>Share of H</th></tr></thead><tbody><tr><td>concrete floor at top and bottom</td><td>0.75</td></tr><tr><td>concrete at one end, timber at the other</td><td>0.85</td></tr><tr><td>timber at both ends, tied to the wall</td><td>1.00</td></tr><tr><td>held only at the bottom, like a garden wall</td><td>1.50</td></tr></tbody></table>`],
@@ -1127,8 +1278,8 @@ M_u = w_u L²/8 = 15.5 × 2.324²/8 = 10.5 kN·m`],
 ["v",`Not quite. The wall is weaker than its bricks, because the mortar between them is squeezed out sideways and pulls the bricks apart. Good thin joints are as important as good bricks. Fat joints make a weak wall.`],
 ["v",`The allowed stress comes from a table for the brick and the mortar, times three factors: one for slenderness, one for small areas, one for the shape of the brick. For bricks of 10 N/mm² in good mortar it begins at about 1 N/mm², 0.96 in mortar M1.`],
 ["v",`Now you can finish the wall of the row houses. For 10.4 the first factor is about 0.88, between 0.89 for 10 and 0.84 for 12. The wall is large enough that the second factor is 1. The third one is 1 as well if you want to be safe:`],
-["b",`allowed stress = 0.96 × 0.88 × 1 × 1 = 0.84 N/mm²
-allowed load on 1 m of wall = 0.84 × 1000 × 230/1000 = 193 kN`],
+["b",`allowed stress = 0.96 N/mm² × 0.88 × 1 × 1 = 0.84 N/mm²`],
+["b",`allowed load on 1 m of wall = stress × area = 0.84 N/mm² × 1000 mm × 230 mm = 193 000 N = 193 kN`],
 ["d",`And how much does really stand on it?`],
 ["v",`In such a house perhaps 60 kN on each metre at the ground floor. So the bricks are far from their limit. What endangers this wall is a push from the side.`],
 ["b",`sideways, along the wall: 0.1 + f_d/6, but not above 0.5 N/mm²`],
@@ -1167,64 +1318,81 @@ NAGAR.lesson(8,10,[
 ["v",`These are stress distributions. In [[prestress]] the height of the girder runs upwards and the stress sideways. You add them one by one.`],
 ["h",`How does it work in numbers?`],
 ["v",`The girder is 300 × 600 mm. The wires pull with 1000 kN, 150 mm below the middle.`],
-["b",`A = 300 × 600 = 180 000 mm²
-Z = b D²/6 = 300 × 600²/6 = 18 × 10⁶ mm³
-pressing: P/A = 1 000 000/180 000 = 5.56
-because it's off-centre: P e/Z = 1 000 000 × 150/(18 × 10⁶) = 8.33 N/mm²`],
-["d",`At the bottom that makes 5.56 + 8.33 = 13.9, pressed. At the top 5.56 − 8.33 = −2.8. That's a pull!`],
-["v",`But the girder has its own weight. As soon as it's pressed, it lifts itself in the middle, and its weight bends it down again by 3.13.`],
+["b",`area: A = 300 mm × 600 mm = 180 000 mm²
+Z = b D²/6 = (300 mm × (600 mm)²)/6 = 18 × 10⁶ mm³`],
+["b",`pressing: P/A = (1 000 000 N)/(180 000 mm²) = 5.56 N/mm²`],
+["b",`because the wires lie e = 150 mm off the middle, they also bend the girder: P e/Z = (1 000 000 N × 150 mm)/(18 × 10⁶ mm³) = 8.33 N/mm²`],
+["d",`At the bottom that makes 5.56 + 8.33 = 13.9 N/mm², pressed. At the top it's 5.56 − 8.33 = −2.8 N/mm². That's a pull!`],
+["v",`But the girder has its own weight. As soon as it's pressed, it lifts itself in the middle, and its weight bends it down again. The girder is 10 m long.`],
+["b",`own weight = 0.3 m × 0.6 m × 25 kN/m³ = 4.5 kN/m
+M = (4.5 kN/m × (10 m)²)/8 = 56.25 kN·m
+M/Z = (56.25 × 10⁶ N·mm)/(18 × 10⁶ mm³) = 3.125 N/mm²`],
 ["b",`stress = P/A ± P e/Z ± M/Z
-top: 5.556 − 8.333 + 3.125 = 0.35
-bottom: 5.556 + 8.333 − 3.125 = 10.76`],
-["b",`traffic 10 kN/m on 10 m: M = 10 × 10²/8 = 125 kN·m, M/Z = 125 × 10⁶/(18 × 10⁶) = 6.94
-with traffic: top 0.35 + 6.94 = 7.29
-bottom 10.76 − 6.94 = 3.82 N/mm²`],
+top: 5.556 − 8.333 + 3.125 = 0.35 N/mm²
+bottom: 5.556 + 8.333 − 3.125 = 10.76 N/mm²`],
+["b",`traffic of 10 kN/m: M = (10 kN/m × (10 m)²)/8 = 125 kN·m
+M/Z = (125 × 10⁶ N·mm)/(18 × 10⁶ mm³) = 6.94 N/mm²`],
+["b",`with traffic, top: 0.35 + 6.94 = 7.29 N/mm²
+bottom: 10.76 − 6.94 = 3.82 N/mm²`],
 ["v",`These are the numbers in [[prestress]], from left to right. In the second part of [[pressbooks]] you see them change while the lorry drives on.`],
 ["d",`All four numbers are positive. So there's never any pull, with or without traffic.`],
 ["v",`And that's why there are two moments to check. When it's just been pressed and is still empty, and when it's full. A girder can fail because it isn't loaded.`],
 ["t",`<table><caption>How much pull do you allow?</caption><thead><tr><th>Name</th><th>Meaning</th></tr></thead><tbody><tr><td>Full</td><td>no pull at all in daily use</td></tr><tr><td>Limited</td><td>a little pull, but no cracks</td></tr><tr><td>Partial</td><td>fine cracks, and ordinary bars take the pull</td></tr></tbody></table>`],
 ["v",`When does it crack? When the pull at the bottom reaches 0.7 √f_ck. The moment must first use up the pressure P/A + P e/Z there and then this pull. Multiply all three by Z:`],
 ["b",`M_cr = f_cr Z + P Z/A + P e`],
-["b",`our girder in M40: f_cr = 0.7 √40 = 4.43 N/mm² = 4430 kN/m², Z = 0.018 m³
-M_cr = 4430 × 0.018 + 1000 × 0.018/0.18 + 1000 × 0.15 = 80 + 100 + 150 = 330 kN·m`],
-["b",`weight and traffic together: 56 + 125 = 181 kN·m
-load factor against cracks = 330/181 = 1.8`],
+["b",`our girder in M40: f_cr = 0.7 √40 = 4.43 N/mm² = 4430 kN/m²
+Z = 0.018 m³, A = 0.18 m², P = 1000 kN, e = 0.15 m`],
+["b",`f_cr Z = 4430 kN/m² × 0.018 m³ = 80 kN·m
+P Z/A = (1000 kN × 0.018 m³)/(0.18 m²) = 100 kN·m
+P e = 1000 kN × 0.15 m = 150 kN·m`],
+["b",`M_cr = 80 + 100 + 150 = 330 kN·m`],
+["b",`weight and traffic together: 56 kN·m + 125 kN·m = 181 kN·m
+load factor against cracks = (330 kN·m)/(181 kN·m) = 1.8`],
 ["v",`There's another picture. In the middle of the girder the pull P in the wire and the push in the concrete form a pair. When a load comes, the wire's force hardly changes, but the push moves up by M/P. The line of the push is called the pressure line or C-line.`],
-["b",`how far it moves: 181/1000 = 0.181 m above the wire
-the wire lies 0.15 m below the middle, so the push acts 0.181 − 0.15 = 0.031 m above it
-the middle third reaches up to 0.6/6 = 0.1 m, so nothing is pulled`],
+["b",`how far it moves: M/P = (181 kN·m)/(1000 kN) = 0.181 m above the wire
+the wire lies 0.15 m below the middle, so the push acts 0.181 m − 0.15 m = 0.031 m above the middle
+the middle third reaches up to D/6 = (0.6 m)/6 = 0.1 m, so nothing is pulled`],
 ["h",`Can I look at it in another way?`],
 ["v",`If the wire hangs in a curve, it wants to become straight. So it pushes the concrete up along its whole length, like a bow.`],
-["b",`w = 8 P e/L² = 8 × 1000 × 0.15/10² = 12 kN/m`],
-["d",`The girder weighs 4.5 and the traffic 10. So the wire carries 12 of the 14.5! The concrete only has to deal with the rest.`],
+["b",`w = 8 P e/L² = (8 × 1000 kN × 0.15 m)/(10 m)² = 12 kN/m`],
+["d",`The girder weighs 4.5 kN/m and the traffic 10 kN/m. So the wire carries 12 of the 14.5 kN/m! The concrete only has to deal with the rest.`],
 ["v",`This is called load balancing. The formula comes from the simple beam: the even load w makes the moment w L²/8 in the middle, and the wire makes P e there. Set them equal. For many engineers it's the clearest way to think about it.`],
 ["t",`<table><caption>Which shape balances which load</caption><thead><tr><th>Wire</th><th>Pushes up with</th><th>Balances</th></tr></thead><tbody><tr><td>Straight, at the middle</td><td>nothing</td><td>no load, only presses</td></tr><tr><td>Straight, below the middle</td><td>a constant moment P e</td><td>no load exactly</td></tr><tr><td>Bent once in the middle, dip e</td><td>2 P sin θ = 4 P e/L at the bend</td><td>one load in the middle</td></tr><tr><td>Parabola, dip e</td><td>8 P e/L² on each metre</td><td>an even load</td></tr></tbody></table>`],
 ["v",`[[tendon810]] shows how such wires push.`],
 ["g",FIG.tendon810,`Tendon profiles. Three wires and what they do to the girder.`],
-["b",`GATE 2017: 8 m, 30 kN/m, P = 1600 kN: e = 30 × 8²/(8 × 1600) = 0.15 m`],
+["v",`Turn it round, and you get the e for a given load. From GATE 2017: a span of 8 m, 30 kN/m and P = 1600 kN.`],
+["b",`e = w L²/(8 P) = (30 kN/m × (8 m)²)/(8 × 1600 kN) = 0.15 m`],
 ["d",`So the wire should have the shape of the moment diagram, upside down.`],
 ["v",`Exactly. Such a wire is called concordant, and in a continuous girder it causes no extra reactions.`],
 ["h",`Why was this invented so late?`],
 ["d",`The idea is simple. Why didn't people do it a hundred and fifty years ago?`],
 ["v",`They tried, with ordinary steel, and after a few months the pressure was gone. Concrete shrinks and creeps, so it gets shorter. The steel gets shorter with it, and its pull disappears.`],
-["b",`loss = E × lost strain = 200 000 × 0.0008 = 160 N/mm²`],
-["b",`ordinary steel: 200 − 160 = 40 left
-very strong steel: 1200 − 160 = 1040 left`],
+["v",`Say each metre of concrete gets 0.8 mm shorter over the years. That's a strain of 0.0008.`],
+["b",`loss = E × lost strain = 200 000 N/mm² × 0.0008 = 160 N/mm²`],
+["v",`Ordinary steel can be stretched to about 200 N/mm², very strong steel to 1200 N/mm².`],
+["b",`ordinary steel: 200 − 160 = 40 N/mm² are left
+very strong steel: 1200 − 160 = 1040 N/mm² are left`],
 ["d",`So the loss is the same, but the strong steel can afford it.`],
 ["v",`Eugène Freyssinet understood this around 1930. Only then did it work.`],
 ["h",`What is lost along the way?`],
 ["v",`When the concrete is pressed, it gets shorter at once. It creeps and shrinks later. The steel itself relaxes a little. If the wires are pulled through a curved tube, there's friction. And at the ends, the wedges slip by a few millimetres. In all about 15 to 25 %.`],
 ["t",`<table><caption>Losses, one by one</caption><thead><tr><th>Loss</th><th>Formula</th><th>Stretched first</th><th>Stretched later</th></tr></thead><tbody><tr><td>Friction in the tube</td><td>P (μ α + k x)</td><td>no</td><td>yes</td></tr><tr><td>Slip of the wedges</td><td>E_s × slip/L</td><td>no</td><td>yes</td></tr><tr><td>Concrete shortens at once</td><td>m f_c</td><td>yes</td><td>only if the wires are pulled one after the other</td></tr><tr><td>Creep</td><td>θ m f_c</td><td>yes</td><td>yes</td></tr><tr><td>Shrinkage</td><td>ε E_s</td><td>0.0003</td><td>0.0002/log(t + 2), t in days</td></tr><tr><td>Steel relaxes</td><td>2 to 5 %</td><td>yes</td><td>yes</td></tr></tbody></table>`],
 ["v",`f_c is the stress in the concrete beside the wire. GATE 2010: 120 × 200 mm, 150 kN at 20 mm below the middle, m = 7, 800 N/mm² in the steel:`],
-["b",`f_c = P/A + P e²/I, with A = 120 × 200 = 24 000 mm² and I = 120 × 200³/12 = 80 × 10⁶ mm⁴
-f_c = 150 000/24 000 + 150 000 × 20²/(80 × 10⁶) = 6.25 + 0.75 = 7 N/mm²`],
-["b",`loss = m f_c = 7 × 7 = 49 N/mm², and 49/800 = 6.1 %`],
-["v",`GATE 2020, friction: 15 m long, a dip of 120 mm, μ = 0.35, k = 0.0015, pulled from one end. The direction changes by 8 × 0.12/15 = 0.064:`],
-["b",`loss = μ α + k x = 0.35 × 0.064 + 0.0015 × 15 = 0.045 = 4.5 %`],
+["b",`A = 120 mm × 200 mm = 24 000 mm²
+I = (120 mm × (200 mm)³)/12 = 80 × 10⁶ mm⁴`],
+["b",`f_c = P/A + P e²/I
+P/A = (150 000 N)/(24 000 mm²) = 6.25 N/mm²
+P e²/I = (150 000 N × (20 mm)²)/(80 × 10⁶ mm⁴) = 0.75 N/mm²
+f_c = 6.25 + 0.75 = 7 N/mm²`],
+["b",`loss = m f_c = 7 × 7 N/mm² = 49 N/mm²
+share = (49 N/mm²)/(800 N/mm²) = 0.061 = 6.1 %`],
+["v",`GATE 2020, friction: 15 m long, a dip of 120 mm, μ = 0.35, k = 0.0015, pulled from one end. The k is for each metre. The direction changes by α = 8 × (dip)/(length) = 8 × 0.12/15 = 0.064 radians:`],
+["b",`loss = μ α + k x = 0.35 × 0.064 + 0.0015 per metre × 15 m = 0.045 = 4.5 %`],
 ["v",`If three wires are pulled one after the other, the last one loses nothing, and the first is shortened twice. So on average they lose as much as one wire causes.`],
 ["b",`shrinkage of wires stretched later: strain = 0.0002/log₁₀(t + 2), t is the age of the concrete in days (IS 1343)
-t = 28: 200 000 × 0.0002/log 30 = 27 N/mm²`],
-["d",`In my class notes there's ln in that formula. Then it would be 12.`],
+t = 28 days: strain = 0.0002/log 30 = 0.000135
+loss = 200 000 N/mm² × 0.000135 = 27 N/mm²`],
+["d",`In my class notes there's ln in that formula. Then it would be 12 N/mm².`],
 ["v",`The code means the logarithm to the base 10. With ln the loss comes out much too small.`],
 ["d",`So I have to start with more than I need.`],
 ["h",`What's the difference between the two methods?`],
@@ -1245,16 +1413,23 @@ at the end: η (P/A + P e/Z) − (M_d + M_L)/Z = −f_ct`],
 so η f_cc + f_ct = [M_d (1 − η) + M_L]/Z`],
 ["v",`So this is what Z needs. The own weight counts only with the small share 1 − η, because you can balance it by placing the wire lower:`],
 ["b",`Z ≥ [M_d (1 − η) + M_L]/(η f_cc + f_ct)`],
-["b",`from class: 12 m, 250 mm wide, 25 kN/m, η = 0.8, 17 and 1.4 N/mm²
-M_L = 25 × 12²/8 = 450 kN·m, own weight for D = 0.87 m: M_d = 0.25 × 0.87 × 25 × 12²/8 = 98 kN·m
-Z = (98 × 0.2 + 450) × 10⁶/(0.8 × 17 + 1.4) = 31.3 × 10⁶ mm³
-Z = b D²/6 gives D = 0.87 m, so take 900 mm`],
+["v",`From class: a span of 12 m, 250 mm wide, traffic of 25 kN/m, η = 0.8, f_cc = 17 N/mm² and f_ct = 1.4 N/mm². The own weight needs a depth, so guess D = 0.87 m first.`],
+["b",`M_L = (25 kN/m × (12 m)²)/8 = 450 kN·m`],
+["b",`own weight = 0.25 m × 0.87 m × 25 kN/m³ = 5.44 kN/m
+M_d = (5.44 kN/m × (12 m)²)/8 = 98 kN·m`],
+["b",`M_d (1 − η) + M_L = 98 kN·m × 0.2 + 450 kN·m = 470 kN·m = 470 × 10⁶ N·mm`],
+["b",`η f_cc + f_ct = 0.8 × 17 N/mm² + 1.4 N/mm² = 15 N/mm²`],
+["b",`Z = (470 × 10⁶ N·mm)/(15 N/mm²) = 31.3 × 10⁶ mm³`],
+["b",`Z = b D²/6, so D = √(6 Z/b) = √((6 × 31.3 × 10⁶ mm³)/(250 mm)) = 867 mm. The guess was right, and we take 900 mm.`],
 ["v",`Now the force. With 900 mm: A = 0.225 m², Z = 0.03375 m³ and M_d = 101 kN·m. At the bottom, the stress from the wires must lie between two limits:`],
-["b",`at the end: 0.8 (P/A + P e/Z) ≥ (101 + 450)/33.75 − 1.4 = 14.9, so P/A + P e/Z ≥ 18.7 N/mm²
-at the start: P/A + P e/Z ≤ 17 + 101/33.75 = 20.0 N/mm²`],
-["b",`choose P = 2000 kN: P/A = 2000/225 = 8.89
-so P e/Z lies between 9.8 and 11.1
-e between 165 and 187 mm, take 175 mm`]
+["b",`stress from all loads = (101 + 450) kN·m/(0.03375 m³) = 16 330 kN/m² = 16.3 N/mm²`],
+["b",`at the end: 0.8 (P/A + P e/Z) ≥ 16.3 N/mm² − 1.4 N/mm² = 14.9 N/mm², so P/A + P e/Z ≥ (14.9 N/mm²)/0.8 = 18.7 N/mm²`],
+["b",`stress from the own weight = (101 kN·m)/(0.03375 m³) = 2990 kN/m² = 3.0 N/mm²
+at the start: P/A + P e/Z ≤ 17 N/mm² + 3.0 N/mm² = 20.0 N/mm²`],
+["b",`choose P = 2000 kN: P/A = (2000 kN)/(0.225 m²) = 8890 kN/m² = 8.89 N/mm²`],
+["b",`so P e/Z lies between 18.7 − 8.89 = 9.8 N/mm² and 20.0 − 8.89 = 11.1 N/mm²`],
+["b",`1 mm of e gives P/Z = (2 000 000 N)/(33.75 × 10⁶ mm³) = 0.0593 N/mm²
+so e lies between 9.8/0.0593 = 165 mm and 11.1/0.0593 = 187 mm, take 175 mm`]
 ]);
 NAGAR.scene(8,10,{
 talk:[
@@ -1286,10 +1461,13 @@ NAGAR.lesson(8,11,[
 ["v",`This is the design response spectrum, [[spectrum]]. The period T of the building runs sideways, and S_a/g upwards. There's a level part at 2.5 for short periods, then it falls with 1/T.`],
 ["d",`A low building is in the flat part at the top. A very tall one is far to the right, where it's less. And on soft soil the flat part is much longer.`],
 ["v",`For an ordinary frame, there's a simple formula. It isn't derived. People measured how real buildings swing and drew a line through the values. The new school has four floors and is 13.2 m high.`],
-["b",`T = 0.075 h^0.75 = 0.075 × 13.2^0.75 = 0.52 s → Sa/g = 2.5`],
+["b",`T = 0.075 h^0.75, with h in metres and T in seconds
+= 0.075 × 13.2^0.75 = 0.52 s`],
+["v",`At 0.52 s we're still on the level part of the spectrum, so Sa/g is 2.5.`],
 ["v",`The school stands in zone III, so Z = 0.16. A school has I = 1.5, and R is 5. I'll explain R in a moment. All floors together weigh 11 500 kN.`],
-["b",`Ah = (0.16/2) × (1.5/5) × 2.5 = 0.06`],
-["b",`VB = 0.06 × 11 500 = 690 kN`],
+["b",`Ah = (Z/2) × (I/R) × (Sa/g)
+= (0.16/2) × (1.5/5) × 2.5 = 0.06, so 6 % of the weight`],
+["b",`VB = Ah × W = 0.06 × 11 500 kN = 690 kN`],
 ["h",`What is R?`],
 ["d",`R is 5. So we divide the real force by 5? That sounds dangerous!`],
 ["v",`It is, if you don't know what you promise in return. A building that stayed completely undamaged would have to be five times as strong. Nobody could pay for that. So we let it be damaged in a strong earthquake, but in such a way that it doesn't fall. The steel stretches back and forth and uses up the energy.`],
@@ -1297,12 +1475,18 @@ NAGAR.lesson(8,11,[
 ["v",`Yes. If you use 5 and then save on the ties, you've broken that promise.`],
 ["h",`How is the force shared among the floors?`],
 ["v",`The higher a floor is, the more it swings. So the force grows with the square of the height.`],
-["b",`Q_i = V_B × W_i h_i²/Σ(W h²), W_i is the weight of the floor and h_i its height above the ground
-three floors of 3000 kN at 3.3, 6.6 and 9.9 m, the roof 2500 kN at 13.2 m: Σ(W h²) = 892 980 kN·m²
-first floor: 690 × 3000 × 3.3²/892 980 = 25 kN
-second: 101 kN
-third: 227 kN
-roof: 690 × 2500 × 13.2²/892 980 = 337 kN`],
+["b",`Q_i = V_B × W_i h_i²/Σ(W h²), W_i is the weight of the floor and h_i its height above the ground`],
+["v",`The three floors weigh 3000 kN each and lie at 3.3 m, 6.6 m and 9.9 m. The roof weighs 2500 kN and lies at 13.2 m. First W h² for each:`],
+["b",`first floor: 3000 kN × (3.3 m)² = 32 670 kN·m²
+second: 3000 kN × (6.6 m)² = 130 680 kN·m²
+third: 3000 kN × (9.9 m)² = 294 030 kN·m²
+roof: 2500 kN × (13.2 m)² = 435 600 kN·m²
+Σ(W h²) = 892 980 kN·m²`],
+["v",`Each floor gets its share of the 690 kN:`],
+["b",`first floor: 690 kN × 32 670/892 980 = 25 kN
+second: 690 kN × 130 680/892 980 = 101 kN
+third: 690 kN × 294 030/892 980 = 227 kN
+roof: 690 kN × 435 600/892 980 = 337 kN`],
 ["g",FIG.storey811,`The school with the force on each floor. Added up from the top, they give the shear in each storey.`],
 ["v",`[[storey811]] shows them. The columns of a floor must carry all the forces above them. So add them up from the roof downwards. At the ground all 690 kN arrive.`],
 ["d",`The roof gets almost half of it. So a water tank on the roof is the worst thing I can do.`],
@@ -1312,7 +1496,7 @@ roof: 690 × 2500 × 13.2²/892 980 = 337 kN`],
 ["v",`The second part of [[quakes]] shows it moving. How it looks with a real house, you see in [[25hCATGKSbI]]. Watch only the ground floor there.`],
 ["s",`quakes`,`Where the force comes from, an open ground floor, and the choice between strong and weak columns.`],
 ["y",`25hCATGKSbI`,`A full-size wooden building with a soft ground floor collapses on a shaking table (1 minute).`],
-["d",`If the ground moves by 10 cm and five floors share it, each gets 2 cm. Here one floor had to take all 10.`],
+["d",`If the ground moves by 10 cm and five floors share it, each gets 2 cm. Here one floor had to take all 10 cm.`],
 ["v",`And no column can do that. So if you need parking below, put in concrete walls from the foundation to the roof.`],
 ["v",`The second danger is twisting. If the stiff walls are all on one side, the building turns around them. The third is a short column, for example beside a half-height wall. It's stiffer than its neighbours, so it attracts more force and breaks first.`],
 ["h",`Where should it be damaged?`],
