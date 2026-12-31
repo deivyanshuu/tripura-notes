@@ -69,6 +69,7 @@ an arrow of size 5, one of size 6, and their product has the size 15: sin θ = 1
 ["v",`In this act we'll take every body as rigid: it doesn't change its shape. In [[5.1#What is stress, and what is strain?|chapter 5.1]] we'll ask how much it does. Bodies at rest are called statics. If they move, and you only describe how, it's kinematics. If you ask for the forces behind it, it's kinetics.`],
 ["t",`<table><caption>How forces can lie</caption><thead><tr><th>Name</th><th>Meaning</th><th>Example</th></tr></thead><tbody><tr><td>In one line</td><td>all on the same line</td><td>a rod that is pulled</td></tr><tr><td>Meeting in a point</td><td>all lines cross in one point</td><td>the joint of a truss</td></tr><tr><td>Parallel</td><td>same direction, or opposite</td><td>loads on a beam and its supports</td></tr><tr><td>General</td><td>anything else</td><td>wind and weight on a frame</td></tr><tr><td>In space</td><td>not all in one flat drawing</td><td>a tripod</td></tr></tbody></table>`]
 ]);
+NAGAR.sheet(1,1,[[`Dot product`,`A·B = A B cos θ = a_x b_x + a_y b_y + a_z b_z`],[`Part of A along B`,`(A·B)/(size of B)`],[`Work`,`force × movement along the force`],[`Cross product`,`size of A × B = A B sin θ`]]);
 NAGAR.scene(1,1,{
 talk:[
 ["n",`Morning, the first walk. An electricity pole leans over the empty plot. Two stay wires hold its head, and both are pulled tight.`],
@@ -211,6 +212,7 @@ string = mass behind it × a
 7 kg and 2 kg, pulled with 27 N: a = (27 N)/(9 kg) = 3 m/s²
 string to the 2 kg: 2 kg × 3 m/s² = 6 N`]
 ]);
+NAGAR.sheet(1,3,[[`Bodies on one string`,`a = pull/(all masses)<br>pull in the string = mass behind it × a`]]);
 NAGAR.scene(1,3,{
 talk:[
 ["n",`In the temple, the bell lies on the floor. One of its ropes has rotted through. Deivyanshuu ties two new ropes to the beams above, one steep and one much flatter.`],
@@ -303,6 +305,7 @@ P = 20 kN × tan(3.6° + 5.7°) = 20 kN × 0.164 = 3.3 kN
 ["v",`Try it in the third part of [[rubs]]. The ratio goes from about 10 to about 50. So 50 N would hold 2500 N.`],
 ["s",`rubs`,`First part: push a crate. Second part: climb a ladder (it weighs 150 N, the person 700 N). Third part: a rope round a post.`]
 ]);
+NAGAR.sheet(1,4,[[`Angle at which it starts to slide`,`tan α = μ`],[`Sliding down a slope`,`a = g (sin α − μk cos α)`],[`Two blocks that move together`,`F = μ (M + m) g at most`],[`Screw, angle of the thread`,`tan α = p/(π d)`]]);
 NAGAR.scene(1,4,{
 talk:[
 ["n",`The first rain has turned the lane behind the cinema to mud. Deivyanshuu comes down the ramp with a crate of tiles, slips, and only just stays standing.`],
@@ -368,6 +371,7 @@ dV/dx = −w`],
 ["g",FIG.over15,`A beam with a load on both ends that stick out. It bends upward everywhere.`],
 ["v",`Then it can be bent upward everywhere, as in [[over15]]. The steel belongs to the top there, all along.`]
 ]);
+NAGAR.sheet(1,5,[[`Whole load of a triangle`,`½ × length × height, a third of the length from its high side`]]);
 NAGAR.scene(1,5,{
 talk:[
 ["n",`A 3 m plank lies across the market drain. Deivyanshuu steps on it. It bends, creaks, and springs back. Underneath, near the middle, the wood has split.`],
@@ -425,6 +429,7 @@ F = −(6.67 kN)/0.707 = −9.43 kN`],
 ["d",`Then why build them at all?`],
 ["v",`They hold the long members in place so that they don't bend out, and they may be needed when the load is somewhere else, for example with wind. In a problem, cross them out first, and half the work is done.`]
 ]);
+NAGAR.sheet(1,6,[[`Space frame, just enough bars`,`m = 3j − 6`]]);
 NAGAR.scene(1,6,{
 talk:[
 ["n",`Inside the cinema, light falls through the roof. One steel truss has a diagonal that is bent like a bow. All its other members are straight.`],
@@ -495,6 +500,7 @@ hollow cone: h/3`],
 ["d",`So I could find the concrete in a ring beam without any integration.`],
 ["v",`Yes. Find the area of the section and the circle that its centroid goes round, and multiply.`]
 ]);
+NAGAR.sheet(1,7,[[`Shape with a hole`,`x̄ = (A₁ x₁ − A₂ x₂)/(A₁ − A₂)`],[`Below the curve y = k xⁿ`,`area = b h/(n + 1)<br>b/(n + 2) from the high side`]]);
 NAGAR.scene(1,7,{
 talk:[
 ["n",`Evening at the temple. An old priest carries a wide brass plate of prasād through the crowd on one flat hand. Deivyanshuu tries the same, and the halwa begins to slide.`],
@@ -564,6 +570,7 @@ together 2.67 + 8 = 10.67 m⁴`],
 ["d",`I've also seen "moment of inertia" in kg·m². Is that the same thing?`],
 ["v",`No, only the name is the same. That one is about mass, and it tells you how hard it is to make a wheel spin. Ours is about area, in mm⁴, and tells you how hard a section is to bend. Look at the unit and you'll know which one is meant.`]
 ]);
+NAGAR.sheet(1,8,[[`Section modulus of a rectangle`,`Z = I/y_max = b d²/6`]]);
 NAGAR.scene(1,8,{
 talk:[
 ["n",`On the cinema roof, Deivyanshuu puts a bamboo slat flat across two bricks and sets a water pot on it. The slat sags almost to the floor. Then Deivyanshuu turns the slat on its edge and puts the pot back. Now it hardly bends.`],
@@ -659,6 +666,7 @@ f = ω/2π = (10 rad/s)/2π = 1.59 Hz`],
 ["d",`Is a shorter period always better?`],
 ["v",`Not always. In an earthquake, the ground shakes fastest in the short periods. A stiff, low building may feel it more than a tall, flexible one. So you first find out what's going to shake the structure, and then keep its period away from that.`]
 ]);
+NAGAR.sheet(1,9,[[`Free swing`,`d²x/dt² + ω² x = 0<br>x = A sin(ω t + φ)`],[`Frequency`,`f = 1/T = ω/(2π)`],[`Pendulum`,`ωn = √(g/l)`],[`Spring with its own mass`,`ω = √[k/(m + spring/3)]`]]);
 NAGAR.scene(1,9,{
 talk:[
 ["n",`An afternoon wind is blowing. The old water tank stands on four thin legs and rocks slowly from side to side. When the wind drops, it keeps rocking for a while, and then it stops.`],

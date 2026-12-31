@@ -108,6 +108,7 @@ in N and mm: ½ × 7 × 400 x (450 − x/3) = 90 × 10⁶, so x = 162 mm`],
 ["d",`If the steel has lost a third, I can't just plaster it over.`],
 ["v",`No. Plaster would hide the rust and not stop it. Put props under it first. Take off all loose concrete, clean the bars, and add new ones where too much is gone. Then use dense repair mortar with enough cover. If salt is in the whole beam, replace it.`]
 ]);
+NAGAR.sheet(8,1,[[`Stress in the steel`,`σ_st = M/[A_st (d − x/3)] = m σ_cbc (d − x)/x`],[`Moment at the first crack`,`M_cr = f_cr I/y`]]);
 NAGAR.scene(8,1,{
 talk:[
 ["n",`On the verandah of the old school lies a large piece of concrete that has fallen from the beam. On its underside is the brown print of a bar.`],
@@ -463,6 +464,7 @@ moment = 529 100 N × 503 mm = 266 × 10⁶ N·mm`],
 ["d",`Now I can answer both questions. The drawing was correct. It gives 239 kN·m, and 236 kN·m are needed. The beam that was built has only 45 % of the steel, and half of the strength.`],
 ["v",`And the beam sagged because its steel had yielded. It was under-reinforced, and that's the reason why the people were warned in time.`]
 ]);
+NAGAR.sheet(8,2,[[`Strength of a material`,`f_ck = mean − 1.65 σ`],[`Design strengths`,`0.446 f_ck<br>0.87 f_y`],[`Lever arm`,`z = d − 0.42 xu`],[`Moment without xu`,`Mu = 0.87 fy Ast d [1 − Ast fy/(fck b d)]`],[`Limit of the neutral axis`,`xu,max/d = 0.0035/(0.0035 + yield strain)<br>yield strain = 0.87 fy/E_s + 0.002`],[`Steel at the limit`,`Ast,lim = 0.36 fck b xu,max/(0.87 fy)`],[`Steel stress in daily use`,`fs = 0.58 fy × (steel needed)/(steel provided)`],[`Edge beam (L)`,`bf = l0/12 + bw + 3 Df`],[`T-beam alone`,`b_f = l₀/(l₀/b + 4) + b_w`],[`L-beam alone`,`b_f = 0.5 l₀/(l₀/b + 4) + b_w`],[`Axis below the slab`,`yf = 0.15 xu + 0.65 Df, up to Df`],[`Balance below the slab`,`0.87 fy Ast = 0.36 fck bw xu + 0.446 fck (bf − bw) yf`]]);
 NAGAR.scene(8,2,{
 talk:[
 ["n",`The main beam of the market hall has sagged so much that you can see it from the door. There are wide cracks on its underside. The town's engineer has drilled into it and found three steel bars of 16 mm diameter.`],
@@ -585,6 +587,7 @@ if M_t is larger than M_u, put steel for M_t − M_u on the other side as well`]
 ["b",`A_sv = T_u s_v/(b₁ d₁ 0.87 f_y) + V_u s_v/(2.5 d₁ 0.87 f_y)`],
 ["v",`Put thin bars along the sides too, if a twisted beam is deeper than 450 mm, or any beam deeper than 750 mm. Together 0.1 % of the web, half on each side, no more than 300 mm apart.`]
 ]);
+NAGAR.sheet(8,3,[[`Left for the stirrups`,`V_us = (τ_v − τ_c) b d`],[`Leaning stirrups`,`V_us = 0.87 f_y A_sv d (sin α + cos α)/s_v`],[`Bent-up bars`,`V_us = 0.87 f_y A_sv sin α`],[`Beam whose depth changes`,`τ_v = (V_u ± M_u tan β/d)/(b d)`],[`Bars at a support`,`L_d ≤ 1.3 M₁/V + L₀`],[`Torsion, long bars`,`M_e = M_u + M_t`],[`Torsion, stirrups`,`A_sv = T_u s_v/(b₁ d₁ 0.87 f_y) + V_u s_v/(2.5 d₁ 0.87 f_y)`]]);
 NAGAR.scene(8,3,{
 talk:[
 ["n",`In the cinema, a crack runs up from each end of the long balcony beam, leaning towards the middle. Where the plaster is gone, thin stirrups can be seen, almost half a metre apart.`],
@@ -730,6 +733,7 @@ M_u = (14 kN/m × (1.70 m)²)/8 = 5.06 kN·m`],
 ["b",`least steel: 0.12 % of the section = 0.0012 × 1000 mm × 150 mm = 180 mm²`],
 ["v",`So the least steel decides. So 10 mm bars every 300 mm. Where people crowd, count 5 kN/m².`]
 ]);
+NAGAR.sheet(8,4,[[`Two-way slab, corners free`,`α_x = r⁴/[8 (1 + r⁴)]<br>α_y = r²/[8 (1 + r⁴)]<br>r = l_y/l_x`],[`Square slab at collapse`,`m = w L²/24`]]);
 NAGAR.scene(8,4,{
 talk:[
 ["n",`In a narrow lane, a balcony hangs down against the wall. In the broken edge, the bars can be seen. There are many of them.`],
@@ -895,6 +899,7 @@ needed: 0.36 × (1.5625 − 1) × 25/415 = 0.0122`],
 ["d",`I'd look at the ties before the concrete is poured: the spacing, and whether the ends are bent inward.`],
 ["v",`Bent into the core by 135°. If they're bent only by 90°, they open as soon as the outer concrete falls off. Then you have no ties at all.`]
 ]);
+NAGAR.sheet(8,5,[[`Slenderness`,`l_e/D, short below 12`],[`Reduction of the extra moment`,`k = (P_uz − P_u)/(P_uz − P_b)`],[`First size, 1 % of steel`,`A_g = P_u/(0.396 f_ck + 0.0067 f_y)`],[`Spiral`,`(volume of the spiral)/(volume of the core) ≥ 0.36 (A_g/A_core − 1) f_ck/f_y`]]);
 NAGAR.scene(8,5,{
 talk:[
 ["n",`On the ground floor of the vegetable market, one column has burst in the middle. Its bars stand out like the ribs of an open basket.`],
@@ -1043,6 +1048,7 @@ limit: B/6 = (2.4 m)/6 = 0.40 m`],
 ["d",`And a raft?`],
 ["v",`It's a whole floor turned upside down. The columns are its supports, and the ground is its load.`]
 ]);
+NAGAR.sheet(8,6,[[`Depth from the moment, Fe500`,`d = √[M_u/(0.133 f_ck B)]`],[`Punching force`,`P_u − q_u × (area inside the ring)`],[`Pressure below`,`p = P/A ± M/Z`]]);
 NAGAR.scene(8,6,{
 talk:[
 ["n",`On the site of the new hall, the old footing has been dug out. In its middle is a hole, and around it lies a ring of broken concrete.`],
@@ -1149,6 +1155,7 @@ so 12 mm bars every 200 mm`],
 ["v",`And a pipe with holes at the bottom of the gravel, which leads the water away to the side. Without the drain, the push would be 2.2 times as large, and all this calculation would be worthless.`],
 ["d",`It's strange. The most important part of this wall is a pipe that costs almost nothing.`]
 ]);
+NAGAR.sheet(8,7,[[`Push on the stem`,`½ K_a γ h², h/3 above its foot`]]);
 NAGAR.scene(8,7,{
 talk:[
 ["n",`The old leaning wall below the temple has been taken down. A long trench is open for the new one.`],
@@ -1435,6 +1442,7 @@ at the start: P/A + P e/Z ≤ 17 N/mm² + 3.0 N/mm² = 20.0 N/mm²`],
 ["b",`1 mm of e gives P/Z = (2 000 000 N)/(33.75 × 10⁶ mm³) = 0.0593 N/mm²
 so e lies between 9.8/0.0593 = 165 mm and 11.1/0.0593 = 187 mm, take 175 mm`]
 ]);
+NAGAR.sheet(8,10,[[`Moment at the first crack`,`M_cr = f_cr Z + P Z/A + P e`],[`Concrete beside the wires`,`f_c = P/A + P e²/I`],[`Shrinkage, stretched later`,`0.0002/log₁₀(t + 2), t in days`],[`At the start`,`P/A + P e/Z − M_d/Z = f_cc`],[`At the end`,`η (P/A + P e/Z) − (M_d + M_L)/Z = −f_ct`],[`Smallest section`,`Z ≥ [M_d (1 − η) + M_L]/(η f_cc + f_ct)`]]);
 NAGAR.scene(8,10,{
 talk:[
 ["n",`They stand in the cool shade under the canal bridge. A line of rust runs along the bottom of one girder.`],

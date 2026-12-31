@@ -103,7 +103,7 @@ N.textMeanings=()=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i
 /* the formula sheet and "Remember" share one list (suffix %), each worked example has its own (suffix $) */
 const fold=h=>h.length?`<details class="symlist"><summary>What the letters mean</summary>${where(h)}</details>`:"";
 const listOf=(k,texts,nums)=>{const skipFirst=k.endsWith("$")?1:0;const m=new Map(),miss=new Map(),whole=texts.join("\n");texts.slice(skipFirst).forEach(x=>{const f=find(k,x,whole);f.hits.forEach(h=>m.set(h[2]===TINY?"d…":canon(h[2].k),h[2]));f.miss.forEach(r=>miss.has(r)||miss.set(r,x))});if(nums)numbers(k,whole).forEach(n=>m.set("#"+n.k,n));return{hits:[...m.values()],miss:[...miss]}};
-const sheetText=q=>[...(q.formulas||[]).map(f=>boxText(f[1])),...(q.remember||[]).map(boxText)].filter(t=>FORMULA.test(t));
+const sheetText=q=>[...(q.formulas||[]).map(f=>boxText(f[1])),...(q.remember||[]).map(boxText).filter(t=>FORMULA.test(t))];
 const exText=s=>[s.t,s.given,s.req,s.assume,s.eq,...s.rows.flat(),s.answer].filter(Boolean).map(boxText);
 N.sheetFold=(k,q)=>fold(listOf(k+"%",sheetText(q),1).hits);
 N.exFold=(k,s)=>fold(listOf(k+"$",exText(s)).hits);

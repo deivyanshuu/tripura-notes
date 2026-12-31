@@ -32,6 +32,7 @@ const N=window.NAGAR={acts:{},sims:{},
  q(a,obj){(N.acts[a]||(N.acts[a]={qs:[]})).qs.push(obj)},
  sim(name,fn){N.sims[name]=fn},
  lessons:{},lesson(a,q,lines){N.lessons[a+"."+q]=lines},
+ sheet(a,q,l){const c=N.acts[a]&&N.acts[a].qs[q-1];if(c)c.formulas=[...(c.formulas||[]),...l]}, /* the rest of the formula sheet, from text/sheet.txt */
  /* story text kept beside the lessons; it replaces the same parts of the chapter */
  scene(a,q,o){const c=N.acts[a]&&N.acts[a].qs[q-1];if(!c)return;const {why,mistakes,...r}=o;Object.assign(c,r);
   (why||[]).forEach((t,i)=>{if(t!=="-"&&c.practice[i])c.practice[i].w=t});(mistakes||[]).forEach((t,i)=>{if(t!=="-"&&c.solved[i])c.solved[i].mistakes=t})}};
@@ -292,11 +293,11 @@ N.mkSim=(el,{ctl,read,cap})=>{
 function marksPage(){setNav("marks");view().innerHTML="";N.notes.list();scrollTo(0,0)}
 
 /* ---------- formula sheet ---------- */
-const CONST=[["g","9.81 m/s²"],["Unit weight of water γw","9.81 kN/m³ (often 10 kN/m³ in quick work)"],["RCC / PCC unit weight","25 / 24 kN/m³ (IS 875 Part 1)"],["Brickwork / steel","19–20 / 78.5 kN/m³"],["1 kgf","9.81 N"],["1 tonne-force","9.81 kN"],["1 MPa","1 N/mm² = 1000 kN/m²"],["1 kN·m","10⁶ N·mm"],["1 bar","10⁵ Pa = 100 kPa"],["1 atm","101.325 kPa = 10.33 m of water = 760 mm Hg"],["1 hectare","10⁴ m² = 2.471 acres"],["1 cumec","1 m³/s = 86.4 ML/day"],["1 HP (metric)","735.5 W; 1 HP (British) = 746 W"],["1 radian","57.296°; 1° = 0.01745 rad"],["E steel / concrete","2 × 10⁵ N/mm² / 5000√fck N/mm² (IS 456 cl. 6.2.3.1)"]];
+const CONST=[["g","9.81 m/s²"],["Unit weight of water γw","9.81 kN/m³ (often 10 kN/m³ in quick work)"],["Unit weight of RCC and PCC","25 and 24 kN/m³ (IS 875 Part 1)"],["Unit weight of brickwork and steel","19 to 20 and 78.5 kN/m³"],["1 kgf","9.81 N"],["1 tonne-force","9.81 kN"],["1 MPa","1 N/mm² = 1000 kN/m²"],["1 kN·m","10⁶ N·mm"],["1 bar","10⁵ Pa = 100 kPa"],["1 atm","101.325 kPa = 10.33 m of water = 760 mm Hg"],["1 hectare","10⁴ m² = 2.471 acres"],["1 cumec","1 m³/s = 86.4 ML/day"],["1 HP (metric)","735.5 W; 1 HP (British) = 746 W"],["1 radian","57.296°; 1° = 0.01745 rad"],["E of steel","2 × 10⁵ N/mm²"],["E of concrete","5000√fck in N/mm² (IS 456 cl. 6.2.3.1)"]];
 function sheetPage(){setNav("sheet");
  const acts=Object.keys(N.acts).map(Number).sort((a,b)=>a-b);
  view().innerHTML=`<section style="border:0"><div class="shell row"><div class="margin"><h2>Formula sheet</h2><p class="small" style="margin-top:8px">Every formula links back to the question where it is explained. Print this page for the night before.</p></div><div class="main sheet">
-${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas?`<h3><a href="#act${a}-q${i+1}">Act ${a}.${i+1}: ${Q.t}</a></h3><div class="tbl"><table><tbody>${Q.formulas.map(f=>`<tr><td>${f[0]}</td><td class="f">${N.nice(a+"."+(i+1),f[1])}</td></tr>`).join("")}</tbody></table></div>${N.sheetFold(a+"."+(i+1),Q)}`:"").join("")).join("")}
+${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas&&Q.formulas.length?`<h3><a href="#act${a}-q${i+1}">Act ${a}.${i+1}: ${Q.t}</a></h3><div class="tbl"><table><tbody>${Q.formulas.map(f=>`<tr><td>${f[0]}</td><td class="f">${N.nice(a+"."+(i+1),f[1])}</td></tr>`).join("")}</tbody></table></div>${N.sheetFold(a+"."+(i+1),Q)}`:"").join("")).join("")}
 <h3 id="constants">Constants and conversions</h3><div class="tbl"><table><tbody>${CONST.map(c=>`<tr><td>${c[0]}</td><td class="f">${c[1]}</td></tr>`).join("")}</tbody></table></div>
 </div></div></section>`;scrollTo(0,0);}
 

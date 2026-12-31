@@ -52,6 +52,7 @@ saved: 3.2 h − 0.8 h = 2.4 hours of work every day`],
 ["d",`Everybody moves sand for a day. After that they'll work twice as fast.`],
 ["v",`It won't look like progress. Somebody will complain that you're wasting a day. Show that person the last three.`]
 ]);
+NAGAR.sheet(14,1,[[`Way of a barrow`,`trips × 2 × distance<br>time = way/speed`]]);
 NAGAR.scene(14,1,{
 talk:[
 ["n",`The site of the new community hall. Cement bags lie in the rain at the gate. A heap of sand blocks the only way in.`],
@@ -148,6 +149,7 @@ the table of the bell curve gives 95 % for that`],
 ["s",`lateweeks`,`First part: delays. Second part: the chance, with three hundred halls.`],
 ["d",`So the plan isn't a picture that hangs on the wall. It's something to work with.`]
 ]);
+NAGAR.sheet(14,2,[[`Free float`,`E_j − E_i − t`],[`Independent float`,`E_j − L_i − t, at least 0`],[`Interfering float`,`total float − free float`],[`Whole path`,`T_e = Σ t_e<br>σ = √Σσ²`]]);
 NAGAR.scene(14,2,{
 talk:[
 ["n",`The walls of the hall stand without a roof. A painter's ladder leans against the bare bricks.`],
@@ -209,6 +211,7 @@ Rs 34 000 − 2 × Rs 1000 + 2 × Rs 2000 = Rs 36 000. So stop at 14 days`],
 ["h",`And if it rains earlier?`],
 ["v",`Then there's the money for what you can't know. Put aside about 10 % from the beginning, and some weeks. If someone shows you a plan without any reserve, they're showing you a wish.`]
 ]);
+NAGAR.sheet(14,3,[[`Saved by hurrying`,`days × (cost of a day − cost slope)`],[`Whole cost`,`cost of the work + days × cost of a day`]]);
 NAGAR.scene(14,3,{
 talk:[
 ["n",`Clouds are building up over the hills. Beside the hall, a string marks where its side wing will stand.`],
@@ -295,6 +298,7 @@ each year: Rs 5000 + 0.15 × Rs 22 500 = Rs 8375`],
 ["v",`Then hire it. And pay by the cubic metre and not by the hour.`],
 ["d",`Then they'd bring the lorries themselves!`]
 ]);
+NAGAR.sheet(14,4,[[`Lorries for one excavator`,`(whole round)/(loading time)`],[`Pull needed`,`weight × (rolling resistance + 10 × slope in %)`],[`Thin or hot air`,`H = H₀ (760/p₀) √[(273 + t₀)/288.5]`],[`Money tied up on average`,`[P (n + 1) + S (n − 1)]/(2n)`],[`Buy or hire`,`hours = (fixed cost)/(hire for an hour − running cost for an hour)`]]);
 NAGAR.scene(14,4,{
 talk:[
 ["n",`Two yellow excavators stand on the link road, their arms in the air, their engines running. Far away, a single lorry crawls towards the dump.`],
@@ -354,6 +358,7 @@ cement is 1 part of 7: (2.24 m³)/7 = 0.32 m³
 ["v",`One person from the contractor and one from the town, together, on the spot. Both sign on the same day. And everything that will be covered is measured before it's covered.`],
 ["d",`And photographs. With the tape in the picture.`]
 ]);
+NAGAR.sheet(14,5,[[`Bricks`,`500 for each m³`],[`Length of a bar with two hooks`,`length + 2 × 9 d`],[`Rough cost of a building`,`area × price of 1 m²`]]);
 NAGAR.scene(14,5,{
 talk:[
 ["n",`The municipal office. A thick, dusty book lies on the table. Deivyanshuu has a tape measure in one hand and turns the pages with the other.`],
@@ -421,6 +426,7 @@ B: 800 × 600 + 500 000 = Rs 980 000`],
 ["v",`But the school comes next year. What will you do differently?`],
 ["d",`Finish the drawings. Make my own estimate first. And if anyone offers two thirds of it, ask them how.`]
 ]);
+NAGAR.sheet(14,6,[[`Worth of an offer`,`Σ(amount × rate)`]]);
 NAGAR.scene(14,6,{
 talk:[
 ["n",`A file as thick as a brick. On every second page there's the same stamp: "Extra work".`],
@@ -548,10 +554,11 @@ together: 0.8 × 0.994 × 0.97 = 0.77`],
 ["v",`And five steps for every workplace, 5S: sort out, set in order, shine, standardise, and keep it up. You did the first two in 14.1. And if a plug fits only the right way round, nobody can do it wrong. That's poka-yoke.`],
 ["b",`value = what it does/what it costs. Ask that before you build, not afterwards`],
 ["v",`Do it before anything is built, and it's value engineering. Do it for something that exists, and it's value analysis. If the cost falls by 20 % and everything else stays, the value rises by 25 %.`],
-["b",`value = same use/0.8 of the cost = 1/0.8 = 1.25`],
+["b",`value = (same use)/(0.8 of the cost) = 1/0.8 = 1.25`],
 ["v",`A thing has more than one value. It's useful. People like to be seen with it, like a golden pin. You can exchange it. And at the end there's the scrap.`],
 ["t",`<table><caption>More helpers</caption><thead><tr><th>Name</th><th>What it does</th></tr></thead><tbody><tr><td>Quality function deployment</td><td>turns what people wish for into numbers, early in the design. The table looks like a house</td></tr><tr><td>Benchmarking</td><td>compares you with the best in the trade</td></tr><tr><td>Quality circle</td><td>5 to 10 people with the same work meet, freely, and solve their problems</td></tr><tr><td>Kaizen</td><td>many small improvements by everyone, all the time</td></tr><tr><td>Total quality management</td><td>the whole firm, all suppliers, all customers, without an end</td></tr></tbody></table>`]
 ]);
+NAGAR.sheet(14,7,[[`Can the machine do it?`,`Cp = (upper limit − lower limit)/(6σ)<br>Cpk = smaller of (upper − average)/(3σ) and (average − lower)/(3σ)`],[`Spread of the bell curve`,`1σ: 68.3 %<br>2σ: 95.4 %<br>3σ: 99.73 %`],[`Taking samples`,`tested on average = n + (N − n)(1 − P_a)<br>bad ones that slip through = P_a p (N − n)/N`],[`Cost of the best order`,`√(2 D S H) a year`],[`Turnover of the store`,`(cost of what you sold)/(average stock)`],[`Breakdowns`,`MTBF = (running time)/breakdowns<br>R = e^(−t/MTBF)`],[`Parts one after the other`,`R = R₁ R₂ R₃`],[`Parts side by side`,`R = 1 − (1 − R₁)(1 − R₂)`],[`Use of a machine`,`time running × speed × good pieces`],[`Balance of a line`,`(sum of the times)/(places × longest time)`],[`Value`,`(what it does)/(what it costs)`]]);
 NAGAR.scene(14,7,{
 talk:[
 ["n",`The site laboratory is a small room with one window. On the shelf stand six steel moulds. They've rusted shut.`],
@@ -661,6 +668,7 @@ for a profit of Rs 16 000: (Rs 16 000 + Rs 16 000)/0.20 = Rs 160 000`],
 ["d",`That's hard for people. They say, but we've just repaired it.`],
 ["v",`Yes. It's the dearest sentence in any office.`]
 ]);
+NAGAR.sheet(14,8,[[`Value today`,`P = F/(1 + i)ⁿ`],[`True rate`,`(1 + i/c)ᶜ − 1`],[`Something every k years`,`P = A/[(1 + i)ᵏ − 1]`],[`Net present value`,`Σ F/(1 + i)ⁿ − (what you pay now)`],[`Benefit and cost`,`benefit/cost above 1`],[`What shares cost`,`dividend/price + growth of the dividend`],[`What a bond costs`,`[interest × (1 − tax) + (paid back − received)/years]/(average of both)`],[`Break-even`,`Q₀ = F/(S − C)<br>profit = (S − C) Q − F`],[`Sales needed`,`(fixed cost + profit)/(P/V)`],[`Two machines`,`Q = (F₂ − F₁)/(C₁ − C₂)`]]);
 NAGAR.scene(14,8,{
 talk:[
 ["n",`The room of the panchayat. Two drawings lie on the table. One roof is of metal sheets, the other of concrete.`],
@@ -779,6 +787,7 @@ severity = 45 × 1 000 000/144 000 = 312 days`],
 ["d",`If I see something like this tomorrow, and the foreman says that there's no time?`],
 ["v",`Anyone may say stop. The youngest helper too. And whoever says it must be thanked, even if they were wrong. Otherwise, next time they'll be silent.`]
 ]);
+NAGAR.sheet(14,10,[[`Accidents in a million hours`,`frequency = accidents × 1 000 000/hours<br>severity = lost days × 1 000 000/hours`]]);
 NAGAR.scene(14,10,{
 talk:[
 ["n",`Broken bamboo lies beside the east wall. A helmet hangs on a nail, new, still with its label.`],
@@ -865,6 +874,7 @@ angle = 360° × (30 mm)/(123.7 mm) = 87°`],
 ["d",`And then give it to a mason and ask what they don't understand.`],
 ["v",`That's the best test there is. And the cheapest.`]
 ]);
+NAGAR.sheet(14,11,[[`Cuts through a cone`,`circle: β = 90°<br>ellipse: β > α<br>parabola: β = α<br>hyperbola: β < α`],[`Sheet for a cone`,`angle = 360° × r/R`],[`Isometric lengths`,`√(2/3) = 0.816 of the true length`]]);
 NAGAR.scene(14,11,{
 talk:[
 ["n",`A torn sheet of paper with rings from tea glasses. It's the only drawing that was ever on the site of the hall.`],
@@ -942,6 +952,7 @@ so take B`],
 ["n",`Viśvakarmā walks once around the hall and puts a hand on one of the columns. It's smooth.`],
 ["v",`I have no more questions.`]
 ]);
+NAGAR.sheet(14,12,[[`Money and time`,`earned − spent, below 0 is too dear<br>earned − planned, below 0 is too late`],[`Time in all`,`(planned time)/SPI`],[`Expected money`,`Σ(chance × gain or loss)`]]);
 NAGAR.scene(14,12,{
 talk:[
 ["n",`The hall has a roof. Inside there's a smell of fresh paint. On the wall of the office hang four sheets of paper.`],

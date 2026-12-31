@@ -470,7 +470,7 @@ practice:[
 {level:"pre",q:"Which rivers did the treaty of 1960 give to India?",o:["Indus, Jhelum, Chenab","Ravi, Beas, Sutlej","Ganga, Yamuna","Chenab, Ravi"],a:1,w:"The three eastern ones."},
 {level:"main",ar:true,q:"Assertion (A): India's rank in the climate performance index should always be given with its year. Reason (R): The rank is worked out anew every year and fell from 10 to 28 in two editions.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"10th in 2025, 23rd in 2026, 28th in 2027."}],
 remember:["What for, who, since when, for whom, who pays, date.","Central sector: the centre pays all.","Eastern rivers: Ravi, Beas, Sutlej.","Squad = Quad − India + Philippines.","Election Commission: 25 January 1950, Article 324.","Forest 21.76 %, with trees 25.17 %."],
-formulas:[["Share of the country","area/3 287 263 km²"]],
+formulas:[["Share of the country","share = (area)/(3 287 263 km²)"]],
 relief:"The envelope goes back unopened, with a note in the register; permits move online; the reading room is busy in the evenings; the school's exam hall fills with candidates. At dawn, without a word, a young woman with a borrowed textbook sits on the ghat steps beside Deivyanshuu, opens it to Act 1, and begins.",
 blessing:"Sarasvatī, giver of knowledge: what is learned with a clear mind serves well.",
 sources:["PW; Annual Current Affairs, lectures 1 to 15, practice sheets 1 and 2","Checked in December 2026: PIB, News on AIR, IQAir, WMO, WHO, UNEP, nobelprize.org, abelprize.no, pmindia.gov.in, Permanent Court of Arbitration, press reports"]

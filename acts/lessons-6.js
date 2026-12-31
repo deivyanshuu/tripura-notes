@@ -58,6 +58,7 @@ space truss: D_s = m + r − 3j`],
 ["d",`When would I use which?`],
 ["v",`You can start from the forces or from the movements. If there are few extra forces, take the forces. If there are few movements, take those. Computers always use the movements.`]
 ]);
+NAGAR.sheet(6,1,[[`Space frame`,`D_s = 6 × cuts − restraints added`],[`Kinematic, plane frame`,`D_k = 3j − r − (members that keep their length) + Σ(n − 1) for hinges`]]);
 NAGAR.scene(6,1,{
 talk:[
 ["n",`The little footbridge lies in the canal, folded in the middle. Deivyanshuu finds one pin, eaten thin by rust and sheared through.`],
@@ -220,6 +221,7 @@ P a² h = 10 kN × (2 m)² × 3 m = 120 kN·m³
 ["d",`How far should a footbridge be allowed to move?`],
 ["v",`For people, about the span divided by 300 to 500. But people also feel how it swings. So for a light bridge, check its natural frequency too. We'll come to that.`]
 ]);
+NAGAR.sheet(6,3,[[`Energy in bars and beams`,`U = N² L/(2 A E)<br>U = ∫ M² dx/(2 E I)`],[`Truss, heat or wrong length`,`δ = Σ n × (change of length)`],[`Castigliano for a turn`,`θ = ∂U/∂M₀`],[`Quarter ring`,`δ = π P R³/(4 E I)`],[`Betti`,`P δ_PQ = Q δ_QP`]]);
 NAGAR.scene(6,3,{
 talk:[
 ["n",`On the bank of the canal, Deivyanshuu draws the new footbridge in a notebook. On the other side the children of the school are waiting to see it.`],
@@ -320,6 +322,7 @@ right: W a² b/L² = (60 kN × (2 m)² × 4 m)/(6 m)² = 26.7 kN·m`],
 ["d",`And for a load on every metre, the middle has only wL²/24. A simple beam has wL²/8, three times as much!`],
 ["v",`That's why continuous beams are used. They share the bending between the middle and the supports, and so they can be thinner. The price is that they feel it when the ground moves.`]
 ]);
+NAGAR.sheet(6,4,[[`Propped cantilever, wall moment`,`−w L²/8`],[`Prop on a spring`,`R = δ₀/[L³/(3 E I) + 1/k]`],[`Truss with one bar too many`,`X = −Σ(N k L/AE)/Σ(k² L/AE)<br>other bars: N + k X`]]);
 NAGAR.scene(6,4,{
 talk:[
 ["n",`On the verandah of the school, a long beam lies on three columns. On top, above the middle one, there's a fine crack. The end column has sunk by a few millimetres.`],
@@ -452,6 +455,7 @@ corners: 3 P L/14`],
 ["h",`Will I ever need this, if there are computers?`],
 ["v",`You'll need it every week. When a computer gives you 12 kN·m and this gives you 60 kN·m, you know that one of them is wrong. Without it, you'd believe the 12 kN·m.`]
 ]);
+NAGAR.sheet(6,5,[[`Middle of a span`,`moment of the simple beam − average of the two end moments`],[`Slope deflection, far end free to turn`,`M_AB = FEM′ + (3 E I/L)(θA − Δ/L)`],[`Sway of a frame with fixed feet`,`M_AB + M_BA + M_CD + M_DC = −P L`]]);
 NAGAR.scene(6,5,{
 talk:[
 ["n",`In the panchayat hall, the long roof beam is built into the wall at one end and runs over two columns. It too is cracked on top, above the middle column.`],
@@ -532,6 +536,7 @@ R_C = −3.1 kN`],
 ["d",`Then what is left for the engineer to do?`],
 ["v",`What the machine can't. To decide what to build, to know what matters, and to doubt. The machine never asks whether the answer is sensible. You must.`]
 ]);
+NAGAR.sheet(6,6,[[`Flexibility of a cantilever`,`f₁₁ = L/(AE)<br>f₂₂ = L³/(3EI)<br>f₃₃ = L/(EI)<br>f₂₃ = −L²/(2EI)`],[`Stiffness of a beam end`,`k₁₁ = AE/L<br>k₂₂ = 12EI/L³<br>k₃₃ = 4EI/L<br>k₂₃ = 6EI/L²`]]);
 NAGAR.scene(6,6,{
 talk:[
 ["n",`In the site office of the hospital, a thick printout lies on the table, and beside it Deivyanshuu's notebook.`],
@@ -628,6 +633,7 @@ under the 40 kN axle it would be 161 kN·m`],
 ["v",`If the beam is determinate, taking something away makes it a mechanism, so the line is straight. If it's indeterminate, it still has to bend, and the line is curved. For the prop of a beam that's fixed at A:`],
 ["b",`R_B = x² (3L − x)/(2 L³); load in the middle: (1/4 × 2.5)/2 = 5/16`]
 ]);
+NAGAR.sheet(6,7,[[`Several loads`,`M = Σ(load × height of the line under it)`],[`Propped cantilever, line of the prop`,`R_B = x² (3L − x)/(2 L³)`]]);
 NAGAR.scene(6,7,{
 talk:[
 ["n",`On the village culvert, two tracks are pressed into the slab, and between them runs a crack.`],
@@ -735,6 +741,7 @@ V = w x = 10 kN/m × 11.7 m = 117 kN`],
 ["d",`Tie the deck to the piers, so that water can't lift it or push it. And build it higher, so that trees can pass below.`],
 ["v",`Both. The deck needs very little steel for that. It's always the same story. They calculated the load from above and forgot the load from the side.`]
 ]);
+NAGAR.sheet(6,8,[[`Thrust along the arch`,`N = V sin θ + H cos θ`],[`Arch with two hinges`,`H = ∫ M₀ y ds/∫ y² ds`]]);
 NAGAR.scene(6,8,{
 talk:[
 ["n",`There are two bridges above the town. An old stone arch, a hundred years old, stands without a crack. Next to it, a new concrete bridge has lost its middle part.`],
@@ -822,6 +829,7 @@ T₂ = 2π/ω₂ = 2π/(1.618 × 20 per second) = 0.19 s`],
 ["d",`Then in an earthquake, I have to ask which of these rhythms the ground is shaking in.`],
 ["v",`The ground shakes in many rhythms at once. So engineers have drawn curves that show how strongly each rhythm answers. They're called response spectra. You read off one value for each of your rhythms and put them together. We'll do that in [[8.11#What does the building's rhythm do?|chapter 8.11]].`]
 ]);
+NAGAR.sheet(6,9,[[`Rhythm`,`ω = √(k/m)<br>f = ω/(2π)<br>T = 1/f`],[`Springs`,`side by side: k = k₁ + k₂<br>one after the other: k = k₁ k₂/(k₁ + k₂)`],[`Rhythm ratio`,`r = (rhythm of the machine)/(own rhythm)`],[`Swing`,`largest speed = ω x_m<br>largest acceleration = ω² x_m`],[`Two equal storeys`,`ω₁ = 0.618 √(k/m)<br>ω₂ = 1.618 √(k/m)`]]);
 NAGAR.scene(6,9,{
 talk:[
 ["n",`In the rice mill, Deivyanshuu switches on the old huller for a moment. As it reaches full speed, the floor begins to hum and the windows rattle. When it slows down, everything is quiet.`],

@@ -106,6 +106,8 @@ W_B = weight hung at B
 ! Up
 
 ## 1.2%
+A = first place of the force
+B = the new place of the force
 M_DL = moment of the dead load
 M_IL = moment of the imposed load
 DL = dead load
@@ -535,11 +537,12 @@ l = printed length of the chain
 σ_A = standard deviation of the area
 
 ## 2.1%
+a = first measured side
+b = second measured side
+l = longest offset
+x = one reading
+w = weight of each metre of the tape; for the average: weight of a reading
 l′ = real length and printed length of the tape
-w = weight of the tape per metre, N/m; in the least squares, the weight of a reading
-l = printed length of the tape; in the least squares, the reading
-a = factor in each observation
-x = the value you look for
 
 ## 2.1&
 C = correction of the length
@@ -588,6 +591,8 @@ QB = bearing counted from north or south, 0 to 90°
 WCB = bearing counted clockwise from north, 0 to 360°
 
 ## 2.2%
+S = south
+N = north
 FB = fore bearing
 BB = back bearing
 TB = true bearing
@@ -677,6 +682,10 @@ a₂ | b₂ = readings of the two staffs with the instrument outside
 RLs = heights above the datum
 
 ## 2.4%
+n = number of marks on the bubble, or of offsets; for the bank: it slopes n sideways to 1 upward
+s = the bank slopes 1 in s
+r = the hill slopes 1 in r
+d = length of the sight; for areas: distance between two offsets; for the bubble: length of one mark
 O_even = offsets with even numbers
 O_odd = offsets with odd numbers
 ΔRL = last height minus first height
@@ -952,7 +961,8 @@ w_P = plastic limit, %
 SW = well-graded sand
 
 ## 3.2%
-G = first letter of the group: gravel
+G = specific gravity of the grains
+H = depth that the grain has sunk, m
 
 ## 3.2&
 L = low liquid limit
@@ -1032,6 +1042,7 @@ k_i = permeability of each layer
 H_i = thickness of each layer
 
 ## 3.4%
+d = size of the grains
 WT = water table
 
 ## 3.4&
@@ -1346,6 +1357,11 @@ Fe₂O₃ = iron oxide in the clinker, %
 SO₃ = sulphur trioxide in the clinker, %
 
 ## 4.2%
+C = lime CaO, %
+S = silica SiO₂, %
+A = alumina Al₂O₃, %
+F = iron oxide Fe₂O₃, %
+S̄ = sulphate SO₃, %
 IST = initial setting time
 FST = final setting time
 ! Le
@@ -1624,6 +1640,7 @@ RA = reduction of area
 ΔA = loss of area at the neck
 
 ## 5.1%
+V = volume of the bar
 σ_t = true stress
 ε_t = true strain
 A_current = area at that moment
@@ -2755,6 +2772,8 @@ B = width of the base
 ρ = density of the clay, kg/m³
 
 ## 7.1%
+W = weight of the wall for each metre, kN
+μ = friction coefficient below the wall
 DL = dead load
 LL = live load
 
@@ -2897,6 +2916,10 @@ N_c = bearing capacity factor, 9 for a pile
 b = side of the square pile
 
 ## 7.3%
+N_c = bearing capacity factor for cohesion, 9 for a deep block
+B = width of the group of piles
+L = length of the group; for one pile: its length
+D = depth of the piles
 ENR = the formula of the journal Engineering News
 H = fall of the hammer, mm
 C = extra movement for the lost energy, mm
@@ -3432,6 +3455,7 @@ E_c = Young's modulus of the concrete
 e = distance of the cable below the centroid, mm
 
 ## 8.10%
+e = how far the wires lie off the middle; in the friction formula: 2.718
 Δf = loss of stress in the wire
 
 ## 8.10&
@@ -4858,6 +4882,8 @@ R = hydraulic radius, m
 CCA = area that can be cultivated
 
 ## 11.7%
+t = time to water the strip
+A = area that is watered
 m = present water content
 
 ## 11.7&
@@ -4978,6 +5004,8 @@ L = length of the crest
 U = uplift of the water below the dam
 
 ## 11.10%
+q = how hard the concrete holds to the rock
+x = distance behind the crest
 H_lim = greatest height of a low dam
 
 ## 11.10@its curve below the crest
@@ -5539,6 +5567,10 @@ S_in = BOD₅ that enters, mg/L
 S_out = BOD₅ that leaves, mg/L
 
 ## 12.7%
+D = oxygen deficit: how much is missing; for the filter with plastic: depth of the filter
+n = a number of the filter
+G = specific gravity
+K = how easily the sewage is cleaned
 N = nitrogen
 P = phosphorus
 g = gram
@@ -5667,6 +5699,12 @@ mN = mass of nitrogen, g
 w = share of water
 
 ## 12.9%
+E = energy of the waste as it's thrown away
+O₂ = oxygen
+a = moles of carbon; for the truck: a number of the driving time
+b = moles of hydrogen; for the truck: hours for each km
+c = moles of oxygen in the waste
+d = moles of nitrogen
 a | b = constants of the driving time, measured for the town
 
 ## 12.9&
@@ -5860,6 +5898,12 @@ VPC = where the curve begins
 VPT = where the curve ends
 
 ## 13.2%
+s = gap between two cars
+n = slope of the road, %; for the extra width: number of lanes
+h = height of the centre of gravity
+b = distance between the wheels
+L = length of the curve; for the extra width: distance between the axles
+t = time, for the driver: time to react
 L_s = length of the transition curve
 f = friction between tyre and road
 
@@ -6093,6 +6137,11 @@ E = elastic modulus of the steel
 W = weight on the driving wheels, tonnes
 
 ## 13.8%
+D = degree of the curve; for the crossover: distance between the two tracks
+N = number of the turnout, 1 in N; for a train: slope 1 in N
+G = for the tilt: distance between the middles of the rails, 1750 mm; for a turnout: gauge, 1.676 m
+d = gap at the thick end of the tongue
+c = length of the string, m
 T = pull of the locomotive
 σ = stress in the rail from the heat, N/mm²
 E = stiffness of steel, N/mm²
@@ -6241,6 +6290,9 @@ E = share of the hour in which it works
 ! h
 
 ## 14.4%
+P = price
+S = value at the end
+n = years
 q = volume moved in one round
 t = time of one round, s
 E = efficiency
@@ -6371,6 +6423,12 @@ s = selling price of one piece
 c = running cost of one piece
 
 ## 14.8%
+i = interest for a year
+c = how many times a year interest is added
+S = value at the end; for pieces: selling price of one
+C = price when new; for pieces: running cost of one
+F = money later; for pieces: fixed cost
+P = money today; P/V is the part of the sales that's left for the fixed cost
 CRF = capital recovery factor
 SL = straight line
 DB = declining balance
@@ -6570,6 +6628,12 @@ p = chance of a single one
 ! C
 
 ## 15.4%
+y_n = last value
+q = chance that it doesn't happen
+p = chance that it happens
+M = largest slope of that order
+r = how many times; for the correlation: how well two things go together
+h = width of a strip or step
 x_n = the guess number n
 
 ## 15.4&
@@ -6760,4 +6824,79 @@ C₀ | C₁ | C₂ = routing coefficients
 ## 16.1$@One flood through
 Q_m = average of the yearly floods, m³/s
 Qm = average of the yearly floods, m³/s
+
+## 2.5%
+d = distance between the two stations
+h = height of the top
+α = angle up to the target; for the bar: angle under which it's seen
+S = length of the bar
+
+## 4.1%
+W_2 = weight after a day in water
+W_1 = dry weight
+m = metre
+
+## 10.6%
+t = thickness of the wall; for a tank: time to empty it
+A = area of the pipe; for a tank: area of the tank
+a = area of the pipe at the tank
+K = bulk modulus of water; for a tank: sum of the loss factors
+
+## 10.7%
+A = area that counts, m²
+
+## 11.4%
+K = frequency factor (Gumbel); in the Muskingum formulas: storage time of the reach, h
+N = a step in the Muskingum formulas; for the current meter: turns per second
+a = water level at which the flow is zero; for the current meter: a number from its test
+n = number of years
+V = speed of the water
+
+## 13.3%
+W = weight of the stones that fill the pot
+C = weight of the water that fills the pot
+G = specific gravity of the stones
+
+## 13.6%
+f = how many cars are in the class with the median
+f₁ = how many cars are in the largest class
+f₀ = how many are in the class before it
+f₂ = how many are in the class after it
+h = width of one class; for gaps: gap between two vehicles, s
+l = lower end of the class; for the roundabout: length between two arms, m
+n = how many vehicles
+g = green time
+C = length of one round of the light
+
+## 14.2%
+t = time of the piece
+E_j = earliest time at its end
+E_i = earliest time at its beginning
+L_i = latest time at its beginning
+L_j = latest time at its end
+
+## 14.7%
+D = need of a year
+S = cost of one order
+H = cost of storing one piece for a year
+n = size of the sample
+
+## 15.2%
+n = number of computers, or of bits
+
+## 15.6%
+r = by how many per cent it got dearer
+n = the number
+
+## 15.7%
+r = radius of the small circle
+R = radius of the big circle
+a = days of the first person
+b = days of the second person
+
+## 15.8%
+n = pieces along an edge
+A = how many are in the first group
+B = how many are in the second group
+C = how many are in the third group
 `;

@@ -171,6 +171,7 @@ with 20 % more: 1.2 × 6.1 m = 7.3 m`],
 ["p",`g-cofferdam`,`A cofferdam. Workers stand on the dry bed, below the level of the water outside.`],
 ["t",`<table><caption>Walls that bend</caption><thead><tr><th>Type</th><th>What holds it</th></tr></thead><tbody><tr><td>Free sheet pile wall</td><td>only the soil in front of its foot</td></tr><tr><td>Anchored wall (bulkhead)</td><td>the soil in front, and a rod near the top to an anchor in the ground behind. So it needs less depth</td></tr><tr><td>Cofferdam</td><td>a closed ring of sheets in a river, pumped dry so that you can work inside</td></tr><tr><td>Braced cut</td><td>struts from one side of the trench to the other</td></tr></tbody></table>`]
 ]);
+NAGAR.sheet(7,1,[[`Passive coefficient`,`Kp = 1/Ka = (1 + sin φ)/(1 − sin φ)`],[`At rest, clay`,`K₀ = 0.19 + 0.233 log PI, × √OCR if overconsolidated`],[`Pressure at any depth`,`p = K_a (q + Σ γ′ z) + γ_w × (depth below the water table)`],[`Clay, active and passive`,`p_a = K_a γ z − 2c √K_a<br>p_p = K_p γ z + 2c √K_p`],[`Load that closes the crack`,`q = 2c/√K_a`],[`Ground that rises at β (Rankine)`,`K_a = cos β × [cos β − √(cos²β − cos²φ)]/[cos β + √(cos²β − cos²φ)]`],[`Rough wall (Coulomb)`,`K_a = cos²φ/{cos δ [1 + √(sin(φ + δ) sin φ/cos δ)]²}`],[`Safety against sliding`,`safety = (0.9 W μ)/(push), at least 1.4`],[`Sheet pile, depth`,`(K_p γ D²/2) × D/3 ÷ F = (K_a γ (H + D)²/2) × (H + D)/3`],[`Sheet pile in clay`,`4c − γ H must be above zero`]]);
 NAGAR.scene(7,1,{
 talk:[
 ["n",`Below the temple, the old retaining wall leans outward at the top. Deivyanshuu walks along it and finds a dark wet band near its foot, but not a single hole.`],
@@ -300,6 +301,7 @@ together 49.5 t/m², and (49.5 t/m²)/(20.5 t/m²) = 2.4`],
 ["d",`And then it leans even more. Can it still be saved?`],
 ["v",`Perhaps. Empty the tank first. Then put small piles through the raft on the low side, or take soil out carefully on the high side. That's how the tower of Pisa was stopped. But it would have been cheaper to pour the raft as it was drawn.`]
 ]);
+NAGAR.sheet(7,2,[[`Depth factor`,`d = 1 + 0.1 (D/B) tan(45° + φ/2)`],[`Footing on clay`,`q_nu = c_u N_c`],[`Plate test, clay`,`S_f/S_p = B_f/B_p`],[`Loose soil`,`c_m = ⅔ c<br>tan φ_m = ⅔ tan φ`],[`Pressure from N, footings`,`q = 0.44 C_w N S_a`],[`Pressure from N, raft`,`q = 0.88 C_w N S_a`],[`Water correction`,`C_w = 0.5 [1 + D_w/(D_f + B)], up to 1`],[`Settlement at once`,`S = q B (1 − μ²) I/E`],[`Load off the middle`,`width that counts = B − 2e`]]);
 NAGAR.scene(7,2,{
 talk:[
 ["n",`At the bus stand, the new water tower leans. A plumb line from the edge of the tank falls well outside its base.`],
@@ -450,6 +452,7 @@ m = 4 rows with n = 5 piles each, θ = tan⁻¹(d/s) = tan⁻¹((0.4 m)/(1 m)) =
 ["d",`And for the clinic with the swelling clay, we use the ones with a bulb at the bottom.`],
 ["v",`You choose the pile for the danger. A bulb against lifting, a long shaft for soft clay, a hard tip for rock, and extra length where a river can dig.`]
 ]);
+NAGAR.sheet(7,3,[[`Pile, two parts`,`Qu = Qb + Qs`],[`Pile in sand`,`Q_b = σ_v N_q A_b<br>Q_s = K σ_m tan δ × A_s`],[`Pile that's pulled`,`Q_uplift = α c_u A_s + W`],[`Hiley`,`Q_u = η_h η_b W H/(s + C/2)`]]);
 NAGAR.scene(7,3,{
 talk:[
 ["n",`The water is low today. At the old jetty, the upper parts of the piles stand free. The river bed that used to surround them is gone.`],
@@ -554,6 +557,7 @@ F = (45 kN/m²)/(50 kN/m²) = 0.90, so it slides`],
 ["d",`How much safety is enough?`],
 ["v",`For earth dams, IS 7894 asks for 1.5 with water seeping steadily, and 1.3 when the water is let out suddenly. If people live below, take more.`]
 ]);
+NAGAR.sheet(7,4,[[`Dry slope of sand`,`F = tan φ/tan β`],[`Slope of soil with cohesion`,`H_c = c/[γ cos²β (tan β − tan φ)]`],[`The same with water flowing`,`H_c = c/[cos²β (γ_sat tan β − γ′ tan φ)]`],[`Slices`,`F = (c L_a + tan φ × ΣN)/ΣT`]]);
 NAGAR.scene(7,4,{
 talk:[
 ["n",`A long piece of the canal bank has slid into the water. What's left is a curved scar, as if a giant spoon had scooped it out.`],
@@ -634,6 +638,7 @@ centre of the loads = moment about the first column/whole load = (1200 kN × 4 m
 ["v",`Be very careful. The piles hardly sink, and the footings do. You'd build the uneven sinking in from the start. If you have to, cut the building apart with a joint between them.`],
 ["d",`So everything comes back to one sentence. It isn't the sinking that breaks a building, but the difference.`]
 ]);
+NAGAR.sheet(7,5,[[`Net pressure`,`q_n = P/A − γ D_f`]]);
 NAGAR.scene(7,5,{
 talk:[
 ["n",`Evening on the ghat. The map of the town is held down by river stones. One lies on the sandy rise, one at the bus stand, and one on the old pond.`],

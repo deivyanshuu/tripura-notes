@@ -81,6 +81,7 @@ change of volume/volume = (80 N/mm² × (1 − 2 × 0.2))/(80 000 N/mm²) = 0.00
 with h = 0 that's 2P/A again`],
 ["d",`So when a crane sets down a beam, how gently it's done matters as much as how heavy it is.`]
 ]);
+NAGAR.sheet(5,1,[[`Stress and strain`,`σ = P/A<br>ε = (change in length)/length`],[`Modulus of resilience`,`fy²/(2E)`],[`Energy in a pulled bar`,`U = P² L/(2 A E)`],[`Poisson's ratio from K and G`,`μ = (3K − 2G)/(6K + 2G)`],[`Strain with three stresses`,`ε_x = [σ_x − μ (σ_y + σ_z)]/E`],[`Pressure from all sides`,`(change of volume)/volume = p/K`],[`Plane strain`,`σ_z = μ (σ_x + σ_y)`]]);
 NAGAR.scene(5,1,{
 talk:[
 ["n",`An old testing machine still stands in the abandoned polytechnic. Deivyanshuu fixes a 10 mm steel bar in its jaws, cut from the same batch as the rod that held the fallen awning. The load climbs to 70 kN. A narrow waist forms in the bar. The load drops to 60 kN, and the bar breaks with a bang.`],
@@ -195,6 +196,7 @@ a cone hanging from its wide end: γ L²/(6E)`],
 δ = (89.2 × 10⁻⁶ N/mm³ × (30 000 mm)²)/(2 × 90 000 N/mm²) = 0.45 mm`],
 ["v",`The thickness isn't in it. A thick rope and a thin one stretch by the same amount.`]
 ]);
+NAGAR.sheet(5,2,[[`Free growth`,`α L ΔT`],[`Gap`,`ΔT Σ(α L) − P Σ[L/(A E)] = gap`],[`Two metals joined, heat`,`P = (α₁ − α₂) ΔT/[1/(A₁E₁) + 1/(A₂E₂)]`],[`Flat bar that gets wider`,`δ = P L ln(b₂/b₁)/[E t (b₂ − b₁)]`],[`Taper taken as average, error`,`[(d₂ − d₁)/(d₂ + d₁)]²`],[`Bar held at both ends`,`R_A = P b/L<br>R_B = P a/L`]]);
 NAGAR.scene(5,2,{
 talk:[
 ["n",`It's May. The steel railing of a verandah has bowed out like a drawn bow. Its paint has cracked where it's welded to the posts.`],
@@ -370,6 +372,7 @@ the timber may have 7.5 N/mm²: M = σ Z = 7.5 N/mm² × 8.25 × 10⁶ mm³ = 61
 ["d",`Why 7.5 N/mm²? You said that timber can take 8 N/mm².`],
 ["v",`Check the steel next to it. It has 20 times the stress of the timber. At 8 N/mm² that would be 160 N/mm², and the steel may have only 150 N/mm². So the steel decides, and the timber only reaches 7.5 N/mm². With two materials, always check both.`]
 ]);
+NAGAR.sheet(5,4,[[`Strongest beam from a log`,`b = D/√3<br>d = √(2/3) D`],[`Beam of even strength`,`d = √[6M/(b f)]`],[`Radius of the bend`,`R = E I/M`]]);
 NAGAR.scene(5,4,{
 talk:[
 ["n",`In the classroom, one beam has an upright crack in the middle, on its underside. Above it there's another storey that was never in the drawing.`],
@@ -531,6 +534,7 @@ steel, E = 200 000 N/mm² and μ = 0.3: 1 − μ² = 0.91
 ε₁ + μ ε₂ = (623.6 + 0.3 × 176.4) × 10⁻⁶ = 0.0006765
 σ₁ = (200 000 N/mm² × 0.0006765)/0.91 = 148.7 N/mm²`]
 ]);
+NAGAR.sheet(5,6,[[`Shear on the slanted plane`,`τθ = (σx − σy)/2 × sin 2θ − τ cos 2θ`],[`Bar with one pull`,`σθ = σ cos² θ<br>τθ = ½ σ sin 2θ, largest σ/2 at 45°`],[`Sum stays the same`,`σx + σy = σ₁ + σ₂`],[`Gauge at the angle θ`,`ε = (ε_x + ε_y)/2 + (ε_x − ε_y)/2 × cos 2θ + (γ/2) sin 2θ`]]);
 NAGAR.scene(5,6,{
 talk:[
 ["n",`Back in the classroom, Deivyanshuu follows a second crack with a finger. It starts low near the support and rises at a slant towards the middle of the beam.`],
@@ -591,6 +595,7 @@ part that changes the volume: (1 − 2μ)(σ₁ + σ₂ + σ₃)²/(6E)`],
 ["h",`Which one should I use?`],
 ["v",`For steel, von Mises, or Tresca if you want to be on the safe side. For cast iron, concrete and stone, Rankine. For soil, Mohr and Coulomb, which you know from [[3.8#Where does the strength of soil come from?|chapter 3.8]].`]
 ]);
+NAGAR.sheet(5,7,[[`von Mises, three stresses`,`½[(σ₁ − σ₂)² + (σ₂ − σ₃)² + (σ₃ − σ₁)²] = fy²`]]);
 NAGAR.scene(5,7,{
 talk:[
 ["n",`On the terrace, one leg of the tank stand has lifted in a storm. Its bolt is stretched and bent.`],
@@ -679,6 +684,7 @@ stretch = 8 W D³ n/(G d⁴) = (8 × 100 N × (50 mm)³ × 12)/(80 000 N/mm² ×
 ["d",`If I cut the spring in half, n is halved, so each half is twice as stiff.`],
 ["v",`Right. Many examination questions are made from just that.`]
 ]);
+NAGAR.sheet(5,8,[[`Hollow shaft`,`τmax = 16 T/[π D³ (1 − β⁴)], β = inner/outer diameter`],[`Diameter from the stress`,`d = [16 T/(π τ)]^(1/3)`],[`Diameter from the twist`,`d = [32 T L/(π G θ)]^(1/4)`],[`Shafts one inside the other`,`T_i = T G_i J_i/Σ(G J)<br>θ = T L/Σ(G J)`],[`Shaft held at both ends`,`T_A = T b/L<br>T_C = T a/L`],[`Energy in a twisted shaft`,`U = T² L/(2 G J)`]]);
 NAGAR.scene(5,8,{
 talk:[
 ["n",`The pump of the borewell has stopped. Deivyanshuu hauls it up. A straight line of paint along the shaft has turned into a spiral.`],
@@ -762,6 +768,7 @@ largest shear = (89.2 + 28.8)/2 = 59 N/mm²`],
 Te = √(M² + T²) = √(0.7² + 0.4²) = 0.806 kN·m = 0.806 × 10⁶ N·mm
 d = [16 Te/(π τ)]^(1/3) = [(16 × 0.806 × 10⁶ N·mm)/(π × 183.3 N/mm²)]^(1/3) = 28.2 mm`]
 ]);
+NAGAR.sheet(5,9,[[`Stress at any place`,`σ = P/A ± M_x y/I_x ± M_y x/I_y`]]);
 NAGAR.scene(5,9,{
 talk:[
 ["n",`At the old brick kiln, the tall chimney has open cracks, one above the other. They are all on the side from which the storms come.`],
@@ -874,6 +881,7 @@ sag under the load W: δ = dU/dW`],
 ["d",`What would you do here?`],
 ["v",`Put a steel prop or a beam under the middle. If the beam is fixed at one wall and gets a prop at the other end, the prop takes 3/8 of the load. And next time, don't build a brick wall on a long beam. Use a light partition that can move.`]
 ]);
+NAGAR.sheet(5,10,[[`Load at a and b, under the load`,`δ = W a² b²/(3 E I L)`],[`Load off the middle, largest`,`δ = W b (L² − b²)^1.5/(9√3 E I L), b is the shorter part`],[`Central load, slope at the end`,`θ = W L²/(16 E I)`],[`Overhang a, load at its tip`,`δ = W a² (L + a)/(3 E I)`],[`Cantilever, load at a from the wall`,`δ at the tip = W a² (3L − a)/(6 E I)`],[`Cantilever, w on the first part a`,`δ at the tip = w a³ (4L − a)/(24 E I)`],[`Prop with a gap`,`w L⁴/(8 E I) − R L³/(3 E I) = gap`],[`Spring under the tip`,`R = W/[1 + 3 E I/(k L³)]`],[`Energy in bending`,`U = ∫ M² dx/(2 E I)<br>δ = dU/dW`]]);
 NAGAR.scene(5,10,{
 talk:[
 ["n",`In the panchayat hall, a brick wall stands on a long floor beam. The wall has cracked in the shape of an arch, and its door scrapes the floor.`],
@@ -944,6 +952,7 @@ Euler: P = (π² × 100 000 N/mm² × 11 310 mm²)/35.14² = 9 040 000 N = 9040 
 ["d",`I don't want to replace the column. If I hold it at the middle, the effective length is halved, and it carries four times as much!`],
 ["v",`Very good. The third part of [[columns]] shows it. One thin brace at the middle does more than a lot of new steel. Buckling needs very little force to stop it, if you catch it in the right place.`]
 ]);
+NAGAR.sheet(5,11,[[`Stress at buckling`,`π² E/λ²`],[`Rankine`,`1/P = 1/Pcrush + 1/PE<br>α = σc/(π² E)`]]);
 NAGAR.scene(5,11,{
 talk:[
 ["n",`One thin steel column of the bus shelter has bent out sideways. Deivyanshuu pushes a long bamboo under the roof to hold it up. A gentle touch in the middle of the bamboo, and it suddenly springs out to the side.`],
@@ -1031,6 +1040,7 @@ thickness = 101 mm − 80 mm = 21 mm`],
 ["d",`When do I have to use Lamé?`],
 ["v",`When t is more than about d/20. And check this first, not last. For a gas bottle of 250 mm at 15 N/mm², the thin formula gives 27.6 mm. But with that wall, the inside would be 12 % over the limit. It needs 31.4 mm.`]
 ]);
+NAGAR.sheet(5,12,[[`Tank gets wider`,`Δd/d = p d (2 − μ)/(4 t E)`],[`Tank gets longer`,`ΔL/L = p d (1 − 2μ)/(4 t E)`],[`Ball gets wider`,`Δd/d = p d (1 − μ)/(4 t E)`],[`Thick ball`,`σθ = A + B/r³<br>σr = A − 2B/r³`]]);
 NAGAR.scene(5,12,{
 talk:[
 ["n",`The main road has caved in. In the pit lies the old water main, split open in a long straight line.`],

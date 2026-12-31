@@ -44,6 +44,7 @@ so the slope may be 6 − 1.5 = 4.5 %`],
 ["v",`India has made plans since 1943. The first one, from Nagpur, put roads into classes: national highways, state highways, district roads and village roads. And it said how many kilometres each area should have. Later the village roads got their own programme, PMGSY, so that every village can be reached in the rain as well.`],
 ["d",`In the rain as well. This road leads to three villages, and for two months every year it leads nowhere.`]
 ]);
+NAGAR.sheet(13,1,[[`Slope on a bend`,`take away (30 + R)/R %, up to 75/R %`],[`Camber`,`height of the middle = width/(2N)`]]);
 NAGAR.scene(13,1,{
 talk:[
 ["n",`Between the fields, the link road simply stops. Twenty metres further on it begins again. In between there's only gravel.`],
@@ -199,6 +200,7 @@ highest or lowest point: x = n₁ L/N from the start`],
 ["d",`Tomorrow: a sign 200 m before the bend, 60 km/h, and arrows on the rock. This month: tilt the road by 7 % and widen it by 80 cm. And then cut back the rock.`],
 ["v",`And open that file again.`]
 ]);
+NAGAR.sheet(13,2,[[`Tilt for mixed traffic`,`e = V²/(225 R)`],[`Curve that needs no tilt`,`R = V²/(225 × camber)`],[`Smallest radius`,`R = V²/[127 (e_max + f)]`],[`Allowed speed`,`V = √[127 R (e + f)]`],[`Tipping over`,`V²/(127 R) = b/(2h)`],[`Overtaking`,`d₁ = v_B t<br>d₂ = v_B T + 2 s<br>d₃ = v T`],[`Overtaking, time and gap`,`T = √(4 s/a)<br>s = 0.7 v_B + 6`],[`Speeding up`,`V = (α/β)(1 − e^(−βt)) + V₀ e^(−βt)`],[`Clear space inside a bend`,`m = R − (R − d) cos(α/2)<br>α/2 = S/[2 (R − d)]`],[`Extra width`,`W_e = n L²/(2R) + V/(9.5 √R)`],[`Transition, comfort`,`C = 80/(75 + V), 0.5 to 0.8`],[`Transition, tilt`,`L_t = N e (W + W_e)`],[`Transition, code`,`L_t = 2.7 V²/R on the plain<br>V²/R in the hills`],[`Dip, headlights`,`L = N S²/(1.5 + 0.035 S)`],[`Vertical curve`,`y = N x²/(2L)<br>highest or lowest point: x = n₁ L/N`]]);
 NAGAR.scene(13,2,{
 talk:[
 ["n",`At the sharp curve above the ghat, the railing is torn away. Below, in the trees, something metallic still glitters.`],
@@ -231,7 +233,7 @@ NAGAR.lesson(13,3,[
 ["v",`So you need about 4 % of air. You make small samples with different amounts and measure them. Bruce Marshall worked out this method, and [[HcOZmbPcAAQ]] shows it in a laboratory.`],
 ["b",`G_mm = 2.45: density without any air, G_mb = 2.35: density of the sample
 air: (G_mm − G_mb)/G_mm = (2.45 − 2.35)/2.45 = 0.041 = 4.1 %`],
-["b",`room between the stones: 100 − G_mb × share of stones in %/G of the stones = 100 − 2.35 × 94.5/2.65 = 16.2 %`],
+["b",`room between the stones: 100 − (G_mb × share of stones in %)/(G of the stones) = 100 − 2.35 × 94.5/2.65 = 16.2 %`],
 ["b",`how much of it is filled: (room − air)/room = (16.2 − 4.1)/16.2 = 75 %`],
 ["d",`So a quarter of the room stays empty, on purpose.`],
 ["v",`Where does the 2.45 come from? It's the density that the mix would have without any air. Weigh each part and divide by its own density:`],
@@ -282,6 +284,7 @@ this soil takes 79 kg: (79 kg)/(1370 kg) = 0.058 = 5.8 %`],
 ["d",`What can be done with this stretch?`],
 ["v",`Spread hot sand and small stones on it and roll them in. They take up the extra bitumen. But the mix itself is wrong, so one day it has to come out.`]
 ]);
+NAGAR.sheet(13,3,[[`Density without air`,`G_mm = (total mass)/[M₁/G₁ + M₂/G₂ + ... + M_b/G_b]`],[`Angularity number`,`67 − 100 W/(C G)`]]);
 NAGAR.scene(13,3,{
 talk:[
 ["n",`The highway at noon in May. In the wheel tracks, the road shines black and wet. Deivyanshuu's sandal sticks to it.`],
@@ -363,6 +366,7 @@ at 500 mm: 34.7 kN`],
 ["d",`A weighbridge. And someone who can't be bribed.`],
 ["v",`The second is harder to build.`]
 ]);
+NAGAR.sheet(13,4,[[`Vehicle damage factor`,`F = Σ(share × (load/standard)⁴)`],[`Traffic when it opens`,`A = P (1 + r)^x`],[`Two wheels as one`,`log(ESWL) = log P + 0.301 log(2z/d)/log(4S/d)`]]);
 NAGAR.scene(13,4,{
 talk:[
 ["n",`Past the quarry, the highway is one long row of holes. A lorry loaded high with stone sways through them.`],
@@ -480,6 +484,7 @@ length: 2 × d σ_s/(4 τ) + gap, with the grip τ = 24.6 kg/cm²
 ["v",`It costs more at first and lasts 30 years or longer. It doesn't mind heat, and it's good where lorries stand and where there's water. But if it's badly made, it's very hard to repair.`],
 ["d",`So whoever builds in concrete has to do it right the first time.`]
 ]);
+NAGAR.sheet(13,5,[[`Subgrade modulus`,`k = p/0.125, plate of 75 cm<br>k₁ d₁ = k₂ d₂`],[`Tyre mark`,`a = √[P/(π × tyre pressure)]`],[`Radius that resists`,`b = √(1.6 a² + h²) − 0.675 h, if a < 1.724 h`],[`Wheel in the middle`,`0.316 (P/h²)[4 log(l/b) + 1.069]`],[`Wheel at the edge`,`0.572 (P/h²)[4 log(l/b) + 0.359]`],[`Warping`,`middle: (E α ΔT/2)(C_x + μ C_y)/(1 − μ²)<br>edge: C E α ΔT/2`],[`Contraction joints, plain`,`L = 2 σ/(γ f), up to 4.5 m`],[`Contraction joints, with steel`,`L = 2 σ_s A_s/(γ f B h)`],[`Expansion joint`,`α ΔT L = gap/2`],[`Tie bars`,`A_s = f γ B h/σ_s<br>length = 2 d σ_s/(4 τ) + gap`]]);
 NAGAR.scene(13,5,{
 talk:[
 ["n",`On the concrete bypass, nearly every slab has a crack that cuts off one corner. At some joints, a step has formed.`],
@@ -644,6 +649,7 @@ P(1) = 2 × e^(−2) = 0.27 = 27 %`],
 ["d",`Repair the light. Move the bus stop away from the corner. Paint lanes, and put up an island for the people on foot.`],
 ["v",`All of that together costs less than one bus. And start with the light. It has been dark for six years.`]
 ]);
+NAGAR.sheet(13,6,[[`Greenshields`,`V = V_f (1 − k/k_j)`],[`Greenberg`,`V = V₀ ln(k_j/k)<br>most: q = V₀ k_j/e`],[`Density and flow from the gap`,`k = 1000/S<br>q = 1000 V/S`],[`Edge of a jam`,`(q₂ − q₁)/(k₂ − k₁)`],[`Peak hour factor`,`(traffic of the hour)/(4 × the fullest quarter)`],[`Average speeds`,`at a place: ΣV/n<br>over a stretch: n/Σ(1/V)`],[`Median`,`l + h (n/2 − number below)/f`],[`Mode`,`l + h (f₁ − f₀)/[(f₁ − f₀) + (f₁ − f₂)]`],[`Moving car`,`k (V − V₀) = net number passing/time<br>k (V + V₀) = number you meet/time`],[`Roundabout`,`Q = 280 w (1 + e/w)(1 − p/3)/(1 + w/l)<br>p = (b + c)/(a + b + c + d)`],[`Green time`,`(C − L) × share of the road`],[`Queue`,`gone after t = s R/(s − v)<br>longest = v R`],[`Average waiting`,`(C/2)(1 − g/C)²/(1 − v/s)`],[`Exactly n vehicles`,`P(n) = (λt)ⁿ e^(−λt)/n!`]]);
 NAGAR.scene(13,6,{
 talk:[
 ["n",`Evening at the bus stand. Buses, carts, scooters and people are locked into each other. In the middle a policeman waves both arms.`],
@@ -703,6 +709,7 @@ in the laboratory it was 1850 kg/m³: (1800 kg/m³)/(1850 kg/m³) = 0.97 = 97 % 
 ["d",`And this bank?`],
 ["v",`Dig it out and do it again. Or press cement into it through many holes. Both are more expensive than the rolling would have been, about twenty times.`]
 ]);
+NAGAR.sheet(13,7,[[`Sand replacement`,`volume = (mass of the sand)/(density of the sand)<br>density = (mass of the earth)/volume<br>dry density = density/(1 + w)`]]);
 NAGAR.scene(13,7,{
 talk:[
 ["n",`The new bypass is one year old. On the high bank, the road dips like a hammock. Along its edges run long cracks.`],
@@ -859,6 +866,7 @@ short diagonal = (1.676 m)/cos 5° = 1.68 m`],
 ["d",`Cut the rails, let out the stress, and weld them again at the right temperature. New clips. And stones, with a good shoulder.`],
 ["v",`And someone who walks along it when it's hot. The man with the hammer and the flag has prevented more accidents than any computer.`]
 ]);
+NAGAR.sheet(13,8,[[`Heat in a fixed rail`,`stress = E α ΔT<br>force = E α ΔT × area`],[`Ballast`,`depth = (distance between sleepers − width of a sleeper)/2`],[`Speed, broad gauge`,`V = 0.27 √[R (e + 75)], e in mm`],[`Gap below a string`,`125 c²/R in mm`],[`Transition`,`largest of 0.008 e V, 0.008 e_d V and 0.72 e<br>y = x³/(6 R L)`],[`Resistance of a train`,`R = W (0.0016 + 0.00008 V + 0.0000006 V²) + W/N + 0.0004 D W`],[`Pull of an engine`,`μ × (load on one driving axle) × (number of them)`],[`Slope on a bend`,`0.04 % less for each degree`],[`Crossing`,`N = cot α`],[`Turnout`,`curve lead = 2 G N<br>radius = 1.5 G + 2 G N²<br>switch lead = √(2 R d)`],[`Crossover`,`straight piece = (D − 2G) N<br>whole length = (D + 2G) N`]]);
 NAGAR.scene(13,8,{
 talk:[
 ["n",`Three in the afternoon at the market siding. Two rails run dead straight, and then, for ten metres, they curl like a snake.`],
@@ -916,6 +924,7 @@ NAGAR.lesson(13,9,[
 ["d",`And here?`],
 ["v",`Go in from this side, step by step. First pins and sprayed concrete, then one metre forward, then again. And drain the spring above. It will take months for those twenty metres. But the other nine hundred and eighty are still good.`]
 ]);
+NAGAR.sheet(13,9,[[`Two teams that miss each other`,`shift = length × tan(error)`]]);
 NAGAR.scene(13,9,{
 talk:[
 ["n",`The mouth of the old canal tunnel is dark and drips. A hundred metres inside, a heap of broken rock closes the way.`],
@@ -979,6 +988,7 @@ NAGAR.lesson(13,10,[
 ["d",`And in ten years, when the forest is back, less mud will come. So I've repaired the piles, and now I have to repair the hill.`],
 ["v",`That's how it goes with everything here. You pull at one thread, and the whole cloth moves.`]
 ]);
+NAGAR.sheet(13,10,[[`Depth of a harbour`,`draught + waves + spare depth`],[`Energy of a landing ship`,`½ m v²`]]);
 NAGAR.scene(13,10,{
 talk:[
 ["n",`Low tide of the river. The end of the jetty stands on drying mud. Far out, in the channel, a boat waits for the water to come back.`],
@@ -1069,6 +1079,7 @@ R = 0.388 × (26 m)²/(11.25 m − 9 m) = 117 m`],
 ["d",`Clear a hundred metres, paint an H, and leave the rest to the goats.`],
 ["v",`You've learned to leave things out. That's the hardest part of engineering.`]
 ]);
+NAGAR.sheet(13,11,[[`Height above the sea`,`7 % longer for every 300 m`],[`Heat`,`1 % longer for each degree above the standard temperature`],[`Landing`,`(stopping distance)/0.6`],[`Take-off`,`TOD = 1.15 D₃₅<br>clearway up to 0.5 (TOD − 1.15 LOD)<br>runway = TOD − clearway`],[`An engine fails`,`TOD = D₃₅<br>clearway up to 0.5 (TOD − LOD)`],[`Bend of a taxiway`,`R = V²/(125 f)<br>R = 0.388 W²/(T/2 − S)`]]);
 NAGAR.scene(13,11,{
 talk:[
 ["n",`On the plateau above the town lies a long strip of concrete, with grass in every crack. At its end hangs a torn windsock.`],

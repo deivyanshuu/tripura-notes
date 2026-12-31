@@ -222,6 +222,7 @@ T = 2π × (75 mm)² × 4.2 mm × 189 N/mm² = 28 × 10⁶ N·mm = 28 kN·m`],
 ["d",`Someone should have counted. It takes one minute.`],
 ["v",`That's why a good engineer walks along every joint before the roof goes on, with the drawing in one hand. Nobody has ever regretted that minute.`]
 ]);
+NAGAR.sheet(9,2,[[`Bolt in pull`,`T = 0.9 f_ub A_nb/1.25, up to f_yb A_sb/1.10`],[`Pull and shear together`,`(V/V_db)² + (T/T_db)² ≤ 1`],[`Friction bolt`,`μ n K F₀/1.25, F₀ = 0.7 f_ub A_nb`],[`Bolts in a row for a moment`,`n = √[6 M/(m p V_db)]`],[`Throat of a fillet weld`,`0.7 × size`],[`Weld with two stresses`,`√(f² + 3 q²) ≤ f_u/(√3 × 1.25)`],[`Round weld in torsion`,`T = 2π r² × throat × f_u/(√3 × 1.25)`]]);
 NAGAR.scene(9,2,{
 talk:[
 ["n",`At the bus stand, the roof of the canopy lies across the benches. Deivyanshuu kneels by the plate that held it up.`],
@@ -324,6 +325,7 @@ block 335 kN`],
 ["v",`For strength, yes. But a very thin member sags, rattles in the wind and gets bent in transport. The code limits its length divided by its radius of gyration to 400. And if wind can turn the pull into a push, to 350.`],
 ["v",`If ordinary loads can turn it into a push, only 180.`]
 ]);
+NAGAR.sheet(9,3,[[`Net area`,`(width − holes) × thickness`],[`One angle, held by one leg`,`T_dn = 0.9 A_nc f_u/1.25 + β A_go f_y/1.10`],[`Factor for it`,`β = 1.4 − 0.076 (w/t)(f_y/f_u)(b_s/L_c), at least 0.7`]]);
 NAGAR.scene(9,3,{
 talk:[
 ["n",`In the covered walkway of the school, a steel angle hangs from the roof. Its lower end is torn off, along a jagged line through the bolt holes.`],
@@ -423,6 +425,7 @@ but the flange is 11.6 mm thick, so take 12 mm`],
 ["v",`For large loads or moments, upright plates are added at the sides, a gusseted base. They stiffen the base plate, so it can be thinner. On weak ground you can lay two crossed layers of steel beams under it, a grillage.`],
 ["d",`It's like a footing again, only made of steel.`]
 ]);
+NAGAR.sheet(9,4,[[`Column curve`,`φ = 0.5 [1 + α (λ − 0.2) + λ²]`],[`Angle as a strut`,`λ_e = √(k₁ + k₂ λ_vv² + k₃ λ_φ²)`],[`Lacing bar`,`V/(N sin θ), V = 2.5 % of the load`]]);
 NAGAR.scene(9,4,{
 talk:[
 ["n",`One leg of the old water tower is bent outward like a bow. On the ground beside it lies a thin brace, rusted through.`],
@@ -525,6 +528,7 @@ F = (168 mm × 11.2 mm × 250 N/mm²)/1.10 = 428 000 N = 428 kN, more than 262.5
 ["d",`In this whole act it's hardly ever about how strong the steel is. It's about how it's held.`],
 ["v",`Remember that sentence. For steel it's worth more than most formulas.`]
 ]);
+NAGAR.sheet(9,5,[[`Curve for tipping over`,`φ = 0.5 [1 + α (λ − 0.2) + λ²]`],[`Large shear`,`M_dv = M_d − β (M_d − M_fd)<br>β = (2 V/V_d − 1)²`],[`Most that counts`,`M_d ≤ 1.2 Z_e f_y/1.10`],[`Crushing of the web`,`F = b_e t_w f_y/1.10`],[`Cover plate`,`A_p = (Z_p needed − Z_p of the beam)/h`]]);
 NAGAR.scene(9,5,{
 talk:[
 ["n",`In the grain store, a long steel beam has rolled over onto its side. The planks that lay on it are on the floor.`],
@@ -616,6 +620,7 @@ share left = 1/1.83² = 0.30, so only 30 %`],
 ["b",`weld between flange and web, for each mm: V × A_f ȳ/I`],
 ["v",`It stops the two from sliding along each other, just as in the beam of planks in [[5.5#What slides inside a beam?|chapter 5.5]].`]
 ]);
+NAGAR.sheet(9,6,[[`Shear buckling of the web`,`τ_cr = k_v π² E/[12 (1 − μ²)] × (t_w/d)²`],[`Slenderness of the web`,`λ_w = √[f_y/(√3 τ_cr)]`],[`Strength of a thin web`,`τ_b = f_y/(√3 λ_w²) above 1.2`]]);
 NAGAR.scene(9,6,{
 talk:[
 ["n",`In the old railway workshop, a crane hangs high above an empty pit. The girder on which it ran has a crack in its top flange, near a support.`],
@@ -696,6 +701,7 @@ M = P L/10 and H L/10`],
 ["b",`M_z/M_dz + M_y/M_dy ≤ 1`],
 ["v",`The 10 is because it runs over many trusses. Turn a channel with its flanges uphill, so that the load twists it less. Thin rods from purlin to purlin, called sag rods, halve the span along the slope. And if a purlin sits between two joints, the rafter is bent as well as pressed.`]
 ]);
+NAGAR.sheet(9,7,[[`Wind speed`,`V_z = V_b × k₁ × k₂ × k₃ × k₄`],[`Best spacing of trusses`,`t = 2 p + r`],[`Purlin loads`,`P = load × cos α + wind<br>H = load × sin α`],[`Purlin moments`,`P L/10 and H L/10`],[`Purlin check`,`M_z/M_dz + M_y/M_dy ≤ 1`]]);
 NAGAR.scene(9,7,{
 talk:[
 ["n",`The columns of the market shed stand alone. The roof lies upside down in the next field, a hundred metres away.`],
@@ -796,6 +802,7 @@ moment there = 175 kN × 5.83 m − (30 kN/m × (5.83 m)²)/2 = 510 kN·m`],
 ["d",`And for this frame here?`],
 ["v",`Take the rails off today. It has used up all its reserve. It told everyone for months by bending, and that's what we want steel to do. But nobody is allowed to count on it twice.`]
 ]);
+NAGAR.sheet(9,8,[[`Plastic modulus`,`Z_p = (A/2)(ȳ₁ + ȳ₂)`],[`Hinges needed`,`number of extra forces + 1`],[`Load factor`,`(safety against yielding) × S`],[`Basic ways to fail`,`possible hinges − extra forces`],[`Fixed beam, load in the middle`,`W = 8 M_p/L`],[`Fixed beam, load on every metre`,`w = 16 M_p/L²`],[`Fixed beam, load at a and b`,`W = 2 M_p L/(a b)`],[`Propped cantilever, load in the middle`,`W = 6 M_p/L`],[`Propped cantilever, load at a and b`,`W = M_p (a + 2b)/(a b)`]]);
 NAGAR.scene(9,8,{
 talk:[
 ["n",`In the yard of the workshop stands a steel frame. Its beam is bent sharply in three places, like a folding ruler. Someone has piled old rails on it.`],

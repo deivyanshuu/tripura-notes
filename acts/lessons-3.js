@@ -131,6 +131,7 @@ trucks of 5 m³: (1100 m³)/(5 m³) = 220 trucks`],
 ["d",`All of this took two weighings, an oven and one day. And nobody did it.`],
 ["v",`No. It would have cost less than one window of the school.`]
 ]);
+NAGAR.sheet(3,1,[[`Unit weight, full of water`,`γ_sat = (G + e) γ_w/(1 + e)`],[`Unit weight under water`,`γ′ = γ_sat − γ_w = (G − 1) γ_w/(1 + e)`],[`Liquidity index`,`LI = (w − wP)/PI`],[`Consistency index`,`CI = (wL − w)/PI`],[`Activity`,`A = PI/(% clay)`],[`Sensitivity`,`S_t = (strength undisturbed)/(strength kneaded)`],[`Relative density from unit weights`,`D_r = [(γ_d − γ_min)/(γ_max − γ_min)] × (γ_max/γ_d)`],[`Water as a share of the whole`,`w = w_t/(1 − w_t)`],[`G with a bottle`,`G = (W₂ − W₁)/[(W₄ − W₁) − (W₃ − W₂)]`],[`Water content with a bottle`,`w = [(W₂ − W₁)/(W₃ − W₄)] × [(G − 1)/G] − 1`],[`Flow index`,`I_f = (w₁ − w₂)/log(N₂/N₁)`],[`Shrinkage limit`,`w_s = [(W₁ − W_d) − (V₁ − V_d) γ_w]/W_d`],[`Shrinkage ratio`,`SR = γ_d/γ_w`],[`Volumetric shrinkage`,`(V₁ − V_d)/V_d = SR × (w₁ − w_s)`]]);
 NAGAR.scene(3,1,{
 talk:[
 ["n",`Beside the sunken wing of the school, Deivyanshuu presses a lump of clay between two fingers. It smears like butter and keeps the print.`],
@@ -230,6 +231,7 @@ A-line: 0.73 × (45 − 20) = 18.25 %`],
 ["d",`Then what should they have done? It was the only soil here, and bringing other soil would have cost a lot.`],
 ["v",`They could have mixed 3 to 5 % of lime into it. Lime changes the surface of the sheets, so that they take up less water. Or they could have used it only in the middle, and covered the sides with better soil that keeps the moisture steady. Both cost money, but less than repairing the road every year.`]
 ]);
+NAGAR.sheet(3,2,[[`Settling of a grain`,`V = (G − 1) γ_w D²/(18 μ)`],[`Size after the time t`,`D = √[18 μ H/((G − 1) γ_w t)]`],[`Group index`,`GI = 0.2 a + 0.005 a c + 0.01 b d`]]);
 NAGAR.scene(3,2,{
 talk:[
 ["n",`Long cracks run along the edges of the ring road. In some places a strip of the embankment has slid down.`],
@@ -330,6 +332,7 @@ E = (7.91 J × 75)/(0.001 m³) = 593 000 J/m³ = 593 kJ/m³`],
 ["d",`These all shake. So all four are for sand?`],
 ["v",`Mainly, yes. Shaking works when water can get out of the way quickly. In sand it can, in clay it can't. Flooding the sand helps too, but never use a sheepsfoot roller there. Its feet only stir it up.`]
 ]);
+NAGAR.sheet(3,3,[[`Change of height and void ratio`,`ΔH/H = ΔV/V = Δe/(1 + e₁)`],[`Energy of a test`,`E = m g h × (number of blows)/V`],[`Saturation line`,`γ_d = G γ_w/(1 + w G/S)`],[`Relative compaction`,`γ_d/MDD`]]);
 NAGAR.scene(3,3,{
 talk:[
 ["n",`Just behind a small culvert, the road has sunk into a shallow bowl. Every cart that passes drops into it with a thud.`],
@@ -443,6 +446,7 @@ across: kv = 6/321 000 = 1.87 × 10⁻⁵ cm/s`],
 ["d",`Eleven times easier sideways than upward. So a thin layer of clay can hold back the water under this field, and the pressure builds up under it until it breaks through.`],
 ["v",`Yes. That is just what happened here.`]
 ]);
+NAGAR.sheet(3,4,[[`Darcy`,`q = k i A`],[`Speed between the grains`,`v_s = v/n`],[`Seepage force`,`j = i γ_w, in the direction of the flow`],[`Flow downward`,`σ′ = z (γ′ + i γ_w)`],[`Flow upward`,`σ′ = z (γ′ − i γ_w)`],[`Safety against floating`,`i_c/i`],[`Hazen`,`k = 100 D₁₀², k in cm/s and D₁₀ in cm`],[`Kozeny and Carman`,`k = C d² × e³/(1 + e) × γ_w/μ`]]);
 NAGAR.scene(3,4,{
 talk:[
 ["n",`In the field behind the river bank there are rings of sand, like small volcanoes, each with a hole in the middle.`],
@@ -521,6 +525,7 @@ k′ = √(kx kz) = √(9 × 1) × 10⁻⁶ = 3 × 10⁻⁶ m/s`],
 ["v",`You can, but there the top line isn't known at the start. The wet part ends somewhere inside the dam. If that line comes out on the downstream face, the dam becomes soft and slips. So a drain is put inside, near the foot, to pull the line down.`],
 ["v",`This top line is called the phreatic line. The pressure on it is that of the air. So at each point under it, the pressure head is simply the height difference to the point where the same equipotential line meets the top line. Casagrande showed how to draw it: nearly a parabola, whose focus is the beginning of the drain. A flow whose edges you know, as under the weir, is called confined, and this one is unconfined.`]
 ]);
+NAGAR.sheet(3,5,[[`Water pressure in the flow net`,`u = γ_w × (head left + depth below the tail water)`],[`Filter holds the soil back`,`D₁₅ of the filter/D₈₅ of the soil < 5`],[`Filter lets the water out`,`4 < D₁₅ of the filter/D₁₅ of the soil < 20`],[`Alike curves`,`D₅₀ of the filter/D₅₀ of the soil < 25`],[`Layered ground, drawn width`,`× √(k_z/k_x)`],[`Flow lines at a border`,`tan α₁/tan α₂ = k₁/k₂`]]);
 NAGAR.scene(3,5,{
 talk:[
 ["n",`Below the small irrigation weir, just after the concrete ends, a patch of wet sand trembles. Bubbles come up through it.`],
@@ -603,6 +608,7 @@ ring = large circle − small circle, q = 200 kPa: σz = 200 kPa × (0.646 − 0
 ["d",`What could they have done?`],
 ["v",`Put the tower further away, or on piles that carry its load to a deep hard layer. At the very least they should have measured the levels of the old house before and during the work, so that they could stop in time.`]
 ]);
+NAGAR.sheet(3,6,[[`Right under a point load`,`σz = 3Q/(2π z²)`],[`Westergaard`,`σz = (Q/z²) × (1/π) [1/(1 + 2 (r/z)²)]^(3/2)`],[`Corner of a rectangle`,`σz = I q`]]);
 NAGAR.scene(3,6,{
 talk:[
 ["n",`An old house stands next to the new water tower. A crack runs slantwise across the wall that faces the tower.`],
@@ -702,7 +708,7 @@ t = 15 min × ((2500 mm)/(10 mm))² = 937 500 minutes = 1.78 years`],
 ["h",`Does every clay sink like this?`],
 ["d",`The temple is on clay too, and it hasn't moved in centuries.`],
 ["v",`That clay once carried much more, maybe a thick layer of soil that the river has since washed away. It was pressed together then, and it remembers. As long as you don't go beyond that old pressure, it hardly gives way. It's called overconsolidated.`],
-["b",`overconsolidation ratio OCR = old pressure/today's pressure, for example 125/75 = 1.67`],
+["b",`overconsolidation ratio OCR = (old pressure)/(today's pressure), for example 125/75 = 1.67`],
 ["t",`<table><caption>Why a clay carried more before</caption><thead><tr><th>Cause</th><th>Example</th></tr></thead><tbody><tr><td>Soil washed or dug away</td><td>a river, an old quarry</td></tr><tr><td>Ice melted</td><td>valleys once under glaciers</td></tr><tr><td>Water table was lower and came up for good</td><td>old lake bed</td></tr><tr><td>It dried out</td><td>the crust on top of clay in the sun</td></tr></tbody></table>`],
 ["v",`If today's pressure is the largest it ever had, it's normally consolidated, and OCR is 1.`],
 ["v",`For such a clay, there are two parts. Up to the old pressure you use a small index, Cr. Beyond it, you use Cc.`],
@@ -717,6 +723,7 @@ S = (2000 mm)/2.4 × [0.05 × log(75/50) + 0.25 × log(90/75)] = 23.8 mm`],
 ["v",`Put a heap of earth on the place first, as heavy as the school, and wait until the sinking is over. Then take it away and build. To shorten the waiting, put vertical drains into the clay. We'll come to that.`],
 ["v",`Sand drains are 45 to 60 cm wide and stand 1.8 to 4.5 m apart, with a sand blanket on top. Most clays let water through more easily sideways than upward, so they work even better than the distance alone would say. But drilling smears the clay at the wall of the hole and blocks part of it. And they don't help against creep, so in peat they're of little use.`]
 ]);
+NAGAR.sheet(3,7,[[`Height of the grains`,`H_s = W_s/(G γ_w A), e = (H − H_s)/H_s`],[`Compressibility`,`a_v = Δe/Δσ′<br>m_v = a_v/(1 + e₀)`],[`Compression index`,`C_c = Δe/log(σ′₁/σ′₀)`],[`Compression index from the liquid limit`,`C_c = 0.009 (wL − 10) undisturbed<br>C_c = 0.007 (wL − 7) kneaded`],[`Terzaghi's equation`,`∂u/∂t = c_v ∂²u/∂z²`],[`Overconsolidation ratio`,`OCR = (old pressure)/(today's pressure)`],[`Overconsolidated clay`,`S = H/(1 + e₀) × [C_r log(σ′_old/σ′₀) + C_c log(σ′₁/σ′_old)]`],[`Slow sinking later`,`S_s = H × C_α/(1 + e) × log(t₂/t₁)`]]);
 NAGAR.scene(3,7,{
 talk:[
 ["n",`Back in the school, Deivyanshuu puts a level on the classroom floor. The bubble runs to one side and stays there.`],
@@ -841,6 +848,7 @@ the start is c cos φ = 10√3 = 17.32 kPa, so c = (17.32 kPa)/cos 30° = 20 kPa
 ["y",`HoSCha5ZqL0`,`Wet sand on a shaking table (12 seconds).`],
 ["v",`Many shakes are worse than one strong one, because the water pressure adds up. It can also come from driving piles or from large machines. Normal clay doesn't do it, only quick clays with a sensitivity above 15.`]
 ]);
+NAGAR.sheet(3,8,[[`Friction angle when c′ = 0`,`sin φ′ = (σ′₁ − σ′₃)/(σ′₁ + σ′₃)`],[`Area of the sample during the test`,`A = A₀ (1 − ε_v)/(1 − ε_a)`],[`Vane test`,`T = c_u π d² (h/2 + d/6)`],[`Skempton, normally consolidated clay`,`c_u/σ′ = 0.11 + 0.0037 PI`],[`Stress path`,`p = (σ₁ + σ₃)/2, q = (σ₁ − σ₃)/2<br>q = c cos φ + p sin φ`]]);
 NAGAR.scene(3,8,{
 talk:[
 ["n",`The trench for the new drain has fallen in. One side has slid to the bottom in a curved slice.`],
@@ -934,6 +942,7 @@ for N = 25 blows: N′ = 15 + (25 − 15)/2 = 20 blows`],
 ["d",`The water level with the date, because it's different in May and in August.`],
 ["v",`Yes. Now compare that with one sentence on a piece of paper.`]
 ]);
+NAGAR.sheet(3,9,[[`Inside clearance`,`C_i = (D₃ − D₁)/D₁, 1 to 3 %`],[`Recovery ratio`,`L_r = (length of the sample)/(depth it was pushed)`],[`Seismic test, depth of the layer`,`H = (X/2) √[(V₂ − V₁)/(V₂ + V₁)]`],[`Electric test, resistance of the ground`,`ρ = 2π a V/I`]]);
 NAGAR.scene(3,9,{
 talk:[
 ["n",`In the record room, Deivyanshuu opens the file of the hospital. Under "soil report" there is one sheet with one sentence: "Soil is good. SBC assumed 150 kN/m²."`],
