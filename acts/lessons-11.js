@@ -659,7 +659,8 @@ allowed: 0.75 × 198 mm = 148 mm
 ["h",`How do you bring the water onto the field?`],
 ["g",FIG.ways117,`Four ways to water a field.`],
 ["t",`<table><caption>Ways to water</caption><thead><tr><th>Way</th><th>How</th><th>For</th></tr></thead><tbody><tr><td>Wild flooding</td><td>ditches 20 to 50 m apart, the water runs as it likes</td><td>pasture, uneven land</td></tr><tr><td>Border strips</td><td>strips 10 to 20 m wide and 100 to 400 m long between low banks</td><td>wheat, fodder</td></tr><tr><td>Check basins</td><td>level plots of 0.2 to 0.8 ha with banks, filled with water</td><td>rice</td></tr><tr><td>Ring basins</td><td>a small basin around each tree</td><td>orchards</td></tr><tr><td>Furrows</td><td>water only between the rows, 20 to 50 % of the ground gets wet</td><td>maize, cotton, potatoes</td></tr><tr><td>Sprinklers</td><td>like rain, about 80 % is used</td><td>sandy or sloping land</td></tr><tr><td>Drip</td><td>drop by drop at the root, about 90 % is used</td><td>fruit, vegetables, dry places</td></tr></tbody></table>`],
-["v",`[[ways117]] shows four of them. For a border strip you can calculate the time. While the water moves on, a part of it soaks in behind it:`],
+["v",`[[ways117]] shows four of them. For a border strip you can calculate the time. While the water moves on, a part of it soaks in behind it: What drip irrigation looks like, you see in [[g-drip]].`],
+["p",`g-drip`,`Drip irrigation in Kerala. Thin pipes bring the water to each row of plants.`],
 ["b",`t = (y/f) ln[Q/(Q − f A)]
 largest area: A = Q/f`],
 ["b",`from class: a tube well of 0.02 m³/s, 0.04 ha = 400 m², 10 cm deep, 5 cm/h soaks in
@@ -899,7 +900,8 @@ gain/cost = 22 400/21 645 = 1.03, just worth it`],
 ["v",`If it's 1, a shortage is shared fairly. Above 1, the head takes too much when there's plenty.`],
 ["g",FIG.cross118,`Four ways for a canal and a stream to cross.`],
 ["t",`<table><caption>Where a canal crosses a stream</caption><thead><tr><th>Work</th><th>Which is on top</th><th>When</th></tr></thead><tbody><tr><td>Aqueduct</td><td>canal, the stream runs freely below</td><td>stream bed lies well below the canal</td></tr><tr><td>Syphon aqueduct</td><td>canal, the stream is pressed through below</td><td>high flood would touch the canal</td></tr><tr><td>Super-passage</td><td>stream, the canal runs freely below</td><td>stream lies well above</td></tr><tr><td>Canal syphon</td><td>stream, the canal dips under it</td><td>stream only a little above</td></tr><tr><td>Level crossing</td><td>same height, with gates</td><td>large canal and river that carry water at different times</td></tr><tr><td>Inlet and outlet</td><td>the stream just runs in, and out further down</td><td>small stream with little silt</td></tr></tbody></table>`],
-["v",`Compare the four in [[cross118]]. If you can choose, take the aqueduct. You can walk to it and repair it, and floods pass below.`]
+["v",`Compare the four in [[cross118]]. If you can choose, take the aqueduct. You can walk to it and repair it, and floods pass below. [[g-aqueduct]] is a famous one.`],
+["p",`g-aqueduct`,`The Mathur aqueduct in Tamil Nadu. The canal runs along the top, high above the valley.`]
 ]);
 NAGAR.scene(11,8,{
 talk:[
@@ -1087,6 +1089,8 @@ flow: Q = C L H^1.5, C about 2.2`],
 ["t",`<table><caption>What to build</caption><thead><tr><th>River compared with the jump</th><th>Build</th></tr></thead><tbody><tr><td>always just as deep</td><td>level concrete floor</td></tr><tr><td>always too shallow</td><td>stilling basin, deeper floor with a sill</td></tr><tr><td>much too shallow, good rock</td><td>ski jump that throws the water far away</td></tr><tr><td>always too deep</td><td>sloping floor, or a roller bucket below water</td></tr><tr><td>sometimes too deep, sometimes not</td><td>floor that's partly sloping, with blocks</td></tr></tbody></table>`],
 ["h",`Which kind of dam for which valley?`],
 ["t",`<table><caption>Kinds of dams</caption><thead><tr><th>Dam</th><th>Holds by</th><th>Needs</th><th>Example</th></tr></thead><tbody><tr><td>Gravity</td><td>its weight</td><td>good rock</td><td>Bhakra, Sutlej</td></tr><tr><td>Arch</td><td>pressing against the hills, curved towards the lake</td><td>narrow valley, strong sides</td><td>Idukki, Periyar</td></tr><tr><td>Buttress</td><td>slanted slab on walls</td><td>less concrete, more forms</td><td>–</td></tr><tr><td>Earth</td><td>friction of rolled soil</td><td>almost any ground</td><td>Hirakud, Mahanadi</td></tr><tr><td>Rockfill</td><td>heaped rock with a tight core</td><td>rock nearby</td><td>Tehri (earth and rock)</td></tr><tr><td>Rubber</td><td>tube filled with air or water</td><td>low, lies flat in floods</td><td>Jhanjhavati</td></tr><tr><td>Cofferdam</td><td>for a time only</td><td>keeps the building pit dry</td><td>–</td></tr></tbody></table>`],
+["v",`[[g-gravdam]] is a gravity dam, long and heavy.`],
+["p",`g-gravdam`,`The Nagarjuna Sagar Dam on the Krishna, a gravity dam. The gates of the spillway are in the middle.`],
 ["v",`Choose a place where the valley is narrow and widens above, the rock is sound and tight, there's a saddle for the spillway, stone and soil are near, few people have to leave, and the river brings little silt. And be careful near faults. At Koyna, the filled lake may itself have helped to set off the earthquake of 1967.`],
 ["p",`g-spillway`,`A spillway lets the flood pass at a place that is built for it.`]
 ]);
