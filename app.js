@@ -143,7 +143,7 @@ new MutationObserver(()=>{const m=$("mixed");if(!m||!m.children.length)return;co
 /* ---------- search ---------- */
 const norm=t=>t.normalize("NFD").replace(/[\u0300-\u036f_]/g,"").normalize("NFKC").toLowerCase();
 let IDX=null;
-function index(){if(IDX)return IDX;IDX=[];const strip=h=>h.replace(/\[\[([\w-]+)\]\]/g,(m,x)=>figs()[x]?figs()[x].n:"").replace(/<\/(?:p|li|td|th|tr|h\d|div|caption)>|<br>/g,"\n").replace(/<su[bp]>|<\/su[bp]>/g,"").replace(/<[^>]+>/g," ").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&");
+function index(){if(IDX)return IDX;IDX=[];const strip=h=>h.replace(PLACE,"$4").replace(/\[\[([\w-]+)\]\]/g,(m,x)=>figs()[x]?figs()[x].n:"").replace(/<\/(?:p|li|td|th|tr|h\d|div|caption)>|<br>/g,"\n").replace(/<su[bp]>|<\/su[bp]>/g,"").replace(/<[^>]+>/g," ").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&");
  for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>{const k=a+"."+(i+1),E=[],add=(w,h)=>strip(h||"").split("\n").forEach(t=>{t=t.replace(/\s+/g," ").trim();if(t.length>1)E.push([w,t,norm(t)])});
   add(100,q.t);add(60,q.short);add(30,q.sub);(N.lessons[k]||[]).forEach(([w,t,c])=>{if(w==="h")add(40,t);else if(w==="g")add(12,c);else if("svdnbt".includes(w))add(w==="b"?10:6,w==="s"?c:t)});(q.formulas||[]).forEach(f=>add(14,f[0]+": "+f[1]));add(5,q.theory);(q.solved||[]).forEach(s=>add(8,s.t));IDX.push({k,a:+a,q:i+1,t:q.t,s:q.short||"",E})});return IDX}
 function find(v){const W=norm(v).split(/\s+/).filter(Boolean);if(!W.length||norm(v).trim().length<2)return null;
@@ -205,10 +205,12 @@ const REFS=true;
 let FREG=null;
 function figs(){if(FREG)return FREG;FREG={};const key=new Map(Object.entries(window.FIG||{}).map(([k,v])=>[v,k]));
  for(const k in N.lessons){const c={};N.lessons[k].forEach(([w,t])=>{const T={g:"Figure",p:"Figure",s:"Interactive",y:"Video"}[w];if(!T)return;c[T]=(c[T]||0)+1;const id=w==="g"?key.get(t):t;if(id&&!FREG[id])FREG[id]={k,n:`${T} ${k}.${c[T]}`}})}return FREG}
-const figRefs=(h,here)=>h.replace(/\[\[([\w-]+)\]\]/g,(m,id)=>{const f=figs()[id];if(!f){console.error("no drawing",id);return ""}return `<a class="fref" href="#act${f.k.replace(".","-q")}" data-fig="${id}">${f.n}</a>`});
+/* [[12.4#heading|words]] is a link that opens that chapter at this heading */
+const PLACE=/\[\[(\d+)\.(\d+)#([^|\]]+)\|([^\]]+)\]\]/g;
+const figRefs=(h,here)=>h.replace(PLACE,(m,a,c,head,w)=>`<a class="fref" href="#act${a}-q${c}" data-fig="h:${esc(head)}">${w}</a>`).replace(/\[\[([\w-]+)\]\]/g,(m,id)=>{const f=figs()[id];if(!f){console.error("no drawing",id);return ""}return `<a class="fref" href="#act${f.k.replace(".","-q")}" data-fig="${id}">${f.n}</a>`});
 N.figMiss=()=>{const o=[],all=JSON.stringify([N.lessons,N.acts]);for(const m of all.matchAll(/\[\[([\w-]+)\]\]/g))if(!figs()[m[1]])o.push(m[1]);return o};
 let goFig="",backY=null;
-function toFig(id){const e=view().querySelector(`[data-key="${id}"]`);if(!e)return;const d=e.closest("details");if(d)d.open=true;e.scrollIntoView({block:"start"});scrollBy(0,-90);e.classList.add("found");setTimeout(()=>e.classList.remove("found"),2200)}
+function toFig(id){const e=id.startsWith("h:")?[...view().querySelectorAll(".lesson h4")].find(x=>x.textContent.trim()===id.slice(2)):view().querySelector(`[data-key="${id}"]`);if(!e)return;const d=e.closest("details");if(d)d.open=true;e.scrollIntoView({block:"start"});scrollBy(0,-90);e.classList.add("found");setTimeout(()=>e.classList.remove("found"),2200)}
 document.addEventListener("click",e=>{const a=e.target.closest(".fref");if(!a)return;if(a.getAttribute("href")!==location.hash){goFig=a.dataset.fig;return}e.preventDefault();backY=scrollY;toFig(a.dataset.fig);let b=$("figback");if(!b){b=document.createElement("button");b.id="figback";b.type="button";b.className="btn";b.textContent="Back to the text";document.body.append(b);b.onclick=()=>{if(backY!=null)scrollTo(0,backY);b.hidden=true}}b.hidden=false});
 function qPage(n,qi){
  const data=N.acts[n];if(!data||!data.qs[qi-1])return actPage(n);

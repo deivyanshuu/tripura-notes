@@ -5360,6 +5360,8 @@ C₆H₁₂O₆ = glucose, a sugar
 x = short for e^(−2k)
 y₂ = BOD after 2 days, mg/L
 y₄ = BOD after 4 days, mg/L
+COD = oxygen needed to burn all the dirt chemically, mg/l
+! m
 
 ## 12.6$
 DO_i = oxygen at the start, mg/L
@@ -6107,6 +6109,12 @@ h = height above the sea, m
 ## 14.1
 WBS = work breakdown structure
 
+## 14.1$@What does a long way cost
+n = number of barrows in a day
+x = way from the heap to the mixer, m
+v = walking speed, m/h
+t = time for walking, h
+
 ## 14.2
 z = how many spreads (σ) the promised date lies beyond the middle
 EF = earliest finish
@@ -6147,6 +6155,9 @@ FF = free float
 IF = independent float
 t = time of the activity
 
+## 14.2$@The network of the hall
+ES_next = earliest start of the piece after it, weeks
+
 ## 14.3
 C_c = cost when crashed
 C_n = cost at normal speed
@@ -6156,6 +6167,11 @@ A | B | C | D = names of the jobs
 
 ## 14.3$
 Δt = days saved
+
+## 14.3$@What does hurrying cost
+s = cost slope, rupees for each day saved
+I = cost of the site for one day, rupees
+G = gain, rupees
 
 ## 14.4
 P = price
@@ -6168,6 +6184,9 @@ t₀ = temperature at the test, °C
 s = seconds
 # 3600 = seconds in an hour
 # 60 = minutes in an hour
+q = load of one round, m³
+t = time of one round, s
+E = share of the hour in which it works
 
 ## 14.4$
 ! h
@@ -6176,6 +6195,20 @@ s = seconds
 q = volume moved in one round
 t = time of one round, s
 E = efficiency
+
+## 14.4&
+q = load of one round, m³
+t = time of one round, s
+E = share of the hour in which it works
+
+## 14.4$@Buy or hire
+F = fixed cost of a year, rupees
+R = cost of running it for an hour, rupees
+D = loss in value each year, rupees
+C = price of the machine, rupees
+
+## 14.4$@How much does the bulldozer
+Q = output in an hour, m³
 
 ## 14.5
 d = bar diameter, mm
@@ -6194,6 +6227,20 @@ w = weight of 1 m of the bar, kg
 EPC = engineering, procurement and construction: one company designs and builds everything
 BOT = build, operate, transfer: a company builds it, runs it for some years, then hands it over
 PPP = public–private partnership
+! A
+! B
+
+## 14.6&
+! A
+! B
+
+## 14.6$@Which offer is really
+Q = amount of this kind of work, m³
+p = price for one m³, rupees
+C = price of the whole offer, rupees
+! m
+! A
+! B
 
 ## 14.7
 c = the number of faults in one piece
@@ -6237,6 +6284,12 @@ H = cost of keeping one piece for a year
 
 ## 14.7^
 R = range: largest minus smallest value of a sample
+
+## 14.7$@How much cement
+C = cost of ordering and storing in a year, rupees
+
+## 14.7$@When does the mixer
+T = hours that it ran
 
 ## 14.8
 P = amount today
@@ -6284,6 +6337,12 @@ S = value at the end
 ## 14.8^
 F = amount in the future
 
+## 14.8$@Is it worth it, and from
+B = what it brings, in today's money, lakh
+
+## 14.8$@What is it worth today
+K = money that must be there on the first day, lakh
+
 ## 14.8@P = A/[(1 + i)ᵏ
 A = amount paid once every k years
 
@@ -6297,8 +6356,22 @@ i = interest rate per month
 n = number of months
 A = equal amount paid every month
 
+## 14.9$@Through the field
+A = land taken, ha
+p = market price of the land, lakh for a hectare
+L = extra length of the road, km
+r = price of the road, lakh for a kilometre
+K = extra cost, lakh
+
 ## 14.10
 PPE = personal protective equipment
+
+## 14.10$@How safe is the site
+H = all hours worked
+n = number of accidents
+d = days lost
+F = accidents for a million hours
+S = days lost for a million hours
 
 ## 14.11
 α = angle of the side of the cone from its middle line
@@ -6306,6 +6379,13 @@ PPE = personal protective equipment
 e = distance to the point divided by distance to the line
 r = radius of the base
 R = slanted side of the cone
+
+## 14.11&
+! A0
+
+## 14.11$@A roof cone
+h = height of the cone, m
+φ = angle of the sheet, °
 
 ## 14.12
 PV = planned value: work that should be done by now
