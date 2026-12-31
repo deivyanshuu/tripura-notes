@@ -18,10 +18,11 @@ NAGAR.lesson(9,1,[
 ["t",`<table><caption>Safety factors for steel (IS 800:2007)</caption><thead><tr><th>What fails</th><th>Factor</th></tr></thead><tbody><tr><td>Yielding, buckling</td><td>1.10</td></tr><tr><td>Breaking</td><td>1.25</td></tr><tr><td>Bolts and rivets, shop or site</td><td>1.25</td></tr><tr><td>Welds made in the shop</td><td>1.25</td></tr><tr><td>Welds made on site</td><td>1.50</td></tr></tbody></table>`],
 ["t",`<table><caption>Load factors</caption><thead><tr><th>Loads</th><th>Dead</th><th>Imposed</th><th>Wind or earthquake</th></tr></thead><tbody><tr><td>Dead + imposed</td><td>1.5</td><td>1.5</td><td>–</td></tr><tr><td>Dead + wind</td><td>1.5 or 0.9</td><td>–</td><td>1.5</td></tr><tr><td>All, imposed load leading</td><td>1.2</td><td>1.2</td><td>0.6</td></tr><tr><td>All, wind leading</td><td>1.2</td><td>1.2</td><td>1.2</td></tr></tbody></table>`],
 ["v",`There were two older ways. In the working stress method, you divided f_y by a safety of 1.67 for ties, beams and short columns, 1.92 for long columns. The plastic method multiplied the loads by 1.7, or by 1.3 with wind.`],
-["v",`From class: a beam of 6 m with 15 kN/m dead, 10 imposed and 5 from wind. The three sums are 37.5, 21 and 36. So 37.5 decides:`],
-["b",`M = w L²/8 = 37.5 × 6²/8 = 168.75 kN·m
-V = w L/2 = 37.5 × 6/2 = 112.5 kN`],
-["b",`for the sag, without factors: 15 + 0.8 × (10 + 5) = 27 kN/m, more than 15 + 10 = 25`],
+["v",`From class: a beam of 6 m with 15 kN/m dead, 10 kN/m imposed and 5 kN/m from wind. The three sums are 1.5 × (15 + 10) = 37.5 kN/m, 0.9 × 15 + 1.5 × 5 = 21 kN/m and 1.2 × (15 + 10 + 5) = 36 kN/m. So 37.5 kN/m decides:`],
+["b",`M = w L²/8 = (37.5 kN/m × (6 m)²)/8 = 168.75 kN·m
+V = w L/2 = (37.5 kN/m × 6 m)/2 = 112.5 kN`],
+["b",`for the sag, without factors: 15 + 0.8 × (10 + 5) = 27 kN/m
+that's more than 15 + 10 = 25 kN/m`],
 ["h",`Can every shape use its full strength?`],
 ["d",`If I make a beam from very thin plates, set far apart, I could save a lot of steel. Is there a limit?`],
 ["v",`Press a thin sheet of tin from its edge. It buckles long before it's strong. So the code looks at how thin each part is compared with its width, and puts the sections into four classes.`],
@@ -36,30 +37,35 @@ more than that: slender`],
 ["t",`<table><caption>Limits of width to thickness, for E250 (multiply by ε = √(250/f_y) for other steels)</caption><thead><tr><th>Part</th><th>Plastic</th><th>Compact</th><th>Semi-compact</th></tr></thead><tbody><tr><td>Flange that sticks out, rolled</td><td>9.4</td><td>10.5</td><td>15.7</td></tr><tr><td>Flange that sticks out, welded</td><td>8.4</td><td>9.4</td><td>13.6</td></tr><tr><td>Web of a beam</td><td>84</td><td>105</td><td>126</td></tr><tr><td>Web of a column</td><td>–</td><td>–</td><td>42</td></tr><tr><td>Angle that is pressed</td><td>–</td><td>–</td><td>15.7 for each leg, 25 for both together</td></tr></tbody></table>`],
 ["v",`If the parts of a section fall into different classes, the worst one counts for all.`],
 ["v",`Take an I-section that is 300 mm deep. The flange sticks out by 70 mm and is 12.4 mm thick.`],
-["b",`b/t_f = 70/12.4 = 5.6, less than 9.4 → plastic`],
+["b",`b/t_f = (70 mm)/(12.4 mm) = 5.6, less than 9.4 → plastic`],
 ["h",`What is the full strength of a beam?`],
 ["d",`In Act 5 the stress was largest at the outside and zero in the middle. So only the outermost fibre reached fy.`],
 ["v",`That's the first yield. But steel can stretch. If you load it further, the outer fibres stay at fy, and the next ones inside catch up, until the whole section is at fy.`],
 ["g",FIG.plastic,`Stress distribution from first yield to the plastic moment. From the first yield to the full plastic moment.`],
 ["v",`At the first yield the moment is f_y Z_e, with Z_e = I/y from Act 5. When the whole section yields, half of its area is pulled with f_y and the other half is pressed with f_y. Each part times its distance from the middle gives Z_p:`],
-["b",`Z_p = b_f t_f (h − t_f) + t_w d²/4 = 140 × 12.4 × 287.6 + 7.5 × 275.2²/4 = 641 300 mm³`],
+["v",`The flanges are 140 × 12.4 mm. Their middles are h − t_f = 300 − 12.4 = 287.6 mm apart. The web is 7.5 mm thick and d = 300 − 2 × 12.4 = 275.2 mm high.`],
+["b",`Z_p = b_f t_f (h − t_f) + t_w d²/4
+flanges: 140 mm × 12.4 mm × 287.6 mm = 499 300 mm³
+web: 7.5 mm × (275.2 mm)²/4 = 142 000 mm³
+Z_p = 499 300 + 142 000 = 641 300 mm³`],
 ["b",`first yield: Ze = 566 cm³
-whole section: Zp = 641 cm³
-641/566 = 1.13`],
-["b",`Md = Zp fy/γm0 = 641 300 × 250/1.10 = 145.7 × 10⁶ N·mm = 145.7 kN·m`],
+whole section: Zp = 641 300 mm³ = 641 cm³
+Zp/Ze = (641 cm³)/(566 cm³) = 1.13`],
+["b",`Md = Zp fy/γm0 = (641 300 mm³ × 250 N/mm²)/1.10 = 145.7 × 10⁶ N·mm = 145.7 kN·m`],
 ["v",`Follow it in [[plastic]] from left to right. In the second part of [[fullsection]] you can raise the load yourself and see how the yellow zones grow inward.`],
 ["s",`fullsection`,`First part: a flange of any thickness is loaded. Second part: our section, from the first yield to its full strength.`],
 ["d",`Only 13 % more. For a rectangle it's 50 %. So an I-section uses its steel so well that there's little left in reserve.`],
 ["v",`Yes. Its steel is nearly all far out, where it yields first.`],
 ["b",`shear: V_d = h t_w f_y/(√3 × 1.10). Steel yields in shear at f_y/√3 (von Mises), and 1.10 is the safety factor for yielding
-web of 7.5 mm: 300 × 7.5 × 250/(√3 × 1.10) = 295 kN`],
-["d",`There's the √3 from von Mises again. And the beam with 37.5 kN on each metre needs 168.75. So this section is too weak for it!`],
+web of 7.5 mm: V_d = (300 mm × 7.5 mm × 250 N/mm²)/(√3 × 1.10) = 295 000 N = 295 kN`],
+["d",`There's the √3 from von Mises again. And the beam with 37.5 kN on each metre needs 168.75 kN·m. So this section is too weak for it!`],
 ["v",`Yes. Go the other way round: from the moment to the Z_p that you need, and then into the table of rolled sections.`],
-["b",`Z_p needed = M × 1.10/f_y = 168.75 × 10⁶ × 1.10/250 = 742 500 mm³
-ISMB 350 has 889 600 mm³: M_d = 889 600 × 250/1.10 = 202 kN·m, enough`],
+["b",`Z_p needed = M × 1.10/f_y = (168.75 × 10⁶ N·mm × 1.10)/(250 N/mm²) = 742 500 mm³
+the table gives 889 600 mm³ for ISMB 350: M_d = (889 600 mm³ × 250 N/mm²)/1.10 = 202 × 10⁶ N·mm = 202 kN·m, enough`],
 ["v",`And you still have the sag. You know the formula from Act 5. Use the load without factors, 27 kN/m. I of this section is 13 630 cm⁴.`],
-["b",`δ = 5 w L⁴/(384 E I) = 5 × 27 × 6000⁴/(384 × 200 000 × 136.3 × 10⁶) = 16.7 mm
-allowed: span/300 = 20 mm, so it's fine`],
+["v",`In N and mm: 27 kN/m is 27 N/mm, and 13 630 cm⁴ are 136.3 × 10⁶ mm⁴.`],
+["b",`δ = 5 w L⁴/(384 E I) = (5 × 27 N/mm × (6000 mm)⁴)/(384 × 200 000 N/mm² × 136.3 × 10⁶ mm⁴) = 16.7 mm
+allowed: span/300 = (6000 mm)/300 = 20 mm, so it's fine`],
 ["h",`What would you do with the other posts of this bridge?`],
 ["d",`I don't know their steel. I'd cut a piece from one and test it. And if it's bad, all of them have to go.`],
 ["v",`Yes. One failed post is a warning about the whole batch. And for the new ones, ask for the mill certificate, and check that the number on it is the one stamped on the steel.`]
@@ -83,25 +89,26 @@ NAGAR.lesson(9,2,[
 ["g",FIG.boltfail,`Two ways in which a bolted joint can fail.`],
 ["v",`Take a bolt of 20 mm, grade 4.6, through plates of 12 mm.`],
 ["b",`cut across: V = f_ub A_nb/(√3 × 1.25), f_ub = 400 N/mm² the breaking stress of the bolt, A_nb = 245 mm² its area in the thread, 1.25 the safety factor for bolts
-400 × 245/(√3 × 1.25) = 45.3 kN`],
+V = (400 N/mm² × 245 mm²)/(√3 × 1.25) = 45 300 N = 45.3 kN`],
 ["b",`crushing the plate: V = 2.5 k_b d t f_u/1.25, d the bolt, t the plate, f_u = 410 N/mm²
-k_b = the smallest of e/(3 d₀), p/(3 d₀) − 0.25, f_ub/f_u and 1. Edge 40 mm, hole 22 mm: 40/66 = 0.606
-2.5 × 0.606 × 20 × 12 × 410/1.25 = 119 kN`],
+k_b = the smallest of e/(3 d₀), p/(3 d₀) − 0.25, f_ub/f_u and 1. The edge is 40 mm away and the hole is 22 mm wide: k_b = e/(3 d₀) = (40 mm)/(3 × 22 mm) = 0.606
+V = (2.5 × 0.606 × 20 mm × 12 mm × 410 N/mm²)/1.25 = 119 000 N = 119 kN`],
 ["v",`Try other plates in the first part of [[boltgo]]. With thin plates the hole gets longer, with thick ones the bolt is cut. In [[GrIgQAAsVsI]] you see such a cut in a machine.`],
 ["s",`boltgo`,`First part: change the plates and see what gives way first. Second part: a bolt that grips and doesn't slip.`],
 ["y",`GrIgQAAsVsI`,`A bolt is cut across in a testing machine (18 seconds).`],
-["d",`The smaller one counts, 45.3 kN. For a pull of 300 kN, I need 300/45.3 = 6.6, so 7 bolts.`],
+["d",`The smaller one counts, 45.3 kN. The pull is 300 kN and one bolt takes 45.3 kN, so I need 6.6 bolts, and that means 7.`],
 ["v",`Take 8, so that it's even on both sides.`],
-["d",`Why 245 mm²? A bolt of 20 mm has 314.`],
+["d",`Why 245 mm²? A bolt of 20 mm has 314 mm².`],
 ["v",`The thread is cut into it. If the thread lies where the plates meet, only the core is left.`],
 ["t",`<table><caption>Four ways in which bolts hold</caption><thead><tr><th>Kind</th><th>Used for</th></tr></thead><tbody><tr><td>Black bolt, grade 4.6</td><td>ordinary joints, loads at rest</td></tr><tr><td>Turned bolt</td><td>fits its hole exactly, machines</td></tr><tr><td>High-strength bolt, 8.8 or 10.9</td><td>bridges, shaking loads</td></tr><tr><td>Rivet</td><td>old bridges. Put in red-hot and hammered. When it cools it pulls the plates together</td></tr></tbody></table>`],
 ["d",`What does 4.6 mean?`],
-["v",`The first number times 100 is its breaking stress, 400. The second is how much of that is the yield stress, 0.6 of 400 = 240.`],
+["v",`The first number times 100 is its breaking stress, 400 N/mm². The second is how much of that is the yield stress, 0.6 × 400 = 240 N/mm².`],
 ["v",`You can lay two plates on each other, a lap joint. Then the pull isn't in one line, and the joint bends. Or butt them together and cover the gap with a plate on each side. Then each bolt is cut in two places, once through the thread and once through the full shank:`],
 ["b",`V = f_ub (A_nb + A_sb)/(√3 × 1.25), one cut through the thread and one through the shank
-20 mm: 400 × (245 + 314)/(√3 × 1.25) = 103 kN instead of 45.3`],
+20 mm: V = (400 N/mm² × (245 mm² + 314 mm²))/(√3 × 1.25) = 103 000 N = 103 kN instead of 45.3 kN`],
 ["t",`<table><caption>When a bolt carries less</caption><thead><tr><th>Case</th><th>Multiply its shear strength by</th></tr></thead><tbody><tr><td>Joint longer than 15 d</td><td>1.075 − length/(200 d), between 0.75 and 1</td></tr><tr><td>Plates together thicker than 5 d</td><td>8 d/(3 d + thickness)</td></tr><tr><td>Packing plates thicker than 6 mm</td><td>1 − 0.0125 × thickness</td></tr></tbody></table>`],
-["b",`six bolts of 20 mm, 75 mm apart: length 375 mm, 1.075 − 375/4000 = 0.981, so 1.9 % less`],
+["b",`six bolts of 20 mm, 75 mm apart: length = 5 × 75 mm = 375 mm
+factor = 1.075 − length/(200 d) = 1.075 − (375 mm)/(200 × 20 mm) = 0.981, so 1.9 % less`],
 ["v",`In a long row, the bolts at the two ends work hardest. If one breaks, the next one gets its load, and they open one by one like buttons.`],
 ["h",`Where may I put the holes?`],
 ["d",`In the second formula there's 0.606. What does it stand for?`],
@@ -117,41 +124,48 @@ between bolts: at least 2.5 times the bolt`],
 ["v",`Compare the two joints in [[diamond92]]. The plate must carry its full load at the first row. So make as few holes there as possible, and more further in, where the first bolts have already taken a share.`],
 ["g",FIG.diamond92,`Six bolts in two ways. In the diamond, the first row has only one hole.`],
 ["v",`From class: plate 200 × 16 mm between two covers, six M20 bolts, each 103.3 kN in double shear.`],
-["b",`bolts: 6 × 103.3 = 620 kN
-plate yields at 200 × 16 × 250/1.10 = 727 kN`],
+["b",`bolts: 6 × 103.3 kN = 620 kN
+the plate yields at (200 mm × 16 mm × 250 N/mm²)/1.10 = 727 000 N = 727 kN`],
 ["b",`tearing: 0.9 f_u/1.25 × (width − holes) × t, and the bolts in the rows before have already taken their share
-row 1, one hole: 0.9 × 410/1.25 × (200 − 22) × 16/1000 = 841
-row 2, two holes, one bolt before: 295.2 × (200 − 44) × 16/1000 + 103 = 840
-row 3, three holes, three bolts before: 295.2 × (200 − 66) × 16/1000 + 310 = 943 kN`],
-["b",`efficiency = weakest part of the joint/plate without holes = 620/727 = 85 %`],
+stress: 0.9 f_u/1.25 = (0.9 × 410 N/mm²)/1.25 = 295.2 N/mm²`],
+["b",`row 1, one hole of 22 mm: 295.2 N/mm² × (200 mm − 22 mm) × 16 mm = 841 000 N = 841 kN`],
+["b",`row 2, two holes: 295.2 N/mm² × (200 mm − 44 mm) × 16 mm = 737 kN
+one bolt before it has taken 103 kN: 737 + 103 = 840 kN`],
+["b",`row 3, three holes: 295.2 N/mm² × (200 mm − 66 mm) × 16 mm = 633 kN
+three bolts before it have taken 310 kN: 633 + 310 = 943 kN`],
+["b",`efficiency = weakest part of the joint/plate without holes = (620 kN)/(727 kN) = 0.85 = 85 %`],
 ["d",`The efficiency compares the joint with the plate without holes?`],
 ["v",`Yes. The covers together must be thicker than the plate: at least 5/8 of it each, or 9/8 if there's only one. To choose a bolt, W. C. Unwin's rule is d = 6 √t, in millimetres.`],
 ["h",`What about bolts that don't slip?`],
 ["d",`On the railway bridge I saw bolts tightened with a long spanner that clicked. Are those special?`],
 ["v",`High-strength friction grip bolts. You see one in the second part of [[boltgo]]. They press the plates together so hard that they can't slide. The load passes by friction, and the bolt isn't cut at all. Use them where loads go back and forth. In an ordinary joint, the bolt would knock against its hole thousands of times.`],
 ["b",`one bolt holds μ n K F₀/1.25, with F₀ = 0.7 f_ub A_nb`],
-["b",`20 mm, grade 8.8, μ = 0.5, one surface: F₀ = 0.7 × 800 × 245 = 137 kN, 0.5 × 137/1.25 = 55 kN`],
+["b",`20 mm, grade 8.8: F₀ = 0.7 × 800 N/mm² × 245 mm² = 137 000 N = 137 kN`],
+["b",`μ = 0.5, one surface (n = 1), K = 1: one bolt holds (0.5 × 137 kN)/1.25 = 55 kN`],
 ["v",`n is the number of surfaces that rub, and K is 1 for normal holes.`],
 ["h",`What if a bolt is pulled along its length?`],
 ["b",`T = 0.9 f_ub A_nb/1.25, but not more than f_yb A_sb/1.10`],
-["b",`16 mm, grade 4.6: 0.9 × 400 × 157/1.25 = 45.2, but at most 240 × 201/1.10 = 43.9 kN`],
+["b",`16 mm, grade 4.6: (0.9 × 400 N/mm² × 157 mm²)/1.25 = 45 200 N = 45.2 kN
+but at most (240 N/mm² × 201 mm²)/1.10 = 43 900 N = 43.9 kN`],
 ["v",`If it's cut and pulled at once, both count, with squares:`],
 ["b",`(V/V_db)² + (T/T_db)² ≤ 1`],
-["v",`From class: a slanted brace pulls with 200 kN at 45° on eight bolts of 16 mm. Each gets 17.7 kN across and 17.7 along.`],
-["b",`strength of one bolt across: 400 × 157/(√3 × 1.25) = 29.0 kN
+["v",`From class: a slanted brace pulls with 200 kN at 45° on eight bolts of 16 mm. Across and along, the pull is 200 kN × sin 45° = 141 kN each. Shared by eight bolts, that's 17.7 kN across and 17.7 kN along.`],
+["b",`strength of one bolt across: (400 N/mm² × 157 mm²)/(√3 × 1.25) = 29 000 N = 29.0 kN
 along: 43.9 kN, from above`],
-["b",`(shear/its strength)² + (pull/its strength)² = (17.7/29.0)² + (17.7/43.9)² = 0.37 + 0.16 = 0.53, safe`],
+["b",`(shear/its strength)² + (pull/its strength)²
+= ((17.7 kN)/(29.0 kN))² + ((17.7 kN)/(43.9 kN))² = 0.37 + 0.16 = 0.53, less than 1, so it's safe`],
 ["v",`And be careful with thin flanges. When they bend, their edge presses against the other side and works like a lever. The bolt gets more pull than you think. This is called prying.`],
 ["h",`What if the load is beside the bolts?`],
 ["d",`A bracket carries a load at some distance from its bolts. Do all the bolts get the same?`],
 ["v",`No. Look at the two arrows at each bolt in [[ecc]]. Two things are added up. Each bolt gets an equal share of the load. And the group is also turned, so each bolt gets a second force at a right angle to the line from the centre.`],
 ["g",FIG.ecc,`Six bolts with a load of 100 kN, 200 mm to the side.`],
-["b",`equal share: P/n = 100/6 = 16.7 kN
-turning moment: P e = 100 × 200 = 20 000 kN·mm
-the bolts lie 50 mm to the side and 0 or 75 mm up: Σr² = 6 × 50² + 4 × 75² = 37 500 mm²
-corner bolt, sideways: 20 000 × 75/37 500 = 40 kN
-down: 20 000 × 50/37 500 = 26.7 kN`],
-["b",`together: √[40² + (16.7 + 26.7)²] = 59 kN`],
+["b",`equal share: P/n = (100 kN)/6 = 16.7 kN on each bolt`],
+["b",`turning moment: P e = 100 kN × 200 mm = 20 000 kN·mm`],
+["b",`the bolts lie 50 mm to the side and 0 or 75 mm up: Σr² = 6 × (50 mm)² + 4 × (75 mm)² = 37 500 mm²`],
+["b",`corner bolt, sideways: (20 000 kN·mm × 75 mm)/(37 500 mm²) = 40 kN
+down: (20 000 kN·mm × 50 mm)/(37 500 mm²) = 26.7 kN`],
+["b",`downward together: 16.7 kN + 26.7 kN = 43.4 kN
+with the sideways part: √((40 kN)² + (43.4 kN)²) = 59 kN`],
 ["d",`Three and a half times as much as the average! So the bolt in the corner on the side of the load decides everything.`],
 ["v",`Yes. If you only divide by the number of bolts, you build the next bus stand.`],
 ["d",`To make it better, I could move the bolts further apart. Then they turn with a longer arm.`],
@@ -162,16 +176,19 @@ together: √(F_d² + F² + 2 F_d F cos θ)`],
 ["b",`n = √[6 M/(m p V_db)]`],
 ["h",`How strong is a weld?`],
 ["v",`A fillet weld is a triangle in the corner between two plates. It breaks across its thinnest place, the throat.`],
-["b",`throat = 0.7 × size: for 6 mm: 0.7 × 6 = 4.2 mm`],
-["b",`strength per mm: throat × f_u/(√3 × 1.25) = 4.2 × 410/(√3 × 1.25) = 795 N in the shop
-with 1.5 on site: 4.2 × 410/(√3 × 1.5) = 663 N`],
-["d",`So 100 mm of a 6 mm weld carry nearly 80 kN. That's almost two bolts.`],
+["b",`throat = 0.7 × size
+for 6 mm: 0.7 × 6 mm = 4.2 mm`],
+["b",`strength of each mm of weld = throat × f_u/(√3 × 1.25)
+in the shop: (4.2 mm × 410 N/mm²)/(√3 × 1.25) = 795 N/mm
+on site, with 1.5 for 1.25: (4.2 mm × 410 N/mm²)/(√3 × 1.5) = 663 N/mm`],
+["d",`So 100 mm of a 6 mm weld carry 100 × 795 N, nearly 80 kN. That's almost two bolts.`],
 ["v",`Welds are strong, but you can't see what's inside. A bolt can be counted. A bad weld can look beautiful.`],
 ["t",`<table><caption>Kinds of welds</caption><thead><tr><th>Weld</th><th>Where</th><th>Strength</th></tr></thead><tbody><tr><td>Butt or groove weld</td><td>plates in one plane, end to end</td><td>like the plate itself if it goes right through</td></tr><tr><td>Fillet weld</td><td>plates that overlap or meet at an angle</td><td>through its throat</td></tr><tr><td>Plug or slot weld</td><td>through a hole, to help fillets that are too short</td><td>like a fillet weld</td></tr></tbody></table>`],
 ["b",`butt weld: f_y × length × throat/1.25`],
 ["v",`If the weld goes in from one side only, take 5/8 of the thinner plate as the throat. From class: 175 mm of weld between plates of 14 and 16 mm.`],
-["b",`from one side, the weld doesn't go all the way through, so only ⅝ of the thinner plate counts: 250 × 175 × 0.625 × 14/1.25 = 306 kN
-from both sides: 250 × 175 × 14/1.25 = 490 kN`],
+["b",`from one side, the weld doesn't go all the way through, so only ⅝ of the thinner plate counts: throat = 0.625 × 14 mm = 8.75 mm
+strength = (250 N/mm² × 175 mm × 8.75 mm)/1.25 = 306 000 N = 306 kN
+from both sides, the whole 14 mm: (250 N/mm² × 175 mm × 14 mm)/1.25 = 490 000 N = 490 kN`],
 ["t",`<table><caption>Size of a fillet weld</caption><thead><tr><th>Rule</th><th>Value</th></tr></thead><tbody><tr><td>Largest, at a square edge</td><td>plate − 1.5 mm</td></tr><tr><td>Largest, at a rounded edge</td><td>¾ of the edge</td></tr><tr><td>Smallest, thicker plate up to 10 mm</td><td>3 mm</td></tr><tr><td>Smallest, 10 to 20 mm</td><td>5 mm</td></tr><tr><td>Smallest, 20 to 32 mm</td><td>6 mm</td></tr><tr><td>Smallest, 32 to 50 mm</td><td>8 mm first run, 10 mm in the end</td></tr><tr><td>Length that counts</td><td>whole length − 2 × size, at least 4 × size</td></tr><tr><td>Round the corner</td><td>2 × size</td></tr><tr><td>Overlap of the plates</td><td>at least 4 t or 40 mm</td></tr><tr><td>Two welds side by side</td><td>each at least as long as the plate is wide</td></tr></tbody></table>`],
 ["t",`<table><caption>Throat as a share of the size</caption><thead><tr><th>Angle between the plates</th><th>60 to 90°</th><th>91 to 100°</th><th>101 to 106°</th><th>107 to 113°</th><th>114 to 120°</th></tr></thead><tbody><tr><td>Share</td><td>0.70</td><td>0.65</td><td>0.60</td><td>0.55</td><td>0.50</td></tr></tbody></table>`],
 ["d",`Is it better to take a thick short weld or a thin long one?`],
@@ -180,10 +197,13 @@ from both sides: 250 × 175 × 14/1.25 = 490 kN`],
 ["h",`How do I weld an angle, which isn't symmetrical?`],
 ["v",`Its pull runs through its centroid, which lies near the heel. So the weld at the heel must take more, as in [[weldang92]]. If both were equally long, the joint would turn.`],
 ["g",FIG.weldang92,`The two welds share the pull so that their centre lies on its line.`],
-["v",`From class: angle 80 × 50 × 8, centroid 27.3 mm from the heel, full strength 222.3 kN, 6 mm weld made on site (663 N/mm).`],
+["v",`From class: angle 80 × 50 × 8 mm, centroid 27.3 mm from the heel, full strength 222.3 kN, 6 mm weld made on site (663 N/mm).`],
 ["b",`moments about one weld give the force in the other
-toe: 222.3 × 27.3/80 = 75.9 kN, length 75 900/663 = 115 mm
-heel: 222.3 × 52.7/80 = 146.4 kN, 146 400/663 = 221 mm`],
+the two welds are 80 mm apart, and the centroid lies 80 − 27.3 = 52.7 mm from the toe`],
+["b",`toe: force = (222.3 kN × 27.3 mm)/(80 mm) = 75.9 kN
+length = (75 900 N)/(663 N/mm) = 115 mm`],
+["b",`heel: force = (222.3 kN × 52.7 mm)/(80 mm) = 146.4 kN
+length = (146 400 N)/(663 N/mm) = 221 mm`],
 ["h",`And if the load is beside the weld?`],
 ["v",`Think of the weld as thin lines and do the same as with bolts. If the load twists the weld in its own plane:`],
 ["b",`straight: P/(length × throat)
@@ -193,8 +213,9 @@ add them like the forces of the bolts`],
 ["b",`√(f² + 3 q²) ≤ f_u/(√3 × 1.25) for fillets
 ≤ f_y/1.25 for butt welds`],
 ["v",`For a round post of 150 mm with a 6 mm weld all around, the twist it can take:`],
-["b",`T = circumference × throat × stress × r = 2π r² × throat × f_u/(√3 × 1.25), and 410/(√3 × 1.25) = 189 N/mm²
-T = 2π × 75² × 4.2 × 189 = 28 × 10⁶ N·mm = 28 kN·m`],
+["b",`T = circumference × throat × stress × r = 2π r² × throat × f_u/(√3 × 1.25)`],
+["b",`stress = (410 N/mm²)/(√3 × 1.25) = 189 N/mm², r = (150 mm)/2 = 75 mm
+T = 2π × (75 mm)² × 4.2 mm × 189 N/mm² = 28 × 10⁶ N·mm = 28 kN·m`],
 ["h",`What should have been done here?`],
 ["d",`Someone should have counted. It takes one minute.`],
 ["v",`That's why a good engineer walks along every joint before the roof goes on, with the drawing in one hand. Nobody has ever regretted that minute.`]
@@ -224,29 +245,36 @@ tearing: 0.9 An fu/1.25`],
 ["b",`A_vg f_y/(√3 × 1.10) + 0.9 A_tn f_u/1.25
 or 0.9 A_vn f_u/(√3 × 1.25) + A_tg f_y/1.10`],
 ["g",FIG.block93,`The block of an angle, seen on the bolted leg. The blue line is cut, the red one is torn.`],
-["v",`g is the full surface, n the one without holes, v the cut one, t the torn one. [[block93]] shows them for an angle from class: angle 80 × 50 × 8, two bolts of 16 mm in holes of 18, 150 mm to the last one, 35 mm to the edge.`],
+["v",`g is the full surface, n the one without holes, v the cut one, t the torn one. [[block93]] shows them for an angle from class: angle 80 × 50 × 8 mm, two bolts of 16 mm in holes of 18, 150 mm to the last one, 35 mm to the edge.`],
 ["b",`v: along the pull, t: across it, g: whole area, n: without the holes
-A_vg = 150 × 8 = 1200, A_vn = (150 − 1.5 × 18) × 8 = 984
-A_tg = 35 × 8 = 280, A_tn = (35 − 9) × 8 = 208 mm²`],
-["b",`first: 1200 × 250/(√3 × 1.10) + 0.9 × 208 × 410/1.25 = 157.5 + 61.4 = 218.9 kN
-second: 167.7 + 63.6 = 231.3 kN
+A_vg = 150 mm × 8 mm = 1200 mm²
+one and a half holes of 18 mm lie in this cut: A_vn = (150 mm − 1.5 × 18 mm) × 8 mm = 984 mm²
+A_tg = 35 mm × 8 mm = 280 mm²
+half a hole lies in this one: A_tn = (35 mm − 9 mm) × 8 mm = 208 mm²`],
+["b",`first sum: (1200 mm² × 250 N/mm²)/(√3 × 1.10) = 157 500 N = 157.5 kN
+(0.9 × 208 mm² × 410 N/mm²)/1.25 = 61 400 N = 61.4 kN
+together 157.5 + 61.4 = 218.9 kN`],
+["b",`second sum: (0.9 × 984 mm² × 410 N/mm²)/(√3 × 1.25) = 167.7 kN
+(280 mm² × 250 N/mm²)/1.10 = 63.6 kN
+together 167.7 + 63.6 = 231.3 kN
 the smaller one counts: 219 kN`],
 ["d",`Which one do I want to be the smallest?`],
 ["v",`The first. Then the member gets longer and warns you, before it tears.`],
 ["h",`How do I count the holes?`],
 ["v",`A plate is 200 mm wide and 10 mm thick, with bolts of 20 mm. A hole is 2 mm larger than the bolt.`],
 ["b",`net area = (width − holes) × thickness
-two holes in a line: (200 − 2 × 22) × 10 = 1560 mm²`],
+two holes in a line: (200 mm − 2 × 22 mm) × 10 mm = 1560 mm²`],
 ["d",`And if the holes are staggered? The tear could also run in a zigzag and meet three holes.`],
 ["v",`It could. Try both ways in the second part of [[tearways]], and look at the two lines in [[stag93]].`],
 ["g",FIG.stag93,`A plate with staggered holes and two ways to tear.`],
 ["v",`The slanted way is longer, so you get a bit back for each slant: p²/4g.`],
 ["b",`net area = (width − holes + Σ p²/4g) × thickness, p is the step along the pull, g the step across
-zigzag: (200 − 3 × 22 + 2 × 50²/(4 × 60)) × 10 = 1548 mm²`],
+here p = 50 mm and g = 60 mm: p²/4g = (50 mm)²/(4 × 60 mm) = 10.4 mm for each slant
+zigzag with three holes and two slants: (200 mm − 3 × 22 mm + 2 × 10.4 mm) × 10 mm = 1548 mm²`],
 ["d",`Almost the same. The steel takes the smaller one, of course.`],
 ["v",`Try every way that a tear could take. The steel does.`],
-["b",`stretching: 2000 × 250/1.10 = 454.5 kN
-tearing: 0.9 × 1548 × 410/1.25 = 457 kN`],
+["b",`stretching, whole area 200 mm × 10 mm = 2000 mm²: (2000 mm² × 250 N/mm²)/1.10 = 454 500 N = 454.5 kN
+tearing: (0.9 × 1548 mm² × 410 N/mm²)/1.25 = 457 000 N = 457 kN`],
 ["d",`So here stretching comes first, but only just.`],
 ["h",`Why is an angle special?`],
 ["d",`The angle is bolted only at one of its two legs. How does the other leg get its share of the load?`],
@@ -263,18 +291,25 @@ tearing: 0.9 × 1548 × 410/1.25 = 457 kN`],
 ["t",`<table><caption>How strong to make a lug angle, compared with the force in the free leg</caption><thead><tr><th>Main member</th><th>Lug to the plate</th><th>Lug to the member</th></tr></thead><tbody><tr><td>Angle</td><td>1.2 times</td><td>1.4 times</td></tr><tr><td>Channel</td><td>1.1 times</td><td>1.2 times</td></tr></tbody></table>`],
 ["h",`How do I design one?`],
 ["v",`From class: a diagonal of 3 m with 300 kN and one row of 20 mm bolts, grade 8.8.`],
-["b",`bolt in shear 90.5 kN, so 300/90.5 = 3.3, take 4
-edge 50, distance 65 mm, so that the plate can take as much`],
-["b",`area for yielding: 300 000 × 1.10/250 = 1320 mm²
-for tearing: 300 000 × 1.25/(0.8 × 410) = 1143 mm² without holes`],
-["b",`angle 100 × 75 × 8 has 1336 mm²; bolt the longer leg`],
-["b",`β = 1.4 − 0.076 × (75/8) × (250/410) × (117/195) = 1.14`],
-["b",`A_nc = (100 − 4 − 22) × 8 = 592 mm²
-A_go = (75 − 4) × 8 = 568 mm²
-tearing: (0.9 × 592 × 410/1.25 + 1.14 × 568 × 250/1.10) = 322 kN
-block: 320 kN, both above 300`],
+["b",`one bolt in shear takes 90.5 kN
+number = (300 kN)/(90.5 kN) = 3.3, take 4 bolts
+edge 50 mm, distance 65 mm, so that the plate can take as much`],
+["b",`area for yielding: (300 000 N × 1.10)/(250 N/mm²) = 1320 mm²
+for tearing: (300 000 N × 1.25)/(0.8 × 410 N/mm²) = 1143 mm² without holes`],
+["b",`angle 100 × 75 × 8 mm has 1336 mm², enough for both
+bolt the longer leg`],
+["b",`w = 75 mm, t = 8 mm, b_s = 117 mm, L_c = 3 × 65 mm = 195 mm
+β = 1.4 − 0.076 × (75/8) × (250/410) × (117/195) = 1.14`],
+["v",`Each leg is measured to the middle of the thickness, so take off half of the 8 mm. The bolted leg also loses the hole of 22 mm.`],
+["b",`bolted leg: A_nc = (100 mm − 4 mm − 22 mm) × 8 mm = 592 mm²
+free leg: A_go = (75 mm − 4 mm) × 8 mm = 568 mm²`],
+["b",`tearing: (0.9 × 592 mm² × 410 N/mm²)/1.25 = 174.8 kN
+(1.14 × 568 mm² × 250 N/mm²)/1.10 = 147.2 kN
+together 174.8 + 147.2 = 322 kN
+block: 320 kN
+both are more than the 300 kN we need`],
 ["h",`What happened to this one?`],
-["v",`Let's put in the numbers for this angle, 100 × 75 × 10, with four bolts. You find every step in the last example below. The first part of [[tearways]] shows the three ways, and [[xBExB5tAq-U]] shows a real block coming out.`],
+["v",`Let's put in the numbers for this angle, 100 × 75 × 10 mm, with four bolts. You find every step in the last example below. The first part of [[tearways]] shows the three ways, and [[xBExB5tAq-U]] shows a real block coming out.`],
 ["s",`tearways`,`First part: the three ways for this angle. Second part: the plate with the staggered holes.`],
 ["y",`xBExB5tAq-U`,`A block is pulled out in a test. The colours show how much the steel stretches (1 minute).`],
 ["b",`stretching 375 kN
@@ -310,25 +345,28 @@ NAGAR.lesson(9,4,[
 ["t",`<table><caption>Five ways for a column to fail</caption><thead><tr><th>Way</th><th>Which columns</th></tr></thead><tbody><tr><td>Squashing</td><td>short and thick</td></tr><tr><td>Local buckling</td><td>thin flanges or webs</td></tr><tr><td>Bending out</td><td>the usual one, about the weak axis</td></tr><tr><td>Twisting</td><td>thin open sections, like a cross</td></tr><tr><td>Bending and twisting together</td><td>angles, channels, T-sections</td></tr></tbody></table>`],
 ["h",`How do I use them?`],
 ["v",`The leg is 5600 mm² in area, and its radius of gyration about the weak axis is 30 mm. In Act 1 and Act 5 we called it k. IS 800 writes r, and K is now the factor for how the ends are held. With the brace, the free length is 3 m.`],
-["b",`slenderness: KL/r = 3000/30 = 100`],
-["b",`Euler's stress: f_cc = π² E/(KL/r)² = π² × 200 000/100² = 197 N/mm²
-λ = √(f_y/f_cc) = √(250/197) = 1.125`],
+["b",`slenderness: KL/r = (3000 mm)/(30 mm) = 100`],
+["b",`Euler's stress: f_cc = π² E/(KL/r)² = (π² × 200 000 N/mm²)/100² = 197 N/mm²
+λ = √(f_y/f_cc) = √((250 N/mm²)/(197 N/mm²)) = 1.125, a pure number`],
 ["v",`Be careful with λ. In chapter 5.11 it was the length divided by the radius. IS 800 uses it for the root of these two stresses.`],
 ["v",`Then comes the imperfection. For this section it's class b, with α = 0.34.`],
 ["b",`φ = 0.5 × [1 + α (λ − 0.2) + λ²], 0.2 because very short columns don't buckle
 φ = 0.5 × [1 + 0.34 × (1.125 − 0.2) + 1.125²] = 1.290`],
 ["b",`f_cd = (f_y/1.10)/[φ + √(φ² − λ²)]
-f_cd = (250/1.10)/[1.290 + √(1.290² − 1.125²)] = 118 N/mm²`],
-["b",`P_d = A f_cd = 5600 × 118 = 662 kN`],
-["d",`Euler gives 197, and the code allows only 118. That's a big price for being a little crooked.`],
+f_y/1.10 = (250 N/mm²)/1.10 = 227.3 N/mm²
+f_cd = (227.3 N/mm²)/[1.290 + √(1.290² − 1.125²)] = 118 N/mm²`],
+["b",`P_d = A f_cd = 5600 mm² × 118 N/mm² = 662 000 N = 662 kN`],
+["d",`Euler gives 197 N/mm², and the code allows only 118 N/mm². That's a big price for being a little crooked.`],
 ["v",`At this slenderness it's the worst. Very short columns don't notice it, and for very long ones Euler is nearly right. In the middle, both dangers come together.`],
 ["t",`<table><caption>Which curve?</caption><thead><tr><th>Section</th><th>About the strong axis</th><th>About the weak axis</th></tr></thead><tbody><tr><td>Rolled I, deeper than 1.2 × width, flange up to 40 mm</td><td>a</td><td>b</td></tr><tr><td>Rolled I, broad</td><td>b</td><td>c</td></tr><tr><td>Welded I, flange up to 40 mm</td><td>b</td><td>c</td></tr><tr><td>Hollow, rolled hot</td><td>a</td><td>a</td></tr><tr><td>Hollow, shaped cold</td><td>b</td><td>b</td></tr><tr><td>Channel, angle, T, solid bar, built-up</td><td>c</td><td>c</td></tr></tbody></table>`],
 ["t",`<table><caption>How crooked: the factor α</caption><thead><tr><th>a</th><th>b</th><th>c</th><th>d</th></tr></thead><tbody><tr><td>0.21</td><td>0.34</td><td>0.49</td><td>0.76</td></tr></tbody></table>`],
 ["v",`One from class: ISHB 350, 9221 mm², weakest radius 52.2 mm, 3.5 m high, both ends held and fixed, so 0.65 of the length. Curve b.`],
-["b",`slenderness: 0.65 × 3500/52.2 = 43.6
-λ = 0.490
-φ = 0.670`],
-["b",`f_cd = 227.3/[0.670 + √(0.670² − 0.490²)] = 202 N/mm², P_d = 9221 × 202 = 1862 kN`],
+["b",`slenderness: KL/r = (0.65 × 3500 mm)/(52.2 mm) = 43.6
+f_cc = (π² × 200 000 N/mm²)/43.6² = 1038 N/mm²
+λ = √(250/1038) = 0.490
+φ = 0.5 × [1 + 0.34 × (0.490 − 0.2) + 0.490²] = 0.670`],
+["b",`f_cd = (227.3 N/mm²)/[0.670 + √(0.670² − 0.490²)] = 202 N/mm²
+P_d = 9221 mm² × 202 N/mm² = 1 862 000 N = 1862 kN`],
 ["v",`To find a section, guess first. Assume f_cd as 0.4 to 0.6 of f_y, get the area, choose a section, and calculate it properly. If it's more than 5 % too strong, try a lighter one.`],
 ["t",`<table><caption>Slenderness for a first guess</caption><thead><tr><th>Single angle</th><th>Double angle</th><th>One channel</th><th>Two channels</th><th>One I</th><th>Two I</th></tr></thead><tbody><tr><td>100 to 150</td><td>80 to 120</td><td>90 to 150</td><td>40 to 80</td><td>80 to 150</td><td>30 to 60</td></tr></tbody></table>`],
 ["t",`<table><caption>Largest slenderness allowed</caption><thead><tr><th>Member</th><th>Limit</th></tr></thead><tbody><tr><td>Pressed by dead and imposed load</td><td>180</td></tr><tr><td>Pressed only by wind or earthquake</td><td>250</td></tr><tr><td>Pressed flange of a beam</td><td>300</td></tr><tr><td>Tie that wind can press</td><td>350</td></tr><tr><td>Tie</td><td>400</td></tr></tbody></table>`],
@@ -341,7 +379,9 @@ f_cd = (250/1.10)/[1.290 + √(1.290² − 1.125²)] = 118 N/mm²`],
 ["t",`<table><caption>The three numbers</caption><thead><tr><th>Bolts at the end</th><th>Plate</th><th>k₁</th><th>k₂</th><th>k₃</th></tr></thead><tbody><tr><td>two or more</td><td>stiff</td><td>0.20</td><td>0.35</td><td>20</td></tr><tr><td>two or more</td><td>can turn</td><td>0.70</td><td>0.60</td><td>5</td></tr><tr><td>one</td><td>stiff</td><td>0.75</td><td>0.35</td><td>20</td></tr><tr><td>one</td><td>can turn</td><td>1.25</td><td>0.50</td><td>60</td></tr></tbody></table>`],
 ["v",`Two angles, one on each side of the plate, count as pressed in the middle. Their length is 0.7 to 0.85 of the real one.`],
 ["h",`And without the brace?`],
-["b",`KL/r = 6000/30 = 200 → fcd = 38.5 N/mm² → P_d = A fcd = 5600 × 38.5 = 216 kN`],
+["b",`KL/r = (6000 mm)/(30 mm) = 200
+the same steps as before give fcd = 38.5 N/mm²
+P_d = A fcd = 5600 mm² × 38.5 N/mm² = 216 000 N = 216 kN`],
 ["d",`Less than a third! And the code doesn't even allow more than 180.`],
 ["v",`No. So you know now how much that little brace was worth: 662 − 216 = 446 kN. You can take it away in the second part of [[crookedleg]]. In the first part you make a column longer and longer. And [[164_5jGpFNM]] shows a real one giving way.`],
 ["s",`crookedleg`,`First part: a column of any slenderness. Second part: two legs of the tower, one without its brace.`],
@@ -361,18 +401,22 @@ f_cd = (250/1.10)/[1.290 + √(1.290² − 1.125²)] = 118 N/mm²`],
 ["b",`moment in a batten: V C/(2 N)
 shear in a batten: V C/(N S)`],
 ["v",`C is the distance between the battens, S the distance between the lines of bolts. And move the two parts so far apart that the column is at least as stiff that way as the other way.`],
-["v",`From class: four angles in a square, 1564 kN, lacing at 45°. V is 39.1 kN, on each side 19.5, so each bar carries 19.5/sin 45° = 27.6 kN.`],
+["v",`From class: four angles in a square, 1564 kN, lacing at 45°. V is 2.5 % of that, 39.1 kN. Two sides share it, 19.5 kN each. A slanted bar must bring this sideways:`],
+["b",`force in one bar = (19.5 kN)/(sin 45°) = (19.5 kN)/0.707 = 27.6 kN`],
 ["h",`How does a steel column stand on concrete?`],
-["d",`Steel can take 250, and the concrete below it only about 11. The column would go through it like a knife.`],
+["d",`Steel can take 250 N/mm², and the concrete below it only about 11 N/mm². The column would go through it like a knife.`],
 ["v",`So you put a plate under it, as in [[base94]]. It must be large enough to spread the load. The edges of the plate stick out, and the pressure from below bends them up. That decides how thick it must be.`],
 ["g",FIG.base94,`Steel column on a base plate, from the side and from above. The pressure from below bends up the parts that stick out.`],
-["b",`allowed pressure on M25: 0.45 f_ck = 0.45 × 25 = 11.25 N/mm²
-least area: P/pressure = 900 000/11.25 = 80 000 mm²
-this column: 500 × 500 mm, 20 mm thick`],
+["b",`allowed pressure on M25: 0.45 f_ck = 0.45 × 25 N/mm² = 11.25 N/mm²
+least area: P/pressure = (900 000 N)/(11.25 N/mm²) = 80 000 mm²
+this column has 500 mm × 500 mm = 250 000 mm², 20 mm thick`],
 ["b",`thickness: t = √[2.5 w (a² − 0.3 b²) × 1.10/f_y], but not thinner than the flange`],
 ["v",`Where does it come from? A strip 1 mm wide sticks out by a and is bent by w a²/2. The other direction helps a little, by 0.3 b², where 0.3 is Poisson's ratio. The strip can carry 1.2 × (t²/6) × f_y/1.10. Set both equal, and 2.5 = 6/(2 × 1.2) comes out. w is the pressure from below, a the wider and b the narrower part that sticks out. From class: a column of 350 × 250 mm, 1350 kN with the factor, M25.`],
-["b",`area: 1 350 000/(0.45 × 25) = 120 000 mm² = 400 × 300 mm, so a = b = 25 mm`],
-["b",`t = √[2.5 × 11.25 × (625 − 0.3 × 625) × 1.10/250] = 7.4 mm by bending, but the flange is 11.6 mm thick, so take 12 mm`],
+["b",`area: (1 350 000 N)/(11.25 N/mm²) = 120 000 mm² = 400 mm × 300 mm
+it sticks out by (400 − 350)/2 = 25 mm and (300 − 250)/2 = 25 mm, so a = b = 25 mm`],
+["b",`a² − 0.3 b² = (25 mm)² − 0.3 × (25 mm)² = 437.5 mm²
+t = √[(2.5 × 11.25 N/mm² × 437.5 mm² × 1.10)/(250 N/mm²)] = 7.4 mm by bending
+but the flange is 11.6 mm thick, so take 12 mm`],
 ["v",`My class stopped at 8 mm there. The code wants at least the thickness of the flange.`],
 ["v",`For large loads or moments, upright plates are added at the sides, a gusseted base. They stiffen the base plate, so it can be thinner. On weak ground you can lay two crossed layers of steel beams under it, a grillage.`],
 ["d",`It's like a footing again, only made of steel.`]
@@ -401,22 +445,27 @@ NAGAR.lesson(9,5,[
 ["v",`Take the I-section from the first chapter over 6 m. If the top flange is held all along, it can carry its full plastic moment.`],
 ["b",`held: Md = 145.7 kN·m`],
 ["v",`If it's free, first find the moment at which a perfect beam would roll over. It depends on how stiff it is sideways and against twisting. IS 800 gives a formula for it. In the first bracket stands the bending to the side, in the second the twisting. For our section you need three numbers. I_y is the second moment of area for bending to the side, I_t the one for twisting, and I_w says how much the flanges help when the beam twists. h_f is the distance between the middles of the flanges, 287.6 mm:`],
-["b",`I_y = 2 × 12.4 × 140³/12 = 5.68 × 10⁶ mm⁴
-I_t = (2 × 140 × 12.4³ + 275.2 × 7.5³)/3 = 0.217 × 10⁶ mm⁴
-I_w = I_y h_f²/4 = 5.68 × 10⁶ × 287.6²/4 = 1.17 × 10¹¹ mm⁶`],
-["b",`M_cr = √{(π² E I_y/L²) [G I_t + π² E I_w/L²]}
-our beam, L = 6 m: √[311 400 × (1.67 × 10¹⁰ + 0.64 × 10¹⁰)] = 84.8 × 10⁶ N·mm = 84.8 kN·m`],
+["b",`I_y, two flanges: 2 × (12.4 mm × (140 mm)³)/12 = 5.68 × 10⁶ mm⁴`],
+["b",`I_t, two flanges and the web: (2 × 140 mm × (12.4 mm)³ + 275.2 mm × (7.5 mm)³)/3 = 0.217 × 10⁶ mm⁴`],
+["b",`I_w = I_y h_f²/4 = (5.68 × 10⁶ mm⁴ × (287.6 mm)²)/4 = 1.17 × 10¹¹ mm⁶`],
+["b",`M_cr = √{(π² E I_y/L²) [G I_t + π² E I_w/L²]}`],
+["v",`Take our beam with L = 6000 mm, E = 200 000 N/mm² and G = 76 900 N/mm² (the 80 000 N/mm² of chapter 9.1 are rounded up), and calculate the parts one after the other.`],
+["b",`bending to the side: π² E I_y/L² = (π² × 200 000 N/mm² × 5.68 × 10⁶ mm⁴)/(6000 mm)² = 311 400 N`],
+["b",`twisting: G I_t = 76 900 N/mm² × 0.217 × 10⁶ mm⁴ = 1.67 × 10¹⁰ N·mm²
+help of the flanges: π² E I_w/L² = (π² × 200 000 N/mm² × 1.17 × 10¹¹ mm⁶)/(6000 mm)² = 0.64 × 10¹⁰ N·mm²`],
+["b",`M_cr = √[311 400 N × (1.67 + 0.64) × 10¹⁰ N·mm²] = 84.8 × 10⁶ N·mm = 84.8 kN·m`],
 ["v",`Then allow for imperfections, just as for a column:`],
-["b",`λ_LT = √(Z_p f_y/M_cr) = √[641 300 × 250/(84.8 × 10⁶)] = 1.375
+["b",`λ_LT = √(Z_p f_y/M_cr) = √[(641 300 mm³ × 250 N/mm²)/(84.8 × 10⁶ N·mm)] = 1.375
 the same curve as for a column, α = 0.21 for a rolled beam: φ = 0.5 × [1 + 0.21 × (1.375 − 0.2) + 1.375²] = 1.569
 share left = 1/[φ + √(φ² − λ²)] = 1/(1.569 + 0.756) = 0.43
-M_d = 0.43 × 145.7 = 62.7 kN·m`],
+M_d = 0.43 × 145.7 kN·m = 62.7 kN·m`],
 ["d",`Less than half! It's the same steel and the same beam. And all it needs is a few clips.`],
 ["v",`Now put clips on it, one after the other, in [[rollover]], and watch the strength come back. With one every 2 m:`],
 ["s",`rollover`,`Add clips one by one and see how the strength comes back.`],
-["b",`held every 2 m, L = 2 m: M_cr = 457 kN·m
-λ_LT = √(160.3/457) = 0.592, φ = 0.716, share left 0.893
-M_d = 0.893 × 145.7 = 130 kN·m, 89 %`],
+["b",`held every 2 m, so L = 2 m: M_cr = 457 kN·m
+Z_p f_y = 641 300 mm³ × 250 N/mm² = 160.3 kN·m
+λ_LT = √((160.3 kN·m)/(457 kN·m)) = 0.592, φ = 0.716, share left 0.893
+M_d = 0.893 × 145.7 kN·m = 130 kN·m, so 89 % are left`],
 ["g",FIG.ltbcurve,`Lateral torsional buckling curve. What's left of the strength of this beam, depending on how far apart the top flange is held.`],
 ["v",`[[ltbcurve]] shows all lengths at once. This is the lateral torsional buckling curve. The free length runs sideways, and upwards the moment M_d that's left.`],
 ["h",`Which beams are in danger?`],
@@ -439,19 +488,26 @@ M_d = 0.893 × 145.7 = 130 kN·m, 89 %`],
 ["g",FIG.web95,`How a load spreads in the web. Left the short piece that can be crushed, right the wider piece that can buckle.`],
 ["v",`[[web95]] shows both. R is the rounding between web and flange. The load spreads at 1 to 2.5 through the flange and at 45° through the web.`],
 ["h",`How do I design a whole beam?`],
-["v",`From class: 7 m, held by a floor. 100 kN dead and 150 imposed, spread out, and in the middle 50 dead and 50 imposed.`],
-["b",`with 1.5: 375 kN spread and 150 kN in the middle
-M = spread load × L/8 + single load × L/4 = 375 × 7/8 + 150 × 7/4 = 590.6 kN·m
-V = (375 + 150)/2 = 262.5 kN`],
-["b",`Z_p needed = M × 1.10/f_y = 590.6 × 10⁶ × 1.10/250 = 2599 cm³`],
+["v",`From class: 7 m, held by a floor. 100 kN dead and 150 kN imposed, spread out, and in the middle 50 kN dead and 50 kN imposed.`],
+["b",`with the factor 1.5: spread = 1.5 × 250 kN = 375 kN, in the middle = 1.5 × 100 kN = 150 kN
+M = spread load × L/8 + single load × L/4 = (375 kN × 7 m)/8 + (150 kN × 7 m)/4 = 590.6 kN·m
+V = (375 kN + 150 kN)/2 = 262.5 kN`],
+["b",`Z_p needed = M × 1.10/f_y = (590.6 × 10⁶ N·mm × 1.10)/(250 N/mm²) = 2 599 000 mm³ = 2599 cm³`],
 ["v",`The table of rolled beams gives Z_e = 2360 cm³ for ISMB 550, and IS 800 a shape factor of 1.149.`],
-["b",`ISMB 550: Z_p = 2360 × 1.149 = 2711 cm³, M_d = 616 kN·m, below 1.2 Z_e f_y/1.10 = 644`],
-["b",`V_d = 250 × 550 × 11.2/(√3 × 1.10) = 808 kN, and 0.6 of it is 485, above 262`],
+["b",`ISMB 550: Z_p = 2360 cm³ × 1.149 = 2711 cm³
+M_d = (2 711 000 mm³ × 250 N/mm²)/1.10 = 616 kN·m, more than 590.6 kN·m
+limit: 1.2 Z_e f_y/1.10 = (1.2 × 2 360 000 mm³ × 250 N/mm²)/1.10 = 644 kN·m, and we stay below it`],
+["b",`V_d = (250 N/mm² × 550 mm × 11.2 mm)/(√3 × 1.10) = 808 000 N = 808 kN
+0.6 V_d = 485 kN, more than our 262.5 kN`],
 ["v",`For the sag, use the imposed load without factors. I = 64 900 cm⁴, so EI = 1.298 × 10¹⁴ N·mm².`],
-["b",`spread, 150/7 = 21.4 N/mm: 5 × 21.4 × 7000⁴/(384 × 1.298 × 10¹⁴) = 5.2 mm
-in the middle: 50 000 × 7000³/(48 × 1.298 × 10¹⁴) = 2.7 mm`],
-["b",`together 5.2 + 2.7 = 7.9 mm, allowed 7000/300 = 23 mm`],
-["b",`crushing at a support of 75 mm, t_f + R = 37.3 mm: (75 + 2.5 × 37.3) × 11.2 × 250/1.10 = 428 kN, above 262`],
+["b",`spread load: w = (150 kN)/(7 m) = 21.4 kN/m = 21.4 N/mm
+δ = 5 w L⁴/(384 E I) = (5 × 21.4 N/mm × (7000 mm)⁴)/(384 × 1.298 × 10¹⁴ N·mm²) = 5.2 mm`],
+["b",`load in the middle: δ = W L³/(48 E I) = (50 000 N × (7000 mm)³)/(48 × 1.298 × 10¹⁴ N·mm²) = 2.7 mm`],
+["b",`together: 5.2 mm + 2.7 mm = 7.9 mm
+allowed: (7000 mm)/300 = 23 mm`],
+["b",`crushing at a support of 75 mm, t_f + R = 37.3 mm
+b_e = 75 mm + 2.5 × 37.3 mm = 168 mm
+F = (168 mm × 11.2 mm × 250 N/mm²)/1.10 = 428 000 N = 428 kN, more than 262.5 kN`],
 ["t",`<table><caption>Sag allowed in steel buildings</caption><thead><tr><th>Beam</th><th>Ceiling that can crack</th><th>Other</th></tr></thead><tbody><tr><td>Floor, two supports</td><td>span/360</td><td>span/300</td></tr><tr><td>Cantilever</td><td>span/180</td><td>span/150</td></tr><tr><td>Purlins and wall rails</td><td>span/180</td><td>span/150</td></tr></tbody></table>`],
 ["d",`My class has span/300 and span/240 for floors.`],
 ["v",`Different kinds of cladding, and slightly different tables in books. In an exam take the number that's given. If none is, use span/300.`],
@@ -490,21 +546,26 @@ NAGAR.lesson(9,6,[
 ["t",`<table><caption>Shares for cranes (as in class)</caption><thead><tr><th>Force</th><th>Electric crane</th><th>Hand crane</th></tr></thead><tbody><tr><td>Impact, added to the wheel load</td><td>25 %</td><td>10 %</td></tr><tr><td>Sideways, of trolley and load</td><td>10 %</td><td>5 %</td></tr><tr><td>Along the rail, of the wheel loads</td><td>5 %</td><td>5 %</td></tr></tbody></table>`],
 ["t",`<table><caption>How far the girder may sag</caption><thead><tr><th>Hand crane</th><th>Electric, up to 500 kN</th><th>Electric, above 500 kN</th><th>Sideways, between the rails</th></tr></thead><tbody><tr><td>span/500</td><td>span/750</td><td>span/1000</td><td>10 mm</td></tr></tbody></table>`],
 ["h",`How heavy is one wheel?`],
-["v",`The load is 100 kN, the trolley 30, and the bridge of the crane 150. It spans 12 m. The trolley can come as close as 1 m to the girder.`],
+["v",`The load is 100 kN, the trolley weighs 30 kN, and the bridge of the crane 150 kN. It spans 12 m. The trolley can come as close as 1 m to the girder.`],
 ["d",`Then that's the worst place. Nearly all of the trolley's weight goes to this side.`],
-["b",`load at that end = trolley × distance/span + bridge/2 = 130 × 11/12 + 150/2 = 194 kN, on two wheels: 97 kN each
-25 % more for impact: 97 × 1.25 = 121 kN`],
+["v",`Load and trolley together are 130 kN. They stand 1 m from this end, so 11 m from the other.`],
+["b",`load at this end = trolley and load × 11/12 + half of the bridge
+= 130 kN × (11 m)/(12 m) + (150 kN)/2 = 194.2 kN`],
+["b",`on two wheels: (194.2 kN)/2 = 97.1 kN each
+25 % more for the impact: W = 1.25 × 97.1 kN = 121.4 kN`],
 ["h",`Where do the wheels do the most harm?`],
 ["d",`The two wheels are 3 m apart, and the girder is 6 m long. It's like the lorry on the culvert. Not both at equal distances from the middle.`],
 ["v",`Right. Let the wheels roll in the first part of [[cranego]], and stop where the moment is largest. Put one wheel and the centre of both at equal distances from the middle.`],
 ["s",`cranego`,`First part: the crane rolls along its girder. Second part: the same load comes again and again.`],
-["b",`M = W (L − a/2)²/(2L) = 121.4 × (6 − 1.5)²/12 = 205 kN·m`],
-["d",`One wheel in the middle gives 121.4 × 6/4 = 182. So this is 12 % worse.`],
+["b",`M = W (L − a/2)²/(2L), a is the distance of the wheels, 3 m, and L the span, 6 m
+= (121.4 kN × (6 m − 1.5 m)²)/(2 × 6 m) = 205 kN·m`],
+["d",`One wheel in the middle gives W L/4 = 121.4 × 6/4 = 182 kN·m. So this is 12 % worse.`],
 ["h",`And the sideways push?`],
-["b",`5 % of 130 = 6.5 kN on one rail, shared by its two wheels: 3.25 kN each`],
+["b",`5 % of trolley and load = 0.05 × 130 kN = 6.5 kN on one rail
+shared by its two wheels: (6.5 kN)/2 = 3.25 kN each`],
 ["b",`the same wheels at the same places, so the moment goes with the force
-sideways moment: 205 × 3.25/121.4 = 5.5 kN·m`],
-["d",`That's very little compared with 205. Can I forget it?`],
+sideways moment = 205 kN·m × (3.25 kN)/(121.4 kN) = 5.5 kN·m`],
+["d",`That's very little compared with 205 kN·m. Can I forget it?`],
 ["v",`Compare it with the strength. Sideways, the girder is weak, and the push acts on the rail, at the very top. So only the top flange resists it. In this girder, the small sideways moment makes nearly as much extra stress as you'd save by leaving out the impact.`],
 ["d",`So that's why crane girders often have a channel lying on the top flange.`],
 ["h",`But why did it crack after forty years?`],
@@ -523,7 +584,8 @@ sideways moment: 205 × 3.25/121.4 = 5.5 kN·m`],
 ["b",`area = 2 M/(f_y d) + d²/k
 d(area)/dd = −2 M/(f_y d²) + 2 d/k = 0, so d³ = M k/f_y`],
 ["b",`best depth ≈ (M k/f_y)^(1/3), with k = d/t_w, the slenderness you choose for the web, here 150
-depth = (3 × 10⁹ × 150/250)^(1/3) = 1216 mm`],
+M = 3000 kN·m = 3 × 10⁹ N·mm
+depth = ((3 × 10⁹ N·mm × 150)/(250 N/mm²))^(1/3) = 1216 mm`],
 ["d",`So about 1.2 m for 3000 kN·m. And the web is only 10 mm thick? It would buckle.`],
 ["v",`It does, a little. So you put upright stiffeners on it, like the ribs of a leaf. And here's something surprising. Even after the web has buckled into waves, it still carries. It pulls like a cloth, at a slant between the stiffeners. This is called tension field action.`],
 ["d",`So a wrinkled web isn't necessarily a failed one.`],
@@ -539,10 +601,12 @@ up to 0.8 the web yields, τ_b = f_y/√3
 above 1.2: τ_b = f_y/(√3 λ_w²)
 between: a straight line`],
 ["v",`With μ = 0.3, 1 − μ² is 0.91.`],
-["b",`d/t_w = 100: τ_cr = 5.35 × π² × 200 000/(12 × 0.91 × 100²) = 97 N/mm²
-λ_w = √[250/(√3 × 97)] = 1.22
-1/1.22² = 0.67, so 67 % of the full strength is left`],
-["b",`d/t_w = 150: τ_cr = 43, λ_w = 1.83, 30 %`],
+["b",`d/t_w = 100: τ_cr = (5.35 × π² × 200 000 N/mm²)/(12 × 0.91 × 100²) = 97 N/mm²
+λ_w = √[(250 N/mm²)/(√3 × 97 N/mm²)] = 1.22
+share left = 1/λ_w² = 1/1.22² = 0.67, so 67 % of the full strength`],
+["b",`d/t_w = 150: τ_cr = 43 N/mm²
+λ_w = 1.83
+share left = 1/1.83² = 0.30, so only 30 %`],
 ["v",`With stiffeners at a distance c, k_v is larger: 5.35 + 4/(c/d)² if c is more than d, and 4 + 5.35/(c/d)² if it's less.`],
 ["v",`That's the simple way. The tension field gives more. But the slanted pull needs something to hold on to on both sides. In the last field there's no neighbour. So calculate that one the simple way, or make the end stiffener very strong.`],
 ["b",`weld between flange and web, for each mm: V × A_f ȳ/I`],
@@ -569,15 +633,17 @@ NAGAR.lesson(9,7,[
 ["t",`<table><caption>k₂</caption><thead><tr><th>Height</th><th>Open sea or plain</th><th>Scattered trees and houses</th><th>Town</th><th>Centre of a large city</th></tr></thead><tbody><tr><td>10 m</td><td>1.05</td><td>1.00</td><td>0.91</td><td>0.80</td></tr><tr><td>20 m</td><td>1.12</td><td>1.07</td><td>1.01</td><td>0.80</td></tr><tr><td>50 m</td><td>1.20</td><td>1.17</td><td>1.12</td><td>1.10</td></tr><tr><td>100 m</td><td>1.26</td><td>1.24</td><td>1.20</td><td>1.20</td></tr></tbody></table>`],
 ["v",`The faster the wind, the harder it presses. 0.6 is half the density of air, 1.2 kg/m³. You know ½ ρ V² from the water.`],
 ["b",`p_z = ½ ρ V_z² = 0.6 V_z², V_z in m/s and p_z in N/m²
-all factors 1: V_z = 47 × 1 = 47 m/s, p_z = 0.6 × 47² = 1325 N/m²
-with k₂ = 0.98: V_z = 47 × 0.98 = 46.1 m/s, p_z = 0.6 × 46.1² = 1273 N/m²`],
+all factors 1: V_z = 47 m/s × 1 = 47 m/s, so p_z = 0.6 × 47² = 1325 N/m²
+with k₂ = 0.98: V_z = 47 m/s × 0.98 = 46.1 m/s, so p_z = 0.6 × 46.1² = 1273 N/m²`],
+["v",`The 0.6 is half of the 1.2 kg/m³. So with V_z in m/s you get kg/m³ × m²/s², and that's N/m².`],
 ["v",`The 0.98 isn't in the table. It comes from the older edition of 1987, for buildings 20 to 50 m long and up to 10 m high. Class questions still use it.`],
 ["d",`The speed is squared. So if storms get 10 % faster, the force grows by 21 %.`],
 ["v",`Yes. With the climate changing, that's an important sentence.`],
 ["v",`A gust never hits the whole roof with full force at the same moment. So you may reduce it, but not below 70 %.`],
 ["v",`Three factors do this. K_d is 0.9, because the strongest wind seldom comes from the worst side (1.0 for round towers and near cyclones). K_a goes from 1.0 for 10 m² to 0.9 for 25 m² and 0.8 for 100 m² and more. K_c is 0.9, because the largest pressures don't come everywhere at once.`],
 ["b",`K_d K_a K_c p_z, here K_a = 0.8 for a large roof
-0.9 × 0.8 × 0.9 × 1325 = 859, but at least 0.7 × 1325 = 928 N/m²`],
+0.9 × 0.8 × 0.9 × 1325 N/m² = 859 N/m²
+but at least 0.7 × 1325 N/m² = 928 N/m², so take 928 N/m²`],
 ["h",`Which way does it push?`],
 ["g",FIG.wind,`Wind pressure diagram. Wind on an open shed. The arrows show the direction of the pressure.`],
 ["v",`Look at the arrows in [[wind]]. On the wall that faces the wind, it pushes. On the other sides and on most of the roof, it pulls. The code gives a coefficient for each surface. Minus means that it pulls away from the building.`],
@@ -586,7 +652,7 @@ with k₂ = 0.98: V_z = 47 × 0.98 = 46.1 m/s, p_z = 0.6 × 46.1² = 1273 N/m²`
 ["b",`force on 1 m² = (C_pe − C_pi) × pressure, C_pe for the outside, C_pi for the inside
 together about −1.0 → 928 N/m² upward
 the roof weighs only 300 N/m²`],
-["b",`what's left: 928 − 300 = 628 N/m² upward`],
+["b",`what's left: 928 N/m² − 300 N/m² = 628 N/m² upward`],
 ["v",`Turn up the wind in the first part of [[roofwind]] and watch when the roof wants to lift off.`],
 ["s",`roofwind`,`First part: the open shed in any wind. Second part: two sheds in the same storm.`],
 ["d",`The wind lifts three times as much as the roof weighs! So the roof doesn't have to be held up. It has to be held down.`],
@@ -614,8 +680,8 @@ the roof weighs only 300 N/m²`],
 ["b",`t = 2 p + r`],
 ["v",`As a rule: span/4 up to 15 m, span/5 up to 30 m.`],
 ["t",`<table><caption>Loads on a roof</caption><thead><tr><th>Load</th><th>Value</th></tr></thead><tbody><tr><td>Truss itself</td><td>about 10 × (span/3 + 5) N/m²</td></tr><tr><td>Bracing</td><td>12 to 15 N/m²</td></tr><tr><td>People for repair, flat roof (up to 10°)</td><td>1.5 kN/m² with access, 0.75 without</td></tr><tr><td>Steeper</td><td>0.75 less 0.02 for each degree above 10°, at least 0.4 kN/m²</td></tr><tr><td>Snow</td><td>2.5 N/m² for each mm. None above 50°</td></tr></tbody></table>`],
-["b",`20 m span, 2.5 m rise: tan α = 2.5/10, slope 14°, 4° above 10°
-0.75 − 0.02 × 4 = 0.67 kN/m²`],
+["b",`20 m span, 2.5 m rise: tan α = (2.5 m)/(10 m) = 0.25, so the slope is 14°, that's 4° above 10°
+load = 0.75 kN/m² − 4 × 0.02 kN/m² = 0.67 kN/m²`],
 ["v",`Combine dead with imposed, dead with snow, and dead with wind, once with pressure inside and once with suction. Earthquakes hardly matter, because such a roof is light.`],
 ["h",`How is a purlin calculated?`],
 ["v",`It lies tilted on the slope, as in [[purlin97]]. So its own weight bends it in both directions at once, and the wind only in one.`],
@@ -650,11 +716,11 @@ NAGAR.lesson(9,8,[
 ["v",`[[shape98]] compares four shapes.`],
 ["g",FIG.shape98,`Shape factors. The more steel lies near the middle, the larger the reserve.`],
 ["b",`rectangle: Z_p = (b d/2)(d/4 + d/4) = b d²/4, Z_e = b d²/6, S = 1.5`],
-["v",`A T from class: flange 120 × 20, web 20 × 180 mm. The area is 6000 mm², so the line lies 150 mm above the bottom.`],
-["b",`upper half: flange 2400 mm² at 40 mm above the line, 600 mm² of web at 15 mm: ȳ₁ = (2400 × 40 + 600 × 15)/3000 = 35 mm
-lower half, 150 mm of web: ȳ₂ = 150/2 = 75 mm
-Z_p = 3000 × (35 + 75) = 330 000 mm³
-M_p = Z_p f_y = 330 000 × 250 = 82.5 × 10⁶ N·mm = 82.5 kN·m`],
+["v",`A T from class: flange 120 × 20 mm, web 20 × 180 mm. The area is 2400 + 3600 = 6000 mm². The line must cut it in two halves of 3000 mm². In the web, that's 3000/20 = 150 mm above the bottom.`],
+["b",`upper half: flange 2400 mm² at 40 mm above the line, 600 mm² of web at 15 mm: ȳ₁ = (2400 mm² × 40 mm + 600 mm² × 15 mm)/(3000 mm²) = 35 mm
+lower half, 150 mm of web: ȳ₂ = (150 mm)/2 = 75 mm
+Z_p = 3000 mm² × (35 mm + 75 mm) = 330 000 mm³
+M_p = Z_p f_y = 330 000 mm³ × 250 N/mm² = 82.5 × 10⁶ N·mm = 82.5 kN·m`],
 ["d",`Is the hinge really only one point?`],
 ["v",`No, it's a zone, where the moment is larger than M_y. For one load in the middle of a beam on two supports, its length is L (1 − 1/S). For a rectangle that's L/3. With an even load, the rectangle gives L/√3.`],
 ["d",`So if I add more load, that place says, "I have enough", and passes the rest on to the others?`],
@@ -674,23 +740,26 @@ M_p = Z_p f_y = 330 000 × 250 = 82.5 × 10⁶ N·mm = 82.5 kN·m`],
 ["g",FIG.mechs,`Collapse mechanisms: beam, sway and combined. Three ways in which the frame can collapse.`],
 ["b",`work of the loads = Σ(force × its movement) = work of the hinges = M_p × Σ(turns), M_p = 150 kN·m
 the beam alone: the middle goes down by 3θ, the hinges turn θ + 2θ + θ = 4θ
-λ × 100 × 3θ = 4 × 150 θ → λ = 2.0`],
+λ × 100 kN × 3 m × θ = 150 kN·m × 4θ, so 300 λ = 600 and λ = 2.0`],
 ["b",`leaning sideways: the top moves by 4θ, four hinges turn by θ
-λ × 50 × 4θ = 4 × 150 θ → λ = 3.0`],
+λ × 50 kN × 4 m × θ = 150 kN·m × 4θ, so 200 λ = 600 and λ = 3.0`],
 ["b",`both together: the left corner stays closed, 2θ + 2θ + θ + θ = 6θ
-λ × (100 × 3 + 50 × 4)θ = 6 × 150 θ → λ = 1.8`],
+λ × (100 kN × 3 m + 50 kN × 4 m) × θ = 150 kN·m × 6θ, so 500 λ = 900 and λ = 1.8`],
 ["d",`The last one needs six hinge turns but gets work from both loads. So it's the easiest way to fall, at 1.8.`],
 ["v",`Yes. The frame always finds the easiest way. Change the push from the side in the second part of [[fallways]], and another way becomes the easiest. So you must try all of them.`],
 ["h",`What if I forget one?`],
 ["d",`Suppose I only looked at the first one. I'd have said 2.0.`],
 ["v",`And you'd have been on the dangerous side. Every way you try gives you a load that's too high, or just right, never too low. So this is called the upper bound.`],
 ["d",`Then how can I be sure?`],
-["v",`Come from the other side. Draw the moments for your answer. If no place has more than 150, then the frame can really carry it. This is the lower bound. If both agree, you're finished.`],
+["v",`Come from the other side. Draw the moments for your answer. If no place has more than 150 kN·m, then the frame can really carry it. This is the lower bound. If both agree, you're finished.`],
 ["g",FIG.lower98,`Bending moment diagram of the frame at 1.8 times the loads, in kN·m. No place has more than 150.`],
-["v",`[[lower98]] shows it for 180 kN from above and 90 kN from the side. The moments are 150 at the four hinges. Only the left corner isn't known yet:`],
-["b",`middle of the beam: 180 × 6/4 − (left corner + 150)/2 = 150, so left corner = 90 kN·m
-check with the push: left leg (150 − 90)/4 = 15 kN, right leg (150 + 150)/4 = 75 kN, together 90 kN`],
-["d",`No place has more than 150. So 1.8 is the right answer.`],
+["v",`[[lower98]] shows it for 180 kN from above and 90 kN from the side. The moments are 150 kN·m at the four hinges. Only the left corner isn't known yet:`],
+["b",`middle of the beam: (180 kN × 6 m)/4 − (left corner + 150 kN·m)/2 = 150 kN·m
+270 − (left corner + 150)/2 = 150, so left corner = 90 kN·m`],
+["b",`check with the push: left leg = (150 kN·m − 90 kN·m)/(4 m) = 15 kN
+right leg = (150 kN·m + 150 kN·m)/(4 m) = 75 kN
+together: 15 kN + 75 kN = 90 kN`],
+["d",`No place has more than 150 kN·m. So 1.8 is the right answer.`],
 ["t",`<table><caption>Three conditions</caption><thead><tr><th>Condition</th><th>Upper bound (mechanism)</th><th>Lower bound (moments)</th><th>Both</th></tr></thead><tbody><tr><td>Forces balance</td><td>yes</td><td>yes</td><td>yes</td></tr><tr><td>Enough hinges to move</td><td>yes</td><td>not necessarily</td><td>yes</td></tr><tr><td>No moment above M_p</td><td>not necessarily</td><td>yes</td><td>yes</td></tr><tr><td>So the load is</td><td>too high or right</td><td>too low or right</td><td>right</td></tr></tbody></table>`],
 ["v",`For the frame with fixed feet there are 5 places for hinges and 3 extra forces. So there are 5 − 3 = 2 basic ways, the beam and the leaning. All the others are mixtures of these.`],
 ["b",`basic ways = possible hinges − extra forces`],
@@ -706,8 +775,10 @@ load on every metre: w = 16 Mp/L²`],
 ["v",`Learn how the 6 comes about. Let the middle go down. The left half turns by θ, the right one too:`],
 ["b",`W × (L/2) θ = M_p θ (wall) + M_p × 2θ (middle), so W = 6 M_p/L`],
 ["v",`A continuous beam fails one span at a time. Calculate each as if it stood alone, an end span like one fixed at one end, an inner one like one fixed at both. From class: the inner span is 10 m, 30 kN/m, and 100 kN at 2.5 m from the right.`],
-["b",`free beam: left reaction 30 × 10/2 + 100 × 2.5/10 = 175 kN, shear zero at 175/30 = 5.83 m, moment 175 × 5.83 − 15 × 5.83² = 510 kN·m`],
-["b",`fixed at both ends, M_p at the supports and M_p in the middle carry it together: 2 M_p = 510, so M_p = 255 kN·m`],
+["b",`free beam: left reaction = (30 kN/m × 10 m)/2 + (100 kN × 2.5 m)/(10 m) = 175 kN`],
+["b",`the shear is zero at x = (175 kN)/(30 kN/m) = 5.83 m
+moment there = 175 kN × 5.83 m − (30 kN/m × (5.83 m)²)/2 = 510 kN·m`],
+["b",`fixed at both ends, M_p at the supports and M_p in the middle carry it together: 2 M_p = 510 kN·m, so M_p = 255 kN·m`],
 ["g",FIG.legs98,`A frame with legs of 6 and 4 m, moved by all hinges at once. The turns are different, because the top of both legs moves equally far.`],
 ["v",`With legs of different length, the turns are different too. Look at [[legs98]]. The top moves sideways by 6 θ, so the short leg turns by 6 θ/4. And the beam goes down by 3 θ at the load, so its right part turns by 3 θ/4. From class: left leg 6 m, right leg 4 m, beam 7 m with W at 3 m from the left, W/2 pushing at the top. Beam and left leg have 2 M_p, the right leg 1.5 M_p. If the left leg turns by θ, the right one turns by 1.5 θ, and the right part of the beam by 0.75 θ.`],
 ["b",`beam: 3 W θ = 2 (θ + 1.75 θ) + 1.5 × 0.75 θ, all times M_p: W = 2.21 M_p`],

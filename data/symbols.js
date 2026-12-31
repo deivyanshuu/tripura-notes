@@ -3696,6 +3696,9 @@ t_s = thickness of the base plate
 ! c
 
 ## 9.5
+w = load on each metre, kN/m or N/mm
+δ = sag in the middle, mm
+I = second moment of area for bending downwards, mm⁴
 M_d = design bending strength
 Z_p = plastic section modulus
 γ_m0 = safety factor, 1.10
@@ -3819,6 +3822,7 @@ A = area of the surface
 k = one of the four factors k₁ to k₄ for the wind speed
 
 ## 9.8
+x = distance from the support, m
 w = load on every metre at which the beam collapses, kN/m
 λ = load factor: how many times the working load causes collapse
 θ = small rotation given to the mechanism
