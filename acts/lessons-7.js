@@ -4,8 +4,9 @@ NAGAR.lesson(7,1,[
 ["d",`Water pushes sideways as hard as it pushes down. Does soil do the same?`],
 ["v",`No. Pour out dry sand and it stays in a heap. It leans on itself. The friction between its grains carries a part, and only the rest pushes on the wall. The share that arrives is called the coefficient of earth pressure.`],
 ["b",`Ka = (1 − sin φ)/(1 + sin φ) = (1 − 0.5)/(1 + 0.5) = 1/3 for φ = 30°`],
-["v",`φ is the angle of friction from Act 3. So only a third of the weight pushes sideways. The wall is 5 m high, and the dry sand weighs 18 kN/m³.`],
-["b",`Pa = ½ Ka γ H² = ½ × ⅓ × 18 × 5² = 75 kN on each metre of wall`],
+["v",`φ is the angle of friction from [[3.8#Where does the strength of soil come from?|chapter 3.8]]. So only a third of the weight pushes sideways. The wall is 5 m high, and the dry sand weighs 18 kN/m³.`],
+["b",`Pa = ½ Ka γ H²
+= ½ × ⅓ × 18 kN/m³ × (5 m)² = 75 kN on each metre of wall`],
 ["v",`As with water, the pressure grows with depth. So the total acts at a third of the height.`],
 ["v",`This theory is William Rankine's. He assumed dry sand that's the same everywhere, a level surface, and a smooth, upright wall. The soil breaks along planes at 45° + φ/2 to the horizontal, 60° here.`],
 ["h",`What does "active" mean?`],
@@ -24,9 +25,12 @@ NAGAR.lesson(7,1,[
 ["v",`Yes. Ask first whether the wall can move.`],
 ["h",`What does the water do?`],
 ["v",`Now fill the sand with water, as in the second part of [[pushwall]]. Two things change. The grains are lifted by the water, so the soil itself pushes less. And the water pushes too, with its full weight, because it has no friction.`],
-["b",`soil: ½ K_a γ′ H² = ½ × ⅓ × (20 − 9.81) × 5² = 42.5 kN`],
-["b",`water: ½ γ_w H² = ½ × 9.81 × 5² = 122.6 kN`],
-["b",`together: 42.5 + 122.6 = 165 kN, which is 2.2 times as much as dry`],
+["v",`Full of water, the sand weighs 20 kN/m³, and water weighs 9.81 kN/m³. The water carries a part of the grains, so only the difference γ′ presses from grain to grain.`],
+["b",`γ′ = 20 kN/m³ − 9.81 kN/m³ = 10.19 kN/m³`],
+["b",`push of the soil = ½ K_a γ′ H² = ½ × ⅓ × 10.19 kN/m³ × (5 m)² = 42.5 kN on each metre`],
+["b",`push of the water = ½ γ_w H² = ½ × 9.81 kN/m³ × (5 m)² = 122.6 kN on each metre`],
+["b",`together: 42.5 kN + 122.6 kN = 165 kN
+compared with dry: (165 kN)/(75 kN) = 2.2 times as much`],
 ["g",FIG.wallpress,`Earth pressure diagrams. The push on the wall when the sand is dry and when it is full of water.`],
 ["v",`[[wallpress]] shows both cases side by side. This is an earth pressure diagram. The depth z runs downwards and the pressure p sideways. The area is the push on one metre of wall.`],
 ["d",`The water alone is more than the dry soil! So a wall that's safe for soil can be pushed over by rain.`],
@@ -34,18 +38,25 @@ NAGAR.lesson(7,1,[
 ["d",`Behind our wall there's old rubble on top and sand below, and carts stand at the edge. How do I handle all that?`],
 ["v",`At any depth, do the same three things. Add up the effective weight above. Multiply it by the K_a of the layer you're in. Then add the water pressure, without any K.`],
 ["b",`p = K_a (q + Σ γ′ z) + γ_w × depth below the water table`],
-["v",`q is the load on the surface, like your carts. From class: 2 m of soil with 18, then 3 m under water with γ_sat = 20, both with K_a = 0.4. Below that 5 m with γ_sat = 21 and K_a = 0.6. Take γ_w = 10. You see the wall on the left of [[layers71]]. At the bottom:`],
+["v",`q is the load on the surface, like your carts. From class: 2 m of soil with 18 kN/m³, then 3 m under water with γ_sat = 20 kN/m³, both with K_a = 0.4. Below that 5 m with γ_sat = 21 kN/m³ and K_a = 0.6. Take γ_w = 10 kN/m³, so γ′ is 20 − 10 = 10 kN/m³ and 21 − 10 = 11 kN/m³. You see the wall on the left of [[layers71]]. At the bottom:`],
 ["g",FIG.layers71,`Earth pressure diagrams of two layered walls. Yellow is the soil, blue the water, in kN/m².`],
-["b",`σ′ = Σ(unit weight × thickness) = 18 × 2 + 10 × 3 + 11 × 5 = 121 kN/m²`],
-["b",`p = K_a σ′ + γ_w × depth of the water = 0.6 × 121 + 10 × 8 = 152.6 kN/m²`],
+["b",`σ′ = Σ(unit weight × thickness)
+= 18 kN/m³ × 2 m + 10 kN/m³ × 3 m + 11 kN/m³ × 5 m = 121 kN/m²`],
+["b",`the water stands 3 m + 5 m = 8 m deep there
+p = K_a σ′ + γ_w × depth of the water = 0.6 × 121 kN/m² + 10 kN/m³ × 8 m = 152.6 kN/m²`],
 ["d",`At the border between the layers K_a jumps from 0.4 to 0.6. So does the pressure jump too?`],
-["v",`Yes, there's a step in the diagram. Look at 5 m depth on the left of [[layers71]]: just above it's 0.4 × 66 = 26.4 from the soil, just below 0.6 × 66 = 39.6. The push on the wall is the area of the whole diagram, and it acts at the height of the centre of that area.`],
-["v",`One more from class, on the right of [[layers71]]: a 10 m wall, 14 kN/m² on the surface, dry sand to 3 m (15.76), then under water (γ′ = 9.81), φ = 30°.`],
-["b",`K_a = 1/3, a load of 14 on top: p = K_a × (weight above) + water
-at the top: 14/3 = 4.7
-at 3 m: (14 + 47.3)/3 = 20.4
-at 10 m: (14 + 47.3 + 68.7)/3 + 68.7 = 112 kN/m²`],
-["b",`push = area of the pressure diagram = ½ (4.7 + 20.4) × 3 + ½ (20.4 + 112) × 7 = 37.6 + 463.4 = 501 kN/m, 6.9 m below the top`],
+["v",`Yes, there's a step in the diagram. Look at 5 m depth on the left of [[layers71]]. There σ′ is 18 × 2 + 10 × 3 = 66 kN/m². Just above it's 0.4 × 66 = 26.4 kN/m² from the soil, just below 0.6 × 66 = 39.6 kN/m². The push on the wall is the area of the whole diagram, and it acts at the height of the centre of that area.`],
+["v",`One more from class, on the right of [[layers71]]: a 10 m wall, 14 kN/m² on the surface, dry sand to 3 m (15.76 kN/m³), then under water (γ′ = 9.81 kN/m³), φ = 30°.`],
+["b",`K_a = 1/3, and p = K_a × (everything that presses from above) + water`],
+["b",`at the top, only the load: p = (14 kN/m²)/3 = 4.7 kN/m²`],
+["b",`3 m of dry sand: 15.76 kN/m³ × 3 m = 47.3 kN/m²
+at 3 m: p = (14 + 47.3)/3 = 20.4 kN/m²`],
+["b",`7 m of sand under water: 9.81 kN/m³ × 7 m = 68.7 kN/m²
+the water itself: 9.81 kN/m³ × 7 m = 68.7 kN/m²
+at 10 m: p = (14 + 47.3 + 68.7)/3 + 68.7 = 112 kN/m²`],
+["b",`upper 3 m: ½ × (4.7 + 20.4) kN/m² × 3 m = 37.6 kN/m
+lower 7 m: ½ × (20.4 + 112) kN/m² × 7 m = 463.4 kN/m`],
+["b",`push = area of the pressure diagram = 37.6 + 463.4 = 501 kN on each metre, 6.9 m below the top`],
 ["h",`And if there's clay behind the wall?`],
 ["v",`Clay sticks to itself, so it pushes less. Bell added that to Rankine's formula:`],
 ["b",`p_a = K_a γ z − 2c √K_a`],
@@ -53,12 +64,14 @@ at 10 m: (14 + 47.3 + 68.7)/3 + 68.7 = 112 kN/m²`],
 ["d",`At the top z is zero. Then the pressure is negative. Does the clay pull the wall?`],
 ["v",`It would, but it can't hold on to a wall. It cracks open instead. The crack goes down to the depth where the pressure is zero:`],
 ["b",`z₀ = 2c/(γ √K_a)`],
-["v",`Now the wall in [[cphi71]], from class: 5 m high, c = 15, φ = 12°, γ = 18, so K_a = 0.656.`],
+["v",`Now the wall in [[cphi71]], from class: 5 m high, c = 15 kN/m², φ = 12°, γ = 18 kN/m³, so K_a = 0.656.`],
 ["b",`√K_a = √0.656 = 0.81
-at the top: −2c √K_a = −2 × 15 × 0.81 = −24.3
-at the bottom: 0.656 × 90 − 24.3 = 34.7 kN/m²`],
-["b",`z₀ = 2c/(γ √K_a) = 30/(18 × 0.81) = 2.06 m`],
-["b",`push after the crack: ½ × p at the bottom × (H − z₀) = ½ × 34.7 × (5 − 2.06) = 51 kN/m`],
+at the top: p = −2c √K_a = −2 × 15 kN/m² × 0.81 = −24.3 kN/m²`],
+["b",`at the bottom: γ H = 18 kN/m³ × 5 m = 90 kN/m²
+p = K_a γ H − 2c √K_a = 0.656 × 90 kN/m² − 24.3 kN/m² = 34.7 kN/m²`],
+["b",`z₀ = 2c/(γ √K_a) = (2 × 15 kN/m²)/(18 kN/m³ × 0.81) = 2.06 m`],
+["b",`push after the crack = ½ × p at the bottom × (H − z₀)
+= ½ × 34.7 kN/m² × (5 m − 2.06 m) = 51 kN on each metre`],
 ["g",FIG.cphi71,`Earth pressure diagram for clay with a tension crack. The pressure of the clay. Above 2.06 m it would have to pull, so it cracks there. You count only the lower triangle.`],
 ["v",`Down to twice that depth, pull and push cancel. That's why a cut in clay can stand upright to 4c/(γ √K_a). And a load of q = 2c/√K_a on the surface closes the crack, 37 kN/m² here.`],
 ["v",`But when it rains, the crack fills with water, and then add that push as well.`],
@@ -80,13 +93,13 @@ K_a = 0.75/(0.940 × 2.684) = 0.297`],
 ["v",`φ grows, so the active push gets smaller and the passive one larger.`],
 ["h",`Would this wall have been safe when dry?`],
 ["v",`Check it. It weighs 180 kN on each metre. The friction below it is 0.55. The code lets you count only 0.9 of the weight, because it helps you.`],
-["b",`safety against sliding = 0.9 W μ/push, with 0.9 and the least value 1.4 from IS 456, cl. 20.2
-dry: 0.9 × 180 × 0.55/75 = 1.19, but the code asks for 1.4`],
-["b",`wet: 0.9 × 180 × 0.55/165.1 = 0.54`],
+["b",`safety against sliding = 0.9 W μ/push, with 0.9 and the least value 1.4 from IS 456, cl. 20.2`],
+["b",`dry: (0.9 × 180 kN × 0.55)/(75 kN) = 1.19, but the code asks for 1.4`],
+["b",`wet: (0.9 × 180 kN × 0.55)/(165.1 kN) = 0.54, less than 1, so by the numbers it slides`],
 ["d",`It wasn't enough even when dry. And wet, it should have gone long ago. Why is it still standing?`],
 ["v",`The soil in front of its foot holds it a little, and the clay in the soil sticks together. These are things you shouldn't count on. One more wet year, and it would fall.`],
 ["h",`How do I repair it?`],
-["d",`First I'd let the water out. With that alone, the push goes back to 75.`],
+["d",`First I'd let the water out. With that alone, the push goes back to 75 kN.`],
 ["v",`You can watch it in the third part of [[pushwall]].`],
 ["v",`Yes. Drill holes of about 75 to 100 mm through the wall, one every 1.5 m or so. [[g-weep]] shows such holes. And behind the wall put gravel, with a cloth or fine filter between the gravel and the soil.`],
 ["p",`g-weep`,`Drainage holes in a wall.`],
@@ -100,13 +113,20 @@ dry: 0.9 × 180 × 0.55/75 = 1.19, but the code asks for 1.4`],
 ["g",FIG.sheet71,`Net pressure diagram of a cantilever sheet pile. A sheet pile wall that stands free. The passive push in front of the buried part has to hold the active push behind it.`],
 ["v",`To find how deep it must go, take moments about its lower end:`],
 ["b",`(K_p γ D²/2) × D/3 ÷ F = (K_a γ (H + D)²/2) × (H + D)/3`],
-["v",`From class: 6 m of soil, φ = 30°, and only two thirds of the passive push may be used. γ cancels:`],
-["b",`⅔ × 3 × D³ = ⅓ × (6 + D)³, so 1.817 D = 6 + D and D = 7.35 m`],
+["v",`From class: 6 m of soil, φ = 30°, so K_a = ⅓ and K_p = 3. Only two thirds of the passive push may be used. γ and the numbers 2 and 3 stand on both sides, so they cancel:`],
+["b",`⅔ × 3 × D³ = ⅓ × (6 + D)³, with D in metres
+6 D³ = (6 + D)³
+take the cube root: 1.817 D = 6 + D, so D = 6/0.817 = 7.34 m`],
 ["d",`It goes deeper into the ground than it stands out!`],
 ["v",`That's why such walls are used only for low heights. If you calculate without any safety F, make D 20 to 30 % longer afterwards.`],
-["v",`ESE 2018 adds 10 kN/m² on the surface, with γ = 16. The push on the 6 m above the bottom of the pit:`],
-["b",`push = K_a (q H + γ H²/2) = ⅓ × (10 × 6 + 16 × 6²/2) = ⅓ × 348 = 116 kN/m`],
-["b",`for the depth: ⅓ × [10 (6 + D)²/2 + 16 (6 + D)³/6] = 3 × 16 × D³/6, so D = 6.1 m, and with 20 % more 7.3 m`],
+["v",`ESE 2018 adds 10 kN/m² on the surface, with γ = 16 kN/m³. The push on the 6 m above the bottom of the pit:`],
+["b",`q H = 10 kN/m² × 6 m = 60 kN/m
+γ H²/2 = (16 kN/m³ × (6 m)²)/2 = 288 kN/m`],
+["b",`push = K_a (q H + γ H²/2) = ⅓ × (60 + 288) = 116 kN on each metre`],
+["v",`For the depth, take the moments about the foot of the sheet. On the left stands the active side, on the right the passive one:`],
+["b",`⅓ × [10 (6 + D)²/2 + 16 (6 + D)³/6] = 3 × 16 × D³/6, with D in metres
+by trying values: D = 6.1 m
+with 20 % more: 1.2 × 6.1 m = 7.3 m`],
 ["v",`In pure clay (φ = 0), the net pressure in front of the buried part is 4c − γH. If it isn't above zero, no depth helps.`],
 ["t",`<table><caption>Walls that bend</caption><thead><tr><th>Type</th><th>What holds it</th></tr></thead><tbody><tr><td>Free sheet pile wall</td><td>only the soil in front of its foot</td></tr><tr><td>Anchored wall (bulkhead)</td><td>the soil in front, and a rod near the top to an anchor in the ground behind. So it needs less depth</td></tr><tr><td>Cofferdam</td><td>a closed ring of sheets in a river, pumped dry so that you can work inside</td></tr><tr><td>Braced cut</td><td>struts from one side of the trench to the other</td></tr></tbody></table>`]
 ]);
@@ -143,37 +163,46 @@ NAGAR.lesson(7,2,[
 ["v",`Divide only the net part by F. The weight that was already there needs no safety.`],
 ["v",`Nc, Nq and Nγ depend only on the friction angle. IS 6403 gives them in a table, and adds factors for the shape and the depth.`],
 ["h",`How much can the kitchen's footing carry?`],
-["v",`The footing is 2 m square and 1.5 m deep in sand, with γ = 18 and φ = 30°. Nq is 18.4 and Nγ is 22.4. There's no cohesion. For a square, the shape factors of IS 6403 are s_q = 1.2 and s_γ = 0.8. The depth factor is the same for both parts:`],
-["b",`d = 1 + 0.1 (D/B) tan(45° + φ/2) = 1 + 0.1 × (1.5/2) × 1.732 = 1.13
-q = γ D = 18 × 1.5 = 27 kN/m²`],
-["b",`from the soil beside it: q (N_q − 1) s_q d_q = 27 × (18.4 − 1) × 1.2 × 1.13 = 637 kN/m²`],
-["b",`from friction: ½ B γ N_γ s_γ d_γ = ½ × 2 × 18 × 22.4 × 0.8 × 1.13 = 365 kN/m²`],
-["b",`together 637 + 365 = 1003 kN/m², and with a safety of 3: 1003/3 = 334 kN/m²`],
+["v",`The footing is 2 m square and 1.5 m deep in sand, with γ = 18 kN/m³ and φ = 30°. Nq is 18.4 and Nγ is 22.4. There's no cohesion. For a square, the shape factors of IS 6403 are s_q = 1.2 and s_γ = 0.8. The depth factor is the same for both parts:`],
+["b",`d = 1 + 0.1 (D/B) tan(45° + φ/2)
+D/B = (1.5 m)/(2 m) = 0.75 and tan 60° = 1.732
+d = 1 + 0.1 × 0.75 × 1.732 = 1.13, a pure number`],
+["b",`weight of the soil beside the footing: q = γ D = 18 kN/m³ × 1.5 m = 27 kN/m²`],
+["b",`from the soil beside it: q (N_q − 1) s_q d_q
+= 27 kN/m² × (18.4 − 1) × 1.2 × 1.13 = 637 kN/m²`],
+["b",`from friction: ½ B γ N_γ s_γ d_γ
+= ½ × 2 m × 18 kN/m³ × 22.4 × 0.8 × 1.13 = 365 kN/m²`],
+["b",`together: 637 + 365 = 1002 kN/m²
+with a safety of 3: (1002 kN/m²)/3 = 334 kN/m²`],
 ["d",`Why Nq − 1?`],
 ["v",`Because that soil was already there before you dug. The ground was used to its weight. So you count only what's new. This is called the net value.`],
-["v",`One the other way round, from class: a column of 150 kN, 1.5 m deep, soil under water with γ′ = 11, N_q = 10, N_γ = 6, F = 3. How large is the square?`],
-["b",`P/B² = [γ′ D (N_q − 1) + 0.4 B γ′ N_γ]/F
-150/B² = [11 × 1.5 × 9 + 0.4 × B × 11 × 6]/3`],
+["v",`One the other way round, from class: a column of 150 kN, 1.5 m deep, soil under water with γ′ = 11 kN/m³, N_q = 10, N_γ = 6, F = 3. How large is the square?`],
+["b",`pressure under the footing = what the soil may take: P/B² = [γ′ D (N_q − 1) + 0.4 B γ′ N_γ]/F`],
+["b",`with P in kN and B in m: 150/B² = [11 × 1.5 × 9 + 0.4 × B × 11 × 6]/3 = [148.5 + 26.4 B]/3`],
+["v",`Multiply both sides by 3 B². The rest you solve by trying values for B.`],
 ["b",`26.4 B³ + 148.5 B² = 450, so B = 1.54 m`],
 ["h",`And on clay?`],
 ["v",`For clay with φ = 0, Skempton is the one to remember, because he also counted the depth:`],
 ["b",`q_nu = c_u N_c`],
 ["t",`<table><caption>Skempton's N_c</caption><thead><tr><th>Footing</th><th>D_f/B up to 2.5</th><th>deeper</th></tr></thead><tbody><tr><td>Strip</td><td>5 (1 + 0.2 D_f/B)</td><td>7.5</td></tr><tr><td>Square or round</td><td>6 (1 + 0.2 D_f/B)</td><td>9</td></tr><tr><td>Rectangle</td><td>5 (1 + 0.2 B/L)(1 + 0.2 D_f/B)</td><td>7.5 (1 + 0.2 B/L)</td></tr></tbody></table>`],
-["b",`2 m square, 1.5 m deep, c_u = 40: 40 × 6 × (1 + 0.2 × 0.75) = 276 kN/m², with F = 3: 92 kN/m²`],
+["b",`2 m square, 1.5 m deep: D_f/B = 0.75, so N_c = 6 × (1 + 0.2 × 0.75) = 6.9`],
+["b",`with c_u = 40 kN/m²: q_nu = 40 kN/m² × 6.9 = 276 kN/m²
+with F = 3: (276 kN/m²)/3 = 92 kN/m²`],
 ["d",`The width B only comes in through D_f/B. So a wider footing on clay carries no more per square metre?`],
 ["v",`Right. On sand it does, on clay it doesn't.`],
 ["h",`What if the load isn't in the middle?`],
 ["g",FIG.ecc72,`Footing from above with a load off its centre. Only the yellow part counts, because the load is in its middle.`],
 ["v",`Then count only the part of the footing that has the load in its middle, as in [[ecc72]]. If the load is e_x and e_y away from the centre, that part is:`],
 ["b",`(B − 2 e_x) × (L − 2 e_y)`],
-["b",`2 m × 2 m, load 0.2 m off the middle: 1.6 × 2 = 3.2 m² instead of 4 m²`],
+["b",`2 m × 2 m, load 0.2 m off the middle: (2 m − 2 × 0.2 m) × 2 m = 1.6 m × 2 m = 3.2 m² instead of 4 m²`],
 ["h",`What does ground water change?`],
 ["d",`In the monsoon the water stands quite high here. Does that matter?`],
 ["v",`A lot. Raise the water in the third part of [[giveway]] and read the safe load.`],
 ["v",`Soil under water weighs only about half. If the water rises to the bottom of the footing, the last part is halved.`],
-["b",`the part from the soil beside it stays, 637
-the part from friction is halved, 365/2 = 182
-637 + 182 = 819 kN/m²`],
+["v",`Under water the soil presses with only about half its weight. Say the water stands just at the base.`],
+["b",`the part from the soil beside it stays: 637 kN/m²
+the part from friction is halved: (365 kN/m²)/2 = 182 kN/m²
+together: 637 + 182 = 819 kN/m² instead of 1002 kN/m²`],
 ["d",`It has lost 18 %. And if the water rises to the surface, the first part gets smaller too. So I have to use the highest water level, not the one I see in May.`],
 ["v",`For water at other depths, count between the two cases. From class: a 3 m square, 2 m deep, φ = 35°, N_q = 33, N_γ = 34, 18 kN/m³ above the water and γ′ = 10 below:`],
 ["t",`<table><caption>The same footing, three water levels</caption><thead><tr><th>Water table</th><th>Calculation</th><th>q_u in kN/m²</th></tr></thead><tbody><tr><td>at the surface</td><td>10 × 2 × 33 + 0.4 × 3 × 10 × 34</td><td>1068</td></tr><tr><td>at the base</td><td>18 × 2 × 33 + 0.4 × 3 × 10 × 34</td><td>1596</td></tr><tr><td>1 m below the base</td><td>18 × 2 × 33 + 0.4 × (18 × 1 + 10 × 2) × 34</td><td>1705</td></tr></tbody></table>`],
@@ -183,7 +212,8 @@ the part from friction is halved, 365/2 = 182
 ["d",`How can I find out how far?`],
 ["v",`Load a steel plate of 30 cm on the ground and measure. If it sinks by 10 mm, a 2 m footing under the same pressure sinks more, because it presses on deeper soil.`],
 ["b",`S_f = S_p × [B_f (B_p + 0.3)/(B_p (B_f + 0.3))]², footing B_f = 2 m, plate B_p = 0.3 m
-S_f = 10 × [2 × (0.3 + 0.3)/(0.3 × (2 + 0.3))]² = 10 × 3.02 = 30 mm`],
+bracket: (2 m × 0.6 m)/(0.3 m × 2.3 m) = 1.74, squared 3.02
+S_f = 10 mm × 3.02 = 30 mm`],
 ["d",`So 30 mm, and the code allows that for a footing on sand. But you warned me about plates. They don't feel a soft layer further down.`],
 ["v",`I'm glad you remember. So never use a plate test without a borehole.`],
 ["v",`That rule by Terzaghi and Peck is for sand, and the widths must be in metres, because the 0.3 in it is the plate of 30 cm. On clay it's simply the ratio of the widths:`],
@@ -196,22 +226,33 @@ S_f = 10 × [2 × (0.3 + 0.3)/(0.3 × (2 + 0.3))]² = 10 × 3.02 = 30 mm`],
 ["b",`single footings: q = 0.44 C_w N S_a
 raft: q = 0.88 C_w N S_a, in kN/m²`],
 ["b",`C_w = 0.5 [1 + D_w/(D_f + B)], but not more than 1. D_w is the depth of the water table`],
-["b",`N = 20, S_a = 25 mm, dry: 0.44 × 20 × 25 = 220 kN/m²`],
-["b",`water 1.5 m down: C_w = 0.5 × (1 + 1.5/3.5) = 0.714, so 157 kN/m²`],
+["b",`N = 20 blows, S_a = 25 mm, dry so C_w = 1: q = 0.44 × 20 × 25 = 220 kN/m²`],
+["b",`water 1.5 m down, D_f + B = 3.5 m: C_w = 0.5 × (1 + (1.5 m)/(3.5 m)) = 0.714
+q = 0.714 × 220 kN/m² = 157 kN/m²`],
 ["v",`For N, take the average from the base down to 2B. Throw out values that are more than half above the average, and average again. From several boreholes, use the lowest average.`],
 ["v",`And for the part that sinks at once, there's a formula from elasticity:`],
 ["b",`S = q B (1 − μ²) I/E`],
-["b",`GATE 2014, round raft of 20 m, q = 110, E = 30 000 kN/m², μ = 0.3, stiff so I = 0.8: S = 110 × 20 × 0.91 × 0.8/30 000 = 0.0534 m = 53 mm`],
+["v",`From GATE 2014: a round raft 20 m wide, q = 110 kN/m², E = 30 000 kN/m² and μ = 0.3. It's stiff, so I = 0.8.`],
+["b",`1 − μ² = 1 − 0.3² = 0.91
+S = (110 kN/m² × 20 m × 0.91 × 0.8)/(30 000 kN/m²) = 0.0534 m = 53 mm`],
 ["h",`What happens in loose soil?`],
 ["d",`In loose sand, nothing rises at the sides when I press. It just goes down.`],
 ["v",`Yes, as in the second part of [[giveway]]. Loose soil first gets squeezed together. The footing sinks a lot before it finds its full strength. So for loose soil we use only two thirds of the cohesion and of tan φ. This is called local shear.`],
 ["t",`<table><caption>Three ways to give way</caption><thead><tr><th>Way</th><th>Soil</th><th>What you see</th></tr></thead><tbody><tr><td>General shear</td><td>dense, relative density above 70 %, φ above 36°, stiff clay</td><td>soil rises at the sides, sudden, the footing tilts</td></tr><tr><td>Local shear</td><td>30 to 70 %, φ below 29°, soft and medium clay (unconfined strength below 100 kN/m²)</td><td>a little rising, no sudden end</td></tr><tr><td>Punching</td><td>below 30 %, or deep footings</td><td>nothing rises, the footing cuts straight down</td></tr></tbody></table>`],
 ["b",`c_m = ⅔ c, tan φ_m = ⅔ tan φ`],
 ["v",`From class, in tonnes: a 2.2 m square, 1.6 m deep, γ = 1.65 t/m³, c = 1.1 t/m², φ = 20°, F = 2.5. φ is below 29°, so local shear, with N_c = 11.8, N_q = 3.8 and N_γ = 1.3:`],
-["b",`q_nu = 1.3 × ⅔c × N_c + γ D (N_q − 1) + 0.4 B γ N_γ = 1.3 × 0.733 × 11.8 + 1.65 × 1.6 × 2.8 + 0.4 × 2.2 × 1.65 × 1.3 = 20.5 t/m²`],
-["b",`safe load = 20.5/2.5 × 2.2² = 39.8 t`],
-["b",`if it broke as general shear, with the full c and the values for φ = 20°, N_c = 17.7, N_q = 7.4, N_γ = 5.0: 1.3 × 1.1 × 17.7 + 1.65 × 1.6 × 6.4 + 0.4 × 2.2 × 1.65 × 5.0 = 49.5 t/m²
-49.5/20.5 = 2.4`],
+["b",`q_nu = 1.3 × ⅔c × N_c + γ D (N_q − 1) + 0.4 B γ N_γ`],
+["b",`first part: ⅔ × 1.1 t/m² = 0.733 t/m², and 1.3 × 0.733 t/m² × 11.8 = 11.2 t/m²
+second part: 1.65 t/m³ × 1.6 m × (3.8 − 1) = 7.4 t/m²
+third part: 0.4 × 2.2 m × 1.65 t/m³ × 1.3 = 1.9 t/m²
+q_nu = 11.2 + 7.4 + 1.9 = 20.5 t/m²`],
+["b",`safe pressure = (20.5 t/m²)/2.5 = 8.2 t/m²
+safe load = 8.2 t/m² × (2.2 m)² = 39.8 t`],
+["b",`if it broke as general shear, with the full c and the values for φ = 20°, N_c = 17.7, N_q = 7.4, N_γ = 5.0
+first part: 1.3 × 1.1 t/m² × 17.7 = 25.3 t/m²
+second part: 1.65 t/m³ × 1.6 m × 6.4 = 16.9 t/m²
+third part: 0.4 × 2.2 m × 1.65 t/m³ × 5.0 = 7.3 t/m²
+together 49.5 t/m², and (49.5 t/m²)/(20.5 t/m²) = 2.4`],
 ["d",`That's a factor of 2.4! Choosing the wrong case is worse than any error in the numbers.`],
 ["h",`What happened to the tower?`],
 ["v",`Both. The raft was too small, so the pressure was too high. And then the wind pushed to one side. The load moved off-centre, so one edge was pressed more and sank more. And when a tower leans, its load moves further off-centre.`],
@@ -237,9 +278,12 @@ NAGAR.lesson(7,3,[
 ["g",FIG.pileload,`The two ways in which a pile passes its load to the ground.`],
 ["b",`Qu = Qb + Qs`],
 ["v",`In clay, the tip can press with 9 times the cohesion. Along the shaft, a share α of the cohesion sticks to the pile. Take a pile of 0.5 m diameter and 15 m length.`],
-["b",`shaft, α = 0.7 and c_u = 40 along it: Q_s = α c_u × π d L = 0.7 × 40 × π × 0.5 × 15 = 660 kN`],
-["b",`tip, c_u = 80 there: Q_b = 9 c_u × area of the tip = 9 × 80 × π × 0.25² = 141 kN`],
-["b",`together 660 + 141 = 801 kN, and with a safety of 2.5: 801/2.5 = 320 kN`],
+["b",`surface of the shaft = π d L = π × 0.5 m × 15 m = 23.6 m²`],
+["b",`shaft, with α = 0.7 and c_u = 40 kN/m² along it: Q_s = α c_u × surface = 0.7 × 40 kN/m² × 23.6 m² = 660 kN`],
+["b",`area of the tip = π × (0.25 m)² = 0.196 m²`],
+["b",`tip, with c_u = 80 kN/m² there: Q_b = 9 c_u × area of the tip = 9 × 80 kN/m² × 0.196 m² = 141 kN`],
+["b",`together: 660 kN + 141 kN = 801 kN
+with a safety of 2.5: (801 kN)/2.5 = 320 kN`],
 ["v",`Make the pile longer in the first part of [[pilehold]] and watch the two shares.`],
 ["s",`pilehold`,`First part: the sides and the tip of a pile in a river. Second part: a pile in ground that sinks. Third part: 20 piles from above.`],
 ["d",`More than four fifths is carried by the sides! I had imagined a pile as a kind of leg that stands on something hard.`],
@@ -267,21 +311,29 @@ NAGAR.lesson(7,3,[
 ["g",FIG.crit73,`Critical depth diagram of a pile. The vertical stress beside a 300 mm pile in dense sand. Below 6 m it stays the same.`],
 ["v",`This is the critical depth diagram, [[crit73]]. The depth runs downwards, the vertical stress σ_v sideways. Where it becomes level with the depth stands the critical depth.`],
 ["v",`Take a concrete pile of 0.3 m, 12 m long, in dense dry sand: γ = 18 kN/m³, φ = 40°, N_q = 137.`],
-["b",`critical depth = 20 × 0.3 = 6 m, so σ_v = 18 × 6 = 108 kN/m² from there down`],
-["b",`tip: Q_b = 108 × 137 × π × 0.3²/4 = 1046 kN`],
+["b",`critical depth = 20 × 0.3 m = 6 m
+σ_v = 18 kN/m³ × 6 m = 108 kN/m² from there down`],
+["b",`area of the tip = (π/4) × (0.3 m)² = 0.0707 m²
+tip: Q_b = σ_v N_q A_b = 108 kN/m² × 137 × 0.0707 m² = 1046 kN`],
 ["b",`friction angle between pile and sand δ = ¾ φ = ¾ × 40° = 30°
 a driven pile presses the dense sand sideways, so K = 2`],
-["b",`Q_s = K σ_m tan δ × π d × length
-shaft, top 6 m, σ_m = half of 108: 2 × (108/2) × tan 30° × π × 0.3 × 6 = 353 kN`],
-["b",`shaft, lower 6 m: 2 × 108 × tan 30° × π × 0.3 × 6 = 705 kN`],
-["b",`Q_u = 1046 + 353 + 705 = 2104 kN, safe load 2104/2.5 = 842 kN`],
+["b",`Q_s = K σ_m tan δ × surface
+surface of 6 m of pile = π × 0.3 m × 6 m = 5.65 m²`],
+["b",`shaft, top 6 m: σ grows from 0 to 108 kN/m², so its mean is σ_m = 54 kN/m²
+Q_s = 2 × 54 kN/m² × tan 30° × 5.65 m² = 353 kN`],
+["b",`shaft, lower 6 m, with the full 108 kN/m²: Q_s = 2 × 108 kN/m² × tan 30° × 5.65 m² = 705 kN`],
+["b",`Q_u = 1046 kN + 353 kN + 705 kN = 2104 kN
+safe load = (2104 kN)/2.5 = 842 kN`],
 ["d",`In the clay the tip carried almost nothing, and here it carries half.`],
 ["v",`Yes. And if you bore the pile instead of driving it, the sand beside it gets looser and not denser. Then take K = 0.5 and only half the tip resistance.`],
 ["v",`If you have only blow counts, there's a rough formula by Meyerhof. N is the count at the tip and N_av the average along the shaft, L the length and d the diameter:`],
 ["b",`Q_u = 40 N (L/d) A_b + 2 N_av A_s in kN, but the first part not more than 400 N A_b`],
 ["h",`What does the flood take away?`],
 ["v",`Go back to the first part of [[pilehold]] and wash the river bed away. Suppose that 4 m are gone.`],
-["b",`shaft: 0.7 × 40 × π × 0.5 × 11 = 484 kN → safe load (484 + 141)/2.5 = 250 kN`],
+["b",`15 m − 4 m = 11 m of the shaft are left
+shaft: 0.7 × 40 kN/m² × π × 0.5 m × 11 m = 484 kN
+the tip stays: 141 kN
+safe load = (484 kN + 141 kN)/2.5 = 250 kN`],
 ["d",`A fifth less. So for a pile in a river I have to calculate as if the top part didn't exist.`],
 ["v",`Yes. First find how deep the river can dig, as you'll see in Act 11. Then count only the length below that. And the free part is now a long thin column, so check that it doesn't buckle.`],
 ["h",`Can soil pull a pile down?`],
@@ -290,8 +342,11 @@ shaft, top 6 m, σ_m = half of 108: 2 × (108/2) × tan 30° × π × 0.3 × 6 =
 ["d",`And if there's a whole group of piles in the sinking ground?`],
 ["v",`Look at [[block73]]. Calculate it twice and take the larger load, because here it works against you. First, each pile alone. Second, the whole block of soil between the piles hangs on them. Say 9 piles, each 1.26 m around, stand in a block of 2.4 m by 2.4 m. The top 2 m is fresh clay fill with c_u = 15 kN/m² and γ = 16 kN/m³.`],
 ["g",FIG.block73,`Nine piles from above, once each on its own and once as one block with the soil between them.`],
-["b",`single piles: 9 × α c_u × perimeter × length = 9 × 1 × 15 × 1.26 × 2 = 340 kN`],
-["b",`block: c_u × perimeter × length + γ × length × area = 15 × 9.6 × 2 + 16 × 2 × 5.76 = 472 kN`],
+["b",`single piles, α = 1: 9 × α c_u × perimeter × length
+= 9 × 1 × 15 kN/m² × 1.26 m × 2 m = 340 kN`],
+["b",`block: perimeter = 4 × 2.4 m = 9.6 m, area = (2.4 m)² = 5.76 m²`],
+["b",`block: c_u × perimeter × length + γ × length × area
+= 15 kN/m² × 9.6 m × 2 m + 16 kN/m³ × 2 m × 5.76 m² = 288 kN + 184 kN = 472 kN`],
 ["v",`So the group gets 472 kN of extra load.`],
 ["h",`What if the wind tries to pull the pile out?`],
 ["d",`A tall mast is pushed by the wind. On one side the piles are pressed down, and on the other side they're pulled up.`],
@@ -301,10 +356,13 @@ shaft, top 6 m, σ_m = half of 108: 2 × (108/2) × tan 30° × π × 0.3 × 6 =
 ["g",FIG.bulb73,`Pile with a bulb, and the load test of a pile. The three parts that carry are coloured.`],
 ["b",`Q_u = 9 c_u × π d²/4 + 9 c_u′ × π (D_b² − d²)/4 + α c_av A_s`],
 ["v",`c_u is the cohesion at the tip and c_u′ at the bulb. The bulb is 2 to 3 times as wide as the shaft, usually 2.5. Leave out the shaft for a length of 2d above the bulb, because a small gap opens there when the pile settles. Example: d = 0.30 m, D_b = 0.75 m, c_u = 60 kN/m² below, 50 kN/m² on average along 2.4 m of shaft, α = 0.5.`],
-["b",`tip: 9 × 60 × π × 0.30²/4 = 38 kN
-ring of the bulb: 9 × 60 × π × (0.75² − 0.30²)/4 = 200 kN
-shaft: 0.5 × 50 × π × 0.30 × 2.4 = 57 kN
-together 295 kN, safe 295/2.5 = 118 kN`],
+["b",`tip: area = (π/4) × (0.30 m)² = 0.0707 m²
+9 × 60 kN/m² × 0.0707 m² = 38 kN`],
+["b",`ring of the bulb: area = (π/4) × ((0.75 m)² − (0.30 m)²) = 0.371 m²
+9 × 60 kN/m² × 0.371 m² = 200 kN`],
+["b",`shaft: 0.5 × 50 kN/m² × π × 0.30 m × 2.4 m = 57 kN`],
+["b",`together: 38 + 200 + 57 = 295 kN
+safe load = (295 kN)/2.5 = 118 kN`],
 ["d",`The bulb alone does two thirds of the work!`],
 ["v",`Yes. With two bulbs, keep them at least 1.5 bulb diameters apart, and the piles at least 2 bulb diameters.`],
 ["h",`Are twenty piles twenty times as strong?`],
@@ -313,9 +371,10 @@ together 295 kN, safe 295/2.5 = 118 kN`],
 ["v",`See how their zones overlap in the third part of [[pilehold]]. The code gives the least distances: 2 d for piles that stand on rock, 2.5 d for end bearing piles and 3 d for friction piles. With driven piles, use at least three under one column, because you can never drive a pile perfectly straight. Three can hold each other.`],
 ["v",`There is a rough formula for the loss. Take 20 piles of 0.4 m, 1 m apart. One of them alone could carry 380 kN:`],
 ["b",`Converse and Labarre: η = 1 − θ [(n − 1) m + (m − 1) n]/(90 m n)
-m = 4 rows with n = 5 piles each, θ = tan⁻¹(d/s) in degrees = tan⁻¹(0.4/1) = 21.8°, and 90 stands for 90°
-η = 1 − 21.8 × [4 × 4 + 3 × 5]/(90 × 20) = 0.6246`],
-["b",`group = η × number × one pile = 0.6246 × 20 × 380 = 4747 kN, not 20 × 380 = 7600 kN`],
+m = 4 rows with n = 5 piles each, θ = tan⁻¹(d/s) = tan⁻¹((0.4 m)/(1 m)) = 21.8°, and 90 stands for 90°
+(n − 1) m + (m − 1) n = 4 × 4 + 3 × 5 = 31
+η = 1 − (21.8 × 31)/(90 × 20) = 0.6246`],
+["b",`group = η × number × one pile = 0.6246 × 20 × 380 kN = 4747 kN, not 20 × 380 kN = 7600 kN`],
 ["d",`So I'm losing more than seven piles!`],
 ["v",`And there's a second check in clay, the block from [[block73]]. The whole block, with all the piles and the soil between them, can go down as one piece. Calculate that as well and take the smaller value.`],
 ["d",`And in sand?`],
@@ -327,8 +386,8 @@ m = 4 rows with n = 5 piles each, θ = tan⁻¹(d/s) in degrees = tan⁻¹(0.4/1
 ["d",`You said the formulas are rough. How do they work?`],
 ["v",`The hammer of weight W falls the height H, so it brings the energy W H. The pile resists with Q and moves down by s. If nothing were lost, W H = Q s. But the pile, the cap and the soil also spring a little, and that costs energy. The Engineering News formula adds a constant C for that and a safety of 6:`],
 ["b",`Q_safe = W H/[6 (s + C)], C = 2.5 cm for a drop hammer, 0.25 cm for a single acting steam hammer`],
-["v",`A hammer of 20 kN falls 1.5 m. The last 5 blows drive the pile 40 mm, so s = 0.8 cm:`],
-["b",`Q_safe = W H/[6 (s + C)] = 20 × 150/[6 × (0.8 + 2.5)] = 151.5 kN`],
+["v",`A hammer of 20 kN falls 1.5 m, which is 150 cm. The last 5 blows drive the pile 40 mm, so each blow drives it 8 mm, and s = 0.8 cm:`],
+["b",`Q_safe = W H/[6 (s + C)] = (20 kN × 150 cm)/[6 × (0.8 cm + 2.5 cm)] = 151.5 kN`],
 ["v",`Hiley's formula is more careful. It counts the loss in the hammer (η_h), in the blow (η_b), and the springing C of pile, cap and soil:`],
 ["b",`Q_u = η_h η_b W H/(s + C/2)`],
 ["d",`Do I trust this in clay?`],
@@ -362,24 +421,33 @@ mistakes:[`People use 80 for the whole pile or 40 at the tip. Look which soil to
 });
 NAGAR.lesson(7,4,[
 ["h",`How steep can a slope of sand be?`],
-["v",`You know this from the ramp in Act 1. A grain on the surface slides when the slope is steeper than the friction angle. So the safety is:`],
-["b",`F = tan φ/tan β = tan 38°/tan 30° = 1.35`],
+["v",`You know this from the ramp in [[1.4#At what slope does something start to slide?|chapter 1.4]]. A grain on the surface slides when the slope is steeper than the friction angle. So the safety is:`],
+["b",`F = tan φ/tan β = tan 38°/tan 30° = 0.781/0.577 = 1.35`],
 ["d",`φ is the friction angle and β is the slope. There's no height in it. So a high heap is as safe as a low one?`],
 ["v",`For dry sand, yes. Try any slope in the first part of [[slips]], first dry and then with water.`],
 ["s",`slips`,`First part: sand at any slope, dry and wet. Second part: a cut in clay of any depth. Third part: a canal that's emptied, quickly or slowly.`],
 ["v",`Now let water flow down inside the slope, just below the surface.`],
-["b",`F = (γ′/γsat) × tan φ/tan β = (8/18) × 1.35 = 0.60`],
+["b",`γ′ = 18 kN/m³ − 10 kN/m³ = 8 kN/m³
+F = (γ′/γsat) × tan φ/tan β = (8 kN/m³)/(18 kN/m³) × 1.35 = 0.60`],
 ["d",`It has lost more than half! Why so much?`],
 ["v",`The water lifts the grains, so they press on each other less and there's less friction. But it adds its own weight, which pulls down the slope. Slopes don't slide because they're wet and slippery. They slide because of the pressure in the water.`],
-["v",`That was water right up to the surface. If only the lower part is wet, count each part with its own weight. GATE 2007: a layer 10 m thick at 30°, the lower 8 m wet, φ = 35°, 16 dry and 20 wet.`],
+["v",`That was water right up to the surface. If only the lower part is wet, count each part with its own weight. GATE 2007: a layer 10 m thick at 30°, the lower 8 m wet, φ = 35°, 16 kN/m³ dry and 20 kN/m³ wet.`],
 ["b",`F = (Σ weight that presses on the grains/Σ whole weight) × tan φ/tan β
-F = [(16 × 2 + 10.19 × 8)/(16 × 2 + 20 × 8)] × tan 35°/tan 30° = (113.5/192) × 1.213 = 0.72`],
+presses on the grains: 16 kN/m³ × 2 m + (20 − 9.81) kN/m³ × 8 m = 113.5 kN/m²
+whole weight: 16 kN/m³ × 2 m + 20 kN/m³ × 8 m = 192 kN/m²
+tan 35°/tan 30° = 1.213
+F = (113.5 kN/m²)/(192 kN/m²) × 1.213 = 0.72`],
 ["v",`The weight that drives counts in full, because the water flows down with it. Only the part that presses is lifted. If the slope lies under still water, nothing flows, and it's as safe as when dry.`],
 ["d",`And if the soil has some cohesion?`],
 ["v",`Then even a slope steeper than φ stands, but only up to a certain thickness:`],
 ["b",`H_c = c/[γ cos²β (tan β − tan φ)]`],
-["b",`c = 10, γ = 18, β = 25°, φ = 20°: H_c = 10/(18 × 0.821 × 0.102) = 6.6 m`],
-["b",`with water flowing: H_c = c/[cos²β (γ_sat tan β − γ′ tan φ)] = 10/(0.821 × 5.62) = 2.2 m`],
+["v",`Take c = 10 kN/m², γ = 18 kN/m³, β = 25° and φ = 20°.`],
+["b",`cos²β = 0.906² = 0.821
+tan β − tan φ = 0.466 − 0.364 = 0.102
+H_c = (10 kN/m²)/(18 kN/m³ × 0.821 × 0.102) = 6.6 m`],
+["b",`with water flowing: H_c = c/[cos²β (γ_sat tan β − γ′ tan φ)]
+the inner bracket is 5.62 kN/m³
+H_c = (10 kN/m²)/(0.821 × 5.62 kN/m³) = 2.2 m`],
 ["d",`So the same hillside carries 6 m of soil in summer, and in the monsoon it lets go of it.`],
 ["t",`<table><caption>What makes a slope slide</caption><thead><tr><th>It gets steeper or loses its foot</th><th>It gets heavier or wetter</th><th>It gets weaker</th></tr></thead><tbody><tr><td>the river eats the foot</td><td>a building or a heap at the top</td><td>a thin soft layer inside</td></tr><tr><td>someone digs at the foot</td><td>rain fills the cracks</td><td>an earthquake shakes it</td></tr><tr><td>erosion</td><td>water let out quickly</td><td>clay swells after a cut</td></tr></tbody></table>`],
 ["h",`How does a slope of clay fail?`],
@@ -392,15 +460,19 @@ F = [(16 × 2 + 10.19 × 8)/(16 × 2 + 20 × 8)] × tan 35°/tan 30° = (113.5/1
 ["t",`<table><caption>Where the curve comes out</caption><thead><tr><th>Kind</th><th>When</th></tr></thead><tbody><tr><td>Through the slope itself (face failure)</td><td>steep, and the soil near the foot is stronger</td></tr><tr><td>Through the foot (toe failure)</td><td>the usual one, slopes above 53°</td></tr><tr><td>Below the foot (base failure)</td><td>flat slopes on soft ground</td></tr></tbody></table>`],
 ["b",`F = cu × La × R/(W × x)`],
 ["v",`La is the length of the curve, R its radius, W the weight of the slice, and x its distance from the centre. For a trial circle with R = 25 m and an arc of 60°. The clay has c = 75 kN/m², and W x was measured on the drawing, 35 000 kN·m:`],
-["b",`La = 25 × 1.047 = 26.2 m
-F = c La R/(W x) = 75 × 26.2 × 25/35 000 = 1.40`],
+["b",`60° = 1.047 radians
+La = R × angle = 25 m × 1.047 = 26.2 m`],
+["b",`F = c La R/(W x) = (75 kN/m² × 26.2 m × 25 m)/(35 000 kN·m) = 1.40, for each metre of the bank`],
 ["d",`A trial circle? How do I know that it's the right one?`],
 ["v",`You don't. The soil chooses the weakest circle. So you try many centres and many radii and keep the smallest F. By hand this took days. A computer does thousands in a second.`],
 ["h",`What if the clay has friction too?`],
 ["v",`Then the strength is different along the curve, because deeper parts are pressed more. So cut the slice into narrow upright strips, as in [[slices74]]. Calculate each strip like a block on a slope, and add them. This is called the method of slices.`],
 ["g",FIG.slices74,`The slice cut into strips, and one strip with its weight W split into N across the curve and T along it.`],
 ["b",`F = (c L_a + tan φ × ΣN)/ΣT, with N = W cos α and T = W sin α for each strip`],
-["b",`c = 20, L_a = 20 m, φ = 15°, ΣN = 1800, ΣT = 600 kN: F = (400 + 482)/600 = 1.47`],
+["v",`An example with c = 20 kN/m², L_a = 20 m, φ = 15°. The strips together give ΣN = 1800 kN and ΣT = 600 kN on each metre of the bank.`],
+["b",`cohesion: c L_a = 20 kN/m² × 20 m = 400 kN on each metre
+friction: tan 15° × 1800 kN = 0.268 × 1800 kN = 482 kN
+F = (400 kN + 482 kN)/(600 kN) = 1.47`],
 ["v",`6 to 12 strips are enough. α is the slope of the curve under the strip. Near the foot it's negative, so those strips help.`],
 ["d",`I've seen two names for it, Fellenius and Bishop.`],
 ["v",`Fellenius ignored the forces between the strips. It's simple and gives a value that's a little too low. Alan Bishop included a part of them and came closer.`],
@@ -408,14 +480,16 @@ F = c La R/(W x) = 75 × 26.2 × 25/35 000 = 1.40`],
 ["h",`Is there a quick way?`],
 ["v",`For a simple slope of clay, Donald Taylor made a chart. It gives one number, Sn, for each steepness.`],
 ["v",`For example c = 30 kN/m², γ = 18 kN/m³, H = 8 m, and the table gives S_n = 0.18:`],
-["b",`F = c/(Sn γ H) = 30/(0.18 × 18 × 8) = 1.16`],
+["b",`F = c/(Sn γ H) = (30 kN/m²)/(0.18 × 18 kN/m³ × 8 m) = 1.16`],
 ["d",`Here the height does matter! In the second part of [[slips]] I cut deeper and deeper, and suddenly it fell. If I cut twice as deep, the safety is halved.`],
 ["v",`Yes. That's the difference between clay and sand. Clay has cohesion, and it doesn't grow with depth, but the weight does.`],
-["v",`Taylor's number uses the weight that really acts. GATE 2003 shows it: a canal 10 m deep with sides at 45°, c = 12, φ = 15°, G = 2.65, e = 1. So γ′ = 8.09 and γ_sat = 17.9.`],
-["b",`canal full, φ = 15°, S_n = 0.08: F = c/(S_n γ′ H) = 12/(0.08 × 8.09 × 10) = 1.85`],
+["v",`Taylor's number uses the weight that really acts. GATE 2003 shows it: a canal 10 m deep with sides at 45°, c = 12 kN/m², φ = 15°, G = 2.65, e = 1. So γ′ = 8.09 kN/m³ and γ_sat = 17.9 kN/m³.`],
+["b",`canal full, φ = 15°, so S_n = 0.08: F = c/(S_n γ′ H) = (12 kN/m²)/(0.08 × 8.09 kN/m³ × 10 m) = 1.85`],
 ["v",`When the water is let out quickly, the soil has its full weight, but the water inside takes away a part of the friction. So look up a smaller angle:`],
-["b",`φ_w = φ × γ′/γ_sat = 15 × 8.09/17.9 = 6.8°, and there S_n = 0.126`],
-["b",`F = c/(S_n γ_sat H) = 12/(0.126 × 17.9 × 10) = 0.53`],
+["v",`If the water is let out quickly, the clay stays full of water. Its whole weight pulls, but only a part presses on the grains. So the friction angle is reduced in the same measure:`],
+["b",`φ_w = φ × γ′/γ_sat = 15° × (8.09 kN/m³)/(17.9 kN/m³) = 6.8°
+for 6.8° the chart gives S_n = 0.126`],
+["b",`F = c/(S_n γ_sat H) = (12 kN/m²)/(0.126 × 17.9 kN/m³ × 10 m) = 0.53`],
 ["d",`From 1.85 to 0.53, only by letting out the water. That's our canal!`],
 ["v",`F here stands on the cohesion alone. If you want the same safety on c and on tan φ, guess F, divide tan φ by it, look up S_n, calculate F from c, and repeat until both agree.`],
 ["v",`For pure clay (φ = 0) and slopes flatter than 53°, the chart also asks how deep the hard layer lies. For sand it can't be used, because c is 0.`],
@@ -423,10 +497,11 @@ F = c La R/(W x) = 75 × 26.2 × 25/35 000 = 1.40`],
 ["d",`The canal bank was safe when it was full. So one calculation isn't enough.`],
 ["v",`You need three. The first is right after it's built, when the pressed clay has not yet let its water out. The second is when it's full and water seeps through for years. Then the dry side is in danger. The third is when it's emptied quickly. Then the wet side is in danger, as in [[drawdown]]: the water that pressed against the bank is gone, but the water inside is still there and has to flow out.`],
 ["g",FIG.drawdown,`Before and after the canal is emptied.`],
-["v",`Look at how different the first days and the long run can be. GATE 2017: a cut for a road, the shear stress at a point is 50. The clay's undrained strength is 80. In the long run it has c′ = 20 and φ′ = 18°, and σ′ there is 76.8.`],
-["b",`F = strength/shear stress
-right after digging: F = c_u/τ = 80/50 = 1.6
-years later: F = (c′ + σ′ tan φ′)/τ = (20 + 76.8 × 0.325)/50 = 0.90`],
+["v",`Look at how different the first days and the long run can be. GATE 2017: a cut for a road, the shear stress at a point is 50 kN/m². The clay's undrained strength is 80 kN/m². In the long run it has c′ = 20 kN/m² and φ′ = 18°, and σ′ there is 76.8 kN/m².`],
+["b",`F = strength/shear stress`],
+["b",`right after digging: F = c_u/τ = (80 kN/m²)/(50 kN/m²) = 1.6`],
+["b",`years later: strength = c′ + σ′ tan φ′ = 20 kN/m² + 76.8 kN/m² × 0.325 = 45 kN/m²
+F = (45 kN/m²)/(50 kN/m²) = 0.90, so it slides`],
 ["v",`So a cut in clay can stand for years and then fall. For a cutting, always check the long run.`],
 ["d",`For this canal, the simplest cure would be to empty it slowly. Over two weeks, not in one day. The third part of [[slips]] shows the difference.`],
 ["v",`It costs nothing. Then make the slope flatter, roll the soil in layers, and put a drain inside. And plant grass. Its roots hold the surface, and it uses up some of the water.`],
@@ -463,45 +538,48 @@ NAGAR.lesson(7,5,[
 ["d",`Why is it zero at the edge on sand?`],
 ["v",`Sand at the edge has nothing beside it to hold it, so it moves away. Clay sticks together, and the stiff footing cuts into it at the edge. If the plate is soft, the pressure is even, and then it's the ground that bends: on clay it sinks most in the middle, on sand most at the edges.`],
 ["h",`Does the kitchen fit?`],
-["v",`It's light and stands on sand. In chapter 7.2 we calculated 30 mm for the footings of the inner columns. The ones at the corners carry less and sink by 22 mm. That's a difference of 8 mm between columns that are 5 m apart.`],
+["v",`It's light and stands on sand. In [[7.2#Is the ground safe if it doesn't give way?|chapter 7.2]] we calculated 30 mm for the footings of the inner columns. The ones at the corners carry less and sink by 22 mm. That's a difference of 8 mm between columns that are 5 m apart.`],
 ["b",`sinking: 30 mm, allowed 60 mm
-slope between the columns: 8/5000 = 1/625, allowed 1/500`],
+slope between the columns = (8 mm)/(5000 mm) = 1/625, allowed 1/500`],
 ["d",`Both are fine. So simple footings are enough, the cheapest solution.`],
 ["v",`Yes. Don't build more than you need. A pile under this kitchen would be a waste.`],
 ["t",`<table><caption>Kinds of shallow foundation</caption><thead><tr><th>Kind</th><th>When</th></tr></thead><tbody><tr><td>Strip</td><td>under a wall</td></tr><tr><td>Single footing</td><td>one column</td></tr><tr><td>Combined, rectangle</td><td>two columns close together or at the boundary, equal loads or room to extend</td></tr><tr><td>Combined, trapezium</td><td>two columns, the heavier one at the boundary</td></tr><tr><td>Strap</td><td>two footings joined by a stiff beam that doesn't press on the soil. For columns far apart</td></tr><tr><td>Raft</td><td>soft ground, heavy loads, columns close together</td></tr></tbody></table>`],
 ["v",`If the depth isn't more than the width, we call it shallow. Up to 15 widths it's moderately deep, beyond that deep.`],
 ["h",`And the hall on the old pond?`],
-["v",`For the school next to it, we found 190 mm.`],
+["v",`For the school next to it, we found 190 mm in [[3.7#How far will it sink?|chapter 3.7]].`],
 ["d",`That's much too much for footings, and even for a raft. So piles?`],
 ["v",`Piles that go through the clay to something firm are one way. You know another one.`],
 ["d",`Put a heap of earth there first, with drains in the clay, and wait until it has settled. Then build on a raft. It takes a few months, but it's cheaper.`],
 ["v",`Both are right. Which one you choose depends on whether the town has more money or more time.`],
 ["v",`There's a third way. Dig a basement. The soil you take away weighed something, and the clay below was used to it. So the clay only feels the difference:`],
 ["b",`q_n = P/A − γ D_f`],
-["v",`If it's zero, the building floats like a boat. That's a fully compensated raft. From class: a raft of 14 m × 21 m with 140 kN/m² on very soft clay, c_u = 7.5, γ = 19, F = 3. How deep must the basement be?`],
+["v",`If it's zero, the building floats like a boat. That's a fully compensated raft. From class: a raft of 14 m × 21 m with 140 kN/m² on very soft clay, c_u = 7.5 kN/m², γ = 19 kN/m³, F = 3. How deep must the basement be?`],
 ["b",`N_c = 5 × (1 + 0.2 × 14/21) × (1 + 0.2 D_f/14) = 5.67 (1 + D_f/70)`],
-["b",`net pressure = q − γ D_f = c_u N_c/F
-140 − 19 D_f = 7.5 × 5.67 × (1 + D_f/70)/3, so D_f = 6.55 m`],
+["b",`net pressure = what the clay may take: q − γ D_f = c_u N_c/F
+in kN/m², with D_f in metres: 140 − 19 D_f = 7.5 × 5.67 × (1 + D_f/70)/3 = 14.2 + 0.20 D_f
+140 − 14.2 = 19.2 D_f, so D_f = 125.8/19.2 = 6.55 m`],
 ["h",`And the tower?`],
 ["v",`It has a raft of 12 m. For such a tower the difference across it may be about 1/400.`],
-["b",`allowed difference = width/400 = 12 000/400 = 30 mm`],
+["b",`allowed difference = width/400 = (12 000 mm)/400 = 30 mm`],
 ["d",`And the old one has already tilted on this ground. I'd take piles, so that it can't happen again.`],
 ["v",`A tower is high and narrow, and a small tilt moves its load a lot. Yes, here the extra cost is right.`],
 ["h",`What if a column stands at the edge of the plot?`],
 ["d",`The kitchen has a column right at the boundary. I can't put half of its footing on the neighbour's land. If the footing is only on one side, the load is off-centre.`],
 ["v",`Then connect it to the next column, as in [[combined]]. Make one footing for both. Put it so that its middle is exactly below the centre of the two loads. Then the pressure is the same everywhere.`],
 ["g",FIG.combined,`One footing for two columns. Its middle lies under the centre of the two loads.`],
-["b",`the columns carry 800 and 1200 kN, 4 m apart
-centre of the loads: moments about the first column/whole load = 1200 × 4/2000 = 2.4 m from the first column`],
-["b",`length: twice the distance from the edge to that centre = 2 × (0.5 + 2.4) = 5.8 m
-width: whole load/(length × safe pressure) = 2000/(5.8 × 200) = 1.72 m`],
+["b",`the columns carry 800 kN and 1200 kN, 4 m apart
+whole load = 800 kN + 1200 kN = 2000 kN
+centre of the loads = moment about the first column/whole load = (1200 kN × 4 m)/(2000 kN) = 2.4 m from the first column`],
+["v",`The first column stands 0.5 m from the edge, and the ground may take 200 kN/m².`],
+["b",`length = twice the distance from the edge to that centre = 2 × (0.5 m + 2.4 m) = 5.8 m`],
+["b",`width = whole load/(length × safe pressure) = (2000 kN)/(5.8 m × 200 kN/m²) = 1.72 m`],
 ["d",`So a footing of 5.8 m by 1.75 m, starting exactly at the boundary. That's neat.`],
 ["v",`Change its length in the second part of [[unevens]]. Only at 5.8 m is the pressure the same everywhere.`],
-["v",`Now it's a beam upside down. The ground pushes up evenly, and the two columns hold it down. You know how to find its moments from Act 1.`],
-["b",`push of the ground on each metre = 2000/5.8 = 344.8 kN/m
-the shear is zero where the push has balanced the first column: 800/344.8 = 2.32 m from the edge
-M there = 344.8 × 2.32²/2 − 800 × (2.32 − 0.5) = 928 − 1456 = −528 kN·m
-below the second column, 1.3 m stick out: M = 344.8 × 1.3²/2 = 291 kN·m`],
+["v",`Now it's a beam upside down. The ground pushes up evenly, and the two columns hold it down. You know how to find its moments from [[1.5#How do I find them at any point?|chapter 1.5]].`],
+["b",`push of the ground on each metre = (2000 kN)/(5.8 m) = 344.8 kN/m`],
+["b",`the shear is zero where the push has balanced the first column: (800 kN)/(344.8 kN/m) = 2.32 m from the edge`],
+["b",`M there = (344.8 kN/m × (2.32 m)²)/2 − 800 kN × (2.32 m − 0.5 m) = 928 − 1456 = −528 kN·m`],
+["b",`below the second column, 5.8 − 0.5 − 4 = 1.3 m stick out: M = (344.8 kN/m × (1.3 m)²)/2 = 291 kN·m`],
 ["g",FIG.beam75,`Bending moment diagram of the footing for two columns, on the side that's pulled. The ground pushes up, the columns hold it down.`],
 ["d",`You can see it in [[beam75]]. The signs are different. So between the columns the steel lies at the top, and below the second column at the bottom.`],
 ["h",`When do I change from footings to a raft?`],

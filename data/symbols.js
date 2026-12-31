@@ -251,6 +251,7 @@ N = push of the ground on the block, the ladder or the rope, N
 θ = angle of the ladder with the floor; for the rope, the angle it has gone round, in radians
 
 ## 1.5
+! A
 ΔM = change in bending moment
 ΔV = change in shear force
 N = axial force: push or pull along the beam
@@ -2061,6 +2062,8 @@ s = distance round the wall
 A = area
 
 ## 5.9
+σ₁ = largest principal stress, N/mm²
+σ₂ = smallest principal stress, N/mm²
 σ = stress at the edge
 P = the load
 A = area of the section
@@ -2498,6 +2501,9 @@ k = stiffness: moment that turns the end by 1 radian
 Δ = how far one end moves sideways
 
 ## 6.6
+I = second moment of area
+x = distance from the wall, m
+f_BB = how far 1 kN at B lifts B, m
 B | C = names of joints
 EI = flexural rigidity
 L = length of the member
@@ -2562,6 +2568,7 @@ c = cos θ
 s = sin θ
 
 ## 6.7
+! A
 RA = upward push of the support at A, kN
 C = the point of the beam that you're looking at
 M = bending moment at C
@@ -2594,7 +2601,7 @@ ILD = influence line diagram
 M = bending moment under the 100 kN axle
 x = distance of the load from the first axle
 
-## 6.7@M = RA × distance @@ M = 47.9 ×
+## 6.7@M = RA × distance @@ M = 47.9 kN
 M = bending moment under the axle, kN·m
 
 ## 6.7~
@@ -2695,7 +2702,7 @@ f = rhythm of the machine, Hz
 ## 6.9$@The two rhythms of the new school
 ! N
 
-## 6.9@ω = √(k/m) @@ k = 3EI/L³ @@ 32 kg on 12 kN/m @@ x = x_m sin
+## 6.9@ω = √(k/m) @@ k = 3EI/L³ @@ 32 kg on a spring @@ x = x_m sin
 ω = natural frequency: how fast it swings by itself, rad/s
 
 ## 6.9~
@@ -2822,7 +2829,7 @@ N_φ = tan²(45° + φ/2)
 N = blow count (SPT)
 ! SPT
 
-## 7.2@S = q B (1 @@ round raft of 20 m
+## 7.2@S = q B (1 @@ 1 − μ² = 1 − 0.3²
 q = net pressure under the footing, kN/m²
 
 ## 7.2@single footings: q = 0.44
@@ -2836,6 +2843,7 @@ D_f,min = least depth
 q = pressure under the footing
 
 ## 7.3
+σ = vertical stress in the sand beside the pile, kN/m²
 Q_u = ultimate load of the pile, kN
 Q_b = load carried at the tip
 Q_s = load carried by friction along the shaft

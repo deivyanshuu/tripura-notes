@@ -11,8 +11,8 @@ NAGAR.lesson(5,1,[
 ["b",`σ = E ε`],
 ["d",`Every steel? Even the strong ones?`],
 ["v",`Every one. A stronger steel can carry more before it yields, but it stretches just as much under the same load. People often expect a strong steel beam to bend less. It doesn't.`],
-["v",`A copper rod is 305 mm long and carries 276 N/mm². For copper, E is 110 000.`],
-["b",`δ = strain × length = σ L/E = 276 × 305/110 000 = 0.765 mm`],
+["v",`A copper rod is 305 mm long and carries 276 N/mm². For copper, E is 110 000 N/mm².`],
+["b",`δ = strain × length = σ L/E = (276 N/mm² × 305 mm)/(110 000 N/mm²) = 0.765 mm`],
 ["h",`What happens in the test, step by step?`],
 ["g",FIG.tensile,`Stress–strain curve of mild steel (tensile test). The test in the polytechnic. The red line uses the area at the start, and the blue one the real area of the waist.`],
 ["v",`This is the stress–strain curve. The strain ε runs sideways and the stress σ upwards. With the first area you get the engineering stress, with the real one the true stress.`],
@@ -22,23 +22,25 @@ NAGAR.lesson(5,1,[
 ["t",`<table><caption>The points on the curve</caption><thead><tr><th>Point</th><th>What happens there</th></tr></thead><tbody><tr><td>A, limit of the straight line</td><td>up to here stress and strain grow in step</td></tr><tr><td>B, elastic limit</td><td>up to here it goes back completely</td></tr><tr><td>C and D, upper and lower yield point</td><td>it stretches without more load</td></tr><tr><td>E</td><td>it begins to get stronger again</td></tr><tr><td>F, highest stress</td><td>the waist begins, at 12 to 20 % strain</td></tr><tr><td>G</td><td>it breaks</td></tr></tbody></table>`],
 ["v",`If you unload it after yielding, it comes back along a line as steep as the first one. A part of the stretch stays.`],
 ["b",`strain that comes back = stress/E
-at 891 N/mm² and 9 % in all: 891/200 000 = 0.45 %, so 8.55 % stays`],
+at 891 N/mm²: (891 N/mm²)/(200 000 N/mm²) = 0.0045 = 0.45 %
+the bar was stretched by 9 % in all, so 9 % − 0.45 % = 8.55 % stay`],
 ["d",`And if I load it again?`],
 ["v",`Then it's elastic up to the point where you stopped. The yield point has gone up, but there's less stretch left. That's how cold-worked bars are made.`],
 ["h",`How much energy can a bar take?`],
 ["v",`The area under the curve is the energy for each volume. Up to the yield point it's given back, and that's called resilience. The whole area up to the break is the toughness.`],
 ["b",`modulus of resilience = fy²/(2E)
-mild steel: 250²/400 000 = 0.156 N/mm² = 0.156 MJ/m³`],
+mild steel: (250 N/mm²)²/(2 × 200 000 N/mm²) = 0.156 N/mm² = 0.156 MJ/m³
+the unit fits, because N/mm² is the same as N·mm/mm³, energy for each volume`],
 ["b",`energy in a whole bar: U = P² L/(2 A E)
-steel, 80 kN, 1000 mm², 1 m: 80 000² × 1000/(2 × 1000 × 200 000) = 16 000 N·mm = 16 J`],
+steel, 80 kN, 1000 mm², 1 m long: U = ((80 000 N)² × 1000 mm)/(2 × 1000 mm² × 200 000 N/mm²) = 16 000 N·mm = 16 J`],
 ["d",`This bar shows no clear point where it begins to yield. How do I know which number to use in design?`],
 ["v",`Agree on a small permanent stretch, 0.2 %. Draw a line from there, parallel to the first part. Where it meets the curve is the 0.2 % proof stress. For this bar it was 55 kN.`],
-["b",`stress = load/area, and the bar of 10 mm has π × 10²/4 = 78.54 mm²
-proof stress = 55 000/78.54 = 700 N/mm²`],
-["v",`The testing machine showed 70 kN at the most, and 60 kN when the bar broke. By then it had become thinner in one place, only 8 mm, and there it has π × 8²/4 = 50.27 mm².`],
-["b",`highest stress = 70 000/78.54 = 891 N/mm²`],
-["b",`at the break, with the old area: 60 000/78.54 = 764 N/mm²`],
-["b",`at the break, with the real area: 60 000/50.27 = 1194 N/mm²`],
+["b",`the bar of 10 mm has an area of (π/4) × (10 mm)² = 78.54 mm²
+proof stress = load/area = (55 000 N)/(78.54 mm²) = 700 N/mm²`],
+["v",`The testing machine showed 70 kN at the most, and 60 kN when the bar broke. By then it had become thinner in one place, only 8 mm, and there it has an area of (π/4) × 8² = 50.27 mm².`],
+["b",`highest stress = (70 000 N)/(78.54 mm²) = 891 N/mm²`],
+["b",`at the break, with the old area: (60 000 N)/(78.54 mm²) = 764 N/mm²`],
+["b",`at the break, with the real area: (60 000 N)/(50.27 mm²) = 1194 N/mm²`],
 ["d",`So the steel was at its strongest just when it broke. The curve only falls because we keep dividing by an area that isn't there any more.`],
 ["v",`You can run this test yourself in the first part of [[stretch]]. Watch the waist and the two numbers. As soon as the waist forms, the stress with the old area falls, and the real one goes on rising. A real bar is pulled apart in [[W4A_fHOtwBk]].`],
 ["v",`Exactly. Engineers use the old area, because it's simple and on the safe side.`],
@@ -55,14 +57,15 @@ proof stress = 55 000/78.54 = 700 N/mm²`],
 ["b",`E = 2G(1 + μ) = 3K(1 − 2μ)`],
 ["b",`from these two: E = 9 K G/(3K + G)
 μ = (3K − 2G)/(6K + 2G)`],
-["b",`G = 50, K = 80 kN/mm²: E = 36 000/290 = 124 kN/mm²
-μ = 140/580 = 0.24`],
+["b",`with G = 50 kN/mm² and K = 80 kN/mm²: E = (9 × 80 × 50)/(3 × 80 + 50) = 36 000/290 = 124 kN/mm²
+μ = (3 × 80 − 2 × 50)/(6 × 80 + 2 × 50) = 140/580 = 0.24, a pure number`],
 ["t",`<table><caption>Poisson's ratio</caption><thead><tr><th>Material</th><th>μ</th></tr></thead><tbody><tr><td>Cork</td><td>0</td></tr><tr><td>Concrete</td><td>0.15 to 0.2</td></tr><tr><td>Cast iron</td><td>0.2 to 0.3</td></tr><tr><td>Steel</td><td>about 0.3</td></tr><tr><td>Aluminium, copper, brass</td><td>0.33 to 0.34</td></tr><tr><td>Rubber</td><td>nearly 0.5</td></tr></tbody></table>`],
 ["g",FIG.cube51,`A small cube pulled in the x-direction, and the same cube with stresses on all its sides.`],
 ["v",`What if it's pulled in all three directions? Look at the small cube in [[cube51]]. On the left only σ_x pulls, and the cube gets longer in x and thinner in y and z. On the right there are three stresses. Each pull stretches its own direction and thins the two others.`],
 ["b",`ε_x = [σ_x − μ (σ_y + σ_z)]/E, and the same for y and z`],
 ["b",`change of volume/volume = ε_x + ε_y + ε_z = (σ_x + σ_y + σ_z)(1 − 2μ)/E`],
-["b",`40, −60 and 100 N/mm², E = 80 000, μ = 0.2: (40 − 60 + 100) × (1 − 2 × 0.2)/80 000 = 80 × 0.6/80 000 = 0.0006`],
+["b",`with 40, −60 and 100 N/mm², E = 80 000 N/mm² and μ = 0.2: sum = 40 − 60 + 100 = 80 N/mm²
+change of volume/volume = (80 N/mm² × (1 − 2 × 0.2))/(80 000 N/mm²) = 0.0006, a pure number`],
 ["b",`pressure p from all sides: change of volume/volume = p/K`],
 ["v",`Thin sheets have no stress across the sheet. That's plane stress. Long dams and tunnels can't stretch along their length. That's plane strain, and there the stress along the length isn't zero:`],
 ["b",`plane strain: σ_z = μ (σ_x + σ_y)`],
@@ -81,8 +84,8 @@ with h = 0 that's 2P/A again`],
 NAGAR.scene(5,1,{
 talk:[
 ["n",`An old testing machine still stands in the abandoned polytechnic. Deivyanshuu fixes a 10 mm steel bar in its jaws, cut from the same batch as the rod that held the fallen awning. The load climbs to 70 kN. A narrow waist forms in the bar. The load drops to 60 kN, and the bar breaks with a bang.`],
-["d",`Bhagavān, something here doesn't make sense to me. At 70 kN the bar was still holding. It broke at 60. How can it break under a smaller load than the one it had just carried?`],
-["v",`Because the waist was much thinner than the bar you started with. Less steel was carrying the load. If you measure the waist, you'll find that each square millimetre was working harder at 60 kN than at 70.`],
+["d",`Bhagavān, something here doesn't make sense to me. At 70 kN the bar was still holding. It broke at 60 kN. How can it break under a smaller load than the one it had just carried?`],
+["v",`Because the waist was much thinner than the bar you started with. Less steel was carrying the load. If you measure the waist, you'll find that each square millimetre was working harder at 60 kN than at 70 kN.`],
 ["d",`Then the load alone tells me nothing. I have to know how much steel is sharing it.`],
 ["v",`Yes. That is the idea of stress, and this whole act is built on it.`]
 ],
@@ -94,10 +97,10 @@ NAGAR.lesson(5,2,[
 ["h",`How much does a bar grow?`],
 ["b",`free growth = α L ΔT`],
 ["v",`α is the coefficient of expansion. For steel it's 12 × 10⁻⁶ for each degree, which means 12 mm for a kilometre of rail and one degree. This railing is 3 m long, and it got 40 °C hotter than on the winter day when it was welded.`],
-["b",`α = 12 × 10⁻⁶ for steel: α L ΔT = 12 × 10⁻⁶ × 3000 × 40 = 1.44 mm`],
+["b",`growth = α L ΔT = 12 × 10⁻⁶ per °C × 3000 mm × 40 °C = 1.44 mm`],
 ["d",`A millimetre and a half. That hardly seems worth worrying about.`],
-["v",`See what happens when you don't allow it. In [[thermal]] the upper bar is free and the lower one is held. The posts have to press the bar back by 1.44 mm. The strain is 1.44/3000. Multiply by E.`],
-["b",`σ = E α ΔT = 200 000 × 12 × 10⁻⁶ × 40 = 96 N/mm²`],
+["v",`See what happens when you don't allow it. In [[thermal]] the upper bar is free and the lower one is held. The posts have to press the bar back by 1.44 mm. The strain is 1.44 mm divided by 3000 mm. Multiply by E, 200 000 N/mm².`],
+["b",`σ = E α ΔT = 200 000 N/mm² × 12 × 10⁻⁶ per °C × 40 °C = 96 N/mm²`],
 ["g",FIG.thermal,`The same bar, free and held.`],
 ["v",`Change the temperature yourself in the first part of [[hotbar]]. The free bar grows and has no stress. The held one doesn't grow, and its stress rises with every degree.`],
 ["s",`hotbar`,`Heat and bars. First part: free or held. Second part: a rail with a gap of 8 mm. Third part: a steel and a brass tube under 1000 kN.`],
@@ -106,15 +109,19 @@ NAGAR.lesson(5,2,[
 ["h",`How large must a gap be?`],
 ["d",`Railway lines had gaps between the rails. How did they know how wide to make them?`],
 ["v",`If the gap is as large as the growth, there's no stress. If it's smaller, only the rest turns into stress. In the second part of [[hotbar]] you can see the moment when the gap closes.`],
-["v",`Take a question from class. A rail of 32 m gets 56 °C hotter and has a gap of 8 mm. The question gives α = 11 × 10⁻⁶ and E = 205 000 for its steel.`],
-["b",`growth = α ΔT L = 11 × 10⁻⁶ × 56 × 32 000 = 19.7 mm`],
-["b",`only the part that finds no room is pressed: σ = E × (growth − gap)/L = 205 000 × (19.7 − 8)/32 000 = 75 N/mm²`],
+["v",`Take a question from class. A rail of 32 m gets 56 °C hotter and has a gap of 8 mm. The question gives α = 11 × 10⁻⁶ per °C and E = 205 000 N/mm² for its steel.`],
+["b",`growth = α ΔT L = 11 × 10⁻⁶ per °C × 56 °C × 32 000 mm = 19.7 mm`],
+["b",`the part that finds no room = growth − gap = 19.7 mm − 8 mm = 11.7 mm
+σ = E × (growth − gap)/L = 205 000 N/mm² × (11.7 mm)/(32 000 mm) = 75 N/mm²`],
 ["v",`If the bar has pieces of different thickness or metal, the force is the same in all of them. Only the stresses differ.`],
 ["b",`ΔT Σ(α L) − P Σ[L/(A E)] = gap`],
-["b",`500 mm of 400 mm² and 800 mm of 600 mm², steel, 15 °C, no gap: growth 12 × 10⁻⁶ × 1300 × 15 = 0.234 mm
-Σ(L/A) = 500/400 + 800/600 = 2.583
-0.234 = P × 2.583/200 000 → P = 18.1 kN
-σ = P/A: 18 100/400 = 45 and 18 100/600 = 30 N/mm²`],
+["v",`An example: 500 mm of a bar have 400 mm², and the next 800 mm have 600 mm². It's steel, held at both ends without a gap, and gets 15 °C hotter.`],
+["b",`growth = 12 × 10⁻⁶ per °C × 1300 mm × 15 °C = 0.234 mm`],
+["b",`Σ(L/A) = (500 mm)/(400 mm²) + (800 mm)/(600 mm²) = 2.583 per mm`],
+["b",`P = growth × E/Σ(L/A) = (0.234 mm × 200 000 N/mm²)/(2.583 per mm) = 18 100 N = 18.1 kN`],
+["b",`σ = P/A
+thin part: (18 100 N)/(400 mm²) = 45 N/mm²
+thick part: (18 100 N)/(600 mm²) = 30 N/mm²`],
 ["v",`When it gets colder, everything turns round, and the bar is pulled.`],
 ["d",`But the new lines have no gaps. They're welded for kilometres. Why don't they buckle?`],
 ["v",`They're stretched or heated when they're fixed, so that they're free of stress at a fairly high temperature. Then in summer they're pressed only a little. And heavy sleepers and stones hold them in line. When that fails, they do buckle. [[a5-rail-buckle]] shows such rails, and [[GxtX6y34BPM]] shows how it looks along a whole line.`],
@@ -125,13 +132,13 @@ NAGAR.lesson(5,2,[
 ["v",`You have two unknown forces, and balance gives you only one equation. The second comes from looking at how they move. They're between the same two plates, so they get shorter by the same amount.`],
 ["b",`P₁/(A₁E₁) = P₂/(A₂E₂) for equal lengths`],
 ["v",`So each one takes load in proportion to A × E. Take a steel tube of 170 mm outside and 150 mm inside. It stands in a brass tube of 190 and 170 mm, and 1000 kN press on both. Brass has E = 100 000 N/mm².`],
-["b",`steel: A = π (170² − 150²)/4 = 5027 mm²
-A E = 5027 × 200 000 = 1.005 × 10⁹ N
-brass: A = π (190² − 170²)/4 = 5655 mm²
-A E = 5655 × 100 000 = 0.565 × 10⁹ N`],
+["b",`steel: A = (π/4) × ((170 mm)² − (150 mm)²) = 5027 mm²
+A E = 5027 mm² × 200 000 N/mm² = 1.005 × 10⁹ N`],
+["b",`brass: A = (π/4) × ((190 mm)² − (170 mm)²) = 5655 mm²
+A E = 5655 mm² × 100 000 N/mm² = 0.565 × 10⁹ N`],
 ["b",`share of a part = its A E/sum of all A E
-steel: 1000 × 1.005/(1.005 + 0.565) = 640 kN
-brass: 1000 − 640 = 360 kN`],
+steel: 1.005/(1.005 + 0.565) = 0.64, so 0.64 × 1000 kN = 640 kN
+brass: 1000 kN − 640 kN = 360 kN`],
 ["b",`for any number of parts: P_i = P A_i E_i/Σ(A E)
 σ_i = P E_i/Σ(A E)
 δ = P L/Σ(A E)`],
@@ -143,23 +150,31 @@ brass: 1000 − 640 = 360 kN`],
 ["g",FIG.twobars52,`Two metals joined at the ends. The dashed lines show how long each would be alone.`],
 ["b",`P = (α₁ − α₂) ΔT/[1/(A₁E₁) + 1/(A₂E₂)]`],
 ["b",`from class: brass rod 25 mm in a steel tube 50/25 mm, 1.5 m, 70 °C hotter, α = 18.7 and 11.6 × 10⁻⁶, E = 100 and 200 kN/mm²`],
-["b",`areas: brass π × 25²/4 = 491 mm², steel π (50² − 25²)/4 = 1473 mm²
-P = (18.7 − 11.6) × 10⁻⁶ × 70/[1/(491 × 100 000) + 1/(1473 × 200 000)] = 20 900 N
-brass 20 900/491 = 42.6 pressed, steel 20 900/1473 = 14.2 N/mm² pulled
-both grow by α₂ ΔT L + stress of the steel × L/E = 1.218 + 0.107 = 1.32 mm`],
+["b",`areas: brass (π/4) × (25 mm)² = 491 mm²
+steel (π/4) × ((50 mm)² − (25 mm)²) = 1473 mm²`],
+["b",`difference of the strains if both were free: (18.7 − 11.6) × 10⁻⁶ per °C × 70 °C = 0.000497`],
+["b",`1/(A₁E₁) = 1/(491 mm² × 100 000 N/mm²) = 20.4 × 10⁻⁹ per N
+1/(A₂E₂) = 1/(1473 mm² × 200 000 N/mm²) = 3.4 × 10⁻⁹ per N`],
+["b",`P = 0.000497/((20.4 + 3.4) × 10⁻⁹ per N) = 20 900 N`],
+["b",`brass: (20 900 N)/(491 mm²) = 42.6 N/mm², pressed
+steel: (20 900 N)/(1473 mm²) = 14.2 N/mm², pulled`],
+["b",`the steel grows by the heat: 11.6 × 10⁻⁶ per °C × 70 °C × 1500 mm = 1.218 mm
+and by the pull: (14.2 N/mm² × 1500 mm)/(200 000 N/mm²) = 0.107 mm
+together 1.218 + 0.107 = 1.32 mm, and the brass the same`],
 ["h",`What if the bar isn't equally thick?`],
 ["v",`If it changes in steps, find the stretch of each piece and add them. If it narrows evenly from one diameter to another:`],
 ["b",`δ = 4 P L/(π E d₁ d₂)`],
 ["b",`flat bar, thickness t, width from b₁ to b₂: δ = P L ln(b₂/b₁)/[E t (b₂ − b₁)]
-steel, 60 kN, 600 mm long, 10 mm thick, 60 to 40 mm: 60 000 × 600 × ln 1.5/(200 000 × 10 × 20) = 0.365 mm`],
+steel, 60 kN, 600 mm long, 10 mm thick, from 60 mm to 40 mm wide: ln(60/40) = ln 1.5 = 0.405
+δ = (60 000 N × 600 mm × 0.405)/(200 000 N/mm² × 10 mm × 20 mm) = 0.365 mm`],
 ["v",`If you take the average diameter instead, the answer comes out too small. If one end is twice as thick as the other, by a ninth.`],
 ["b",`error = [(d₂ − d₁)/(d₂ + d₁)]²`],
 ["v",`If there are loads along the bar, as in [[steps52]], cut it in every piece and see what it carries. Then add the stretches, with their signs.`],
 ["g",FIG.steps52,`A bar in three pieces. Below it the force in each piece, which you find by cutting it there.`],
 ["b",`δ = Σ P L/(A E), with E = 200 000 N/mm²
-90 kN on 900 mm², 300 mm long: 90 000 × 300/(900 × 200 000) = 0.15 mm
-20 kN on 500 mm², 150 mm long: 20 000 × 150/(500 × 200 000) = 0.03 mm
-−30 kN on 600 mm², 200 mm long: −30 000 × 200/(600 × 200 000) = −0.05 mm
+90 kN on 900 mm², 300 mm long: (90 000 N × 300 mm)/(900 mm² × 200 000 N/mm²) = 0.15 mm
+20 kN on 500 mm², 150 mm long: (20 000 N × 150 mm)/(500 mm² × 200 000 N/mm²) = 0.03 mm
+−30 kN on 600 mm², 200 mm long: (−30 000 N × 200 mm)/(600 mm² × 200 000 N/mm²) = −0.05 mm
 together: 0.15 + 0.03 − 0.05 = 0.13 mm`],
 ["h",`And if both ends are held?`],
 ["v",`Then the whole length can't change. That's your second equation. For a load P at a from one end and b from the other:`],
@@ -168,12 +183,16 @@ R_B = P a/L, for the same A and E all along`],
 ["v",`If there's a small gap at one end, the bar first closes the gap. So the sum isn't zero, but the gap.`],
 ["b",`from class: 1.8 m of 800 mm², 1.2 m of 400 mm², 150 kN where they meet, gap 2 mm:`],
 ["b",`stretch of the first part + stretch of the second = gap, E = 200 000 N/mm²
-R × 1800/(800 E) + (R − 150 000) × 1200/(400 E) = 2 → R = 161.9 kN, and 161.9 − 150 = 11.9 at the other end`],
+in N and mm: R × 1800/(800 E) + (R − 150 000) × 1200/(400 E) = 2
+multiply by E: 2.25 R + 3 (R − 150 000) = 400 000
+5.25 R = 850 000, so R = 161 900 N = 161.9 kN
+at the other end: 161.9 kN − 150 kN = 11.9 kN`],
 ["d",`And a long rope hanging from the top of a well? It carries only itself.`],
 ["v",`Then the top carries everything and the bottom nothing. On average it's half. So it stretches half as much as it would if its whole weight hung at its end.`],
 ["b",`own weight: δ = γ L²/(2E) = W L/(2 A E)
 a cone hanging from its wide end: γ L²/(6E)`],
-["b",`copper wire, 30 m, 89.2 kN/m³ = 89.2 × 10⁻⁶ N/mm³, E = 90 000 N/mm²: 89.2 × 10⁻⁶ × 30 000²/(2 × 90 000) = 0.45 mm`],
+["b",`copper wire, 30 m long, γ = 89.2 kN/m³ = 89.2 × 10⁻⁶ N/mm³, E = 90 000 N/mm²
+δ = (89.2 × 10⁻⁶ N/mm³ × (30 000 mm)²)/(2 × 90 000 N/mm²) = 0.45 mm`],
 ["v",`The thickness isn't in it. A thick rope and a thin one stretch by the same amount.`]
 ]);
 NAGAR.scene(5,2,{
@@ -201,10 +220,11 @@ dM/dx = V`],
 ["v",`You can also go backwards. If you only have the moment diagram, its slope is V, and the slope of V is the load. A jump in V is a load at a point, and a jump in M is a turning load.`],
 ["h",`Where does a balcony suffer most?`],
 ["v",`Here's a beam of 6 m on two supports that are 3 m apart. It sticks out 2 m on the left and 1 m on the right, and carries 100 kN on every metre.`],
-["b",`moments about B: RC × 3 = 600 × 1 → RC = 200 kN
-RB = 400 kN`],
-["b",`MB = −100 × 2²/2 = −200 kN·m
-MC = −100 × 1²/2 = −50 kN·m`],
+["b",`whole load = 100 kN/m × 6 m = 600 kN, and its middle lies 1 m to the right of B`],
+["b",`moments about B: RC × 3 m = 600 kN × 1 m, so RC = 200 kN
+RB = 600 kN − 200 kN = 400 kN`],
+["b",`at B, 2 m stick out: MB = −(100 kN/m × (2 m)²)/2 = −200 kN·m
+at C, 1 m sticks out: MC = −(100 kN/m × (1 m)²)/2 = −50 kN·m`],
 ["g",FIG.overhang,`Bending moment diagram of an overhanging beam. The moment never becomes positive. The whole beam is bent the balcony way.`],
 ["v",`Now look at [[overhang]]. In these notes the moment is always drawn on the side that's pulled. Over the supports the top is pulled, so the curve lies above the line.`],
 ["v",`You can walk along this beam in the first part of [[walkbeam]]. Watch the shear jump at each support and the moment turn there.`],
@@ -225,18 +245,21 @@ the middle is zero if b = 2a`],
 ["d",`So for a bench 2 m long, the legs should be 41 cm from each end. That's about where carpenters put them!`],
 ["h",`What if the load isn't even?`],
 ["v",`A ridge beam of 6 m carries a sloping roof. The load is zero at A and grows to 30 kN/m at B. The whole load is a triangle of 90 kN, and it acts at two thirds of the way.`],
-["b",`RA = 90/3 = 30 kN, a third at the thin end
-RB = 90 × 2/3 = 60 kN`],
+["b",`whole load = ½ × 30 kN/m × 6 m = 90 kN
+RA = (90 kN)/3 = 30 kN, a third at the thin end
+RB = 90 kN × 2/3 = 60 kN`],
 ["g",FIG.tri53,`Shear force and bending moment diagram of the ridge beam. The peak lies where the shear is zero.`],
 ["v",`At the distance x the load has grown to w x/L. So the load to the left of x is a small triangle, w x²/(2L). The shear is zero where this has used up R_A:`],
-["b",`w x²/(2L) = w L/6, so x = L/√3 = 6/√3 = 3.464 m
-M = R_A x − (small triangle) × x/3 = 30 × 3.464 − 30 × 3.464²/(2 × 6) × 3.464/3 = 103.9 − 34.6 = 69.28 kN·m
+["b",`w x²/(2L) = w L/6, so x = L/√3 = (6 m)/√3 = 3.464 m`],
+["b",`small triangle = w x²/(2L) = (30 kN/m × (3.464 m)²)/(2 × 6 m) = 30 kN, just as much as R_A`],
+["b",`M = R_A x − (small triangle) × x/3
+= 30 kN × 3.464 m − 30 kN × (3.464 m)/3 = 103.9 − 34.6 = 69.28 kN·m
 in short: M = w L²/(9√3)`],
 ["d",`The load is all on the right side, but the largest moment is only 46 cm from the middle.`],
 ["v",`Yes. Moments are much less one-sided than loads. If you have to guess, guess near the middle.`],
 ["h",`What does a twist do to a beam?`],
 ["d",`A machine sits on a beam and only turns it, without pressing down. What do the diagrams look like then?`],
-["v",`The two supports have to form a couple against it, one up and one down. For 30 kN·m on a 6 m beam, each is 30/6 = 5 kN. So the shear is 5 kN everywhere. The moment jumps by 30 at the place where the machine stands.`],
+["v",`The two supports have to form a couple against it, one up and one down. For 30 kN·m on a 6 m beam, each is 30 kN·m divided by 6 m, which is 5 kN. So the shear is 5 kN everywhere. The moment jumps by 30 kN·m at the place where the machine stands.`],
 ["d",`What is the point called where the moment changes from plus to minus?`],
 ["v",`The point of contraflexure. There the beam has no bending at all. It's a good place for a joint. And in concrete, it tells you where the steel may go from the bottom to the top.`]
 ]);
@@ -246,7 +269,7 @@ talk:[
 ["d",`Bhagavān, both of them carry their load from above, spread over their whole length. Why has one cracked below and the other above?`],
 ["v",`Because they're held differently. The lintel rests on a wall at each end, so it sags. The balcony is held at one end only, so it droops over the wall.`],
 ["d",`So if a builder just copies the steel from a lintel into a balcony...`],
-["v",`Then the steel is on the wrong side, and that's what they did here. We cut beams open in Act 1. Now we'll learn to see quickly, for any beam, where it's pulled and how much.`]
+["v",`Then the steel is on the wrong side, and that's what they did here. We cut beams open in [[1.5#What is inside a beam?|chapter 1.5]]. Now we'll learn to see quickly, for any beam, where it's pulled and how much.`]
 ],
 feeling:`<p>Going along a beam, the shear changes by the load and the moment changes by the area under the shear diagram. The largest moment is where the shear is zero, or over a support. Beams on two supports sag and are pulled at the bottom. Balconies hog and are pulled at the top, so their steel belongs there.</p>`,
 voice:{who:`The lintel speaks`,text:`<p>I rest on walls at left and right,<br>the bricks come down, my middle gives.<br>Below I'm pulled, above I'm tight,<br>and by that rule each lintel lives.</p><p>My cousin on the other wall<br>hangs out in air, held by one hand.<br>For her the top is pulled, not all<br>alike. I hope you understand.</p>`},
@@ -262,13 +285,13 @@ NAGAR.lesson(5,4,[
 ["s",`fibres`,`First part: our timber beam under a growing load. Second part: the same plank lying flat and standing up.`],
 ["v",`If you add up all these small pulls and pushes, each with its distance, they must be equal to the bending moment. That gives the bending formula:`],
 ["b",`σ/y = M/I = E/R`],
-["v",`y is the distance from the neutral axis, I is the moment of inertia from Act 1, and R is the radius of the curve that the beam bends into.`],
+["v",`y is the distance from the neutral axis, I is the moment of inertia from [[1.8#How do I measure the way a shape resists bending?|chapter 1.8]], and R is the radius of the curve that the beam bends into.`],
 ["h",`How do I use it?`],
 ["v",`A timber beam is 300 mm wide and 400 mm deep. It spans 6 m and carries 8 kN on every metre. What's the stress 100 mm above the neutral axis?`],
-["b",`M = w L²/8 = 8 × 6²/8 = 36 kN·m
-I = b d³/12 = 300 × 400³/12 = 1.6 × 10⁹ mm⁴`],
-["b",`σ = M y/I = 36 × 10⁶ × 100/(1.6 × 10⁹) = 2.25 N/mm²`],
-["d",`And at the bottom it's twice as far, so 4.5. Most of the time I only need that largest value, don't I?`],
+["b",`M = w L²/8 = (8 kN/m × (6 m)²)/8 = 36 kN·m = 36 × 10⁶ N·mm
+I = b d³/12 = (300 mm × (400 mm)³)/12 = 1.6 × 10⁹ mm⁴`],
+["b",`σ = M y/I = (36 × 10⁶ N·mm × 100 mm)/(1.6 × 10⁹ mm⁴) = 2.25 N/mm²`],
+["d",`And at the bottom it's twice as far, so 4.5 N/mm². Most of the time I only need that largest value, don't I?`],
 ["v",`Right. So we put I and the largest y together in one number, the section modulus Z.`],
 ["b",`σmax = M/Z
 Z = b d²/6 for a rectangle`],
@@ -277,9 +300,12 @@ triangle: b d²/24
 I or box: (B D³ − b d³)/(6 D)`],
 ["v",`The greatest moment that a section may carry is the allowed stress times Z. That's its moment of resistance.`],
 ["v",`And how hard is a part of the section pressed? Take the average stress on that part times its area.`],
-["b",`200 × 400 mm, 80 kN·m: Z = 200 × 400²/6 = 5.33 × 10⁶ mm³
-at the top 80 × 10⁶/(5.33 × 10⁶) = 15 N/mm², halfway to the axis 7.5
-force = average stress × area: (15 + 7.5)/2 × 200 × 100 = 225 kN on the top quarter`],
+["b",`beam of 200 × 400 mm with 80 kN·m: Z = (200 mm × (400 mm)²)/6 = 5.33 × 10⁶ mm³
+at the top: σ = M/Z = (80 × 10⁶ N·mm)/(5.33 × 10⁶ mm³) = 15 N/mm²
+halfway to the axis: 7.5 N/mm²`],
+["b",`the top quarter is 200 mm wide and 100 mm high
+average stress = (15 + 7.5)/2 = 11.25 N/mm²
+force = 11.25 N/mm² × 200 mm × 100 mm = 225 000 N = 225 kN`],
 ["h",`Wider or deeper?`],
 ["d",`In Z, the width counts once and the depth counts twice. So if I double the width, the stress is halved. If I double the depth, it becomes a quarter.`],
 ["v",`And the beam bends only an eighth as much, because I grows with d³. But then the beam also has twice as much material. Compare two beams with the same material in [[widerdeeper]].`],
@@ -298,28 +324,37 @@ d = √(2/3) D = 0.816 D`],
 ["v",`No. Where the moment is small, it can be thinner. Then every place is stressed equally.`],
 ["b",`allowed stress f = 6M/(b d²) → d = √[6M/(b f)] at every place`],
 ["t",`<table><caption>The depth, if the width stays the same</caption><thead><tr><th>Beam</th><th>Depth grows with</th></tr></thead><tbody><tr><td>Load at the tip of a cantilever</td><td>√x from the tip</td></tr><tr><td>Load on every metre of a cantilever</td><td>x</td></tr><tr><td>Load in the middle, two supports</td><td>√x from the support</td></tr></tbody></table>`],
-["b",`8 m span, 200 kN in the middle, 300 mm wide, 25 N/mm²: at 2 m M = 200 kN·m → d = √[6 × 200 × 10⁶/(300 × 25)] = 400 mm`],
+["b",`8 m span, 200 kN in the middle, so each support carries 100 kN
+at 2 m: M = 100 kN × 2 m = 200 kN·m
+300 mm wide, allowed 25 N/mm²: d = √[(6 × 200 × 10⁶ N·mm)/(300 mm × 25 N/mm²)] = 400 mm`],
 ["h",`How round does it bend?`],
 ["b",`R = E I/M
-steel, 40 kN·m, I = 10⁸ mm⁴: 200 000 × 10⁸/(40 × 10⁶) = 500 000 mm = 500 m
-steel ruler 0.625 mm thick bent to R = 239 mm: σ = E y/R = 200 000 × 0.3125/239 = 262 N/mm²`],
+steel, 40 kN·m, I = 10⁸ mm⁴: R = (200 000 N/mm² × 10⁸ mm⁴)/(40 × 10⁶ N·mm) = 500 000 mm = 500 m`],
+["b",`steel ruler, 0.625 mm thick, bent to R = 239 mm: y = half of the thickness = 0.3125 mm
+σ = E y/R = (200 000 N/mm² × 0.3125 mm)/(239 mm) = 262 N/mm²`],
 ["d",`Then who decides how deep a beam can be?`],
 ["v",`The architect, usually, who wants more headroom. You'll have that argument many times.`],
 ["h",`How much can a beam carry?`],
 ["v",`A beam 200 mm wide and 300 mm deep may be stressed up to 4 N/mm². It's 4 m long.`],
-["b",`Z = b d²/6 = 200 × 300²/6 = 3 × 10⁶ mm³ → M = σ Z = 4 × 3 × 10⁶ = 12 kN·m`],
-["b",`on two supports M = w L²/8, so w = 8 M/L² = 8 × 12/4² = 6 kN/m
-as a cantilever M = w L²/2, so w = 2 M/L² = 2 × 12/4² = 1.5 kN/m`],
+["b",`Z = b d²/6 = (200 mm × (300 mm)²)/6 = 3 × 10⁶ mm³
+M = σ Z = 4 N/mm² × 3 × 10⁶ mm³ = 12 × 10⁶ N·mm = 12 kN·m`],
+["b",`on two supports M = w L²/8, so w = 8 M/L² = (8 × 12 kN·m)/(4 m)² = 6 kN/m
+as a cantilever M = w L²/2, so w = 2 M/L² = (2 × 12 kN·m)/(4 m)² = 1.5 kN/m`],
 ["v",`If the section isn't the same above and below, or the material isn't equally strong both ways, check both edges. [[tee54]] shows such a beam from class, a T with the sizes 100 × 25 and 12 × 125 mm.`],
 ["g",FIG.tee54,`Bending stress distribution in a T-section. The bottom edge is much further from the neutral axis than the top.`],
 ["v",`First its neutral axis. Take the moments of the two areas about the top:`],
-["b",`neutral axis = (100 × 25 × 12.5 + 12 × 125 × 87.5)/(2500 + 1500) = 40.6 mm from the top
-I = 100 × 25³/12 + 2500 × 28.1² + 12 × 125³/12 + 1500 × 46.9² = 7.36 × 10⁶ mm⁴`],
-["v",`The beam spans 5 m. It may be pressed with 80 and pulled with 160 N/mm².`],
+["b",`flange: 100 mm × 25 mm = 2500 mm², its middle 12.5 mm from the top
+web: 12 mm × 125 mm = 1500 mm², its middle 25 + 62.5 = 87.5 mm from the top`],
+["b",`neutral axis = (2500 mm² × 12.5 mm + 1500 mm² × 87.5 mm)/(2500 mm² + 1500 mm²) = 40.6 mm from the top`],
+["v",`From the axis, the flange's middle is 40.6 − 12.5 = 28.1 mm away and the web's 87.5 − 40.6 = 46.9 mm. Each part brings its own I and its area times the square of this distance:`],
+["b",`flange: (100 mm × (25 mm)³)/12 + 2500 mm² × (28.1 mm)² = 2.10 × 10⁶ mm⁴
+web: (12 mm × (125 mm)³)/12 + 1500 mm² × (46.9 mm)² = 5.25 × 10⁶ mm⁴
+I = 7.36 × 10⁶ mm⁴`],
+["v",`The beam spans 5 m. It may be pressed with 80 N/mm² and pulled with 160 N/mm².`],
 ["b",`M = σ I/y at each edge, y = 40.6 mm to the top and 150 − 40.6 = 109.4 mm to the bottom
-top: M = 80 × 7.36/40.6 = 14.5 kN·m
-bottom: M = 160 × 7.36/109.4 = 10.8 kN·m
-the smaller one counts: w = 8 × 10.8/25 = 3.44 kN/m`],
+top: M = (80 N/mm² × 7.36 × 10⁶ mm⁴)/(40.6 mm) = 14.5 × 10⁶ N·mm = 14.5 kN·m
+bottom: M = (160 N/mm² × 7.36 × 10⁶ mm⁴)/(109.4 mm) = 10.8 × 10⁶ N·mm = 10.8 kN·m
+the smaller one counts: w = 8 M/L² = (8 × 10.8 kN·m)/(5 m)² = 3.44 kN/m`],
 ["t",`<table><caption>Weight for the same strength</caption><thead><tr><th>Section</th><th>Compared with a square</th></tr></thead><tbody><tr><td>Round</td><td>1.12</td></tr><tr><td>Twice as deep as wide</td><td>0.79</td></tr></tbody></table>`],
 ["h",`Where should the material be?`],
 ["d",`Near the neutral axis the stress is almost zero. So the material there hardly works. Could I leave it out?`],
@@ -328,11 +363,12 @@ the smaller one counts: w = 8 × 10.8/25 = 3.44 kN/m`],
 ["d",`It has to carry twice what it was made for. We can't make it deeper without breaking the wall.`],
 ["v",`You could bolt a steel plate on each side, as in [[flitch54]]. Steel is stiffer, so it takes more of the load. If steel is 20 times as stiff as timber, then 1 mm of steel works like 20 mm of timber.`],
 ["g",FIG.flitch54,`Timber beam with two steel plates. Right the same beam as if it were timber only, and the stress in both materials at the edge.`],
-["b",`150 mm of timber + 2 plates of 10 mm → 150 + 20 × 20 = 550 mm of timber`],
-["b",`Z = b d²/6 = 550 × 300²/6 = 8.25 × 10⁶ mm³
-M = σ Z, the timber may have 7.5 N/mm²: 7.5 × 8.25 × 10⁶ = 61.9 kN·m`],
-["d",`Why 7.5? You said that timber can take 8.`],
-["v",`Check the steel next to it. It has 20 times the stress of the timber. At 8 that would be 160, and the steel may have only 150. So the steel decides, and the timber only reaches 7.5. With two materials, always check both.`]
+["b",`2 plates of 10 mm = 20 mm of steel, which work like 20 × 20 mm = 400 mm of timber
+width in timber = 150 mm + 400 mm = 550 mm`],
+["b",`Z = b d²/6 = (550 mm × (300 mm)²)/6 = 8.25 × 10⁶ mm³
+the timber may have 7.5 N/mm²: M = σ Z = 7.5 N/mm² × 8.25 × 10⁶ mm³ = 61.9 × 10⁶ N·mm = 61.9 kN·m`],
+["d",`Why 7.5 N/mm²? You said that timber can take 8 N/mm².`],
+["v",`Check the steel next to it. It has 20 times the stress of the timber. At 8 N/mm² that would be 160 N/mm², and the steel may have only 150 N/mm². So the steel decides, and the timber only reaches 7.5 N/mm². With two materials, always check both.`]
 ]);
 NAGAR.scene(5,4,{
 talk:[
@@ -364,7 +400,7 @@ NAGAR.lesson(5,5,[
 ["g",FIG.shear55,`Shear stress over the height of five sections.`],
 ["t",`<table><caption>Shear stress at the distance y from the neutral axis</caption><thead><tr><th>Section</th><th>Formula</th><th>Largest</th></tr></thead><tbody><tr><td>Rectangle</td><td>6V (d²/4 − y²)/(b d³)</td><td>1.5 times the average, in the middle</td></tr><tr><td>Circle</td><td>V (R² − y²)/(3I)</td><td>4/3, in the middle</td></tr><tr><td>Triangle</td><td>12 V x (h − x)/(b h³), x from the top</td><td>1.5 at half the height, and 4/3 at the neutral axis</td></tr></tbody></table>`],
 ["v",`In a rectangle, the stress is just the average at 0.289 d from the middle.`],
-["b",`τ_max = 1.5 V/(b d) = 1.5 × 50 000/(100 × 250) = 3 N/mm²`],
+["b",`with V = 50 kN on a beam of 100 × 250 mm: τ_max = 1.5 V/(b d) = (1.5 × 50 000 N)/(100 mm × 250 mm) = 3 N/mm²`],
 ["h",`Who carries the shear in an I-beam?`],
 ["d",`In an I-beam the width suddenly changes from the flange to the web. Does the stress jump there?`],
 ["v",`It does. Q is the same just above and just below, but b drops from 150 to 10 mm. So the stress becomes 15 times larger.`],
@@ -373,12 +409,18 @@ NAGAR.lesson(5,5,[
 ["d",`The flanges have almost nothing. So the web carries nearly all of it.`],
 ["v",`93.5 % here. So each part has its own job. The flanges take the bending, and the web takes the shear. That's why the steel code calculates shear with the web alone.`],
 ["v",`Now the T from [[q55]], with 100 × 30 mm on a web of 30 × 120 mm and a shear force of 50 kN. First the neutral axis, with moments about the top:`],
-["b",`neutral axis = (3000 × 15 + 3600 × 90)/6600 = 55.9 mm from the top
-I = 100 × 30³/12 + 3000 × 40.9² + 30 × 120³/12 + 3600 × 34.1² = 13.75 × 10⁶ mm⁴`],
+["b",`flange: 100 mm × 30 mm = 3000 mm², its middle 15 mm from the top
+web: 30 mm × 120 mm = 3600 mm², its middle 90 mm from the top`],
+["b",`neutral axis = (3000 mm² × 15 mm + 3600 mm² × 90 mm)/(6600 mm²) = 55.9 mm from the top`],
+["b",`flange: (100 mm × (30 mm)³)/12 + 3000 mm² × (40.9 mm)² = 5.24 × 10⁶ mm⁴
+web: (30 mm × (120 mm)³)/12 + 3600 mm² × (34.1 mm)² = 8.51 × 10⁶ mm⁴
+I = 13.75 × 10⁶ mm⁴`],
 ["b",`τ = V Q/(I b), Q = area above the cut × distance of its centre from the axis
-flange, lower edge, b = 100: Q = 3000 × 40.9 = 122 700 mm³, τ = 50 000 × 122 700/(13.75 × 10⁶ × 100) = 4.46 N/mm²
-web, upper edge, only the width changes to 30: 4.46 × 100/30 = 14.9
-neutral axis: Q = 122 700 + 30 × 25.9²/2 = 132 800, τ = 16.1 N/mm²`],
+lower edge of the flange, b = 100 mm: Q = 3000 mm² × 40.9 mm = 122 700 mm³
+τ = (50 000 N × 122 700 mm³)/(13.75 × 10⁶ mm⁴ × 100 mm) = 4.46 N/mm²`],
+["b",`upper edge of the web, only the width changes to 30 mm: τ = 4.46 N/mm² × (100 mm)/(30 mm) = 14.9 N/mm²`],
+["b",`neutral axis, with 25.9 mm of the web above it: Q = 122 700 mm³ + (30 mm × (25.9 mm)²)/2 = 132 800 mm³
+τ = (50 000 N × 132 800 mm³)/(13.75 × 10⁶ mm⁴ × 30 mm) = 16.1 N/mm²`],
 ["d",`Then when is shear really a danger? Most beams are designed for bending.`],
 ["v",`In short beams with heavy loads. And in timber, because wood splits easily along its grain. And in concrete near the supports, as in the school.`],
 ["h",`Why did the channel twist?`],
@@ -392,7 +434,7 @@ neutral axis: Q = 122 700 + 30 × 25.9²/2 = 132 800, τ = 16.1 N/mm²`],
 F = ½ × V t b h/(2I) × b = V t b² h/(4I)`],
 ["v",`The two forces F are h apart, so they turn the channel with F h. The load V, at the distance e behind the web, must turn it back with V e:`],
 ["b",`V e = F h, so e = t b² h²/(4I)
-e = 8 × 80² × 172²/(4 × 12.41 × 10⁶) = 30.5 mm`],
+e = (8 mm × (80 mm)² × (172 mm)²)/(4 × 12.41 × 10⁶ mm⁴) = 30.5 mm`],
 ["d",`But there's no steel there. How can I put a load on a place where there's nothing?`],
 ["v",`You fix a small bracket to the back of the web. Or you do what most people do and put two channels back to back. Then the two twists cancel.`],
 ["v",`Try it in the second part of [[plies]]. Move the load to the left until the channel stops twisting. In [[WsExjA4LnMg]] somebody does the same with a real channel.`],
@@ -426,55 +468,68 @@ NAGAR.lesson(5,6,[
 both together: √(σθ² + τθ²)`],
 ["b",`a bar with only one pull: σθ = σ cos² θ
 τθ = ½ σ sin 2θ, largest at 45°: σ/2`],
-["b",`from class: 80, 60 and τ = 50, at 30°, so 2θ = 60°
-σθ = 70 + 10 × 0.5 + 50 × 0.866 = 118.3
-τθ = 10 × 0.866 − 50 × 0.5 = −16.3
-together √(118.3² + 16.3²) = 119.4 N/mm²`],
+["b",`from class: σx = 80 N/mm², σy = 60 N/mm² and τ = 50 N/mm², at θ = 30°, so 2θ = 60°`],
+["b",`average = (80 + 60)/2 = 70 N/mm²
+half of the difference = (80 − 60)/2 = 10 N/mm²`],
+["b",`σθ = 70 + 10 × cos 60° + 50 × sin 60° = 70 + 5 + 43.3 = 118.3 N/mm²`],
+["b",`τθ = 10 × sin 60° − 50 × cos 60° = 8.7 − 25 = −16.3 N/mm²`],
+["b",`both together: √(118.3² + 16.3²) = 119.4 N/mm²`],
 ["d",`At which angle is it largest?`],
 ["v",`There are always two directions, at a right angle to each other, where the pull is the largest and the smallest. On those two planes there's no shear at all. They are called the principal planes, and their stresses are the principal stresses.`],
 ["b",`σ₁, σ₂ = (σx + σy)/2 ± √[((σx − σy)/2)² + τ²]`],
 ["h",`Is there a way to see all this at once?`],
 ["v",`Otto Mohr found one in 1882. Draw a circle. Its centre is at the average of the two stresses, and its radius is the square root in the formula.`],
-["v",`Take a point with σx = 60, σy = −20 and τ = 30.`],
-["b",`centre = 20
-radius = √([(σx − σy)/2]² + τ²) = √(40² + 30²) = 50
+["v",`Take a point with σx = 60 N/mm², σy = −20 N/mm² and τ = 30 N/mm².`],
+["b",`centre = (σx + σy)/2 = (60 − 20)/2 = 20 N/mm²
+half of the difference = (60 + 20)/2 = 40 N/mm²
+radius = √([(σx − σy)/2]² + τ²) = √(40² + 30²) = 50 N/mm²
 σ₁ = 20 + 50 = 70 N/mm²
 σ₂ = 20 − 50 = −30 N/mm²`],
 ["g",FIG.mohr5,`Mohr's circle for this point. Each point of the circle is one plane through the material.`],
 ["v",`This is Mohr's circle for stress. The normal stress σ runs sideways and the shear stress τ upwards. Where it cuts the σ axis lie the principal stresses, and the top is the largest shear stress.`],
-["d",`The largest shear is the top of the circle, so it's equal to the radius, 50.`],
+["d",`The largest shear is the top of the circle, so it's equal to the radius, 50 N/mm².`],
 ["v",`Yes. And one thing to remember: if you turn by θ in the material, you turn by 2θ on the circle. Check it in the second part of [[turnsq]]. Turn the square slowly until the shear is zero. Then read the angle.`],
-["b",`tan 2θ = 2τ/(σx − σy) = 2 × 30/(60 + 20) = 0.75 → 2θ = 36.87° → θ = 18.43°`],
+["b",`tan 2θ = 2τ/(σx − σy) = (2 × 30 N/mm²)/(60 N/mm² + 20 N/mm²) = 0.75
+so 2θ = 36.87° and θ = 18.43°`],
 ["v",`The planes with the most shear lie at 45° to the principal ones. On them the pull isn't zero. It's the average.`],
 ["t",`<table><caption>What the circle looks like</caption><thead><tr><th>Stresses</th><th>Circle</th></tr></thead><tbody><tr><td>One pull</td><td>touches the upright axis</td></tr><tr><td>Equal pull from all sides</td><td>only a point, no shear</td></tr><tr><td>Only shear</td><td>its centre at zero, σ₁ = τ, σ₂ = −τ</td></tr><tr><td>τ² = σx σy</td><td>touches the axis, σ₂ = 0</td></tr></tbody></table>`],
 ["b",`however you turn: σx + σy = σ₁ + σ₂
-−60, 40 and σ₁ = 80: σ₂ = −60 + 40 − 80 = −100`],
+an example: σx = −60, σy = 40 and σ₁ = 80 N/mm²
+σ₂ = −60 + 40 − 80 = −100 N/mm²`],
 ["v",`Mind the third direction. If σ₁ and σ₂ are both pulls, the largest shear isn't in the sheet, but σ₁/2, across it.`],
-["d",`That's at 18.43°, and there the pull is 70. So in the beam, the concrete would crack at a right angle to a line that rises at 18.43°.`],
+["d",`That's at 18.43°, and there the pull is 70 N/mm². So in the beam, the concrete would crack at a right angle to a line that rises at 18.43°.`],
 ["v",`Right. If there were only shear, the angle would be 45°, as it is close to this support.`],
 ["h",`What do I do with this in a real beam?`],
 ["d",`If I know the direction of the cracks, I could put the steel right across them.`],
-["v",`That's what stirrups are for. They stand upright and cross the slanted cracks. You could also place bars at 45°, right across, but upright ones are easier to fix. When you design shear steel in Act 8, remember this little square.`],
+["v",`That's what stirrups are for. They stand upright and cross the slanted cracks. You could also place bars at 45°, right across, but upright ones are easier to fix. When you design shear steel in [[8.3#Why is this failure worse than bending?|chapter 8.3]], remember this little square.`],
 ["h",`Can I measure it in a real structure?`],
 ["d",`In an old bridge I don't know the loads. Could I find the stresses from outside?`],
 ["v",`Glue three small strain gauges on it, at 0°, 45° and 90°, as on the left of [[rosette56]]. This is called a rosette.`],
 ["g",FIG.rosette56,`Strain rosette and Mohr's circle for strain. Left the three gauges, right the circle that belongs to them.`],
 ["v",`Each one tells you how much the surface stretches in its own direction. From the three you can find the two principal strains, and then the stresses. Suppose they read 600, 500 and 200 millionths.`],
-["b",`γ = 2 × strain at 45° − (strain at 0° + strain at 90°) = 2 × 500 − (600 + 200) = 200
-strains: 400 ± √(200² + 100²) = 623.6 and 176.4 millionths`],
+["b",`γ = 2 × strain at 45° − (strain at 0° + strain at 90°)
+= 2 × 500 − (600 + 200) = 200 millionths`],
+["b",`average strain = (600 + 200)/2 = 400 millionths
+half of the difference = (600 − 200)/2 = 200 millionths
+half of γ = 100 millionths
+principal strains = 400 ± √(200² + 100²) = 623.6 and 176.4 millionths`],
 ["v",`Strain has its own circle, on the right of [[rosette56]]. Put ε in place of σ, and γ/2 in place of τ.`],
 ["b",`centre (ε_x + ε_y)/2
 radius √[((ε_x − ε_y)/2)² + (γ/2)²]
 largest γ = 2 × radius`],
 ["b",`a gauge at the angle θ: ε = (ε_x + ε_y)/2 + (ε_x − ε_y)/2 × cos 2θ + (γ/2) sin 2θ`],
 ["v",`Other rosettes have their gauges at 0°, 60° and 120°. Then you put the three angles into the last formula and solve for ε_y and γ.`],
-["b",`gauges at 0°, 60°, 120°: −100, 700, −600: ε_y = 100, γ = 1501, principal strains ±757 millionths`],
+["b",`gauges at 0°, 60° and 120° show −100, 700 and −600 millionths
+solved: ε_y = 100 millionths, γ = 1501 millionths
+the average of −100 and 100 is 0, so the principal strains are ±√(100² + 750.5²) = ±757 millionths`],
 ["d",`Why three? There are only two principal stresses.`],
 ["v",`Because you also don't know their direction. Three unknowns need three measurements.`],
 ["d",`And to get the stress, do I just multiply the strain by E?`],
 ["v",`No, that's a common mistake. Each stress also makes the other direction thinner. You need both strains together.`],
 ["b",`σ₁ = E(ε₁ + μ ε₂)/(1 − μ²)
-steel, E = 200 000, μ = 0.3: 200 000 × (623.6 + 0.3 × 176.4) × 10⁻⁶/0.91 = 148.7 N/mm²`]
+steel, E = 200 000 N/mm² and μ = 0.3: 1 − μ² = 0.91
+ε₁ + μ ε₂ = (623.6 + 0.3 × 176.4) × 10⁻⁶ = 0.0006765
+σ₁ = (200 000 N/mm² × 0.0006765)/0.91 = 148.7 N/mm²`]
 ]);
 NAGAR.scene(5,6,{
 talk:[
@@ -512,28 +567,29 @@ NAGAR.lesson(5,7,[
 ["h",`What does it mean for this bolt?`],
 ["v",`Its area is π d²/4, so the pull P makes the stress 4 P/(π d²). For the shear it's the same with S.`],
 ["v",`The new bolt has a pull of 10 kN and a sideways force of 5 kN. Steel with fy = 270 and a factor of safety of 3 gives 90 N/mm².`],
-["b",`each theory turns pull P and shear S into one pull, and the bolt must carry it: d = √[4 × pull/(π × 90)]
-von Mises: √(P² + 3 S²) = √(10² + 3 × 5²) = 13.23 kN → d = √(4 × 13 229/(π × 90)) = 13.7 mm`],
-["b",`Rankine: P/2 + √(P²/4 + S²) = 5 + 7.07 = 12.07 kN: 13.1 mm
-Tresca: √(P² + 4 S²) = 14.14 kN: 14.2 mm
-total energy: √(P² + 2(1 + μ) S²) = √(100 + 2.6 × 25) = 12.85 kN: 13.5 mm`],
-["d",`They're all between 13 and 14.2. In the shop I can only get 12 or 16 mm anyway. So I take 16.`],
+["b",`each theory turns pull P and shear S into one pull, and the bolt must carry it: d = √[4 × pull/(π × 90 N/mm²)]`],
+["b",`von Mises: pull = √(P² + 3 S²) = √(10² + 3 × 5²) = 13.23 kN
+d = √[(4 × 13 230 N)/(π × 90 N/mm²)] = 13.7 mm`],
+["b",`Rankine: pull = P/2 + √(P²/4 + S²) = 5 + 7.07 = 12.07 kN, so d = 13.1 mm`],
+["b",`Tresca: pull = √(P² + 4 S²) = √(100 + 4 × 25) = 14.14 kN, so d = 14.2 mm`],
+["b",`total energy: pull = √(P² + 2(1 + μ) S²) = √(100 + 2.6 × 25) = 12.85 kN, so d = 13.5 mm`],
+["d",`They're all between 13 and 14.2 mm. In the shop I can only get 12 or 16 mm anyway. So I take 16 mm.`],
 ["v",`And that settles it. The theories matter most when you're near the limit, or when one direction is pulled and the other pressed.`],
 ["d",`What are the other two theories?`],
 ["t",`<table><caption>Five theories. Factor of safety =</caption><thead><tr><th>Who</th><th>What counts</th><th>Formula, with σ₁ the largest and σ₃ the smallest</th></tr></thead><tbody><tr><td>Rankine</td><td>largest pull</td><td>fy/σ₁</td></tr><tr><td>Tresca</td><td>largest shear</td><td>fy/(σ₁ − σ₃)</td></tr><tr><td>St Venant</td><td>largest strain</td><td>fy/[σ₁ − μ (σ₂ + σ₃)]</td></tr><tr><td>Haigh</td><td>whole energy</td><td>fy/√[σ₁² + σ₂² + σ₃² − 2μ (σ₁σ₂ + σ₂σ₃ + σ₃σ₁)]</td></tr><tr><td>Von Mises</td><td>energy that changes the shape</td><td>fy/√{½[(σ₁ − σ₂)² + (σ₂ − σ₃)² + (σ₃ − σ₁)²]}</td></tr></tbody></table>`],
-["b",`100, 80, −30 N/mm², fy = 225, μ = 0.3
-Rankine: 225/100 = 2.25
-Tresca: 225/(100 + 30) = 1.73
-St Venant: 225/(100 − 0.3 × 50) = 2.65
-Haigh: 225/√(17 300 − 0.6 × 2600) = 225/125.5 = 1.79
-von Mises: 225/√[½ (20² + 110² + 130²)] = 225/121.2 = 1.86`],
-["v",`Mind Tresca in a thin sheet. The third stress is zero. With 120 and 20, the largest shear isn't (120 − 20)/2 = 50, but (120 − 0)/2 = 60.`],
+["v",`Now the safety for one point by all five. The principal stresses are 100, 80 and −30 N/mm², the steel has fy = 225 N/mm² and μ = 0.3. The safety is fy divided by the one stress that each theory looks at.`],
+["b",`Rankine, largest stress: (225 N/mm²)/(100 N/mm²) = 2.25`],
+["b",`Tresca, σ₁ − σ₃ = 100 + 30 = 130 N/mm²: (225 N/mm²)/(130 N/mm²) = 1.73`],
+["b",`St Venant, σ₁ − μ (σ₂ + σ₃) = 100 − 0.3 × 50 = 85 N/mm²: (225 N/mm²)/(85 N/mm²) = 2.65`],
+["b",`Haigh, √(17 300 − 0.6 × 2600) = 125.5 N/mm²: (225 N/mm²)/(125.5 N/mm²) = 1.79`],
+["b",`von Mises, √[½ (20² + 110² + 130²)] = 121.2 N/mm²: (225 N/mm²)/(121.2 N/mm²) = 1.86`],
+["v",`Mind Tresca in a thin sheet. The third stress is zero. With 120 and 20 N/mm², the largest shear isn't half of 120 − 20, which is 50 N/mm². It's half of 120 − 0, which is 60 N/mm².`],
 ["b",`whole energy: [σ₁² + σ₂² + σ₃² − 2μ (σ₁σ₂ + σ₂σ₃ + σ₃σ₁)]/(2E)
 part that changes the volume: (1 − 2μ)(σ₁ + σ₂ + σ₃)²/(6E)`],
 ["b",`the rest changes the shape: (1 + μ)[(σ₁ − σ₂)² + (σ₂ − σ₃)² + (σ₃ − σ₁)²]/(6E)`],
 ["v",`St Venant looked at the largest strain, and Haigh at the total energy. They're in the syllabus and you should know their formulas, but they aren't used much now. Haigh's would say that a steel ball yields deep in the sea, and it doesn't.`],
 ["h",`Which one should I use?`],
-["v",`For steel, von Mises, or Tresca if you want to be on the safe side. For cast iron, concrete and stone, Rankine. For soil, Mohr and Coulomb, which you know from Act 3.`]
+["v",`For steel, von Mises, or Tresca if you want to be on the safe side. For cast iron, concrete and stone, Rankine. For soil, Mohr and Coulomb, which you know from [[3.8#Where does the strength of soil come from?|chapter 3.8]].`]
 ]);
 NAGAR.scene(5,7,{
 talk:[
@@ -560,9 +616,9 @@ NAGAR.lesson(5,8,[
 ["v",`Try it in the first part of [[twist]]. Drill a larger and larger hole and watch the stress. Up to half the diameter it hardly changes. Then it goes up quickly.`],
 ["s",`twist`,`First part: a shaft with a hole of any size. Second part: two bars twisted until they break. Third part: a spring.`],
 ["v",`Now with numbers. A shaft of 120 mm carries 15 kN·m. Then a hole of 60 mm is drilled through it.`],
-["b",`solid: τ = 16 T/(π d³) = 16 × 15 × 10⁶/(π × 120³) = 44.2 N/mm²`],
-["b",`with the hole: J falls by (60/120)⁴ = 1/16, so 15/16 is left
-τ = 44.2 × 16/15 = 47.2 N/mm², 6.7 % more`],
+["b",`solid: τ = 16 T/(π d³) = (16 × 15 × 10⁶ N·mm)/(π × (120 mm)³) = 44.2 N/mm²`],
+["b",`with the hole: J falls by ((60 mm)/(120 mm))⁴ = 1/16, so 15/16 is left
+τ = 44.2 N/mm² × 16/15 = 47.2 N/mm², 6.7 % more`],
 ["b",`hollow: τmax = 16 T/[π D³ (1 − β⁴)], β = inner/outer diameter`],
 ["t",`<table><caption>Hollow compared with solid</caption><thead><tr><th>The same</th><th>Then</th></tr></thead><tbody><tr><td>Outer diameter</td><td>torque 1 − β⁴</td></tr><tr><td>Weight</td><td>torque (1 + β²)/√(1 − β²). β = 0.6: 1.7 times</td></tr><tr><td>Torque</td><td>weight (1 − β²)/(1 − β⁴)^(2/3). β = 0.5: 0.78</td></tr></tbody></table>`],
 ["d",`A quarter of the steel is gone and the stress is only 6.7 % higher!`],
@@ -570,20 +626,23 @@ NAGAR.lesson(5,8,[
 ["h",`How do I find the torque of a motor?`],
 ["d",`The plate on the motor says 7.5 kW and 2900 turns per minute. It says nothing about torque.`],
 ["v",`Power is torque times the speed of turning. So:`],
-["b",`T = 60 P/(2π N) = 60 × 7500/(2π × 2900) = 24.7 N·m`],
+["v",`Power is torque times the angle turned in each second. One turn is 2π, and 2900 turns in a minute are 2900 divided by 60 in a second. Put P in watts, N in turns per minute, and T comes out in N·m.`],
+["b",`T = 60 P/(2π N) = (60 × 7500)/(2π × 2900) = 24.7 N·m`],
 ["d",`If the same motor turned at half the speed, the torque would be double. So slow machines need thicker shafts!`],
 ["v",`Yes. In a gearbox, the fast shaft is thin and the slow one is thick, though both carry the same power.`],
 ["h",`How thick should this shaft have been?`],
 ["v",`First for strength. With 40 N/mm² allowed:`],
-["b",`from τ = 16 T/(π d³): d = [16 T/(π τ)]^(1/3) = (16 × 24 700/(π × 40))^(1/3) = 14.7 mm`],
+["b",`from τ = 16 T/(π d³): d = [16 T/(π τ)]^(1/3)
+T = 24.7 N·m = 24 700 N·mm
+d = [(16 × 24 700 N·mm)/(π × 40 N/mm²)]^(1/3) = 14.7 mm`],
 ["d",`And that's about what they used.`],
 ["v",`Yes. They stopped there. But this shaft is very long, so you also have to ask how far it may twist. A usual limit is a quarter of a degree for each metre.`],
 ["b",`from θ = T L/(G J) with J = π d⁴/32: d = [32 T L/(π G θ)]^(1/4)
 L = 1000 mm, θ = 0.25° = 0.00436 radian, G = 80 000 N/mm²
-d = [32 × 24 700 × 1000/(π × 80 000 × 0.00436)]^(1/4) = 29.1 mm`],
+d = [(32 × 24 700 N·mm × 1000 mm)/(π × 80 000 N/mm² × 0.00436)]^(1/4) = 29.1 mm`],
 ["d",`Twice as thick! So it was strong enough, but not stiff enough.`],
 ["v",`Because of the fourth power and the third power, a shaft of 30 mm would also be eight times as strong. When the wheel got stuck, the torque went up many times. The thin shaft yielded, and that's why the spiral stayed. The thick one would have survived.`],
-["v",`Look at the second part of [[twist]], and at the real test in [[qPIug2sewFA]]. Steel breaks flat, straight across. Cast iron breaks along a spiral, because it can't bear the pull at 45°. You know it from the little square in chapter 5.6.`],
+["v",`Look at the second part of [[twist]], and at the real test in [[qPIug2sewFA]]. Steel breaks flat, straight across. Cast iron breaks along a spiral, because it can't bear the pull at 45°. You know it from the little square in [[5.6#How can shear turn into a pull?|chapter 5.6]].`],
 ["y",`qPIug2sewFA`,`A torsion test on cast iron and on carbon steel (7 minutes).`],
 ["d",`Then the check that nobody made would have saved it from an accident that nobody thought of.`],
 ["h",`What if two shafts share a torque?`],
@@ -592,12 +651,16 @@ d = [32 × 24 700 × 1000/(π × 80 000 × 0.00436)]^(1/4) = 29.1 mm`],
 ["b",`one inside the other: T_i = T G_i J_i/Σ(G J)
 θ = T L/Σ(G J)`],
 ["b",`from class: steel rod 60 mm in a brass tube, half as stiff (G), sharing equally: so G J is the same in both, and J of the tube is twice as large
-D⁴ − 60⁴ = 2 × 60⁴ → D = 60 × 3^(1/4) = 79 mm`],
+D⁴ − 60⁴ = 2 × 60⁴, with D in mm
+D⁴ = 3 × 60⁴, so D = 60 mm × 3^(1/4) = 79 mm`],
 ["b",`both ends fixed, T at a from A and b from C, one thickness: T_A = T b/L, T_C = T a/L`],
 ["b",`2.8 m of 50 mm, 1.2 m of 25 mm, 700 N·m between: both parts turn by the same angle, T_A L_A/J_A = T_C L_C/J_C
-J goes with d⁴: (50/25)⁴ = 16
-T_A/T_C = (1.2/2.8) × 16 = 6.86 → 611 and 89 N·m
-τ = 16 T/(π d³): 24.9 and 29.0 N/mm²`],
+J goes with d⁴: ((50 mm)/(25 mm))⁴ = 16
+T_A/T_C = (1.2 m)/(2.8 m) × 16 = 6.86
+T_C = (700 N·m)/7.86 = 89 N·m, and T_A = 700 − 89 = 611 N·m`],
+["b",`τ = 16 T/(π d³)
+thick part: (16 × 611 000 N·mm)/(π × (50 mm)³) = 24.9 N/mm²
+thin part: (16 × 89 000 N·mm)/(π × (25 mm)³) = 29.0 N/mm²`],
 ["b",`energy in a twisted shaft: U = T² L/(2 G J)
 for each volume τ²/(4G), if it's solid`],
 ["d",`Just as with the steel and the brass tube.`],
@@ -609,9 +672,10 @@ for each volume τ²/(4G), if it's solid`],
 stretch δ = θ × D/2 = 8 W D³ n/(G d⁴)
 stiffness k = W/δ`],
 ["b",`k = G d⁴/(8 D³ n), d: thickness of the wire, D: width of the coil, n: number of turns
-k = 80 000 × 10⁴/(8 × 120³ × 10) = 5.79 N/mm`],
+with d = 10 mm, D = 120 mm, n = 10 and G = 80 000 N/mm²: k = (80 000 N/mm² × (10 mm)⁴)/(8 × (120 mm)³ × 10) = 5.79 N/mm`],
 ["b",`stress in the wire: τ = 16 T/(π d³) = 8 W D/(π d³)`],
-["b",`100 N, wire 5 mm, coil 50 mm, 12 turns: stretch = 8 × 100 × 125 000 × 12/(80 000 × 625) = 24 mm`],
+["b",`W = 100 N, wire 5 mm, coil 50 mm, 12 turns
+stretch = 8 W D³ n/(G d⁴) = (8 × 100 N × (50 mm)³ × 12)/(80 000 N/mm² × (5 mm)⁴) = 24 mm`],
 ["d",`If I cut the spring in half, n is halved, so each half is twice as stiff.`],
 ["v",`Right. Many examination questions are made from just that.`]
 ]);
@@ -639,10 +703,11 @@ NAGAR.lesson(5,9,[
 ["v",`It's the same thing. A load P at a distance e from the middle is like P in the middle and a moment P × e. For a rectangle:`],
 ["b",`σ = (P/A)(1 ± 6e/b)`],
 ["v",`The pier is 600 mm square, and it carries 200 kN at 80 mm from the middle.`],
-["b",`P/A = 200 000/360 000 = 0.556 N/mm²`],
-["b",`6e/b = 6 × 80/600 = 0.8
-0.556 × (1 + 0.8) = 1.00
-0.556 × (1 − 0.8) = 0.11 N/mm², both pressed`],
+["b",`P/A = (200 000 N)/(600 mm × 600 mm) = 0.556 N/mm²`],
+["b",`6e/b = (6 × 80 mm)/(600 mm) = 0.8
+near side: σ = 0.556 N/mm² × (1 + 0.8) = 1.00 N/mm²
+far side: σ = 0.556 N/mm² × (1 − 0.8) = 0.11 N/mm²
+both are pressed`],
 ["d",`And if the load moves further out, the second number gets to zero when 6e/b is 1. So e must not be more than b/6.`],
 ["v",`That's the famous middle third rule. Try it in the first part of [[lean]]. Move the load outward and watch the far side. At 100 mm its stress is zero. The load may be b/6 to either side of the middle. Beyond that, one side is pulled.`],
 ["s",`lean`,`First part: the pier at the temple gate, with the load at any distance from the middle. Second part: the chimney in a storm.`],
@@ -650,19 +715,23 @@ NAGAR.lesson(5,9,[
 ["h",`What if it's off in both directions?`],
 ["d",`Suppose a load is a little off in one direction and a little off in the other. Each of them is inside its own middle third. Is it safe?`],
 ["v",`Let's see. A section of 300 × 400 mm carries 100 kN, 20 mm off one way and 50 mm off the other.`],
-["b",`6e/b: 6 × 20/300 = 0.40
-6 e/depth = 6 × 50/400 = 0.75
-sum = 1.15`],
-["b",`the far corner: P/A = 100 000/(300 × 400) = 0.833
-0.833 × (1 − 1.15) = −0.12 N/mm²`],
+["b",`one way: 6 e/width = (6 × 20 mm)/(300 mm) = 0.40
+other way: 6 e/depth = (6 × 50 mm)/(400 mm) = 0.75
+sum = 0.40 + 0.75 = 1.15`],
+["b",`P/A = (100 000 N)/(300 mm × 400 mm) = 0.833 N/mm²
+the far corner: σ = 0.833 N/mm² × (1 − 1.15) = −0.12 N/mm², a pull`],
 ["b",`at any place: σ = P/A ± M_x y/I_x ± M_y x/I_y`],
 ["v",`Here's one from class, drawn in [[corners59]]. Go to each corner and ask for both directions: does the load lean towards me or away from me?`],
 ["g",FIG.corners59,`The four corners of a section under a load that's off in both directions. Pressure counts as plus.`],
-["b",`from class: 300 kN on 200 × 300 mm, 60 and 90 mm off
-P/A = 300 000/60 000 = 5
-P e/Z = 300 000 × 60/(300 × 200²/6) = 9
-P e/Z = 300 000 × 90/(200 × 300²/6) = 9
-5 ± 9 ± 9: corners 23, 5, 5 and −13 N/mm²`],
+["b",`from class: 300 kN on 200 × 300 mm, 60 mm off one way and 90 mm the other
+P/A = (300 000 N)/(200 mm × 300 mm) = 5 N/mm²`],
+["b",`one way: Z = (300 mm × (200 mm)²)/6 = 2 × 10⁶ mm³
+P e/Z = (300 000 N × 60 mm)/(2 × 10⁶ mm³) = 9 N/mm²`],
+["b",`other way: Z = (200 mm × (300 mm)²)/6 = 3 × 10⁶ mm³
+P e/Z = (300 000 N × 90 mm)/(3 × 10⁶ mm³) = 9 N/mm²`],
+["b",`corners: 5 + 9 + 9 = 23 N/mm²
+5 + 9 − 9 = 5 N/mm², at two corners
+5 − 9 − 9 = −13 N/mm², a pull`],
 ["d",`It's pulled! Though each one alone was fine.`],
 ["v",`Yes. The two effects add up at the corner. So the safe area isn't a rectangle. It's a diamond, called the kern. You see it in [[kern]].`],
 ["g",FIG.kern,`Kern (core) of the section. The load must stay inside the shaded area, so that no part of the section is pulled.`],
@@ -682,12 +751,16 @@ equivalent moment: Me = ½[M + √(M² + T²)]`],
 ["d",`And then I use Te in the shaft formula as if it were only twisted?`],
 ["v",`Yes. Te goes with Tresca, for steel. Me goes with Rankine, for brittle material.`],
 ["b",`the two principal stresses: 16 [M ± √(M² + T²)]/(π d³)
-d = 75 mm, M = 2.5, T = 4.2 kN·m: 89.2 and −28.8 N/mm², shear 59`],
+an example: d = 75 mm, M = 2.5 kN·m, T = 4.2 kN·m
+√(M² + T²) = √(2.5² + 4.2²) = 4.89 kN·m
+σ₁ = (16 × (2.5 + 4.89) × 10⁶ N·mm)/(π × (75 mm)³) = 89.2 N/mm²
+σ₂ = (16 × (2.5 − 4.89) × 10⁶ N·mm)/(π × (75 mm)³) = −28.8 N/mm²
+largest shear = (89.2 + 28.8)/2 = 59 N/mm²`],
 ["v",`In a beam, bending and shear come together too. But where one is largest, the other is zero. So take a point in between, for example where web and flange meet, and use Mohr's circle.`],
 ["v",`One shaft from class: M = 0.7 and T = 0.4 kN·m, fy = 550 N/mm², safety 1.5. With Tresca, the shear may be half of fy, divided by the safety.`],
-["b",`allowed τ = 550/(2 × 1.5) = 183.3 N/mm²
-Te = √(M² + T²) = √(0.7² + 0.4²) = 0.806 kN·m
-d = [16 Te/(π τ)]^(1/3) = [16 × 0.806 × 10⁶/(π × 183.3)]^(1/3) = 28.2 mm`]
+["b",`allowed τ = (550 N/mm²)/(2 × 1.5) = 183.3 N/mm²
+Te = √(M² + T²) = √(0.7² + 0.4²) = 0.806 kN·m = 0.806 × 10⁶ N·mm
+d = [16 Te/(π τ)]^(1/3) = [(16 × 0.806 × 10⁶ N·mm)/(π × 183.3 N/mm²)]^(1/3) = 28.2 mm`]
 ]);
 NAGAR.scene(5,9,{
 talk:[
@@ -713,7 +786,8 @@ twice: sag`],
 ["d",`So if I know the curve at each point, I can put all the pieces together and find the whole shape.`],
 ["v",`Yes, that's what integrating does. Once gives you the slope, and twice gives you how far it has sunk. The supports tell you where to start. For a load W in the middle of a beam on two supports:`],
 ["b",`δ = W L³/(48 E I)`],
-["b",`50 000 × 6000³/(48 × 210 000 × 78 × 10⁶) = 13.74 mm`],
+["v",`With numbers: W = 50 kN, L = 6 m, E = 210 000 N/mm² and I = 78 × 10⁶ mm⁴.`],
+["b",`δ = (50 000 N × (6000 mm)³)/(48 × 210 000 N/mm² × 78 × 10⁶ mm⁴) = 13.74 mm`],
 ["h",`What helps the most?`],
 ["d",`The span has the power of 3. If a room is twice as wide, its beam sags eight times as much!`],
 ["v",`Change the span in the first part of [[sagging]] and see how quickly it grows.`],
@@ -733,10 +807,11 @@ twice: sag`],
 ["d",`A water tank stands 2 m from one end of a 6 m beam. Is the sag largest under the tank?`],
 ["v",`Most people would say so. Let's calculate. W is 40 kN and EI is 20 000 kN·m².`],
 ["b",`under a load at a and b from the supports: δ = W a² b²/(3 E I L)
-under the tank, a = 2, b = 4 m: 40 × 2² × 4²/(3 × 20 000 × 6) = 7.11 mm`],
+under the tank, a = 2 m and b = 4 m: δ = (40 kN × (2 m)² × (4 m)²)/(3 × 20 000 kN·m² × 6 m) = 0.00711 m = 7.11 mm`],
 ["b",`the largest, b being the shorter part: δ = W b (L² − b²)^1.5/(9√3 E I L)
-40 × 2 × (36 − 4)^1.5/(9√3 × 20 000 × 6) = 7.74 mm
-it lies at √[(L² − b²)/3] = 3.27 m from the far end, so 2.73 m from the same end`],
+here b = 2 m, and L² − b² = 36 − 4 = 32 m²
+δ = (40 kN × 2 m × (32 m²)^1.5)/(9√3 × 20 000 kN·m² × 6 m) = 0.00774 m = 7.74 mm
+it lies at √[(L² − b²)/3] = √((32 m²)/3) = 3.27 m from the far end, so 6 m − 3.27 m = 2.73 m from the near end`],
 ["g",FIG.offcentre,`Elastic curve (deflected shape). The sag is largest near the middle, not under the load.`],
 ["v",`The bent line of the beam is called the elastic curve. You see it in [[offcentre]].`],
 ["d",`Only 27 cm from the middle! Even though the load is far to the side.`],
@@ -781,15 +856,17 @@ it lies at √[(L² − b²)/3] = 3.27 m from the far end, so 2.73 m from the sa
 ["b",`prop at the tip: w on all of it: R = 3 w L/8
 W in the middle: R = 5W/16`],
 ["b",`a gap first: w L⁴/(8EI) − R L³/(3EI) = gap
-120 kN/m, 6 m, EI = 900 000 kN·m², gap 6 mm: 120 × 6⁴/(8 × 900 000) = 21.6 mm, and each kN pushes back 6³/(3 × 900 000) = 0.08 mm
-21.6 − 0.08 R = 6 → R = 195 kN`],
+an example: 120 kN/m, L = 6 m, EI = 900 000 kN·m², gap 6 mm`],
+["b",`sag without the prop: w L⁴/(8EI) = (120 kN/m × (6 m)⁴)/(8 × 900 000 kN·m²) = 0.0216 m = 21.6 mm
+each kN of R pushes back L³/(3EI) = (6 m)³/(3 × 900 000 kN·m²) = 0.00008 m = 0.08 mm
+21.6 mm − 0.08 mm × R = 6 mm, so R = 15.6/0.08 = 195 kN`],
 ["b",`a spring under the tip, W at the tip: R = W/[1 + 3EI/(k L³)]`],
 ["h",`Energy: can it tell me the sag?`],
-["v",`The beam stores the work of the load, as the bar did in chapter 5.1. If you know this energy U, take its derivative by the load, and you have the sag under the load:`],
+["v",`The beam stores the work of the load, as the bar did in [[5.1#How much energy can a bar take?|chapter 5.1]]. If you know this energy U, take its derivative by the load, and you have the sag under the load:`],
 ["b",`U = ∫ M² dx/(2EI)
 sag under the load W: δ = dU/dW`],
 ["b",`W at a and b from the supports: U = W² a² b²/(6EI L) → δ = W a² b²/(3EI L)`],
-["v",`Carlo Alberto Castigliano found this. You'll use it for frames in Act 6.`],
+["v",`Carlo Alberto Castigliano found this. You'll use it for frames in [[6.3#What is Castigliano's theorem?|chapter 6.3]].`],
 ["h",`How much is allowed?`],
 ["v",`IS 456 says that the final sag should be no more than the span divided by 250. And the part that comes after walls and plaster are in place should be no more than the span divided by 350, or 20 mm, whichever is less.`],
 ["d",`Why is the second one stricter?`],
@@ -824,8 +901,9 @@ NAGAR.lesson(5,11,[
 ["h",`Which way does it bend?`],
 ["d",`A steel section has two moments of inertia. Which one do I use?`],
 ["v",`The smaller one. The column always takes the easiest way out. For a section with 720 cm⁴ one way and 80 cm⁴ the other, held at both ends and 4 m long:`],
-["b",`PE = π² × 200 000 × 800 000/2000² = 394.8 kN`],
-["d",`With 720 I'd have got nine times as much, and I'd have felt very safe. So for a column I'd want a section that is equally stiff in both directions. A tube!`],
+["v",`Both ends are held, so only half of the length counts: Le = 0.5 × 4000 = 2000 mm. And 80 cm⁴ are 800 000 mm⁴.`],
+["b",`PE = π² E I/Le² = (π² × 200 000 N/mm² × 800 000 mm⁴)/(2000 mm)² = 394 800 N = 394.8 kN`],
+["d",`With 720 cm⁴ I'd have got nine times as much, and I'd have felt very safe. So for a column I'd want a section that is equally stiff in both directions. A tube!`],
 ["v",`That's why scaffolding and bus shelters should be made of tubes.`],
 ["h",`Why did you use 2000 and not 4000?`],
 ["v",`Because of the ends. If both ends are held so that they can't turn, the column bends in a different shape, and only half of its length acts like a free column. This is called the effective length. It's the red part in [[euler]], between two points where the column isn't bent.`],
@@ -842,24 +920,26 @@ NAGAR.lesson(5,11,[
 stress at buckling = π² E/λ²`],
 ["g",FIG.slender,`Column strength curve: crushing, Euler and Rankine. Short columns crush and long ones buckle. Real columns in between fail at less than either.`],
 ["v",`This is the column strength curve. The slenderness λ runs sideways, the stress at failure upwards. The level line is crushing, and Euler's curve falls with 1/λ².`],
-["v",`For mild steel, the two lines meet where π² E/λ² = 250, at λ = π √(200 000/250) = 89. Below that the steel yields first. Above, it buckles first.`],
+["v",`For mild steel, the two lines meet where Euler's stress is just the yield stress of 250 N/mm².`],
+["b",`π² E/λ² = 250 N/mm², so λ = π √((200 000 N/mm²)/(250 N/mm²)) = 89`],
+["v",`So the limit is 89. Below that the steel yields first. Above, it buckles first.`],
 ["d",`And near the place where they meet?`],
 ["v",`There both happen at the same time, and real columns fail earlier than either formula says. Rankine joined the two into one.`],
 ["b",`1/P = 1/Pcrush + 1/PE`],
 ["b",`that's the same as P = σc A/(1 + α λ²), with α = σc/(π² E)
 smallest λ for Euler = π √(E/σc)`],
-["b",`from class: cast iron tube 200/160 mm, 4.5 m, both ends fixed, E = 100 000, α = 1/1600
-A = π (200² − 160²)/4 = 11 310 mm²
-k = √(200² + 160²)/4 = 64.0 mm
-λ = 0.5 × 4500/64.0 = 35.1
-σc = α π² E = 617 N/mm²`],
-["b",`Rankine: 617 × 11 310/(1 + 35.1²/1600) = 3940 kN
-Euler: π² × 100 000 × 11 310/35.14² = 9040 kN, far too much, because it would crush first`],
+["b",`from class: cast iron tube 200/160 mm, 4.5 m, both ends fixed, E = 100 000 N/mm², α = 1/1600
+A = (π/4) × ((200 mm)² − (160 mm)²) = 11 310 mm²
+k = √((200 mm)² + (160 mm)²)/4 = 64.0 mm
+λ = (0.5 × 4500 mm)/(64.0 mm) = 35.1
+σc = α π² E = (π² × 100 000 N/mm²)/1600 = 617 N/mm²`],
+["b",`Rankine: P = (617 N/mm² × 11 310 mm²)/(1 + 35.1²/1600) = 3 940 000 N = 3940 kN
+Euler: P = (π² × 100 000 N/mm² × 11 310 mm²)/35.14² = 9 040 000 N = 9040 kN, far too much, because it would crush first`],
 ["h",`What else makes a column weaker?`],
 ["v",`A real column is never quite straight, and its load is never quite in the middle. So it bends a little from the first day. The codes take care of this. IS 456 asks you to design for a small eccentricity:`],
 ["b",`e = L/500 + D/30, but at least 20 mm (IS 456, cl. 25.4)`],
 ["v",`L is the free height of the column and D its width on that side. L/500 stands for a column that isn't quite upright or straight, D/30 for a load that isn't quite in the middle.`],
-["d",`For a 3 m column of 300 mm that's 6 + 10 = 16, so I use 20.`],
+["d",`For a 3 m column of 300 mm that's 6 + 10 = 16 mm, so I use 20 mm.`],
 ["h",`What should be done with this shelter?`],
 ["d",`I don't want to replace the column. If I hold it at the middle, the effective length is halved, and it carries four times as much!`],
 ["v",`Very good. The third part of [[columns]] shows it. One thin brace at the middle does more than a lot of new steel. Buckling needs very little force to stop it, if you catch it in the right place.`]
@@ -891,17 +971,21 @@ NAGAR.lesson(5,12,[
 length: ΔL/L = p d (1 − 2μ)/(4tE)
 volume: p d (5 − 4μ)/(4tE)`],
 ["b",`from class: steel, 1 m wide, 3 m long, 10 mm, 1.5 N/mm², μ = 0.3
-around: 1.5 × 1000/(2 × 10) = 75
-along: half, 37.5 N/mm²
-0.32 mm wider, 0.225 mm longer, 1.68 litres more`],
-["b",`shear in the wall: (75 − 37.5)/2 = p d/(8t)
-across the wall: 75/2 = p d/(4t)`],
+around: σh = p d/(2t) = (1.5 N/mm² × 1000 mm)/(2 × 10 mm) = 75 N/mm²
+along: half of that, 37.5 N/mm²`],
+["b",`p d/(4tE) = (1.5 N/mm² × 1000 mm)/(4 × 10 mm × 200 000 N/mm²) = 0.0001875
+wider by 0.0001875 × (2 − 0.3) × 1000 mm = 0.32 mm
+longer by 0.0001875 × (1 − 0.6) × 3000 mm = 0.225 mm`],
+["b",`volume of the tank = (π/4) × (1 m)² × 3 m = 2.356 m³ = 2356 litres
+more by 0.0001875 × (5 − 1.2) × 2356 litres = 1.68 litres`],
+["b",`largest shear in the wall = p d/(8t) = (75 − 37.5)/2 = 18.75 N/mm²
+across the wall = p d/(4t) = 75/2 = 37.5 N/mm²`],
 ["v",`A seam is weaker than the plate. Divide by its efficiency. The seam along the pipe holds the hoop stress, and the one around it holds the other. So with a weak seam around it, the pipe can also come apart the other way. That's the case in this question from class:`],
 ["b",`with the strength η of the seam: d = 2 t σ η/p from the hoop stress, d = 4 t σ η/p from the other
 15 mm plate, 120 N/mm², 2 N/mm², seams 70 % along and 30 % around
-2 × 15 × 120 × 0.7/2 = 1260 mm
-4 × 15 × 120 × 0.3/2 = 1080 mm
-the smaller one counts: 1080`],
+hoop stress: d = (2 × 15 mm × 120 N/mm² × 0.7)/(2 N/mm²) = 1260 mm
+along: d = (4 × 15 mm × 120 N/mm² × 0.3)/(2 N/mm²) = 1080 mm
+the smaller one counts: 1080 mm`],
 ["h",`What about a ball?`],
 ["v",`However you cut a ball, it looks like the second cut. So it has only pd/4t everywhere, and its wall can be half as thick. That's why gas under high pressure is stored in spheres.`],
 ["b",`ball: Δd/d = p d (1 − μ)/(4tE)
@@ -910,8 +994,8 @@ volume: three times that`],
 ["v",`They're hard to make and they don't stand well. A cylinder with round ends is the usual compromise.`],
 ["h",`How thick must our new pipe be?`],
 ["v",`The new main has a diameter of 300 mm, and the water in the hill tank stands 60 m above it.`],
-["b",`p = unit weight × height = 9.81 × 60/1000 = 0.589 N/mm²
-t = p d/(2 × allowed stress) = 0.589 × 300/(2 × 40) = 2.2 mm`],
+["b",`p = unit weight × height = 9.81 kN/m³ × 60 m = 589 kN/m² = 0.589 N/mm²`],
+["b",`with an allowed stress of 40 N/mm²: t = p d/(2 × allowed stress) = (0.589 N/mm² × 300 mm)/(2 × 40 N/mm²) = 2.2 mm`],
 ["d",`2.2 mm? That's a tin can. Real pipes are much thicker.`],
 ["v",`And for good reason. If someone closes a valve quickly, the pressure can double for a moment. Then you need 4.5 mm. The pipe also has to carry the earth and the lorries above it, it must survive being dropped from a truck, and it rusts for fifty years. You add something for each of these.`],
 ["d",`So the old one had been eaten by rust until the wall was too thin for the next valve that someone closed in a hurry.`],
@@ -920,19 +1004,26 @@ t = p d/(2 × allowed stress) = 0.589 × 300/(2 × 40) = 2.2 mm`],
 ["d",`There's an old steel tank at the works. Its gauge is broken. Can I find out the pressure without opening it?`],
 ["v",`Yes. Glue one strain gauge around it and one along it.`],
 ["v",`Around it the gauge shows 255, along it 60 millionths. The tank is 600 mm wide with a wall of 18 mm. For its steel, μ = 0.3 and E = 200 200 N/mm². The example below shows how you get these two from the gauges.`],
-["b",`along the tank: εl = σl(1 − 2μ)/E → σl = 60 × 10⁻⁶ × 200 200/0.4 = 30.0 N/mm²`],
-["b",`from σl = p d/(4t): p = 4 t σl/d = 4 × 18 × 30.0/600 = 3.6 N/mm²`],
+["b",`along the tank: εl = σl(1 − 2μ)/E, and 1 − 2μ = 0.4
+σl = εl E/(1 − 2μ) = (60 × 10⁻⁶ × 200 200 N/mm²)/0.4 = 30.0 N/mm²`],
+["b",`from σl = p d/(4t): p = 4 t σl/d = (4 × 18 mm × 30.0 N/mm²)/(600 mm) = 3.6 N/mm²`],
 ["h",`When is a wall no longer thin?`],
 ["d",`We said that the stress is the same through the whole wall. Is that true if the wall is very thick?`],
 ["v",`No. In a thick wall, the inner layers are stretched much more than the outer ones. Gabriel Lamé found how it's spread.`],
 ["b",`σθ = A + B/r²
 σr = A − B/r²`],
 ["v",`You find A and B from the two edges. Inside, σr is minus the pressure, and outside it's zero.`],
-["b",`from class: 160 mm wide inside, 8 N/mm², 35 allowed: A + B/6400 = 35, B/6400 − A = 8 → A = 13.5, B = 137 600`],
-["b",`outside: r² = B/A → r = 101 mm, so 21 mm thick`],
+["b",`from class: 160 mm wide inside, so r = 80 mm and r² = 6400 mm²
+the pressure is 8 N/mm², and 35 N/mm² are allowed in the wall
+at the inside: A + B/6400 = 35 and B/6400 − A = 8
+add both: 2B/6400 = 43, so B = 137 600 N
+A = 35 − 21.5 = 13.5 N/mm²`],
+["b",`outside the pressure is zero: B/r² = A
+r = √(B/A) = √((137 600 N)/(13.5 N/mm²)) = 101 mm
+thickness = 101 mm − 80 mm = 21 mm`],
 ["b",`thick ball: σθ = A + B/r³
 σr = A − 2B/r³`],
-["v",`For a pipe of 100 mm inner and 150 mm outer radius with 20 N/mm² inside, the hoop stress is 52 at the inside and 32 at the outside.`],
+["v",`For a pipe of 100 mm inner and 150 mm outer radius with 20 N/mm² inside, the hoop stress is 52 N/mm² at the inside and 32 N/mm² at the outside.`],
 ["g",FIG.lame,`Hoop stress distribution (Lamé's equations). A thick wall. The thin-wall formula gives only one value for the whole wall.`],
 ["v",`This is the hoop stress distribution, [[lame]]. The radius r runs sideways and the hoop stress σ_θ upwards. It's largest at the inner edge.`],
 ["d",`So making the wall thicker and thicker helps less and less, because the outer part hardly works.`],

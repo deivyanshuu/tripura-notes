@@ -39,10 +39,10 @@ more than that: slender`],
 ["v",`Take an I-section that is 300 mm deep. The flange sticks out by 70 mm and is 12.4 mm thick.`],
 ["b",`b/t_f = (70 mm)/(12.4 mm) = 5.6, less than 9.4 → plastic`],
 ["h",`What is the full strength of a beam?`],
-["d",`In Act 5 the stress was largest at the outside and zero in the middle. So only the outermost fibre reached fy.`],
+["d",`In [[5.4#How is the stress spread over the height?|chapter 5.4]] the stress was largest at the outside and zero in the middle. So only the outermost fibre reached fy.`],
 ["v",`That's the first yield. But steel can stretch. If you load it further, the outer fibres stay at fy, and the next ones inside catch up, until the whole section is at fy.`],
 ["g",FIG.plastic,`Stress distribution from first yield to the plastic moment. From the first yield to the full plastic moment.`],
-["v",`At the first yield the moment is f_y Z_e, with Z_e = I/y from Act 5. When the whole section yields, half of its area is pulled with f_y and the other half is pressed with f_y. Each part times its distance from the middle gives Z_p:`],
+["v",`At the first yield the moment is f_y Z_e, with Z_e = I/y from [[5.4#How do I use it?|chapter 5.4]]. When the whole section yields, half of its area is pulled with f_y and the other half is pressed with f_y. Each part times its distance from the middle gives Z_p:`],
 ["v",`The flanges are 140 × 12.4 mm. Their middles are h − t_f = 300 − 12.4 = 287.6 mm apart. The web is 7.5 mm thick and d = 300 − 2 × 12.4 = 275.2 mm high.`],
 ["b",`Z_p = b_f t_f (h − t_f) + t_w d²/4
 flanges: 140 mm × 12.4 mm × 287.6 mm = 499 300 mm³
@@ -62,7 +62,7 @@ web of 7.5 mm: V_d = (300 mm × 7.5 mm × 250 N/mm²)/(√3 × 1.10) = 295 000 N
 ["v",`Yes. Go the other way round: from the moment to the Z_p that you need, and then into the table of rolled sections.`],
 ["b",`Z_p needed = M × 1.10/f_y = (168.75 × 10⁶ N·mm × 1.10)/(250 N/mm²) = 742 500 mm³
 the table gives 889 600 mm³ for ISMB 350: M_d = (889 600 mm³ × 250 N/mm²)/1.10 = 202 × 10⁶ N·mm = 202 kN·m, enough`],
-["v",`And you still have the sag. You know the formula from Act 5. Use the load without factors, 27 kN/m. I of this section is 13 630 cm⁴.`],
+["v",`And you still have the sag. You know the formula from [[5.10#Which formulas should I know?|chapter 5.10]]. Use the load without factors, 27 kN/m. I of this section is 13 630 cm⁴.`],
 ["v",`In N and mm: 27 kN/m is 27 N/mm, and 13 630 cm⁴ are 136.3 × 10⁶ mm⁴.`],
 ["b",`δ = 5 w L⁴/(384 E I) = (5 × 27 N/mm × (6000 mm)⁴)/(384 × 200 000 N/mm² × 136.3 × 10⁶ mm⁴) = 16.7 mm
 allowed: span/300 = (6000 mm)/300 = 20 mm, so it's fine`],
@@ -344,11 +344,11 @@ NAGAR.lesson(9,4,[
 ["v",`[[buckcurves]] shows the buckling curves a, b, c and d of IS 800. The slenderness KL/r runs sideways and the design stress f_cd upwards. Curve a is the best, d the worst. The two marked points belong to the leg of our tower, 118 with its brace and 38 without. We'll calculate both in a moment.`],
 ["t",`<table><caption>Five ways for a column to fail</caption><thead><tr><th>Way</th><th>Which columns</th></tr></thead><tbody><tr><td>Squashing</td><td>short and thick</td></tr><tr><td>Local buckling</td><td>thin flanges or webs</td></tr><tr><td>Bending out</td><td>the usual one, about the weak axis</td></tr><tr><td>Twisting</td><td>thin open sections, like a cross</td></tr><tr><td>Bending and twisting together</td><td>angles, channels, T-sections</td></tr></tbody></table>`],
 ["h",`How do I use them?`],
-["v",`The leg is 5600 mm² in area, and its radius of gyration about the weak axis is 30 mm. In Act 1 and Act 5 we called it k. IS 800 writes r, and K is now the factor for how the ends are held. With the brace, the free length is 3 m.`],
+["v",`The leg is 5600 mm² in area, and its radius of gyration about the weak axis is 30 mm. In [[1.8#What are Z and k?|chapter 1.8]] we called it k. IS 800 writes r, and K is now the factor for how the ends are held. With the brace, the free length is 3 m.`],
 ["b",`slenderness: KL/r = (3000 mm)/(30 mm) = 100`],
 ["b",`Euler's stress: f_cc = π² E/(KL/r)² = (π² × 200 000 N/mm²)/100² = 197 N/mm²
 λ = √(f_y/f_cc) = √((250 N/mm²)/(197 N/mm²)) = 1.125, a pure number`],
-["v",`Be careful with λ. In chapter 5.11 it was the length divided by the radius. IS 800 uses it for the root of these two stresses.`],
+["v",`Be careful with λ. In [[5.11#When is a column long?|chapter 5.11]] it was the length divided by the radius. IS 800 uses it for the root of these two stresses.`],
 ["v",`Then comes the imperfection. For this section it's class b, with α = 0.34.`],
 ["b",`φ = 0.5 × [1 + α (λ − 0.2) + λ²], 0.2 because very short columns don't buckle
 φ = 0.5 × [1 + 0.34 × (1.125 − 0.2) + 1.125²] = 1.290`],
@@ -391,7 +391,7 @@ P_d = A fcd = 5600 mm² × 38.5 N/mm² = 216 000 N = 216 kN`],
 ["v",`Very little, about 2 to 2.5 % of the load in the leg. But it must be there, and it must be stiff. And check it every few years, because when it's gone, the tower doesn't look any different.`],
 ["h",`Why are some columns made of two parts?`],
 ["d",`Old factories have columns made of two channels with thin zigzag strips between them. Is that to save steel?`],
-["v",`Yes. You see such columns in [[laced94]]. If you move the two channels apart, the radius of gyration gets larger, as you know from Act 1. But they have to act together. The strips, called lacing, make sure of that.`],
+["v",`Yes. You see such columns in [[laced94]]. If you move the two channels apart, the radius of gyration gets larger, as you know from [[1.8#What are Z and k?|chapter 1.8]]. But they have to act together. The strips, called lacing, make sure of that.`],
 ["g",FIG.laced94,`Two channels joined by lacing and by battens.`],
 ["d",`And the strips also carry almost nothing?`],
 ["v",`They're calculated for a sideways force of 2.5 % of the load. For 900 kN, that's 22.5 kN.`],
@@ -427,7 +427,7 @@ talk:[
 ["d",`Bhagavān, this brace weighs no more than a bicycle. The leg carries forty tonnes. Can the loss of something so small bend something so strong?`],
 ["v",`It can. The brace wasn't carrying the tank. It was only holding the leg in the middle. Do you remember the column of the bus shelter?`],
 ["d",`If you hold it at the middle, it's four times as strong. So when the brace rusted away, the leg lost that.`],
-["v",`Yes. In Act 5 we used Euler's formula for a perfect column. Real columns are less than perfect. Now we'll see how the code deals with that.`]
+["v",`Yes. In [[5.11#Why does a long column bend out?|chapter 5.11]] we used Euler's formula for a perfect column. Real columns are less than perfect. Now we'll see how the code deals with that.`]
 ],
 feeling:`<p>Real columns are never quite straight, so they fail below Euler's load. IS 800 gives curves for four classes of section. The slenderness, the free length divided by the radius of gyration, decides nearly everything. A light brace at the middle can make a leg three times as strong. So look after the small members as well.</p>`,
 voice:{who:`The leg of the tower speaks`,text:`<p>A little brace, as thin as bone,<br>once held me at my waist, no more.<br>I thought I carried all alone<br>the tank that forty houses bore.</p><p>It rusted, fell, and no one came.<br>That very night I felt me sway.<br>It carried nothing. All the same<br>it was what let me stand all day.</p>`},
@@ -610,7 +610,7 @@ share left = 1/1.83² = 0.30, so only 30 %`],
 ["v",`With stiffeners at a distance c, k_v is larger: 5.35 + 4/(c/d)² if c is more than d, and 4 + 5.35/(c/d)² if it's less.`],
 ["v",`That's the simple way. The tension field gives more. But the slanted pull needs something to hold on to on both sides. In the last field there's no neighbour. So calculate that one the simple way, or make the end stiffener very strong.`],
 ["b",`weld between flange and web, for each mm: V × A_f ȳ/I`],
-["v",`It stops the two from sliding along each other, just as in the beam of planks in Act 5.`]
+["v",`It stops the two from sliding along each other, just as in the beam of planks in [[5.5#What slides inside a beam?|chapter 5.5]].`]
 ]);
 NAGAR.scene(9,6,{
 talk:[
@@ -729,7 +729,7 @@ M_p = Z_p f_y = 330 000 mm³ × 250 N/mm² = 82.5 × 10⁶ N·mm = 82.5 kN·m`],
 ["v",`The load goes on growing, until so many places have become hinges that the frame can move freely.`],
 ["g",FIG.hinges,`Collapse mechanism of a fixed beam. A fixed beam on its way to collapse. Three hinges are needed.`],
 ["b",`hinges needed = number of extra forces + 1`],
-["d",`In Act 6 we counted the spare forces. So each one of them has to be used up, and then one more hinge makes it fall.`],
+["d",`In [[6.1#What if it has more than enough?|chapter 6.1]] we counted the spare forces. So each one of them has to be used up, and then one more hinge makes it fall.`],
 ["v",`Hinges can only form in certain places: at fixed ends, at stiff corners, under a single load, where the section changes (on the weaker side), and where the shear is zero under a spread load.`],
 ["v",`Sometimes fewer are enough, if only a part comes down, like an overhang. That's a partial collapse.`],
 ["v",`And only if all hinges come at the same moment, the reserve is S alone. If they come one after the other, there's more, because the moment moves to other places. For the fixed beam with an even load: S × 16/12.`],
