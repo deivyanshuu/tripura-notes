@@ -21,7 +21,7 @@ NAGAR.lesson(1,1,[
 ["v",`[[rvstheta]] is the resultant–angle curve. The angle θ runs sideways, the resultant R upwards. At 0° it's the sum, 700 N, and at 180° only the difference, 100 N.`],
 ["h",`Which way does it point?`],
 ["v",`Measure the angle from the first wire towards the second. Split the 300 N pull into a part along the first wire and a part across it. The part across, divided by everything along, is the tangent of the angle.`],
-["b",`tan α = Q sin θ/(P + Q cos θ) = 259.8/550 = 0.4724 → α = 25.3°`],
+["b",`tan α = Q sin θ/(P + Q cos θ) = 300 sin 60°/(400 + 300 cos 60°) = 259.8/550 = 0.4724 → α = 25.3°`],
 ["d",`It is closer to the 400 N wire. That makes sense, because the stronger one pulls it to its own side.`],
 ["v",`And the missing wire should stand exactly opposite, at 180° to this direction, and pull with 608 N. Then nothing is left to make the pole lean.`],
 ["h",`What if there are many forces?`],

@@ -629,7 +629,7 @@ NAGAR.lesson(4,9,[
 ["v",`They pull each other when they're far apart, and push when they come too close. In between there's a distance where both are equal, and there they stay. The deeper the hollow in which they sit, the stronger the bond and the higher the melting point. And the steeper its walls, the stiffer the material.`],
 ["t",`<table><caption>Bonds</caption><thead><tr><th>Name</th><th>How</th><th>Example</th></tr></thead><tbody><tr><td>Ionic</td><td>one atom gives an electron, the other takes it</td><td>salt: hard, brittle, insulates</td></tr><tr><td>Covalent</td><td>two atoms share electrons, in fixed directions</td><td>diamond, silicon</td></tr><tr><td>Metallic</td><td>all share a cloud of loose electrons</td><td>bends, conducts</td></tr><tr><td>Van der Waals</td><td>weak pull between small dipoles</td><td>between the chains of a plastic</td></tr></tbody></table>`],
 ["b",`how ionic a bond is = 1 − e^[−(x_A − x_B)²/4]
-sodium 0.9 and chlorine 3.0: 1 − e^(−1.10) = 67 %`],
+sodium 0.9 and chlorine 3.0: (3.0 − 0.9)²/4 = 1.10, 1 − e^(−1.10) = 67 %`],
 ["v",`In neat layers, like oranges on a fruit stall. There are a few ways to stack them. In iron at room temperature, there's one atom at each corner of a cube and one in its middle. This is called BCC, on the left in [[crystals]]. In aluminium and copper, there's one in the middle of each face. This is FCC.`],
 ["g",FIG.crystals,`Two ways to stack atoms. FCC is packed more tightly.`],
 ["b",`BCC fills 68 % of the space
@@ -735,6 +735,7 @@ NAGAR.lesson(4,10,[
 ["b",`V = I R
 R = ρ L/A
 for each area and each metre: J = σ E, with σ = 1/ρ`],
+["v",`Copper resists very little. Its ρ was measured as 1.72 × 10⁻⁸ ohm times metre.`],
 ["b",`100 m of copper, 2.5 mm²: 1.72 × 10⁻⁸ × 100/(2.5 × 10⁻⁶) = 0.69 ohm`],
 ["d",`How fast does it drift? At the speed of light?`],
 ["b",`J = n e v_d

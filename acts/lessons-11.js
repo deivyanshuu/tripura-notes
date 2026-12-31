@@ -206,7 +206,7 @@ R = 200: 200/(997 × 2 441 000) = 8.2 × 10⁻⁸ m/s = 7.1 mm per day`],
 ["b",`E = C (e_w − e_a)
 Meyer, in mm for a month: C (e_w − e_a)(1 + 0.062 V), C = 11 for deep lakes, 15 for small ponds`],
 ["b",`Rohwer, in mm for a day: 0.771 (1.465 − 0.00073 p)(0.44 + 0.0733 V)(e_w − e_a)`],
-["v",`The pressures are in mm of mercury, V is the wind in km/h.`],
+["v",`The numbers in both were found with pans of water that people measured for years. The pressures are in mm of mercury, V is the wind in km/h.`],
 ["t",`<table><caption>More or less evaporation</caption><thead><tr><th>Cause</th><th>Effect</th></tr></thead><tbody><tr><td>More sun, more wind, warmer water</td><td>more</td></tr><tr><td>Lower air pressure, as in the hills</td><td>a little more</td></tr><tr><td>Salt in the water</td><td>2 to 3 % less in the sea</td></tr><tr><td>Large lake</td><td>fewer mm than a small pond, because its air is already moist</td></tr><tr><td>Deep lake</td><td>stores heat, so less in summer and more in winter</td></tr></tbody></table>`],
 ["v",`To save water, make the surface small and the lake deep. Cover small ponds. Or spread a very thin film of cetyl alcohol on it, which lets air through but hardly any vapour.`],
 ["h",`And how much do the plants drink?`],
@@ -315,7 +315,7 @@ y = (16.7/2.66)^(3/8) = 1.99 m, so 2 m deep and 4 m wide`],
 ["b",`with A in hectares: Q = C I A/360
 mixed surfaces: C = (C₁A₁ + C₂A₂ + ...)/A`],
 ["b",`30 % with 0.4 and 70 % with 0.6: C = 0.3 × 0.4 + 0.7 × 0.6 = 0.54`],
-["v",`For the time of concentration, Z. P. Kirpich gave a formula, with the longest way L in metres and its slope S:`],
+["v",`For the time of concentration, Z. P. Kirpich gave a formula. He fitted its numbers to small catchments that he had measured, with the longest way L in metres and its slope S:`],
 ["b",`t_c = 0.0195 L^0.77/S^0.385 minutes
 2000 m at 1 in 100: 0.0195 × 2000^0.77/0.01^0.385 = 40 minutes`],
 ["v",`Lines from which the water needs the same time to the outlet are called isochrones. The rational method is good up to about 50 km². For larger ones there are formulas from experience:`],

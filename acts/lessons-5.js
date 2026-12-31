@@ -35,6 +35,7 @@ steel, 80 kN, 1000 mm², 1 m: 80 000² × 1000/(2 × 1000 × 200 000) = 16 000 N
 ["v",`Agree on a small permanent stretch, 0.2 %. Draw a line from there, parallel to the first part. Where it meets the curve is the 0.2 % proof stress. For this bar it was 55 kN.`],
 ["b",`stress = load/area, and the bar of 10 mm has π × 10²/4 = 78.54 mm²
 proof stress = 55 000/78.54 = 700 N/mm²`],
+["v",`The testing machine showed 70 kN at the most, and 60 kN when the bar broke. By then it had become thinner in one place, only 8 mm, and there it has π × 8²/4 = 50.27 mm².`],
 ["b",`highest stress = 70 000/78.54 = 891 N/mm²`],
 ["b",`at the break, with the old area: 60 000/78.54 = 764 N/mm²`],
 ["b",`at the break, with the real area: 60 000/50.27 = 1194 N/mm²`],

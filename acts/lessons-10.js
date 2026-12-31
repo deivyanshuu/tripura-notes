@@ -513,6 +513,7 @@ Re = ρ V D/μ = 900 × 1.78 × 0.05/0.1 = 802, laminar
 ["b",`V = (Δp/L) B²/(12 μ) = ⅔ u_max
 if one plate moves with U, add U y/B to the speed`],
 ["v",`When it's turbulent, whirls carry fast water outward and slow water inward. That works like an extra viscosity, and Prandtl described it with a mixing length of 0.4 y, y being the distance from the wall. Then the speed follows a logarithm:`],
+["v",`The two numbers in it come from the 0.4: 2.303/0.4 = 5.75, and 1.5/0.4 = 3.75.`],
 ["b",`u* = √(τ₀/ρ)
 (u_max − u)/u* = 5.75 log(R/y)
 u_max = V + 3.75 u*`],
@@ -677,7 +678,9 @@ R = A/P: area of the water divided by the wet edge`],
 ["v",`With weeds, n becomes 0.025.`],
 ["b",`V = old speed × old n/new n = 1.20 × 0.015/0.025 = 0.72 m/s`],
 ["g",FIG.manning,`Cross-section with normal depths. How deep the same 7.2 m³/s stands in the clean and in the weedy canal.`],
-["b",`for the same 7.2 m³/s, the water must now be 2.19 m deep`],
+["v",`The depth stands in A and in R, so you find it by trying. Take 2.19 m: A = 4 × 2.19 = 8.76 m², R = 8.76/8.38 = 1.045 m.`],
+["b",`V = (1/0.025) × 1.045^(2/3) × √0.0004 = 0.82 m/s
+Q = 0.824 × 8.76 = 7.2 m³/s, so it fits: 2.19 m deep`],
 ["v",`[[manning]] shows both levels.`],
 ["d",`69 cm higher! So cleaning a canal isn't housekeeping. It's a part of its strength.`],
 ["t",`<table><caption>Measures of a channel (side slope m to 1, depth y)</caption><thead><tr><th>Shape</th><th>Area A</th><th>Wet edge P</th><th>Width at the top T</th></tr></thead><tbody><tr><td>Rectangle</td><td>B y</td><td>B + 2y</td><td>B</td></tr><tr><td>Triangle</td><td>m y²</td><td>2y √(1 + m²)</td><td>2 m y</td></tr><tr><td>Trapezium</td><td>(B + m y) y</td><td>B + 2y √(1 + m²)</td><td>B + 2 m y</td></tr></tbody></table>`],
@@ -770,6 +773,9 @@ push = ½ γ (y₁² − y₂²) − ρ q (V₂ − V₁)
 ["b",`from class: 0.9 m deep, 1.5 m/s, the gate closes: y₂ = 1.40 m, V_w = 2.7 m/s`],
 ["t",`<table><caption>Four surges</caption><thead><tr><th>Gate</th><th>Upstream</th><th>Downstream</th></tr></thead><tbody><tr><td>is closed</td><td>water rises</td><td>water falls</td></tr><tr><td>is opened</td><td>water falls</td><td>water rises</td></tr></tbody></table>`],
 ["v",`A rising wave stays steep, because its deeper back runs faster than its front. A falling one gets flatter and longer. For that one use V + 2√(g y) = constant.`],
+["v",`Here too you try a depth until the flow is right.`],
+["b",`before: 0.5 + 2√(9.81 × 3) = 11.35 m/s
+with 2.66 m: V = 11.35 − 2√(9.81 × 2.66) = 1.13 m/s, and q = 1.13 × 2.66 = 3.0 m²/s, right`],
 ["b",`gate opened, 3 m deep, 0.5 m/s, so that q goes from 1.5 to 3: y₂ = 2.66 m, V₂ = 1.13 m/s`],
 ["v",`In my class this came out as 0.2 m and 15 m/s. That's the other solution of the equation, and it makes no sense here.`]
 ]);
@@ -908,6 +914,7 @@ y₂ = 0.20 × [√(1 + 8 × 7.57²) − 1] = 4.08 m`],
 ["v",`No. It depends on Fr₁. Up to 1.7 you see only small waves. From 2.5 to 4.5 the jump swings back and forth and sends waves far down the river, which eat the banks. From 4.5 to 9 it's steady, the best kind. Above that it's very rough.`],
 ["t",`<table><caption>Five kinds of jump</caption><thead><tr><th>Fr₁</th><th>Name</th><th>y₂/y₁</th><th>Energy lost</th></tr></thead><tbody><tr><td>1 to 1.7</td><td>waves only (undular)</td><td>up to 2</td><td>below 5 %</td></tr><tr><td>1.7 to 2.5</td><td>weak</td><td>2 to 3</td><td>5 to 18 %</td></tr><tr><td>2.5 to 4.5</td><td>swinging</td><td>3 to 6</td><td>18 to 45 %</td></tr><tr><td>4.5 to 9</td><td>steady</td><td>6 to 12</td><td>45 to 70 %</td></tr><tr><td>above 9</td><td>strong, rough</td><td>above 12</td><td>above 70 %</td></tr></tbody></table>`],
 ["b",`share lost: E_L/E₁ = (r − 1)³/[4 r (1 + Fr₁²/2)], with r = y₂/y₁`],
+["v",`The length can't be calculated, only measured.`],
 ["b",`length of the jump: about 6.9 × (y₂ − y₁), or 5 to 6 times y₂`],
 ["d",`Ours is 4.52, right at the edge. With a bit less, it would swing.`],
 ["v",`Yes. So I'd change the basin so that Fr₁ gets a little larger. Lower the floor, and the water comes down faster.`]
@@ -1073,7 +1080,7 @@ height = 28.6 × 33.9/9.81 = 99 m`],
 ["g",FIG.npsh,`Net positive suction head (NPSH) diagram. What's left of the pressure of the air at the entrance of the pump.`],
 ["b",`NPSH = air pressure − vapour pressure − height of the pump − friction, all as metres of water
 10.33 − 0.24 − 4.0 − 0.5 = 5.59 m`],
-["v",`This is called the net positive suction head available. The maker of the pump tells you how much it needs. If you have less, the water boils.`],
+["v",`10.33 m is the air at sea level. 0.24 m is the vapour pressure of water at 20 °C. The pump stands 4 m above the water, and the pipe up to it uses 0.5 m. What's left is called the net positive suction head available. The maker of the pump tells you how much it needs. If you have less, the water boils.`],
 ["d",`This pump stands 6 m above the river in summer.`],
 ["b",`NPSH = 10.33 − 0.24 − 6.0 − 0.5 = 3.59 m`],
 ["v",`Move the pump higher in the first part of [[suck]] until it fails. In [[GEoYwmEK6sE]] you can hear how a real one sounds then.`],

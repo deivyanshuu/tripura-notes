@@ -472,8 +472,8 @@ bad ones that still slip through = P_a p (N − n)/N`],
 ["v",`And if there's a discount for large orders, calculate the whole cost at each step of the price.`],
 ["b",`2500 a year, 100 for each order, storing 25 % of the price, 10 rupees, from 500 pieces 9:`],
 ["b",`at 9: √(2 × 2500 × 100/2.25) = 471, but that isn't 500
-at 10: √(2 × 2500 × 100/2.50) = 447 → 26 118 a year
-with 500 at 9: 500 + 562.5 + 22 500 = 23 563. So order 500`],
+at 10: √(2 × 2500 × 100/2.50) = 447, costs 25 000 + 559 + 559 = 26 118 a year
+with 500 at 9: 5 orders × 100 = 500, storing 250 × 2.25 = 562.5, goods 2500 × 9 = 22 500, together 23 563. So order 500`],
 ["v",`When do you order again? When what's left just lasts until the lorry comes: use in a day × days of waiting, and some more for safety.`],
 ["t",`<table><caption>Which things need your eye?</caption><thead><tr><th>Sorted by</th><th>Groups</th></tr></thead><tbody><tr><td>Money in a year (ABC)</td><td>A: few things, about 70 % of the money, count them often. C: many things, little money</td></tr><tr><td>Need (VED)</td><td>vital, essential, desirable</td></tr><tr><td>Getting it (SDE)</td><td>scarce, difficult, easy</td></tr><tr><td>Movement (FSN)</td><td>fast, slow, not moving</td></tr></tbody></table>`],
 ["b",`how often the store is turned over = cost of what you sold/average stock

@@ -12,6 +12,7 @@ NAGAR.lesson(13,1,[
 ["v",`[[climb131]] shows how the road finds this length. In the third part of [[floodway]] you can change the slope yourself.`],
 ["d",`So even if it's only 600 m away in a straight line, the road has to be four times as long.`],
 ["v",`And in a bend, the engine already works harder. So there you make the slope a little gentler. And place the sharp hairpin bends where the hill is flat and firm. [[g-hairpin]] shows one.`],
+["v",`The rule is from the road code and comes from experience:`],
 ["b",`take away (30 + R)/R %, but not more than 75/R %, with R in metres`],
 ["b",`6 % slope, R = 50 m: 80/50 = 1.6, but at most 75/50 = 1.5
 so the slope may be 6 − 1.5 = 4.5 %`],
@@ -121,6 +122,7 @@ the road could give 0.70, so the brakes work at 74 %`],
 T = √(4 s/a)
 d₂ = v_B T + 2 s
 d₃ = v T`],
+["v",`The gap is what B drives in 0.7 seconds, and 6 m for the car itself.`],
 ["b",`s = 0.7 v_B + 6 m is the gap between the cars, a the acceleration. If you don't know v_B, take 16 km/h less than the design speed`],
 ["b",`from class: 90 km/h, a = 0.833 m/s²: V_B = 90 − 16 = 74 km/h, v_B = 74/3.6 = 20.6 m/s
 d₁ = 20.6 × 2 = 41 m, 2 s to decide
@@ -168,6 +170,7 @@ take the largest: 112 m`],
 ["b",`other heights: N S²/(√(2H) + √(2h))²`],
 ["b",`4.4 = (√(2 × 1.2) + √(2 × 0.15))², the eye 1.2 m and the obstacle 0.15 m above the road
 summit: N = 0.065, S = 120 m: L = N S²/4.4 = 0.065 × 14 400/4.4 = 213 m, longer than 120, fine`],
+["v",`And the 1.5 + 0.035 S of the dip? The lamp is 0.75 m high, and its light rises by tan 1° = 0.0175 of the way. Both count twice: 2 × 0.75 = 1.5 and 2 × 0.0175 = 0.035.`],
 ["b",`dip: 1 in 30 down, 1 in 25 up, 100 km/h: N = 1/30 + 1/25 = 0.0733, S = 182 m
 L = N S²/(1.5 + 0.035 S) = 0.0733 × 182²/7.87 = 309 m, for lamps 0.75 m high that shine 1° upward
 comfort: 102 m
@@ -321,6 +324,7 @@ N = 365 × A × 21.6 × D × F = 365 × 2000 × 21.6 × 0.5 × 3.23 = 25.4 milli
 ["b",`down to half the gap d: one wheel, P
 below twice the distance S: 2P
 between: a straight line on log paper`],
+["v",`From P to 2P the logarithm grows by log 2 = 0.301. This is shared out between the depths d/2 and 2S.`],
 ["b",`log(ESWL) = log P + 0.301 log(2z/d)/log(4S/d)`],
 ["b",`from class: 20 kN each, S = 400, tyre 240 wide, so d = 160 mm: 20 kN down to 80 mm, 40 kN below 800 mm, at 500 mm 34.7 kN`],
 ["h",`What should be done here?`],
@@ -345,6 +349,7 @@ why:[`This is the axle that was chosen as the unit: a single axle with twin whee
 NAGAR.lesson(13,5,[
 ["h",`How much does a corner bear?`],
 ["v",`At the corner, the slab sticks out like a small balcony. H. M. Westergaard calculated it in 1926.`],
+["v",`At the distance x from the tip the corner is 2x wide, and the moment is P x. With Z = 2x h²/6, x drops out, and P x/Z = 3P/h² is left. The bracket makes it smaller, because the tyre isn't a point and the ground helps.`],
 ["b",`σ = (3P/h²) × [1 − (a√2/l)^0.6]`],
 ["g",FIG.slab135,`The corner of our slab, seen from above and from the side.`],
 ["v",`Find the letters in [[slab135]]. P is the wheel, h the thickness, a the size of the area where the tyre touches. And l tells you how far the slab spreads the load. It's larger for a thick slab on soft ground.`],
@@ -354,11 +359,13 @@ E: stiffness of the concrete, h: thickness of the slab, μ = 0.15, k: how hard t
 ["b",`P = 5100 kg, h = 30 cm, a = 16 cm, so a√2 = 22.6 cm
 σ = (3 × 5100/30²) × [1 − (22.6/101.5)^0.6] = 10.1 kg/cm²`],
 ["v",`k is the spring of the soil. You press a plate of 75 cm until it sinks 1.25 mm, and divide the pressure by that. With a smaller plate you must correct:`],
+["v",`1.25 mm is 0.125 cm.`],
 ["b",`k = p/0.125 in kg/cm³
 k₁ d₁ = k₂ d₂: 8 with a 30 cm plate is 8 × 30/75 = 3.2`],
 ["b",`the plate sinks 1.18 p a/E, a tyre 1.5 p a/E, because a tyre is soft`],
 ["b",`size of the tyre mark: a = √[P/(π × tyre pressure)]`],
 ["v",`For the middle and the edge of the slab, Westergaard has two more formulas. The load spreads a little inside the slab, so he uses b and not a:`],
+["v",`You can't find their numbers by hand. They come from the equation of a thin plate on springs, worked out for μ = 0.15.`],
 ["b",`b = √(1.6 a² + h²) − 0.675 h, if a is less than 1.724 h; otherwise b = a`],
 ["b",`middle: 0.316 (P/h²)[4 log(l/b) + 1.069]
 edge: 0.572 (P/h²)[4 log(l/b) + 0.359]`],
@@ -696,8 +703,10 @@ on 1024 m: 1024 × 20/13 = 1576 sleepers`],
 ["d",`If I tilt it for the fast one, the slow one presses on the inner rail. If I tilt it for the slow one, the fast one presses outward.`],
 ["v",`So you choose a speed in between, and allow the fast one a certain lack, 75 mm.`],
 ["b",`V_max = √[127 R (e + 75)/G] = √[127 × 875 × (100.8 + 75)/1750] = 106 km/h`],
+["v",`√(127/1750) is 0.27, always the same on broad gauge. So you can write it shorter:`],
 ["b",`short: V = 0.27 √[R (e + 75)], R in m, e in mm`],
 ["v",`On a railway, a bend is given in degrees: the angle for 30.5 m of track. 2° means 875 m. How do you measure it? Stretch a string along the rail and measure the gap in the middle:`],
+["v",`D degrees are D/360 of the whole circle, 2π R. So R = 30.5 × 360/(2π D) = 1750/D. And the gap in the middle of a string of the length c is c²/(8R). In millimetres 1000/8 = 125.`],
 ["b",`R = 1750/D
 gap in mm = 125 c²/R
 8 m string, 200 m radius: 125 × 8²/200 = 40 mm`],
@@ -709,6 +718,7 @@ gap in mm = 125 c²/R
 too much = given − needed
 50 km/h on this bend needs 39.4 mm: 85.8 − 39.4 = 46.4 mm too much`],
 ["t",`<table><caption>Limits</caption><thead><tr><th>Gauge</th><th>Broad, 1676 mm</th><th>Metre, 1000 mm</th></tr></thead><tbody><tr><td>Distance of the rail middles G</td><td>1750 mm</td><td>1058 mm</td></tr><tr><td>Most tilt</td><td>165 mm</td><td>90 mm</td></tr><tr><td>Lack for the fast ones</td><td>75 mm, 100 from 100 km/h</td><td>50 mm</td></tr><tr><td>Too much for the slow ones</td><td>75 mm</td><td>65 mm</td></tr></tbody></table>`],
+["v",`Why these numbers? The tilt may grow by 35 mm in each second, and V/3.6 is the way of one second: 1/(35 × 3.6) = 0.008. And it may rise only 1 in 720, that's 0.72 m for each mm.`],
 ["b",`the tilt must grow slowly. Length of the transition: the largest of 0.008 e V, 0.008 e_d V and 0.72 e`],
 ["b",`2°, 90 km/h, e = 65: needed 1750 × 90²/(127 × 875) = 127.6, so e_d = 127.6 − 65 = 62.6 mm
 the three lengths: 0.008 × 65 × 90 = 46.8, 0.008 × 62.6 × 90 = 45.1 and 0.72 × 65 = 46.8 m. Take 47 m
@@ -726,7 +736,7 @@ branch 8°, R = 219 m: V = √(127 × 219 × 51.6/1750) = 28.6 km/h`],
 ["d",`So for a railway, a slope that I wouldn't even notice on a bicycle is a mountain.`],
 ["v",`Here's the whole sum, with W the weight of the train:`],
 ["b",`R = W (0.0016 + 0.00008 V + 0.0000006 V²) + W/N + 0.0004 D W`],
-["v",`Rolling, shaking, air, then the slope 1 in N, and the bend of D degrees. On metre gauge it's 0.0003 for the bend.`],
+["v",`The first three numbers were measured with real trains. They stand for rolling, shaking and air. Then come the slope 1 in N, and the bend of D degrees. On metre gauge it's 0.0003 for the bend.`],
 ["b",`800 t, 50 km/h, 1 in 250, 2°: 1.28 + 3.2 + 1.2 + 3.2 + 0.64 = 9.52 t`],
 ["b",`pull = μ × load on one driving axle × number of them: 0.17 × 22 × n = 9.52: n = 2.55, so 3 axles`],
 ["v",`A bend costs as much as a slope of 0.04 % for every degree. So on a bend you make the slope gentler by that much.`],
@@ -954,6 +964,7 @@ runway 2774 − 137 = 2637 m`],
 ["v",`Flat land for future growth. Nothing high around it: no hills, no towers, and no rubbish dump, because dumps bring birds, and birds get into engines. Not too close to houses, because of the noise. And a good road into the town.`],
 ["d",`And beside the strip?`],
 ["v",`A second road for planes, so that one that has landed leaves quickly. It's called a taxiway. A place where they stand. And lights, so that a pilot can find the strip in the rain. The number painted at its end is its direction, divided by ten. 27 means 270°, so you fly towards the west.`],
+["v",`It's the same rule as on the road, with the 127 rounded to 125.`],
 ["b",`its bend: R = V²/(125 f), f = 0.13
 55 km/h: 55²/(125 × 0.13) = 186 m`],
 ["b",`for the long body (R. Horonjeff): R = 0.388 W²/(T/2 − S)

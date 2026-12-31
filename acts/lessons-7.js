@@ -17,6 +17,7 @@ NAGAR.lesson(7,1,[
 ["b",`Kp = 1/Ka = 3`],
 ["v",`And if the wall can't move at all, like the wall of a basement, the value is in between, about 0.5. It's called the pressure at rest.`],
 ["b",`K₀ = 1 − sin φ = 1 − 0.5 = 0.5 for sand`],
+["v",`For clay the numbers come from tests, not from a derivation. OCR says how many times harder it was once pressed.`],
 ["b",`K₀ = 0.19 + 0.233 log PI for normally consolidated clay; times √OCR if it's overconsolidated`],
 ["t",`<table><caption>The three states</caption><thead><tr><th>State</th><th>The wall</th><th>Movement needed</th><th>Breaking planes to the horizontal</th><th>Where you use it</th></tr></thead><tbody><tr><td>Active, K_a</td><td>moves away</td><td>very small</td><td>45° + φ/2</td><td>retaining walls</td></tr><tr><td>At rest, K₀</td><td>doesn't move</td><td>none</td><td>none</td><td>basements, bridge abutments</td></tr><tr><td>Passive, K_p</td><td>is pushed in</td><td>much larger</td><td>45° − φ/2</td><td>soil in front of the foot, anchors</td></tr></tbody></table>`],
 ["d",`So if I design a basement wall with Ka, it's too weak!`],
