@@ -5014,6 +5014,7 @@ p_s = normal pressure in the pipe, N/mm²
 ! m
 
 ## 12.1$
+! s
 Δh = rise of the pressure, as metres of water
 ! N
 
@@ -5111,6 +5112,7 @@ V₁ = acid used until the first change of colour, mL
 V₂ = acid used until the second change of colour, mL
 
 ## 12.3
+! W
 V_s = settling velocity: the constant speed at which a grain sinks
 V₀ | V_0 = surface overflow rate, Q divided by A
 Q = flow
@@ -5197,6 +5199,7 @@ NaCl = common salt
 CaCl₂ = calcium chloride
 
 ## 12.3$
+! m s
 r = share that is caught
 F = force on the paddles, N
 q = flow in an hour
@@ -5236,6 +5239,7 @@ K = how quickly the gas goes over
 C = concentration of the particles at the depth z
 
 ## 12.4
+! s
 V = speed of the water in the pipe
 Q = flow
 ΔQ = correction of the flow
@@ -5400,6 +5404,7 @@ g = gram
 C = carbon
 
 ## 12.7
+! m
 Q = flow of sewage, m³ per day
 Q_r = flow of the river
 Q_s = flow of the sewage
@@ -5516,7 +5521,7 @@ V = volume of the digester, m³
 ## 12.7$@Trickling filter
 V = volume of the bed, hectare-metres
 
-## 12.7@Q = volume of a day/86 400
+## 12.7@open width needed
 Q = flow of sewage, m³/s
 
 ## 12.7@S_e/S₀ = e^
@@ -5527,7 +5532,7 @@ n = number from tests with the filter
 V = speed at which the sand sinks, cm/s
 d = size of the grain, cm
 
-## 12.7@V₁ = 10 000/0.8 @@ η₁ = 100/(1
+## 12.7@W₁ = 50 000 m³ @@ η₁ = 100/(1
 V₁ = volume of the first stage, hectare-metres
 
 ## 12.7@q = 130/√t
@@ -5538,6 +5543,7 @@ Q = flow of sewage, m³/s
 θ = slope of the screen
 
 ## 12.8
+! m
 BOD₅ = oxygen that bacteria use in 5 days at 20 °C
 COD = oxygen for all the organic matter, measured with a chemical
 r = litres of rinse water for each litre of water in the cloth
@@ -5643,10 +5649,11 @@ m_i = mass of each part
 w_i = share of water in each part
 x = tonnes of sludge
 
-## 12.9@trips in 8 hours
+## 12.9@8 hours with 15 %
 N = number of trips
 
 ## 12.10
+! K dB
 M = mass of one mole, grams
 I = index of one pollutant; for sound: energy that passes through 1 m² each second
 I₀ = the weakest sound that can be heard, 10⁻¹² W/m²

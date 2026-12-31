@@ -303,6 +303,6 @@ function chain(e){
  if(!e.querySelector(".fr"))return;const N=[...e.childNodes],cut=[];let since="",n=0;
  N.forEach((x,i)=>{if(x.nodeType===3){let s=x.data,o=0;for(const m of s.matchAll(/ (?==)/g)){const b=since+s.slice(o,m.index);if(n>0&&b.replace(/\s/g,"").length>11&&!/[,;:]|\p{L}{4,}/u.test(b))cut.push([x,m.index+1]);n++;since="";o=m.index+2}const c=s.slice(o);if(/[,;:]/.test(c)){n=0}since+=c}else since+=x.textContent});
  cut.reverse().forEach(([x,i])=>{const b=x.splitText(i),w=el("fstep");let k=b;while(k){const nx=k.nextSibling;if(k.classList&&k.classList.contains("fstep"))break;w.append(k);k=nx}x.after(w)})}
-const WHERE=".lesson .board,.part .eq:not([data-own]),.deriv li,.deriv>p,td.f,dd.f,.remember li,.pqa li,.pqnote,.opts i,.pq>p:not(.pqh)";
+const WHERE=".lesson .board,.part .eq:not([data-own]),.deriv li,.deriv>p,td.f,dd.f,.remember li,.pqa li,.pqnote,.opts i,.pq>p:not(.pqh),.wx";
 N.stackWhere=WHERE;N.stack=root=>{if(!root)return;root.querySelectorAll(WHERE).forEach(e=>{if(e.dataset.fr)return;e.dataset.fr=1;const before=e.textContent;lines(e);(e.matches(".board")&&e.querySelector(".bl")?[...e.querySelectorAll(".bl")]:e.matches(".board,.eq,td.f,dd.f")?[e,...e.querySelectorAll(":scope>div")]:[]).forEach(chain);if(e.textContent.replace(/\s/g,"")!==before.replace(/\s/g,""))console.error("fraction.js changed the text:",before,"→",e.textContent)})};
 })();
