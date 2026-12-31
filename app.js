@@ -132,10 +132,10 @@ function actStrip(n){return `<nav class="actstrip" aria-label="All acts">${ACTS.
 /* the end of an act: each chapter in a few words, and a test with questions from all of them */
 const plainText=h=>{const e=document.createElement("div");e.innerHTML=h||"";return e.textContent.replace(/\s+/g," ").trim()};
 const firstWords=h=>{const s=plainText(h).split(/(?<=[a-z\d)][.!?]) (?=[A-Z])/);let t=s[0]||"";for(let i=1;i<s.length&&(t+" "+s[i]).length<230;i++)t+=" "+s[i];return t};
-const pool=data=>data.qs.flatMap((q,i)=>(q.practice||[]).map((x,j)=>({...x,ch:i+1,j})));
-function recap(n,data){const P=pool(data);return `<section><div class="shell row"><div class="margin"><h2>The act in short</h2></div><div class="main"><dl class="recap">${data.qs.map((q,i)=>`<div><dt><a href="#act${n}-q${i+1}">${n}.${i+1} ${q.short||q.t}</a></dt><dd>${esc(firstWords(q.feeling))}</dd></div>`).join("")}</dl></div></div></section>
+const pool=(data,n)=>data.qs.flatMap((q,i)=>(N.prac(n+"."+(i+1),q.practice)||[]).map((x,j)=>({...x,ch:i+1,j})));
+function recap(n,data){const P=pool(data,n);return `<section><div class="shell row"><div class="margin"><h2>The act in short</h2></div><div class="main"><dl class="recap">${data.qs.map((q,i)=>`<div><dt><a href="#act${n}-q${i+1}">${n}.${i+1} ${q.short||q.t}</a></dt><dd>${esc(firstWords(q.feeling))}</dd></div>`).join("")}</dl></div></div></section>
 ${P.length>5?`<section><div class="shell row"><div class="margin"><h2>Mixed test</h2><p class="small" style="margin-top:8px">Questions from all chapters of this act, in a new order each time.</p></div><div class="main"><button class="btn" type="button" id="mixbtn">Start with ${Math.min(10,P.length)} questions</button><p class="score" aria-live="polite"></p><div class="quiz mixed" id="mixed"></div></div></div></section>`:""}`}
-function mixed(n){const P=pool(N.acts[n]);for(let i=P.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[P[i],P[j]]=[P[j],P[i]]}
+function mixed(n){const P=pool(N.acts[n],n);for(let i=P.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[P[i],P[j]]=[P[j],P[i]]}
  const L=P.slice(0,10).map(x=>({...x,id:qkey(n,x.ch-1)+"."+x.j,src:`<a href="#act${n}-q${x.ch}">${n}.${x.ch}</a>`}));
  $("mixed").innerHTML=quizHTML(L,"",true);N.subs($("mixed"));$("mixbtn").textContent="New questions";document.querySelector(".score").textContent=""}
 new MutationObserver(()=>{const m=$("mixed");if(!m||!m.children.length)return;const q=[...m.children],d=q.filter(x=>x.classList.contains("done")),r=d.filter(x=>x.querySelector("button.ok")&&!x.querySelector("button.no")&&!/^Answer:/.test(x.querySelector(".why").textContent)).length,t=d.length?`${r} right out of ${d.length} answered`+(d.length===q.length?". That was all.":""):"";const s=document.querySelector(".score");if(s&&s.textContent!==t)s.textContent=t}).observe(document.getElementById("view"),{subtree:true,attributes:true,attributeFilter:["class"]});
@@ -189,7 +189,7 @@ const part=(h,body)=>body?`<div class="part"><h3>${h}</h3>${body}</div>`:"";
 const LVL={basic:"Basic",pre:"Prelims level",main:"Mains level",hard:"Prelims level, harder"};
 const lvl=l=>l?`<span class="lvl lvl-${l}">${LVL[l]||l}</span>`:"";
 function quizHTML(list,k,fresh){const res=fresh?{}:LS.get("nagar-quiz",{});
- return list.map((x,i)=>{const id=x.id||k+"."+i,r=res[id];return `<div class="q${r!=null?" done":""}" data-id="${id}" data-a="${x.a}"><p><span class="num">Q${i+1}</span>${lvl(x.level==="main"?"hard":x.level)}${x.ar?`<span class="lvl">Assertion–reason</span>`:""}${x.q}${x.src?`<span class="src">${x.src}</span>`:""}</p><div class="opts${x.o.some(o=>o.length>60)?" long":""}">${x.o.map((o,j)=>`<button type="button" data-o="${j}" class="${r!=null&&j===x.a?"ok":""}${r!=null&&r===j&&j!==x.a?"no":""}"><span>${"abcd"[j]}</span>${o}</button>`).join("")}</div>${r==null?`<p class="qs"><button type="button" class="btn alt" data-show>I don't know, show the solution</button></p>`:""}<p class="why">${r===-1?`<b>Answer: ${"abcd"[x.a]}.</b> `:""}<span class="wx">${x.w}</span></p></div>`}).join("")}
+ return list.map((x,i)=>{const id=x.id||k+"."+i,r=res[id];return `<div class="q${r!=null?" done":""}" data-id="${id}" data-a="${x.a}"><p><span class="num">Q${i+1}</span>${x.yr?`<span class="lvl lvl-yr">${x.yr}</span>`:lvl(x.level==="main"?"hard":x.level)}${x.ar?`<span class="lvl">Assertion–reason</span>`:""}${x.q}${x.src?`<span class="src">${x.src}</span>`:""}</p>${x.f&&window.FIG&&FIG[x.f]?`<figure class="lfig fit">${FIG[x.f]}</figure>`:""}<div class="opts${x.o.some(o=>o.length>60)?" long":""}">${x.o.map((o,j)=>`<button type="button" data-o="${j}" class="${r!=null&&j===x.a?"ok":""}${r!=null&&r===j&&j!==x.a?"no":""}"><span>${"abcd"[j]}</span><i>${o}</i></button>`).join("")}</div>${r==null?`<p class="qs"><button type="button" class="btn alt" data-show>I don't know, show the solution</button></p>`:""}<p class="why">${r===-1?`<b>Answer: ${"abcd"[x.a]}.</b> `:""}<span class="wx">${x.w}</span></p></div>`}).join("")}
 /* worked examples: new structured form (req present) or the older rows form */
 function solvedHTML(list,k){return list.map((s,i)=>{
  const head=`<h4>${list.length>1?`Example ${i+1}. `:""}${s.t}${lvl(s.level)}</h4>`;
@@ -255,7 +255,7 @@ ${part("Worked examples",Q.solved&&solvedHTML(Q.solved,n+"."+qi))}
 ${part("In Tripura: engineering practice",Q.apply)}
 ${part("The code says",code)}
 ${part("What is really happening",Q.stops&&`<p class="aside">${Q.stops}</p>`)}
-${part("Practice",Q.practice&&`<p class="small">Levels: Basic, Prelims level, Mains level. These are written for practice; real exam questions follow below where there are any.</p><div class="quiz">${quizHTML(Q.practice,k)}</div>`)}
+${part("Practice",Q.practice&&`<p class="small">Levels: Basic, Prelims level, Mains level. A question with "ESE Prelims" and a year is a real one from UPSC's paper, told in simpler words with the same numbers. The others are written for practice.</p><div class="quiz">${quizHTML(N.prac(k,Q.practice),k)}</div>`)}
 ${part("Class questions and DPPs",N.cls&&N.cls(k))}
 ${part("Past exam questions",N.past&&N.past(k))}
 ${part("Remember",Q.remember&&`<ul class="remember">${Q.remember.map(r=>`<li>${N.nice(n+"."+qi,r)}</li>`).join("")}</ul>${N.sheetFold(n+"."+qi,Q)}`)}

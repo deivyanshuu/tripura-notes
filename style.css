@@ -298,7 +298,7 @@ footer{padding-block:var(--s6) var(--s7);border-top:1px solid var(--ink)}
 /* Milestone 2 chapter components */
 .lvl{display:inline-block;font:500 11.5px/1 var(--sans);letter-spacing:.02em;color:var(--ink2);border:1px solid var(--rule2);border-radius:2px;padding:3px 6px;margin:0 8px 0 0;vertical-align:2px}
 h4 .lvl{margin-left:10px}
-.lvl-pre{border-color:var(--water);color:var(--water)}
+.lvl-pre,.lvl-yr{border-color:var(--water);color:var(--water)}
 .lvl-main,.lvl-hard{border-color:var(--red);color:var(--red)}
 .ex{margin:var(--s6) 0;padding-top:var(--s2);border-top:1px solid var(--rule)}
 .exmeta{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:var(--s2) var(--s4);margin:var(--s3) 0 var(--s4);font-size:16px}
@@ -442,7 +442,7 @@ footer{padding-bottom:calc(var(--s7) + 56px)}
 .pq .pqh{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s4);margin-bottom:var(--s2);font:400 13px/1.4 var(--sans);color:var(--ink3)}
 .pqh b{font-weight:600;color:var(--ink)}
 .pq .lfig{margin:var(--s4) 0}
-.pq .opts button i{font-style:normal}
+.opts button>i{font-style:normal}
 .pq .opts button[aria-pressed=true]{border-color:var(--ink);background:var(--tint)}
 .pq .opts button:disabled{cursor:default;color:var(--ink)}
 .pq .opts button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--paper))}
