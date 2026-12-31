@@ -175,14 +175,16 @@ together: √(F_d² + F² + 2 F_d F cos θ)`],
 ["v",`To guess how many bolts you need in each of m rows, with the distance p between them:`],
 ["b",`n = √[6 M/(m p V_db)]`],
 ["h",`How strong is a weld?`],
-["v",`A fillet weld is a triangle in the corner between two plates. It breaks across its thinnest place, the throat.`],
+["v",`A fillet weld is a triangle in the corner between two plates. It breaks across its thinnest place, the throat. [[g-weldarc]] shows how it's made: an electric arc melts the steel and the rod together.`],
+["p",`g-weldarc`,`Arc welding. The bright point is the arc.`],
 ["b",`throat = 0.7 × size
 for 6 mm: 0.7 × 6 mm = 4.2 mm`],
 ["b",`strength of each mm of weld = throat × f_u/(√3 × 1.25)
 in the shop: (4.2 mm × 410 N/mm²)/(√3 × 1.25) = 795 N/mm
 on site, with 1.5 for 1.25: (4.2 mm × 410 N/mm²)/(√3 × 1.5) = 663 N/mm`],
 ["d",`So 100 mm of a 6 mm weld carry 100 × 795 N, nearly 80 kN. That's almost two bolts.`],
-["v",`Welds are strong, but you can't see what's inside. A bolt can be counted. A bad weld can look beautiful.`],
+["v",`Welds are strong, but you can't see what's inside. A bolt can be counted. A bad weld can look beautiful. Thick welds are laid in many layers, as in [[g-weldbead]].`],
+["p",`g-weldbead`,`A thick weld, made of many layers beside each other.`],
 ["t",`<table><caption>Kinds of welds</caption><thead><tr><th>Weld</th><th>Where</th><th>Strength</th></tr></thead><tbody><tr><td>Butt or groove weld</td><td>plates in one plane, end to end</td><td>like the plate itself if it goes right through</td></tr><tr><td>Fillet weld</td><td>plates that overlap or meet at an angle</td><td>through its throat</td></tr><tr><td>Plug or slot weld</td><td>through a hole, to help fillets that are too short</td><td>like a fillet weld</td></tr></tbody></table>`],
 ["b",`butt weld: f_y × length × throat/1.25`],
 ["v",`If the weld goes in from one side only, take 5/8 of the thinner plate as the throat. From class: 175 mm of weld between plates of 14 and 16 mm.`],
@@ -540,6 +542,8 @@ why:[`The pressed flange is the one that wants to bend out. If it's held, the be
 NAGAR.lesson(9,6,[
 ["h",`Which forces come from moving?`],
 ["g",FIG.crane,`A travelling crane on its two girders, and the forces it brings.`],
+["v",`Look at a real one in [[g-overhead]]: the yellow bridge rolls along the two girders at the walls, and the trolley rolls along the bridge.`],
+["p",`g-overhead`,`An overhead crane in a hall.`],
 ["v",`[[crane]] shows three of them: a blow downwards, a push sideways and one along the girder. The code gives simple shares. For an electric crane, add 25 % to the wheel loads for the impact. Sideways, take 5 % of the trolley and its load, all on one rail. Along the girder, 5 % of the wheel loads.`],
 ["d",`In class I wrote down 10 % for the sideways push.`],
 ["v",`Many books use 10 % for every electric crane. IS 875 gives 10 % only for cranes whose trolley has a stiff mast, as in steel mills. In an exam, use the figure in the question.`],

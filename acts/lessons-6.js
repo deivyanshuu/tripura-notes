@@ -700,7 +700,8 @@ for the arch with L = 25 m and h = 5 m: R = ((25 m)²/4 + (5 m)²)/(2 × 5 m) = 
 ["v",`That's the only thing it's really afraid of. If the ground at the sides gives way, the arch gets flatter, pushes harder, and opens. So an arch needs rock, or very heavy supports. And never take away the filling at its sides.`],
 ["h",`How do I design the cable of a bridge?`],
 ["d",`The school needs a bridge over the wide part of the river, 60 m. An arch isn't possible there. Could I use a cable?`],
-["v",`Yes. A cable is an arch turned over. The deck, the people and the cables weigh 8 kN on each metre. Let the cable sag by 6 m, as in [[cable]]. The formula is the same as for the arch.`],
+["v",`Yes. A cable is an arch turned over. The deck, the people and the cables weigh 8 kN on each metre. Let the cable sag by 6 m, as in [[cable]]. The formula is the same as for the arch. [[g-suspension]] is such a bridge.`],
+["p",`g-suspension`,`A suspension bridge in Sikkim. The cables hang from the towers and carry the deck.`],
 ["b",`H = w L²/(8 × sag) = (8 kN/m × (60 m)²)/(8 × 6 m) = 600 kN
 V = w L/2 = (8 kN/m × 60 m)/2 = 240 kN`],
 ["b",`largest pull = √(H² + V²) = √((600 kN)² + (240 kN)²) = 646 kN, shared by two cables`],
