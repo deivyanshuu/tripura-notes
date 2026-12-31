@@ -1006,6 +1006,8 @@ NAGAR.lesson(10,11,[
 ["b",`F = ρ a V²`],
 ["g",FIG.jets1011,`A jet on five kinds of plates. The red arrow is the force.`],
 ["t",`<table><caption>Force of a jet</caption><thead><tr><th>Plate</th><th>Force</th><th>Best efficiency</th></tr></thead><tbody><tr><td>Stands still, upright</td><td>ρ a V²</td><td>0, it does no work</td></tr><tr><td>Stands still, at an angle θ to the jet</td><td>ρ a V² sin θ, at a right angle to the plate</td><td>0</td></tr><tr><td>Curved, turns the water back to β from the jet's line</td><td>ρ a V² (1 + cos β)</td><td>0</td></tr><tr><td>One plate that moves away</td><td>ρ a (V − u)²</td><td>30 % at u = V/3</td></tr><tr><td>One curved cup that moves away</td><td>ρ a (V − u)² (1 + cos β)</td><td>59 % at u = V/3</td></tr><tr><td>Many plates on a wheel</td><td>ρ a V (V − u)</td><td>50 % at u = V/2</td></tr><tr><td>Many cups on a wheel</td><td>ρ a V (V − u)(1 + k cos β)</td><td>nearly 100 % at u = V/2</td></tr></tbody></table>`],
+["v",`[[cup1011]] shows the angle β of a curved plate. You measure it from the line of the jet to the water that leaves. The smaller β is, the more the water is turned back, and the larger the force.`],
+["g",FIG.cup1011,`A jet on a curved plate. β lies between the line of the jet and the water that flows back.`],
 ["b",`a jet of 100 mm at 30 m/s: a = (π/4) × (0.1 m)² = 0.00785 m²
 upright plate: F = 1000 kg/m³ × 0.00785 m² × (30 m/s)² = 7070 N = 7.07 kN
 turned back to 60°: 7.07 kN × (1 + cos 60°) = 10.6 kN`],

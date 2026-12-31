@@ -432,9 +432,10 @@ D = 150 m × cos² 8°9′ = 147.0 m
 V = ½ × 150 m × sin 16°18′ = 21.05 m
 height = 1020.60 m + 1.50 m + 21.05 m − 1.85 m = 1041.30 m`],
 ["g",FIG.lean25,`A staff that leans, so that it stands at a right angle to the sight.`],
-["v",`The staff may also lean, as in [[lean25]]. Then you see its full length, and only one cos θ is left. But its foot no longer lies below the point that you read. That brings in h sin θ, h being the middle reading. So if the staff leans so that it's at a right angle to your sight, it's D = k s cos θ ± h sin θ and V = k s sin θ. Without any stadia hairs, read two angles to two marks on the staff:`],
+["v",`The staff may also lean, as in [[lean25]]. Then you see its full length, and only one cos θ is left. But its foot no longer lies below the point that you read. That brings in h sin θ, h being the middle reading. So if the staff leans so that it's at a right angle to your sight, it's D = k s cos θ ± h sin θ and V = k s sin θ. Without any stadia hairs, read two angles to two marks on the staff. Or use a bar whose length you know, as in [[bar25]]:`],
 ["b",`D = s/(tan θ₂ − tan θ₁)
 or a bar of length s lying flat, seen under the angle β: D = s/[2 tan(β/2)]`],
+["g",FIG.bar25,`A subtense bar, from above. β is the angle between your sights to the two ends of the bar. Half the bar and half the angle make a triangle with a right angle.`],
 ["v",`That's the beauty of this method. It is called tacheometry, which means measuring quickly. One person at the instrument and one with a staff can survey a whole hillside in a day.`],
 ["h",`How exact is it?`],
 ["d",`If it is so quick, why does anyone still use a tape?`],

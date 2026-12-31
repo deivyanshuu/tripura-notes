@@ -169,6 +169,8 @@ T₁ = 0.577 × 173.2 N = 100 N`],
 ["h",`Is there a quicker way for three forces?`],
 ["v",`When exactly three forces meet at a point and balance, there is a short rule called Lami's theorem. Divide each force by the sine of the angle between the other two. All three answers are equal. Why? Draw the three arrows one after the other, tip to tail. If nothing moves, they close to a triangle, and in a triangle each side divided by the sine of the angle opposite gives the same number.`],
 ["b",`P/sin α = Q/sin β = R/sin γ`],
+["v",`[[lami13]] shows which angle belongs to which force, with the bell from before. α is opposite P, so it lies between Q and R. The angle β is opposite Q, and γ is opposite R.`],
+["g",FIG.lami13,`Lami's theorem. Three forces at one point, and the three angles between them.`],
 ["b",`T₁ = 200 N × sin 150°/sin 90° = 100 N
 T₂ = 200 N × sin 120°/sin 90° = 173.2 N`],
 ["g",FIG.geom13,`A ring on a string, and a ball on a string against a wall. In both the drawing gives the angles.`],

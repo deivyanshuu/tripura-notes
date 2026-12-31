@@ -724,7 +724,7 @@ f = focal length of the object lens
 i = spacing of the stadia hairs
 d = distance from the lens to the instrument's axis
 θ₁ | θ₂ = the two angles
-β = angle of the bar
+β = angle between your sights to the two ends of the bar
 h = height of the top; for the leaning staff, the middle reading
 R = the point where the instrument stands
 A | B = the two stations
@@ -2763,6 +2763,13 @@ H_c = depth of a cut that stands without support
 z_c = depth of the cracks
 h = height of the water
 
+## 7.1@weight of the wedge, for each @@ P = K_a × ½ γ H² @@ the angle between W and R @@ each side divided by the sine
+W = weight of the wedge for each metre of wall, kN
+P = push of the wall on the wedge, kN
+R = push of the soil below the plane on the wedge, kN
+θ = angle of the plane that you try
+δ = friction angle between wall and soil
+
 ## 7.1~
 σ_v = upright pressure in the soil, kPa
 σ_h = sideways pressure in the soil, kPa
@@ -2966,6 +2973,14 @@ c′ = cohesion of the grains alone
 φ′ = friction angle of the grains alone
 R = radius of the slip circle
 d = sideways distance of the weight from the centre
+
+## 7.4@F = what holds/what pulls
+F = safety against sliding
+W = weight of the piece of soil
+N = part of the weight that presses on the slope
+T = part of the weight that pulls down the slope
+φ = friction angle of the soil
+β = angle of the slope
 
 ## 7.4~
 z = depth of the slice
