@@ -2942,7 +2942,7 @@ A_b = area of the tip
 f_s = friction on each square metre of shaft
 A_s = surface area of the shaft
 d = pile diameter
-s = spacing between piles
+s = spacing of the piles: from the middle of one pile to the middle of the next, m
 θ = the angle whose tangent is d/s, in degrees
 η = group efficiency: how much of the single-pile capacity each pile keeps
 σ_v = effective vertical stress at the tip, kN/m²
@@ -2960,9 +2960,8 @@ c_u = undrained cohesion of the clay, kN/m²
 c_u′ = cohesion at the level of the bulb
 c_av = average cohesion along the shaft
 D_b = diameter of the bulb
-W = weight of the pile (uplift); weight of the hammer (driving), kN
+W = weight of the pile, kN
 H = fall of the hammer, cm
-s = movement of the pile for one blow, cm (driving); spacing of piles (groups)
 C = extra movement that stands for the lost energy, cm
 η_h = efficiency of the hammer
 η_b = efficiency of the blow
@@ -2972,11 +2971,22 @@ F = factor of safety: the load at which the pile gives way, divided by the safe 
 n = piles in a row
 m = number of rows
 
+## 7.3@(s + C
+W = weight of the hammer, kN
+s = movement of the pile for one blow, cm
+
+## 7.3$@What the hammer tells you
+W = weight of the hammer, kN
+s = movement of the pile for one blow, mm
+
 ## 7.3$
+W = weight of the pile, kN
+s = spacing of the piles: from the middle of one pile to the middle of the next, m
 N_c = bearing capacity factor, 9 for a pile
 b = side of the square pile
 
 ## 7.3%
+W = weight of the hammer; for a pile that is pulled: weight of the pile, kN
 N_c = bearing capacity factor for cohesion, 9 for a deep block
 B = width of the group of piles
 L = length of the group; for one pile: its length
@@ -2987,6 +2997,8 @@ C = extra movement for the lost energy, mm
 Q = load at which the whole group sinks as one block
 
 ## 7.3&
+W = weight of the hammer, kN
+s = movement of the pile for one blow, mm
 c̄_u = average undrained cohesion along the shaft
 σ′_v = effective vertical stress
 β = K tan δ

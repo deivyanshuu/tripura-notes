@@ -429,7 +429,7 @@ safe load = (295 kN)/2.5 = 118 kN`],
 ["d",`One pile isn't enough for a tower. How close together can I put them?`],
 ["v",`Not too close. Each pile needs the soil around it. If they're close, they ask the same soil for help. The usual distance is three times the diameter.`],
 ["v",`See how their zones overlap in the third part of [[pilehold]]. The code gives the least distances: 2 d for piles that stand on rock, 2.5 d for end bearing piles and 3 d for friction piles. With driven piles, use at least three under one column, because you can never drive a pile perfectly straight. Three can hold each other.`],
-["v",`There is a rough formula for the loss. Take 20 piles of 0.4 m, 1 m apart. One of them alone could carry 380 kN:`],
+["v",`There is a rough formula for the loss. Take 20 piles with a diameter of d = 0.4 m. Their spacing is s = 1 m, measured from the middle of one pile to the middle of the next. One of them alone could carry 380 kN:`],
 ["b",`Converse and Labarre: η = 1 − θ [(n − 1) m + (m − 1) n]/(90 m n)
 m = 4 rows with n = 5 piles each, θ = tan⁻¹(d/s) = tan⁻¹((0.4 m)/(1 m)) = 21.8°, and 90 stands for 90°
 (n − 1) m + (m − 1) n = 4 × 4 + 3 × 5 = 31
@@ -444,7 +444,7 @@ m = 4 rows with n = 5 piles each, θ = tan⁻¹(d/s) = tan⁻¹((0.4 m)/(1 m)) =
 ["v",`When you drive it, count how far it goes down with each blow. If it hardly moves, it has a lot of resistance. But these formulas are only rough. The best way is to load one pile with up to twice its load and measure. For bored piles, you can also tap on the top and listen to the echo. A break or a narrow place gives an echo too early.`],
 ["h",`How does the blow of the hammer give a load?`],
 ["d",`You said the formulas are rough. How do they work?`],
-["v",`The hammer of weight W falls the height H, so it brings the energy W H. The pile resists with Q and moves down by s. If nothing were lost, W H = Q s. But the pile, the cap and the soil also spring a little, and that costs energy. The Engineering News formula adds a constant C for that and a safety of 6: [[g-piledriver]] shows such a hammer at work.`],
+["v",`The hammer of weight W falls the height H, so it brings the energy W H. The pile resists with Q and moves down by s. Here s is the movement for one blow, not the spacing of the piles. If nothing were lost, W H = Q s. But the pile, the cap and the soil also spring a little, and that costs energy. The Engineering News formula adds a constant C for that and a safety of 6: [[g-piledriver]] shows such a hammer at work.`],
 ["p",`g-piledriver`,`A pile driver. The hammer slides on the tall frame and drives a steel pipe into the ground.`],
 ["b",`Q_safe = W H/[6 (s + C)], C = 2.5 cm for a drop hammer, 0.25 cm for a single acting steam hammer`],
 ["v",`A hammer of 20 kN falls 1.5 m, which is 150 cm. The last 5 blows drive the pile 40 mm, so each blow drives it 8 mm, and s = 0.8 cm:`],
@@ -469,7 +469,7 @@ m = 4 rows with n = 5 piles each, θ = tan⁻¹(d/s) = tan⁻¹((0.4 m)/(1 m)) =
 ["d",`And for the clinic with the swelling clay, we use the ones with a bulb at the bottom.`],
 ["v",`You choose the pile for the danger. A bulb against lifting, a long shaft for soft clay, a hard tip for rock, and extra length where a river can dig.`]
 ]);
-NAGAR.sheet(7,3,[[`Pile in clay`,`Q_u = 9 c_u A_b + α c_u A_s`],[`Group efficiency`,`η = 1 − (θ/90)[(n − 1)m + (m − 1)n]/(mn)`],[`Group that sinks as one block`,`Q = c_u N_c B L + 2 (B + L) D c_u`],[`Engineering News`,`Q_a = WH/[6(S + C)]`],[`Pile, two parts`,`Q_u = Q_b + Q_s = q_b A_b + f_s A_s`],[`Pile in sand`,`Q_b = σ_v N_q A_b<br>Q_s = K σ_m tan δ × A_s`],[`Pile that's pulled`,`Q_uplift = α c_u A_s + W`],[`Hiley`,`Q_u = η_h η_b W H/(s + C/2)`],[`Pile with a bulb in clay`,`Q_u = 9 c_u π d²/4 + 9 c_u′ π (D_b² − d²)/4 + α c_av A_s`]]);
+NAGAR.sheet(7,3,[[`Pile in clay`,`Q_u = 9 c_u A_b + α c_u A_s`],[`Group efficiency`,`η = 1 − (θ/90)[(n − 1)m + (m − 1)n]/(mn)`],[`Group that sinks as one block`,`Q = c_u N_c B L + 2 (B + L) D c_u`],[`Engineering News`,`Q_safe = W H/[6 (s + C)]`],[`Pile, two parts`,`Q_u = Q_b + Q_s = q_b A_b + f_s A_s`],[`Pile in sand`,`Q_b = σ_v N_q A_b<br>Q_s = K σ_m tan δ × A_s`],[`Pile that's pulled`,`Q_uplift = α c_u A_s + W`],[`Hiley`,`Q_u = η_h η_b W H/(s + C/2)`],[`Pile with a bulb in clay`,`Q_u = 9 c_u π d²/4 + 9 c_u′ π (D_b² − d²)/4 + α c_av A_s`]]);
 NAGAR.scene(7,3,{
 talk:[
 ["n",`The water is low today. At the old jetty, the upper parts of the piles stand free. The river bed that used to surround them is gone.`],
