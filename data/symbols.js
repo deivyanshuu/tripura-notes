@@ -2971,9 +2971,15 @@ F = factor of safety: the load at which the pile gives way, divided by the safe 
 n = piles in a row
 m = number of rows
 
-## 7.3@(s + C
+## 7.3@(s + C @@ W H = Q s @@ (5 blows)
 W = weight of the hammer, kN
-s = movement of the pile for one blow, cm
+H = height from which the hammer falls, cm
+s = distance the pile moves down for one blow, cm
+Q = resistance of the soil against the pile, kN
+C = extra distance that stands for the lost energy, cm; fixed for each kind of hammer
+
+## 7.3@(s + C/2)
+C = distance by which the pile, its cap and the soil spring back after the blow, cm
 
 ## 7.3$@What the hammer tells you
 W = weight of the hammer, kN
