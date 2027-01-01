@@ -2933,6 +2933,7 @@ D_f,min = least depth
 q = pressure under the footing
 
 ## 7.3
+B = side of the square block that the group of piles makes, from outer edge to outer edge, m
 σ = vertical stress in the sand beside the pile, kN/m²
 Q_u = ultimate load of the pile, kN
 Q_b = load carried at the tip
@@ -2977,6 +2978,19 @@ H = height from which the hammer falls, cm
 s = distance the pile moves down for one blow, cm
 Q = resistance of the soil against the pile, kN
 C = extra distance that stands for the lost energy, cm; fixed for each kind of hammer
+
+## 7.3@one by one = number @@ as one block = c_u × 4 B
+α = share of the cohesion that sticks to the pile, because concrete slides on clay
+c_u = undrained cohesion of the clay around the piles, kN/m²
+d = diameter of one pile, m
+L = length of the piles in the clay, m
+B = side of the block, from outer edge to outer edge, m
+
+## 7.3@B = (n − 1) s + d
+B = side of the block, from outer edge to outer edge, m
+n = number of piles in one row
+s = spacing: from the middle of one pile to the middle of the next pile in the row, m
+d = diameter of one pile, m
 
 ## 7.3@(s + C/2)
 C = distance by which the pile, its cap and the soil spring back after the blow, cm
