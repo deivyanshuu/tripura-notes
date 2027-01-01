@@ -2968,6 +2968,7 @@ C = extra movement that stands for the lost energy, cm
 η_b = efficiency of the blow
 Q_uplift = load that pulls the pile out, kN
 Q_safe = safe load of the pile, kN
+F = factor of safety: the load at which the pile gives way, divided by the safe load
 n = piles in a row
 m = number of rows
 
