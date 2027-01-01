@@ -2922,7 +2922,7 @@ N = blow count (SPT)
 ## 7.2@S = q B (1 @@ 1 − μ² = 1 − 0.3²
 q = net pressure under the footing, kN/m²
 
-## 7.2@single footings: q = 0.44
+## 7.2@single footings: q = 0.44 @@ N = 20 blows @@ q = 0.714
 q = allowed pressure on the ground, kN/m²
 
 ## 7.2~
