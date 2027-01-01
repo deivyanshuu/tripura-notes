@@ -55,7 +55,6 @@ practice:[
 {level:"pre",q:"Accidental errors accumulate in proportion to:",o:["L","√L","L²","1/L"],a:1,w:"Compensating."},
 {level:"main",ar:true,q:"Assertion (A): At normal tension, pull and sag corrections cancel. Reason (R): Pull lengthens the tape while sag shortens its horizontal span.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Definition."}],
 remember:["From the whole to the part. Each point by two measurements.", "Heat αL(T − T₀), pull (P − P₀)L/(AE), sag −w²L³/(24P²), slope −h²/(2L), height −hL/R.", "True = measured × actual/marked length. A long tape reads too little.", "Accidental errors grow with √L, the others with L.", "Probable error 0.6745σ. Least squares: x = Σwal/Σwa²."],
-formulas:[["Temperature","C_t = αL(T − T_0)"],["Pull","C_p = (P − P_0)L/(AE)"],["Sag","C_s = −w²L³/(24P²)"],["Slope","C = −h²/(2L)"]],
 sources:["PW; Surveying; Fundamentals, Linear Measurements DPP Q8, Q9, Q10, Q13; Theory of Error DPP Q11–Q16 (typed keys)","Numbers in qa/act2_checks.py"]
 });
 
@@ -103,7 +102,6 @@ practice:[
 {level:"pre",q:"S34°W with declination 5° E gives true bearing:",o:["S29°W","S39°W","N39°E","S34°E"],a:1,w:"WCB 214° + 5° = 219° = S39°W."},
 {level:"main",ar:true,q:"Assertion (A): Included angles computed from bearings at a station are free from local attraction. Reason (R): Local attraction shifts all bearings at that station by the same amount.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Differences cancel it."}],
 remember:["Whole circle: from north, clockwise. N 25° W = 335°.", "Back bearing = fore bearing ± 180°.", "True = magnetic + declination (east plus, west minus).", "If they don't differ by 180°: iron nearby. Begin at a good station.", "Angles between lines at one station stay right."],
-formulas:[["Back bearing","BB = FB ± 180°"],["True bearing","TB = MB + δ (E positive)"]],
 sources:["PW; Surveying; Compass DPP Q9, Q11, Q19, Q20 (typed keys)","Numbers in qa/act2_checks.py"]
 });
 
@@ -154,7 +152,6 @@ practice:[
 {level:"pre",q:"Face left and face right readings eliminate:",o:["Centring error","Errors of collimation and trunnion axis","Reading error","Natural errors"],a:1,w:"Instrumental errors."},
 {level:"main",ar:true,q:"Assertion (A): The transit rule is preferred when angles are measured more accurately than distances. Reason (R): It applies corrections in proportion to latitudes and departures, changing bearings little.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Theodolite with tape."}],
 remember:["Latitude l cos θ, departure l sin θ.", "Gap e = √[(ΣL)² + (ΣD)²], compare it with the whole way.", "Bowditch: share by length, with the opposite sign. Transit: by the size of L and D.", "Inside angles add up to (2n − 4) × 90°.", "Read on both faces, then the faults cancel."],
-formulas:[["Latitude","L = l cos θ"],["Departure","D = l sin θ"],["Closing error","e = √(ΣL² + ΣD²)"],["Bowditch","cL = −ΣL × l/Σl"]],
 sources:["PW; Surveying; Traversing DPP Q1, Q2, Q3, Q7, Q12, Q16 (typed keys)","Numbers in qa/act2_checks.py"]
 });
 
@@ -206,7 +203,6 @@ practice:[
 {level:"pre",q:"Contours crossing each other indicate:",o:["A ridge","A valley","An overhanging cliff","A plain"],a:2,w:"Only exception."},
 {level:"main",ar:true,q:"Assertion (A): Equal back-sight and fore-sight distances reduce errors in levelling. Reason (R): Collimation, curvature and refraction errors then cancel in the difference.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Balanced sights."}],
 remember:["HI = height + back sight, new height = HI − fore sight. ΣBS − ΣFS = last − first.", "Stand in the middle, then tilt and round earth cancel.", "Round earth and light: 0.0673 d² (km, answer in m).", "Simpson (d/3)[ends + 4 even + 2 odd]. Volume (L/6)(A₁ + 4A_m + A₂).", "Contours: close = steep, V uphill = valley.", "Mass-haul: rising = digging, falling = filling, top = change."],
-formulas:[["Curvature + refraction","0.0673d²"],["Visible horizon","d = 3.855√h km"],["Simpson","A = (d/3)[O_1 + O_n + 4ΣO_even + 2ΣO_odd]"],["Prismoidal","V = (L/6)(A_1 + 4 A_m + A_2)"]],
 sources:["PW; Surveying; Levelling DPP Q13, Q16, Q17, Q19, Q20 (typed keys); Area & Volume (class notes)","Numbers in qa/act2_checks.py"]
 });
 
@@ -249,6 +245,5 @@ practice:[
 {level:"pre",q:"Tacheometry is most suited to:",o:["Precise baselines","Rough or broken country and contouring","Underwater survey","Astronomy"],a:1,w:"Fast."},
 {level:"main",ar:true,q:"Assertion (A): Tacheometric distances are less precise than taped distances on flat ground. Reason (R): Reading the staff intercept introduces errors multiplied by k.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Error × 100."}],
 remember:["Level: D = k s + C, mostly 100 s.", "Sloping: D = k s cos²θ + C cos θ, V = ½ k s sin 2θ + C sin θ.", "Anallactic lens: C = 0.", "Heights from angles: D tan α + 0.0673 D² (last part in km).", "2 mm wrong on the staff are 20 cm in the distance."],
-formulas:[["Stadia","D = ks cos²θ + C cos θ"],["Vertical","V = ks sin 2θ/2 + C sin θ"],["Subtense","D = (S/2)cot(α/2)"]],
 sources:["PW; Surveying; Tacheometry, Trigonometric Levelling DPP Q1 (typed key)","Numbers in qa/act2_checks.py"]
 });

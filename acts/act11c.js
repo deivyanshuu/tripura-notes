@@ -43,7 +43,6 @@ practice:[
 {level:"pre",q:"A cross-drainage work in which the drain passes over the canal is a:",o:["Aqueduct","Siphon aqueduct","Super-passage","Level crossing"],a:2,w:"Canal below."},
 {level:"main",ar:true,q:"Assertion (A): A downstream cut-off is essential under a weir on sand. Reason (R): It lengthens the seepage path near the exit and reduces the exit gradient.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Piping prevention."}],
 remember:["Bligh: path L = C H, each cut-off counts twice.", "Lane: a third of the level path + all of the upright path.", "Khosla: G_E = (H/d)/(π √λ), λ = [1 + √(1 + α²)]/2, α = b/d. Safe about 1/5 to 1/7.", "Floor: t = h/(G − 1).", "There must always be a cut-off at the downstream end."],
-formulas:[["Bligh","L = CH"],["Floor thickness","t = h/(G − 1)"],["Khosla exit gradient","G_E = (H/d)/(π√λ)"]],
 sources:["PW; Irrigation; Theory of Seepage (class notes, DPP); falls and CD works: thin PW coverage","Numbers in qa/act11_checks.py"]
 });
 
@@ -92,7 +91,6 @@ practice:[
 {level:"pre",q:"Westergaard's method gives:",o:["Wave height","Hydrodynamic pressure during earthquakes","Silt pressure","Uplift"],a:1,w:"Seismic."},
 {level:"main",ar:true,q:"Assertion (A): A high gravity dam has flared faces near the base. Reason (R): Above the limiting height, the elementary profile would exceed the allowable compressive stress.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Low vs high dams."}],
 remember:["Water: ½ γ_w H² at H/3. Uplift: from γ_w H at the heel to the toe, less with drains.", "No pull at the heel: forces in the middle third, e ≤ B/6.", "B = H/√(S_c − c), against sliding B = H/[μ (S_c − c)].", "Greatest height H = f/[γ_w (S_c + 1)].", "Tipping at least 1.5, sliding by friction at least 1."],
-formulas:[["No tension","B = H/√(S_c − c)"],["Sliding","B = H/[μ(S_c − c)]"],["Limiting height","H = f/[γ_w(S_c + 1)]"],["Water force","P = ½ γ_w H²"]],
 sources:["PW; Irrigation; Design of Gravity Dam 01–05 (class notes); Gravity Dam and Seepage DPP","Numbers in qa/act11_checks.py"]
 });
 
@@ -140,7 +138,6 @@ practice:[
 {level:"pre",q:"Guide banks at a bridge are used to:",o:["Raise HFL","Confine the river to the bridge waterway","Store water","Reduce velocity to zero"],a:1,w:"Bell's bunds."},
 {level:"main",ar:true,q:"Assertion (A): Confining a river entirely between high levees can increase flood risk downstream. Reason (R): Loss of floodplain storage raises downstream peaks and levels.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Routing (11.4)."}],
 remember:["Meandering: one winding channel. Braided: many channels between sand banks.", "Width P = 4.75 √Q, depth R = 0.473 (Q/f)^(1/3).", "It digs 1.25 R in a straight stretch and 2 R at a pier, below the highest flood level.", "A groyne that points upstream pushes the river away.", "The foundation goes below the hole, by a third of its depth."],
-formulas:[["Regime width","P = 4.75√Q"],["Normal scour","R = 0.473(Q/f)^1/3"],["Wide-river scour","R = 1.35(q²/f)^1/3"]],
 relief:"The rain gauges on the hills are read again each morning; the bazaar has a pond once more; the canal is lined and drained; the weir has a deep cut-off and a thicker floor; the old dam's drains run clear; stone spurs turn the river from the bend. In the first green season, without a word, a farmer opens a field gate and lets measured water in.",
 blessing:"Indra, who brings the rain, and Gaṅgā, who carries it: what is measured is shared.",
 sources:["PW; Irrigation (river training, thin coverage); NHT (guide banks)","Numbers in qa/act11_checks.py"]

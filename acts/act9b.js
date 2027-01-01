@@ -45,7 +45,6 @@ practice:[
 {level:"pre",q:"High shear in a beam is defined as V exceeding:",o:["0.4V<sub>d</sub>","0.5V<sub>d</sub>","0.6V<sub>d</sub>","0.8V<sub>d</sub>"],a:2,w:"cl. 8.2.1.3."},
 {level:"main",ar:true,q:"Assertion (A): A deep, narrow I-section is more prone to lateral–torsional buckling than a broad-flanged one of equal Z<sub>p</sub>. Reason (R): Its minor-axis stiffness EI<sub>y</sub> is smaller.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"M<sub>cr</sub> grows with I<sub>y</sub>."}],
 remember:["Held: M_d = β_b Z_p f_y/γ_m0, if V is at most 0.6 V_d.", "Free: M_cr = √[(π² E I_y/L²)(G I_t + π² E I_w/L²)], λ_LT = √(β_b Z_p f_y/M_cr), and M_d gets the factor χ_LT.", "L is the distance between the places where the pressed flange is held.", "The pressed flange is at the top in a span and at the bottom beside the support of a cantilever.", "Web: crushed under a load, buckled if it's thin. A stiffener helps."],
-formulas:[["Elastic critical moment","M_cr = √[(π² E I_y/L²)(G I_t + π² E I_w/L²)]"],["LTB slenderness","λ_LT = √(β_b Z_p f_y/M_cr)"],["Reduction","χ_LT = 1/[φ_LT + √(φ_LT² − λ_LT²)]"]],
 sources:["IS 800:2007 cl. 8.2, 8.4, Annex E","PW; Steel; Beams (class notes, DPP)","Numbers in qa/act9_checks.py"]
 });
 
@@ -99,7 +98,6 @@ practice:[
 {level:"pre",q:"Gantry girders often carry a channel on the top flange to resist:",o:["Vertical load","Lateral surge","Torsion only","Longitudinal force"],a:1,w:"Horizontal bending at rail level."},
 {level:"main",ar:true,q:"Assertion (A): Tension field action allows a thin stiffened web to carry shear beyond its elastic buckling load. Reason (R): After buckling, diagonal tension develops in the web panels, anchored by the flanges and stiffeners.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Post-buckling reserve."}],
 remember:["Crane: blow 25 % for an electric one and 10 % for a hand crane. Sideways 5 % of trolley and load, along the rail 5 % of the wheel loads.", "Two wheels: M_max = W(L − a/2)²/(2L).", "Plate girder with the least steel: d = (M k/f_y)^(1/3), flange A_f = M/(f_y d).", "Stiffeners: over supports, upright in between, lengthwise near the pressed flange.", "A web that has buckled still carries as a tension field, if it was designed for that."],
-formulas:[["Economical depth","d = (Mk/f_y)^1/3"],["Two moving loads","M_max = W(L − a/2)²/(2L)"],["Flange area","A_f ≈ M/(f_y d)"]],
 sources:["PW; Steel; Plate Girders, Gantry Girder (class notes, DPP)","IS 800:2007 cl. 8.4.2, 8.7","Numbers in qa/act9_checks.py"]
 });
 
@@ -147,7 +145,6 @@ practice:[
 {level:"pre",q:"K<sub>a</sub> for a tributary area of 100 m² or more:",o:["1.0","0.9","0.8","0.7"],a:2,w:"Table 4."},
 {level:"main",ar:true,q:"Assertion (A): Light steel roofs must be checked for the load combination 0.9 DL + 1.5 WL. Reason (R): Dead load resists uplift and must not be overestimated.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Favourable dead load factor 0.9."}],
 remember:["V_z = V_b k_1 k_2 k_3 k_4 and p_z = 0.6 V_z².", "p_d = K_d K_a K_c p_z, but at least 0.7 p_z.", "F = (C_pe − C_pi) A p_d. Check pressure and suction inside.", "Light roofs must be held down: 1.5 times the wind against 0.9 of the weight. The bottom chord is then pressed.", "A purlin is bent across and along the slope."],
-formulas:[["Wind pressure","p_z = 0.6 V_z²"],["Design pressure","p_d = K_d K_a K_c p_z ≥ 0.7 p_z"],["Wind force","F = (C_pe − C_pi) A p_d"]],
 sources:["IS 875 (Part 3):2015 cl. 7.2, Table 4, 7.3.3.13 (text on disk)","PW; Steel; Industrial Roof Truss (class notes, DPP)","Numbers in qa/act9_checks.py"]
 });
 
@@ -200,7 +197,6 @@ practice:[
 {level:"pre",q:"Collapse UDL of a propped cantilever of span L:",o:["8M<sub>p</sub>/L²","11.66M<sub>p</sub>/L²","12M<sub>p</sub>/L²","16M<sub>p</sub>/L²"],a:1,w:"(6 + 4√2)M<sub>p</sub>/L²."},
 {level:"main",ar:true,q:"Assertion (A): An I-section has a lower shape factor than a rectangle. Reason (R): Most of an I-section's material is in the flanges, already near yield when the extreme fibre yields.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Little reserve beyond first yield."}],
 remember:["M_p = f_y Z_p, S = Z_p/Z_e: rectangle 1.5, circle 1.7, square on its corner 2, I-beam 1.10 to 1.15.", "To fall it needs one hinge more than there are extra forces.", "A way to fall gives a load that's right or too high. Moments below M_p everywhere give one that's right or too low.", "Fixed beam: 8 M_p/L and 16 M_p/L². One end resting: 6 M_p/L and 11.66 M_p/L².", "Frame: beam 4 M_p, leaning 4 M_p, both together 6 M_p. The smallest load counts."],
-formulas:[["Plastic moment","M_p = f_y Z_p"],["Shape factor","S = Z_p/Z_e"],["Propped cantilever","w_c = (6 + 4√2) M_p/L²"],["Virtual work","Σ W δ = Σ M_p θ"]],
 relief:"The market shed stands again under a braced steel roof; the canopy at the bus stand is rebolted, every hole filled; the water tower's legs are braced; the workshop crane runs on a new girder. At dawn, without a word, a welder lowers her mask and lays a bead along the last gusset.",
 blessing:"Tvaṣṭṛ, who shaped the first forms: what is joined truly holds.",
 sources:["PW; Steel; Plastic Analysis 01–05 (class notes, DPP)","IS 800:2007 cl. 4.5","Numbers in qa/act9_checks.py"]

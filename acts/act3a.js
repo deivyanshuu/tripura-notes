@@ -76,7 +76,6 @@ practice:[
 {level:"pre",q:"Activity of a clay is the ratio of:",o:["LL to PI","PI to clay fraction","PI to LL","Clay fraction to PI"],a:1,w:"Skempton's activity."},
 {level:"main",ar:true,q:"Assertion (A): Oven drying at 105–110 °C gives the water content of inorganic soils. Reason (R): At that temperature free, adsorbed and structural water are all removed.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:2,w:"Structural (crystal) water is not removed at 110 °C; that is why the test is valid.",src:"PW DPP, Soil–Water Relationship (assertion–reason)"}],
 remember:["S e = w G, e = n/(1 − n), γ = (G + S e) γ_w/(1 + e), γ_d = γ/(1 + w).", "Under water: γ′ = (G − 1) γ_w/(1 + e).", "PI = w_L − w_P, LI = (w − w_P)/PI, CI = 1 − LI. Activity = PI/clay %.", "Sand: D_r = (e_max − e)/(e_max − e_min). Relative compaction is γ_d/γ_dmax.", "Shrinkage limit of a dry cake: w_s = e/G."],
-formulas:[["Saturation relation","Se = wG"],["Bulk unit weight","γ = (G + Se) γ_w/(1 + e)"],["Dry unit weight","γ_d = G γ_w/(1 + e) = γ/(1 + w)"],["Relative density","D_r = (e_max − e)/(e_max − e_min)"],["Plasticity index","PI = w_L − w_P"]],
 sources:["PW; Geotechnical Engineering; Origin of Soil; Soil–Water Relationship and Index Properties (class notes); DPP 01 (OCR) and Compaction DPP Q16","Numbers in qa/act3_checks.py"]
 });
 
@@ -130,7 +129,6 @@ practice:[
 {level:"pre",q:"A flocculated structure is typical of clays deposited in:",o:["Fresh water","Salt water","Wind","Glaciers"],a:1,w:"Salt suppresses the double layer and particles join edge-to-face."},
 {level:"main",ar:true,q:"Assertion (A): Black cotton soils heave on wetting. Reason (R): They are rich in montmorillonite.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Montmorillonite's interlayer water causes the swell."}],
 remember:["Coarse: more than half stays on 75 µm. Fine: more than half passes.", "Well graded: C_u above 4 for gravel or 6 for sand, and C_c between 1 and 3.", "A-line: PI = 0.73(w_L − 20). L below 35, I from 35 to 50, H above 50.", "Kaolinite hardly swells, illite a little, montmorillonite a lot."],
-formulas:[["Uniformity coefficient","C_u = D_60/D_10"],["Curvature coefficient","C_c = D_30²/(D_10 D_60)"],["A-line","PI = 0.73(w_L − 20)"]],
 sources:["PW; Geotechnical Engineering; Classification of Soil; Soil Structure and Clay Minerals (class notes; DPPs)","Numbers in qa/act3_checks.py"]
 });
 
@@ -182,7 +180,6 @@ practice:[
 {level:"pre",q:"Methods suitable for cohesionless soils include: 1 vibration, 2 flooding, 3 sheepsfoot roller, 4 tandem roller, 5 dropping heavy weights.",o:["1, 2 and 3","2, 3 and 4","1, 2 and 5","3, 4 and 5"],a:2,w:"Sheepsfoot rollers suit clays.",src:"PW DPP, Soil Compaction Q12 (key C)"},
 {level:"main",ar:true,q:"Assertion (A): The OMC from a Proctor test is the water content at full saturation. Reason (R): Water helps the grains rearrange under a given effort.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:3,w:"At OMC the soil still has air voids.",src:"PW DPP, Soil Compaction Q8 (key D)"}],
 remember:["Compaction drives out air at once. Consolidation drives out water over years.", "Without air: γ_d = G γ_w/(1 + w G). The curve always stays below this line.", "More energy: higher MDD, lower OMC.", "Clay drier than OMC: stronger, swells more. Wetter: lets less water through.", "Feet for clay, shaking for sand. Check with a steel ring or with poured sand."],
-formulas:[["Zero air voids","γ_d = G γ_w/(1 + wG)"],["Air voids line","γ_d = (1 − n_a) G γ_w/(1 + wG)"],["Air voids","n_a = 1 − γ_d(1/G + w)/γ_w"]],
 sources:["PW; Geotechnical Engineering; Soil Compaction (class notes); DPP 01 Q1, Q2, Q4, Q8–Q10, Q12, Q16 with typed key","Numbers in qa/act3_checks.py"]
 });
 
@@ -248,6 +245,5 @@ practice:[
 {level:"pre",q:"Darcy's law is valid for:",o:["Transitional flow","Turbulent flow","Laminar and turbulent","Laminar flow"],a:3,w:"v ∝ i holds only while flow is laminar.",src:"PW DPP, Permeability Q13 (key D)"},
 {level:"main",ar:true,q:"Assertion (A): The horizontal permeability of a layered deposit always exceeds its vertical permeability. Reason (R): Horizontal flow is governed by the most permeable layer and vertical flow by the least permeable.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Arithmetic versus harmonic means."}],
 remember:["σ′ = σ − u. Only σ′ gives the soil strength.", "A flood above the ground changes nothing. If the water table falls, the ground sinks.", "q = k i A. The drops are faster: v/n.", "Along layers k_h = Σk H/ΣH, across them k_v = ΣH/Σ(H/k).", "Upward flow: σ′ = z(γ′ − i γ_w). It's zero at i_c = (G − 1)/(1 + e), about 1."],
-formulas:[["Effective stress","σ′ = σ − u"],["Constant head","k = QL/(A h t)"],["Falling head","k = 2.303(aL/At)log(h_1/h_2)"],["Critical gradient","i_c = (G − 1)/(1 + e)"],["Layered k","k_h = ΣkH/ΣH; k_v = ΣH/Σ(H/k)"]],
 sources:["PW; Geotechnical Engineering; Effective Stress, Capillarity and Permeability 01–04 (class notes); DPP 01 Q1, Q3–Q5, Q13, Q14, Q16 with typed key; Seepage DPP Q14","Numbers in qa/act3_checks.py"]
 });

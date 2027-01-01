@@ -57,7 +57,6 @@ practice:[
 {level:"pre",q:"A singular global stiffness matrix after applying supports indicates:",o:["A redundant structure","A mechanism (unstable structure)","Large loads","Rigid joints"],a:1,w:"Some displacement costs no force: the structure can move freely."},
 {level:"main",ar:true,q:"Assertion (A): The stiffness matrix of a linear elastic structure is symmetric. Reason (R): The work done by one set of forces through the displacements of a second equals the reverse (Betti).",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Betti's theorem gives k<sub>ij</sub> = k<sub>ji</sub>."}],
 remember:["Flexibility: movement for a force of 1. Stiffness: force for a movement of 1 with all others held. One is the inverse of the other.", "Beam: 12EI/L³, 6EI/L², 4EI/L and 2EI/L. Bar of a truss: AE/L, turned by the angle θ.", "Each member adds its numbers in the rows of its joints. The loads on members go to the joints with the sign turned.", "If the matrix can't be inverted, something can move freely.", "Check: reactions equal loads, the bent shape, one member by hand."],
-formulas:[["Stiffness–flexibility","[k] = [f]⁻¹"],["Beam element","k = (EI/L³)[12 6L; 6L 4L²], the part of one end"],["Truss element","k = (AE/L)[c² cs; cs s²], with c = cos θ and s = sin θ"],["Equilibrium","stiffness × movements = loads − fixed-end forces"]],
 sources:["PW; Structural Analysis; Introduction to Matrix Approach (class notes); DPP 01 Q2, Q6 with key (others depend on figures)","Numbers in qa/act6b_checks.py (stiffness solution re-derived independently and compared with 6.5)"]
 });
 
@@ -117,7 +116,6 @@ practice:[
 {level:"pre",q:"Two loads 100 kN and 60 kN, 2 m apart, cross a 10 m span. The absolute maximum moment is about:",o:["340 kN·m","342 kN·m","400 kN·m","320 kN·m"],a:1,w:"342.25 kN·m (Example 2)."},
 {level:"main",ar:true,q:"Assertion (A): The influence line for a reaction of a continuous beam is curved. Reason (R): By Müller-Breslau, it is the deflected shape of the beam when that reaction is displaced by a unit amount.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"An indeterminate beam must bend to take the unit displacement."}],
 remember:["An influence line shows one place of the beam for all places of the load. One load: W times the height. Even load: w times the area.", "Two supports: R_A goes from 1 to 0, the moment at C is a triangle a(L − a)/L high, the shear jumps by 1 at C.", "For the largest shear load only the part where the line is positive.", "Several loads: the worst moment is under one load, when it and the centre of all loads are equally far from the middle.", "Müller-Breslau: take the thing away, move it by 1, and the shape is the influence line."],
-formulas:[["ILD moment peak","a(L − a)/L"],["Point load max M","Wa(L − a)/L"],["UDL effect","w × ILD area"],["Absolute max position","x = L/2 − e/2"]],
 sources:["PW; Structural Analysis; Influence Line Diagram 01–03 (class notes); DPP 01 Q5, Q6, Q9 (discussion notes)","Numbers in qa/act6b_checks.py, including a brute-force search for the absolute maximum"]
 });
 
@@ -180,7 +178,6 @@ practice:[
 {level:"pre",q:"In a cable under a uniform load, the tension is least:",o:["At the higher support","At the lower support","At the lowest point of the cable","At mid-span always"],a:2,w:"There the cable is horizontal and T = H."},
 {level:"main",ar:true,q:"Assertion (A): A three-hinged arch is free of temperature stresses. Reason (R): It is statically determinate.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The crown hinge rises or falls freely."}],
 remember:["Three hinges: H from M = 0 at the top, then M = M₀ − Hy.", "Parabola with an even load: H = wL²/(8h), and no bending anywhere.", "N = H cos θ + V sin θ along the arch, S = V cos θ − H sin θ across it.", "Half circle with W on its top: H = W/2.", "Cable: H = wL²/(8d) at the lowest point, T_max = √(H² + V²) at the towers, length L[1 + 8d²/(3L²)]."],
-formulas:[["Arch moment","M = M₀ − Hy"],["Parabolic arch thrust","H = wL²/8h"],["Cable","H = wL²/8d; T_max = √(H² + (wL/2)²)"],["Cable length","L(1 + 8d²/3L²)"]],
 sources:["PW; Structural Analysis; Arches, Cables (class notes); DPP 01 'Arches and Cables' Q1–Q5, Q7, Q9, Q10 (discussion notes; each recomputed)","Numbers in qa/act6b_checks.py, including exact cable length by integration"]
 });
 
@@ -242,7 +239,6 @@ practice:[
 {level:"pre",q:"In the first mode of a regular multi-storey frame:",o:["All floors move in the same direction","Alternate floors move oppositely","The top floor is stationary","Only the ground floor moves"],a:0,w:"The fundamental mode has no nodes above the base."},
 {level:"main",ar:true,q:"Assertion (A): Natural modes of a structure are orthogonal with respect to its mass matrix. Reason (R): The mass and stiffness matrices are symmetric.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Symmetry of [M] and [K] gives φ₁ᵀ[M]φ₂ = 0 for distinct frequencies."}],
 remember:["DMF = 1/√[(1 − r²)² + (2ζr)²]. At r = 1 it's 1/(2ζ).", "Springs help only if r is more than √2. So they must be soft.", "Damping from the curve: ζ = (f_2 − f_1)/(2 f_n).", "Two equal floors: ω = 0.618 and 1.618 times √(k/m). In the slow shape both floors move the same way.", "The response spectrum shows the largest answer for buildings of every period. IS 1893 uses it."],
-formulas:[["DMF","1/√[(1 − r²)² + (2ζr)²]"],["Transmissibility","√[1 + (2ζr)²]/√[(1 − r²)² + (2ζr)²]"],["2-DOF eigenproblem","det([K] − ω²[M]) = 0"],["Half-power damping","ζ = (f_2 − f_1)/2 f_n"]],
 relief:"The footbridge, the canopy, the verandah and the mill floor are made sound. A family of carpenters returns: there is work again, and a safe way across the canal for their children.",
 blessing:"Viṣṇu, who sustains: what is built is held up.",
 sources:["Standard structural dynamics (derivations above; the PW source for this topic is thin: Engineering Mechanics free-vibration notes and the Structural Analysis sessions)","Numbers in qa/act6b_checks.py"]

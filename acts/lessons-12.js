@@ -330,7 +330,7 @@ one unit is 1 kWh and costs ₹8: 963 600 units × ₹8 = ₹77 lakh a year, as 
 ["d",`Now I see what went wrong in 1991. They multiplied the people of that day by the use of an average day. Nobody asked how many would come, or how much they'd need in May.`],
 ["v",`And nobody looked at the plan again when the next census came. A forecast is an estimate. So it has to be compared with every new count.`]
 ]);
-NAGAR.sheet(12,1,[[`Water to be supplied`,`(water used)/(share that arrives)`],[`Hottest day and busiest hour`,`1.8 × average day<br>1.5 × hottest day`],[`Fire water`,`100 √P in m³, P in thousands`],[`Fire demand (National Board)`,`Q = 4637 √P (1 − 0.01 √P), litres per minute`],[`Coincident draft`,`hottest day + fire`],[`Hazen and Williams`,`V = 0.849 C_H R^0.63 S^0.54`],[`Elastic pipe`,`1/K′ = 1/K + (D/(E t)) (5/4 − μ)<br>c = √(K′/ρ)`]]);
+NAGAR.sheet(12,1,[[`Water hammer, closing within 2L/c`,`Δp = ρcV`],[`Water hammer, slower closing`,`Δp = ρLV/t`],[`Wave speed in an elastic pipe`,`c = √{(K/ρ)/[1 + KD/(Et)]}`],[`Arithmetic increase`,`P_n = P₀ + n x`],[`Geometric increase`,`P_n = P₀(1 + r/100)^n`],[`Incremental increase`,`P_n = P₀ + n x + y × n(n + 1)/2`],[`Saturation population`,`P_s = [2P₀P₁P₂ − P₁²(P₀ + P₂)]/(P₀P₂ − P₁²)`],[`Kuichling, fire demand`,`Q = 3182 √P, L/min, P in thousands`],[`Goodrich`,`p = 180/t^0.1, in % of the average, t in days`],[`Economical diameter (Lea)`,`D = 0.97√Q to 1.22√Q`],[`Pump power`,`P = γ_w Q H/η`],[`Water to be supplied`,`(water used)/(share that arrives)`],[`Hottest day and busiest hour`,`hottest day: 1.8 × average<br>busiest hour: 1.5 × hottest day = 2.7 × average`],[`Fire water`,`100 √P in m³, P in thousands`],[`Fire demand (National Board)`,`Q = 4637 √P (1 − 0.01 √P), L/min`],[`Coincident draft`,`hottest day + fire`],[`Hazen and Williams`,`V = 0.849 C_H R^0.63 S^0.54`],[`Elastic pipe`,`1/K′ = 1/K + (D/(E t)) (5/4 − μ)<br>c = √(K′/ρ)`],[`Water for each person`,`(water of a day)/people`],[`Decreasing rate of growth`,`P_n = P₀ [1 + (r₀ − d)/100][1 + (r₀ − 2d)/100] ...`],[`S-curve (logistic)`,`P = P_s/(1 + m e^(nt))<br>m = (P_s − P₀)/P₀<br>n = (1/t₁) ln[P₀ (P_s − P₁)/(P₁ (P_s − P₀))]`],[`Friction in the main`,`h_f = f L V²/(2 g D) = f L Q²/(12.1 D⁵)`],[`Head of the pump`,`H = H_lift + h_f`]]);
 NAGAR.scene(12,1,{
 talk:[
 ["n",`In the colony, forty pots stand in a line by a dry tap. A tanker has just arrived, and people are running towards it.`],
@@ -542,7 +542,7 @@ total hardness = 3.98 meq/L × 50 mg/meq = 199 mg/L as CaCO₃`],
 ["b",`WQI = Σ W_i q_i`],
 ["v",`Below 50 the water is excellent, up to 100 good, up to 200 poor, up to 300 very poor, and above 300 nobody should drink it. But take care: an index of 40 with E. coli in the water is still deadly. The index is for chemistry.`]
 ]);
-NAGAR.sheet(12,2,[[`Solids`,`(dish with the rest − empty dish)/(volume of the sample)`],[`Dissolved solids`,`TDS = 0.65 × conductivity, mg/L and µS/cm`],[`pH`,`pH = −log [H⁺]<br>pH + pOH = 14`],[`Titration`,`N₁ V₁ = N₂ V₂`],[`Equivalent weight`,`(mass of one mole)/charge`],[`Water quality index`,`WQI = Σ W_i q_i<br>q_i = 100 C_i/S_i<br>W_i = w_i/Σ w_i`]]);
+NAGAR.sheet(12,2,[[`Hardness as CaCO₃`,`Σ[(mg/L) × 50/(equivalent weight)]`],[`Temporary hardness`,`smaller of total hardness and alkalinity`],[`Carbonate and hydroxide`,`if P > T/2: CO₃²⁻ = 2 (T − P)<br>OH⁻ = 2P − T`],[`Carbonate and bicarbonate`,`if P < T/2: CO₃²⁻ = 2P<br>HCO₃⁻ = T − 2P`],[`Thomas`,`MPN = 100 × (positive tubes)/√[(mL in negative tubes) × (mL in all tubes)]`],[`Threshold odour number`,`TON = (total volume)/(volume of the sample)`],[`Solids`,`(dish with the rest − empty dish)/(volume of the sample)`],[`Dissolved solids`,`TDS = 0.65 × conductivity, in mg/L and µS/cm`],[`pH`,`pH = −log [H⁺]<br>pH + pOH = 14`],[`Titration`,`N₁ V₁ = N₂ V₂`],[`Equivalent weight`,`(mass of one mole)/charge`],[`Water quality index`,`WQI = Σ W_i q_i<br>q_i = 100 C_i/S_i<br>W_i = w_i/Σ w_i`],[`Permanent hardness`,`total hardness − temporary hardness`],[`Alkalinity as CaCO₃`,`50 × Σ(meq/L of HCO₃⁻, CO₃²⁻ and OH⁻)`],[`Milliequivalents`,`meq/L = (mg/L)/(equivalent weight)`],[`Volatile solids`,`total − fixed`]]);
 NAGAR.scene(12,2,{
 talk:[
 ["n",`Behind the market is a well with a low wall. Four metres from it, a cracked concrete lid covers the pit of a toilet.`],
@@ -912,7 +912,7 @@ water = rate × hours × area`],
 ["v",`That's a good answer. Announce it, and send tankers for the rest.`],
 ["t",`<table><caption>The new plant for 28.8 ML a day</caption><thead><tr><th>Part</th><th>Size</th></tr></thead><tbody><tr><td>Flash mixer</td><td>20 m³, 60 seconds, 12.8 kW</td></tr><tr><td>Flocculator</td><td>600 m³, 30 minutes, G = 40 per second</td></tr><tr><td>Settling tanks</td><td>4 of 8 × 30 m, 3 m deep, 30 m/day</td></tr><tr><td>Rapid sand filters</td><td>6 of 6 × 8.5 m, 70 cm of sand, 5 m/h</td></tr><tr><td>Contact tank</td><td>600 m³, 30 minutes</td></tr><tr><td>Alum and chlorine</td><td>720 kg and 72 kg a day</td></tr></tbody></table>`]
 ]);
-NAGAR.sheet(12,3,[[`Weir`,`length = (flow of one tank)/(weir load)`],[`Displacement efficiency`,`(real time of flow)/(volume/flow) × 100`],[`Power for stirring`,`P = G² μ V`],[`Clean filter, loss`,`h_f = f z v² (1 − n)/(g d n³)<br>f = 150 (1 − n)/Re + 1.75<br>Re = φ ρ v d/μ`],[`Dirt in the bed`,`λ = (1/z) ln(C_in/C_out)`],[`Expanded bed, pores`,`n_e = (V_B/V_s)^(1/4.5)`],[`Share for washing`,`(wash rate × wash time)/(filter rate × filter time) × 100`],[`Ultraviolet light`,`ln(N/N₀) = −K I t`],[`Aeration`,`dC/dt = K (C_s − C)`]]);
+NAGAR.sheet(12,3,[[`Stokes`,`V_s = g(G − 1)d²/(18ν)`],[`Overflow rate`,`V₀ = Q/A`],[`Velocity gradient`,`G = √(P/(μV))`],[`Paddle power`,`P = C_D A_p ρ V_r³/2<br>A_p = 2P/(C_D ρ V_r³)`],[`Backwash head`,`h = z(1 − n)(G − 1)`],[`Expanded bed`,`z_e = z (1 − n)/(1 − n_e)<br>V_B = V_s n_e^4.5`],[`Expanded bed, pores`,`n_e = (V_B/V_s)^(1/4.5)`],[`Share of HOCl`,`1/(1 + 10^(pH − 7.5))`],[`Chick`,`N = N₀ e^(−k t)`],[`Lime (meq/L)`,`CO₂ + HCO₃ + Mg`],[`Soda (meq/L)`,`total hardness − alkalinity`],[`Weir`,`length = (flow of one tank)/(weir load)`],[`Displacement efficiency`,`(real time of flow)/(volume/flow) × 100`],[`Power for stirring`,`P = G² μ V`],[`Clean filter, loss`,`h_f = f z v² (1 − n)/(g d n³)<br>f = 150 (1 − n)/Re + 1.75<br>Re = φ ρ v d/μ`],[`Dirt in the bed`,`λ = (1/z) ln(C_in/C_out)`],[`Share for washing`,`(wash rate × wash time)/(filter rate × filter time) × 100`],[`Ultraviolet light`,`ln(N/N₀) = −K I t`],[`Aeration`,`dC/dt = K (C_s − C)`],[`Settling, larger grains`,`V_s = √[(4/3) g d (G − 1)/C_D]<br>above Re = 10⁴: 1.8 √[g d (G − 1)]`],[`Drag of a grain`,`C_D = 24/Re<br>Re above 1: 24/Re + 3/√Re + 0.34`],[`Share caught`,`V_s/V₀, at most 1`],[`Round settling tank`,`volume = D² (0.785 H + 0.011 D)`],[`Number of filter beds`,`1.22 √Q, Q in ML a day`],[`Time and strength of chlorine`,`Cⁿ t = constant`],[`Dirt at the depth z`,`C = C₀ e^(−λz)`],[`Dose at another flow`,`C₂ = C₁ Q₂/Q₁`]]);
 NAGAR.scene(12,3,{
 talk:[
 ["n",`In the old treatment plant, brown water flows over the edge of the settling tank, as brown as it came in. The sand in the filters is hard and cracked.`],
@@ -1057,7 +1057,7 @@ two of them: 2 × 3080 m³ = 6160 m³`],
 ["d",`And I start with this lane, at the end of the pipe.`],
 ["t",`<table><caption>The new distribution system</caption><thead><tr><th>Part</th><th>Size</th></tr></thead><tbody><tr><td>Reservoir</td><td>6000 m³, two tanks, lowest water level 133 m</td></tr><tr><td>Main to the town</td><td>700 mm, 1800 m, 0.50 m³/s</td></tr><tr><td>Network</td><td>grid with valves at each junction</td></tr><tr><td>Pressure at the last house</td><td>17 m, enough for three floors</td></tr><tr><td>Supply</td><td>24 hours a day</td></tr></tbody></table>`]
 ]);
-NAGAR.sheet(12,4,[[`Balancing tank`,`largest surplus + largest shortage`],[`Service reservoir`,`balance of the day + fire + reserve`]]);
+NAGAR.sheet(12,4,[[`Hazen–Williams`,`V = 0.849 C R^0.63 S^0.54`],[`Head loss`,`h_f = 10.67 L Q^1.852/(C^1.852 D^4.87)`],[`Darcy–Weisbach`,`h_f = f L Q²/(12.1 D⁵)`],[`Hardy Cross`,`ΔQ = −Σ r Q²/Σ 2 r Q`],[`Water hammer`,`Δh = a V/g`],[`Critical closing time`,`2L/a`],[`Wall of a pipe`,`t = p D/(2σ)`],[`Balancing tank`,`largest surplus + largest shortage`],[`Service reservoir`,`balance of the day + fire + reserve`],[`Losses with another power`,`ΔQ = −Σ(r Qⁿ)/Σ(n r Q^(n − 1))`],[`Pipes in a row, one pipe instead`,`L/D⁵ = Σ(L_i/D_i⁵)`],[`Pipes side by side`,`√(D⁵/L) = Σ√(D_i⁵/L_i)`],[`Pressure needed for n floors`,`7 + 5 (n − 1), in metres of water`],[`Does water eat the pipe? (Langelier)`,`index = pH − pH_s`]]);
 NAGAR.scene(12,4,{
 talk:[
 ["n",`At dawn the lane wakes up all at once. Buckets, drums and bottles stand under every tap. In an hour the water will stop.`],
@@ -1235,7 +1235,7 @@ Q = 0.98 m/s × 0.385 m² = 0.378 m³/s`],
 ["v",`And what about the rain gutters that people have connected to it?`],
 ["d",`They have to go into a drain of their own. Otherwise the next monsoon fills the sewer again.`]
 ]);
-NAGAR.sheet(12,5,[[`Sewage`,`people × water for each × share that comes back`],[`Slope of a sewer`,`S = (V n/R^(2/3))²`],[`Partly full`,`A = (r²/2)(2θ − sin 2θ)<br>P = 2 r θ`],[`Mixed surfaces`,`C = Σ(A × C)/ΣA`]]);
+NAGAR.sheet(12,5,[[`Manning`,`V = (1/n) R^(2/3) S^(1/2)`],[`Camp, speed that moves sand`,`V_c = √((8K/f)(G − 1) g d)`],[`Angle of the water surface`,`cos(α/2) = 1 − 2y/D`],[`Hydraulic radius, partly full`,`R = (D/4)(α − sin α)/α`],[`Rational formula`,`Q = C I A/360`],[`Rain intensity`,`I = 25.4 a/(t + b)`],[`Design flow, combined`,`3 × dry weather flow + storm water`],[`Sewage`,`people × water for each × share that comes back`],[`Slope of a sewer`,`S = (V n/R^(2/3))²`],[`Partly full`,`A = (r²/2)(2θ − sin 2θ)<br>P = 2 r θ`],[`Partly full, mean depth`,`R = (r/4θ)(2θ − sin 2θ)`],[`Mixed surfaces`,`C = Σ(A C)/ΣA`],[`Partly full against full`,`A/A_f = (α − sin α)/(2π)<br>V/V_f = (R/R_f)^(2/3)<br>Q/Q_f = (A/A_f)(V/V_f)`],[`Width of the water surface`,`T = 2 r sin θ`],[`Time of concentration`,`t_c = t_i + L/V`],[`Largest and smallest hour`,`about 3 × average<br>about ⅓ × average`],[`Slope that keeps a part-full sewer clean`,`S_s = S R_f/R`]]);
 NAGAR.scene(12,5,{
 talk:[
 ["n",`Evening on the main road. The lid of a manhole lifts a little and drops again. Grey water spreads over the street.`],
@@ -1411,7 +1411,7 @@ NAGAR.lesson(12,6,[
 ["d",`BOD₅ must go from 700 to 20. That means that 97 % has to be taken out.`],
 ["v",`And that's possible, if you give the bacteria enough air and time in a tank. Then they don't take the oxygen out of the river. That's the next chapter.`]
 ]);
-NAGAR.sheet(12,6,[[`Dilution factor`,`(volume of the bottle)/(volume of the sewage in it)`],[`k from two days`,`y₄/y₂ = 1 + e^(−2k)`],[`Average of two streams`,`Σ(flow × BOD₅)/Σ flow`]]);
+NAGAR.sheet(12,6,[[`BOD from the test`,`(DO₁ − DO₂) × (dilution factor)`],[`BOD used after t days`,`y_t = L₀(1 − e^(−k t))`],[`BOD left`,`L_t = L₀ e^(−k t)`],[`Temperature`,`k_T = k₂₀ × 1.047^(T − 20)`],[`Change of base`,`k (base e) = 2.303 k (base 10)`],[`Relative stability`,`S = 100(1 − 0.794^t)`],[`Population equivalent`,`(kg BOD of a day)/(kg of one person in a day)`],[`Dilution factor`,`(volume of the bottle)/(volume of the sewage in it)`],[`k from two days`,`y₄/y₂ = 1 + e^(−2k)`],[`Average of two streams`,`Σ(flow × BOD₅)/Σ flow`],[`BOD with seed`,`[(D₁ − D₂) − (B₁ − B₂)(1 − P)]/P`],[`Oxygen of a mixture`,`(V_s DO_s + V_d DO_d)/(V_s + V_d)`],[`Whole demand from BOD₅`,`L₀ = y₅/(1 − e^(−5k))`],[`Oxygen needed in theory`,`Σ[(mg/L) × (mass of O₂)/(molar mass)]`]]);
 NAGAR.scene(12,6,{
 talk:[
 ["n",`The big drain reaches the river. Its water is black. Bubbles rise from the mud, and there's a smell of rotten eggs.`],
@@ -1744,7 +1744,7 @@ water = (40 680 kg)/(1000 kg/m³) = 40.7 m³`],
 ["d",`First the locked plant is opened and repaired. It can clean a part of the water at once. Then the new one is built. And I'd put the oxygen meter 50 km below the town, not beside the drain, because that's where you see whether it works.`],
 ["v",`Good. The river cleans itself, if you don't give it more than it can take.`]
 ]);
-NAGAR.sheet(12,7,[[`Grit, speed in the chamber`,`V = 60.6 (G − 1) d (3T + 70)/100`],[`Growth of bacteria (Monod)`,`dX/dt = [k₀ S/(K_s + S)] X − k_e X`],[`Age of the sludge`,`θ = V X/[Q_w X_u + (Q − Q_w) X_e]`],[`Mixed tank and plug flow`,`S = S₀/(1 + k t)<br>S = S₀ e^(−k t)`],[`Second filter`,`η₂ = 100/[1 + (0.0044/(1 − η₁)) √(W₂/(V₂ F₂))]`],[`Two stages together`,`η = 1 − (1 − η₁)(1 − η₂)`],[`Filter with plastic`,`S_e/S₀ = e^(−K D/Q_Lⁿ)`],[`Soak pit`,`q = 130/√t`],[`Density of sludge`,`100/S_sl = P_s/S_s + P_w/1`]]);
+NAGAR.sheet(12,7,[[`Mixing`,`C = (Q_r C_r + Q_s C_s)/(Q_r + Q_s)`],[`Oxygen deficit`,`D = k_d L₀/(k_r − k_d) (e^(−k_d t) − e^(−k_r t)) + D₀ e^(−k_r t)`],[`Time of the lowest oxygen`,`t_c = 1/(k_r − k_d) ln[(k_r/k_d)(1 − D₀(k_r − k_d)/(k_d L₀))]`],[`Largest deficit`,`D_c = (k_d/k_r) L₀ e^(−k_d t_c)`],[`Food to mass`,`F/M = Q S₀/(V X)`],[`Volume of the aeration tank`,`V X = Y Q (S₀ − S) θ/(1 + k_e θ)`],[`Oxygen for the aeration tank`,`Q (S₀ − S)/0.68 − 1.42 × (new bacteria)`],[`Sludge volume index`,`SVI = (mL of settled sludge)/(g of dry matter), from one litre`],[`Return flow`,`Q_R/Q = X/(X_R − X)`],[`Trickling filter`,`η = 100/(1 + 0.0044 √(W/(V F)))`],[`Return factor`,`F = (1 + R)/(1 + 0.1 R)²`],[`Volume of sludge`,`V₂ = V₁(100 − p₁)/(100 − p₂)`],[`Digester`,`[V₁ − ⅔(V₁ − V₂)] t`],[`Grit, speed in the chamber`,`V = 60.6 (G − 1) d (3T + 70)/100`],[`Growth of bacteria (Monod)`,`dX/dt = [k₀ S/(K_s + S)] X − k_e X`],[`Age of the sludge`,`θ = V X/[Q_w X_u + (Q − Q_w) X_e]`],[`Mixed tank and plug flow`,`S = S₀/(1 + k t)<br>S = S₀ e^(−k t)`],[`Second filter`,`η₂ = 100/[1 + (0.0044/(1 − η₁)) √(W₂/(V₂ F₂))]`],[`Two stages together`,`η = 1 − (1 − η₁)(1 − η₂)`],[`Filter with plastic`,`S_e/S₀ = e^(−K D/Q_Lⁿ)`],[`Soak pit`,`q = 130/√t`],[`Density of sludge`,`100/S_sl = P_s/S_s + P_w/1`],[`Oxygen lack at the start`,`D₀ = DO_sat − DO_mix`],[`Lowest oxygen`,`DO_sat − D_c, at x = V t_c`],[`Efficiency`,`(S₀ − S)/S₀`],[`Food and age of the sludge`,`1/θ = Y × (food to mass really used) − k_e`],[`Speed that moves a grain`,`V = 4 √[g (G − 1) d]`],[`Volume of sludge from its solids`,`V = M/[(1 − p) G ρ_w], p the share of water`],[`Density of the solids`,`100/S_s = (% organic)/S_o + (% mineral)/S_m`],[`Oxygen out and in, each day`,`out: k_d L<br>in: k_r D`]]);
 NAGAR.scene(12,7,{
 talk:[
 ["n",`Far below the town, something glitters on the bank of the river. It's dead fish, thousands of them.`],
@@ -1886,6 +1886,7 @@ T = 298 K`],
 ["d",`So the dyeing works needs a second rinsing tank first. Then the waiting tank, acid, bacteria and carbon. And someone from the board has to come at night, when nobody expects it, and look at the pipe.`],
 ["v",`Or you put a meter in the pipe that sends its values to the board all day. It never sleeps and takes no money.`]
 ]);
+NAGAR.sheet(12,8,[[`Equalisation tank`,`V = (in − out) × hours of work`],[`Two rinsing tanks`,`r² + r + 1 = thinning`],[`Freundlich isotherm`,`q = K C^(1/n)`],[`Osmotic pressure`,`π = i c R T, i = 2 for table salt`],[`Methane`,`0.35 m³ for each kg of COD removed`],[`People with the same load`,`(kg BOD of a day)/(kg of one person in a day)`],[`Langmuir isotherm`,`q = q_m b C/(1 + b C)`],[`pH after mixing`,`pH = −log[(H⁺ left)/(whole volume)]`],[`Loading`,`V = Q × COD/(loading)`]]);
 NAGAR.scene(12,8,{
 talk:[
 ["n",`Behind the dyeing works, a pipe sticks out of the wall. The water that runs from it is bright blue, and it steams.`],
@@ -2076,7 +2077,7 @@ N = (455 g × 0.008)/(14 g/mol) = 0.26 mol`],
 ["v",`It's dug up and sieved. This is called biomining. The fine part is soil, the stones go into roads, the plastic becomes fuel. After that the land is free again.`],
 ["d",`And from tomorrow: two bins at each door. Food goes to the compost, and the rest to the sorting hall. Then nothing's left that makes methane, and nothing's left to burn.`]
 ]);
-NAGAR.sheet(12,9,[[`Water content, dry basis`,`M = (W − D)/D × 100`],[`Share that can rot`,`BF = 0.83 − 0.028 LC`],[`Slope of the water in a landfill`,`i = (depth of leachate + thickness of the clay)/(thickness of the clay)`]]);
+NAGAR.sheet(12,9,[[`Density of a mixture`,`1/ρ = Σ(share/ρ_i), shares by mass`],[`Water content`,`M = (W − D)/W × 100`],[`Water content, dry basis`,`M = (W − D)/D × 100`],[`Energy of the dry matter`,`E × 100/(100 − water %)<br>without ash too: E × 100/(100 − water % − ash %)`],[`Time for a trip`,`T = P + s + a + b x`],[`Oxygen needed`,`(4a + b − 2c − 3d)/4 mol of O₂`],[`Methane`,`(4a + b − 2c − 3d)/8 mol of CH₄`],[`Volume of a landfill`,`(volume of the rubbish)/0.8, with the soil between`],[`Share that can rot`,`BF = 0.83 − 0.028 LC`],[`Slope of the water in a landfill`,`i = (depth of leachate + thickness of the clay)/(thickness of the clay)`],[`Air needed`,`oxygen needed/0.23`],[`Water content of a mixture`,`w = Σ(m_i w_i)/Σm_i`]]);
 NAGAR.scene(12,9,{
 talk:[
 ["n",`At the edge of the town there's a hill of rubbish, as high as a house. It smokes in many places. A dog digs in the bags.`],
@@ -2298,7 +2299,7 @@ by distance alone: r₂ = 15 m × 10^(27.5/20) = 356 m`],
 ["d",`So for the smoke: zigzag kilns, away from the school and not in a row with the wind. No fires on the dump. And until then, let the school begin at ten and not at eight. By then the smoke has risen.`],
 ["v",`That costs nothing and helps tomorrow. Good engineers often begin with something like that.`]
 ]);
-NAGAR.sheet(12,10,[[`Wind and height`,`u₂/u₁ = (z₂/z₁)^(1/7)`],[`Ventilation`,`mixing height × wind speed`],[`Plume at the side`,`C = Q/(π u σ_y σ_z) × e^(−½ (H²/σ_z² + y²/σ_y²))`],[`Sound`,`λ = c/f<br>I = p²/(ρ c)`],[`Average level`,`L_avg = 20 log[(1/N) Σ 10^(L/20)]`]]);
+NAGAR.sheet(12,10,[[`From ppm to mass`,`µg/m³ = ppm × M × 1000/24.45`],[`Air quality index`,`I = I_lo + (C − C_lo)/(C_hi − C_lo) × (I_hi − I_lo)`],[`Chimney for SO₂`,`h = 14 Q^(1/3), Q in kg/h`],[`Chimney for dust`,`h = 74 Q^0.27, Q in t/h`],[`Plume rise (Holland)`,`Δh = (V d/u)[1.5 + 0.00268 p d (T_s − T_a)/T_s]`],[`Gaussian plume at the ground`,`C = Q/(π u σ_y σ_z) e^(−H²/(2σ_z²))`],[`Precipitator (Deutsch)`,`η = 1 − e^(−w A/Q)`],[`Sound level`,`L = 20 log(p/p₀) = 10 log(I/I₀)`],[`Adding sounds`,`L = 10 log Σ10^(L_i/10)`],[`Distance, point`,`L₂ = L₁ − 20 log(r₂/r₁)`],[`Equivalent level`,`L_eq = 10 log[Σ t_i 10^(L_i/10)/Σ t_i]`],[`Wind and height`,`u₂/u₁ = (z₂/z₁)^(1/7)`],[`Ventilation`,`mixing height × wind speed`],[`Plume at the side`,`C = Q/(π u σ_y σ_z) × e^(−½ (H²/σ_z² + y²/σ_y²))`],[`Sound`,`λ = c/f<br>I = p²/(ρ c)`],[`Average level`,`L_avg = 20 log[(1/N) Σ 10^(L/20)]`],[`Plates for a precipitator`,`A = −(Q/w) ln(1 − η)`],[`Bags of a filter`,`cloth = Q/v<br>one bag = π × diameter × length`],[`Highest value at the ground`,`where σ_z = H/√2`],[`SO₂ from sulphur`,`SO₂ = 2 × sulphur, by mass`],[`Volume of one mole of gas`,`R T/p, 24.45 litres at 25 °C`]]);
 NAGAR.scene(12,10,{
 talk:[
 ["n",`It's a winter morning, half past six. The smoke of the brick kilns lies over the roofs like a flat grey blanket. Children cough on the way to school.`],
@@ -2404,6 +2405,7 @@ with 2 °C more: 1.07² = 1.14, so 14 % more rain in the worst hour`],
 ["d",`I'd like to start with the hill. Pits and grass before the rain, then trees. In ten years there may be water in the spring again.`],
 ["v",`Then you won't see it finished as a student. But that's how it is with most good works.`]
 ]);
+NAGAR.sheet(12,11,[[`Energy in a food chain`,`E_n = E₀ × 0.1ⁿ`],[`Effect as CO₂`,`mass × warming potential`],[`Mixing of rivers`,`C = Σ(Q C)/ΣQ`],[`Temperature without greenhouse gases`,`T = [S (1 − reflected share)/(4σ)]^(1/4)`],[`Lake in balance`,`C = W/(Q + v A)`],[`Load a lake can bear`,`W_max = C_max (Q + v A)`]]);
 NAGAR.scene(12,11,{
 talk:[
 ["n",`You climb up to the bare hills above the town. The ground is cracked, and gullies run down the slope. Below, the small lake beside the old temple is as green as paint.`],
@@ -2479,6 +2481,7 @@ NAGAR.lesson(12,12,[
 ["v",`Why the last one?`],
 ["d",`Because whoever says no should bring a yes with it.`]
 ]);
+NAGAR.sheet(12,12,[[`Net primary production`,`all that plants make − what they breathe away`]]);
 NAGAR.scene(12,12,{
 talk:[
 ["n",`The mangrove belt behind the harbour. Roots stand in the mud like fingers. Next to them, stakes with red ribbons mark a road.`],

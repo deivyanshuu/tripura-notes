@@ -50,7 +50,6 @@ practice:[
 {level:"pre",q:"Marble is suited to:",o:["Foundations in water","Decorative flooring and facing","Road aggregate","Fire bricks"],a:1,w:"Appearance."},
 {level:"main",ar:true,q:"Assertion (A): Well-burnt bricks give a metallic ringing sound when struck together. Reason (R): Proper burning vitrifies the clay, making the brick dense and hard.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Field test."}],
 remember:["Brick earth: alumina 20 to 30 %, silica 50 to 60 %, lime below 10 %.", "190 × 90 × 90 mm, with joints 200 × 100 × 100.", "First class: 10 N/mm², at most 20 % of water, no salts.", "Water = (wet − dry)/dry.", "Clamp goes out, Bull's trench and Hoffmann burn on.", "Stone: lay it as it lay in the ground."],
-formulas:[["Water absorption","(W_2 − W_1)/W_1 × 100"]],
 sources:["PW; BMC; Stone, Brick 01–03, Ceramics (class notes); Brick Masonry DPP Q1 (typed key)","Numbers in qa/act4_checks.py"]
 });
 
@@ -95,7 +94,6 @@ practice:[
 {level:"pre",q:"Initial setting time of OPC is not less than:",o:["10 min","30 min","60 min","600 min"],a:1,w:"As taught."},
 {level:"main",ar:true,q:"Assertion (A): PPC gives better long-term durability than OPC. Reason (R): Pozzolana reacts with calcium hydroxide to form additional C–S–H.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Pozzolanic reaction."}],
 remember:["C₃S early, C₂S late, C₃A sets and heats, C₄AF little.", "Gypsum holds back C₃A. Without it: flash set.", "Setting: 30 minutes to 600 minutes.", "Le Chatelier 10 mm for lime, autoclave for lime and magnesia.", "Dam: low heat. Sulphates: little C₃A. Most work: PPC."],
-formulas:[["Bogue C₃S","4.07C − 7.60S − 6.72A − 1.43F − 2.85S̄"],["Bogue C₂S","2.87S − 0.754C₃S"],["Bogue C3A","2.65A − 1.69F"],["C4AF","3.04F"]],
 sources:["PW; BMC; Cement 01–05 (class notes, DPP)","Numbers in qa/act4_checks.py"]
 });
 
@@ -147,7 +145,6 @@ practice:[
 {level:"pre",q:"Class F fly ash is:",o:["High-lime","Low-lime, pozzolanic","Inert","Cementitious only"],a:1,w:"Bituminous coal."},
 {level:"main",ar:true,q:"Assertion (A): Calcium chloride is not used as an accelerator in reinforced concrete. Reason (R): Chlorides promote corrosion of the reinforcement.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Durability."}],
 remember:["FM = Σ of what's kept/100. Larger means coarser.", "Sand/stone = (FM_c − FM)/(FM − FM_f).", "Damp sand bulks up to 25 %, most at 4 to 6 % of water. Wet sand doesn't.", "No mud, no salt, no stones that react.", "No calcium chloride with steel."],
-formulas:[["Fineness modulus","Σ cumulative % retained/100"],["Blending","(FMc − FM)/(FM − FMf)"]],
 sources:["PW; BMC; Aggregates, Fly Ash (class notes); Aggregates DPP Q2 (typed key)","IS 456:2000 cl. 8.2.5.4 (page image)","Numbers in qa/act4_checks.py"]
 });
 
@@ -203,7 +200,6 @@ practice:[
 {level:"pre",q:"A compaction factor of 0.95 indicates:",o:["Very low workability","Low","Medium","High workability"],a:3,w:"As taught."},
 {level:"main",ar:true,q:"Assertion (A): Adding water at site to improve workability reduces the strength of concrete. Reason (R): Extra water increases the water–cement ratio and capillary porosity.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The hall."}],
 remember:["Cement needs water of about 0.4 of its weight. More leaves holes.", "Abrams S = A/B^(w/c), Powers S = 240x³.", "E_c = 5000√f_ck, f_cr = 0.7√f_ck, splitting 2P/(πDL).", "Creep 2.2, 1.6, 1.1, shrinkage 0.0003.", "Slump: slab 75 to 100 mm, full of steel 100 to 150.", "Wet for at least 7 days."],
-formulas:[["Abrams","f_c = A/B^(w/c)"],["Gel–space","f_c = 240x³"],["Split tensile","2P/(πDL)"],["IS 456","E_c = 5000√f_ck; f_cr = 0.7√f_ck"]],
 sources:["PW; BMC; Concrete 01–05 (class notes); Concrete DPP Q1 (typed key)","IS 456:2000 cl. 6.2 (page image)","Numbers in qa/act4_checks.py"]
 });
 
@@ -251,6 +247,5 @@ practice:[
 {level:"pre",q:"The factor 1.65 corresponds to the percentage of results allowed below f<sub>ck</sub>:",o:["1 %","5 %","10 %","50 %"],a:1,w:"Normal distribution."},
 {level:"main",ar:true,q:"Assertion (A): The cement content of a mix may be governed by durability rather than strength. Reason (R): IS 456 sets minimum cement contents for each exposure condition.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Table 5."}],
 remember:["Aim: f_ck + 1.65 s, s = 3.5, 4 or 5.", "w/c: the smaller one of strength and durability.", "Cement = water/(w/c), but not less than the table.", "Sand and stone fill what's left of 1 m³.", "Wet sand: more sand, less water.", "Nominal mixes only up to M20."],
-formulas:[["Target mean","f′_ck = f_ck + 1.65s"],["Aggregate volume","V_a = 1 − air − C/(1000 G_c) − W/1000"]],
 sources:["IS 456:2000 cl. 9.2, 9.3, Tables 5, 8, 9 (page images)","PW; BMC; Concrete (mix design) (class notes); IS 10262 not on disk","Numbers in qa/act4_checks.py"]
 });

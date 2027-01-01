@@ -56,7 +56,6 @@ practice:[
 {level:"pre",q:"The bulk modulus of a gas under isothermal compression equals:",o:["γp","p","p/γ","RT"],a:1,w:"pV = const."},
 {level:"main",ar:true,q:"Assertion (A): The viscosity of liquids decreases with temperature. Reason (R): In liquids, viscosity arises mainly from intermolecular cohesion, which weakens as temperature rises.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Gases are the opposite (momentum transfer)."}],
 remember:["τ = μ du/dy and ν = μ/ρ. Water: 0.001 N·s/m² and 10⁻⁶ m²/s.", "K = −dp/(dV/V), for water about 2.1 × 10⁹ N/m².", "Extra pressure: drop 4σ/d, jet 2σ/d, soap bubble 8σ/d.", "In a tube h = 4σ cos θ/(ρ g d).", "Heat makes liquids thinner and gases thicker.", "A liquid boils where the pressure falls to its vapour pressure."],
-formulas:[["Newton's law","τ = μ du/dy"],["Bulk modulus","K = −dp/(dV/V)"],["Capillary rise","h = 4σ cos θ/(ρgd)"],["Droplet","Δp = 4σ/d"]],
 sources:["PW; Fluid Mechanics; Fluid Properties DPP Q4, Q8, Q10 (typed key)","Numbers in qa/act10_checks.py"]
 });
 
@@ -112,7 +111,6 @@ practice:[
 {level:"pre",q:"Atmospheric pressure in metres of water is about:",o:["0.76","1.03","10.33","13.6"],a:2,w:"101.3 kPa/9.81."},
 {level:"main",ar:true,q:"Assertion (A): Three vessels of different shapes, same base area and same water depth, have the same force on their bases. Reason (R): Pressure on the base depends only on the depth of water above it.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Hydrostatic paradox."}],
 remember:["p = ρ g h. Absolute = gauge + 101.3 kN/m².", "F = ρ g A h̄, acting at h_cp = h̄ + I_G sin²θ/(A h̄).", "Curved: sideways like the flat shadow, upright like the weight of the water above.", "GM = I/V − BG. Positive means stable.", "Moving tank: tan θ = a_x/(g + a_z). Turning drum: z = ω²r²/(2g)."],
-formulas:[["Hydrostatic","p = ρgh"],["Plane force","F = ρgA h̄"],["Centre of pressure","h_cp = h̄ + I_G/(A h̄)"],["Metacentric height","GM = I/V − BG"]],
 sources:["PW; Fluid Mechanics; Fluid Statics DPP Q4, Q6, Q12 (typed key)","Numbers in qa/act10_checks.py"]
 });
 
@@ -157,7 +155,6 @@ practice:[
 {level:"pre",q:"Convective acceleration is due to:",o:["Change with time at a point","Change with position","Viscosity","Gravity"],a:1,w:"Non-uniformity."},
 {level:"main",ar:true,q:"Assertion (A): Streamlines and equipotential lines form an orthogonal net in 2-D potential flow. Reason (R): Velocity is tangent to streamlines and normal to equipotential lines.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Basis of flow nets."}],
 remember:["No water gets lost: A_1 V_1 = A_2 V_2, at a point ∂u/∂x + ∂v/∂y + ∂w/∂z = 0.", "Acceleration = local (it changes with time) + convective (it changes along the way).", "Turning: ω_z = ½(∂v/∂x − ∂u/∂y).", "ψ exists for every flat flow, φ only without turning. Their lines cross at right angles.", "Flow between two streamlines = difference of ψ."],
-formulas:[["Continuity","∂u/∂x + ∂v/∂y + ∂w/∂z = 0"],["Rotation","ω_z = ½(∂v/∂x − ∂u/∂y)"],["Discharge","q = ψ_2 − ψ_1"]],
 sources:["PW; Fluid Mechanics; Fluid Kinematics (class notes, DPP)","Numbers in qa/act10_checks.py"]
 });
 
@@ -217,7 +214,6 @@ practice:[
 {level:"pre",q:"Coefficient of discharge of an orifice equals:",o:["C<sub>c</sub> + C<sub>v</sub>","C<sub>c</sub>/C<sub>v</sub>","C<sub>c</sub>C<sub>v</sub>","C<sub>v</sub>²"],a:2,w:"Area × velocity factors."},
 {level:"main",ar:true,q:"Assertion (A): A pipe rising above the hydraulic grade line has sub-atmospheric pressure there. Reason (R): Pressure head is the vertical distance from the pipe to the HGL.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Siphons and dry taps."}],
 remember:["p/(ρg) + V²/(2g) + z = H, and H_1 = H_2 + h_L.", "The hydraulic grade line lies V²/(2g) below the energy line. Where it's below the pipe, the pipe sucks.", "Force: ΣF = ρQ(V_2 − V_1), together with the pressure at both ends.", "Venturi: Q = C_d a_1 a_2 √(2gh)/√(a_1² − a_2²), h = 12.6 x with mercury.", "Rectangle (2/3) C_d L √(2g) H^1.5. V-notch (8/15) C_d tan(θ/2) √(2g) H^2.5.", "Emptying: T = 2A(√H_1 − √H_2)/(C_d a √(2g))."],
-formulas:[["Bernoulli","p/ρg + V²/2g + z = const"],["Venturimeter","Q = C_d a_1 a_2√(2gh)/√(a_1² − a_2²)"],["Rectangular weir","Q = (2/3) C_d L√(2g) H^3/2"],["V-notch","Q = (8/15) C_d tan(θ/2)√(2g) H^5/2"],["Tank emptying","T = 2A(√H_1 − √H_2)/(C_d a√2g)"]],
 sources:["PW; Fluid Mechanics; Fluid Dynamics (class notes); Kinematics and Dynamics DPP Q13, Q14 (typed key)","Numbers in qa/act10_checks.py"]
 });
 
@@ -263,6 +259,5 @@ practice:[
 {level:"pre",q:"A 1:25 Froude model of a spillway: prototype time for a process lasting 1 min in the model:",o:["5 min","25 min","125 min","1 min"],a:0,w:"T<sub>r</sub> = 25<sup>0.5</sup>."},
 {level:"main",ar:true,q:"Assertion (A): River models are usually distorted. Reason (R): An undistorted small model would have very shallow depths, making surface tension and laminar effects unrealistic.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Larger vertical scale."}],
 remember:["Numbers without dimension = quantities − basic dimensions.", "Re compares with viscosity, Fr with weight, We with surface tension, Ma with squeezing.", "Froude: V and T with L^½, Q with L^5/2, force with L³, power with L^3.5.", "Reynolds with the same liquid: the smaller model must be faster.", "River models are made too deep on purpose."],
-formulas:[["Reynolds","Re = ρVL/μ"],["Froude","Fr = V/√(gL)"],["Froude discharge ratio","Q_r = L_r^5/2"]],
 sources:["PW; Fluid Mechanics; Dimensional and Model Analysis (class notes); DPP Q9 (typed key)","Numbers in qa/act10_checks.py"]
 });

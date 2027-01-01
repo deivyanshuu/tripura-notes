@@ -47,7 +47,6 @@ practice:[
 {level:"pre",q:"In acceptance sampling, the producer's risk is:",o:["Accepting a bad lot","Rejecting a good lot","No risk","Measurement error"],a:1,w:"α."},
 {level:"main",ar:true,q:"Assertion (A): At the economic order quantity, annual ordering cost equals annual holding cost. Reason (R): Total cost is minimised where the two opposing costs are equal for this model.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"EOQ property."}],
 remember:["Chart: average ± A₂R̄. Outside: stop. Six falling in a row: look.", "Control limits come from the work, tolerances from the drawing.", "Best order √(2DS/H). There ordering and storing cost the same.", "MTBF = hours/breakdowns, R = e^(−t/MTBF).", "Plan, do, check, act.", "In a row multiply R, side by side multiply 1 − R."],
-formulas:[["EOQ","√(2DS/H)"],["x̄ chart","x̿ ± A_2 R̄"],["p chart","p̄ ± 3√[p̄(1 − p̄)/n]"]],
 sources:["PW; Standards and Quality (class notes)","Numbers in qa/act14_checks.py"]
 });
 
@@ -104,7 +103,6 @@ practice:[
 {level:"pre",q:"The internal rate of return is the rate at which:",o:["Benefits are maximum","Present worth is zero","Costs are minimum","Depreciation is zero"],a:1,w:"Definition."},
 {level:"main",ar:true,q:"Assertion (A): A cheaper option can be more expensive over its life. Reason (R): Repeated replacement and maintenance costs, discounted, may exceed the higher first cost of a durable option.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Life-cycle cost."}],
 remember:["F = P(1 + i)^n, and back.", "Each year: A = P i q^n/(q^n − 1), q = 1 + i.", "For ever: P + A/i.", "Different lives: compare the cost of one year.", "Benefit/cost above 1. Break-even Q₀ = F/(S − C).", "What's spent is spent. Only look forward."],
-formulas:[["Compound amount","F = P(1 + i)^n"],["Capital recovery","A = P i(1 + i)^n/[(1 + i)^n − 1]"],["Capitalised cost","P + A/i"],["SOYD","D_t = (C − S)(n − t + 1)/[n(n + 1)/2]"]],
 sources:["PW; CPM; Engineering Economy 01–04 (class notes)","Numbers in qa/act14_checks.py"]
 });
 
@@ -146,7 +144,6 @@ practice:[
 {level:"pre",q:"Possession of acquired land should be taken:",o:["Before any notice","After compensation is paid","Without hearing","At random"],a:1,w:"Due process."},
 {level:"main",ar:true,q:"Assertion (A): Alignment selection has ethical consequences. Reason (R): It determines whose land and livelihoods are affected.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Act 15."}],
 remember:["First ask whether you have to take it at all.", "Study, hearing, announcement, objections, award, payment, land.", "Country 2 to 4 times the market price, town twice.", "Ask also those who only work there.", "Pooling: everyone gives a little and gets a better piece back."],
-formulas:[],
 sources:["No PW source; statute named only (text not on disk)"]
 });
 
@@ -195,7 +192,6 @@ practice:[
 {level:"pre",q:"The most common cause of fatal accidents in building construction:",o:["Noise","Falls from height","Dust","Heat"],a:1,w:"Worldwide."},
 {level:"main",ar:true,q:"Assertion (A): Near misses should be reported and investigated. Reason (R): They reveal hazards before they cause injury.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Heinrich's pyramid."}],
 remember:["Take it away, replace it, fence it, rules, and last helmet and belt.", "Scaffold: plates, ties, braces, railing, toe board, checked every 7 days.", "Trench deeper than 1.5 m: support or slope.", "Take down from the top, with two ways out.", "Frequency = accidents × 10⁶/hours worked.", "Everyone may say stop."],
-formulas:[],
 sources:["PW; Design, Drawing and Safety; Safety 01–03 (class notes)","IS 4130:1991 (text on disk)"]
 });
 
@@ -242,7 +238,6 @@ practice:[
 {level:"pre",q:"The first step in the design process:",o:["Detailed drawing","Identifying the need","Analysis","Construction"],a:1,w:"Problem definition."},
 {level:"main",ar:true,q:"Assertion (A): Hazards are best removed at the design stage. Reason (R): Changes on paper cost far less than changes on site and can eliminate the hazard entirely.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Safety in design."}],
 remember:["Several ideas first, then choose, then calculate.", "First angle: view from above below the front view.", "Unfolded cone: 360° × r/R, R the slanted side.", "Isometric × 0.816, 120° between the directions.", "A0 is 1 m², sides 1 to √2.", "Read the number, never measure the drawing."],
-formulas:[],
 sources:["PW; Design, Drawing and Safety; Engineering Design 01–02 (class notes)"]
 });
 
@@ -287,7 +282,6 @@ practice:[
 {level:"pre",q:"The project phase in which performance is measured against the plan:",o:["Initiating","Monitoring and controlling","Closing","Planning"],a:1,w:"Control."},
 {level:"main",ar:true,q:"Assertion (A): Earned value analysis integrates scope, schedule and cost. Reason (R): It compares planned and earned value of work with its actual cost.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Single framework."}],
 remember:["Planned PV, earned EV, paid AC.", "SPI = EV/PV, CPI = EV/AC. Below 1 is bad.", "At the end: budget/CPI.", "Risk = chance × damage. Avoid, make smaller, pass on, accept.", "A project ends when the last list is empty and the lessons are written down."],
-formulas:[["SPI","EV/PV"],["CPI","EV/AC"],["EAC","BAC/CPI"]],
 relief:"The hall stands finished: its site was laid out, its network kept, its cubes charted, its bills measured, its scaffold railed, its contract honest, its land fairly taken. On opening day, without a word, the mason who fell walks in on his own feet, looks up at the roof he helped build, and sits in the front row.",
 blessing:"Kubera, keeper of wealth, and Gaṇeśa, remover of obstacles: what is honestly accounted is completed.",
 sources:["PW; Project Management (GS) (class notes, practice sheet)","Numbers in qa/act14_checks.py"]

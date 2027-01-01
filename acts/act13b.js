@@ -40,7 +40,6 @@ practice:[
 {level:"pre",q:"A prime coat is applied on:",o:["Old bituminous surface","Porous granular base","Concrete slab","Subgrade only"],a:1,w:"Penetrates and seals."},
 {level:"main",ar:true,q:"Assertion (A): Embankments are built in thin layers. Reason (R): Compaction equipment can densify only a limited depth effectively.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Lift thickness."}],
 remember:["Layers of 20 to 25 cm, right moisture, 95 to 97 % of the laboratory density.", "Sand test: volume = mass of sand/density of sand. Compare the dry density.", "From below: gravel, crushed stone, prime coat, black layer, tack coat, black layer.", "Prime coat on stones, tack coat between black layers.", "Benkelman beam: how much the road springs back, average + 2σ."],
-formulas:[["Characteristic deflection","D = mean + 2σ"]],
 sources:["PW; Highway; Highway Development and Construction (class notes); maintenance evaluation thin","Numbers in qa/act13_checks.py"]
 });
 
@@ -92,7 +91,6 @@ practice:[
 {level:"pre",q:"Interlocking ensures:",o:["Rails are welded","Signals and points cannot set conflicting routes","Sleepers are spaced","Trains are cleaned"],a:1,w:"Safety."},
 {level:"main",ar:true,q:"Assertion (A): Long welded rails need adequate ballast shoulders. Reason (R): The ballast provides the lateral resistance against buckling under thermal compression.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The siding."}],
 remember:["Broad gauge 1676 mm, middles of the rails 1750 mm.", "Heat: σ = E α ΔT. The stones at the sides keep the rail from bending out.", "Tilt e = G V²/(127 R), R = 1750/D. 75 mm may be missing.", "Pull = 0.2 × weight on the driving wheels.", "Turnout 1 in N: N = cot α."],
-formulas:[["Cant","e = GV²/(127R)"],["Maximum speed","V = √[127R(e + C_d)/G]"],["Degree of curve (BG)","D ≈ 1750/R"],["Hauling","T = μW"]],
 sources:["PW; Non-Highway Transport; Railway Track, Points and Crossings (class notes, DPP); modernisation: no PW source, dated facts flagged","Photo: rail buckling (Wikimedia Commons; credit in the photo caption)","Numbers in qa/act13_checks.py"]
 });
 
@@ -136,7 +134,6 @@ practice:[
 {level:"pre",q:"Long road tunnels typically need:",o:["Natural ventilation only","Mechanical ventilation","No ventilation","Compressed air"],a:1,w:"Emissions and fire."},
 {level:"main",ar:true,q:"Assertion (A): Geological investigation is essential before tunnelling. Reason (R): Rock conditions govern the method, support and cost of a tunnel.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The canal tunnel."}],
 remember:["The load goes around the tunnel. Only the loose rock must be held.", "Rock: explosives or a boring machine. Soft ground: shield, forepoling, open trench.", "NATM: sprayed concrete, bolts, and measure.", "One minute of error is 29 cm in a kilometre.", "Air: wind up to about 500 m, then fans."],
-formulas:[],
 sources:["PW; Non-Highway Transport; Tunnel Engineering (thin; one class file)"]
 });
 
@@ -181,7 +178,6 @@ practice:[
 {level:"pre",q:"Fenders are provided to:",o:["Guide ships at night","Absorb berthing impact","Break waves","Dredge silt"],a:1,w:"Energy absorption."},
 {level:"main",ar:true,q:"Assertion (A): A groyne on a coast causes accretion on one side and erosion on the other. Reason (R): It interrupts littoral drift.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Updrift and downdrift."}],
 remember:["A harbour needs deep and calm water.", "Depth = draught + waves + something to spare, at the lowest water.", "Along the shore: quay. Out into the water: pier.", "A wall collects sand on one side and starves the other.", "Fender: energy ½ m v² = push × way."],
-formulas:[],
 sources:["PW; Non-Highway Transport; Port, Harbour and Docks (class notes)"]
 });
 
@@ -227,7 +223,6 @@ practice:[
 {level:"pre",q:"Gradient correction:",o:["7 % per 1 %","20 % per 1 % effective gradient","1 % per 1 %","35 %"],a:1,w:"Applied last."},
 {level:"main",ar:true,q:"Assertion (A): Airports at high elevation need longer runways. Reason (R): Lower air density reduces lift and engine thrust.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Elevation correction."}],
 remember:["Height: 7 % for each 300 m. Heat: 1 % for each °C. Slope: 20 % for each per cent.", "Planning temperature T_a + (T_m − T_a)/3, normal one 15 − 0.0065h.", "Height and heat together at most 35 %.", "Against the wind, usable on 95 % of the days.", "Number on the runway: direction divided by ten."],
-formulas:[["Standard temperature","T = 15 − 0.0065h"],["ART","T_a + (T_m − T_a)/3"],["Gradient correction","20 % per 1 %"]],
 relief:"The link road stands on a raised bank with culverts; the sharp curve above the ghat is banked, signed and fenced; the quarry trucks cross a weighbridge; the bypass slabs are doweled and sealed; the junction's lights turn green on time; the siding is relaid and ballasted; the jetty's berth is dredged. On the first market day, without a word, a bus pulls into the stand and children step down with their satchels.",
 blessing:"Pūṣan, guardian of paths and travellers: what is well made leads safely home.",
 sources:["PW; Non-Highway Transport; Airport Runway and Taxiway Design DPP Q9 (typed key)","Numbers in qa/act13_checks.py"]

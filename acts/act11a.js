@@ -76,7 +76,6 @@ practice:[
 {level:"pre",q:"The normal ratio method is used when the neighbours' normal rainfall differs from the missing gauge's by more than:",o:["5 %","10 %","25 %","50 %"],a:1,w:"Within 10 %, a simple average is good enough."},
 {level:"main",ar:true,q:"Assertion (A): In hilly catchments, the isohyetal method gives the most accurate average rainfall. Reason (R): Isohyets can be drawn to allow for the effect of hills on rain.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The person drawing the lines can take the hills into account. The Thiessen method can't."}],
 remember:["Water budget: rain, minus everything that leaves the catchment, equals the change in the water stored there.","Number of gauges: N = (C_v/ε)². C_v is how much the readings vary and ε is the error you accept.","Missing reading: use a simple average if the normals are within 10 %. Otherwise use the normal ratio method.","Double mass curve: a change in slope means something changed at the gauge. Correct the later readings by the old slope divided by the new slope.","Average over an area: simple average if the gauges are evenly spread, Thiessen on flat land, isohyets in hills."],
-formulas:[["Gauges","N = (C_v/ε)²"],["Normal ratio","P_x = (N_x/n)Σ(P_i/N_i)"],["Thiessen","P̄ = Σ(A_i/A) P_i"],["IDF","i = K T^x/(t + a)^n"]],
 sources:["PW; Hydrology; Precipitation (class notes, extra question sheet)","Numbers in qa/act11_checks.py"]
 });
 
@@ -126,7 +125,6 @@ practice:[
 {level:"pre",q:"Monomolecular films reduce:",o:["Infiltration","Evaporation from reservoirs","Interception","Runoff"],a:1,w:"Cetyl alcohol."},
 {level:"main",ar:true,q:"Assertion (A): Urbanisation increases flood peaks. Reason (R): Impervious surfaces reduce infiltration and depression storage and speed up runoff.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The bazaar."}],
 remember:["Evaporation grows with e_w − e_a and with the wind (Dalton).", "Lake = 0.7 × Class A pan.", "Horton: f = f_c + (f_0 − f_c)e^(−k t). Total F = f_c t + (f_0 − f_c)(1 − e^(−k t))/k.", "φ-index: only what lies above φ runs off. Blocks below φ count zero.", "Paved ground: more water runs off, and faster."],
-formulas:[["Horton","f = f_c + (f_0 − f_c)e^(−k t)"],["Cumulative","F = f_c t + (f_0 − f_c)(1 − e^(−k t))/k"],["Dalton","E = K(e_w − e_a)f(u)"]],
 sources:["PW; Hydrology; Evaporation & Transpiration, Infiltration & Runoff (class notes); Infiltration HW Q1, Q3, Q6 (typed key)","Numbers in qa/act11_checks.py"]
 });
 
@@ -181,7 +179,6 @@ practice:[
 {level:"pre",q:"Which assumption allows a 3 cm storm's DRH to be 3 × the UH?",o:["Time invariance","Linearity (proportionality)","Uniform rainfall","Base flow constancy"],a:1,w:"Proportionality."},
 {level:"main",ar:true,q:"Assertion (A): Unit hydrograph theory is not used for very large catchments. Reason (R): Rainfall is rarely uniform over very large areas.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Subdivide (a few thousand km²)."}],
 remember:["Unit hydrograph: 1 cm that runs off, falling in the time D.", "Add the floods of all blocks, each one later: Q_n = ΣP_m U_{n−m+1}.", "Longer rain: average of shifted copies. Any duration: S-curve, it ends at 2.778 A/D.", "Base flow ends N = 0.83 A^0.2 days after the peak.", "Small area: Q = C I A/3.6, with the rain that lasts as long as the time of concentration."],
-formulas:[["Convolution","Q_n = Σ P_m U_{n−m+1}"],["S-curve","Q_e = 2.778A/D"],["Rational","Q = CIA/3.6"]],
 sources:["PW; Hydrology; Hydrographs (class notes); HW-01 Q1, Q6, Q7, Q8 (typed key)","Numbers in qa/act11_checks.py"]
 });
 
@@ -237,6 +234,5 @@ practice:[
 {level:"pre",q:"Weibull plotting position:",o:["m/N","m/(N + 1)","(m − 0.5)/N","N/m"],a:1,w:"Return period (N + 1)/m."},
 {level:"main",ar:true,q:"Assertion (A): Floodplain storage reduces flood peaks downstream. Reason (R): Water stored temporarily on the floodplain is released later, attenuating and delaying the peak.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Routing."}],
 remember:["Speed at 0.6 of the depth, or the average of 0.2 and 0.8.", "Dickens C A^(3/4), Ryves C A^(2/3).", "Gumbel: x_T = x̄ + K σ. For 100 years and a long record K = 3.137.", "Risk in n years: 1 − (1 − 1/T)^n.", "Muskingum: O_2 = C_0 I_2 + C_1 I_1 + C_2 O_1, and the three C add up to 1."],
-formulas:[["Gumbel","x_T = x̄ + Kσ"],["Risk","R = 1 − (1 − 1/T)^n"],["Muskingum","O_2 = C_0 I_2 + C_1 I_1 + C_2 O_1"],["Rating curve","Q = C(G − a)^β"]],
 sources:["PW; Hydrology; Miscellaneous Topics (gauging, routing) (class notes); drought: thin PW coverage, standard concepts","Numbers in qa/act11_checks.py"]
 });

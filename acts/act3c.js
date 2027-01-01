@@ -56,7 +56,6 @@ practice:[
 {level:"pre",q:"Liquefaction is most likely in:",o:["Dense dry gravel","Loose saturated fine sand","Stiff clay","Dense sand above the water table"],a:1,w:"Contractive, saturated, low permeability for rapid drainage."},
 {level:"main",ar:true,q:"Assertion (A): Dense sands show a peak strength followed by a drop. Reason (R): Dense sands dilate during shear, and the interlocking is lost at large strain.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Peak then critical-state strength."}],
 remember:["τ = c′ + σ′ tan φ′, and σ_1 = σ_3 tan²(45° + φ/2) + 2c tan(45° + φ/2).", "It breaks at 45° + φ/2 to the plane of σ_1.", "UU: φ_u = 0. CU: measure the water pressure. CD: slowly, with the water let out. q_u = 2 c_u.", "Δu = B[Δσ_3 + A(Δσ_1 − Δσ_3)].", "A trench in clay cracks to 2 c_u/γ and falls at 4 c_u/γ.", "Loose, wet sand that's shaken turns liquid."],
-formulas:[["Mohr–Coulomb","τ = c′ + σ′ tan φ′"],["Principal stresses at failure","σ_1 = σ_3 tan²(45 + φ/2) + 2c tan(45 + φ/2)"],["Unconfined","q_u = 2 c_u"],["Skempton","Δu = B[Δ σ_3 + A(Δ σ_1 − Δ σ_3)]"],["Critical cut","H_c = 4c/γ"]],
 sources:["PW; Geotechnical Engineering; Shear Strength 01–04 (class notes); DPP 01 Q7, Q8, Q17–Q19 with typed key","Numbers in qa/act3_checks.py"]
 });
 
@@ -113,7 +112,6 @@ practice:[
 {level:"pre",q:"As per IS 1892:2021, the depth of investigation for shallow (non-raft) footings is:",o:["Equal to the footing width","2 to 3 times the largest footing width below founding level","5 m always","Up to rock"],a:1,w:"cl. 5.6.3.2(a).",src:"IS 1892:2021 cl. 5.6.3.2"},
 {level:"main",ar:true,q:"Assertion (A): Geophysical methods cannot replace boreholes. Reason (R): They give only approximate stratification, which must be confirmed by direct investigation.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"IS 1892 cl. 5.1 says the same."}],
 remember:["IS 1892: go down until the building adds less than 10 %. Footings 2 to 3 widths, rafts 1 to 2, piles 5 m or 5 diameters below the tip.", "Small house: one hole. About 0.4 hectares: four corners and the middle.", "Area ratio (D_2² − D_1²)/D_1²: at most 20 % in stiff soil, 10 % in soft clay.", "SPT: 63.5 kg, 750 mm, the last 300 mm count. Correct for the depth, then in fine wet sand N′ = 15 + (N − 15)/2."],
-formulas:[["Area ratio","A_r = (D_2² − D_1²)/D_1²"],["Outside clearance","C_o = (D_2 − D_4)/D_4"],["Correction for depth","N_1 = 0.77 N log(2000/σ′)"],["Correction for fine wet sand","N′ = 15 + (N − 15)/2"]],
 sources:["IS 1892:2021 (text on disk): cl. 5.1, 5.4, 5.6.2 (Table 2), 5.6.3, sampler clauses","PW; Geotechnical Engineering; Soil Exploration (in Soil Stabilisation notes); DPP Q16, Q17 with typed key","Numbers in qa/act3_checks.py"]
 });
 
@@ -171,6 +169,5 @@ practice:[
 {level:"pre",q:"A suitable foundation for a light building on deep black cotton soil is:",o:["Raft on the surface","Under-reamed piles","Isolated footings at 0.5 m","Strip footing on the surface"],a:1,w:"They anchor below the active zone."},
 {level:"main",ar:true,q:"Assertion (A): Vibroflotation is effective in loose sands but not in clays. Reason (R): Vibration rearranges cohesionless grains but cannot quickly expel water from low-permeability clays.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Densification needs fast drainage."}],
 remember:["Lime for clay: it swells less, and the plasticity index falls. Cement and bitumen for sand.", "Press soft clay first. Drains make it faster, not less.", "Clay: stone columns. Sand: shaking and falling weights.", "Geotextile keeps apart, filters and drains. Geogrid holds together. Geomembrane stops water.", "Free swell index above 50 %: danger. Use piles with a bulb below the active zone and a gap under the beams."],
-formulas:[["Free swell index","FSI = (V_d − V_k)/V_k × 100"],["Drain influence diameter","d_e = 1.05s (triangular), 1.128s (square)"]],
 sources:["PW; Geotechnical Engineering; Soil Stabilisation and Foundation in Expansive Soil (class notes; DPP with typed key)","Numbers in qa/act3_checks.py"]
 });

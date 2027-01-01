@@ -62,7 +62,6 @@ practice:[
 {level:"pre",q:"In biaxial bending, α<sub>n</sub> = 2 when P<sub>u</sub>/P<sub>uz</sub> is:",o:["≤ 0.2","0.5","≥ 0.8","1.0 only"],a:2,w:"cl. 39.6."},
 {level:"main",ar:true,q:"Assertion (A): Lateral ties improve the ductility of RC columns. Reason (R): Closely spaced ties confine the core concrete and prevent buckling of longitudinal bars.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Basis of IS 13920 confinement."}],
 remember:["A column is short if l_e/D is less than 12.", "The load is assumed off the middle by e_min = l/500 + D/30, at least 20 mm.", "Short column: P_u = 0.4 f_ck A_c + 0.67 f_y A_sc. Exactly in the middle: P_uz = 0.45 f_ck A_c + 0.75 f_y A_sc.", "A good spiral gives 5 % more.", "Bent in two directions: the power α_n goes from 1 at P_u/P_uz = 0.2 to 2 at 0.8.", "A slender column gets the extra moment M_a = (P_u D/2000)(l_e/D)².", "Steel 0.8 to 6 %, at least 4 bars of 12 mm. The ties are at most the width, 16 times the thinnest bar and 300 mm apart."],
-formulas:[["Axial strength","P_u = 0.4 f_ck A_c + 0.67 f_y A_sc"],["Squash load","P_uz = 0.45 f_ck A_c + 0.75 f_y A_sc"],["Biaxial","(M_ux/M_ux1)^α_n + (M_uy/M_uy1)^α_n ≤ 1"],["Additional moment","M_a = (P_u D/2000)(l_e/D)²"]],
 sources:["IS 456:2000 cl. 25, 26.5.3, 39 (text and page images)","PW; RCC; Design of Columns 01–05 (class notes)","Numbers in qa/act8_checks.py"]
 });
 
@@ -119,7 +118,6 @@ practice:[
 {level:"pre",q:"Permissible bearing stress at a column base in LSM, when A<sub>1</sub>/A<sub>2</sub> = 9, is:",o:["0.45f<sub>ck</sub>","0.9f<sub>ck</sub>","1.35f<sub>ck</sub>","0.67f<sub>ck</sub>"],a:1,w:"√9 = 3 is capped at 2."},
 {level:"main",ar:true,q:"Assertion (A): The depth of an isolated footing is usually governed by shear rather than bending. Reason (R): The soil reaction near the column is concentrated over a small perimeter.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Shear demand is high and the perimeter small."}],
 remember:["The size comes from the working load: A = 1.1P/q_a. Everything in the concrete comes from the factored load: q_u = P_u/A.","Bending is checked at the face of the column.","Punching is checked at d/2 from the column. The stress may be at most k_s × 0.25√f_ck.","Shear across the width is checked at d from the column. The stress may be at most τ_c, which grows with the steel.","The pressure under the column may be at most 0.45 f_ck√(A_1/A_2). The root counts as 2 at most.","The cover is 50 mm, and the edge is at least 150 mm thick.","In a long footing, the middle strip gets the share 2/(β + 1) of the short bars."],
-formulas:[["Footing moment","M_u = q_u B_c²/2"],["Punching","τ_v = V_u/(perimeter at d/2 × d)"],["Central band","2/(β + 1)"],["Bearing","0.45 f_ck√(A_1/A_2) ≤ 0.9 f_ck"]],
 sources:["IS 456:2000 cl. 31.6, 34 (page images)","PW; RCC; Design of Slabs and Footings 01–03 (class notes)","Numbers in qa/act8_checks.py"]
 });
 
@@ -173,7 +171,6 @@ practice:[
 {level:"pre",q:"In a counterfort wall, the stem slab spans:",o:["Vertically as a cantilever","Horizontally between counterforts","Diagonally","It does not bend"],a:1,w:"Continuous slab between counterforts."},
 {level:"main",ar:true,q:"Assertion (A): The soil above the heel slab helps the stability of a cantilever retaining wall. Reason (R): Its weight adds to the restoring moment about the toe.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Hence long heels."}],
 remember:["First sizes: base 0.5 to 0.7 H, toe about a third of the base, foot of the stem about H/12 to H/10.", "Stem: M = K_a γ h³/6, and K_a q h²/2 more if a load q stands behind the wall. The steel lies on the side of the soil.", "Heel: steel at the top. Toe: steel at the bottom.", "Above about 6 to 7 m, use counterforts. Then the stem spans sideways.", "Every wall needs a drain."],
-formulas:[["Stem moment","M = K_a γ h³/6"],["Surcharge moment","K_a q h²/2"],["Curtailment height","h′ = h/∛2 for half moment"]],
 sources:["PW; RCC; Miscellaneous (retaining walls) (class notes)","IS 456:2000 cl. 20; IS 1904:2021 cl. 17.1","Numbers in qa/act8_checks.py"]
 });
 
@@ -226,6 +223,5 @@ practice:[
 {level:"pre",q:"The conical bottom of an Intze tank is provided mainly to:",o:["Increase capacity","Balance the horizontal thrust of the bottom dome on the ring beam","Reduce leakage","Improve appearance"],a:1,w:"Classic Intze proportioning."},
 {level:"main",ar:true,q:"Assertion (A): Liquid-retaining structures are designed with low permissible steel stresses. Reason (R): Crack widths increase with steel stress.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Serviceability governs."}],
 remember:["The pull in a ring is T = γ_w H D/2, and the steel takes all of it: A_st = T/σ_st.", "Against cracks: T/[1000 t + (m − 1) A_st] must not be more than σ_ct.", "IS 3370 (2009): at least M30, 130 N/mm² in ribbed bars, 1.5 N/mm² pull in M30.", "If the wall is fixed to the floor, its foot also bends and needs upright bars.", "Check the tank full and empty."],
-formulas:[["Hoop tension","T = γ_w H D/2"],["Concrete tension check","σ = T/[1000t + (m − 1) A_st]"]],
 sources:["Companion guide: IS 3370 (Part 1):2009 Table 1","PW; RCC; Miscellaneous 03–04 (class notes); Miscellaneous DPP Q6, Q8","Numbers in qa/act8_checks.py"]
 });

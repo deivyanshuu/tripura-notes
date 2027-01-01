@@ -81,7 +81,7 @@ change of volume/volume = (80 N/mm² × (1 − 2 × 0.2))/(80 000 N/mm²) = 0.00
 with h = 0 that's 2P/A again`],
 ["d",`So when a crane sets down a beam, how gently it's done matters as much as how heavy it is.`]
 ]);
-NAGAR.sheet(5,1,[[`Stress and strain`,`σ = P/A<br>ε = (change in length)/length`],[`Modulus of resilience`,`fy²/(2E)`],[`Energy in a pulled bar`,`U = P² L/(2 A E)`],[`Poisson's ratio from K and G`,`μ = (3K − 2G)/(6K + 2G)`],[`Strain with three stresses`,`ε_x = [σ_x − μ (σ_y + σ_z)]/E`],[`Pressure from all sides`,`(change of volume)/volume = p/K`],[`Plane strain`,`σ_z = μ (σ_x + σ_y)`]]);
+NAGAR.sheet(5,1,[[`Hooke's law`,`σ = Eε, τ = Gγ`],[`Elastic constants`,`E = 2G(1 + μ) = 3K(1 − 2μ) = 9KG/(3K + G)`],[`Volumetric strain`,`ε_v = (σ_x + σ_y + σ_z)(1 − 2μ)/E`],[`Strain energy`,`pulled: U = σ² V/(2E)<br>sheared: U = τ² V/(2G)`],[`Sudden load`,`σ = 2P/A`],[`Impact`,`σ = (P/A)[1 + √(1 + 2AEh/PL)]`],[`True stress and strain`,`σ_t = σ (1 + ε)<br>ε_t = ln(1 + ε)`],[`Stress and strain`,`σ = P/A<br>ε = (change in length)/length`],[`Modulus of resilience`,`fy²/(2E)`],[`Energy in a pulled bar`,`U = P² L/(2 A E)`],[`Poisson's ratio from K and G`,`μ = (3K − 2G)/(6K + 2G)`],[`Strain with three stresses`,`ε_x = [σ_x − μ (σ_y + σ_z)]/E`],[`Pressure from all sides`,`(change of volume)/volume = p/K`],[`Plane strain`,`σ_z = μ (σ_x + σ_y)`],[`Shear stress`,`τ = V/A`],[`Bulk modulus`,`K = E/[3 (1 − 2μ)]`]]);
 NAGAR.scene(5,1,{
 talk:[
 ["n",`An old testing machine still stands in the abandoned polytechnic. Deivyanshuu fixes a 10 mm steel bar in its jaws, cut from the same batch as the rod that held the fallen awning. The load climbs to 70 kN. A narrow waist forms in the bar. The load drops to 60 kN, and the bar breaks with a bang.`],
@@ -196,7 +196,7 @@ a cone hanging from its wide end: γ L²/(6E)`],
 δ = (89.2 × 10⁻⁶ N/mm³ × (30 000 mm)²)/(2 × 90 000 N/mm²) = 0.45 mm`],
 ["v",`The thickness isn't in it. A thick rope and a thin one stretch by the same amount.`]
 ]);
-NAGAR.sheet(5,2,[[`Free growth`,`α L ΔT`],[`Gap`,`ΔT Σ(α L) − P Σ[L/(A E)] = gap`],[`Two metals joined, heat`,`P = (α₁ − α₂) ΔT/[1/(A₁E₁) + 1/(A₂E₂)]`],[`Flat bar that gets wider`,`δ = P L ln(b₂/b₁)/[E t (b₂ − b₁)]`],[`Taper taken as average, error`,`[(d₂ − d₁)/(d₂ + d₁)]²`],[`Bar held at both ends`,`R_A = P b/L<br>R_B = P a/L`]]);
+NAGAR.sheet(5,2,[[`Axial deformation`,`δ = PL/AE`],[`Circular taper`,`δ = 4PL/(πE d₁d₂)`],[`Self weight`,`bar: δ = γ L²/(2E)<br>cone: δ = γ L²/(6E)`],[`Composite bar`,`P_i = P A_i E_i/Σ(A E)<br>σ_i = P E_i/Σ(A E)<br>δ = P L/Σ(A E)`],[`Thermal stress`,`held tight: σ = E α ΔT<br>with a gap Δ: σ = E (α ΔT L − Δ)/L`],[`Uniform strength`,`A = A₀ e^(γx/σ)`],[`Free growth`,`α L ΔT`],[`Gap`,`ΔT Σ(α L) − P Σ[L/(A E)] = gap`],[`Two metals joined, heat`,`P = (α₁ − α₂) ΔT/[1/(A₁E₁) + 1/(A₂E₂)]`],[`Flat bar that gets wider`,`δ = P L ln(b₂/b₁)/[E t (b₂ − b₁)]`],[`Taper taken as average, error`,`[(d₂ − d₁)/(d₂ + d₁)]²`],[`Bar held at both ends`,`R_A = P b/L<br>R_B = P a/L`],[`Pieces in a row`,`δ = Σ[P L/(A E)]`],[`Two materials side by side`,`σ₁/σ₂ = E₁/E₂`],[`Heat, held in more directions`,`two: σ = E α ΔT/(1 − μ)<br>three: σ = E α ΔT/(1 − 2μ)`]]);
 NAGAR.scene(5,2,{
 talk:[
 ["n",`It's May. The steel railing of a verandah has bowed out like a drawn bow. Its paint has cracked where it's welded to the posts.`],
@@ -265,6 +265,7 @@ in short: M = w L²/(9√3)`],
 ["d",`What is the point called where the moment changes from plus to minus?`],
 ["v",`The point of contraflexure. There the beam has no bending at all. It's a good place for a joint. And in concrete, it tells you where the steel may go from the bottom to the top.`]
 ]);
+NAGAR.sheet(5,3,[[`Load–shear–moment`,`dV/dx = −w, dM/dx = V`],[`Two supports, w on every metre`,`V = w L/2<br>M = w L²/8`],[`Two supports, W in the middle`,`M = W L/4`],[`Two supports, load from 0 to w`,`R = w L/6 and w L/3<br>M = w L²/(9√3) at L/√3 from the thin end`],[`Two supports, W at a and b`,`R_A = W b/L<br>M = W a b/L`],[`Two supports, turning load M₀`,`V = M₀/L`],[`Cantilever`,`W at the tip: V = W, M = W L<br>w on every metre: V = w L, M = w L²/2`],[`Cantilever, w at the wall, 0 at the tip`,`V = w L/2<br>M = w L²/6`],[`Cantilever, 0 at the wall, w at the tip`,`V = w L/2<br>M = w L²/3`],[`Equal overhangs`,`a = s/(2√2), s between the supports`]]);
 NAGAR.scene(5,3,{
 talk:[
 ["n",`In the school, a thin crack climbs from the underside of the lintel above the classroom door. Across the lane, a balcony has cracked too, but on its top side.`],
@@ -372,7 +373,7 @@ the timber may have 7.5 N/mm²: M = σ Z = 7.5 N/mm² × 8.25 × 10⁶ mm³ = 61
 ["d",`Why 7.5 N/mm²? You said that timber can take 8 N/mm².`],
 ["v",`Check the steel next to it. It has 20 times the stress of the timber. At 8 N/mm² that would be 160 N/mm², and the steel may have only 150 N/mm². So the steel decides, and the timber only reaches 7.5 N/mm². With two materials, always check both.`]
 ]);
-NAGAR.sheet(5,4,[[`Strongest beam from a log`,`b = D/√3<br>d = √(2/3) D`],[`Beam of even strength`,`d = √[6M/(b f)]`],[`Radius of the bend`,`R = E I/M`]]);
+NAGAR.sheet(5,4,[[`Flexure formula`,`M/I = σ/y = E/R`],[`Section modulus`,`Z = I/y_max<br>rectangle: b d²/6<br>circle: π d³/32<br>hollow circle: π (D⁴ − d⁴)/(32D)`],[`Moment of resistance`,`M = σ Z`],[`Flitched beam`,`m = E_s/E_t, σ_s = m σ_t`],[`Curvature stress`,`σ = Ey/R`],[`Plastic moment`,`M_p = f_y Z_p<br>S = Z_p/Z`],[`Strongest beam from a log`,`b = D/√3<br>d = √(2/3) D`],[`Beam of even strength`,`d = √[6M/(b f)]`],[`Radius of the bend`,`R = E I/M`],[`Bending about both axes`,`σ = M_u v/I_u + M_v u/I_v`],[`Concrete cracks in bending (IS 456)`,`f_cr = 0.7 √f_ck`]]);
 NAGAR.scene(5,4,{
 talk:[
 ["n",`In the classroom, one beam has an upright crack in the middle, on its underside. Above it there's another storey that was never in the drawing.`],
@@ -444,6 +445,7 @@ e = (8 mm × (80 mm)² × (172 mm)²)/(4 × 12.41 × 10⁶ mm⁴) = 30.5 mm`],
 ["y",`WsExjA4LnMg`,`The shear centre of a channel, found in a laboratory (4 minutes).`],
 ["t",`<table><caption>Where the shear centre lies</caption><thead><tr><th>Section</th><th>Place</th></tr></thead><tbody><tr><td>Two lines of symmetry: rectangle, circle, I</td><td>at the centroid</td></tr><tr><td>T, or angle</td><td>where the middle lines of the two legs meet</td></tr><tr><td>Half ring of radius R</td><td>4R/π = 1.27 R from the centre</td></tr><tr><td>Ring, cut open at one place</td><td>2R from the centre, on the side away from the cut</td></tr></tbody></table>`]
 ]);
+NAGAR.sheet(5,5,[[`Shear stress`,`τ = VQ/(Ib)`],[`Rectangle`,`τ = 1.5 τ_avg(1 − 4y²/d²)`],[`Circle`,`τ = V (R² − y²)/(3I)<br>largest: (4/3) V/A`],[`Shear flow`,`q = VQ/I`],[`Channel shear centre`,`e = tb²h²/(4I) ≈ 3b²/(h + 6b)`],[`IS 456 nominal shear`,`τ_v = V_u/(bd)`],[`Triangle, x from the top`,`τ = 12 V x (h − x)/(b h³)<br>largest 1.5 V/A at half the height, 4/3 V/A at the neutral axis`],[`Shear centre, other shapes`,`half ring: 4R/π from the centre<br>ring cut open: 2R from the centre`]]);
 NAGAR.scene(5,5,{
 talk:[
 ["n",`On the terrace, a single steel channel carries the old tank stand. It hasn't only bent. It has twisted.`],
@@ -534,7 +536,7 @@ steel, E = 200 000 N/mm² and μ = 0.3: 1 − μ² = 0.91
 ε₁ + μ ε₂ = (623.6 + 0.3 × 176.4) × 10⁻⁶ = 0.0006765
 σ₁ = (200 000 N/mm² × 0.0006765)/0.91 = 148.7 N/mm²`]
 ]);
-NAGAR.sheet(5,6,[[`Shear on the slanted plane`,`τθ = (σx − σy)/2 × sin 2θ − τ cos 2θ`],[`Bar with one pull`,`σθ = σ cos² θ<br>τθ = ½ σ sin 2θ, largest σ/2 at 45°`],[`Sum stays the same`,`σx + σy = σ₁ + σ₂`],[`Gauge at the angle θ`,`ε = (ε_x + ε_y)/2 + (ε_x − ε_y)/2 × cos 2θ + (γ/2) sin 2θ`]]);
+NAGAR.sheet(5,6,[[`Inclined plane`,`σ_θ = (σ_x + σ_y)/2 + (σ_x − σ_y)/2 × cos 2θ + τ sin 2θ`],[`Principal stresses`,`σ_{1,2} = (σ_x + σ_y)/2 ± √[((σ_x − σ_y)/2)² + τ²]`],[`Principal angle`,`tan 2 θ_p = 2 τ_xy/(σ_x − σ_y)`],[`Max shear`,`τ_max = (σ_1 − σ_2)/2`],[`Rosette 0–45–90`,`γ = 2 ε_45 − ε_0 − ε_90`],[`Stress from strain`,`σ_1 = E (ε_1 + μ ε_2)/(1 − μ²)<br>σ_2 = E (ε_2 + μ ε_1)/(1 − μ²)`],[`Shear on the slanted plane`,`τθ = (σx − σy)/2 × sin 2θ − τ cos 2θ`],[`Bar with one pull`,`σ_θ = σ cos² θ<br>τ_θ = ½ σ sin 2θ, largest σ/2 at 45°`],[`Sum stays the same`,`σx + σy = σ₁ + σ₂`],[`Gauge at the angle θ`,`ε = (ε_x + ε_y)/2 + (ε_x − ε_y)/2 × cos 2θ + (γ/2) sin 2θ`],[`Only shear`,`σ_1 = τ<br>σ_2 = −τ`],[`One principal stress is zero`,`τ² = σ_x σ_y`],[`Principal strains`,`(ε_x + ε_y)/2 ± √[((ε_x − ε_y)/2)² + (γ/2)²]`],[`Strain square to the plane`,`ε_z = −μ (σ_x + σ_y)/E`],[`Largest shear strain`,`γ_max = 2 × √[((ε_x − ε_y)/2)² + (γ/2)²]`]]);
 NAGAR.scene(5,6,{
 talk:[
 ["n",`Back in the classroom, Deivyanshuu follows a second crack with a finger. It starts low near the support and rises at a slant towards the middle of the beam.`],
@@ -595,7 +597,7 @@ part that changes the volume: (1 − 2μ)(σ₁ + σ₂ + σ₃)²/(6E)`],
 ["h",`Which one should I use?`],
 ["v",`For steel, von Mises, or Tresca if you want to be on the safe side. For cast iron, concrete and stone, Rankine. For soil, Mohr and Coulomb, which you know from [[3.8#Where does the strength of soil come from?|chapter 3.8]].`]
 ]);
-NAGAR.sheet(5,7,[[`von Mises, three stresses`,`½[(σ₁ − σ₂)² + (σ₂ − σ₃)² + (σ₃ − σ₁)²] = fy²`]]);
+NAGAR.sheet(5,7,[[`Tresca`,`σ_1 − σ_3 ≤ f_y/FoS`],[`Tresca (σ, τ)`,`√(σ² + 4τ²) ≤ f_y/FoS`],[`Von Mises, two stresses`,`σ_1² − σ_1 σ_2 + σ_2² ≤ (f_y/FoS)²`],[`von Mises (σ, τ)`,`√(σ² + 3τ²) ≤ f_y/FoS`],[`von Mises, three stresses`,`½[(σ₁ − σ₂)² + (σ₂ − σ₃)² + (σ₃ − σ₁)²] = fy²`],[`Yielding in pure shear`,`Tresca: 0.5 f_y<br>von Mises: f_y/√3<br>St Venant: f_y/(1 + μ)<br>Haigh: f_y/√[2 (1 + μ)]`],[`IS 800 shear`,`V_p = A_v f_yw/√3`],[`Rankine`,`σ_1 ≤ f_y/FoS`],[`St Venant`,`σ_1 − μ (σ_2 + σ_3) ≤ f_y/FoS`],[`Haigh`,`σ_1² + σ_2² + σ_3² − 2μ (σ_1 σ_2 + σ_2 σ_3 + σ_3 σ_1) ≤ (f_y/FoS)²`],[`Whole energy in 1 mm³`,`U = [σ_1² + σ_2² + σ_3² − 2μ (σ_1 σ_2 + σ_2 σ_3 + σ_3 σ_1)]/(2E)`],[`Energy that changes the volume`,`U_v = (1 − 2μ)(σ_1 + σ_2 + σ_3)²/(6E)`],[`Energy that changes the shape`,`U_d = (1 + μ)[(σ_1 − σ_2)² + (σ_2 − σ_3)² + (σ_3 − σ_1)²]/(6E)`]]);
 NAGAR.scene(5,7,{
 talk:[
 ["n",`On the terrace, one leg of the tank stand has lifted in a storm. Its bolt is stretched and bent.`],
@@ -684,7 +686,7 @@ stretch = 8 W D³ n/(G d⁴) = (8 × 100 N × (50 mm)³ × 12)/(80 000 N/mm² ×
 ["d",`If I cut the spring in half, n is halved, so each half is twice as stiff.`],
 ["v",`Right. Many examination questions are made from just that.`]
 ]);
-NAGAR.sheet(5,8,[[`Hollow shaft`,`τmax = 16 T/[π D³ (1 − β⁴)], β = inner/outer diameter`],[`Diameter from the stress`,`d = [16 T/(π τ)]^(1/3)`],[`Diameter from the twist`,`d = [32 T L/(π G θ)]^(1/4)`],[`Shafts one inside the other`,`T_i = T G_i J_i/Σ(G J)<br>θ = T L/Σ(G J)`],[`Shaft held at both ends`,`T_A = T b/L<br>T_C = T a/L`],[`Energy in a twisted shaft`,`U = T² L/(2 G J)`]]);
+NAGAR.sheet(5,8,[[`Torsion equation`,`T/J = τ/r = Gθ/L`],[`Solid shaft`,`J = π d⁴/32<br>τ = 16T/(π d³)`],[`Power`,`P = 2πNT/60`],[`Bredt`,`T = 2A_m t τ`],[`Spring`,`δ = 8 W D³ n/(G d⁴)<br>k = G d⁴/(8 D³ n)<br>τ = 8 W D/(π d³)`],[`Torsion in a concrete beam (IS 456)`,`V_e = V_u + 1.6 T_u/b<br>M_t = T_u (1 + D/b)/1.7`],[`Hollow shaft`,`J = π (D⁴ − d⁴)/32<br>τ_max = 16 T/[π D³ (1 − β⁴)], β = inner/outer diameter`],[`Diameter from the stress`,`d = [16 T/(π τ)]^(1/3)`],[`Diameter from the twist`,`d = [32 T L/(π G θ)]^(1/4)`],[`Shafts one inside the other`,`T_i = T G_i J_i/Σ(G J)<br>θ = T L/Σ(G J)`],[`Shaft held at both ends`,`T_A = T b/L<br>T_C = T a/L`],[`Energy in a twisted shaft`,`U = T² L/(2 G J)`],[`Two springs`,`one after the other: 1/k = 1/k₁ + 1/k₂<br>side by side: k = k₁ + k₂`],[`Hollow against solid, same outer diameter`,`torque: 1 − β⁴ times`],[`Hollow against solid, same weight`,`torque: (1 + β²)/√(1 − β²) times`],[`Hollow against solid, same torque`,`weight: (1 − β²)/(1 − β⁴)^(2/3) times`]]);
 NAGAR.scene(5,8,{
 talk:[
 ["n",`The pump of the borewell has stopped. Deivyanshuu hauls it up. A straight line of paint along the shaft has turned into a spiral.`],
@@ -768,7 +770,7 @@ largest shear = (89.2 + 28.8)/2 = 59 N/mm²`],
 Te = √(M² + T²) = √(0.7² + 0.4²) = 0.806 kN·m = 0.806 × 10⁶ N·mm
 d = [16 Te/(π τ)]^(1/3) = [(16 × 0.806 × 10⁶ N·mm)/(π × 183.3 N/mm²)]^(1/3) = 28.2 mm`]
 ]);
-NAGAR.sheet(5,9,[[`Stress at any place`,`σ = P/A ± M_x y/I_x ± M_y x/I_y`]]);
+NAGAR.sheet(5,9,[[`Eccentric load`,`σ = (P/A)(1 ± 6e/b)`],[`Biaxial`,`σ = P/A ± M_x/Z_x ± M_y/Z_y`],[`Kern`,`rectangle: e ≤ b/6 and d/6<br>circle: e ≤ d/8<br>any shape: e = Z/A`],[`Equivalent moment`,`M_e = ½[M + √(M² + T²)]`],[`Equivalent torque`,`T_e = √(M² + T²)`],[`Stress at any place`,`σ = P/A ± M_x y/I_x ± M_y x/I_y`],[`Off the middle both ways`,`σ = (P/A)(1 ± 6e_x/b ± 6e_y/d)`],[`Shaft that is bent and twisted`,`σ = 32M/(π d³)<br>τ = 16T/(π d³)`]]);
 NAGAR.scene(5,9,{
 talk:[
 ["n",`At the old brick kiln, the tall chimney has open cracks, one above the other. They are all on the side from which the storms come.`],
@@ -881,7 +883,7 @@ sag under the load W: δ = dU/dW`],
 ["d",`What would you do here?`],
 ["v",`Put a steel prop or a beam under the middle. If the beam is fixed at one wall and gets a prop at the other end, the prop takes 3/8 of the load. And next time, don't build a brick wall on a long beam. Use a light partition that can move.`]
 ]);
-NAGAR.sheet(5,10,[[`Load at a and b, under the load`,`δ = W a² b²/(3 E I L)`],[`Load off the middle, largest`,`δ = W b (L² − b²)^1.5/(9√3 E I L), b is the shorter part`],[`Central load, slope at the end`,`θ = W L²/(16 E I)`],[`Overhang a, load at its tip`,`δ = W a² (L + a)/(3 E I)`],[`Cantilever, load at a from the wall`,`δ at the tip = W a² (3L − a)/(6 E I)`],[`Cantilever, w on the first part a`,`δ at the tip = w a³ (4L − a)/(24 E I)`],[`Prop with a gap`,`w L⁴/(8 E I) − R L³/(3 E I) = gap`],[`Spring under the tip`,`R = W/[1 + 3 E I/(k L³)]`],[`Energy in bending`,`U = ∫ M² dx/(2 E I)<br>δ = dU/dW`]]);
+NAGAR.sheet(5,10,[[`Elastic curve`,`EI d²y/dx² = M`],[`Two supports, W in the middle`,`δ = W L³/(48EI)<br>θ = W L²/(16EI)`],[`Two supports, w all along`,`δ = 5 w L⁴/(384EI)<br>θ = w L³/(24EI)`],[`Two supports, W at each third`,`δ = 23 W L³/(648EI)<br>θ = W L²/(9EI)`],[`Two supports, M at one end`,`δ = M L²/(9√3 EI)<br>θ = M L/(3EI) there, M L/(6EI) at the other end`],[`Two supports, M at both ends`,`δ = M L²/(8EI)<br>θ = M L/(2EI)`],[`Cantilever, W at the tip`,`δ = W L³/(3EI)<br>θ = W L²/(2EI)`],[`Cantilever, w all along`,`δ = w L⁴/(8EI)<br>θ = w L³/(6EI)`],[`Cantilever, load at a from the wall`,`δ at the tip = W a² (3L − a)/(6 E I)`],[`Cantilever, w on the first part a`,`δ at the tip = w a³ (4L − a)/(24 E I)`],[`Cantilever, moment M at the tip`,`δ = M L²/(2EI)<br>θ = M L/(EI)`],[`Cantilever, w on the half at the wall`,`δ at the tip = 7 w L⁴/(384EI)<br>θ = w L³/(48EI)`],[`Cantilever, w on the outer half`,`δ at the tip = 41 w L⁴/(384EI)<br>θ = 7 w L³/(48EI)`],[`Prop under the tip, w all along`,`R = 3 w L/8`],[`Load at a and b, under the load`,`δ = W a² b²/(3 E I L)`],[`Load off the middle, largest`,`δ = W b (L² − b²)^1.5/(9√3 E I L), b is the shorter part`],[`Overhang a, load at its tip`,`δ = W a² (L + a)/(3 E I)`],[`Prop with a gap`,`w L⁴/(8 E I) − R L³/(3 E I) = gap`],[`Spring under the tip`,`R = W/[1 + 3 E I/(k L³)]`],[`Energy in bending`,`U = ∫ M² dx/(2 E I)<br>δ = dU/dW`],[`Curvature`,`M/(E I)`]]);
 NAGAR.scene(5,10,{
 talk:[
 ["n",`In the panchayat hall, a brick wall stands on a long floor beam. The wall has cracked in the shape of an arch, and its door scrapes the floor.`],
@@ -952,7 +954,7 @@ Euler: P = (π² × 100 000 N/mm² × 11 310 mm²)/35.14² = 9 040 000 N = 9040 
 ["d",`I don't want to replace the column. If I hold it at the middle, the effective length is halved, and it carries four times as much!`],
 ["v",`Very good. The third part of [[columns]] shows it. One thin brace at the middle does more than a lot of new steel. Buckling needs very little force to stop it, if you catch it in the right place.`]
 ]);
-NAGAR.sheet(5,11,[[`Stress at buckling`,`π² E/λ²`],[`Rankine`,`1/P = 1/Pcrush + 1/PE<br>α = σc/(π² E)`]]);
+NAGAR.sheet(5,11,[[`Euler`,`P_E = π²EI_min/L_e²`],[`Slenderness`,`λ = L_e/k<br>k = √(I/A)`],[`Rankine`,`P_R = σ_c A/(1 + α λ²)<br>α = σ_c/(π² E)`],[`Rankine, the idea`,`1/P_R = 1/P_c + 1/P_E`],[`Euler limit`,`λ = π√(E/σ_c)`],[`Least eccentricity (IS 456)`,`l/500 + D/30, at least 20 mm`],[`Stress at buckling`,`π² E/λ²`],[`Effective length`,`both hinged: L<br>both fixed: L/2<br>one fixed, one hinged: L/√2<br>one fixed, one free: 2L`]]);
 NAGAR.scene(5,11,{
 talk:[
 ["n",`One thin steel column of the bus shelter has bent out sideways. Deivyanshuu pushes a long bamboo under the roof to hold it up. A gentle touch in the middle of the bamboo, and it suddenly springs out to the side.`],
@@ -1040,7 +1042,7 @@ thickness = 101 mm − 80 mm = 21 mm`],
 ["d",`When do I have to use Lamé?`],
 ["v",`When t is more than about d/20. And check this first, not last. For a gas bottle of 250 mm at 15 N/mm², the thin formula gives 27.6 mm. But with that wall, the inside would be 12 % over the limit. It needs 31.4 mm.`]
 ]);
-NAGAR.sheet(5,12,[[`Tank gets wider`,`Δd/d = p d (2 − μ)/(4 t E)`],[`Tank gets longer`,`ΔL/L = p d (1 − 2μ)/(4 t E)`],[`Ball gets wider`,`Δd/d = p d (1 − μ)/(4 t E)`],[`Thick ball`,`σθ = A + B/r³<br>σr = A − 2B/r³`]]);
+NAGAR.sheet(5,12,[[`Hoop`,`σ_h = pd/2t`],[`Longitudinal`,`σ_l = pd/4t`],[`Sphere`,`σ = pd/4t`],[`Volumetric strain (cyl.)`,`(pd/4tE)(5 − 4μ)`],[`Lamé`,`σ_r = A − B/r², σ_θ = A + B/r²`],[`Tank gets wider`,`Δd/d = p d (2 − μ)/(4 t E)`],[`Tank gets longer`,`ΔL/L = p d (1 − 2μ)/(4 t E)`],[`Ball gets wider`,`Δd/d = p d (1 − μ)/(4 t E)`],[`Thick ball`,`σθ = A + B/r³<br>σr = A − 2B/r³`],[`Strains of a pipe`,`round: ε_h = (σ_h − μ σ_l)/E<br>along: ε_l = (σ_l − μ σ_h)/E`],[`Wall needed`,`t = p d/(2σ)`],[`Largest shear in the wall`,`σ_h/2`],[`Thick pipe, pull at the inner edge`,`σ_θ = p (r₂² + r₁²)/(r₂² − r₁²)`]]);
 NAGAR.scene(5,12,{
 talk:[
 ["n",`The main road has caved in. In the pit lies the old water main, split open in a long straight line.`],

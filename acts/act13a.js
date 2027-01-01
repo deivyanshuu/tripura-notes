@@ -47,7 +47,6 @@ practice:[
 {level:"pre",q:"An obligatory point to avoid would be:",o:["A bridge site","A religious place or unstable slope","A town to be served","A mountain pass"],a:1,w:"Negative control."},
 {level:"main",ar:true,q:"Assertion (A): A road alignment should be kept above the highest flood level where possible. Reason (R): Saturated subgrades and overtopping cause rapid pavement failure.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Drainage."}],
 remember:["Short, easy, safe, cheap. First mark where it must pass and where it must not.", "Length in the hills = height × (1/slope).", "Map, walk, measure, peg out.", "Keep water away: camber, ditches, openings, a road that lies high.", "Plans: 1927 Jayakar, 1943 Nagpur, 1961 Bombay, 1981 Lucknow."],
-formulas:[["Hill road length","L ≥ rise × (1/ruling gradient)"]],
 sources:["PW; Highway; Highway Development and Construction (class notes, DPP)","Numbers in qa/act13_checks.py"]
 });
 
@@ -103,7 +102,6 @@ practice:[
 {level:"pre",q:"The length of a summit curve for SSD (L > S) with IRC heights:",o:["NS²/4.4","NS²/9.6","2√(Nv³/C)","NS/2"],a:0,w:"H 1.2 m, h 0.15 m."},
 {level:"main",ar:true,q:"Assertion (A): Transition curves are provided between straights and circular curves. Reason (R): They introduce centrifugal force and superelevation gradually.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Comfort and safety."}],
 remember:["Stop: SSD = v t + v²/[2 g (f ± 0.01 n)], t = 2.5 s.", "Overtake: v_b t + (v_b T + 2 s) + v T, s = 0.7 v_b + 6, T = √(4 s/a).", "Bend: e + f = V²/(127 R). Tilt for mixed traffic V²/(225 R), at most 7 or 10 %, f at most 0.15.", "Wider: n l²/(2 R) + V/(9.5 √R). Transition: v³/(C R), C = 80/(75 + V).", "Hilltop: N S²/4.4. Dip: N S²/(1.5 + 0.035 S)."],
-formulas:[["SSD","vt + v²/[2g(f ± 0.01n)]"],["Superelevation","e + f = V²/(127R)"],["Transition","L_s = v³/(CR)"],["Summit curve","L = NS²/4.4"]],
 sources:["PW; Highway; Sight Distance DPP Q12, Q15, Q26(i); Horizontal and Vertical Curves DPP Q9, Q24 (typed keys); IRC values as given in PW","Numbers in qa/act13_checks.py"]
 });
 
@@ -152,7 +150,6 @@ practice:[
 {level:"pre",q:"Emulsions for surface dressing should be:",o:["Slow setting","Medium setting","Rapid setting","Cutback"],a:2,w:"Break quickly on stone."},
 {level:"main",ar:true,q:"Assertion (A): A bituminous mix is designed with a few per cent of air voids. Reason (R): Voids allow for further compaction by traffic and expansion of binder without bleeding.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"About 4 %."}],
 remember:["CBR: 1370 kg at 2.5 mm, 2055 kg at 5 mm. The larger value counts.", "Stones: crushing, Los Angeles, impact, shape, soundness, stripping.", "Bitumen: penetration, softening point, ductility, viscosity, flash point.", "V_a = (G_mm − G_mb)/G_mm, VMA = 100 − G_mb P_s/G_sb, VFB = (VMA − V_a)/VMA.", "About 4 % of air must stay."],
-formulas:[["Air voids","V_a = (G_mm − G_mb)/G_mm × 100"],["VMA","100 − G_mb P_s/G_sb"],["VFB","(VMA − V_a)/VMA × 100"],["CBR","test load/standard load × 100"]],
 sources:["PW; Highway; Highway Materials (class notes, DPP); Pavement DPP Q7 (typed key)","Numbers in qa/act13_checks.py"]
 });
 
@@ -195,7 +192,6 @@ practice:[
 {level:"pre",q:"ESWL for dual wheels at depth greater than 2S equals:",o:["One wheel load","Twice the wheel load","Half","Zero"],a:1,w:"Acts as one combined load."},
 {level:"main",ar:true,q:"Assertion (A): Overloaded trucks greatly shorten pavement life. Reason (R): Pavement damage increases roughly with the fourth power of axle load.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"AASHO."}],
 remember:["Damage = (load/standard load)⁴. Twice the load, 16 times the damage.", "N = 365 A [(1 + r)^n − 1]/r × D × F.", "F from weighed axles, D = 0.5 for a road with two lanes.", "IRC 37: no cracks at the bottom of the black layer, no ruts in the soil.", "Two wheels: P down to d/2, 2P from 2S on."],
-formulas:[["Cumulative axles","N = 365A[(1 + r)^n − 1]D F/r"],["Equivalence","EALF = (W/Ws)⁴"]],
 sources:["PW; Highway; Flexible Pavement (class notes); Pavement DPP Q6 (typed key); IRC 37 as given in PW","Numbers in qa/act13_checks.py"]
 });
 
@@ -244,7 +240,6 @@ practice:[
 {level:"pre",q:"Night-time critical stress combination is at:",o:["Edge with friction","Corner with warping","Interior","Joint only"],a:1,w:"Curl down at corners."},
 {level:"main",ar:true,q:"Assertion (A): Contraction joints are cut in plain concrete pavements. Reason (R): They control the location of shrinkage and thermal cracks.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Planned weakness."}],
 remember:["l = [E h³/(12 (1 − μ²) k)]^(1/4).", "Wheel at the corner: (3 P/h²)[1 − (a√2/l)^0.6].", "Heat at the corner: [E α ΔT/(3 (1 − μ))] √(a/l).", "Friction: γ L f/2.", "Dowels carry load across the road's joints, tie bars hold the lanes together."],
-formulas:[["Relative stiffness","l = [Eh³/(12(1 − μ²)k)]^0.25"],["Corner load stress","σ_c = (3P/h²)[1 − (a√2/l)^0.6]"],["Corner warping","σ = EαΔT√(a/l)/[3(1 − μ)]"],["Friction","σ = γLf/2"]],
 sources:["PW; Highway; Rigid Pavement (class notes); Pavement DPP Q12 (typed key)","Numbers in qa/act13_checks.py"]
 });
 
@@ -297,6 +292,5 @@ practice:[
 {level:"pre",q:"Speed limits are usually set at the:",o:["15th percentile","50th percentile","85th percentile","98th percentile"],a:2,w:"Most drivers comply."},
 {level:"main",ar:true,q:"Assertion (A): Space-mean speed is less than or equal to time-mean speed. Reason (R): Time-mean speed weights faster vehicles more, since more of them pass a point in a given time.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"vt = vs + σ²/vs."}],
 remember:["q = k v, v = v_f (1 − k/k_j), most: v_f k_j/4 at half the density.", "A gap of at least t: e^(−λ t).", "Two roads: 32 places, 16 of them real crossings.", "Webster: C_0 = (1.5 L + 5)/(1 − Y), green in the same shares.", "98th percentile for the design, 85th and 15th for the limits."],
-formulas:[["Flow","q = k v"],["Greenshields capacity","q_max = v_f k_j/4"],["Webster","C_0 = (1.5L + 5)/(1 − Y)"],["Headway","P(h ≥ t) = e^(−λt)"]],
 sources:["PW; Highway; Traffic Flow Characteristics, Traffic Signal Design and Traffic Engineering (class notes, DPP)","Numbers in qa/act13_checks.py"]
 });

@@ -42,7 +42,6 @@ practice:[
 {level:"pre",q:"The main purpose of bonding in brickwork is to:",o:["Improve appearance only","Avoid continuous vertical joints and distribute load","Reduce mortar","Speed construction"],a:1,w:"Monolithic action."},
 {level:"main",ar:true,q:"Assertion (A): English bond is stronger than Flemish bond for the same wall thickness. Reason (R): English bond has no continuous vertical joints inside the wall.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Flemish has some internal straight joints."}],
 remember:["No joint above another. Lap at least a quarter of a brick.", "English: strongest. Flemish: prettiest. Queen closer after the first header.", "Mortar a little weaker than the brick: 1 : 4 to 1 : 6.", "1 m³ of wall: 520 bricks and 0.2 m³ of mortar.", "At most 1.5 m in a day, soaked bricks, wet for a week.", "2 × rise + tread = 600 mm."],
-formulas:[],
 sources:["PW; BMC; Brick Masonry & Mortar (class notes, DPP)"]
 });
 
@@ -89,7 +88,6 @@ practice:[
 {level:"pre",q:"A crack running from the pith outward is a:",o:["Cup shake","Heart shake","Ring shake","Knot"],a:1,w:"Radial from centre."},
 {level:"main",ar:true,q:"Assertion (A): Seasoning increases the strength and durability of timber. Reason (R): Removing water below the fibre saturation point stiffens the fibres and deprives fungi of moisture.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Why season."}],
 remember:["Heartwood lasts, sapwood is eaten.", "Moisture = (wet − dry)/dry. It shrinks only below 25 to 30 %.", "Across the rings it shrinks half as much as around them.", "Season to 10 to 12 % for inside.", "Plywood: odd number of sheets, crossed.", "A thick beam chars about 40 mm in an hour."],
-formulas:[["Moisture content","(W − W_d)/W_d × 100"]],
 sources:["PW; BMC; Timber 01–03 (class notes, DPP)","Numbers in qa/act4_checks.py"]
 });
 
@@ -140,7 +138,6 @@ practice:[
 {level:"pre",q:"Laminated glass is used where:",o:["Cost must be lowest","Safety against shattering is needed","Heat resistance is needed only","Colour is needed"],a:1,w:"Interlayer holds fragments."},
 {level:"main",ar:true,q:"Assertion (A): Reinforcement with loose, flaky rust should be cleaned before use. Reason (R): Loose scale reduces bond with concrete.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Tight thin rust is acceptable."}],
 remember:["More carbon: harder, more brittle. Cast iron 2 to 4.5 %, steel for buildings about 0.2 %.", "Fe500D: yields at 500 N/mm², D = ductile. TMT: hard skin, tough core.", "1 m of bar = d²/162 kg.", "Aluminium: a third as heavy, a third as stiff.", "Thermoplastics melt again, thermosets don't.", "Primer stops rust, colour protects the primer."],
-formulas:[],
 sources:["PW; BMC; Steel and Aluminium, Glass & FRP, Plastics, Paints and Varnishes (class notes, DPP)"]
 });
 
@@ -192,7 +189,6 @@ practice:[
 {level:"pre",q:"Cathodic protection makes the protected structure the:",o:["Anode","Cathode","Electrolyte","Insulator"],a:1,w:"Sacrificial anode or impressed current."},
 {level:"main",ar:true,q:"Assertion (A): Fine-grained steel is both stronger and tougher than coarse-grained steel. Reason (R): Grain boundaries obstruct dislocation motion and crack propagation.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Hall–Petch."}],
 remember:["Filled: BCC 68 %, FCC 74 %.", "Metal bends because dislocations move. What stops them makes it strong.", "Fine grains: σ_y = σ₀ + k/√d.", "BCC steel is brittle in the cold, FCC isn't.", "Quench: hard. Temper: tough. Anneal: soft. Normalise: fine.", "Two metals in water: the one nearer to magnesium dissolves."],
-formulas:[["Packing factor","APF = n(4/3)πr³/a³"],["Hall–Petch","σ_y = σ_0 + kd^(−1/2)"]],
 relief:"The kiln burns its bricks fully and the salt-free earth is chosen; the godown's cement stands on platforms and is used in order; the sand is washed and weighed; the hall's slab is cured under wet sacking; the cube register shows its results above the line; new doors of seasoned, treated heartwood hang in the temple; the steel lies covered, with its certificates. On a clear morning, without a word, a potter at the kiln lifts a brick from the stack, taps it, and smiles at the ring.",
 blessing:"Agni, who tempers clay and steel: what has passed through the fire well endures.",
 sources:["PW; Mechanical Materials, Electrical Materials (class notes)","Numbers in qa/act4_checks.py"]
@@ -234,7 +230,6 @@ practice:[
 {level:"pre",q:"In a superconductor below its critical temperature, the magnetic susceptibility is",o:["0","+1","−1","very large"],a:2,w:"B = 0, so M = −H."},
 {level:"pre",q:"Which polarisation gets weaker with heat?",o:["electronic","ionic","orientational","none"],a:2,w:"Heat shakes the dipoles out of line: 1/T."}],
 remember:["σ = n e μ. Hot metal conducts worse, hot silicon better.", "Superconductor: no resistance and no field inside.", "P = ε₀(ε_r − 1)E. Heat with tan δ.", "B = μ₀(H + M). The area of the loop is lost as heat.", "n p = n_i². The Hall effect tells kind, number and how easily they run."],
-formulas:[["Resistance and temperature","ρ₂ = ρ₁(1 + αΔT)"],["Polarisation","P = ε₀(ε_r − 1)E"],["Flux density","B = μ₀(H + M)"],["Mass action","np = ni²"],["Hall coefficient","R_H = 1/(ne)"]],
 relief:"The jetty lamp burns through the night. Every joint on the shore now sits in a sealed box, with the right clamp, and the boatmen come home by its light.",
 blessing:"Agni, lightning in the cloud and lamp in the hand: may your light find a clean path.",
 sources:["PW; Electrical Materials (class notes, practice sheet)"]

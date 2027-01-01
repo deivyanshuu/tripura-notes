@@ -61,7 +61,7 @@ if a fifth is mortar, 0.8 m³ is real brick: (0.8 m³)/(0.19 m × 0.09 m × 0.09
 ["d",`The bank downstairs has marble with a very regular pattern.`],
 ["v",`That's probably artificial marble: white cement or resin with marble powder and chips, cast on a smooth mould and polished. Artificial stone is a fine concrete. It costs less, comes in any shape, and each piece is like the next.`]
 ]);
-NAGAR.sheet(4,1,[[`Bricks for a floor`,`area/[(length + joint) × (width + joint)]`],[`Bricks for a wall`,`500 for each m³ of wall`]]);
+NAGAR.sheet(4,1,[[`Water absorption`,`(W_2 − W_1)/W_1 × 100`],[`Bricks for a floor`,`area/[(length + joint) × (width + joint)]`],[`Bricks for a wall`,`500 for each m³ of wall`],[`Hardness of a stone (Dorry)`,`20 − (loss in g)/3`]]);
 NAGAR.scene(4,1,{
 talk:[
 ["n",`Along the row houses, pale bricks are flaking off the walls. After last night's rain, a white powder has bloomed across them.`],
@@ -136,7 +136,7 @@ OPC 53: 27, 37, 53 N/mm²`],
 ["d",`On wooden planks, away from the walls, in a dry room. And the oldest bags first?`],
 ["v",`Yes. And not more than ten bags high, or the lowest will be pressed into lumps. Even in a good store, cement loses about a fifth of its strength in three months. So don't buy for a year just because it's cheap.`]
 ]);
-NAGAR.sheet(4,2,[[`Alkalis together`,`Na₂O + 0.658 K₂O`]]);
+NAGAR.sheet(4,2,[[`Bogue C₃S`,`C₃S = 4.07 CaO − 7.60 SiO₂ − 6.72 Al₂O₃ − 1.43 Fe₂O₃ − 2.85 SO₃`],[`Bogue C₂S`,`C₂S = 2.87 SiO₂ − 0.754 C₃S`],[`Bogue C₃A`,`C₃A = 2.65 Al₂O₃ − 1.69 Fe₂O₃`],[`Bogue C₄AF`,`C₄AF = 3.04 Fe₂O₃`],[`Alkalis together`,`Na₂O + 0.658 K₂O`]]);
 NAGAR.scene(4,2,{
 talk:[
 ["n",`In the municipal godown, Deivyanshuu tries to lift a bag of cement. It's one solid block.`],
@@ -197,7 +197,7 @@ NAGAR.lesson(4,3,[
 ["t",`<table><caption>What's added</caption><thead><tr><th>Name</th><th>Example</th><th>What it does</th></tr></thead><tbody><tr><td>Plasticiser</td><td>lignosulphonate</td><td>5 to 15 % less water</td></tr><tr><td>Superplasticiser</td><td>naphthalene or melamine based, polycarboxylate</td><td>20 to 40 % less water</td></tr><tr><td>Retarder</td><td>sugar, tartaric acid, gypsum</td><td>sets later</td></tr><tr><td>Accelerator</td><td>calcium chloride</td><td>hardens faster, but steel rusts</td></tr><tr><td>Air-entrainer</td><td>wood resin</td><td>tiny bubbles. Easier to place, stands frost, a little weaker</td></tr></tbody></table>`],
 ["v",`Fly ash is caught from the smoke of coal power stations. Its grains are small round balls, so the concrete rolls more easily. The grains below 10 microns help early, the ones up to 45 microns after 28 days. It should have little coal left in it.`]
 ]);
-NAGAR.sheet(4,3,[[`Damp sand`,`damp volume = dry volume × (1 + bulking)`],[`Share of gaps`,`1 − (weight of a full box)/(volume × density of the stone)`]]);
+NAGAR.sheet(4,3,[[`Fineness modulus`,`FM = Σ(percentages kept)/100`],[`Blending`,`(FMc − FM)/(FM − FMf)`],[`Damp sand`,`damp volume = dry volume × (1 + bulking)`],[`Share of gaps`,`1 − (weight of a full box)/(volume × density of the stone)`]]);
 NAGAR.scene(4,3,{
 talk:[
 ["n",`At the sand pit by the river, Deivyanshuu rubs a handful of sand between both palms. A brown stain is left.`],
@@ -313,7 +313,7 @@ at 8 N/mm² in M25: 1.6 × (8 N/mm²)/(25 000 N/mm²) = 0.00051`],
 ["p",`g-schmidt`,`A rebound hammer. The rod on the left is pressed against the concrete, and the scale shows how far the weight inside jumps back.`],
 ["t",`<table><caption>Tests that leave it whole, or nearly</caption><thead><tr><th>Test</th><th>What you learn</th></tr></thead><tbody><tr><td>Rebound hammer</td><td>hardness of the skin</td></tr><tr><td>Ultrasonic pulse</td><td>speed = length/time. Above 4.5 km/s is excellent, below 3 doubtful</td></tr><tr><td>Pull-out</td><td>force to pull out a steel piece that was cast in</td></tr><tr><td>Penetration</td><td>how deep a shot pin goes</td></tr><tr><td>Core</td><td>the true strength, but it leaves a hole</td></tr></tbody></table>`]
 ]);
-NAGAR.sheet(4,4,[[`Filling of the pores (Powers)`,`x = 0.657 C/(0.319 C + W₀)`],[`Maturity`,`hours × (temperature + 11 °C)`],[`Beam test`,`f = P L/(b d²) in the middle third<br>f = 3 P a/(b d²) nearer to the support`],[`Cylinder and cube`,`cylinder = 0.8 × cube`],[`Creep strain`,`creep coefficient × stress/E_c`],[`E for a load that stays`,`E_c/(1 + creep coefficient)`]]);
+NAGAR.sheet(4,4,[[`Abrams`,`S = A/B^(w/c)`],[`Powers`,`S = 240 x³`],[`Split tensile`,`2P/(πDL)`],[`Stiffness and bending strength (IS 456)`,`E_c = 5000 √f_ck<br>f_cr = 0.7 √f_ck`],[`Filling of the pores (Powers)`,`x = 0.657 C/(0.319 C + W₀)`],[`Maturity`,`hours × (temperature + 11 °C)`],[`Beam test`,`f = P L/(b d²) in the middle third<br>f = 3 P a/(b d²) nearer to the support`],[`Cylinder and cube`,`cylinder = 0.8 × cube`],[`Creep strain`,`creep coefficient × stress/E_c`],[`E for a load that stays`,`E_c/(1 + creep coefficient)`]]);
 NAGAR.scene(4,4,{
 talk:[
 ["n",`The roof slab of the new hall is two weeks old. Fine cracks run all over it, like those in the bed of a dried pond.`],
@@ -397,7 +397,7 @@ cement : sand : stone : water = 1 : 1.66 : 2.70 : 0.40`],
 ["t",`<table><caption>Nominal mixes</caption><thead><tr><th>Grade</th><th>Cement : sand : stone</th><th>Water for a bag</th></tr></thead><tbody><tr><td>M5</td><td>1 : 5 : 10</td><td>60 litres</td></tr><tr><td>M7.5</td><td>1 : 4 : 8</td><td>45</td></tr><tr><td>M10</td><td>1 : 3 : 6</td><td>34</td></tr><tr><td>M15</td><td>1 : 2 : 4</td><td>32</td></tr><tr><td>M20</td><td>1 : 1½ : 3</td><td>30</td></tr></tbody></table>`],
 ["t",`<table><caption>Special concretes</caption><thead><tr><th>Name</th><th>How</th><th>For</th></tr></thead><tbody><tr><td>Foamed</td><td>air bubbles</td><td>light walls, keeps heat out</td></tr><tr><td>Heavy</td><td>barytes, iron ore</td><td>keeps rays in</td></tr><tr><td>Prepacked</td><td>first the stones, then mortar pressed in</td><td>under water, hardly shrinks</td></tr><tr><td>With fibres</td><td>steel or glass threads</td><td>floors, blows</td></tr><tr><td>No fines</td><td>no sand</td><td>drains, light walls</td></tr></tbody></table>`]
 ]);
-NAGAR.sheet(4,5,[[`Cement`,`water/(w/c)`],[`Weight of sand or stone`,`volume × share × density`],[`Water, 20 mm stone`,`186 kg/m³ for a slump of 50 mm, 3 % more for each 25 mm`]]);
+NAGAR.sheet(4,5,[[`Target mean`,`f′_ck = f_ck + 1.65s`],[`Aggregate volume`,`V = 1 − air − C/3150 − W/1000, in m³`],[`Cement`,`water/(w/c)`],[`Weight of sand or stone`,`volume × share × density`],[`Water, 20 mm stone`,`186 kg/m³ for a slump of 50 mm, 3 % more for each 25 mm`]]);
 NAGAR.scene(4,5,{
 talk:[
 ["n",`In the batching yard, Deivyanshuu reads the register of cube tests. Half of the results are written in red.`],
@@ -484,7 +484,7 @@ a bag has 0.035 m³: (0.038 m³)/(0.035 m³) = 1.1 bags`],
 ["b",`2 × rise + tread = 2 × 150 mm + 300 mm = 600 mm`],
 ["v",`All steps equal, at most 12 to 15 in one flight, 2.1 m of headroom, and a handrail at 0.9 m. People fall at the one step that differs.`]
 ]);
-NAGAR.sheet(4,6,[[`Brick`,`length = 2 × width + joint`],[`Lime`,`CaCO₃ → CaO + CO₂<br>CaO + H₂O → Ca(OH)₂ + heat<br>Ca(OH)₂ + CO₂ → CaCO₃ + H₂O`],[`Mortar`,`dry volume = 1.33 × wet volume`],[`Slenderness of a wall`,`slenderness = (smaller of height and length)/(thickness), up to 27`],[`Stairs`,`2 × rise + tread = 600 mm`]]);
+NAGAR.sheet(4,6,[[`Brick`,`length = 2 × width + joint`],[`Lime`,`CaCO₃ → CaO + CO₂<br>CaO + H₂O → Ca(OH)₂ + heat<br>Ca(OH)₂ + CO₂ → CaCO₃ + H₂O`],[`Mortar`,`dry volume = 1.33 × wet volume`],[`Slenderness of a wall`,`slenderness = (smaller of height and length)/(thickness), up to 27`],[`Stairs`,`2 × rise + tread = 600 mm`],[`Bricks in a wall`,`N = 0.8 V/v, v the volume of one brick`]]);
 NAGAR.scene(4,6,{
 talk:[
 ["n",`At the boundary wall of the school, Deivyanshuu pulls a finger along a joint and the mortar falls out as sand. Not far away, a crack runs straight up through the wall.`],
@@ -546,6 +546,7 @@ NAGAR.lesson(4,7,[
 ["d",`What should we do with these doors?`],
 ["v",`New ones from seasoned heartwood, with a stone sill so that they never stand in water. And keep the carvings. A good carpenter can set them into the new doors.`]
 ]);
+NAGAR.sheet(4,7,[[`Moisture content`,`(W − W_d)/W_d × 100`]]);
 NAGAR.scene(4,7,{
 talk:[
 ["n",`The doors of the temple are carved with lotuses. Deivyanshuu knocks on one. It sounds hollow.`],
@@ -744,7 +745,7 @@ for the ears: (R₀ − 2 R₄₅ + R₉₀)/2`],
 ["y",`-qcys9XuNe8`,`Soap bubbles lying side by side like atoms. You can see the dislocations move (95 seconds).`],
 ["y",`PDbk7kTeNUo`,`A Charpy test at −40 °C in a university laboratory (96 seconds).`]
 ]);
-NAGAR.sheet(4,9,[[`How ionic a bond is`,`1 − e^[−(x_A − x_B)²/4]`],[`Crystal cubes`,`FCC: a = 2√2 r, 74 % full<br>BCC: a = 4r/√3, 68 % full`],[`Distance between layers`,`a/√(h² + k² + l²)`],[`Energy of a dislocation`,`G b²/2 for each metre`],[`True stress and strain`,`σ (1 + e) and ln(1 + e)`],[`Flow of a metal`,`σ = K εⁿ ε̇ᵐ`],[`Crack`,`K_c = Y σ √(π a)`],[`Deep drawing`,`average R = (R₀ + 2 R₄₅ + R₉₀)/4<br>ears = (R₀ − 2 R₄₅ + R₉₀)/2`]]);
+NAGAR.sheet(4,9,[[`Packing factor`,`APF = n(4/3)πr³/a³`],[`Hall–Petch`,`σ_y = σ_0 + k/√d`],[`How ionic a bond is`,`1 − e^[−(x_A − x_B)²/4]`],[`Crystal cubes`,`FCC: a = 2√2 r, 74 % full<br>BCC: a = 4r/√3, 68 % full`],[`Distance between layers`,`a/√(h² + k² + l²)`],[`Energy of a dislocation`,`G b²/2 for each metre`],[`True stress and strain`,`σ (1 + e) and ln(1 + e)`],[`Flow of a metal`,`σ = K εⁿ ε̇ᵐ`],[`Crack`,`K_c = Y σ √(π a)`],[`Deep drawing`,`average R = (R₀ + 2 R₄₅ + R₉₀)/4<br>ears = (R₀ − 2 R₄₅ + R₉₀)/2`],[`Strain ratio`,`R = (strain across)/(strain through the thickness)`]]);
 NAGAR.scene(4,9,{
 talk:[
 ["n",`Two railing posts lie side by side at the canal bridge. The same cart hit both. One is bent, and the other has snapped in two.`],
@@ -851,7 +852,7 @@ R_H = 1/(n e)
 ["v",`Cut off the green end, use the right clamp for two metals, seal it, and put the joint up in the box. Then turn it on.`],
 ["n",`The light falls on the water. A boat that was waiting outside comes in.`]
 ]);
-NAGAR.sheet(4,10,[[`Ohm`,`V = I R<br>R = ρ L/A<br>J = σ E`],[`Current and drift`,`J = n e v_d<br>v_d = μ E`],[`Conductivity`,`σ = n e² τ/m = n e μ`],[`Superconductor`,`H_c = H₀ [1 − (T/T_c)²]<br>J_c = 2 H_c/r`],[`Capacitor`,`C = ε₀ ε_r A/d<br>energy = C V²/2`],[`Clausius and Mossotti`,`(ε_r − 1)/(ε_r + 2) = N α/(3 ε₀)`],[`Dielectric loss`,`tan δ = ε″/ε′<br>heat = ω ε₀ ε′ tan δ × E²`],[`Magnetisation`,`M = χ_m H<br>μ_r = 1 + χ_m`],[`Curie, and Curie and Weiss`,`χ_m = C/T<br>χ_m = C/(T − θ)`],[`Semiconductor`,`σ = e (n μ_n + p μ_p)`],[`Doped n-type`,`n = N_D<br>p = n_i²/N_D`],[`Hall effect`,`V_H = B I/(n e w)<br>μ = σ R_H`]]);
+NAGAR.sheet(4,10,[[`Resistance and temperature`,`ρ₂ = ρ₁(1 + αΔT)`],[`Polarisation`,`P = ε₀(ε_r − 1)E`],[`Flux density`,`B = μ₀(H + M)`],[`Mass action`,`np = ni²`],[`Hall coefficient`,`R_H = 1/(ne)`],[`Ohm`,`V = I R<br>R = ρ L/A<br>J = σ E`],[`Current and drift`,`J = n e v_d<br>v_d = μ E`],[`Conductivity`,`σ = n e² τ/m = n e μ`],[`Superconductor`,`H_c = H₀ [1 − (T/T_c)²]<br>J_c = 2 H_c/r`],[`Capacitor`,`C = ε₀ ε_r A/d<br>energy = C V²/2`],[`Clausius and Mossotti`,`(ε_r − 1)/(ε_r + 2) = N α/(3 ε₀)`],[`Dielectric loss`,`tan δ = ε″/ε′<br>heat = ω ε₀ ε′ tan δ × E²`],[`Magnetisation`,`M = χ_m H<br>μ_r = 1 + χ_m`],[`Curie, and Curie and Weiss`,`χ_m = C/T<br>χ_m = C/(T − θ)`],[`Semiconductor`,`σ = e (n μ_n + p μ_p)`],[`Doped n-type`,`n = N_D<br>p = n_i²/N_D`],[`Hall effect`,`V_H = B I/(n e w)<br>μ = σ R_H`],[`Polarisation of the atoms`,`P = N α E<br>E_i = E + P/(3 ε₀)`],[`Permeability from M and H`,`μ_r = 1 + M/H`],[`Mobility`,`μ = e τ/m`]]);
 NAGAR.scene(4,10,{
 talk:[
 ["n",`The jetty, after sunset. The new solar lamp flickers and goes out. Deivyanshuu opens the box and finds a green, crumbling wire end.`],

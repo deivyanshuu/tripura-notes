@@ -76,7 +76,7 @@ power = friction × speed = 4.1 N × 1.31 m/s = 5.4 W`],
 ["v",`Inside a pump, the pressure can fall that low. Then the cold water boils, and the bubbles eat the metal. Keep it in mind.`],
 ["v",`This is called cavitation. The bubbles collapse as soon as they get to a place with more pressure, each with a tiny hammer blow. The metal gets full of pits.`]
 ]);
-NAGAR.sheet(10,1,[[`Water between two plates`,`h = 2 σ cos θ/(ρ g d)`],[`Sliding on a film`,`force = μ (V/t) A`],[`Other liquids`,`τ = B + A (du/dy)ⁿ`]]);
+NAGAR.sheet(10,1,[[`Newton's law`,`τ = μ du/dy`],[`Bulk modulus`,`K = −dp/(dV/V)`],[`Capillary rise`,`h = 4σ cos θ/(ρgd)`],[`Extra pressure inside`,`drop: 4σ/d<br>soap bubble: 8σ/d<br>round jet: 2σ/d`],[`Water between two plates`,`h = 2 σ cos θ/(ρ g d)`],[`Sliding on a film`,`force = μ (V/t) A`],[`Other liquids`,`τ = B + A (du/dy)ⁿ`],[`Kinematic viscosity`,`ν = μ/ρ`],[`Unit weight and specific gravity`,`γ = ρ g<br>S = ρ/(ρ of water)`],[`Gas`,`pressed slowly: K = p<br>pressed quickly: K = 1.4 p for air`]]);
 NAGAR.scene(10,1,{
 talk:[
 ["n",`Inside the temple, a damp band runs along the wall, as high as a child. Its upper edge is white with salt.`],
@@ -193,7 +193,7 @@ spilled: ½ × π × (0.075 m)² × 0.322 m = 0.0028 m³ = 2.8 litres`],
 ["t",`<table><caption>Two kinds of whirl</caption><thead><tr><th>Whirl</th><th>Speed</th><th>Example</th></tr></thead><tbody><tr><td>Forced, somebody turns it</td><td>V = ω r, faster outside</td><td>drum, stirred cup</td></tr><tr><td>Free, left alone</td><td>V = c/r, faster inside</td><td>water at the drain, outer part of a cyclone</td></tr></tbody></table>`],
 ["v",`In a free whirl nothing adds energy, so Bernoulli's sum is the same everywhere. In a forced one it isn't.`]
 ]);
-NAGAR.sheet(10,2,[[`Slanted plate`,`h_cp = h̄ + I_G sin²θ/(A h̄)`],[`Weighed in water`,`S = W/(W − W′)`],[`Tank that speeds up`,`tan θ = a/g`]]);
+NAGAR.sheet(10,2,[[`Hydrostatic`,`p = ρgh`],[`Plane force`,`F = ρgA h̄`],[`Centre of pressure`,`h_cp = h̄ + I_G/(A h̄)`],[`Metacentric height`,`GM = I/V − BG`],[`Slanted plate`,`h_cp = h̄ + I_G sin²θ/(A h̄)`],[`Weighed in water`,`S = W/(W − W′)`],[`Tank that speeds up`,`tan θ = a/g`],[`Swing of a floating body`,`T = 2π √(k²/(g GM))`],[`Tank that speeds up and rises`,`tan θ = a_x/(g + a_z)`],[`Whirl`,`forced: V = ω r<br>free: V = c/r`],[`I_G of the shapes`,`rectangle: b d³/12<br>triangle: b d³/36<br>circle: π d⁴/64<br>half circle: 0.0069 d⁴`]]);
 NAGAR.scene(10,2,{
 talk:[
 ["n",`The wheel above the sluice gate doesn't turn. Deivyanshuu looks down through the clear water and sees the steel plate bent at its lower edge.`],
@@ -267,7 +267,7 @@ v = −∂φ/∂y = ∂ψ/∂x`],
 ["d",`So a pointed pier would be better than a flat one, because the water doesn't have to stop so suddenly.`],
 ["v",`Yes. And stones around its foot. And as you know, a foundation that goes deep enough.`]
 ]);
-NAGAR.sheet(10,3,[[`Pipe`,`A₁ V₁ = A₂ V₂<br>for a gas: ρ₁ A₁ V₁ = ρ₂ A₂ V₂`],[`Streamline`,`dx/u = dy/v = dz/w`],[`Acceleration`,`a_x = u ∂u/∂x + v ∂u/∂y + ∂u/∂t`],[`Speed from φ and ψ`,`u = −∂φ/∂x = −∂ψ/∂y<br>v = −∂φ/∂y = ∂ψ/∂x`]]);
+NAGAR.sheet(10,3,[[`Continuity`,`∂u/∂x + ∂v/∂y + ∂w/∂z = 0`],[`Rotation`,`ω_z = ½(∂v/∂x − ∂u/∂y)`],[`Flow between two streamlines`,`q = ψ_2 − ψ_1`],[`Pipe`,`A₁ V₁ = A₂ V₂<br>for a gas: ρ₁ A₁ V₁ = ρ₂ A₂ V₂`],[`Streamline`,`dx/u = dy/v = dz/w`],[`Acceleration`,`a_x = u ∂u/∂x + v ∂u/∂y + ∂u/∂t`],[`Speed from φ and ψ`,`u = −∂φ/∂x = −∂ψ/∂y<br>v = −∂φ/∂y = ∂ψ/∂x`],[`Can it flow without turning?`,`∂²φ/∂x² + ∂²φ/∂y² = 0`]]);
 NAGAR.scene(10,3,{
 talk:[
 ["n",`From the old bridge, Deivyanshuu drops a leaf into the river. It floats towards the pier, curves around it, spins and disappears in a whirl.`],
@@ -394,7 +394,7 @@ Q = (2/3) × 0.6 × 4.43 × 5 × 0.253 = 2.24 m³/s`],
 β = ∫u² dA/(V² A)`],
 ["t",`<table><caption>The two factors</caption><thead><tr><th>Flow</th><th>α</th><th>β</th></tr></thead><tbody><tr><td>Laminar in a pipe</td><td>2</td><td>4/3</td></tr><tr><td>Laminar between two plates</td><td>1.54</td><td>1.2</td></tr><tr><td>Turbulent in a pipe</td><td>1.03 to 1.06</td><td>about 1.02</td></tr><tr><td>Same speed everywhere</td><td>1</td><td>1</td></tr></tbody></table>`]
 ]);
-NAGAR.sheet(10,4,[[`Orifice`,`C_d = C_c × C_v`],[`Momentum`,`F = ρ Q (V₂ − V₁)`],[`Bend in a pipe`,`F = 2 (p A + ρ Q V) sin(θ/2)`],[`Correction factors`,`α = ∫u³ dA/(V³ A)<br>β = ∫u² dA/(V² A)`]]);
+NAGAR.sheet(10,4,[[`Bernoulli`,`p/ρg + V²/2g + z = const`],[`Venturimeter`,`Q = C_d a_1 a_2√(2gh)/√(a_1² − a_2²)`],[`Rectangular weir`,`Q = (2/3) C_d √(2g) L H^(3/2)`],[`V-notch`,`Q = (8/15) C_d √(2g) tan(θ/2) H^(5/2)`],[`Tank emptying`,`T = 2A (√H_1 − √H_2)/(C_d a √(2g))`],[`Orifice`,`C_d = C_c × C_v`],[`Momentum`,`F = ρ Q (V₂ − V₁)`],[`Bend in a pipe`,`F = 2 (p A + ρ Q V) sin(θ/2)`],[`Correction factors`,`α = ∫u³ dA/(V³ A)<br>β = ∫u² dA/(V² A)`],[`With a loss`,`H₁ = H₂ + h_L`],[`Mercury gauge`,`h = 12.6 x`],[`Pitot tube`,`V = C √(2 g h)`],[`V-notch of 90°, C_d = 0.6`,`Q = 1.417 H^2.5`],[`Broad crest`,`Q = 1.705 C_d L H^1.5`],[`Ogee`,`Q = C L H^1.5, C about 2.2`],[`Drowned weir`,`Q = (2/3) C_d √(2g) L (H₁ − H₂)^1.5 + C_d L H₂ √(2g (H₁ − H₂))`]]);
 NAGAR.scene(10,4,{
 talk:[
 ["n",`On the upper lanes, Deivyanshuu opens a tap. It hisses and sucks in air.`],
@@ -473,7 +473,7 @@ the model is 1/0.41 = 2.42 times rougher`],
 ["v",`A little. So you first play back a flood that you know, and change the roughness of the bed until the tray shows what really happened. Only then do you trust it with a flood that hasn't come yet.`],
 ["d",`I'd like to do that with the flood that went around the wall.`]
 ]);
-NAGAR.sheet(10,5,[[`Buckingham`,`groups = quantities − dimensions`],[`Froude model`,`speed and time: √L<br>flow: L^2.5<br>force: L³`],[`Distorted model, roughness`,`(n in the river)/(n in the model) = (depth scale)^(2/3)/√(length scale)`]]);
+NAGAR.sheet(10,5,[[`Reynolds`,`Re = ρVL/μ`],[`Froude`,`Fr = V/√(gL)`],[`Froude discharge ratio`,`Q_r = L_r^(5/2)`],[`Buckingham`,`groups = quantities − dimensions`],[`Froude model`,`speed and time: √L_r<br>force: L_r³<br>power: L_r^3.5`],[`Distorted model, roughness`,`(n in the river)/(n in the model) = (depth scale)^(2/3)/√(length scale)`],[`Reynolds model, speed`,`V_r = ν_r/L_r`],[`Euler, Weber, Mach`,`Eu = V/√(p/ρ)<br>We = V/√(σ/(ρ L))<br>Ma = V/c`]]);
 NAGAR.scene(10,5,{
 talk:[
 ["n",`On the ghat stands a long tray of sand. Deivyanshuu has shaped the bend of the river in it and pours water from a jug.`],
@@ -609,7 +609,7 @@ h_f = 126.6 m − 120 m = 6.6 m
 in metres and seconds: 6.6 = (0.024 × 600 × Q²)/(12.1 × 0.5⁵), so Q = 0.42 m³/s
 for tank 3: 1.5 m³/s − 0.42 m³/s = 1.08 m³/s`]
 ]);
-NAGAR.sheet(10,6,[[`Laminar, speed`,`u = (Δp/L)(R² − r²)/(4 μ)<br>V = u_max/2`],[`Laminar, loss of pressure`,`Δp = 32 μ V L/D² = 128 μ Q L/(π D⁴)`],[`Shear at the wall`,`τ₀ = Δp D/(4 L)`],[`Between two plates`,`V = (Δp/L) B²/(12 μ) = ⅔ u_max`],[`Shear speed`,`u* = √(τ₀/ρ)`],[`Turbulent`,`(u_max − u)/u* = 5.75 log(R/y)<br>u_max = V + 3.75 u*`],[`Chézy`,`V = C √(R S)`],[`Power at the end of a pipe`,`P = γ Q (H − h_f), largest at h_f = H/3`],[`Emptying a tank through a pipe`,`t = (A/a) √(2 H K/g), K = f L/D + 1.5`]]);
+NAGAR.sheet(10,6,[[`Hagen–Poiseuille`,`h_f = 32μVL/(ρgD²)`],[`Darcy–Weisbach`,`h_f = fLV²/(2gD)`],[`Water hammer, valve shut quickly`,`Δp = ρ c V`],[`Water hammer, valve shut slowly`,`Δp = ρ L V/T`],[`Hardy Cross`,`ΔQ = −Σ(r Q|Q|)/(2 Σ r|Q|)`],[`Laminar, speed`,`u = (Δp/L)(R² − r²)/(4 μ)<br>V = u_max/2`],[`Laminar, loss of pressure`,`Δp = 32 μ V L/D² = 128 μ Q L/(π D⁴)`],[`Shear at the wall`,`τ₀ = Δp D/(4 L)`],[`Between two plates`,`V = (Δp/L) B²/(12 μ) = ⅔ u_max`],[`Shear speed`,`u* = √(τ₀/ρ)`],[`Turbulent`,`(u_max − u)/u* = 5.75 log(R/y)<br>u_max = V + 3.75 u*`],[`Chézy`,`V = C √(R S)`],[`Power at the end of a pipe`,`P = γ Q (H − h_f), largest at h_f = H/3`],[`Emptying a tank through a pipe`,`t = (A/a) √(2 H K/g), K = f L/D + 1.5`],[`Speed of the wave`,`c = √(K/ρ)/√[1 + D K/(t E)]`],[`Friction factor`,`laminar: f = 64/Re<br>smooth: f = 0.316/Re^0.25<br>rough: 1/√f = 2 log(R/k) + 1.74`],[`Small friction coefficient`,`f′ = f/4, so h_f = 4 f′ L V²/(2 g D)`],[`Loss from the flow`,`h_f = f L Q²/(12.1 D⁵)`],[`Calm layer at the wall`,`δ′ = 11.6 ν/u*`],[`Pipes in a row, one pipe instead`,`L/D⁵ = L₁/D₁⁵ + L₂/D₂⁵ + ...`],[`Pipes side by side, one pipe instead`,`D^2.5 = D₁^2.5 + D₂^2.5 + ...`],[`Wall of a pipe`,`t = p D/(2 × allowed stress)`],[`Roughness of an old pipe`,`k = k₀ + α t`]]);
 NAGAR.scene(10,6,{
 talk:[
 ["n",`The rising main lies open along a metre of its length. Brown water drips from the split.`],
@@ -700,7 +700,7 @@ sideways: 30 N × cos 45° = 21.2 N, so C_D = (21.2 N)/(42.6 N) = 0.50
 up: 10 N + 21.2 N = 31.2 N, so C_L = (31.2 N)/(42.6 N) = 0.73`],
 ["d",`So the wind that took the roof off and the wing of an aeroplane are one and the same thing.`]
 ]);
-NAGAR.sheet(10,7,[[`Displacement thickness`,`δ* = ∫(1 − u/U) dy`],[`Momentum thickness`,`θ = ∫(u/U)(1 − u/U) dy`],[`Energy thickness`,`δ_E = ∫(u/U)(1 − u²/U²) dy`],[`Shear at the plate`,`τ₀ = ρ U² dθ/dx`],[`Drag of a plate, laminar`,`C_D = 1.328/√Re`],[`Drag of a plate, turbulent`,`C_D = 0.455/(log Re)^2.58`],[`Stokes`,`F = 3 π μ d V`],[`Lift`,`C_L × ½ ρ V² × A<br>thin wing: C_L = 2π sin α`]]);
+NAGAR.sheet(10,7,[[`Laminar thickness`,`δ = 5 x/√Re_x<br>Re_x = U x/ν`],[`Drag`,`F = C_D ½ ρ V² A`],[`Settling`,`V_s = g(G − 1)d²/(18ν)`],[`Lift of 1 m of a wing`,`ρ U Γ`],[`Displacement thickness`,`δ* = ∫(1 − u/U) dy`],[`Momentum thickness`,`θ = ∫(u/U)(1 − u/U) dy`],[`Energy thickness`,`δ_E = ∫(u/U)(1 − u²/U²) dy`],[`Shear at the plate`,`τ₀ = ρ U² dθ/dx`],[`Drag of a plate, laminar`,`C_D = 1.328/√Re`],[`Drag of a plate, turbulent`,`C_D = 0.455/(log Re)^2.58`],[`Drag of a plate, up to Re = 10⁷`,`C_D = 0.074/Re^0.2`],[`Stokes`,`F = 3 π μ d V`],[`Lift`,`C_L × ½ ρ V² × A<br>thin wing: C_L = 2π sin α`],[`Turbulent thickness`,`δ = 0.376 x/Re_x^0.2`],[`Shape factor`,`H = δ*/θ`],[`Friction at x`,`laminar: 0.664/√Re_x<br>turbulent: 0.059/Re_x^0.2`]]);
 NAGAR.scene(10,7,{
 talk:[
 ["n",`At the ferry point, the motorboat creeps upstream. The engine roars, and black smoke hangs above the water.`],
@@ -850,7 +850,7 @@ q = 1.13 m/s × 2.66 m = 3.0 m²/s, right`],
 ["b",`gate opened, 3 m deep, 0.5 m/s, so that q goes from 1.5 to 3: y₂ = 2.66 m, V₂ = 1.13 m/s`],
 ["v",`In my class this came out as 0.2 m and 15 m/s. That's the other solution of the equation, and it makes no sense here.`]
 ]);
-NAGAR.sheet(10,8,[[`Hydraulic radius and depth`,`R = A/P<br>D = A/T`],[`Wide channel`,`q = y^(5/3) √S/n`],[`Shear at the bed`,`τ₀ = γ R S`],[`Best shape`,`R = y/2`],[`Critical flow, any shape`,`Q² T = g A³<br>E_c = y_c + A/(2T)`],[`Critical flow, triangle`,`y_c = (2 Q²/(g m²))^(1/5)<br>E_c = 1.25 y_c`],[`Specific force`,`F = A ȳ + Q²/(g A)`],[`Speed of a wave`,`c = √[g y₂ (y₁ + y₂)/(2 y₁)]`],[`Current meter`,`shallow: V at 0.6 of the depth<br>deeper: (V at 0.2 + V at 0.8)/2`]]);
+NAGAR.sheet(10,8,[[`Manning`,`V = (1/n) R^(2/3) S^(1/2)`],[`Specific energy`,`E = y + q²/(2gy²)`],[`Critical depth`,`y_c = (q²/g)^(1/3)<br>E_c = 1.5 y_c`],[`Froude`,`Fr = V/√(gD)`],[`Froude, any shape`,`Fr² = Q² T/(g A³)`],[`Hydraulic radius and depth`,`R = A/P<br>D = A/T`],[`Wide channel`,`q = y^(5/3) √S/n`],[`Shear at the bed`,`τ₀ = γ R S`],[`Best shape`,`rectangle: B = 2y, R = y/2<br>triangle: right angle, R = y/(2√2)<br>trapezium: half a hexagon, R = y/2`],[`Critical flow, any shape`,`Q² T = g A³<br>E_c = y_c + A/(2T)`],[`Critical flow, triangle`,`y_c = (2 Q²/(g m²))^(1/5)<br>E_c = 1.25 y_c`],[`Specific force`,`F = A ȳ + Q²/(g A)`],[`Speed of a wave`,`c = √[g y₂ (y₁ + y₂)/(2 y₁)]`],[`Current meter`,`shallow: V at 0.6 of the depth<br>deeper: (V at 0.2 + V at 0.8)/2`],[`Chézy`,`V = C √(R S)<br>C = R^(1/6)/n`],[`Strickler`,`n = d^(1/6)/21`],[`Rectangle`,`A = B y<br>P = B + 2y`],[`Triangle, sides m to 1`,`A = m y²<br>P = 2y √(1 + m²)<br>T = 2 m y`],[`Trapezium, sides m to 1`,`A = (B + m y) y<br>P = B + 2y √(1 + m²)<br>T = B + 2 m y`],[`Best trapezium with given sides`,`B = 2y (√(1 + m²) − m)`],[`Round pipe`,`most water: y = 0.94 × diameter<br>highest speed: y = 0.81 × diameter`],[`Small wave`,`c = √(g y)`],[`Correction factors`,`α = ∫V³ dA/(V̄³ A)<br>β = ∫V² dA/(V̄² A)`]]);
 NAGAR.scene(10,8,{
 talk:[
 ["n",`The canal is full to the brim. At one place the water runs over the bank into a field.`],
@@ -933,7 +933,7 @@ y_n = 0.39 m from Manning, so it's between them on a mild slope: M2`],
 ["d",`Ours is above both lines on a mild slope. So it's M1. And with the formula I can see whether the depth grows or falls in each zone.`],
 ["v",`That's all there is to it. Whenever someone wants to build or raise a weir, ask first how far M1 reaches and whose land it is.`]
 ]);
-NAGAR.sheet(10,9,[[`Change of energy`,`dE/dx = S₀ − S_f`],[`Critical slope, wide channel`,`S_c = g n²/y_c^(1/3)`]]);
+NAGAR.sheet(10,9,[[`GVF`,`dy/dx = (S_0 − S_f)/(1 − Fr²)`],[`Direct step`,`Δx = (E_2 − E_1)/(S_0 − S_f), S_f the average of both ends`],[`Friction slope`,`S_f = n² V²/R^(4/3)<br>wide: S_f = n² q²/y^(10/3)`],[`Change of energy`,`dE/dx = S₀ − S_f`],[`Critical slope, wide channel`,`S_c = g n²/y_c^(1/3)`]]);
 NAGAR.scene(10,9,{
 talk:[
 ["n",`A kilometre above the weir, the fields are under water. Seedlings stand in a shallow lake.`],
@@ -999,7 +999,7 @@ y₂ = (0.40 m)/2 × [√(1 + 8 × 7.57²) − 1] = 4.08 m`],
 ["d",`Ours is 4.52, right at the edge. With a bit less, it would swing.`],
 ["v",`Yes. So I'd change the basin so that Fr₁ gets a little larger. Lower the floor, and the water comes down faster.`]
 ]);
-NAGAR.sheet(10,10,[[`Both depths`,`y₁ y₂ (y₁ + y₂) = 2 q²/g = 2 y_c³`],[`Share lost`,`E_L/E₁ = (r − 1)³/[4 r (1 + Fr₁²/2)], r = y₂/y₁`]]);
+NAGAR.sheet(10,10,[[`Sequent depth`,`y_2/y_1 = ½[√(1 + 8Fr_1²) − 1]`],[`Energy loss`,`E_L = (y_2 − y_1)³/(4 y_1 y_2)`],[`Surge celerity`,`c = √[g y_2(y_1 + y_2)/(2 y_1)]`],[`Both depths`,`y₁ y₂ (y₁ + y₂) = 2 q²/g = 2 y_c³`],[`Share lost`,`E_L/E₁ = (r − 1)³/[4 r (1 + Fr₁²/2)]<br>r = y₂/y₁`],[`Any shape`,`A₁ ȳ₁ + Q²/(g A₁) = A₂ ȳ₂ + Q²/(g A₂)`],[`Under a gate`,`Q = C_d b a √(2 g y₁)`]]);
 NAGAR.scene(10,10,{
 talk:[
 ["n",`Below the weir, the water shoots down and suddenly rises in a wall of foam. Behind it, where the concrete used to end, there is a deep hole.`],
@@ -1132,7 +1132,7 @@ D_m/D = √((5 m)/(100 m)) × 500/178 = 0.63`],
 ["v",`That's the ratio of the heights. The size follows from N D/√H.`],
 ["v",`Large machines lose less at the walls. L. F. Moody's rule for that: (1 − η)/(1 − η_m) = (D_m/D)^0.2.`]
 ]);
-NAGAR.sheet(10,11,[[`Jet on a plate that stands`,`F = ρ a V²`],[`Jet on a curved plate`,`F = ρ a V² (1 + cos β)`],[`One plate that moves away`,`F = ρ a (V − u)²`],[`Pelton wheel`,`F = ρ Q (V − u)(1 + k cos β)<br>ηmax = (1 + k cos β)/2 at u = V/2`],[`Euler`,`P = ρ Q (V_w1 u₁ − V_w2 u₂)`],[`Efficiency of the wheel`,`(V_w1 u₁ − V_w2 u₂)/(g H)`],[`Speed of the rim`,`u = π D N/60`],[`Flow into the wheel`,`Q = π D B V_f`],[`Thoma`,`σ = (H_a − H_v − H_s)/H`]]);
+NAGAR.sheet(10,11,[[`Jet force (series)`,`F = ρaV(V − u)`],[`Turbine specific speed`,`N_s = N √P/H^(5/4)`],[`Jet power`,`P = ½ρaV³`],[`The same shape in another size`,`Q like N D³<br>H like N² D²<br>P like N³ D⁵`],[`Jet on a plate that stands`,`F = ρ a V²`],[`Jet on a curved plate`,`F = ρ a V² (1 + cos β)`],[`One plate that moves away`,`F = ρ a (V − u)²`],[`Pelton wheel`,`F = ρ Q (V − u)(1 + k cos β)<br>best: u = V/2, η = (1 + k cos β)/2`],[`Euler`,`P = ρ Q (V_w1 u₁ − V_w2 u₂)`],[`Efficiency of the wheel`,`(V_w1 u₁ − V_w2 u₂)/(g H)`],[`Speed of the rim`,`u = π D N/60`],[`Flow into the wheel`,`Q = π D B V_f`],[`Thoma`,`σ = (H_a − H_v − H_s)/H`],[`Slanted plate that stands`,`F = ρ a V² sin θ`],[`Curved cup that moves away`,`F = ρ a (V − u)² (1 + cos β)`],[`Efficiency of a Pelton wheel`,`η = 2u (V − u)(1 + k cos β)/V²`],[`Speed of the jet`,`V = 0.98 √(2 g H)`],[`Number of cups`,`15 + m/2, m = D/d`],[`Flow into a Kaplan turbine`,`Q = (π/4)(D² − d²) V_f`],[`Unit values`,`N_u = N/√H<br>Q_u = Q/√H<br>P_u = P/H^(3/2)`],[`Model and real turbine`,`(1 − η)/(1 − η_m) = (D_m/D)^0.2`],[`Hanging plate`,`sin θ = ρ a V²/W`]]);
 NAGAR.scene(10,11,{
 talk:[
 ["n",`The little water wheel of the mill stands still. Some of its cups are worn thin, and two are missing.`],
@@ -1228,7 +1228,7 @@ real flow 7.36 litres per second: slip = 1 − 7.36/7.85 = 0.063 = 6.3 %`],
 ["b",`power = γ Q (suction height + delivery height) = 9.81 kN/m³ × 0.00736 m³/s × (3.5 m + 11.5 m) = 1.08 kW`],
 ["v",`Sometimes more comes than calculated. Then the slip is negative. It happens with a long suction pipe and quick strokes: the water is still moving and both valves are open.`]
 ]);
-NAGAR.sheet(10,12,[[`Whirl at the outlet`,`V_w2 = u₂ − V_f2/tan φ`],[`Slip of a piston pump`,`1 − (real flow)/(calculated flow)`]]);
+NAGAR.sheet(10,12,[[`Euler head`,`H_e = V_w2 u_2/g`],[`Pump specific speed`,`N_s = N √Q/H_m^(3/4)`],[`NPSH available`,`(p_atm − p_v)/ρg − h_s − h_fs`],[`Piston pump`,`Q = A L N/60<br>pushing on both sides: twice that`],[`Whirl at the outlet`,`V_w2 = u₂ − V_f2/tan φ`],[`Slip of a piston pump`,`1 − (real flow)/(calculated flow)`],[`Water power and impeller power`,`ρ g Q H_m<br>ρ Q V_w2 u_2`],[`Efficiency`,`manometric: g H_m/(V_w2 u_2)<br>overall: manometric × mechanical`],[`Another speed or size`,`Q₂/Q₁ = (N₂/N₁)(D₂/D₁)³`],[`Push that speeds up the water in the pipe`,`h_a = (l/g)(A/a) ω² r cos θ`]]);
 NAGAR.scene(10,12,{
 talk:[
 ["n",`In the pump house, the wheel of the pump lies on the floor. Near its centre, the metal is full of holes, like a sponge.`],
@@ -1300,7 +1300,7 @@ utilisation = (35 MW)/(44 MW) = 0.80`],
 ["d",`Then this stream could work together with the sun. The sun at noon, the water in the evening.`],
 ["v",`Then the town would have light again, and this time also in May.`]
 ]);
-NAGAR.sheet(10,13,[[`Utilisation factor`,`(highest need)/(installed power)`],[`Energy`,`power × hours`]]);
+NAGAR.sheet(10,13,[[`Hydropower`,`P = ηρgQH`],[`Load factor`,`(average need)/(highest need)`],[`Capacity factor`,`(average output)/(installed power)`],[`Utilisation factor`,`(highest need)/(installed power)`],[`Energy`,`power × hours`]]);
 NAGAR.scene(10,13,{
 talk:[
 ["n",`Above the mill lies a small pond, full of mud. From it a rusty pipe runs down the slope to a power house that has been dark for years.`],

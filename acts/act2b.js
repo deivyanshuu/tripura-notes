@@ -40,7 +40,6 @@ practice:[
 {level:"pre",q:"Plane tabling is most suitable for:",o:["Large-scale precise surveys","Small-scale mapping of detail","Underground surveys","Hydrographic surveys"],a:1,w:"Fast detail."},
 {level:"main",ar:true,q:"Assertion (A): Plane tabling reduces the chance of omitting details. Reason (R): The map is plotted in the field while the ground is in view.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Advantage."}],
 remember:["Level it, put it over the point, turn it right.", "Radiation, intersection, traversing, resection.", "Three known places: tracing paper, Bessel, Lehmann.", "Inside the great triangle means inside the triangle of error.", "Survey of India: 1 : 250 000, 1 : 50 000, 1 : 25 000."],
-formulas:[],
 sources:["PW; Surveying; Plane Table (class notes, DPP)"]
 });
 
@@ -85,7 +84,6 @@ practice:[
 {level:"pre",q:"LiDAR is an example of:",o:["Passive remote sensing","Active remote sensing","Field astronomy","Plane tabling"],a:1,w:"Emits laser pulses."},
 {level:"main",ar:true,q:"Assertion (A): Higher flying height reduces relief displacement for the same object. Reason (R): Relief displacement is inversely proportional to flying height.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"d = rh/H."}],
 remember:["Scale f/(H − h), with the height above the ground.", "Leaning d = r h/H, outward from the centre.", "Overlap 60 % along, 30 % across.", "Four kinds of resolution: spatial, spectral, radiometric, temporal.", "Four satellites: three for the place, one for the clock.", "Pole Star: its height is your latitude."],
-formulas:[["Photo scale","S = f/(H − h)"],["Relief displacement","d = rh/H"],["Photos","N ≈ A/[L(1 − p_l) W(1 − p_w)]"]],
 sources:["PW; Surveying; Photogrammetry DPP Q5, Q8, Q13, Q16 (typed keys); remote sensing, GNSS and field astronomy thin in PW: standard concepts","Numbers in qa/act2_checks.py"]
 });
 
@@ -135,7 +133,6 @@ practice:[
 {level:"pre",q:"A curve of two arcs of different radii bending the same way is:",o:["Reverse","Compound","Transition","Vertical"],a:1,w:"Same side."},
 {level:"main",ar:true,q:"Assertion (A): Reverse curves are avoided on high-speed roads and railways. Reason (R): The sudden change of direction of centrifugal force makes superelevation impossible to provide properly at the reversal point.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Need a straight between."}],
 remember:["Δ = 180° − angle at the corner.", "T = R tan(Δ/2), L = πRΔ/180, chord 2R sin(Δ/2), M = R(1 − cos(Δ/2)), E = R(sec(Δ/2) − 1).", "Start = corner − T, end = start + L.", "Pegs: δ = 1718.9 c/R minutes. The last one must be Δ/2.", "Transition: shift L²/(24R)."],
-formulas:[["Tangent length","T = R tan(Δ/2)"],["Curve length","L = πRΔ/180"],["Deflection angle","δ = 1718.9c/R (min)"],["Shift","S = L²/(24R)"]],
 sources:["PW; Surveying; Curve DPP Q9, Q10 (typed keys)","Numbers in qa/act2_checks.py"]
 });
 
@@ -183,7 +180,6 @@ practice:[
 {level:"pre",q:"A 3-4-5 triangle sets out:",o:["45°","60°","A right angle","30°"],a:2,w:"Pythagoras."},
 {level:"main",ar:true,q:"Assertion (A): Setting out should start from permanent reference points, not existing walls. Reason (R): Existing walls may be out of line and would transfer their errors.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The clinic."}],
 remember:["Fixed points first, never an old wall.", "Right angle: 3-4-5, better 6-8-10.", "Rectangle: both diagonals equal.", "Boards outside the trench keep lines and heights.", "Bridge: base line on the bank, angles from both ends."],
-formulas:[],
 sources:["No PW source; methods from 2.1–2.8"]
 });
 
@@ -231,7 +227,6 @@ practice:[
 {level:"pre",q:"Solution cavities are a hazard in:",o:["Granite","Basalt","Limestone","Quartzite"],a:2,w:"Karst."},
 {level:"main",ar:true,q:"Assertion (A): Joints dipping out of a slope reduce its stability. Reason (R): Blocks can slide along such joints under gravity.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The old tank."}],
 remember:["Rock from fire, from mud, or changed by pressure.", "Strike: the level line on the layer. Dip: how steeply it goes down.", "Leaning out of the slope: it slides. Dam: leaning upstream is good.", "Cross a fault at a right angle, or not at all.", "RQD: pieces over 10 cm/length drilled."],
-formulas:[],
 relief:"The two walls are rebuilt on one surveyed line; the market block's traverse closes to 1 in 10 000; the colony's plinths are raised to levels carried from the ghat bench mark; the sharp curve is pegged on a true radius; the clinic is set out again from control; the new tank stands where the rock dips into the hill. At sunrise, without a word, a child traces the new town map pinned up at the ghat with a finger, from home to school.",
 blessing:"Sūrya, who sees all and measures the day: what is truly measured stands true.",
 sources:["PW; BMC (stones); Geotechnical; Origin of Soil; IS 1892 on disk (named); thin PW coverage otherwise"]

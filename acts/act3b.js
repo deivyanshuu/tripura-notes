@@ -50,7 +50,6 @@ practice:[
 {level:"pre",q:"For an anisotropic soil (k<sub>x</sub> horizontal, k<sub>z</sub> vertical), the horizontal dimension is multiplied by:",o:["√(k<sub>x</sub>/k<sub>z</sub>)","√(k<sub>z</sub>/k<sub>x</sub>)","k<sub>z</sub>/k<sub>x</sub>","√(k<sub>x</sub>k<sub>z</sub>)"],a:1,w:"Shrink by √(k<sub>z</sub>/k<sub>x</sub>).",src:"PW DPP, Permeability Q12 (key B)"},
 {level:"main",ar:true,q:"Assertion (A): A sheet-pile cut-off at the downstream end of a weir floor reduces the exit gradient. Reason (R): It lengthens the shortest seepage path at the exit.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"More head is lost before the water reaches the surface."}],
 remember:["Flow lines and equal lines cross at right angles and make square boxes.", "q = k H N_f/N_d. The net depends only on the shape.", "Slope in the last box i_e = (H/N_d)/l, safety i_c/i_e: 4 to 5 in gravel, 6 to 7 in fine sand.", "Push on the floor: γ_w times the head that's left.", "Layers: draw it narrower by √(k_z/k_x) and use k′ = √(k_x k_z)."],
-formulas:[["Laplace","∂²h/∂x² + ∂²h/∂z² = 0"],["Seepage","q = kH N_f/N_d"],["Equivalent k","k′ = √(k_x k_z)"],["FS piping","i_c/i_e"]],
 sources:["PW; Geotechnical Engineering; Seepage Through Soil (class notes); DPP 01 Q11, Q14, Q19 with typed key; Permeability DPP Q12","Numbers in qa/act3_checks.py"]
 });
 
@@ -105,7 +104,6 @@ practice:[
 {level:"pre",q:"The pressure bulb of 0.1q extends deepest under a:",o:["Square footing","Strip footing of the same width","Circular footing","Point load"],a:1,w:"Strips spread in one direction only: about 6B against about 2B."},
 {level:"main",ar:true,q:"Assertion (A): Under a rigid footing on clay, contact pressure is highest at the edges. Reason (R): A rigid footing settles uniformly, which on cohesive soil needs higher pressure at the edges.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Uniform settlement of an elastic medium needs edge concentration."}],
 remember:["One load: σ_z = (3Q/(2πz²))[1 + (r/z)²]^(−5/2). Under the load 0.4775 Q/z².", "Westergaard gives two thirds of it under the load.", "Circle, under its centre: q[1 − (1 + (R/z)²)^(−3/2)].", "Quick: q B L/((B + z)(L + z)).", "A tenth of the pressure reaches about 2B under a square and 6B under a strip."],
-formulas:[["Boussinesq","σ_z = (3Q/2πz²)[1 + (r/z)²]^(−5/2)"],["Circular load","σ_z = q[1 − (1 + R²/z²)^(−3/2)]"],["2:1 method","σ_z = qBL/((B + z)(L + z))"],["Line load","σ_z = (2q/πz)[1 + (x/z)²]^(−2)"]],
 sources:["PW; Geotechnical Engineering; Vertical Stresses (class notes); DPP 01 Q8, Q9 with typed key","Numbers in qa/act3_checks.py"]
 });
 
@@ -168,6 +166,5 @@ practice:[
 {level:"pre",q:"T<sub>v</sub> for 50 % average consolidation is about:",o:["0.05","0.197","0.5","0.848"],a:1,w:"(π/4)(0.5)² = 0.196."},
 {level:"main",ar:true,q:"Assertion (A): An overconsolidated clay settles much less than a normally consolidated clay under the same load increment below its preconsolidation pressure. Reason (R): Below σ′<sub>p</sub> it follows the recompression line, with C<sub>r</sub> much smaller than C<sub>c</sub>.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"C<sub>r</sub> is typically 1/5 to 1/10 of C<sub>c</sub>."}],
 remember:["m_v = a_v/(1 + e_0). Without a test C_c = 0.009(w_L − 10).", "S = H C_c/(1 + e_0) × log(σ′_1/σ′_0). Beyond the old pressure split it: first C_r, then C_c.", "t = T_v d²/c_v with c_v = k/(m_v γ_w). d is the way of the water.", "T_v = 0.197 for half and 0.848 for 90 %.", "Sinking at a time = U × final sinking."],
-formulas:[["NC settlement","S = H C_c/(1 + e_0) log(σ′_1/σ′_0)"],["m_v settlement","S = m_v Δσ′ H"],["Coefficient of consolidation","c_v = k/(m_v γ_w)"],["Time factor","T_v = c_v t/d²"],["U ≤ 60 %","T_v = (π/4)U²"],["U > 60 %","T_v = −0.933 log(1 − U) − 0.085"]],
 sources:["PW; Geotechnical Engineering; Compressibility and Consolidation 01–03 (class notes); DPP 01 Q8, Q14, Q17–Q20 with typed key (Q20 key gives the final settlement; see QA)","Numbers in qa/act3_checks.py"]
 });

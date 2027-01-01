@@ -120,7 +120,7 @@ sum = 0.2494`],
 ["h",`How do I describe a catchment?`],
 ["t",`<table><caption>Numbers for a catchment with area A, length L and edge P</caption><thead><tr><th>Name</th><th>Formula</th><th>A large value means</th></tr></thead><tbody><tr><td>Form factor</td><td>A/L²</td><td>round, fast floods</td></tr><tr><td>Shape factor</td><td>L²/A</td><td>long and narrow</td></tr><tr><td>Compactness</td><td>P/(2√(πA))</td><td>ragged edge; 1 is a circle</td></tr><tr><td>Circularity</td><td>4πA/P²</td><td>close to a circle</td></tr><tr><td>Drainage density</td><td>length of all streams/A</td><td>water leaves quickly</td></tr><tr><td>Stream density</td><td>number of streams/A</td><td>many small streams</td></tr></tbody></table>`]
 ]);
-NAGAR.sheet(11,1,[[`Spread of the gauges`,`σ = √[Σ(reading − average)²/(n − 1)]`],[`Isohyets`,`P̄ = Σ(area × rain midway)/Σ area`],[`Gauges for a zone`,`all gauges × (its area)/(whole area)`]]);
+NAGAR.sheet(11,1,[[`Gauges`,`N = (C_v/ε)²`],[`Normal ratio`,`P_x = (N_x/n)Σ(P_i/N_i)`],[`Thiessen`,`P̄ = Σ(A_i/A) P_i`],[`IDF`,`i = K T^x/(t + a)^n`],[`Spread of the gauges`,`σ = √[Σ(reading − average)²/(n − 1)]`],[`Isohyets`,`P̄ = Σ(area × rain midway)/Σ area`],[`Gauges for a zone`,`all gauges × (its area)/(whole area)`],[`Form factor and shape factor`,`A/L²<br>L²/A`],[`Compactness and circularity`,`P/(2√(πA))<br>4πA/P²`],[`Drainage density and stream density`,`(length of all streams)/A<br>(number of streams)/A`]]);
 NAGAR.scene(11,1,{
 talk:[
 ["n",`They climb to the roof of the school. An old rain gauge stands there, its funnel cracked and full of leaves. The register beside it has been blank for years.`],
@@ -237,7 +237,7 @@ in a day: (82.4 mm)/(30 days) = 2.75 mm`],
 ["d",`So if the town wants fewer floods, should we break up the paving?`],
 ["v",`Not all of it. People need the bazaar. But bring back one pond, leave soil around the trees, and use paving that lets water through where carts don't go. Each of these gives the rain somewhere to go other than the lanes.`]
 ]);
-NAGAR.sheet(11,2,[[`Horton, long rain`,`F = f_c t + (f₀ − f_c)/k`],[`W index`,`W = (P − R − initial loss)/t`],[`Balance of a lake`,`evaporation = rain + inflow − outflow − rise of the level`],[`Aridity index`,`(potential − actual)/potential × 100`]]);
+NAGAR.sheet(11,2,[[`Horton`,`f = f_c + (f_0 − f_c)e^(−k t)`],[`Horton, long rain`,`F = f_c t + (f₀ − f_c)/k`],[`Cumulative`,`F = f_c t + (f_0 − f_c)(1 − e^(−k t))/k`],[`Dalton`,`E = C (e_w − e_a)(1 + 0.062 V)`],[`W index`,`W = (P − R − initial loss)/t`],[`Balance of a lake`,`evaporation = rain + inflow − outflow − rise of the level`],[`Aridity index`,`(potential − actual)/potential × 100`],[`Lake from a pan`,`lake = 0.7 × Class A pan`],[`Runoff from the φ index`,`R = Σ(i − φ) Δt`],[`Water for plants (Blaney and Criddle)`,`ET = 2.54 k p T/100, in cm a month`],[`Flow as a depth`,`(flow × seconds)/area`]]);
 NAGAR.scene(11,2,{
 talk:[
 ["n",`They walk down to the bazaar. Every metre of ground is paved. The gutters are still stained from the last flood.`],
@@ -346,7 +346,7 @@ mixed surfaces: C = (C₁A₁ + C₂A₂ + ...)/A`],
 ["d",`Then paving is doubly bad. More of the rain runs off, so C goes up. And the water travels faster, so the time of concentration becomes shorter and the intensity goes up too.`],
 ["v",`Yes. That is what happened to this lane.`]
 ]);
-NAGAR.sheet(11,3,[[`Snyder, time to the peak`,`t_p = C_t (L L_c)^0.3`],[`Snyder, peak`,`Q_p = 2.78 C_p A/t_p`],[`Rational formula, hectares`,`Q = C I A/360`],[`Mixed surfaces`,`C = (C₁A₁ + C₂A₂ + ...)/A`]]);
+NAGAR.sheet(11,3,[[`Convolution`,`Q_n = Σ P_m U_{n−m+1}`],[`Top of the S-curve`,`Q_e = 2.778 A/D`],[`Rational formula`,`Q = C I A/3.6, A in km²`],[`Rational formula, hectares`,`Q = C I A/360`],[`Snyder, time to the peak`,`t_p = C_t (L L_c)^0.3`],[`Snyder, peak`,`Q_p = 2.78 C_p A/t_p`],[`Mixed surfaces`,`C = (C₁A₁ + C₂A₂ + ...)/A`],[`End of the direct runoff`,`N = 0.83 A^0.2 days after the peak`],[`Unit hydrograph for twice the time`,`U_2D(t) = [U_D(t) + U_D(t − D)]/2`],[`Dickens`,`Q = C A^0.75, C = 6 to 30`],[`Ryves`,`Q = C A^0.67, C = 7 to 10`],[`Inglis`,`Q = 124 A/√(A + 10.4)`]]);
 NAGAR.scene(11,3,{
 talk:[
 ["n",`In the lower lane there is a brown line on the whitewashed walls, as high as a child.`],
@@ -434,7 +434,7 @@ check: 0.048 + 0.429 + 0.524 = 1.00`],
 ["d",`So when a town builds on its floodplain, it takes away that storage, and the people downstream get a higher flood.`],
 ["v",`Yes. That is why one of the best flood protections is to keep the floodplain empty. Walls, dams and channels help, but so do zoning and early warning, and those cost much less.`]
 ]);
-NAGAR.sheet(11,4,[[`Exactly r floods in n years`,`P = [n!/(r! (n − r)!)] p^r q^(n − r)`],[`Gumbel factor`,`K = (y − 0.577)/1.2825<br>y = −ln[ln(T/(T − 1))]`],[`Current meter`,`V = a N + b`],[`Muskingum, storage`,`S = K [x I + (1 − x) O]`],[`Muskingum, numbers`,`N = K − K x + Δt/2<br>C₀ = (Δt/2 − K x)/N<br>C₁ = (Δt/2 + K x)/N<br>C₂ = (K − K x − Δt/2)/N`]]);
+NAGAR.sheet(11,4,[[`Gumbel`,`x_T = x̄ + Kσ`],[`Risk`,`R = 1 − (1 − 1/T)^n`],[`Muskingum`,`O_2 = C_0 I_2 + C_1 I_1 + C_2 O_1`],[`Muskingum, storage`,`S = K [x I + (1 − x) O]`],[`Muskingum, numbers`,`N = K − K x + Δt/2<br>C₀ = (Δt/2 − K x)/N<br>C₁ = (Δt/2 + K x)/N<br>C₂ = (K − K x − Δt/2)/N`],[`Rating curve`,`Q = C(G − a)^β`],[`Exactly r floods in n years`,`P = [n!/(r! (n − r)!)] p^r q^(n − r)`],[`Gumbel factor`,`K = (y − 0.577)/1.2825<br>y = −ln[ln(T/(T − 1))]`],[`Current meter`,`V = a N + b`],[`How often a flood of the list comes (Weibull)`,`T = (N + 1)/m`],[`Reliability`,`1 − R = (1 − 1/T)^n`],[`What flows in and out`,`I − O = dS/dt`],[`Flood through a lake`,`(I₁ + I₂) Δt/2 + (S₁ − O₁ Δt/2) = S₂ + O₂ Δt/2`]]);
 NAGAR.scene(11,4,{
 talk:[
 ["n",`On the old ghat steps there are two painted lines with two dates. They are almost at the same height.`],
@@ -560,7 +560,7 @@ K/A = (2.303/(1.333 h)) × log((2.5 m)/(0.7 m)) = 0.955 per hour`],
 ["v",`No, we can't. So the colony must also put water back. Lead roof water into a recharge pit, build small check dams on the stream, and keep ponds that hold the monsoon long enough for it to soak in.`],
 ["v",`What you can take every year without harm is called the safe yield. More than that is overdraft. And for one well, look at its specific capacity, Q for each metre of drawdown. If it gets smaller over the years, the screen is clogged or the ground water is sinking. Don't pull an open well down too far either. Below a critical depth the water comes in so fast that it brings sand with it. Work with a third of that.`]
 ]);
-NAGAR.sheet(11,5,[[`Darcy`,`v = K i<br>between the grains v/n`],[`Specific yield`,`porosity − specific retention`],[`Storage coefficient`,`S = γ b (α + n β)`],[`Transmissivity`,`T = K b`],[`Theis`,`u = r² S/(4 T t)`],[`Reach of the well`,`R = √(2.25 T t/S)`],[`Well by the drawdown`,`Q = 2πKb s/ln(R/r_w)`],[`Open well`,`Q = (K/A) A H`]]);
+NAGAR.sheet(11,5,[[`Confined`,`Q = 2πKb (h_2 − h_1)/ln(r_2/r_1)`],[`Unconfined`,`Q = πK(h_2² − h_1²)/ln(r_2/r_1)`],[`Jacob`,`s = (2.303Q/4πT)log(2.25Tt/r²S)`],[`Recuperation`,`K/A = (2.303/t)log(s_1/s_2)`],[`Darcy`,`v = K i<br>between the grains v/n`],[`Specific yield`,`S_y = porosity − specific retention`],[`Storage coefficient`,`S = γ b (α + n β)`],[`Transmissivity`,`T = K b`],[`Theis`,`u = r² S/(4 T t)`],[`Theis, drawdown`,`s = Q W(u)/(4πT)`],[`Reach of the well`,`R = √(2.25 T t/S)`],[`Well by the drawdown`,`Q = 2πKb s/ln(R/r_w)`],[`Open well`,`Q = (K/A) A H`]]);
 NAGAR.scene(11,5,{
 talk:[
 ["n",`In the new colony, a dozen rusty pump heads stand a few steps from each other.`],
@@ -616,7 +616,7 @@ K_t: water missing after month t, D: what the town takes in that month, Q: what 
 ["v",`Partly. Plant the slopes and build small check dams on the streams, so that less soil comes down. Open the low gates in the first floods, when the water is muddiest, and let that water pass through. [[p7ftefc3roU]] shows this at a real dam. Digging out old silt is possible too, but it is very expensive.`],
 ["y",`p7ftefc3roU`,`Flushing the sand out through the low gates of a real dam (9 minutes).`]
 ]);
-NAGAR.sheet(11,6,[[`Storage`,`Σ(demand − supply) of the dry months`]]);
+NAGAR.sheet(11,6,[[`Sequent peak`,`K_t = K_{t−1} + D − Q, never below 0`],[`Reservoir life`,`T = ΔV/(η G), G = silt that comes in a year`],[`Storage`,`Σ(demand − supply) of the dry months`]]);
 NAGAR.scene(11,6,{
 talk:[
 ["n",`The old reservoir in the hills is mostly mud. A thin stream crosses it.`],
@@ -784,7 +784,7 @@ storage = (30 170 ha·m)/(0.8 × 0.9) = 41 900 ha·m`],
 ["h",`How does the soil stay good?`],
 ["v",`Don't grow the same crop every year. Peas and gram bring nitrogen into the soil, deep roots and shallow roots take from different depths. That's crop rotation. Mixed cropping is something else: two crops at the same time on one field. Farmers do it when the rain isn't sure, so that one of the two survives.`]
 ]);
-NAGAR.sheet(11,7,[[`Border strip`,`t = (y/f) ln[Q/(Q − f A)]<br>largest area: A = Q/f`],[`Leaching share`,`(EC of the water)/(EC of the drain water)`],[`Distance of drains`,`S = 4K (b² − a²)/q`],[`Even spreading`,`1 − (average deviation)/(average depth)`],[`Water needs`,`CIR = consumptive use − useful rain<br>NIR = CIR + washing out + before sowing<br>FIR = NIR/(application efficiency)<br>GIR = FIR/(conveyance efficiency)`],[`Canal flow`,`Q = area/duty`]]);
+NAGAR.sheet(11,7,[[`Irrigation depth`,`d_w = (γ_d/γ_w)d(F_c − m)`],[`Duty–delta`,`Δ = 8.64B/D`],[`SAR`,`SAR = Na/√[(Ca + Mg)/2], in milliequivalents`],[`Border strip`,`t = (y/f) ln[Q/(Q − f A)]<br>largest area: A = Q/f`],[`Leaching share`,`(EC of the water)/(EC of the drain water)`],[`Distance of drains`,`S = 4K (b² − a²)/q`],[`Even spreading`,`1 − (average deviation)/(average depth)`],[`Water needs`,`CIR = consumptive use − useful rain<br>NIR = CIR + washing out + before sowing<br>FIR = NIR/(application efficiency)<br>GIR = FIR/(conveyance efficiency)`],[`Canal flow`,`Q = area/duty`],[`Roots, from the porosity`,`γ_d/γ_w = n/F_c`],[`Days between waterings`,`(allowed depth)/(daily use)`],[`Time of watering`,`Q = A d/t`]]);
 NAGAR.scene(11,7,{
 talk:[
 ["n",`A wheat field lies below the canal. White patches of salt crunch under their feet.`],
@@ -910,7 +910,7 @@ gain/cost = 22 400/21 645 = 1.03, just worth it`],
 ["v",`Compare the four in [[cross118]]. If you can choose, take the aqueduct. You can walk to it and repair it, and floods pass below. [[g-aqueduct]] is a famous one.`],
 ["p",`g-aqueduct`,`The Mathur aqueduct in Tamil Nadu. The canal runs along the top, high above the valley.`]
 ]);
-NAGAR.sheet(11,8,[[`Lacey, silt factor`,`f = 1.76 √d, d in mm`],[`Lacey, flow formula`,`V = 10.8 R^(2/3) S^(1/3)`],[`Grain that stays (Shields)`,`d ≥ 11 R S`],[`Lined triangle`,`A = y² (θ + cot θ)<br>P = 2y (θ + cot θ)<br>R = y/2`],[`Lined trapezium`,`A = B y + y² (θ + cot θ)<br>P = B + 2y (θ + cot θ)`],[`Lining, cost for a year`,`C/n + (C/2) × interest`],[`Flexibility of an outlet`,`(change of its flow in %)/(change of the canal's flow in %)`]]);
+NAGAR.sheet(11,8,[[`Kennedy`,`V_0 = 0.55mD^0.64`],[`Lacey velocity`,`V = (Q f²/140)^(1/6)`],[`Lacey perimeter`,`P = 4.75√Q`],[`Lacey slope`,`S = f^(5/3)/(3340 Q^(1/6))`],[`Lacey, silt factor`,`f = 1.76 √d, d in mm`],[`Lacey, flow formula`,`V = 10.8 R^(2/3) S^(1/3)`],[`Lacey, hydraulic radius`,`R = 2.5 V²/f`],[`Grain that stays (Shields)`,`d ≥ 11 R S`],[`Lined triangle`,`A = y² (θ + cot θ)<br>P = 2y (θ + cot θ)<br>R = y/2`],[`Lined trapezium`,`A = B y + y² (θ + cot θ)<br>P = B + 2y (θ + cot θ)`],[`Lining, cost for a year`,`C/n + (C/2) × interest`],[`Flexibility of an outlet`,`F = (dq/q)/(dQ/Q)`]]);
 NAGAR.scene(11,8,{
 talk:[
 ["n",`Reeds grow where there should be wheat. Beside them an earthen canal runs full to the brim.`],
@@ -997,7 +997,7 @@ G_E = 0.4/(π × 1.842) = 0.069, with H/d = 4/10 = 0.4`],
 ["d",`When would I choose a barrage over a weir?`],
 ["v",`When the river has big floods. [[g-barrage]] shows one. A weir always stands in the way, and in a flood it raises the water upstream. The gates of a barrage can be lifted to let the flood through. It costs more, but the land upstream stays safe.`]
 ]);
-NAGAR.sheet(11,9,[[`Khosla, λ`,`λ = [1 + √(1 + α²)]/2<br>α = b/d`],[`Khosla, cut-off at the end`,`φ_E = (1/π) cos⁻¹[(λ − 2)/λ]<br>φ_D = (1/π) cos⁻¹[(λ − 1)/λ]`],[`Khosla, cut-off at the front`,`φ_C1 = 1 − φ_E<br>φ_D1 = 1 − φ_D`]]);
+NAGAR.sheet(11,9,[[`Bligh`,`L = C H`],[`Floor thickness`,`t = h/(G − 1)<br>in practice: (4/3) h/(G − 1)`],[`Khosla exit gradient`,`G_E = (H/d)/(π√λ)`],[`Khosla, λ`,`λ = [1 + √(1 + α²)]/2<br>α = b/d`],[`Khosla, cut-off at the end`,`φ_E = (1/π) cos⁻¹[(λ − 2)/λ]<br>φ_D = (1/π) cos⁻¹[(λ − 1)/λ]`],[`Khosla, cut-off at the front`,`φ_C1 = 1 − φ_E<br>φ_D1 = 1 − φ_D`]]);
 NAGAR.scene(11,9,{
 talk:[
 ["n",`Below the old weir, small fountains of sand bubble up through cracks in the floor. One slab has lifted and broken.`],
@@ -1104,7 +1104,7 @@ flow: Q = C L H^1.5, C about 2.2`],
 ["v",`Choose a place where the valley is narrow and widens above, the rock is sound and tight, there's a saddle for the spillway, stone and soil are near, few people have to leave, and the river brings little silt. And be careful near faults. At Koyna, the filled lake may itself have helped to set off the earthquake of 1967.`],
 ["p",`g-spillway`,`A spillway lets the flood pass at a place that is built for it.`]
 ]);
-NAGAR.sheet(11,10,[[`Safety against sliding`,`μ ΣV/ΣH, at least 1`],[`With the grip of the rock`,`(μ ΣV + B q)/ΣH, at least 3 to 4`],[`Safety against tipping`,`(holding moments)/(tipping moments), at least 1.5`],[`Stress at toe and heel`,`(ΣV/B)(1 ± 6e/B), e ≤ B/6`],[`Along the slanted face`,`σ₁ = σ_toe sec²α − p tan²α<br>τ = (σ_toe − p) tan α`],[`Ogee crest`,`x^1.85 = 2 H_d^0.85 y`],[`Flow over the crest`,`Q = C L H^1.5, C about 2.2`]]);
+NAGAR.sheet(11,10,[[`No tension`,`B = H/√(S_c − c)`],[`Sliding`,`B = H/[μ(S_c − c)]`],[`Limiting height`,`H = f/[γ_w(S_c + 1)]`],[`Water force`,`P = ½ γ_w H²`],[`Safety against sliding`,`μ ΣV/ΣH, at least 1`],[`With the grip of the rock`,`(μ ΣV + B q)/ΣH, at least 3 to 4`],[`Safety against tipping`,`(holding moments)/(tipping moments), at least 1.5`],[`Stress at toe and heel`,`(ΣV/B)(1 ± 6e/B), no pull if e ≤ B/6`],[`Along the slanted face`,`σ₁ = σ_toe sec²α − p tan²α<br>τ = (σ_toe − p) tan α`],[`Ogee crest`,`x^1.85 = 2 H_d^0.85 y`],[`Flow over the crest`,`Q = C L H^1.5, C about 2.2`],[`Weight and uplift`,`W = ½ γ_w S_c B H<br>U = ½ c γ_w H B`],[`Silt`,`½ K_a γ′ h_s²`],[`Waves`,`2 γ_w h_w², at ⅜ h_w above the lake`],[`Earthquake`,`on the dam: k_h W<br>on the water: 0.555 k_h γ_w H², at 0.424 H`]]);
 NAGAR.scene(11,10,{
 talk:[
 ["n",`The dam fills the valley. Its face is dark with water along one line near the bottom. Below it are the roofs of the town.`],
@@ -1174,7 +1174,7 @@ R = 0.473 × (3000/1.0)^(1/3) = 6.82 m below the highest flood level`],
 ["d",`I came to this bank thinking that we had to stop the river. Now I think we have to decide where to let it go.`],
 ["v",`That is the right way to think about it. Leave it room, guide it at the few places where it matters, and build the town where the river doesn't need to be.`]
 ]);
-NAGAR.sheet(11,11,[[`Grip of a foundation`,`a third of the scour depth`]]);
+NAGAR.sheet(11,11,[[`Regime width`,`P = 4.75 √Q`],[`Normal scour`,`R = 0.473 (Q/f)^(1/3)`],[`Scour in a narrower opening`,`R = 1.35 (q²/f)^(1/3)`],[`Grip of a foundation`,`a third of the scour depth`]]);
 NAGAR.scene(11,11,{
 talk:[
 ["n",`At the outer bend of the river, a tree leans over, and slowly falls into the brown water.`],

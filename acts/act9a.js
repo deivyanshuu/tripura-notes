@@ -52,7 +52,6 @@ practice:[
 {level:"pre",q:"For a semi-compact section, β<sub>b</sub> equals:",o:["1.0","Z<sub>p</sub>/Z<sub>e</sub>","Z<sub>e</sub>/Z<sub>p</sub>","0.9"],a:2,w:"cl. 8.2.1.2."},
 {level:"main",ar:true,q:"Assertion (A): Plastic analysis may be used only with plastic sections at hinge locations. Reason (R): Only plastic sections can sustain the rotation needed for moment redistribution.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Class 1 definition."}],
 remember:["E250: f_y = 250, f_u = 410 N/mm². E = 200 000 N/mm².", "Factors: 1.10 for yielding, 1.25 for breaking and for bolts, welds 1.25 in the shop and 1.50 on site.", "Flange that sticks out: 9.4, 10.5 and 15.7. Web: 84, 105 and 126. For other steels times ε = √(250/f_y).", "M_d = β_b Z_p f_y/γ_m0, on two supports at most 1.2 Z_e f_y/γ_m0.", "V_d = h t_w f_y/(√3 γ_m0)."],
-formulas:[["Bending strength","M_d = β_b Z_p f_y/γ_m0"],["Shear strength","V_d = A_v f_yw/(√3 γ_m0)"],["ε","√(250/f_y)"],["Z_p of I","b_f t_f(h − t_f) + t_w d²/4"]],
 sources:["IS 800:2007 Table 2, Table 5, cl. 8.2.1.2, 8.4 (page images)","PW; Steel; General Design Considerations (class notes)","Numbers in qa/act9_checks.py"]
 });
 
@@ -115,7 +114,6 @@ practice:[
 {level:"pre",q:"HSFG bolts in a friction-type joint are preferred where:",o:["Loads are static only","Loads reverse or cause fatigue","Bolts are cheap","Bearing governs"],a:1,w:"No slip."},
 {level:"main",ar:true,q:"Assertion (A): The design strength of field welds is lower than that of shop welds. Reason (R): Field welding conditions are less controlled.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"γ<sub>mw</sub> 1.5 vs 1.25."}],
 remember:["Bolt cut across: V_dsb = f_ub(n_n A_nb + n_s A_sb)/(√3 γ_mb). Plate crushed: V_dpb = 2.5 k_b d t f_u/γ_mb. The smaller one counts.", "k_b is the smallest of e/(3 d_0), p/(3 d_0) − 0.25, f_ub/f_u and 1.", "Load beside the bolts: P/n and M r/Σr², added as arrows.", "Fillet weld: throat 0.7 s, stress f_u/(√3 γ_mw), with 1.25 in the shop and 1.5 on site."],
-formulas:[["Bolt shear","V_dsb = f_ub(n_n A_nb + n_s A_sb)/(√3 γ_mb)"],["Bolt bearing","V_dpb = 2.5k_b d t f_u/γ_mb"],["Eccentric group","F = Mr/Σr²"],["Fillet weld","f_wd = f_u/(√3 γ_mw)"]],
 sources:["IS 800:2007 cl. 10.3, 10.5 (page images)","PW; Steel; Bolted Connection 01–04, Welded Connection 01–02 (class notes); Bolted DPP (45.26 kN option)","Numbers in qa/act9_checks.py"]
 });
 
@@ -168,7 +166,6 @@ practice:[
 {level:"pre",q:"Design strength by gross-section yielding of an angle 100 × 75 × 10 (A<sub>g</sub> 1650 mm², E250):",o:["330 kN","375 kN","412 kN","450 kN"],a:1,w:"T = A<sub>g</sub> f<sub>y</sub>/1.10 = (1650 mm² × 250 N/mm²)/1.10 = 375 000 N = 375 kN."},
 {level:"main",ar:true,q:"Assertion (A): Shear lag reduces the efficiency of an angle connected through one leg. Reason (R): The outstanding leg's stress is transferred into the connected leg over a length, not instantly at the bolts.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Hence β in cl. 6.3.3."}],
 remember:["Three ways: it stretches A_g f_y/γ_m0, it tears 0.9 A_n f_u/γ_m1, a block comes out. The smallest one counts.", "A_n = (b − n d_h + Σp²/(4g)) t. Try every line.", "Angle: 0.9 A_nc f_u/γ_m1 + β A_go f_y/γ_m0. First guess α = 0.6, 0.7 or 0.8.", "Slenderness at most 400 for a tie, 350 if wind can press it, 180 if other loads can."],
-formulas:[["Gross yielding","T_dg = A_g f_y/γ_m0"],["Net rupture","T_dn = 0.9 A_n f_u/γ_m1"],["Block shear","min[A_vg f_y/(√3 γ_m0) + 0.9 A_tn f_u/γ_m1, 0.9 A_vn f_u/(√3 γ_m1) + A_tg f_y/γ_m0]"]],
 sources:["IS 800:2007 cl. 6 (page images)","PW; Steel; Tension Member 01–02 (class notes); Tension DPP","Numbers in qa/act9_checks.py"]
 });
 
@@ -225,6 +222,5 @@ practice:[
 {level:"pre",q:"Doubling the effective length of a slender column reduces its Euler load to:",o:["1/2","1/4","1/8","Unchanged"],a:1,w:"P<sub>e</sub> ∝ 1/L²."},
 {level:"main",ar:true,q:"Assertion (A): Hot-rolled hollow sections are assigned buckling class a. Reason (R): They have low residual stresses and high torsional stiffness, so imperfections affect them least.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Table 10."}],
 remember:["f_cc = π²E/(KL/r)², λ = √(f_y/f_cc), φ = 0.5[1 + α(λ − 0.2) + λ²], f_cd = (f_y/γ_m0)/[φ + √(φ² − λ²)].", "α: 0.21, 0.34, 0.49 and 0.76 for the curves a, b, c and d.", "Rolled I that's deeper than 1.2 times its width: a in the strong and b in the weak direction. Angles, channels and built-up columns: c.", "Lacing: 2.5 % of the load. KL/r at most 180.", "Base plate: t_s = √[2.5 w (a² − 0.3 b²) γ_m0/f_y], never thinner than the flange."],
-formulas:[["Design compressive stress","f_cd = (f_y/γ_m0)/[φ + √(φ² − λ²)]"],["Non-dimensional slenderness","λ = √(f_y/f_cc), f_cc = π²E/(KL/r)²"],["Slab base","t_s = √[2.5w(a² − 0.3b²) γ_m0/f_y]"]],
 sources:["IS 800:2007 cl. 7.1, 7.4.3.1, 7.6.6.1, Tables 7, 10 (page images and text)","PW; Steel; Compression Member 01–03 (class notes)","Numbers in qa/act9_checks.py"]
 });

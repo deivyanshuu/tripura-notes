@@ -109,7 +109,7 @@ theodolite: s = 20′ = 1200″, n = 60: (1200″)/60 = 20″`],
 ["v",`On an extended vernier the parts are nearly twice as long: n of them cover 2n − 1 main divisions. They're easier to read, and the smallest reading is still s/n. For 10″ on a circle divided into 10′: 60 parts cover 119.`],
 ["v",`The sextant itself measures an angle between two far points with two mirrors. Turn a mirror by 40° and the ray turns by 80°, so the scale is numbered double.`]
 ]);
-NAGAR.sheet(2,1,[[`Wrong chain, length`,`true length = measured length × (actual/marked)`],[`Wrong chain, area and volume`,`true area = measured area × (actual/marked)²<br>true volume = measured volume × (actual/marked)³`],[`Height above the sea`,`−h L/R, with R = 6370 km`],[`Line that isn't straight`,`−d²/(2L₁) − d²/(2L₂)`],[`Tape on a slope`,`extra = L (sec θ − 1)`],[`Pull at which sag and stretch cancel`,`(P_n − P₀) L/(A E) = W² L/(24 P_n²)`],[`Average with weights`,`Σ(w x)/Σw`],[`Spread of readings`,`σ = √[Σv²/(n − 1)], v = reading − average`],[`Error of the average`,`σ/√n`],[`Probable and largest error`,`0.6745 σ and 3.29 σ`],[`Error of a sum`,`e = √(e₁² + e₂²)`],[`Error of a product a b`,`e = √[(b e_a)² + (a e_b)²]`],[`Excess of the angles on a ball`,`206 265 × area/R² in seconds`],[`Longest offset`,`l = 0.025 s/sin α, if 1 cm on paper is s metres`],[`Shrunk map`,`true length = length read/(shrinkage factor)<br>true area = area read/(shrinkage factor)²`],[`Vernier`,`smallest reading = s/n`]]);
+NAGAR.sheet(2,1,[[`Temperature`,`C_t = αL(T − T_0)`],[`Pull`,`C_p = (P − P_0)L/(AE)`],[`Sag`,`C_s = −w²L³/(24P²)`],[`Slope`,`C = −h²/(2L)`],[`Wrong chain, length`,`true length = measured length × (actual length/marked length)`],[`Wrong chain, area and volume`,`true area = measured area × (actual/marked)²<br>true volume = measured volume × (actual/marked)³`],[`Height above the sea`,`−h L/R, with R = 6370 km`],[`Line that isn't straight`,`−d²/(2L₁) − d²/(2L₂)`],[`Tape on a slope`,`extra = L (sec θ − 1)`],[`Pull at which sag and stretch cancel`,`(P_n − P₀) L/(A E) = W² L/(24 P_n²)`],[`Average with weights`,`Σ(w x)/Σw`],[`Spread of readings`,`σ = √[Σv²/(n − 1)], v = reading − average`],[`Error of the average`,`σ/√n`],[`Probable and largest error`,`0.6745 σ and 3.29 σ`],[`Error of a sum`,`e = √(e₁² + e₂²)`],[`Error of a product a b`,`e = √[(b e_a)² + (a e_b)²]`],[`Excess of the angles on a ball`,`206 265 × area/R² in seconds`],[`Longest offset`,`l = 0.025 s/sin α, if 1 cm on paper is s metres`],[`Shrunk map`,`true length = length read/(shrinkage factor)<br>true area = area read/(shrinkage factor)²`],[`Vernier`,`smallest reading = s/n`],[`Best value from several sums`,`x = Σ(w a l)/Σ(w a²)`],[`New weight`,`average of n readings: n<br>sum or difference: 1/(1/w₁ + 1/w₂)<br>times k: w/k²<br>divided by k: w k²`],[`Error of a power k xⁿ`,`e = n k xⁿ⁻¹ e_x`]]);
 NAGAR.scene(2,1,{
 talk:[
 ["n",`Near the ghat, two boundary walls run side by side, with a metre of rubble between them. Each was built by a neighbour who was sure of the line.`],
@@ -177,7 +177,7 @@ the needle now shows 40° − 3°30′ = 36°30′`],
 ["d",`And the needle also tilts. One end dips down. Is that a fault?`],
 ["v",`No. The magnetic field isn't horizontal, except near the magnetic equator, so one end is pulled down. This is called the dip. A small sliding weight on the needle keeps it level.`]
 ]);
-NAGAR.sheet(2,2,[[`Angle from two bearings`,`next line's bearing − back bearing of the line before, plus 360° if it's negative`],[`Quadrantal bearing to the back bearing`,`change both letters: N to S, E to W`]]);
+NAGAR.sheet(2,2,[[`Back bearing`,`BB = FB ± 180°`],[`True bearing`,`TB = MB + δ (E positive)`],[`Angle from two bearings`,`next line's bearing − back bearing of the line before, plus 360° if it's negative`],[`Quadrantal bearing to the back bearing`,`change both letters: N to S, E to W`]]);
 NAGAR.scene(2,2,{
 talk:[
 ["n",`Deivyanshuu sets up a compass beside the transformer yard. The needle moves, stops, and moves again.`],
@@ -255,7 +255,7 @@ allowed error: 20″ × √n`],
 east −(−920.5 + 88.9 + 1363.1) = −531.5`],
 ["b",`745 steps, N 45.5° W`]
 ]);
-NAGAR.sheet(2,3,[[`Missing side`,`length = √(ΔN² + ΔE²)<br>tan θ = ΔE/ΔN`],[`Relative error`,`closing error/(length of the way)`],[`Transit rule`,`−ΣL × |latitude of the line|/Σ|all latitudes|`],[`Sum of the inside angles`,`(2n − 4) × 90°`],[`Sum of the outside angles`,`(2n + 4) × 90°`],[`Angles and lengths equally exact`,`δl/l = tan(smallest angle)`]]);
+NAGAR.sheet(2,3,[[`Latitude`,`L = l cos θ`],[`Departure`,`D = l sin θ`],[`Closing error`,`e = √(ΣL² + ΣD²)`],[`Bowditch`,`cL = −ΣL × l/Σl`],[`Missing side`,`length = √(ΔN² + ΔE²)<br>tan θ = ΔE/ΔN`],[`Relative error`,`closing error/(length of the way)`],[`Transit rule`,`−ΣL × |latitude of the line|/Σ|all latitudes|`],[`Sum of the inside angles`,`(2n − 4) × 90°`],[`Sum of the outside angles`,`(2n + 4) × 90°`],[`Angles and lengths equally exact`,`δl/l = tan(smallest angle)`]]);
 NAGAR.scene(2,3,{
 talk:[
 ["n",`On the old survey sheet of the market, the boundary runs round the block and comes back to the start. Near the last corner, a pencil line closes a small gap.`],
@@ -388,7 +388,7 @@ hill 1 : r, bank s : 1, half road b, ground at the middle a above the road`],
 bottom at B = 205.75 m − 2 m = 203.75 m
 with a rod of 3 m, the sight rail at B is at 203.75 m + 3 m = 206.75 m`]
 ]);
-NAGAR.sheet(2,4,[[`Line of sight`,`HI = height of the bench mark + back sight`],[`Height of a point`,`HI − fore sight`],[`Rise and fall`,`rise = reading before − reading now`],[`Check`,`ΣBS − ΣFS = all rises − all falls = last height − first height`],[`Two-peg test`,`e = [(a₂ − b₂) − (a₁ − b₁)]/(distance between the pegs)`],[`Bubble`,`angle for one mark = d/R = S/(n D), × 206 265 for seconds`],[`Levelling across a river`,`true difference = average of both differences`],[`Trapezoidal area`,`A = d [(O₁ + O_n)/2 + O₂ + O₃ + ...]`],[`Embankment, sides n : 1`,`area = (B + n y) y`],[`Pit with a square grid`,`V = (area of a square/4)(Σh₁ + 2 Σh₂ + 3 Σh₃ + 4 Σh₄)`],[`Pit with triangles`,`V = (area of a triangle/3)(Σh₁ + 2 Σh₂ + ... + 6 Σh₆)`],[`Road on a hillside`,`bank = (b − a r)²/[2 (r − s)]`],[`Contour step in metres`,`25/(cm on the map for 1 km)`]]);
+NAGAR.sheet(2,4,[[`Curvature and refraction`,`C = 0.0673 d², d in km`],[`Visible horizon`,`d = 3.855 √h, d in km and h in m`],[`Simpson`,`A = (d/3)[O_1 + O_n + 4 (O_2 + O_4 + ...) + 2 (O_3 + O_5 + ...)]`],[`Prismoidal`,`V = (L/6)(A_1 + 4 A_m + A_2)`],[`Line of sight`,`HI = height of the bench mark + back sight`],[`Height of a point`,`HI − fore sight`],[`Rise and fall`,`rise = reading before − reading now`],[`Check`,`ΣBS − ΣFS = all rises − all falls = last height − first height`],[`Two-peg test`,`e = [(a₂ − b₂) − (a₁ − b₁)]/(distance between the pegs)`],[`Bubble`,`angle for one mark = d/R = S/(n D), × 206 265 for seconds`],[`Levelling across a river`,`Δh = [(b₁ − a₁) + (b₂ − a₂)]/2`],[`Trapezoidal area`,`A = d [(O₁ + O_n)/2 + O₂ + O₃ + ...]`],[`Embankment, sides n : 1`,`area = (B + n y) y`],[`Pit with a square grid`,`V = (area of a square/4)(Σh₁ + 2 Σh₂ + 3 Σh₃ + 4 Σh₄)`],[`Pit with triangles`,`V = (area of a triangle/3)(Σh₁ + 2 Σh₂ + ... + 6 Σh₆)`],[`Road on a hillside`,`bank = (b − a r)²/[2 (r − s)]`],[`Contour step in metres`,`25/(cm on the map for 1 km)`],[`Curvature alone`,`0.0785 d², d in km`]]);
 NAGAR.scene(2,4,{
 talk:[
 ["n",`Low on the ghat steps, an arrow and a line are cut into the stone. Deivyanshuu brushes off the moss.`],
@@ -473,7 +473,7 @@ distance = (75 m × sin 72°42′)/sin 45° = 101.27 m
 the ground is at 400 m, the instrument 2.24 m high, and you look up by 20°12′
 height of the top = 400 m + 2.24 m + 101.27 m × tan 20°12′ = 439.50 m`]
 ]);
-NAGAR.sheet(2,5,[[`Level sight`,`D = k s + C`],[`Constants of the telescope`,`k = f/i<br>C = f + distance from the lens to the middle`],[`Height of the far point`,`height here + instrument + V − middle reading, if you look up`],[`Staff at a right angle to the sight`,`D = k s cos θ ± h sin θ<br>V = k s sin θ`],[`Two angles to a staff`,`D = s/(tan θ₂ − tan θ₁)`],[`Height of a far hill`,`V = D tan α + 0.0673 D², in the last part D is in km`],[`Two stations in line with the top`,`D = d tan θ₂/(tan θ₁ − tan θ₂)<br>h = D tan θ₁`]]);
+NAGAR.sheet(2,5,[[`Stadia`,`D = ks cos²θ + C cos θ`],[`Vertical`,`V = ½ k s sin 2θ + C sin θ`],[`Two marks at a fixed distance s (subtense)`,`D = s/[2 tan(β/2)]`],[`Level sight`,`D = k s + C`],[`Constants of the telescope`,`k = f/i<br>C = f + distance from the lens to the middle`],[`Height of the far point`,`height here + instrument + V − middle reading, if you look up`],[`Staff at a right angle to the sight`,`D = k s cos θ ± h sin θ<br>V = k s sin θ`],[`Two angles to a staff`,`D = s/(tan θ₂ − tan θ₁)`],[`Height of a far hill`,`V = D tan α + 0.0673 D², in the last part D is in km`],[`Two stations in line with the top`,`D = d tan θ₂/(tan θ₁ − tan θ₂)<br>h = D tan θ₁`]]);
 NAGAR.scene(2,5,{
 talk:[
 ["n",`Below the temple the ground drops into a deep gully full of thorns. The new drain has to cross it.`],
@@ -527,7 +527,7 @@ NAGAR.lesson(2,6,[
 ["d",`But for a first map of the lanes, where I want to see every well and every tree, I think it's the best one.`],
 ["v",`For that, yes.`]
 ]);
-NAGAR.sheet(2,6,[[`Finest line on the ground`,`0.25 mm × (scale number)`]]);
+NAGAR.sheet(2,6,[[`Finest line on the ground`,`0.25 mm × (scale number)`],[`Length on the ground`,`L = l × n, for a scale of 1 : n`]]);
 NAGAR.scene(2,6,{
 talk:[
 ["n",`Early morning on the ghat. Deivyanshuu fixes a drawing board on a tripod and pins a clean sheet of paper to it.`],
@@ -621,7 +621,7 @@ in all 29 × 14 = 406 photographs`],
 ["d",`With all this, why did you teach me the tape and the level first?`],
 ["v",`Because a screen will always show you a number, even when it's wrong. You must be able to check it. In a narrow lane with high walls, the signal bounces around, and your receiver may be off by metres without telling you. Then one tape is enough to find out.`]
 ]);
-NAGAR.sheet(2,7,[[`Flying height`,`H = h + f × (length on the ground)/(length on the photograph)`],[`Real position of a point`,`X = x (H − h)/f<br>Y = y (H − h)/f`],[`Tilt`,`d = y² sin t/(f − y sin t)`],[`Isocentre and nadir`,`f tan(t/2) and f tan t from the middle`],[`Relief, foot at the height h₁`,`d = r h/(H − h₁)`],[`Height from parallax`,`H Δp/(b + Δp)`],[`Photographs in a strip, 60 % overlap`,`L/[(1 − 0.6) l/S] + 1`],[`Strips, 30 % overlap`,`W/[(1 − 0.3) w/S] + 1`],[`Time between two photographs`,`(1 − 0.6) l/(S × speed)`],[`Latitude`,`height of the Pole Star above the horizon`]]);
+NAGAR.sheet(2,7,[[`Photo scale`,`S = f/(H − h)`],[`Relief displacement`,`d = rh/H`],[`Number of photographs`,`N = A/[L (1 − p_l) W (1 − p_w)]`],[`Flying height`,`H = h + f × (length on the ground)/(length on the photograph)`],[`Real position of a point`,`X = x (H − h)/f<br>Y = y (H − h)/f`],[`Tilt`,`d = y² sin t/(f − y sin t)`],[`Isocentre and nadir`,`f tan(t/2) and f tan t from the middle`],[`Relief, foot at the height h₁`,`d = r h/(H − h₁)`],[`Height from parallax`,`H Δp/(b + Δp)`],[`Photographs in a strip, 60 % overlap`,`L/[(1 − 0.6) l/S] + 1`],[`Strips, 30 % overlap`,`W/[(1 − 0.3) w/S] + 1`],[`Time between two photographs`,`(1 − 0.6) l/(S × speed)`],[`Latitude`,`height of the Pole Star above the horizon`]]);
 NAGAR.scene(2,7,{
 talk:[
 ["n",`At dawn they stand on the roof of the hill temple. The whole town lies below them.`],
@@ -706,7 +706,7 @@ v = 17.2 m/s, R = 300 m, and the sideways push may grow by a = 0.3 m/s² in each
 it begins 250 m before the corner, at 60 m − 0.02 × 250 m = 55 m`],
 ["b",`below the tangent: y = (g₁ − g₂) x²/(2L)`]
 ]);
-NAGAR.sheet(2,8,[[`Long chord`,`2R sin(Δ/2)`],[`Middle of the chord to the curve`,`R (1 − cos(Δ/2))`],[`Corner to the curve`,`R (sec(Δ/2) − 1)`],[`Degree of a curve`,`D = 1719/R for 30 m<br>D = 1146/R for 20 m`],[`Angle at the end of the transition`,`L/(2R) in radians`],[`Whole tangent with transition`,`(R + shift) tan(Δ/2) + L/2`],[`Shape of the transition`,`y = l³/(6 R L)`],[`Length for comfort`,`L = v³/(a R)`],[`Vertical curve, below the tangent`,`y = (g₁ − g₂) x²/(2L)`]]);
+NAGAR.sheet(2,8,[[`Tangent length`,`T = R tan(Δ/2)`],[`Curve length`,`L = πRΔ/180`],[`Deflection angle`,`δ = 1718.9c/R (min)`],[`Shift`,`S = L²/(24R)`],[`Long chord`,`2R sin(Δ/2)`],[`Middle of the chord to the curve`,`R (1 − cos(Δ/2))`],[`Corner to the curve`,`R (sec(Δ/2) − 1)`],[`Degree of a curve`,`D = 1719/R for 30 m<br>D = 1146/R for 20 m`],[`Angle at the end of the transition`,`L/(2R) in radians`],[`Whole tangent with transition`,`(R + shift) tan(Δ/2) + L/2`],[`Shape of the transition`,`y = l³/(6 R L)`],[`Length for comfort`,`L = v³/(a R)`],[`Vertical curve, below the tangent`,`y = (g₁ − g₂) x²/(2L)`],[`Start and end of the curve`,`start = chainage of the corner − T<br>end = start + L`],[`Peg from the tangent, straight across`,`R − √(R² − x²), about x²/(2R)`],[`Peg from the tangent, towards the centre`,`√(R² + x²) − R, about x²/(2R)`],[`Peg from the long chord`,`√(R² − x²) − R cos(Δ/2)`],[`Peg from the last chord, made longer`,`c_n (c_n + c_{n−1})/(2R)`],[`Transition`,`length × radius = the same everywhere`]]);
 NAGAR.scene(2,8,{
 talk:[
 ["n",`Back at the sharp curve near the rock. Deivyanshuu has put up a theodolite exactly where the straight road ends and the bend begins.`],
@@ -759,7 +759,7 @@ across the river: 245.3 m × sin 60° = 212.5 m`],
 ["d",`And here? The trenches are dug but empty.`],
 ["v",`Then you've come at the right time. Fill them again and start once more from the pegs on the drawing. It costs two days. In a month it would have cost the building.`]
 ]);
-NAGAR.sheet(2,9,[[`Right angle with a rope`,`3² + 4² = 5²`],[`Check of a rectangle`,`both diagonals = √(length² + width²)`],[`Pier from two angles`,`way from A to the pier = base line × (sine of the angle at B)/(sine of the angle at the pier)`]]);
+NAGAR.sheet(2,9,[[`Right angle with a rope`,`3² + 4² = 5²`],[`Check of a rectangle`,`both diagonals = √(length² + width²)`],[`Pier from two angles`,`AP = AB sin B/sin P`]]);
 NAGAR.scene(2,9,{
 talk:[
 ["n",`The trenches for the new clinic are dug. Deivyanshuu lays a tape from corner to corner. Then across the other way.`],

@@ -47,7 +47,6 @@ practice:[
 {level:"pre",q:"Jacob's method is an approximation of Theis valid for:",o:["Large u","Small u (large t)","Unconfined only","Steady flow"],a:1,w:"u < about 0.01."},
 {level:"main",ar:true,q:"Assertion (A): Closely spaced wells reduce each other's yield. Reason (R): Their cones of depression overlap, increasing the drawdown at each well for the same pumping.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Interference."}],
 remember:["Porosity = specific yield + specific retention. T = K b.", "Confined: Q = 2π K b (s_1 − s_2)/ln(r_2/r_1).", "Unconfined: Q = π K (h_2² − h_1²)/ln(r_2/r_1), h from the clay upwards.", "Drops of several wells add up.", "Open well: K/A = (2.303/t) log(s_1/s_2), Q = (K/A) A H."],
-formulas:[["Confined","Q = 2πKbΔs/ln(r_2/r_1)"],["Unconfined","Q = πK(h_2² − h_1²)/ln(r_2/r_1)"],["Jacob","s = (2.303Q/4πT)log(2.25Tt/r²S)"],["Recuperation","K/A = (2.303/t)log(s_1/s_2)"]],
 sources:["PW; Hydrology; Well Hydraulics (class notes); HW-01 Q1–Q4 (typed key)","Numbers in qa/act11_checks.py"]
 });
 
@@ -96,7 +95,6 @@ practice:[
 {level:"pre",q:"The space between FRL and MWL is:",o:["Dead storage","Live storage","Flood (surcharge) storage","Freeboard"],a:2,w:"Zones."},
 {level:"main",ar:true,q:"Assertion (A): Catchment treatment extends reservoir life. Reason (R): Vegetation and check dams reduce sediment yield from the catchment.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Source control."}],
 remember:["From the bottom: dead, live, flood storage, freeboard.", "Storage = the largest gap between what's needed and what has come.", "Sequent peak: K_t = K_{t−1} + D − Q, never below 0, over two years.", "Years = storage that may be lost/silt that stays in a year.", "Trap efficiency: from Brune's curve with storage/yearly inflow."],
-formulas:[["Sequent peak","K_t = max(0, K_{t−1} + D_t − Q_t)"],["Reservoir life","T = ΔV/(η × sediment inflow)"]],
 sources:["PW; Hydrology (mass curve, reservoirs) (class notes); river basins: thin PW coverage","Numbers in qa/act11_checks.py"]
 });
 
@@ -147,7 +145,6 @@ practice:[
 {level:"pre",q:"SAR measures:",o:["Salinity","Sodium hazard","Boron toxicity","pH"],a:1,w:"Na vs Ca + Mg."},
 {level:"main",ar:true,q:"Assertion (A): Over-irrigation can cause salinity. Reason (R): Excess water raises the water table, and capillary rise with evaporation deposits salts in the root zone.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The salted field."}],
 remember:["To fill up: d_w = (γ_d/γ_w) d (F_c − m).", "For the plant: only the water between field capacity and wilting point.", "Δ = 8.64 B/D, in m, days and hectares for 1 m³/s.", "The first watering after sowing decides the size of the canal. Divide by the efficiency.", "SAR = Na/√[(Ca + Mg)/2]. Drip uses about 90 % of the water."],
-formulas:[["Irrigation depth","d_w = (γ_d/γ_w)d(F_c − m)"],["Duty–delta","Δ = 8.64B/D"],["SAR","Na/√[(Ca + Mg)/2]"]],
 sources:["PW; Irrigation; Water Requirement of Plants DPP Q9, Q10; Soil–Moisture–Plant DPP Q15 (typed keys)","Numbers in qa/act11_checks.py"]
 });
 
@@ -197,6 +194,5 @@ practice:[
 {level:"pre",q:"Antidunes form when the Froude number is:",o:["Very low","Near or above 1","Zero","Negative"],a:1,w:"Upper regime."},
 {level:"main",ar:true,q:"Assertion (A): Lined canals can be designed for higher velocities than unlined ones. Reason (R): The lining resists erosion of the boundary.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Smaller section."}],
 remember:["Kennedy: V_0 = 0.55 m D^0.64.", "Lacey: f = 1.76 √d (d in mm), V = (Q f²/140)^(1/6), R = 2.5 V²/f.", "Lacey: P = 4.75 √Q, S = f^(5/3)/(3340 Q^(1/6)).", "Grains begin to move at 0.056 (Shields), about d = 11 R S.", "Waterlogged field: line the canal, dig drains, pump ground water."],
-formulas:[["Kennedy","V_0 = 0.55mD^0.64"],["Lacey velocity","V = (Qf²/140)^1/6"],["Lacey perimeter","P = 4.75√Q"],["Lacey slope","S = f^5/3/(3340Q^1/6)"]],
 sources:["PW; Irrigation; Canal Design, Sediment Transport and Lined Canals (class notes, DPP)","Numbers in qa/act11_checks.py"]
 });

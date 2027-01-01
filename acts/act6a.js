@@ -69,7 +69,6 @@ practice:[
 {level:"pre",q:"A beam is supported on three rollers only (all reactions vertical). It is:",o:["Determinate and stable","Indeterminate and stable","Geometrically unstable","Determinate but unstable only under moments"],a:2,w:"All reactions parallel: nothing resists a horizontal force."},
 {level:"main",ar:true,q:"Assertion (A): A determinate structure develops no stresses from a small settlement of a support. Reason (R): In a determinate structure the reactions follow from statics alone, independent of the deformations.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Statics fixes the forces; a settlement only moves the structure as a rigid body."}],
 remember:["Frame: D_s = 3m + r − 3j − r_r, or 3 for each closed loop. Truss: D_s = m + r − 2j. Beam: r − 3.", "Less than zero: it moves. Zero: balance is enough. More than zero: you also need the stiffness.", "Also look at the arrangement. Reactions that are all parallel or meet in one point don't hold a structure.", "D_k counts movements, 3 for each free joint of a flat frame. If the members keep their length, only turning and sway are left.", "A hinge where n members meet sets n − 1 moments free."],
-formulas:[["Frame indeterminacy","D_s = 3m + r − 3j − r_r"],["Truss indeterminacy","D_s = m + r − 2j"],["Closed loops","D_s = 3C − r_r"],["Space truss","D_s = m + r − 3j"]],
 sources:["PW; Structural Analysis; Indeterminacy of Structures 01–03, Introduction to Structural Analysis (class notes); DPP 01 'Introduction to Structural Analysis and Indeterminacy' Q1, Q2, Q11 with typed key (other questions depend on figures)","Numbers in qa/act6a_checks.py"]
 });
 
@@ -128,7 +127,6 @@ practice:[
 {level:"pre",q:"A three-hinged arch is:",o:["Statically indeterminate to one degree","Statically determinate","A mechanism","Indeterminate to three degrees"],a:1,w:"4 reactions; 3 equilibrium equations + M = 0 at the crown."},
 {level:"main",ar:true,q:"Assertion (A): A three-hinged arch develops no stresses from a small settlement of its supports. Reason (R): A three-hinged arch is statically determinate.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Determinate structures accommodate settlement by rigid-body movement about the hinges."}],
 remember:["At a hinge M = 0, but the shear isn't zero. Begin with the part that rests on the other one.", "At a stiff corner the moment goes on without a jump. Draw it on the side that's pulled.", "Three hinges, even load: V = wL/2, H = wL²/(8h), and M = M₀ − Hy.", "With three hinges, heat and a sinking foot cause no stress."],
-formulas:[["Three-hinged thrust (UDL)","H = wL²/8h"],["Moment with thrust","M = M₀ − Hy"]],
 sources:["PW; Structural Analysis; Internal Loading in Determinate Structures 01–03, Arches (class notes)","Numbers in qa/act6a_checks.py"]
 });
 
@@ -193,6 +191,5 @@ practice:[
 {level:"pre",q:"EI d⁴y/dx⁴ represents:",o:["Slope","Deflection","Shear force","Rate of loading"],a:3,w:"EIy″ = M, EIy‴ = V, EIy⁗ = −w.",src:"PW DPP, Slope and Deflection Q4 (key D)"},
 {level:"main",ar:true,q:"Assertion (A): The flexibility matrix of a linear elastic structure is symmetric. Reason (R): Maxwell's reciprocal theorem states δ<sub>ij</sub> = δ<sub>ji</sub>.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The flexibility coefficients are exactly the δ<sub>ij</sub>."}],
 remember:["Energy: N²L/(2AE) in a bar, ∫M²dx/(2EI) in a beam, ∫T²dx/(2GJ) in a shaft.", "Castigliano: δ = ∂U/∂P and θ = ∂U/∂M.", "Load of 1: δ = Σ NnL/(AE) for trusses, δ = ∫Mm dx/(EI) for beams and frames. For an angle use a moment of 1.", "Maxwell: δ_ij = δ_ji. Betti: the work of one loading along the movements of the other is the same both ways."],
-formulas:[["Truss deflection","δ = ΣNnL/AE"],["Beam/frame deflection","δ = ∫Mm dx/EI"],["Castigliano","δ = ∂U/∂P"],["Maxwell","δ_ij = δ_ji"]],
 sources:["PW; Structural Analysis; Slope and Deflection in Determinate Structures 01–08 (class notes); DPP 01 'Slope and Deflection in Determinate Structures' Q1–Q4, Q10–Q12 with typed key","Numbers in qa/act6a_checks.py"]
 });

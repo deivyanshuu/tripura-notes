@@ -50,7 +50,6 @@ practice:[
 {level:"pre",q:"Kaplan turbines suit:",o:["High head, small flow","Low head, large flow","Medium head only","Any head with small flow"],a:1,w:"Axial, high N<sub>s</sub>."},
 {level:"main",ar:true,q:"Assertion (A): The maximum efficiency of a series of flat plates struck by a jet is 50 %. Reason (R): At u = V/2 half the jet's kinetic energy remains in the water leaving the plates.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Flat plates do not reverse the jet."}],
 remember:["Plate that stands still: ρ a V². One that moves away: ρ a (V − u)². Wheel: ρ a V (V − u).", "Pelton: best at u = V/2, η = (1 + k cos β)/2.", "N_s = N √P/H^(5/4): Pelton about 10 to 50, Francis 60 to 300, Kaplan 300 to 1000.", "Other height, same turbine: N/√H, Q/√H, P/H^1.5 stay the same.", "Euler: (V_w1 u_1 − V_w2 u_2)/g. Thoma's σ against boiling."],
-formulas:[["Jet force (series)","F = ρaV(V − u)"],["Turbine specific speed","N_s = N√P/H^5/4"],["Jet power","P = ½ρaV³"],["Similarity","Q ∝ ND³, H ∝ N²D², P ∝ N³D⁵"]],
 sources:["PW; Hydraulic Machines; Impact of Jet, Hydraulic Turbines (class notes); Turbines DPP Q8–Q10; Hydro Power & Impact of Jet DPP Q3, Q6, Q8, Q10 (typed keys)","Numbers in qa/act10_checks.py"]
 });
 
@@ -101,7 +100,6 @@ practice:[
 {level:"pre",q:"Negative slip in a reciprocating pump occurs when:",o:["Valves leak","Actual discharge exceeds theoretical","Speed is low","Air vessels are absent"],a:1,w:"Long suction, high speed."},
 {level:"main",ar:true,q:"Assertion (A): Air vessels reduce the work done against friction in reciprocating pumps. Reason (R): They make the flow in the pipes beyond them nearly uniform.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Friction ∝ V² averaged."}],
 remember:["Height given to the water: V_w2 u_2/g. Overall efficiency ρ g Q H_m/P.", "N_s = N √Q/H^(3/4). Flow goes with N, height with N², power with N³.", "NPSH = (p_atm − p_v)/(ρ g) − h_s − h_fs. It must be more than the pump needs.", "It works where the curves of pump and pipe cross. One after the other: heights add. Side by side: flows add.", "Piston: Q = A L N/60. An air chamber saves 84.8 % or 39.2 % of the friction work."],
-formulas:[["Euler head","H_e = V_w2 u_2/g"],["Pump specific speed","N_s = N√Q/H^3/4"],["NPSH available","(p_atm − p_v)/ρg − h_s − h_fs"],["Reciprocating discharge","Q = ALN/60"]],
 sources:["PW; Hydraulic Machines; Hydraulic Pumps (class notes); Pumps DPP Q2, Q3, Q7 (typed keys)","Numbers in qa/act10_checks.py"]
 });
 
@@ -146,7 +144,6 @@ practice:[
 {level:"pre",q:"Pumped storage plants are used mainly for:",o:["Base load","Peak load","Irrigation","Flood control"],a:1,w:"Buy cheap off-peak, sell peak."},
 {level:"main",ar:true,q:"Assertion (A): Run-of-river plants without pondage cannot follow a varying daily load. Reason (R): Their output at any moment is limited by the river's flow at that moment.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Pondage adds flexibility."}],
 remember:["P = η ρ g Q H.", "Load factor: average/highest need. Capacity factor: average/installed. Utilisation: highest need/installed.", "Firm power: the flow that's there on 90 to 95 % of the days.", "A pond moves water within a day, a lake from season to season.", "Low, medium, high head: Kaplan, Francis, Pelton."],
-formulas:[["Hydropower","P = ηρgQH"],["Load factor","avg/peak"],["Capacity factor","avg/installed"]],
 relief:"The rising main has an air vessel and a slow-closing valve; the pump stands on a lowered platform; water reaches the upper lanes again; the canal is cleared and the jump stays on its apron; the mill's wheel turns. At dusk the lamps come on along the ghat, and a girl fills her pot at a tap on the hill and carries it home without looking back.",
 blessing:"Varuṇa, lord of the waters: what flows by its law nourishes.",
 sources:["PW; Hydraulic Machines; Hydro Power Plant (class notes); Hydro Power & Impact of Jet DPP (typed key)","Numbers in qa/act10_checks.py"]

@@ -46,7 +46,6 @@ practice:[
 {level:"pre",q:"Temporary works such as formwork and scaffolding should be:",o:["Improvised on site","Designed and checked","Avoided","Left to labourers"],a:1,w:"Many failures."},
 {level:"main",ar:true,q:"Assertion (A): Site layout planning improves productivity and safety. Reason (R): It minimises material handling and conflicts between movements.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Flow."}],
 remember:["Feasibility, plan, build, hand over.", "Work breakdown structure: cut it until one team can finish a piece.", "Bar chart: clear, but it doesn't show who waits for whom.", "Scope, time and money pull at each other.", "Site: short ways that don't cross, cement dry and raised."],
-formulas:[],
 sources:["PW; CPM; Project Management (class notes, DPP); Project Management (GS)"]
 });
 
@@ -96,7 +95,6 @@ practice:[
 {level:"pre",q:"Free float of an activity is:",o:["LS − ES","min ES(successors) − EF","LF − EF − TF","Always zero"],a:1,w:"Delay without affecting successors."},
 {level:"main",ar:true,q:"Assertion (A): PERT is suited to research and development projects. Reason (R): Their activity durations are uncertain and better described probabilistically.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Originated for Polaris."}],
 remember:["Forward: take the latest. Backward: take the earliest.", "Total float LS − ES. Free float: what nobody after it notices.", "Critical: no float. Late there, late everywhere.", "t_e = (t_o + 4 t_m + t_p)/6, σ = (t_p − t_o)/6. Add the squares.", "Z = (promised − expected)/σ."],
-formulas:[["PERT time","t_e = (t_o + 4 t_m + t_p)/6"],["Variance","σ² = ((t_p − t_o)/6)²"],["Probability","Z = (T_s − T_e)/σ"],["Total float","TF = LS − ES"]],
 sources:["PW; CPM; Fundamentals of Network, CPM, PERT (class notes, DPP)","Numbers in qa/act14_checks.py"]
 });
 
@@ -141,7 +139,6 @@ practice:[
 {level:"pre",q:"The optimum project duration minimises:",o:["Direct cost","Indirect cost","Total cost","Resources"],a:2,w:"Sum of both."},
 {level:"main",ar:true,q:"Assertion (A): Crashing a non-critical activity does not shorten the project. Reason (R): The project duration is set by the critical path.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Basic logic."}],
 remember:["Whole cost = direct + indirect. The optimum lies at its lowest point.", "Cost slope = (fast − normal cost)/(days saved).", "Shorten the critical piece with the smallest slope, then calculate again.", "Stop when a day costs more than it brings.", "Smoothing keeps the date, levelling keeps the people."],
-formulas:[["Cost slope","(C_c − C_n)/(T_n − T_c)"]],
 sources:["PW; CPM; Crashing, Updating and Resource Allocation (class notes); Crashing DPP Q5 (typed key)","Numbers in qa/act14_checks.py"]
 });
 
@@ -189,7 +186,6 @@ practice:[
 {level:"pre",q:"Owning costs include:",o:["Fuel","Depreciation and interest","Operator wages","Tyres"],a:1,w:"Fixed costs."},
 {level:"main",ar:true,q:"Assertion (A): An unbalanced fleet raises the cost per cubic metre of earthwork. Reason (R): Expensive machines wait idle for others.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Match outputs."}],
 remember:["Output = load × 3600/seconds × 50/60.", "Lorries = whole round/loading time, rounded up.", "1 m³ in the ground: 1.25 loose, 0.9 rolled.", "Bulldozer to 100 m, scraper to 2 km, then lorries.", "Feet for clay, shaking for sand.", "Buy if you use it for more than fixed cost/(hire − running cost) hours."],
-formulas:[["Output","q × 3600/t × E"]],
 sources:["PW; CPM; Engineering Equipment (class notes; productivity and costs thin)","Numbers in qa/act14_checks.py"]
 });
 
@@ -234,7 +230,6 @@ practice:[
 {level:"pre",q:"Analysis of rates includes:",o:["Only materials","Materials, labour, equipment, overheads and profit","Only labour","Only profit"],a:1,w:"Full build-up."},
 {level:"main",ar:true,q:"Assertion (A): A bar bending schedule should be prepared before cutting steel. Reason (R): It fixes lengths, shapes and quantities, reducing waste and errors.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Control."}],
 remember:["Thick: m³. Thin: m². Long: m. Steel: kg.", "1 m of bar = d²/162 kg. Add 9 d for each hook.", "Rough estimate 20 to 25 %, detailed 5 %.", "Price = material + wages + machines + about 15 %.", "Measure together, before it's covered, and both sign."],
-formulas:[["Steel weight","w = d²/162 kg/m"]],
 sources:["No PW source; companion guide (estimation) principles","Numbers in qa/act14_checks.py"]
 });
 
@@ -279,6 +274,5 @@ practice:[
 {level:"pre",q:"Cost-plus contracts tend to:",o:["Minimise cost","Give little incentive to economise","Fix price","Eliminate risk for the contractor only"],a:1,w:"Reimbursed costs."},
 {level:"main",ar:true,q:"Assertion (A): Abnormally low bids should be scrutinised before award. Reason (R): They may lead to poor quality, abandonment or inflated claims.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"The hall."}],
 remember:["First finish the drawings, then ask for offers.", "Earnest money about 2 % for the offer, security 5 to 10 % for the work.", "One sum: drawings finished. Unit price: amounts uncertain. Cost plus: emergency.", "First write, then build.", "Quarrel: talk, arbitrator, court."],
-formulas:[],
 sources:["No PW source; established practice"]
 });

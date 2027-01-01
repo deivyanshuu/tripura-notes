@@ -53,7 +53,6 @@ practice:[
 {level:"pre",q:"For pipes in parallel:",o:["Q is the same","Head loss is the same","Velocity is the same","Diameter is the same"],a:1,w:"Same end points."},
 {level:"main",ar:true,q:"Assertion (A): A surge tank protects a penstock from water hammer. Reason (R): It provides a free surface close to the turbine that reflects pressure waves and absorbs the decelerating water column.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"10.13."}],
 remember:["h_f = f L V²/(2 g D). Half the diameter, 32 times the loss.", "Laminar: f = 64/Re and h_f = 32 μ V L/(ρ g D²).", "In a row the losses add up, side by side they're equal.", "Most power: h_f = H/3.", "Hardy Cross: ΔQ = −ΣrQ|Q|/(2Σr|Q|).", "Water hammer: Δp = ρ c V if the valve closes quicker than 2 L/c."],
-formulas:[["Hagen–Poiseuille","h_f = 32μVL/(ρgD²)"],["Darcy–Weisbach","h_f = fLV²/(2gD)"],["Joukowsky","Δp = ρcV"],["Hardy Cross","ΔQ = −ΣrQ|Q|/(nΣr|Q|^(n−1))"]],
 sources:["PW; Fluid Mechanics; Laminar/Turbulent Flow, Pipe Flow (class notes); BL & Pipe Flow DPP Q8, Q9; Laminar DPP Q12 (typed key)","Numbers in qa/act10_checks.py"]
 });
 
@@ -102,7 +101,6 @@ practice:[
 {level:"pre",q:"Streamlining a body mainly reduces:",o:["Skin friction","Pressure (form) drag","Lift","Buoyancy"],a:1,w:"Delays separation."},
 {level:"main",ar:true,q:"Assertion (A): A golf ball's dimples reduce its drag. Reason (R): They trigger a turbulent boundary layer that separates later, narrowing the wake.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Drag crisis."}],
 remember:["Laminar: δ = 5x/√Re_x and C_D = 1.328/√Re_L. Turbulent: δ = 0.37x/Re_x^0.2.", "C_D turbulent: 0.074/Re_L^0.2 up to 10⁷, above 0.455/(log Re_L)^2.58.", "Pull F = C_D × ½ρU²A, with the speed of the water past the body.", "The flow leaves the wall where du/dy = 0 there.", "Stokes: F = 3πμdV and V = g(G − 1)d²/(18ν)."],
-formulas:[["Laminar thickness","δ = 5x/√Re_x"],["Drag","F = CD ½ρU²A"],["Settling","V_s = g(G − 1)d²/(18ν)"],["Kutta–Joukowski","L = ρUΓ"]],
 sources:["PW; Fluid Mechanics; Boundary Layer Theory (class notes); BL DPP Q5 (typed key)","Numbers in qa/act10_checks.py"]
 });
 
@@ -153,7 +151,6 @@ practice:[
 {level:"pre",q:"A wide canal carries 3 m³/s on each metre of its width, 1.2 m deep. The flow is:",o:["Critical, Fr = 1","Supercritical, Fr = 1.37","Subcritical, Fr = 0.73","Subcritical, Fr = 0.53"],a:2,w:"V = q/y = (3 m²/s)/(1.2 m) = 2.5 m/s."},
 {level:"main",ar:true,q:"Assertion (A): The most efficient trapezoidal section is half a regular hexagon. Reason (R): For a given area it has the least wetted perimeter among trapezoids.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Max R."}],
 remember:["V = (1/n) R^(2/3) S^(1/2), with R = A/P.", "Best shapes: rectangle B = 2y, half a hexagon, triangle with a right angle. R = y/2 for the first two.", "E = y + q²/(2 g y²). Rectangle: y_c = (q²/g)^(1/3) and E_c = 1.5 y_c. Any shape: Q² T = g A³.", "Fr = V/√(g D). Below 1 calm, above 1 shooting.", "Stone in the bed: calm water dips, shooting water rises. If the stone is too high, the water piles up."],
-formulas:[["Manning","V = (1/n)R^2/3 S^1/2"],["Specific energy","E = y + q²/(2gy²)"],["Critical depth","y_c = (q²/g)^1/3"],["Froude","Fr = V/√(gD)"]],
 sources:["PW; OCF; Open Channel Properties DPP Q7, Q8, Q13; Uniform Flow and Energy Depth DPP (typed keys)","Numbers in qa/act10_checks.py"]
 });
 
@@ -199,7 +196,6 @@ practice:[
 {level:"pre",q:"Total number of GVF profiles:",o:["9","10","12","15"],a:2,w:"M3, S3, C2, H2, A2 (with C counted as 2: C1, C3)."},
 {level:"main",ar:true,q:"Assertion (A): Subcritical flow profiles are computed from a downstream control. Reason (R): In subcritical flow, small disturbances travel upstream.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Fr < 1."}],
 remember:["dy/dx = (S_0 − S_f)/(1 − Fr²).", "Letter: M mild, S steep, C critical, H level, A rising. Number: 1 above both lines, 2 between, 3 below.", "M1 behind a weir, M2 before a fall, M3 behind a gate.", "Calm flow: begin downstream. Shooting flow: begin upstream.", "Direct step: Δx = (E_2 − E_1)/(S_0 − S_f) with the average S_f."],
-formulas:[["GVF","dy/dx = (S_0 − S_f)/(1 − Fr²)"],["Direct step","Δx = (E_2 − E_1)/(S_0 − S̄_f)"],["Friction slope","S_f = n²V²/R^4/3"]],
 sources:["PW; OCF; Gradually Varied Flow (class notes, DPP)","Numbers in qa/act10_checks.py"]
 });
 
@@ -250,6 +246,5 @@ practice:[
 {level:"main",ar:true,q:"Assertion (A): Oscillating jumps are avoided in stilling basin design. Reason (R): They generate irregular waves that travel far downstream and erode banks.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Fr 2.5–4.5."},
 {level:"pre",q:"A gate is closed a little, and a wave 0.6 m high runs up a canal where the water stood still, 1.8 m deep. How fast does it run?",o:["4.2 m/s","3.1 m/s","6.0 m/s","5.24 m/s"],a:3,w:"c = √[g y<sub>2</sub>(y<sub>1</sub> + y<sub>2</sub>)/(2 y<sub>1</sub>)].",src:"PW OCF Open Channel Properties DPP Q8"}],
 remember:["y_2 = (y_1/2)[√(1 + 8 Fr_1²) − 1], and y_1 y_2 (y_1 + y_2) = 2q²/g.", "Energy lost: (y_2 − y_1)³/(4 y_1 y_2). Length about 6 y_2.", "Kinds: up to 1.7 waves, to 2.5 weak, to 4.5 swinging, to 9 steady, above that rough.", "River lower than y_2: the jump runs away. Higher: it's drowned. Check all flows.", "Step of water: c = √[g y_2 (y_1 + y_2)/(2 y_1)]. Small wave: √(g y)."],
-formulas:[["Sequent depth","y_2/y_1 = ½[√(1 + 8Fr_1²) − 1]"],["Energy loss","E_L = (y_2 − y_1)³/(4 y_1 y_2)"],["Surge celerity","c = √[g y_2(y_1 + y_2)/(2 y_1)]"]],
 sources:["PW; OCF; Rapidly Varied Flow and Channel Transition & Unsteady Flow (class notes, DPP); Open Channel Properties DPP Q8, Q9 (typed key)","Numbers in qa/act10_checks.py"]
 });
