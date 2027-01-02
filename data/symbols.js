@@ -6079,7 +6079,7 @@ d₁ | d₂ | d₃ = the three parts of the overtaking distance
 T = time for overtaking
 a = acceleration
 α | β = numbers of the car; in the bend, α is the angle at the centre
-V₀ = speed at the beginning
+v₀ = speed at the beginning, m/s
 b = distance between the wheels
 h = height of the centre of gravity, or of the object on the road
 H = height of the driver's eye
@@ -6142,10 +6142,10 @@ v_B = speed of the slow car B, m/s
 V_B = speed of the slow car B, km/h
 a = acceleration of the overtaking car A, m/s²
 
-## 13.2@V = (α/β)(1
+## 13.2@v = (α/β)(1
 e = 2.718, the base of natural logarithms
 t = time since the start, s
-V = speed at the time t
+v = speed at the time t
 α | β = numbers of the car
 
 ## 13.2@curve shorter: α/2 @@ from class: R = 400 m, L = 200 m
