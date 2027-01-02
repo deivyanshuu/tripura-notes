@@ -24,11 +24,14 @@ theory:`<p>This part is for looking things up. The lesson above shows why the ro
 <ul class="plain"><li>Short, easy to drive, safe and cheap to build and to keep.</li>
 <li>Obligatory points: places it must pass (bridge, pass, town) and places it must avoid (swamp, sliding slope, graves).</li>
 <li>In the hills the slope decides the length: length = height × (1/slope). In a bend make the slope gentler by (30 + R)/R %, at most 75/R %, but never below 4 %.</li>
-<li>Surveys: map, a walk (reconnaissance), measuring the best lines (preliminary), pegging out the final one.</li></ul>
+<li>Surveys: map, a walk (reconnaissance), measuring the best lines (preliminary), pegging out the final one. Only this last, detailed survey gives the sections along and across the road, the earthwork and the check of the geometry.</li></ul>
+<h4>Choosing the best plan</h4>
+<ul class="plain"><li>Saturation system, also called maximum utility system: points for people and goods, divided by the length of the roads. The plan with the most for each km has the optimum road length.</li>
+<li>Four studies come before it: economic (people, income), financial (cost, money), traffic (vehicles), engineering (land, soil, line of the road).</li></ul>
 <h4>Keep it dry</h4>
 <p>Camber on top, ditches at the side, a ditch above the road on a hillside, and the road high above the ground water or on a layer of coarse sand. Bridges and pipes for the flood from chapter 11.3.</p>
 <h4>Plans and classes</h4>
-<p>Jayakar Committee 1927, Nagpur plan 1943, Bombay plan 1961, Lucknow plan 1981, later NHDP and PMGSY for the villages. Classes: expressway, national highway, state highway, major and other district roads, village roads. In a town: arterial, sub-arterial, collector and local streets.</p>
+<p>Jayakar Committee 1927, Nagpur plan 1943, Bombay plan 1961, Lucknow plan 1981, later NHDP and PMGSY for the villages. The pattern of the Nagpur plan is star and grid. Classes: expressway, national highway, state highway, major and other district roads, village roads. In a town: arterial, sub-arterial, collector and local streets. Paved: at least water-bound macadam. Surfaced: bitumen or concrete on top. A frontage road gives access to the houses beside a road that you can't enter.</p>
 <p class="trap"><b>Where people slip in the exam.</b> The Nagpur plan has the pattern of a star with a grid. And an obligatory point can also be one that the road must avoid.</p>`,
 solved:[
 {t:"How long must the road to the temple be?",level:"basic",given:"The ridge is 120 m above the plain. A lorry can climb 1 in 20.",req:"The shortest possible road.",assume:"The same slope all the way.",eq:"L = h × 20",
@@ -46,7 +49,7 @@ practice:[
 {level:"pre",q:"Catch-water drains are used on:",o:["Plain roads","Hill roads","Runways","Rail yards"],a:1,w:"Intercept hill-side runoff."},
 {level:"pre",q:"An obligatory point to avoid would be:",o:["A bridge site","A religious place or unstable slope","A town to be served","A mountain pass"],a:1,w:"Negative control."},
 {level:"main",ar:true,q:"Assertion (A): A road alignment should be kept above the highest flood level where possible. Reason (R): Saturated subgrades and overtopping cause rapid pavement failure.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Drainage."}],
-remember:["Short, easy, safe, cheap. First mark where it must pass and where it must not.", "Length in the hills = height × (1/slope).", "Map, walk, measure, peg out.", "Keep water away: camber, ditches, openings, a road that lies high.", "Plans: 1927 Jayakar, 1943 Nagpur, 1961 Bombay, 1981 Lucknow."],
+remember:["Short, easy, safe, cheap. First mark where it must pass and where it must not.", "Length in the hills = height × (1/slope).", "Map, walk, measure, peg out.", "Keep water away: camber, ditches, openings, a road that lies high.", "Most use for each km: saturation system, also called maximum utility system.", "Detailed survey: sections, earthwork, check of the geometry.", "Paved = at least water-bound macadam. Surfaced = bitumen or concrete on top.", "Frontage road = access beside a road that you can't enter.", "1927 Jayakar Committee. Plans: 1943 Nagpur, 1961 Bombay, 1981 Lucknow."],
 sources:["PW; Highway; Highway Development and Construction (class notes, DPP)","Numbers in qa/act13_checks.py"]
 });
 

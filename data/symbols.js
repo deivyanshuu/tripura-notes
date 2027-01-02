@@ -2972,33 +2972,6 @@ F = factor of safety: the load at which the pile gives way, divided by the safe 
 n = piles in a row
 m = number of rows
 
-## 7.3@(s + C @@ W H = Q s @@ (5 blows)
-W = weight of the hammer, kN
-H = height from which the hammer falls, cm
-s = distance the pile moves down for one blow, cm
-Q = resistance of the soil against the pile, kN
-C = extra distance that stands for the lost energy, cm; fixed for each kind of hammer
-
-## 7.3@one by one = number @@ as one block = c_u × 4 B
-α = share of the cohesion that sticks to the pile, because concrete slides on clay
-c_u = undrained cohesion of the clay around the piles, kN/m²
-d = diameter of one pile, m
-L = length of the piles in the clay, m
-B = side of the block, from outer edge to outer edge, m
-
-## 7.3@B = (n − 1) s + d
-B = side of the block, from outer edge to outer edge, m
-n = number of piles in one row
-s = spacing: from the middle of one pile to the middle of the next pile in the row, m
-d = diameter of one pile, m
-
-## 7.3@(s + C/2)
-C = distance by which the pile, its cap and the soil spring back after the blow, cm
-
-## 7.3$@What the hammer tells you
-W = weight of the hammer, kN
-s = movement of the pile for one blow, mm
-
 ## 7.3$
 W = weight of the pile, kN
 s = spacing of the piles: from the middle of one pile to the middle of the next, m
@@ -3038,6 +3011,33 @@ F = safety: the load at which the pile gives way, divided by the safe load
 
 ## 7.3$@How long must the pile be
 F = safety: the load at which the pile gives way, divided by the safe load
+
+## 7.3$@What the hammer tells you
+W = weight of the hammer, kN
+s = movement of the pile for one blow, mm
+
+## 7.3@(s + C @@ W H = Q s @@ (5 blows)
+W = weight of the hammer, kN
+H = height from which the hammer falls, cm
+s = distance the pile moves down for one blow, cm
+Q = resistance of the soil against the pile, kN
+C = extra distance that stands for the lost energy, cm; fixed for each kind of hammer
+
+## 7.3@(s + C/2)
+C = distance by which the pile, its cap and the soil spring back after the blow, cm
+
+## 7.3@B = (n − 1) s + d
+B = side of the block, from outer edge to outer edge, m
+n = number of piles in one row
+s = spacing: from the middle of one pile to the middle of the next pile in the row, m
+d = diameter of one pile, m
+
+## 7.3@one by one = number @@ as one block = c_u × 4 B
+α = share of the cohesion that sticks to the pile, because concrete slides on clay
+c_u = undrained cohesion of the clay around the piles, kN/m²
+d = diameter of one pile, m
+L = length of the piles in the clay, m
+B = side of the block, from outer edge to outer edge, m
 
 ## 7.3~
 s = spacing of the piles
@@ -6042,6 +6042,14 @@ GW = gigawatt: a million kilowatts
 L = length of road needed
 R = radius of the curve, m
 N = the road falls 1 in N
+A = area, km²
+W = width of the road, m
+x = distance from the middle of the road, m
+
+## 13.1%
+A = area, km²
+W = width of the road, m
+x = distance from the middle of the road, m
 
 ## 13.1$@How long must the road
 h = height to climb, m

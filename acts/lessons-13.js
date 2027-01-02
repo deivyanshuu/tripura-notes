@@ -33,18 +33,81 @@ so the slope may be 6 − 1.5 = 4.5 %`],
 ["t",`<table><caption>Camber, how much the road falls to the side</caption><thead><tr><th>Surface</th><th>Heavy rain</th><th>Light rain</th></tr></thead><tbody><tr><td>Concrete, thick bitumen</td><td>2.0 % (1 in 50)</td><td>1.7 % (1 in 60)</td></tr><tr><td>Thin bitumen</td><td>2.5 %</td><td>2.0 %</td></tr><tr><td>Gravel, water-bound macadam</td><td>3.0 %</td><td>2.5 %</td></tr><tr><td>Earth</td><td>4.0 %</td><td>3.0 %</td></tr></tbody></table>`],
 ["b",`height of the middle above the edge = width/(2N)
 7 m of concrete, heavy rain: N = 50, so (7 m)/(2 × 50) = 0.07 m`],
-["v",`It can be two straight slopes, a parabola, or a mixture. The rougher the surface and the more rain, the steeper. How wide? 3.75 m for a single lane, 3.5 m for each lane if there are more, 7.5 m for two lanes with raised kerbs.`],
+["v",`It can be two straight slopes, which suits concrete. It can be a parabola, which suits fast traffic that overtakes. Or it can be a mixture, for roads with carts and lorries. The rougher the surface and the more rain, the steeper.`],
+["v",`On a parabola the surface falls slowly at first and then faster. W is the width, and x the distance from the middle:`],
+["b",`how far the surface has fallen at x = 2x²/(N W)`],
+["b",`2 m from the middle of a 7 m road, N = 50: 2 × (2 m)²/(50 × 7 m) = 0.0229 m = 2.3 cm
+the middle lies 7 cm above the edge, so here it's still 7 − 2.3 = 4.7 cm above it`],
+["t",`<table><caption>How wide is each part?</caption><thead><tr><th>Part</th><th>Size</th></tr></thead><tbody><tr><td>One single lane</td><td>3.75 m</td></tr><tr><td>Two lanes</td><td>7.0 m, with raised kerbs 7.5 m</td></tr><tr><td>More lanes</td><td>3.5 m for each</td></tr><tr><td>Shoulder, where a vehicle can stop</td><td>at least 2.5 m</td></tr><tr><td>Median, the strip between the two directions</td><td>at least 3 m, better 5 m</td></tr><tr><td>Top of the bank for a national or state highway with one or two lanes</td><td>12 m</td></tr><tr><td>Land that belongs to such a road in open country</td><td>45 m</td></tr></tbody></table>`],
+["v",`The median keeps vehicles from meeting head-on. The land along the road is called the right of way.`],
 ["d",`Why is the water from below so bad? Nobody sees it.`],
 ["v",`Wet soil has only a fraction of its strength. The road sinks in, and then it cracks. Most roads that "wear out" have really been drowned.`],
-["h",`How is a road planned, step by step?`],
-["v",`First on the map, with several lines. Then walk along them, with your eyes open and only simple instruments. Then measure the best two or three. And only then peg out the final one.`],
+["h",`Which road plan brings the most for every kilometre? The saturation system`],
+["d",`The town has money for new roads, and there are three plans on the table. Plan 3 is the longest and reaches the most villages. So plan 3 is the best?`],
+["v",`It brings the most, but it also costs the most. So ask another question: how much does each plan bring <b>for every kilometre</b>?`],
+["d",`But how can I add up people and goods? They're quite different things.`],
+["v",`Give points to both. A large village gets more points than a small one, because more people will use the road. Goods that have to be carried get points too. You choose the points once, and then you use the same ones for every plan. In an exam the question tells you the points.`],
+["t",`<table><caption>The points we use here (an example)</caption><thead><tr><th>What the road serves</th><th>Points</th></tr></thead><tbody><tr><td>Village of up to 1000 people</td><td>1</td></tr><tr><td>Village of 1001 to 2000 people</td><td>2</td></tr><tr><td>Village of 2001 to 5000 people</td><td>4</td></tr><tr><td>Every 1000 tonnes of goods in a year</td><td>1</td></tr></tbody></table>`],
+["b",`use of each km = (points for people + points for goods)/(length of all roads in the plan)`],
+["t",`<table><caption>The three plans</caption><thead><tr><th>Plan</th><th>Length</th><th>Small villages</th><th>Medium</th><th>Large</th><th>Goods in a year</th></tr></thead><tbody><tr><td>1</td><td>60 km</td><td>10</td><td>6</td><td>2</td><td>30 000 tonnes</td></tr><tr><td>2</td><td>100 km</td><td>16</td><td>12</td><td>5</td><td>70 000 tonnes</td></tr><tr><td>3</td><td>150 km</td><td>24</td><td>15</td><td>6</td><td>87 000 tonnes</td></tr></tbody></table>`],
+["v",`Now count the points of plan 1. 10 small villages with 1 point each, 6 medium ones with 2, and 2 large ones with 4. Then the goods: 30 000 tonnes are 30 times 1000 tonnes, so 30 points.`],
+["b",`plan 1, people: 10 × 1 + 6 × 2 + 2 × 4 = 30 points
+plan 1, goods: 30 points
+plan 1, each km: (30 + 30 points)/(60 km) = 1.00 point for each km`],
+["b",`plan 2, people: 16 × 1 + 12 × 2 + 5 × 4 = 60 points
+plan 2, goods: 70 points
+plan 2, each km: (60 + 70 points)/(100 km) = 1.30 points for each km`],
+["b",`plan 3, people: 24 × 1 + 15 × 2 + 6 × 4 = 78 points
+plan 3, goods: 87 points
+plan 3, each km: (78 + 87 points)/(150 km) = 1.10 points for each km`],
+["d",`Plan 2 wins, with 1.30! But plan 3 has 165 points in all, and plan 2 only 130.`],
+["v",`Look at what the extra road brings. From plan 2 to plan 3 you build 50 km more, and you get only 35 points more.`],
+["b",`the extra 50 km: (165 − 130 points)/(150 km − 100 km) = 0.70 points for each km`],
+["g",FIG.satur131,`Choosing the best road length by the saturation system. The steeper the line from zero, the more each km brings.`],
+["v",`[[satur131]] shows the same. So 100 km, the length of plan 2, is the best road length, the optimum road length.`],
+["v",`This way of choosing is called the <b>saturation system</b>. It's also called the <b>maximum utility system</b>, because utility means use. If a question asks for the road length with the most use for each kilometre, or with the "maximum utility per unit length", this is the answer.`],
+["d",`Saturated, like a sponge that's full. After a certain length, more road hardly brings anything more.`],
+["v",`That's a good way to remember it. And it tells you the order too: build the road with the most points for each km first.`],
+["h",`What must you find out before you plan a road?`],
+["v",`Before the plan there are four kinds of study. Exams like to ask which fact belongs to which study.`],
+["t",`<table><caption>The four planning studies</caption><thead><tr><th>Study</th><th>What you find out</th></tr></thead><tbody><tr><td>Economic</td><td>how many people live where, what fields and factories produce, the income and the standard of living, and how all this will grow</td></tr><tr><td>Financial</td><td>what the roads cost, and where the money comes from: taxes, tolls, loans</td></tr><tr><td>Traffic</td><td>how many vehicles drive today, from where to where, accidents, and how the traffic will grow</td></tr><tr><td>Engineering</td><td>the shape of the land, the soil, where the road can run (location and alignment), water, and problems when building and repairing</td></tr></tbody></table>`],
+["d",`So the income of the people is economic, the number of vehicles is traffic, and the line of the road is engineering.`],
+["h",`Which survey tells you what?`],
+["v",`Now you go from the map to the finished line, in four steps. Each step looks at less land, but more closely.`],
+["t",`<table><caption>The four surveys, in order</caption><thead><tr><th>Survey</th><th>What you do</th><th>What you have afterwards</th></tr></thead><tbody><tr><td>Map study</td><td>draw several lines on a map with contour lines</td><td>a few possible routes</td></tr><tr><td>Reconnaissance</td><td>walk along them, with your eyes open and only simple instruments</td><td>the bad routes are dropped</td></tr><tr><td>Preliminary survey</td><td>measure the best two or three: length, heights, soil, water, and a rough cost</td><td>the best route</td></tr><tr><td>Final location and detailed survey</td><td>peg out the middle line on the ground, then measure heights along it and across it</td><td>sections along and across the road, the amount of earthwork, the check of slopes and bends, the drawings</td></tr></tbody></table>`],
+["v",`So if the question asks for the sections, the earthwork and the check of the geometry, it's the detailed survey.`],
 ["d",`And here they skipped the walk.`],
 ["v",`One walk, in August. They'd have had wet feet, and they'd have known.`],
+["h",`Paved, surfaced, all-weather: what do these words mean?`],
+["v",`They sound alike, but they ask different questions.`],
+["t",`<table><caption>Kinds of road</caption><thead><tr><th>Question</th><th>Yes</th><th>No</th></tr></thead><tbody><tr><td>Is there a hard layer, at least water-bound macadam (stones, rolled, with stone dust and water)?</td><td>paved</td><td>unpaved: earth or gravel</td></tr><tr><td>Is the top made of bitumen or concrete?</td><td>surfaced</td><td>unsurfaced</td></tr><tr><td>Can you drive on it all year?</td><td>all-weather</td><td>fair-weather: the rain closes it</td></tr></tbody></table>`],
+["d",`So a road of only water-bound macadam is paved, but it isn't surfaced?`],
+["v",`Right. And our link road is paved and surfaced, but it's only a fair-weather road.`],
+["h",`Which classes of road are there?`],
+["t",`<table><caption>From the largest to the smallest</caption><thead><tr><th>Class</th><th>What it does</th></tr></thead><tbody><tr><td>Expressway</td><td>fast traffic only. You can enter and leave it only at a few places</td></tr><tr><td>National highway (NH)</td><td>joins states, capitals and ports</td></tr><tr><td>State highway (SH)</td><td>joins the districts and large towns of a state to each other and to the NH</td></tr><tr><td>Major district road (MDR)</td><td>joins farms, factories and markets to the main roads</td></tr><tr><td>Other district road (ODR)</td><td>joins the smaller places to the market towns</td></tr><tr><td>Village road (VR)</td><td>joins villages to each other and to the nearest larger road</td></tr></tbody></table>`],
+["v",`In a town there are others: arterial streets for through traffic, sub-arterial streets, collector streets that gather the traffic, and local streets with the houses.`],
+["d",`If nobody may drive onto an expressway from the side, how do the people who live beside it reach their houses?`],
+["v",`By a second, slower road that runs beside it. It's called a <b>frontage road</b> or service road. It gathers their traffic and leads it to the next entrance. Don't mix it up with these:`],
+["t",`<table><caption>Roads and places beside the road</caption><thead><tr><th>Name</th><th>What it is</th></tr></thead><tbody><tr><td>Frontage road (service road)</td><td>runs beside the main road and gives access to the houses</td></tr><tr><td>Driveway</td><td>the short way from a road into one house or petrol station</td></tr><tr><td>Lay-by</td><td>a widened place where you can stop</td></tr><tr><td>Bus bay</td><td>a widened place where the bus stops</td></tr><tr><td>Cycle track</td><td>only for bicycles</td></tr></tbody></table>`],
 ["h",`Who decides which roads are built?`],
-["v",`India has made plans since 1943. The first one, from Nagpur, put roads into classes: national highways, state highways, district roads and village roads. And it said how many kilometres each area should have. Later the village roads got their own programme, PMGSY, so that every village can be reached in the rain as well.`],
+["v",`India has made plans since 1943. Before that, in 1927, the Jayakar Committee asked for a long-term plan and for money of its own for roads. Each plan said how many kilometres of road an area should have.`],
+["t",`<table><caption>The three road plans</caption><thead><tr><th>Plan</th><th>Years</th><th>Road for every 100 km²</th><th>What to remember</th></tr></thead><tbody><tr><td>Nagpur</td><td>1943 to 1961</td><td>16 km</td><td>five classes of road, star and grid pattern</td></tr><tr><td>Bombay</td><td>1961 to 1981</td><td>32 km</td><td>twice as much, and the first expressways</td></tr><tr><td>Lucknow</td><td>1981 to 2001</td><td>82 km</td><td>roads for the villages</td></tr></tbody></table>`],
+["v",`The Lucknow plan also gives the length of each class, from the area. A is the area in km², and the length comes out in km:`],
+["b",`national highways = A/50
+state highways = A/25
+major district roads = A/12.5
+all roads together = 82 × A/100`],
+["v",`From class: a district has 15 000 km².`],
+["b",`national highways: 15 000/50 = 300 km
+state highways: 15 000/25 = 600 km
+major district roads: 15 000/12.5 = 1200 km
+all roads: 82 × 15 000/100 = 12 300 km
+left for other district and village roads: 12 300 − 300 − 600 − 1200 = 10 200 km`],
+["t",`<table><caption>Patterns of roads</caption><thead><tr><th>Pattern</th><th>What it looks like</th></tr></thead><tbody><tr><td>Rectangular, or block</td><td>streets cross at right angles</td></tr><tr><td>Radial, or star</td><td>main roads run out from the middle of the town. Blocks, circles or a grid join them</td></tr><tr><td>Star and grid</td><td>each town is a star, and a grid joins the stars. This is the Nagpur plan</td></tr><tr><td>Hexagonal</td><td>streets make six-sided blocks</td></tr></tbody></table>`],
+["v",`Later the village roads got their own programme, PMGSY, in 2000, so that every village can be reached in the rain as well.`],
 ["d",`In the rain as well. This road leads to three villages, and for two months every year it leads nowhere.`]
 ]);
-NAGAR.sheet(13,1,[[`Hill road length`,`L = height × 1/slope`],[`Slope on a bend`,`gentler by (30 + R)/R %, at most 75/R %`],[`Camber`,`height of the middle = width/(2N)`]]);
+NAGAR.sheet(13,1,[[`Hill road length`,`L = height × 1/slope`],[`Slope on a bend`,`gentler by (30 + R)/R %, at most 75/R %`],[`Camber`,`height of the middle = width/(2N)`],[`Camber, parabola`,`fall at x = 2x²/(N W)`],[`Saturation system`,`use of each km = (points for people + points for goods)/(length of all roads)`],[`Lucknow plan, lengths in km`,`national highways: A/50<br>state highways: A/25<br>major district roads: A/12.5<br>all roads: 82 A/100`]]);
 NAGAR.scene(13,1,{
 talk:[
 ["n",`Between the fields, the link road simply stops. Twenty metres further on it begins again. In between there's only gravel.`],
