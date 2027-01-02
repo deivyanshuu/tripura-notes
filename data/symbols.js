@@ -6148,6 +6148,11 @@ V = speed at the time t
 
 ## 13.2@curve shorter: α/2 @@ from class: R = 400 m, L = 200 m
 L = length of the curve, m
+α = angle at the centre of the bend, in radians
+
+## 13.2@curve longer than the sight distance @@ our bend, R = 200 m, S = 127 m
+α = angle at the centre of the bend, in radians
+S = sight distance, m
 
 ## 13.2~
 θ = slope angle of the banked road

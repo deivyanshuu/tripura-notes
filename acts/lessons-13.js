@@ -122,6 +122,11 @@ mistakes:[`People measure the way on the map, 600 m. The height decides, not the
 why:[`The plan of 1943 put towns in the middle, with main roads like a star and others joining them in a grid.`,`It was begun in 2000 so that every village has a road that can be used in the rain.`,`It's the last step, so that everything that's needed for construction is measured.`,`They lie above the road and catch the water before it runs down onto it.`,`Such a place must be avoided, so it decides where the road can't go.`,`When the soil under a road is wet, it loses most of its strength.`]
 });
 NAGAR.lesson(13,2,[
+["h",`Where does the rock stand?`],
+["d",`Is the rock lying on the road?`],
+["v",`No, the road is free. To build a road along a hillside, people cut a step into the hill. What's left of the hill stands beside the road like a wall. That's the rock we're talking about, and [[rock132]] shows it twice.`],
+["g",FIG.rock132,`Where the rock stands. Above, the road as the driver sees it: rock on the left, the valley on the right. Below, the bend seen from above, drawn to scale.`],
+["v",`In the bend, the wall of rock is on the inner side and the valley on the outer side. Nobody drives into the rock. The trouble is that nobody can see through it. The road goes around it, so the driver sees only a short piece of road.`],
 ["h",`What keeps a car on a curve?`],
 ["d",`When I sit in a bus, I'm pushed outward. What force is that?`],
 ["v",`None. You want to go on straight ahead, and the bus turns away under you. To go round a bend, something must pull the car inward. On a flat road that's only the friction of the tyres.`],
@@ -242,12 +247,20 @@ top speed α/β`],
 ["d",`So SSD always, and OSD if I can?`],
 ["v",`Exactly. And if you can't give the OSD everywhere, give the ISD, and build some long straight stretches where people can overtake.`],
 ["t",`<table><caption>Which sight distance where?</caption><thead><tr><th>Name</th><th>What must the driver be able to do?</th><th>How long?</th><th>Where is it needed?</th></tr></thead><tbody><tr><td>Stopping (SSD)</td><td>stop before something on the road</td><td>the way while reacting + the way while braking</td><td>on every road, everywhere</td></tr><tr><td>Head-light (HSD)</td><td>stop at night, seeing only by the headlights</td><td>the same as the SSD</td><td>in dips</td></tr><tr><td>Intermediate (ISD)</td><td>stop in time when a car comes towards them</td><td>2 × SSD</td><td>where the OSD isn't possible</td></tr><tr><td>Overtaking (OSD)</td><td>pass a slow car safely</td><td>d₁ + d₂ + d₃, or d₁ + d₂ if nobody comes towards them</td><td>on two-way roads wherever possible, otherwise on special stretches 3 to 5 times as long as the OSD</td></tr></tbody></table>`],
-["d",`Back to our bend. Here the rock hides everything. From the driver's seat I can see maybe 40 m.`],
-["v",`Then there are only two honest ways. Cut away the rock until one can see 127 m, or put up a sign early enough and make people slow down.`],
-["v",`How much rock has to go? The driver sits in the inner lane, d away from the middle of the road, and looks along the straight line across the bend, as in [[setb132]].`],
-["g",FIG.setb132,`The line of sight across a bend. The rock must stay behind it.`],
+["h",`How much of the rock must go?`],
+["d",`Back to our bend. The wall of rock stands right at the inner edge of the road, as in [[rock132]]. From the driver's seat I can see only about 53 m of the road.`],
+["v",`Then there are only two honest ways. At 80 km/h they need 127 m to stop. So cut back the wall of rock until they can see 127 m, or put up a sign early enough and make people slow down.`],
+["v",`How much rock has to go? Look at the bend from above in [[setb132]]. The car is in the middle of the inner lane, d away from the middle of the road. It drives along the bend, but the driver looks straight across it. No rock may stand in this line of sight.`],
+["g",FIG.setb132,`Our bend from above, drawn to scale. The rock between the road and the line of sight must be cut away.`],
+["v",`m is how far the rock must be from the middle of the road:`],
 ["b",`curve longer than the sight distance: m = R − (R − d) cos(α/2), with α/2 = S/[2 (R − d)] in radians`],
 ["b",`curve shorter: α/2 = L/[2 (R − d)], and add [(S − L)/2] sin(α/2)`],
+["v",`Our bend is longer than 127 m, so the first one fits. The road is 7.2 m wide, so each lane is 3.6 m wide, and the middle of the inner lane is d = 1.8 m from the middle of the road:`],
+["b",`our bend, R = 200 m, S = 127 m
+α/2 = S/[2 (R − d)] = (127 m)/[2 × (200 m − 1.8 m)] = 0.320
+m = R − (R − d) cos(α/2) = 200 m − 198.2 m × cos 0.320 = 11.9 m`],
+["b",`from the edge of the road = 11.9 m − 3.6 m = 8.3 m`],
+["v",`So now the rock begins right at the edge of the road, and it must be cut back by 8.3 m.`],
 ["b",`from class: R = 400 m, L = 200 m, d = 1.9 m
 S = 100 m needs m = 5.0 m
 S = 320 m needs m = 29.3 m`],
@@ -292,14 +305,14 @@ highest or lowest point: x = n₁ L/N from the start`],
 ["b",`from class: 1 in 30 up, 1 in 20 down, S = 142 m: N = 0.0833, L = 382 m, highest point after 0.0333 × 382/0.0833 = 153 m`],
 ["v",`That point matters in a dip. There the water collects, so there goes the drain.`],
 ["h",`What should be done here tomorrow?`],
-["d",`Tomorrow: a sign 200 m before the bend, 60 km/h, and arrows on the rock. This month: tilt the road by 7 % and widen it by 80 cm. And then cut back the rock.`],
+["d",`Tomorrow: a sign 200 m before the bend, 60 km/h, and arrows on the wall of rock. This month: tilt the road by 7 % and widen it by 80 cm. And then cut back the rock by about 8 m.`],
 ["v",`And open that file again.`]
 ]);
 NAGAR.sheet(13,2,[[`Stopping sight distance`,`v t + v²/[2g (f ± 0.01 n)], + uphill`],[`Superelevation`,`e + f = V²/(127R)`],[`Transition`,`L_s = v³/(CR)`],[`Transition, comfort`,`C = 80/(75 + V), between 0.5 and 0.8`],[`Transition, tilt`,`L_t = N e (W + W_e)`],[`Transition, code`,`L_t = 2.7 V²/R on the plain<br>V²/R in the hills`],[`Summit, to stop`,`L = N S²/4.4<br>shorter than S: L = 2S − 4.4/N`],[`Summit, to overtake`,`L = N S²/9.6<br>shorter than S: L = 2S − 9.6/N`],[`Tilt for mixed traffic`,`e = V²/(225 R)`],[`Curve that needs no tilt`,`R = V²/(225 × camber)`],[`Smallest radius`,`R = V²/[127 (e_max + f)]`],[`Allowed speed`,`V = √[127 R (e + f)]`],[`Tipping over`,`V²/(127 R) = b/(2h)`],[`Overtaking`,`d₁ = v_B t<br>d₂ = v_B T + 2 s<br>d₃ = v T`],[`Overtaking, time`,`T = √(4 s/a)`],[`Overtaking, gap between the cars`,`s = 0.7 v_B + 6 m, with v_B in m/s<br>s = 0.2 V_B + 6 m, with V_B in km/h`],[`Other sight distances`,`HSD = SSD<br>ISD = 2 × SSD<br>OSD = d₁ + d₂ + d₃`],[`Speeding up`,`V = (α/β)(1 − e^(−βt)) + V₀ e^(−βt)`],[`Clear space inside a bend`,`m = R − (R − d) cos(α/2)<br>α/2 = S/[2 (R − d)]`],[`Extra width`,`W_e = n L²/(2R) + V/(9.5 √R)`],[`Dip, headlights`,`L = N S²/(1.5 + 0.035 S)<br>shorter than S: L = 2S − (1.5 + 0.035 S)/N`],[`Dip, for comfort`,`L = 2 √(N v³/C)`],[`Vertical curve`,`y = N x²/(2L)<br>highest or lowest point: x = n₁ L/N`],[`Clear space, sight longer than the bend`,`α/2 = L/[2 (R − d)]<br>add [(S − L)/2] sin(α/2)`],[`Distance to slow down to U`,`v t + (V² − U²)/[254 (f ± n/100)], V and U in km/h`]]);
 NAGAR.scene(13,2,{
 talk:[
 ["n",`At the sharp curve above the ghat, the railing is torn away. Below, in the trees, something metallic still glitters.`],
-["d",`Bhagavān, the inquiry blamed the driver. Too fast, they wrote, and closed the file. But I've walked up from the other side. The road is straight for a kilometre, then there's a rock, and behind it, without any sign, this. Was it really only the driver?`],
+["d",`Bhagavān, the inquiry blamed the driver. Too fast, they wrote, and closed the file. But I've walked up from the other side. The road is straight for a kilometre. Then it bends to the left around a wall of rock, and the rock hides the bend until you're in it. And there's no sign. Was it really only the driver?`],
 ["v",`What would you have done at the wheel?`],
 ["d",`The same, probably. The road told me that everything was fine, until it was too late.`],
 ["v",`So let's ask the question that the inquiry didn't ask. At what speed can this curve be driven?`]

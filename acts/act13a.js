@@ -57,7 +57,7 @@ NAGAR.q(13,{
 t:"Why did the bus leave the hill road at that curve?",short:"Geometric design",
 sub:"Cross-section elements; sight distances: SSD, OSD, ISD; horizontal curves: superelevation, friction, maximum speed; extra widening; transition curves; set-back; vertical curves: summit and valley",
 builds:`<a href="#act1-q4">1.4 Friction</a>, 2 Curves`,leads:`<a href="#act13-q6">13.6 Traffic</a>`,
-walk:{photo:"a13-hairpin",place:"The sharp curve above the ghat",sk:"bend",why:["poor engineering"],sees:"On the hill road above the ghat, a crushed railing marks where a bus left the road. The curve is sharp and flat (no superelevation), hidden behind a rock cutting, and comes after a long straight where drivers speed."},
+walk:{photo:"a13-hairpin",place:"The sharp curve above the ghat",sk:"bend",why:["poor engineering"],sees:"On the hill road above the ghat, a crushed railing marks where a bus left the road. The curve is sharp and flat (no superelevation), hidden by a wall of rock that stands beside the road on the inner side of the bend, and comes after a long straight where drivers speed."},
 talk:[
 ["n","The sharp curve, a broken railing and a drop to the trees below."],
 ["d","The driver went too fast. Isn't that his fault?"],
