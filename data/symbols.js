@@ -6056,6 +6056,9 @@ h = height to climb, m
 L = length of the road, m
 
 ## 13.2
+HSD = head-light sight distance: how far the driver must see at night
+OSD = overtaking sight distance
+ISD = intermediate sight distance
 L = length of the vehicle from axle to axle, m
 e = superelevation: how much the road is banked
 f = sideways friction between tyre and road
