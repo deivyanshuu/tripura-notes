@@ -6071,7 +6071,7 @@ t = reaction time, s
 n = slope of the road, %; for widening, number of lanes
 l = wheelbase of the longest vehicle, m
 U = speed after slowing down, km/h
-s = length of the skid marks; in overtaking, gap between the cars
+s = length of the skid marks, m
 v_B = speed of the slow car, m/s
 d₁ | d₂ | d₃ = the three parts of the overtaking distance
 T = time for overtaking
@@ -6104,7 +6104,9 @@ VPC = where the curve begins
 VPT = where the curve ends
 
 ## 13.2%
-s = gap between two cars
+s = gap between two cars, m
+v_B = speed of the slow car that is overtaken, m/s
+V_B = the same speed in km/h
 n = slope of the road, %; for the extra width: number of lanes
 h = height of the centre of gravity
 b = distance between the wheels
@@ -6131,6 +6133,12 @@ L = length of the vertical curve, m
 
 ## 13.2@SSD = v t @@ at 80 km/h = 22.2 @@ from class: 90 km/h = 25 m/s @@ 12.2 m of marks
 f = friction of the tyres along the road
+
+## 13.2@d₁ = v_B t @@ s = 0.7 v_B @@ a = 0.833
+s = gap between the two cars, m
+v_B = speed of the slow car B, m/s
+V_B = speed of the slow car B, km/h
+a = acceleration of the overtaking car A, m/s²
 
 ## 13.2@V = (α/β)(1
 e = 2.718, the base of natural logarithms

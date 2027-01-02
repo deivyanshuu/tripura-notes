@@ -210,11 +210,13 @@ sign before the village = 151 m − 21.3 m = 130 m`],
 T = √(4 s/a)
 d₂ = v_B T + 2 s
 d₃ = v T`],
-["v",`The gap is what B drives in 0.7 seconds, and 6 m for the car itself.`],
-["b",`s = 0.7 v_B + 6 m is the gap between the cars, a the acceleration. If you don't know v_B, take 16 km/h less than the design speed`],
+["v",`s is the gap between the two cars, and a is the acceleration. The gap is what B drives in 0.7 seconds, and 6 m for the length of a car. You can use the speed in m/s or in km/h, but don't mix them:`],
+["b",`s = 0.7 v_B + 6 m, with v_B in m/s
+s = 0.2 V_B + 6 m, with V_B in km/h`],
+["v",`Both are the same formula, because 0.7/3.6 = 0.194, rounded to 0.2. If the question gives another length for the cars, take that instead of 6 m. If it doesn't give the speed of B, take 16 km/h less than the design speed.`],
 ["b",`from class: 90 km/h, a = 0.833 m/s²: V_B = 90 − 16 = 74 km/h, v_B = 74/3.6 = 20.6 m/s
 2 s to decide: d₁ = 20.6 m/s × 2 s = 41 m
-the class rounds 0.7 v_B to 0.2 V_B with V_B in km/h: s = 0.2 × 74 + 6 = 20.8 m
+gap, with V_B in km/h: s = 0.2 V_B + 6 m = 0.2 × 74 + 6 = 20.8 m
 T = √(4 s/a) = √((4 × 20.8 m)/(0.833 m/s²)) = 10 s`],
 ["b",`d₂ = v_B T + 2 s = 20.6 m/s × 10 s + 2 × 20.8 m = 247 m
 d₃ = v T = 25 m/s × 10 s = 250 m
@@ -293,7 +295,7 @@ highest or lowest point: x = n₁ L/N from the start`],
 ["d",`Tomorrow: a sign 200 m before the bend, 60 km/h, and arrows on the rock. This month: tilt the road by 7 % and widen it by 80 cm. And then cut back the rock.`],
 ["v",`And open that file again.`]
 ]);
-NAGAR.sheet(13,2,[[`Stopping sight distance`,`v t + v²/[2g (f ± 0.01 n)], + uphill`],[`Superelevation`,`e + f = V²/(127R)`],[`Transition`,`L_s = v³/(CR)`],[`Transition, comfort`,`C = 80/(75 + V), between 0.5 and 0.8`],[`Transition, tilt`,`L_t = N e (W + W_e)`],[`Transition, code`,`L_t = 2.7 V²/R on the plain<br>V²/R in the hills`],[`Summit, to stop`,`L = N S²/4.4<br>shorter than S: L = 2S − 4.4/N`],[`Summit, to overtake`,`L = N S²/9.6<br>shorter than S: L = 2S − 9.6/N`],[`Tilt for mixed traffic`,`e = V²/(225 R)`],[`Curve that needs no tilt`,`R = V²/(225 × camber)`],[`Smallest radius`,`R = V²/[127 (e_max + f)]`],[`Allowed speed`,`V = √[127 R (e + f)]`],[`Tipping over`,`V²/(127 R) = b/(2h)`],[`Overtaking`,`d₁ = v_B t<br>d₂ = v_B T + 2 s<br>d₃ = v T`],[`Overtaking, time and gap`,`T = √(4 s/a)<br>s = 0.7 v_B + 6`],[`Speeding up`,`V = (α/β)(1 − e^(−βt)) + V₀ e^(−βt)`],[`Clear space inside a bend`,`m = R − (R − d) cos(α/2)<br>α/2 = S/[2 (R − d)]`],[`Extra width`,`W_e = n L²/(2R) + V/(9.5 √R)`],[`Dip, headlights`,`L = N S²/(1.5 + 0.035 S)<br>shorter than S: L = 2S − (1.5 + 0.035 S)/N`],[`Dip, for comfort`,`L = 2 √(N v³/C)`],[`Vertical curve`,`y = N x²/(2L)<br>highest or lowest point: x = n₁ L/N`],[`Clear space, sight longer than the bend`,`α/2 = L/[2 (R − d)]<br>add [(S − L)/2] sin(α/2)`],[`Distance to slow down to U`,`v t + (V² − U²)/[254 (f ± n/100)], V and U in km/h`]]);
+NAGAR.sheet(13,2,[[`Stopping sight distance`,`v t + v²/[2g (f ± 0.01 n)], + uphill`],[`Superelevation`,`e + f = V²/(127R)`],[`Transition`,`L_s = v³/(CR)`],[`Transition, comfort`,`C = 80/(75 + V), between 0.5 and 0.8`],[`Transition, tilt`,`L_t = N e (W + W_e)`],[`Transition, code`,`L_t = 2.7 V²/R on the plain<br>V²/R in the hills`],[`Summit, to stop`,`L = N S²/4.4<br>shorter than S: L = 2S − 4.4/N`],[`Summit, to overtake`,`L = N S²/9.6<br>shorter than S: L = 2S − 9.6/N`],[`Tilt for mixed traffic`,`e = V²/(225 R)`],[`Curve that needs no tilt`,`R = V²/(225 × camber)`],[`Smallest radius`,`R = V²/[127 (e_max + f)]`],[`Allowed speed`,`V = √[127 R (e + f)]`],[`Tipping over`,`V²/(127 R) = b/(2h)`],[`Overtaking`,`d₁ = v_B t<br>d₂ = v_B T + 2 s<br>d₃ = v T`],[`Overtaking, time`,`T = √(4 s/a)`],[`Overtaking, gap between the cars`,`s = 0.7 v_B + 6 m, with v_B in m/s<br>s = 0.2 V_B + 6 m, with V_B in km/h`],[`Other sight distances`,`HSD = SSD<br>ISD = 2 × SSD<br>OSD = d₁ + d₂ + d₃`],[`Speeding up`,`V = (α/β)(1 − e^(−βt)) + V₀ e^(−βt)`],[`Clear space inside a bend`,`m = R − (R − d) cos(α/2)<br>α/2 = S/[2 (R − d)]`],[`Extra width`,`W_e = n L²/(2R) + V/(9.5 √R)`],[`Dip, headlights`,`L = N S²/(1.5 + 0.035 S)<br>shorter than S: L = 2S − (1.5 + 0.035 S)/N`],[`Dip, for comfort`,`L = 2 √(N v³/C)`],[`Vertical curve`,`y = N x²/(2L)<br>highest or lowest point: x = n₁ L/N`],[`Clear space, sight longer than the bend`,`α/2 = L/[2 (R − d)]<br>add [(S − L)/2] sin(α/2)`],[`Distance to slow down to U`,`v t + (V² − U²)/[254 (f ± n/100)], V and U in km/h`]]);
 NAGAR.scene(13,2,{
 talk:[
 ["n",`At the sharp curve above the ghat, the railing is torn away. Below, in the trees, something metallic still glitters.`],
