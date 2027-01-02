@@ -279,17 +279,25 @@ m = R − (R − d) cos(α/2) = 200 m − 198.2 m × cos 0.320 = 11.9 m`],
 S = 100 m needs m = 5.0 m
 S = 320 m needs m = 29.3 m`],
 ["h",`Why is the road wider in a bend?`],
-["v",`The rear wheels of a long bus don't follow the front ones. They cut the corner. And people drive less exactly in a bend.`],
-["b",`extra width W_e = n L²/(2R) + V/(9.5 √R), n lanes, L = 6 m between the axles, V in km/h; the 9.5 comes from observation
-with 2 lanes, R = 200 m and V = 80 km/h: 2 × 6²/(2 × 200) = 0.18 m
-80/(9.5 × √200) = 0.60 m
+["v",`There are two reasons, and each one needs its own width. The first is the vehicle. The rear wheels of a long bus don't follow the front ones, they cut the corner. So the bus takes up more width. This is the mechanical widening:`],
+["b",`W_m = n L²/(2R), n lanes, L = 6 m between the axles`],
+["v",`The second is the driver. In a bend, people drive less exactly and keep more distance from each other and from the edge. This is the psychological widening:`],
+["b",`W_ps = V/(9.5 √R), with V in km/h and R in metres; the 9.5 comes from observation`],
+["d",`Do I take the larger one of the two?`],
+["v",`No, add them. Both happen at the same time. The bus takes up more width, and its driver also keeps more distance. If you gave only the larger one, the other would be missing:`],
+["b",`extra width W_e = W_m + W_ps = n L²/(2R) + V/(9.5 √R)`],
+["b",`with 2 lanes, R = 200 m and V = 80 km/h
+mechanical: W_m = 2 × (6 m)²/(2 × 200 m) = 0.18 m
+psychological: W_ps = 80/(9.5 × √200) = 0.60 m
 W_e = 0.18 m + 0.60 m = 0.78 m`],
+["v",`If a question asks only for the psychological or only for the mechanical widening, give only that part. If it asks for the extra widening, give the sum.`],
 ["h",`Why not go straight into the bend?`],
 ["d",`You told me about that at the pegs. Between the straight and the circle there's a curve that gets tighter little by little.`],
 ["g",FIG.tilt132,`How the road tilts little by little along the transition. The outer edge rises 1 in N against the inner one.`],
 ["v",`And the tilt is built up along it, as in [[tilt132]]. For this bend it should be at least about 100 to 120 m long.`],
-["v",`Three things decide the length L_t. Take the largest:`],
-["b",`comfort: L_t = v³/(C R), with C = 80/(75 + V), between 0.5 and 0.8`],
+["v",`Three things decide the length L_t. Here you don't add, you take the largest. Each of the three says how long the same curve must be at least. If it's long enough for the largest, it's long enough for the other two as well:`],
+["b",`comfort: L_t = v³/(C R), with v in m/s
+C = 80/(75 + V), with V in km/h, between 0.5 and 0.8 m/s³`],
 ["b",`tilt: L_t = N e (W + W_e) if the road turns about its inner edge, half of it if it turns about the middle. It rises 1 in N, for example 1 in 150`],
 ["b",`code: L_t = 2.7 V²/R on the plain, V²/R in the hills`],
 ["b",`our bend, 7.2 m wide, 1 in 200
@@ -322,7 +330,7 @@ highest or lowest point: x = n₁ L/N from the start`],
 ["d",`Tomorrow: a sign 200 m before the bend, 60 km/h, and arrows on the wall of rock. This month: tilt the road by 7 % and widen it by 80 cm. And then cut back the rock by about 8 m.`],
 ["v",`And open that file again.`]
 ]);
-NAGAR.sheet(13,2,[[`Stopping sight distance`,`v t + v²/[2g (f ± 0.01 n)], + uphill`],[`Superelevation`,`e + f = V²/(127R)`],[`Transition`,`L_s = v³/(CR)`],[`Transition, comfort`,`C = 80/(75 + V), between 0.5 and 0.8`],[`Transition, tilt`,`L_t = N e (W + W_e)`],[`Transition, code`,`L_t = 2.7 V²/R on the plain<br>V²/R in the hills`],[`Summit, to stop`,`L = N S²/4.4<br>shorter than S: L = 2S − 4.4/N`],[`Summit, to overtake`,`L = N S²/9.6<br>shorter than S: L = 2S − 9.6/N`],[`Tilt for mixed traffic`,`e = V²/(225 R)`],[`Curve that needs no tilt`,`R = V²/(225 × camber)`],[`Smallest radius`,`R = V²/[127 (e_max + f)]`],[`Allowed speed`,`V = √[127 R (e + f)]`],[`Tipping over`,`V²/(127 R) = b/(2h)`],[`Overtaking`,`d₁ = v_B t<br>d₂ = v_B T + 2 s<br>d₃ = v T`],[`Overtaking, time`,`T = √(4 s/a)`],[`Overtaking, gap between the cars`,`s = 0.7 v_B + 6 m, with v_B in m/s<br>s = 0.2 V_B + 6 m, with V_B in km/h`],[`Other sight distances`,`HSD = SSD<br>ISD = 2 × SSD<br>OSD = d₁ + d₂ + d₃`],[`Speeding up`,`V = (α/β)(1 − e^(−βt)) + V₀ e^(−βt)`],[`Clear space inside a bend`,`m = R − (R − d) cos(α/2)<br>α/2 = S/[2 (R − d)]`],[`Extra width`,`W_e = n L²/(2R) + V/(9.5 √R)`],[`Dip, headlights`,`L = N S²/(1.5 + 0.035 S)<br>shorter than S: L = 2S − (1.5 + 0.035 S)/N`],[`Dip, for comfort`,`L = 2 √(N v³/C)`],[`Vertical curve`,`y = N x²/(2L)<br>highest or lowest point: x = n₁ L/N`],[`Clear space, sight longer than the bend`,`α/2 = L/[2 (R − d)]<br>add [(S − L)/2] sin(α/2)`],[`Distance to slow down to U`,`v t + (V² − U²)/[254 (f ± n/100)], V and U in km/h`]]);
+NAGAR.sheet(13,2,[[`Stopping sight distance`,`v t + v²/[2g (f ± 0.01 n)], + uphill`],[`Superelevation`,`e + f = V²/(127R)`],[`Transition, length for comfort`,`L_t = v³/(C R), with v in m/s<br>C = 80/(75 + V), with V in km/h, between 0.5 and 0.8 m/s³`],[`Transition, length for the tilt`,`L_t = N e (W + W_e)`],[`Transition, length by the code`,`L_t = 2.7 V²/R on the plain<br>V²/R in the hills, with V in km/h<br>of these three lengths, take the largest`],[`Summit, to stop`,`L = N S²/4.4<br>shorter than S: L = 2S − 4.4/N`],[`Summit, to overtake`,`L = N S²/9.6<br>shorter than S: L = 2S − 9.6/N`],[`Tilt for mixed traffic`,`e = V²/(225 R)`],[`Curve that needs no tilt`,`R = V²/(225 × camber)`],[`Smallest radius`,`R = V²/[127 (e_max + f)]`],[`Allowed speed`,`V = √[127 R (e + f)]`],[`Tipping over`,`V²/(127 R) = b/(2h)`],[`Overtaking`,`d₁ = v_B t<br>d₂ = v_B T + 2 s<br>d₃ = v T`],[`Overtaking, time`,`T = √(4 s/a)`],[`Overtaking, gap between the cars`,`s = 0.7 v_B + 6 m, with v_B in m/s<br>s = 0.2 V_B + 6 m, with V_B in km/h`],[`Other sight distances`,`HSD = SSD<br>ISD = 2 × SSD<br>OSD = d₁ + d₂ + d₃`],[`Speeding up`,`V = (α/β)(1 − e^(−βt)) + V₀ e^(−βt)`],[`Clear space inside a bend`,`m = R − (R − d) cos(α/2)<br>α/2 = S/[2 (R − d)]`],[`Extra width: add both parts`,`mechanical: W_m = n L²/(2R)<br>psychological: W_ps = V/(9.5 √R), with V in km/h<br>W_e = W_m + W_ps`],[`Dip, headlights`,`L = N S²/(1.5 + 0.035 S)<br>shorter than S: L = 2S − (1.5 + 0.035 S)/N`],[`Dip, for comfort`,`L = 2 √(N v³/C)`],[`Vertical curve`,`y = N x²/(2L)<br>highest or lowest point: x = n₁ L/N`],[`Clear space, sight longer than the bend`,`α/2 = L/[2 (R − d)]<br>add [(S − L)/2] sin(α/2)`],[`Distance to slow down to U`,`v t + (V² − U²)/[254 (f ± n/100)], V and U in km/h`]]);
 NAGAR.scene(13,2,{
 talk:[
 ["n",`At the sharp curve above the ghat, the railing is torn away. Below, in the trees, something metallic still glitters.`],

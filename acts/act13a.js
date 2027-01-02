@@ -101,7 +101,7 @@ practice:[
 {level:"basic",q:"Equilibrium on a curve: e + f =",o:["V/127R","V²/127R","V²/225R","127R/V²"],a:1,w:"V in km/h."},
 {level:"basic",q:"ISD is taken as:",o:["SSD","2 × SSD","OSD","SSD + OSD"],a:1,w:"Intermediate."},
 {level:"pre",q:"On a descending gradient, SSD is:",o:["Shorter","Longer","Unchanged","Zero"],a:1,w:"f − 0.01n."},
-{level:"pre",q:"Psychological widening on a curve is:",o:["nl²/2R","V/(9.5√R)","l²/R","V²/R"],a:1,w:"Drivers keep a clearance."},
+{level:"pre",q:"Psychological widening on a curve is:",o:["nl²/2R","V/(9.5√R)","l²/R","V²/R"],a:1,w:"Drivers keep more distance in a bend. V is in km/h. The first answer is the mechanical part. For the whole extra width, add both."},
 {level:"pre",q:"The length of a summit curve for SSD (L > S) with IRC heights:",o:["NS²/4.4","NS²/9.6","2√(Nv³/C)","NS/2"],a:0,w:"H 1.2 m, h 0.15 m."},
 {level:"main",ar:true,q:"Assertion (A): Transition curves are provided between straights and circular curves. Reason (R): They introduce centrifugal force and superelevation gradually.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Comfort and safety."}],
 remember:["Stop: SSD = v t + v²/[2 g (f ± 0.01 n)], t = 2.5 s.", "Overtake: v_b t + (v_b T + 2 s) + v T, s = 0.7 v_b + 6, T = √(4 s/a).", "Bend: e + f = V²/(127 R). Tilt for mixed traffic V²/(225 R), at most 7 or 10 %, f at most 0.15.", "Wider: n l²/(2 R) + V/(9.5 √R). Transition: v³/(C R), C = 80/(75 + V).", "Hilltop: N S²/4.4. Dip: N S²/(1.5 + 0.035 S)."],

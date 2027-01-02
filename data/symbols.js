@@ -6056,6 +6056,8 @@ h = height to climb, m
 L = length of the road, m
 
 ## 13.2
+W_m = mechanical widening, because the rear wheels cut the corner, m
+W_ps = psychological widening, because drivers keep more distance, m
 HSD = head-light sight distance: how far the driver must see at night
 OSD = overtaking sight distance
 ISD = intermediate sight distance
