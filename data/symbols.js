@@ -6136,6 +6136,11 @@ L = length of the vertical curve, m
 ## 13.2@SSD = v t @@ at 80 km/h = 22.2 @@ from class: 90 km/h = 25 m/s @@ 12.2 m of marks
 f = friction of the tyres along the road
 
+## 13.2@in m/s: SSD = v t @@ distance = V t/3.6
+f = friction of the tyres along the road
+n = slope of the road, %
+U = speed you slow down to, km/h
+
 ## 13.2@d₁ = v_B t @@ s = 0.7 v_B @@ a = 0.833
 s = gap between the two cars, m
 v_B = speed of the slow car B, m/s
