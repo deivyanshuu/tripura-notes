@@ -179,16 +179,31 @@ SSD = 55.6 m + 71.9 m = 127 m`],
 ["b",`SSD = v t + (V² − U²)/[254 (f ± n/100)], + uphill, U = speed you want to come down to
 V and U in km/h, so 2 × 127 = 254 takes the place of 2g`],
 ["v",`On a road with only one lane for both directions, two cars must stop in front of each other. So there you need it twice.`],
-["b",`from class: 90 km/h = 25 m/s, down to 30 km/h in a village, 3 % downhill, f = 0.35
-until you brake: 25 m/s × 2.5 s = 62.5 m
-while you brake: (90² − 30²)/(254 × (0.35 − 0.03)) = 7200/(254 × 0.32) = 88.6 m
-SSD = 62.5 m + 88.6 m = 151 m`],
-["b",`a driver reads the sign from 32 m, so it must stand 151 m − 32 m = 119 m before the village`],
-["v",`Somebody with 6/9 vision reads it only from 32 × 6/9 = 21 m. For them it must stand at 130 m.`],
 ["v",`After an accident you can turn it round. Skid marks tell you the friction or the speed: f = v²/(2 g s).`],
 ["b",`40 km/h = 11.1 m/s, 12.2 m of marks: f = v²/(2 g × length) = (11.1 m/s)²/(2 × 9.81 m/s² × 12.2 m) = 0.516
 the road could give 0.70, so the brakes work at 74 %`],
 ["t",`<table><caption>Four sight distances</caption><thead><tr><th>Name</th><th>How long</th><th>For</th></tr></thead><tbody><tr><td>Stopping (SSD)</td><td>reaction + braking</td><td>everywhere</td></tr><tr><td>Head-light</td><td>the same as SSD</td><td>dips at night</td></tr><tr><td>Intermediate</td><td>2 × SSD</td><td>where overtaking sight is too dear</td></tr><tr><td>Overtaking (OSD)</td><td>the next sum</td><td>stretches of at least 3 × OSD, better 5</td></tr></tbody></table>`],
+["h",`How far before a village must the speed sign stand?`],
+["d",`Say cars come with 90 km/h, and in the village only 30 km/h is allowed. Where do I put the sign?`],
+["v",`First find how much road the driver needs from the moment they read the sign. They react for 2.5 s, and then they brake from 90 km/h down to 30 km/h. The road goes 3 % downhill, and f = 0.35:`],
+["b",`from class: 90 km/h = 25 m/s
+until you brake: 25 m/s × 2.5 s = 62.5 m
+while you brake: (90² − 30²)/(254 × (0.35 − 0.03)) = 7200/(254 × 0.32) = 88.6 m
+needed in all = 62.5 m + 88.6 m = 151 m`],
+["d",`So the sign stands 151 m before the village?`],
+["v",`Not quite. The driver doesn't have to reach the sign to read it. They read it while they're still coming towards it. How far away that works depends on the size of the letters and on the eyes. In this exercise it's given: a driver with normal sight can read the sign from 32 m. It isn't calculated from the speed or the 2.5 s.`],
+["g",FIG.sign132,`Placing a speed sign. The driver starts to react where the sign can be read, 32 m before reaching it.`],
+["v",`So the reacting starts 32 m before the sign. Those 32 m are already part of the 151 m, as [[sign132]] shows, and you subtract them:`],
+["b",`sign before the village = 151 m − 32 m = 119 m`],
+["d",`Why not at 88.6 m, where the braking begins? The driver has reacted by then.`],
+["v",`Because nobody can start to react before they can read the sign. Put it at 88.6 m and see what's left:`],
+["b",`read at 88.6 m + 32 m = 120.6 m before the village
+after reacting: 120.6 m − 62.5 m = 58.1 m are left
+needed for braking: 88.6 m`],
+["v",`That's 30.5 m too short, and the car would still do about 58 km/h at the first house. With the sign at 119 m, the driver passes it while still reacting and brakes 30.5 m behind it, exactly 88.6 m before the village.`],
+["v",`Now a driver with weaker eyes. 6/9 vision means that they read from 6 m what normal eyes read from 9 m. So they can read this sign only from a shorter distance, and it must stand further out:`],
+["b",`reading distance = 32 m × 6/9 = 21.3 m
+sign before the village = 151 m − 21.3 m = 130 m`],
 ["h",`And how far must one see to overtake?`],
 ["g",FIG.osd132,`A overtakes B while C comes towards them.`],
 ["v",`Follow A in [[osd132]]. First A follows B for 2 seconds and thinks. Then A speeds up, passes and comes back, in the time T. Meanwhile C comes nearer.`],
