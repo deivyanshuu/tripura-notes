@@ -204,7 +204,7 @@ practice:[
 {level:"pre",q:"For a Poisson distribution, mean and variance are:",o:["Equal","Mean > variance","Mean < variance","Unrelated"],a:0,w:"Both λ."},
 {level:"main",ar:true,q:"Assertion (A): Gauss–Seidel iteration converges for the system 4x + y = 9, x + 3y = 7. Reason (R): The coefficient matrix is diagonally dominant.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"Sufficient condition."}],
 remember:["Sum of λ = sum of the diagonal, product = determinant.", "Flat, then look at f″, and check the ends.", "Laplace: e^(at) → 1/(s − a), y′ → sF − y(0).", "Green flat, Stokes curved, Gauss closed skin.", "Poisson: mean = variance = λ.", "Newton: x − f/f′. Simpson: even number of strips, 1 4 2 4 1."],
-formulas:[["Newton–Raphson","x_{n+1} = x_n − f(x_n)/f′(x_n)"],["Simpson 1/3","(h/3)[y_0 + 4Σ odd + 2Σ even + y_n]"],["RK4","y + (h/6)(k_1 + 2 k_2 + 2 k_3 + k_4)"],["Binomial","nCr p^r q^(n−r)"]],
+formulas:[],
 sources:["PW; Engineering Mathematics (class notes, DPP)","Numbers in qa/act15_checks.py"]
 });
 
@@ -253,7 +253,7 @@ practice:[
 {level:"pre",q:"Facing north, turn right, then right again, then left: now facing:",o:["North","South","East","West"],a:2,w:"N → E → S → E."},
 {level:"main",ar:true,q:"Assertion (A): The average speed for a round trip at 30 and 60 km/h is 40 km/h. Reason (R): Average speed over equal distances is the harmonic mean of the speeds.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"(2 × 30 km/h × 60 km/h)/(30 km/h + 60 km/h) = 40 km/h."}],
 remember:["20 % of what?", "Add the work of one day, never the days.", "Same way at two speeds: 2 v₁ v₂/(v₁ + v₂).", "Train: pole own length, platform both.", "Order matters: n!. Only choosing: divide.", "First everything that's easy, two minutes at most."],
-formulas:[["Successive change","a + b + ab/100"],["Average speed","2xy/(x + y)"],["Combinations","nCr = n!/[r!(n − r)!]"]],
+formulas:[],
 relief:"The hall is empty again. On the last desk lies the sheet with the trial exam, and beside the wrong answers stands, in small writing, what was read over.",
 sources:["PW; General Aptitude, Verbal Aptitude (class notes, DPP)","Numbers in qa/act15_checks.py"]
 });
@@ -300,7 +300,7 @@ practice:[
 {level:"pre",q:"By how much must a dealer raise the label above the cost, so that he still gains 20 % after 25 % discount?",o:["45 %","50 %","60 %","75 %"],a:2,w:"Label × 0.75 = cost × 1.2, so label = 1.2/0.75 = 1.6 times the cost, 60 % more."},
 {level:"main",ar:true,q:"Assertion (A): When a 56-year-old teacher joins 20 children with an average age of 14, the average becomes 16. Reason (R): An average is the sum divided by the number.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"20 children × 14 years = 280 years. (280 + 56)/21 = 16 years."}],
 remember:["Only the days left over count: year 1, leap year 2, centuries 5, 3, 1, 0.", "Angle = 30H − 5.5M.", "Average: go back to the sum. Per cent: make it a factor.", "Label × (1 − discount) = cost × (1 + profit).", "Mix crosswise, the closer one gives more.", "Zeros of n!: count the fives.", "\"To be sure\" means the worst luck, plus one."],
-formulas:[["Two changes in a row","a + b + ab/100"],["Clock","30H − 5.5M"],["Mixture","cheap : dear = (dear − mean) : (mean − cheap)"],["Label and cost","label = cost × (1 + profit)/(1 − discount)"]],
+formulas:[],
 relief:"A tested metre and a set of stamped weights hang at the entrance of the market. Anybody may check. The clock is still wrong.",
 sources:["PW; General Aptitude (class notes, DPP 1 to 5)","All results recalculated in tools/build_cls.py"]
 });
@@ -347,7 +347,7 @@ practice:[
 {level:"pre",q:"Over 1000 m, A beats B by 100 m and B beats C by 50 m. By how much does A beat C?",o:["140 m","145 m","150 m","155 m"],a:1,w:"When A has run 1000 m, B has run 900 m and C 900 m × 0.95 = 855 m. 1000 m − 855 m = 145 m."},
 {level:"main",ar:true,q:"Assertion (A): In a pie chart of 24 000 people, a slice of 150° stands for 10 000 people. Reason (R): A slice's angle is to 360° as its number is to the whole.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"24 000 × 150/360 = 10 000."}],
 remember:["Give the wall as many stones as all days divide. A leak counts minus.", "km/h × 5/18 = m/s.", "Towards each other add, behind each other subtract.", "Still water = half of (down + up).", "Races: ask where the loser stands.", "Counting: fill the picky box first."],
-formulas:[["Together","ab/(a + b)"],["There and back","2xy/(x + y)"],["Meeting on a round track","L/(u ± v)"],["Parcel","(n − k + 1)! × k!"]],
+formulas:[],
 relief:"A timetable is nailed to the landing. The two boats now meet in the middle of the river and greet each other with their horns.",
 sources:["PW; General Aptitude (class notes, DPP 6 to 10)","All results recalculated in tools/build_cls.py"]
 });
@@ -393,7 +393,7 @@ practice:[
 {level:"pre",q:"Of 160 students 65 speak English, 75 Hindi, 30 neither. How many speak both?",o:["5","10","15","20"],a:1,w:"160 − 30 = 130 speak at least one. 65 + 75 − 130 = 10 speak both."},
 {level:"main",ar:true,q:"Assertion (A): A paper folded twice and cut through once away from the folds has four holes when it's opened. Reason (R): Each fold is a mirror and doubles what was cut.",o:["Both A and R are true, and R explains A","Both A and R are true, but R does not explain A","A is true, R is false","A is false, R is true"],a:0,w:"1 → 2 → 4."}],
 remember:["Always draw it.", "First ask who's speaking.", "Row: from the left + from the right − 1.", "Cube: 8, 12(n − 2), 6(n − 2)², (n − 2)³.", "Dice: go round from the number that's in both pictures.", "\"Only\" decides in circles.", "Unfold backwards, each fold is a mirror."],
-formulas:[["Row","all = left + right − 1"],["Two groups","A + B − both + neither"],["Three groups","A + B + C − (AB + BC + CA) + ABC + none"]],
+formulas:[],
 relief:"All sit. The two families have found out that they're a little related anyway, and the die has turned up under the cake.",
 sources:["PW; General Aptitude, analytical and spatial (class notes, DPP)","Pictures drawn anew by tools/figs_cls15.py, all answers worked out again"]
 });

@@ -32,7 +32,7 @@ const N=window.NAGAR={acts:{},sims:{},
  q(a,obj){(N.acts[a]||(N.acts[a]={qs:[]})).qs.push(obj)},
  sim(name,fn){N.sims[name]=fn},
  lessons:{},lesson(a,q,lines){N.lessons[a+"."+q]=lines},
- sheet(a,q,l){const c=N.acts[a]&&N.acts[a].qs[q-1];if(c)c.formulas=[...(c.formulas||[]),...l]}, /* the rest of the formula sheet, from text/sheet.txt */
+ sheet(a,q,l,plan){const c=N.acts[a]&&N.acts[a].qs[q-1];if(!c)return;const n=(c.formulas||[]).length;c.formulas=[...(c.formulas||[]),...l];c.plan=plan.map(x=>typeof x==="number"?x+n:x)} /* plan: a text is a group heading, a number a formula, [n] the n-th table of the lesson, [html] a table of its own */, /* the rest of the formula sheet, from text/sheet.txt */
  /* story text kept beside the lessons; it replaces the same parts of the chapter */
  scene(a,q,o){const c=N.acts[a]&&N.acts[a].qs[q-1];if(!c)return;const {why,mistakes,...r}=o;Object.assign(c,r);
   (why||[]).forEach((t,i)=>{if(t!=="-"&&c.practice[i])c.practice[i].w=t});(mistakes||[]).forEach((t,i)=>{if(t!=="-"&&c.solved[i])c.solved[i].mistakes=t})}};
@@ -294,12 +294,20 @@ function marksPage(){setNav("marks");view().innerHTML="";N.notes.list();scrollTo
 
 /* ---------- formula sheet ---------- */
 const CONST=[["g","9.81 m/s²"],["Unit weight of water γw","9.81 kN/m³ (often 10 kN/m³ in quick work)"],["Unit weight of RCC and PCC","25 and 24 kN/m³ (IS 875 Part 1)"],["Unit weight of brickwork and steel","19 to 20 and 78.5 kN/m³"],["1 kgf","9.81 N"],["1 tonne-force","9.81 kN"],["1 MPa","1 N/mm² = 1000 kN/m²"],["1 kN·m","10⁶ N·mm"],["1 bar","10⁵ Pa = 100 kPa"],["1 atm","101.325 kPa = 10.33 m of water = 760 mm Hg"],["1 hectare","10⁴ m² = 2.471 acres"],["1 cumec","1 m³/s = 86.4 ML/day"],["1 HP (metric)","735.5 W; 1 HP (British) = 746 W"],["1 radian","57.296°; 1° = 0.01745 rad"],["E of steel","2 × 10⁵ N/mm²"],["E of concrete","5000√fck in N/mm² (IS 456 cl. 6.2.3.1)"]];
+N.sheetTable=(k,x)=>typeof x[0]==="string"?x[0]:((N.lessons[k]||[]).filter(l=>l[0]==="t")[x[0]]||["",""])[1];
+function sheetPart(a,i,Q){if(!(Q.formulas||[]).length)return "";const k=a+"."+(i+1);let out="",rows="";
+ const end=()=>{if(rows)out+=`<div class="tbl"><table><tbody>${rows}</tbody></table></div>`;rows=""};
+ (Q.plan||Q.formulas.map((f,n)=>n)).forEach(x=>{if(typeof x==="number"){const f=Q.formulas[x];rows+=`<tr><td>${f[0]}</td><td class="f">${N.nice(k,f[1])}${f[2]?`<br><span class="un">${f[2]}</span>`:""}</td></tr>`}
+  else{end();out+=typeof x==="string"?`<h4>${x}</h4>`:`<div class="tbl ltab">${N.sheetTable(k,x)}</div>`}});end();
+ return `<h3 data-act="${a}"><a href="#act${a}-q${i+1}">Act ${k}: ${Q.t}</a></h3>${out}${N.sheetFold(k,Q)}`}
 function sheetPage(){setNav("sheet");
  const acts=Object.keys(N.acts).map(Number).sort((a,b)=>a-b);
  view().innerHTML=`<section style="border:0"><div class="shell row"><div class="margin"><h2>Formula sheet</h2><p class="small" style="margin-top:8px">Every formula links back to the question where it is explained. Print this page for the night before.</p></div><div class="main sheet">
-${acts.map(a=>N.acts[a].qs.map((Q,i)=>Q.formulas&&Q.formulas.length?`<h3><a href="#act${a}-q${i+1}">Act ${a}.${i+1}: ${Q.t}</a></h3><div class="tbl"><table><tbody>${Q.formulas.map(f=>`<tr><td>${f[0]}</td><td class="f">${N.nice(a+"."+(i+1),f[1])}</td></tr>`).join("")}</tbody></table></div>${N.sheetFold(a+"."+(i+1),Q)}`:"").join("")).join("")}
+<p class="sheetnav">${acts.filter(a=>N.acts[a].qs.some(Q=>(Q.formulas||[]).length)).map(a=>`<button type="button" data-act="${a}">Act ${a}</button>`).join("")}<button type="button" data-act="c">Constants</button></p>
+${acts.map(a=>N.acts[a].qs.map((Q,i)=>sheetPart(a,i,Q)).join("")).join("")}
 <h3 id="constants">Constants and conversions</h3><div class="tbl"><table><tbody>${CONST.map(c=>`<tr><td>${c[0]}</td><td class="f">${c[1]}</td></tr>`).join("")}</tbody></table></div>
-</div></div></section>`;scrollTo(0,0);}
+</div></div></section>`;
+ view().querySelectorAll(".sheetnav button").forEach(b=>b.onclick=()=>{const e=b.dataset.act==="c"?document.getElementById("constants"):view().querySelector(`h3[data-act="${b.dataset.act}"]`);if(e)e.scrollIntoView()});scrollTo(0,0);}
 
 /* ---------- router ---------- */
 function route(){const h=location.hash.slice(1),m=/^act(\d+)(?:-q(\d+))?$/.exec(h),c=/^class(?:(\d+)-q(\d+))?$/.exec(h);

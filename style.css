@@ -544,3 +544,13 @@ footer{padding-bottom:calc(var(--s7) + 56px)}
 .fnum{font-weight:600;color:var(--ink2)}.fref{white-space:nowrap}
 #figback{position:fixed;left:16px;bottom:16px;z-index:40}
 @media print{#figback{display:none}}
+
+/* formula sheet: groups, units and the row of acts */
+.sheet h4{margin:var(--s4) 0 0;font:600 15px/1.35 var(--sans);color:var(--ink2)}
+.sheet h4+.tbl{margin-top:var(--s2)}
+.sheet .un{display:block;margin-top:4px;font:400 13px/1.45 var(--sans);color:var(--ink3)}
+.sheet h3{scroll-margin-top:72px}
+.sheetnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 var(--s4)}
+.sheetnav button{font:500 13px/1 var(--sans);padding:9px 11px;border:1px solid var(--rule2);background:none;color:var(--ink);border-radius:3px;cursor:pointer}
+.sheetnav button:hover{border-color:var(--ink3)}
+@media print{.sheetnav{display:none}}

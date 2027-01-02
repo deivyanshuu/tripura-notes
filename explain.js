@@ -105,6 +105,11 @@ const fold=h=>h.length?`<details class="symlist"><summary>What the letters mean<
 const listOf=(k,texts,nums)=>{const skipFirst=k.endsWith("$")?1:0;const m=new Map(),miss=new Map(),whole=texts.join("\n");texts.slice(skipFirst).forEach(x=>{const f=find(k,x,whole);f.hits.forEach(h=>m.set(h[2]===TINY?"d…":canon(h[2].k),h[2]));f.miss.forEach(r=>miss.has(r)||miss.set(r,x))});if(nums)numbers(k,whole).forEach(n=>m.set("#"+n.k,n));return{hits:[...m.values()],miss:[...miss]}};
 const sheetText=q=>[...(q.formulas||[]).map(f=>boxText(f[1])),...(q.remember||[]).map(boxText).filter(t=>FORMULA.test(t))];
 const exText=s=>[s.t,s.given,s.req,s.assume,s.eq,...s.rows.flat(),s.answer].filter(Boolean).map(boxText);
+/* formulas in the cells of the sheet's tables */
+const CELL=/[=∝≤≥≈√²³]|[\p{L}₀-₉)] ?\/ ?[(\p{L}]/u;
+const tabText=(k,q)=>(q.plan||[]).filter(x=>Array.isArray(x)).flatMap(x=>{const d=document.createElement("div");d.innerHTML=N.sheetTable(k,x);return[...d.querySelectorAll("td")].map(e=>boxText(e.innerHTML)).map(t=>t.replace(/(?:k?N|kg|veh)\/m?m[²³]|on each m²|\(von [^)]*\)/gu,"")).filter(t=>CELL.test(t))});
+N.tabMiss=()=>every((k,q,o)=>{const l=listOf(k+"%",tabText(k,q));if(l.miss.length)o.push([k,l.miss])});
+N.rowHits=(k,t)=>find(k+"%",boxText(t),boxText(t)).hits.map(h=>[h[2].k,h[2].m]);
 N.sheetFold=(k,q)=>fold(listOf(k+"%",sheetText(q),1).hits);
 N.exFold=(k,s)=>fold(listOf(k+"$",exText(s)).hits);
 const every=f=>{const out=[];for(const a in N.acts)N.acts[a].qs.forEach((q,i)=>f(a+"."+(i+1),q,out));return out};

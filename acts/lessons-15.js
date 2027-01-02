@@ -64,7 +64,7 @@ against 2 lakh saved`],
 ["v",`And the salary?`],
 ["d",`It's small. But all of it is mine.`]
 ]);
-NAGAR.sheet(15,1,[[`Expected damage`,`chance in a year × years × cost`]]);
+NAGAR.sheet(15,1,[[`Expected damage`,`chance in a year × years × cost`]],[`Damage`,0]);
 NAGAR.scene(15,1,{
 talk:[
 ["n",`Evening in the site office. On the table lies an envelope without a name. Under it is a sheet from the laboratory: the steel has failed the test.`],
@@ -141,7 +141,7 @@ availability`],
 ["d",`Then there's nothing left for me to do.`],
 ["v",`The program says, "There's a crack." Whether the bridge has to be closed is something that you say. And your name is under it.`]
 ]);
-NAGAR.sheet(15,2,[[`Cables in a mesh`,`n (n − 1)/2`],[`Addresses`,`2ⁿ with n bits`],[`Loading time`,`(megabytes × 8)/(megabits per second)`]]);
+NAGAR.sheet(15,2,[[`Cables in a mesh`,`n (n − 1)/2`],[`Addresses`,`2ⁿ with n bits`],[`Loading time`,`(megabytes × 8)/(megabits per second)`]],[`Numbers`,0,1,2,[3],[5],`Layers`,[2],[4]]);
 NAGAR.scene(15,2,{
 talk:[
 ["n",`The office for building permits. Files are piled up to the ceiling. On the wall hangs a new poster: "Apply on your phone."`],
@@ -507,7 +507,7 @@ backward: y₁ = y₀ + h f(x₁, y₁)`],
 ["d",`That's how you taught me everything else.`],
 ["v",`It isn't anything else. It was under everything the whole time.`]
 ]);
-NAGAR.sheet(15,4,[[`Eigenvalues`,`det(A − λI) = 0<br>sum = sum of the diagonal<br>product = det A`],[`Two by two`,`λ² − (sum of the diagonal) λ + det A = 0`],[`Inverse`,`A⁻¹ = (adj A)/(det A)`],[`Determinants`,`det(AB) = det A × det B<br>det(kA) = kⁿ det A<br>det A⁻¹ = 1/det A<br>det(adj A) = (det A)ⁿ⁻¹`],[`Order turns round`,`(AB)ᵀ = Bᵀ Aᵀ<br>(AB)⁻¹ = B⁻¹ A⁻¹`],[`Nullity`,`number of columns − rank`],[`Turn by θ`,`rows (cos θ, −sin θ), (sin θ, cos θ)`],[`Limits`,`sin x/x → 1<br>(1 − cos x)/x² → 1/2<br>(1 + 1/x)ˣ → e`],[`Limit of f^g, f → 1`,`e^[(f − 1) g]`],[`Taylor`,`f(x) = f(a) + (x − a) f′(a) + (x − a)² f″(a)/2! + ...`],[`Series`,`eˣ = 1 + x + x²/2! + ...<br>sin x = x − x³/3! + ...<br>cos x = 1 − x²/2! + ...<br>ln(1 + x) = x − x²/2 + x³/3 − ...`],[`Two variables`,`r t − s² above 0: top or bottom<br>below 0: saddle`],[`By parts`,`∫ u v′ dx = u v − ∫ u′ v dx`],[`Known integrals`,`∫ e^(−x²) dx from 0 to ∞ = √π/2<br>∫ sin x/x dx from 0 to ∞ = π/2`],[`Gamma`,`Γ(n + 1) = n Γ(n)<br>Γ(1/2) = √π`],[`Beta`,`∫ xᵐ⁻¹ (1 − x)ⁿ⁻¹ dx from 0 to 1 = Γ(m) Γ(n)/Γ(m + n)`],[`Between y² = 4ax and x² = 4by`,`area = 16ab/3`],[`Length and turned volume`,`∫ √(1 + y′²) dx<br>π ∫ y² dx`],[`Laplace`,`f′: s F − f(0)<br>f″: s² F − s f(0) − f′(0)<br>f(at): F(s/a)/a<br>∫ f: F/s`],[`Fourier`,`f(x) = a₀/2 + Σ(aₙ cos nx + bₙ sin nx)<br>aₙ = (1/π) ∫ f cos nx dx<br>bₙ = (1/π) ∫ f sin nx dx`],[`Kinds of equations`,`B² − 4AC: below 0 elliptic, 0 parabolic, above 0 hyperbolic`],[`Gauss`,`flow out through a closed skin = ∭ divergence dV`],[`Stokes`,`sum around the edge = ∬ (curl)·dS`],[`Green`,`∮ (P dx + Q dy) = ∬ (Q_x − P_y) dx dy`],[`Euler`,`e^(iθ) = cos θ + i sin θ`],[`Residues`,`∮ f dz = 2πi × Σ residues<br>simple point: (z − a) f(z) at z = a`],[`Poisson`,`P(r) = e^(−λ) λʳ/r!`],[`Chances`,`P(A or B) = P(A) + P(B) − P(A and B)<br>at least one = 1 − none`],[`If B is known`,`P(A and B)/P(B)`],[`Mean and spread`,`mean = Σx/n<br>variance = mean of x² − (mean of x)²<br>σ = √variance`],[`Mode, roughly`,`3 × median − 2 × mean`],[`Best line y = a + b x`,`Σy = n a + b Σx<br>Σxy = a Σx + b Σx²`],[`Correlation`,`r = (mean of xy − mean x × mean y)/(σ_x σ_y)`],[`Halving`,`(b − a)/2ⁿ below the error`],[`False position`,`x = a − f(a) (b − a)/[f(b) − f(a)]`],[`Trapezoidal rule`,`(h/2)[y₀ + yₙ + 2 (all others)]`],[`Simpson 3/8`,`(3h/8)[y₀ + yₙ + 3 (the others) + 2 (each third one)]`],[`Largest errors`,`trapezoidal: (b − a) h² M/12<br>Simpson: (b − a) h⁴ M/180`],[`Euler, one step`,`y₁ = y₀ + h f(x₀, y₀)`],[`Euler, twice`,`y₁ = y₀ + (k₁ + k₂)/2`],[`Newton forward`,`y = y₀ + u Δy₀ + u (u − 1) Δ²y₀/2! + ...<br>u = (x − x₀)/h`]]);
+NAGAR.sheet(15,4,[[`Eigenvalues`,`det(A − λI) = 0<br>sum = sum of the diagonal<br>product = det A`],[`Two by two`,`λ² − (sum of the diagonal) λ + det A = 0`],[`Inverse`,`A⁻¹ = (adj A)/(det A)`],[`Determinants`,`det(AB) = det A × det B<br>det(kA) = kⁿ det A<br>det A⁻¹ = 1/det A<br>det(adj A) = (det A)ⁿ⁻¹`],[`Order turns round`,`(AB)ᵀ = Bᵀ Aᵀ<br>(AB)⁻¹ = B⁻¹ A⁻¹`],[`Nullity`,`number of columns − rank`],[`Turn by θ`,`rows (cos θ, −sin θ), (sin θ, cos θ)`],[`Limits`,`sin x/x → 1<br>(1 − cos x)/x² → 1/2<br>(1 + 1/x)ˣ → e`],[`Limit of f^g, f → 1`,`e^[(f − 1) g]`],[`Taylor`,`f(x) = f(a) + (x − a) f′(a) + (x − a)² f″(a)/2! + ...`],[`Series`,`eˣ = 1 + x + x²/2! + ...<br>sin x = x − x³/3! + ...<br>cos x = 1 − x²/2! + ...<br>ln(1 + x) = x − x²/2 + x³/3 − ...`],[`Two variables`,`r t − s² above 0: top or bottom<br>below 0: saddle`],[`By parts`,`∫ u v′ dx = u v − ∫ u′ v dx`],[`Known integrals`,`∫ e^(−x²) dx from 0 to ∞ = √π/2<br>∫ sin x/x dx from 0 to ∞ = π/2`],[`Gamma`,`Γ(n + 1) = n Γ(n)<br>Γ(1/2) = √π`],[`Beta`,`∫ xᵐ⁻¹ (1 − x)ⁿ⁻¹ dx from 0 to 1 = Γ(m) Γ(n)/Γ(m + n)`],[`Between y² = 4ax and x² = 4by`,`area = 16ab/3`],[`Length and turned volume`,`∫ √(1 + y′²) dx<br>π ∫ y² dx`],[`Kinds of equations`,`B² − 4AC: below 0 elliptic, 0 parabolic, above 0 hyperbolic`],[`Laplace`,`f′: s F − f(0)<br>f″: s² F − s f(0) − f′(0)<br>f(at): F(s/a)/a<br>∫ f: F/s`],[`Fourier`,`f(x) = a₀/2 + Σ(aₙ cos nx + bₙ sin nx)<br>aₙ = (1/π) ∫ f cos nx dx<br>bₙ = (1/π) ∫ f sin nx dx`],[`Gauss`,`flow out through a closed skin = ∭ divergence dV`],[`Stokes`,`sum around the edge = ∬ (curl)·dS`],[`Green`,`∮ (P dx + Q dy) = ∬ (Q_x − P_y) dx dy`],[`Euler`,`e^(iθ) = cos θ + i sin θ`],[`Residues`,`∮ f dz = 2πi × Σ residues<br>simple point: (z − a) f(z) at z = a`],[`Chances`,`P(A or B) = P(A) + P(B) − P(A and B)<br>at least one = 1 − none`],[`If B is known`,`P(A and B)/P(B)`],[`Binomial`,`nCr p^r q^(n−r)`],[`Poisson`,`P(r) = e^(−λ) λʳ/r!`],[`Mean and spread`,`mean = Σx/n<br>variance = mean of x² − (mean of x)²<br>σ = √variance`],[`Mode, roughly`,`3 × median − 2 × mean`],[`Best line y = a + b x`,`Σy = n a + b Σx<br>Σxy = a Σx + b Σx²`],[`Correlation`,`r = (mean of xy − mean x × mean y)/(σ_x σ_y)`],[`Newton–Raphson`,`x_{n+1} = x_n − f(x_n)/f′(x_n)`],[`Halving`,`(b − a)/2ⁿ below the error`],[`False position`,`x = a − f(a) (b − a)/[f(b) − f(a)]`],[`Trapezoidal rule`,`(h/2)[y₀ + yₙ + 2 (all others)]`],[`Simpson 1/3`,`(h/3)[y_0 + 4Σ odd + 2Σ even + y_n]`],[`Simpson 3/8`,`(3h/8)[y₀ + yₙ + 3 (the others) + 2 (each third one)]`],[`Largest errors`,`trapezoidal: (b − a) h² M/12<br>Simpson: (b − a) h⁴ M/180`],[`Euler, one step`,`y₁ = y₀ + h f(x₀, y₀)`],[`Euler, twice`,`y₁ = y₀ + (k₁ + k₂)/2`],[`RK4`,`y + (h/6)(k_1 + 2 k_2 + 2 k_3 + k_4)`],[`Newton forward`,`y = y₀ + u Δy₀ + u (u − 1) Δ²y₀/2! + ...<br>u = (x − x₀)/h`]],[`Matrices`,0,1,2,3,4,5,6,[1],[2],[3],`Limits and series`,7,8,9,10,`Slopes`,[5],11,[6],`Integrals`,[7],12,13,14,15,16,17,`Differential equations`,[8],[9],[10],18,[12],`Laplace and Fourier`,19,[11],20,`Fields`,[13],21,22,23,`Complex numbers`,24,25,[14],`Chance`,26,27,28,29,[15],[16],`Numbers from data`,30,31,32,33,`By computer`,34,35,36,[17],37,38,39,40,41,42,43,44]);
 NAGAR.scene(15,4,{
 talk:[
 ["n",`The steps of the ghat, early. Deivyanshuu has written a slate full and wipes it with a sleeve.`],
@@ -572,7 +572,7 @@ time = distance/speed
 ["d",`That's what the cook of the relief colony always says.`],
 ["v",`Who do you think taught her?`]
 ]);
-NAGAR.sheet(15,5,[[`km/h into m/s`,`divide by 3.6`],[`Train and platform`,`time = (length of the train + platform)/speed`],[`People in a row`,`n!`]]);
+NAGAR.sheet(15,5,[[`Successive change`,`a + b + ab/100`],[`km/h into m/s`,`divide by 3.6`],[`Average speed`,`2xy/(x + y)`,`x and y in the same unit`],[`Train and platform`,`time = (length of the train + platform)/speed`],[`Combinations`,`nCr = n!/[r!(n − r)!]`],[`People in a row`,`n!`]],[`Per cent, speed and counting`,0,1,2,3,4,5]);
 NAGAR.scene(15,5,{
 talk:[
 ["n",`The school hall, set up for the examination. Forty desks stand in rows. Deivyanshuu sits at one of them and looks at a watch.`],
@@ -760,7 +760,7 @@ a number that leaves 3 when divided by 7, 16 and 28: their smallest common multi
 ["v",`"To be sure" always means, count the worst luck.`],
 ["n",`The dealer has been listening the whole time. He takes the calendar off the wall, looks at it, and hangs it up again. It will be right once more, he says. One only has to wait long enough.`]
 ]);
-NAGAR.sheet(15,6,[[`Odd days`,`365 days: 1<br>leap year: 2<br>100 years: 5<br>400 years: 0`],[`Hands of a clock`,`they meet 11 times in 12 hours, 22 right angles`],[`Average, one more joins`,`new one = new average + (old number) × (change of the average)`],[`Dearer by r %`,`buy r/(100 + r) × 100 % less`],[`Zeros at the end of n!`,`n/5 + n/25 + n/125 + ..., whole numbers only`]]);
+NAGAR.sheet(15,6,[[`Odd days`,`365 days: 1<br>leap year: 2<br>100 years: 5<br>400 years: 0`],[`Clock`,`30H − 5.5M`,`H in hours, M in minutes, answer in degrees`],[`Hands of a clock`,`they meet 11 times in 12 hours, 22 right angles`],[`Two changes in a row`,`a + b + ab/100`],[`Dearer by r %`,`buy r/(100 + r) × 100 % less`],[`Label and cost`,`label = cost × (1 + profit)/(1 − discount)`],[`Average, one more joins`,`new one = new average + (old number) × (change of the average)`],[`Mixture`,`cheap : dear = (dear − mean) : (mean − cheap)`],[`Zeros at the end of n!`,`n/5 + n/25 + n/125 + ..., whole numbers only`]],[`Calendar and clock`,0,[0],1,2,`Per cent and money`,3,4,5,[1],`Averages and mixtures`,6,7,`Numbers`,8,[2]]);
 NAGAR.scene(15,6,{
 talk:[
 ["n",`Market day. The old clock over the grain stall is wrong again, and the dealer's calendar still shows last year.`],
@@ -911,7 +911,7 @@ income Rs 600: cost = (Rs 600)/1.6 = Rs 375`],
 ["v",`The one with more profit had less cost. That's sense, isn't it? Ask yourself that each time before you put down the pen.`],
 ["n",`The ferry comes in. Deivyanshuu has written on the back of the ticket: road = something that suits me.`]
 ]);
-NAGAR.sheet(15,7,[[`km/h into m/s`,`× 5/18`],[`Work`,`people × days × hours stays the same`],[`Boat and river`,`still water = (down + up)/2<br>river = (down − up)/2`],[`Line that touches the inner circle`,`R² = (half the line)² + r²`],[`Pie chart`,`share = angle/360°`]]);
+NAGAR.sheet(15,7,[[`Work`,`people × days × hours stays the same`],[`Together`,`ab/(a + b)`],[`km/h into m/s`,`× 5/18`],[`There and back`,`2xy/(x + y)`,`x and y in the same unit`],[`Meeting on a round track`,`L/(u ± v)`,`L in m, speeds in m/s: time in s`],[`Boat and river`,`still water = (down + up)/2<br>river = (down − up)/2`],[`Parcel`,`(n − k + 1)! × k!`],[`Line that touches the inner circle`,`R² = (half the line)² + r²`],[`Pie chart`,`share = angle/360°`]],[`Work, speed and boats`,0,1,2,3,4,5,`Counting`,6,`Figures`,7,8,[0],[1]]);
 NAGAR.scene(15,7,{
 talk:[
 ["n",`The ferry landing. Two boats, one going up and one down, a crew unloading bricks, and a tank that's just being filled.`],
@@ -1025,7 +1025,7 @@ three groups: all = A + B + C − (AB + BC + CA) + ABC + none`],
 ["v",`And when a corner is missing in a pattern, look at the other three quarters. Mostly each is the mirror image of the next, or turned by 90°.`],
 ["n",`By evening all are seated. The aunt has discovered that she's related to the bridegroom twice.`]
 ]);
-NAGAR.sheet(15,8,[[`Painted cube, n pieces along an edge`,`three sides: 8<br>two: 12(n − 2)<br>one: 6(n − 2)²<br>none: (n − 2)³`],[`Letters from behind`,`27 − number`],[`Straight back`,`√(west² + south²)`]]);
+NAGAR.sheet(15,8,[[`Row`,`all = left + right − 1`],[`Letters from behind`,`27 − number`],[`Two groups`,`A + B − both + neither`],[`Three groups`,`A + B + C − (AB + BC + CA) + ABC + none`],[`Painted cube, n pieces along an edge`,`three sides: 8<br>two: 12(n − 2)<br>one: 6(n − 2)²<br>none: (n − 2)³`],[`Straight back`,`√(west² + south²)`]],[`Rows and groups`,0,1,2,3,`Cubes and ways`,4,5]);
 NAGAR.scene(15,8,{
 talk:[
 ["n",`A wedding in the street behind the school. Sixty guests are to sit in rows, and nobody knows who belongs to whom.`],

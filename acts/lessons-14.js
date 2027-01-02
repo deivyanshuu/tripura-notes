@@ -52,7 +52,7 @@ saved: 3.2 h − 0.8 h = 2.4 hours of work every day`],
 ["d",`Everybody moves sand for a day. After that they'll work twice as fast.`],
 ["v",`It won't look like progress. Somebody will complain that you're wasting a day. Show that person the last three.`]
 ]);
-NAGAR.sheet(14,1,[[`Way of a barrow`,`way = 2 n x<br>t = 2 n x/v`]]);
+NAGAR.sheet(14,1,[[`Way of a barrow`,`way = 2 n x<br>t = 2 n x/v`,`n = number of trips, v in m per minute, x in m: t in minutes`]],[`Work on the site`,0,`Organisation`,[2]]);
 NAGAR.scene(14,1,{
 talk:[
 ["n",`The site of the new community hall. Cement bags lie in the rain at the gate. A heap of sand blocks the only way in.`],
@@ -149,7 +149,7 @@ the table of the bell curve gives 95 % for that`],
 ["s",`lateweeks`,`First part: delays. Second part: the chance, with three hundred halls.`],
 ["d",`So the plan isn't a picture that hangs on the wall. It's something to work with.`]
 ]);
-NAGAR.sheet(14,2,[[`PERT time`,`t_e = (t_o + 4 t_m + t_p)/6`],[`Variance`,`σ = (t_p − t_o)/6<br>σ² = [(t_p − t_o)/6]²`],[`Probability`,`Z = (T_s − T_e)/σ`],[`Total float`,`TF = LS − ES`],[`Free float`,`E_j − E_i − t`],[`Independent float`,`E_j − L_i − t, at least 0`],[`Interfering float`,`total float − free float`],[`Whole path`,`T_e = Σt_e<br>σ = √(Σσ²)`],[`Earliest times`,`ES = largest EF before it<br>EF = ES + t`],[`Latest times`,`LF = smallest LS after it<br>LS = LF − t`],[`Free float from ES and EF`,`FF = smallest ES after it − EF`],[`Total float from the events`,`L_j − E_i − t`]]);
+NAGAR.sheet(14,2,[[`Earliest times`,`ES = largest EF before it<br>EF = ES + t`],[`Latest times`,`LF = smallest LS after it<br>LS = LF − t`],[`Total float`,`TF = LS − ES`],[`Total float from the events`,`L_j − E_i − t`],[`Free float`,`E_j − E_i − t`],[`Free float from ES and EF`,`FF = smallest ES after it − EF`],[`Independent float`,`E_j − L_i − t, at least 0`],[`Interfering float`,`total float − free float`],[`PERT time`,`t_e = (t_o + 4 t_m + t_p)/6`],[`Variance`,`σ = (t_p − t_o)/6<br>σ² = [(t_p − t_o)/6]²`],[`Whole path`,`T_e = Σt_e<br>σ = √(Σσ²)`],[`Probability`,`Z = (T_s − T_e)/σ`]],[`Days of the network`,0,1,2,3,4,5,6,7,`PERT`,8,9,10,11,[1]]);
 NAGAR.scene(14,2,{
 talk:[
 ["n",`The walls of the hall stand without a roof. A painter's ladder leans against the bare bricks.`],
@@ -211,7 +211,7 @@ Rs 34 000 − 2 × Rs 1000 + 2 × Rs 2000 = Rs 36 000. So stop at 14 days`],
 ["h",`And if it rains earlier?`],
 ["v",`Then there's the money for what you can't know. Put aside about 10 % from the beginning, and some weeks. If someone shows you a plan without any reserve, they're showing you a wish.`]
 ]);
-NAGAR.sheet(14,3,[[`Cost slope`,`(C_c − C_n)/(T_n − T_c)`],[`Saved by hurrying`,`G = Δt (I − s), I the cost of a day, s the cost slope`],[`Whole cost`,`cost of the work + days × cost of a day`],[`New cost of the work`,`C_c = C_n + s (T_n − T_c)`]]);
+NAGAR.sheet(14,3,[[`Cost slope`,`(C_c − C_n)/(T_n − T_c)`],[`New cost of the work`,`C_c = C_n + s (T_n − T_c)`],[`Whole cost`,`cost of the work + days × cost of a day`],[`Saved by hurrying`,`G = Δt (I − s), I the cost of a day, s the cost slope`]],[`Shorter time, more cost`,0,1,2,3]);
 NAGAR.scene(14,3,{
 talk:[
 ["n",`Clouds are building up over the hills. Beside the hall, a string marks where its side wing will stand.`],
@@ -298,7 +298,7 @@ each year: Rs 5000 + 0.15 × Rs 22 500 = Rs 8375`],
 ["v",`Then hire it. And pay by the cubic metre and not by the hour.`],
 ["d",`Then they'd bring the lorries themselves!`]
 ]);
-NAGAR.sheet(14,4,[[`Output`,`q × 3600/t × E`],[`Lorries for one excavator`,`(whole round)/(loading time)`],[`Pull needed`,`weight × (rolling resistance + 10 × slope in %)`],[`Thin or hot air`,`H = H₀ (760/p₀) √[(273 + t₀)/288.5]`],[`Money tied up on average`,`[P (n + 1) + S (n − 1)]/(2n)`],[`Buy or hire`,`hours = (fixed cost)/(hire for an hour − running cost for an hour)`]]);
+NAGAR.sheet(14,4,[[`Output`,`q × 3600/t × E`,`q in m³, t in s: m³ per hour`],[`Lorries for one excavator`,`(whole round)/(loading time)`],[`Pull needed`,`weight × (rolling resistance + 10 × slope in %)`,`weight in tonnes, rolling resistance in kg for each tonne: pull in kg`],[`Thin or hot air`,`H = H₀ (760/p₀) √[(273 + t₀)/288.5]`,`p₀ in mm of mercury, t₀ in °C`],[`Money tied up on average`,`[P (n + 1) + S (n − 1)]/(2n)`],[`Buy or hire`,`hours = (fixed cost)/(hire for an hour − running cost for an hour)`]],[`Output`,0,1,`Pull and air`,2,3,`Money`,4,5,`Which machine`,[0],[1],[2]]);
 NAGAR.scene(14,4,{
 talk:[
 ["n",`Two yellow excavators stand on the link road, their arms in the air, their engines running. Far away, a single lorry crawls towards the dump.`],
@@ -358,7 +358,7 @@ cement is 1 part of 7: (2.24 m³)/7 = 0.32 m³
 ["v",`One person from the contractor and one from the town, together, on the spot. Both sign on the same day. And everything that will be covered is measured before it's covered.`],
 ["d",`And photographs. With the tape in the picture.`]
 ]);
-NAGAR.sheet(14,5,[[`Steel weight`,`w = d²/162, kg for each metre, d in mm`],[`Bricks`,`500 for each m³`],[`Length of a bar with two hooks`,`length + 2 × 9 d`],[`Rough cost of a building`,`area × price of 1 m²`]]);
+NAGAR.sheet(14,5,[[`Steel weight`,`w = d²/162, kg for each metre, d in mm`,`d in mm, w in kg for each metre`],[`Length of a bar with two hooks`,`length + 2 × 9 d`],[`Bricks`,`500 for each m³`],[`Rough cost of a building`,`area × price of 1 m²`]],[`Amounts`,0,1,2,`Cost`,3,[0]]);
 NAGAR.scene(14,5,{
 talk:[
 ["n",`The municipal office. A thick, dusty book lies on the table. Deivyanshuu has a tape measure in one hand and turns the pages with the other.`],
@@ -426,7 +426,7 @@ B: 800 × 600 + 500 000 = Rs 980 000`],
 ["v",`But the school comes next year. What will you do differently?`],
 ["d",`Finish the drawings. Make my own estimate first. And if anyone offers two thirds of it, ask them how.`]
 ]);
-NAGAR.sheet(14,6,[[`Worth of an offer`,`C = Σ(Q p), amount × rate`]]);
+NAGAR.sheet(14,6,[[`Worth of an offer`,`C = Σ(Q p), amount × rate`]],[`Offers`,0]);
 NAGAR.scene(14,6,{
 talk:[
 ["n",`A file as thick as a brick. On every second page there's the same stamp: "Extra work".`],
@@ -558,7 +558,7 @@ together: 0.8 × 0.994 × 0.97 = 0.77`],
 ["v",`A thing has more than one value. It's useful. People like to be seen with it, like a golden pin. You can exchange it. And at the end there's the scrap.`],
 ["t",`<table><caption>More helpers</caption><thead><tr><th>Name</th><th>What it does</th></tr></thead><tbody><tr><td>Quality function deployment</td><td>turns what people wish for into numbers, early in the design. The table looks like a house</td></tr><tr><td>Benchmarking</td><td>compares you with the best in the trade</td></tr><tr><td>Quality circle</td><td>5 to 10 people with the same work meet, freely, and solve their problems</td></tr><tr><td>Kaizen</td><td>many small improvements by everyone, all the time</td></tr><tr><td>Total quality management</td><td>the whole firm, all suppliers, all customers, without an end</td></tr></tbody></table>`]
 ]);
-NAGAR.sheet(14,7,[[`Best order`,`Q = √(2 D S/H)`],[`Best order, if it comes slowly`,`× √[p/(p − c)]`],[`Best order, if it may run out`,`× √[(C_h + C_s)/C_s]`],[`Chart of the average`,`x̿ ± A_2 R̄`],[`Share of bad ones (p chart)`,`p̄ ± 3 √[p̄ (1 − p̄)/n]`],[`Can the machine do it?`,`C_p = (upper − lower limit)/(6σ)<br>C_pk = smaller of (upper − average)/(3σ) and (average − lower)/(3σ)`],[`Spread of the bell curve`,`1σ: 68.3 %<br>2σ: 95.4 %<br>3σ: 99.73 %`],[`Taking samples`,`tested on average = n + (N − n)(1 − P_a)<br>bad ones that slip through = P_a p (N − n)/N`],[`Cost of the best order`,`√(2 D S H) a year`],[`Turnover of the store`,`(cost of what you sold)/(average stock)`],[`Breakdowns`,`MTBF = (running time)/breakdowns<br>R = e^(−t/MTBF)`],[`Parts one after the other`,`R = R₁ R₂ R₃`],[`Parts side by side`,`R = 1 − (1 − R₁)(1 − R₂)`],[`Use of a machine`,`time running × speed × good pieces`],[`Balance of a line`,`(sum of the times)/(places × longest time)`],[`Value`,`(what it does)/(what it costs)`],[`Number of bad ones (np chart)`,`n p̄ ± 3 √[n p̄ (1 − p̄)]`],[`Faults on one piece (c chart)`,`c̄ ± 3 √c̄`],[`Faults for each unit (u chart)`,`ū ± 3 √(ū/n)`],[`Loss when you miss the aim (Taguchi)`,`L = k (y − m)²`]]);
+NAGAR.sheet(14,7,[[`Best order`,`Q = √(2 D S/H)`],[`Best order, if it comes slowly`,`× √[p/(p − c)]`],[`Best order, if it may run out`,`× √[(C_h + C_s)/C_s]`],[`Cost of the best order`,`√(2 D S H) a year`],[`Turnover of the store`,`(cost of what you sold)/(average stock)`],[`Spread of the bell curve`,`1σ: 68.3 %<br>2σ: 95.4 %<br>3σ: 99.73 %`],[`Chart of the average`,`x̿ ± A_2 R̄`],[`Share of bad ones (p chart)`,`p̄ ± 3 √[p̄ (1 − p̄)/n]`],[`Number of bad ones (np chart)`,`n p̄ ± 3 √[n p̄ (1 − p̄)]`],[`Faults on one piece (c chart)`,`c̄ ± 3 √c̄`],[`Faults for each unit (u chart)`,`ū ± 3 √(ū/n)`],[`Can the machine do it?`,`C_p = (upper − lower limit)/(6σ)<br>C_pk = smaller of (upper − average)/(3σ) and (average − lower)/(3σ)`],[`Taking samples`,`tested on average = n + (N − n)(1 − P_a)<br>bad ones that slip through = P_a p (N − n)/N`],[`Loss when you miss the aim (Taguchi)`,`L = k (y − m)²`],[`Breakdowns`,`MTBF = (running time)/breakdowns<br>R = e^(−t/MTBF)`],[`Parts one after the other`,`R = R₁ R₂ R₃`],[`Parts side by side`,`R = 1 − (1 − R₁)(1 − R₂)`],[`Use of a machine`,`time running × speed × good pieces`],[`Balance of a line`,`(sum of the times)/(places × longest time)`],[`Value`,`(what it does)/(what it costs)`]],[`Store`,0,1,2,3,4,[3],[4],`Control charts`,5,6,7,8,9,10,11,[1],[0],`Samples and loss`,12,13,`Machines`,14,15,16,17,18,[5],`Value`,19]);
 NAGAR.scene(14,7,{
 talk:[
 ["n",`The site laboratory is a small room with one window. On the shelf stand six steel moulds. They've rusted shut.`],
@@ -668,7 +668,7 @@ for a profit of Rs 16 000: (Rs 16 000 + Rs 16 000)/0.20 = Rs 160 000`],
 ["d",`That's hard for people. They say, but we've just repaired it.`],
 ["v",`Yes. It's the dearest sentence in any office.`]
 ]);
-NAGAR.sheet(14,8,[[`Compound amount`,`F = P (1 + i)ⁿ`],[`Same payment each year, for P today`,`A = P i (1 + i)ⁿ/[(1 + i)ⁿ − 1]`],[`Cost for ever`,`P + A/i`],[`Depreciation by the years left`,`D_t = (C − S)(n − t + 1)/[n (n + 1)/2]`],[`Value today`,`P = F/(1 + i)ⁿ`],[`True rate`,`(1 + i/c)ᶜ − 1`],[`Something every k years`,`P = A/[(1 + i)ᵏ − 1]`],[`Net present value`,`Σ F/(1 + i)ⁿ − (what you pay now)`],[`Benefit and cost`,`benefit/cost above 1`],[`What shares cost`,`dividend/price + growth of the dividend`],[`What a bond costs`,`[interest × (1 − tax) + (paid back − received)/years]/(average of both)`],[`Break-even`,`Q₀ = F/(S − C)<br>profit = (S − C) Q − F`],[`Sales needed`,`(fixed cost + profit)/(P/V)`],[`Two machines`,`Q = (F₂ − F₁)/(C₁ − C₂)`],[`Payments each year, worth today`,`P = A [(1 + i)ⁿ − 1]/[i (1 + i)ⁿ]`],[`Payments each year, worth later`,`F = A [(1 + i)ⁿ − 1]/i`],[`Save for F later`,`A = F i/[(1 + i)ⁿ − 1]`],[`Depreciation, the same each year`,`(C − S)/n`],[`Depreciation, a fixed share`,`1 − (S/C)^(1/n)`],[`Depreciation, double`,`2/n of what's left`]]);
+NAGAR.sheet(14,8,[[`Compound amount`,`F = P (1 + i)ⁿ`],[`Value today`,`P = F/(1 + i)ⁿ`],[`True rate`,`(1 + i/c)ᶜ − 1`],[`Payments each year, worth later`,`F = A [(1 + i)ⁿ − 1]/i`],[`Save for F later`,`A = F i/[(1 + i)ⁿ − 1]`],[`Payments each year, worth today`,`P = A [(1 + i)ⁿ − 1]/[i (1 + i)ⁿ]`],[`Same payment each year, for P today`,`A = P i (1 + i)ⁿ/[(1 + i)ⁿ − 1]`],[`Cost for ever`,`P + A/i`],[`Something every k years`,`P = A/[(1 + i)ᵏ − 1]`],[`Net present value`,`Σ F/(1 + i)ⁿ − (what you pay now)`],[`Benefit and cost`,`benefit/cost above 1`],[`Break-even`,`Q₀ = F/(S − C)<br>profit = (S − C) Q − F`],[`Sales needed`,`(fixed cost + profit)/(P/V)`],[`Two machines`,`Q = (F₂ − F₁)/(C₁ − C₂)`],[`Depreciation, the same each year`,`(C − S)/n`],[`Depreciation by the years left`,`D_t = (C − S)(n − t + 1)/[n (n + 1)/2]`],[`Depreciation, a fixed share`,`1 − (S/C)^(1/n)`],[`Depreciation, double`,`2/n of what's left`],[`What shares cost`,`dividend/price + growth of the dividend`],[`What a bond costs`,`[interest × (1 − tax) + (paid back − received)/years]/(average of both)`]],[`One payment`,0,1,2,`The same payment each year`,3,4,5,6,7,8,[0],`Is it worth it?`,9,10,11,12,13,[1],`Losing value`,14,15,16,17,[3],`What money costs`,18,19]);
 NAGAR.scene(14,8,{
 talk:[
 ["n",`The room of the panchayat. Two drawings lie on the table. One roof is of metal sheets, the other of concrete.`],
@@ -719,7 +719,7 @@ NAGAR.lesson(14,9,[
 ["d",`That would be fair. Everyone gives something, and everyone gets something.`],
 ["v",`If it's explained well. And if they may say no.`]
 ]);
-NAGAR.sheet(14,9,[[`Cost of a way for the road`,`K = 4 A p + L r`]]);
+NAGAR.sheet(14,9,[[`Cost of a way for the road`,`K = 4 A p + L r`]],[`Ways on the site`,0]);
 NAGAR.scene(14,9,{
 talk:[
 ["n",`Wheat, knee-high. In the middle of it stands a row of pegs with red tops. At the edge of the field an old couple watch and say nothing.`],
@@ -788,7 +788,7 @@ severity = 45 × 1 000 000/144 000 = 312 days`],
 ["d",`If I see something like this tomorrow, and the foreman says that there's no time?`],
 ["v",`Anyone may say stop. The youngest helper too. And whoever says it must be thanked, even if they were wrong. Otherwise, next time they'll be silent.`]
 ]);
-NAGAR.sheet(14,10,[[`Accidents in a million hours`,`frequency = accidents × 10⁶/hours<br>severity = lost days × 10⁶/hours`]]);
+NAGAR.sheet(14,10,[[`Accidents in a million hours`,`frequency = accidents × 10⁶/hours<br>severity = lost days × 10⁶/hours`]],[`Accidents`,0,`Fire`,[3]]);
 NAGAR.scene(14,10,{
 talk:[
 ["n",`Broken bamboo lies beside the east wall. A helmet hangs on a nail, new, still with its label.`],
@@ -875,7 +875,7 @@ angle = 360° × (30 mm)/(123.7 mm) = 87°`],
 ["d",`And then give it to a mason and ask what they don't understand.`],
 ["v",`That's the best test there is. And the cheapest.`]
 ]);
-NAGAR.sheet(14,11,[[`Cuts through a cone`,`circle: β = 90°<br>ellipse: β > α<br>parabola: β = α<br>hyperbola: β < α`],[`Sheet for a cone`,`angle = 360° × r/R`],[`Isometric lengths`,`√(2/3) = 0.816 of the true length`],[`Slanted side of a cone`,`R = √(r² + h²)`]]);
+NAGAR.sheet(14,11,[[`Cuts through a cone`,`circle: β = 90°<br>ellipse: β > α<br>parabola: β = α<br>hyperbola: β < α`],[`Slanted side of a cone`,`R = √(r² + h²)`],[`Sheet for a cone`,`angle = 360° × r/R`],[`Isometric lengths`,`√(2/3) = 0.816 of the true length`]],[`Cone and views`,0,1,2,3,[1],`Paper and lines`,[3],[4]]);
 NAGAR.scene(14,11,{
 talk:[
 ["n",`A torn sheet of paper with rings from tea glasses. It's the only drawing that was ever on the site of the hall.`],
@@ -953,7 +953,7 @@ so take B`],
 ["n",`Viśvakarmā walks once around the hall and puts a hand on one of the columns. It's smooth.`],
 ["v",`I have no more questions.`]
 ]);
-NAGAR.sheet(14,12,[[`SPI`,`EV/PV`],[`CPI`,`EV/AC`],[`EAC`,`BAC/CPI`],[`Money and time`,`CV = EV − AC, below 0 is too dear<br>SV = EV − PV, below 0 is too late`],[`Time in all`,`(planned time)/SPI`],[`Expected money`,`Σ(chance × gain or loss)`],[`Points of a risk`,`chance × damage`]]);
+NAGAR.sheet(14,12,[[`SPI`,`EV/PV`],[`CPI`,`EV/AC`],[`Money and time`,`CV = EV − AC, below 0 is too dear<br>SV = EV − PV, below 0 is too late`],[`EAC`,`BAC/CPI`],[`Time in all`,`(planned time)/SPI`],[`Points of a risk`,`chance × damage`],[`Expected money`,`Σ(chance × gain or loss)`]],[`Money and time of a project`,0,1,2,3,4,`Risk`,5,6,[0]]);
 NAGAR.scene(14,12,{
 talk:[
 ["n",`The hall has a roof. Inside there's a smell of fresh paint. On the wall of the office hang four sheets of paper.`],

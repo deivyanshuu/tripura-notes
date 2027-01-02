@@ -6927,6 +6927,8 @@ p = chance of a single one
 ! C
 
 ## 15.4%
+M_y = slope of M along y, with x held still
+N_x = slope of N along x, with y held still
 y_n = last value
 q = chance that it doesn't happen
 p = chance that it happens
